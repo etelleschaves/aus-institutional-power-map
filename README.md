@@ -1,21 +1,39 @@
-# MAW-AUS
+# Australian Institutional Power Map
 
-MAW-AUS consists of a set of research outputs and a knowledge graph of areas and levels of institutional authority, procurement, appointments, interlocks, and positions taken on areas of reform, for the Commonwealth and each State.
+An evidence-backed research repository and bitemporal knowledge graph mapping formal institutional authority, public procurement, statutory appointments, and reform positions across Australia’s Commonwealth, state, territory, and local tiers.
 
-These outputs include various versions of an ontology, sets of research on particular topics and sources, code to test various properties and assertions, databases and an MCP instance running locally, and web-based applications to explore parts of the data. All are located under `power-map/`.
+Rather than assigning composite "power scores" or inferring coordination from network proximity, this project models **explicit institutional mechanisms**—separating offices from officeholders, statutory authority from observed exercise, and documented facts from analyst hypotheses—with primary-source anchors for every claim.
 
-## Contents
+## Repository contents
 
-- Various documents on overall approach, design, and plans.
-- Under `power-map/00-governance/` to `04-validation/` are documents on data governance, definitions and terminology, lists of terms and values, schemas (for most types of entity, claim, relationship, event, supporting evidence, procurement, appointment), lists of sources, and tests to perform double-coding.
-- Under `power-map/05-phase2/` to `14-article-lens/` are sets of documents and other files relating to particular areas of research, namely: superannuation; procurement and use of consultants (via AusTender); appointments and interlocks; housing and land use; explanations; positions held; and institutions as viewed "through the lens" of particular articles.
-- Under `power-map/system/` are files and code to ingest data into local databases and set up and run an MCP instance (see [power-map/system/README.md](power-map/system/README.md)).
-- Under `power-map/apps/` are various applications and prototype applications to explore positions, procurement, appointments, institutions, and cases.
+- **Strategy & checkpoints**
+  - [Implementation plan](Australian_institutional_power_map_implementation_plan.md) — product principles, data model, delivery phases, and risk controls.
+  - [Original seed register & research agenda](<Australian_institutional_power_map to provide.md>) — initial institutional landscape and priority subgraphs.
+  - [Broad project checkpoint (20 Oct 2026)](power-map/Project_checkpoint.2026-10-20.md) & [Handover baseline (2 Nov 2026)](power-map/Project_handover_dot_zbr.2026-11-02.md) — synthesis of canonical data, the 675-row government-positions spine, and accepted research dispositions.
+- **Governance, ontology & validation (`power-map/00-governance/` to `04-validation/`)**
+  - [Project charter](power-map/00-governance/Project_charter.md), [assertion & evidence policy](power-map/00-governance/Assertion_and_evidence_policy.md), and [identity & review workflow](power-map/00-governance/Identity_and_review_workflow.md).
+  - [Canonical glossary](power-map/01-ontology/Canonical_glossary.md), frozen ontology `v0.3.0`, controlled vocabulary `v0.2.0`, JSON schemas, and double-coding validation packets.
+- **Domain research & case packets (`power-map/05-phase2/` to `14-article-lens/`)**
+  - Bounded research across superannuation performance-test reforms, AusTender Commonwealth procurement (`SON3751667`), Treasury-portfolio appointments and declared-term overlaps, housing & planning, institutional explanations, government positions, and [Article Lens v0.2](power-map/14-article-lens/v0.2/README.md).
+- **Canonical data pipeline & dormant MCP (`power-map/system/`)**
+  - PostgreSQL canonical store, SQLite execution mirror, reproducible ingestion adapters, non-destructive claim corrections, deterministic exports, and a read-only local MCP server. See [power-map/system/README.md](power-map/system/README.md).
+- **Interactive offline applications (`power-map/apps/`)**
+  - Self-contained local HTML readers requiring no server or database: [Institutional Atlas](power-map/apps/institutional-atlas/README.md), [Article Lens](power-map/14-article-lens/v0.2/README.md), [Decision Case Workbench](power-map/apps/decision-case-workbench/README.md), [Institutional Profiles (APRA/ACCC)](power-map/apps/institutional-profiles/README.md), and [Appointments Browser](power-map/apps/appointments-browser/README.md).
+  - Next.js explorer prototype under `power-map/apps/reform-position-explorer/`.
 
 ## Getting started
 
-You may wish to read many of the `.md` files on GitHub, or treat the top level of the repository as an Obsidian vault. To set up the local databases and MCP instance, copy `.env.example` to `.env` under `power-map/system/` and proceed as per [power-map/system/README.md](power-map/system/README.md). To run the Reform Position Explorer application, change to directory `power-map/apps/reform-position-explorer/`, install npm packages, and run the development server.
+- **Browse the research:** Read Markdown files directly on GitHub or open the repository root as a vault in [Obsidian](https://obsidian.md/).
+- **Explore the offline apps:** Open any standalone prototype (e.g. `power-map/apps/institutional-atlas/index.html` or `power-map/apps/article-lens/index.html`) directly in a desktop browser.
+- **Run the data system locally:** Copy `power-map/system/.env.example` to `power-map/system/.env` and follow [power-map/system/README.md](power-map/system/README.md).
+- **Run the Next.js explorer:** Change into `power-map/apps/reform-position-explorer/`, install dependencies (`npm install`), and start the local development server (`npm run dev`).
 
-## Data and sources
+## Data, provenance & boundaries
 
-All sources of information used to support claims are available publicly, mainly from various Commonwealth and State legislation websites, AusTender, APRA, ACCC, Annual Reports, and other publications and lists of officers. No login details, password-protected databases, or restricted scrapes are included, being excluded by entries in `.gitignore`.
+All cited sources are publicly available official publications—primarily Commonwealth and state legislation registers, AusTender, APRA, ACCC, annual reports, consultation releases, and official government directories. No credentials, private databases, or restricted scrapes are included.
+
+This repository is published as **descriptive institutional research only**. It does not constitute legal, regulatory, or financial advice, and absence of a record within a bounded search scope does not establish non-existence, invalidity, or non-compliance.
+
+## Copyright & usage
+
+All rights reserved. This repository is made publicly available for inspection, academic/research reference, and methodological review. Please contact the repository owner before commercial redistribution or derivative commercial use.
