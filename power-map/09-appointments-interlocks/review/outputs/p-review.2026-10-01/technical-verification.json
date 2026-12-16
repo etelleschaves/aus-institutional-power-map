@@ -1,0 +1,326 @@
+{
+  "version": "0.1.0",
+  "review_kind": "agent_assisted_for_P",
+  "recorded_at": "2026-10-01T19:39:29Z",
+  "manifest_id": "man-7ce393b064855ad498c2c8eee619bbf7",
+  "manifest_sha256": "86679ac59179f0b71b7716e90114b250be4dad9071412785be332ce19cc7527e",
+  "mapping_check": {
+    "script": "verify_mapping.py",
+    "status": "pass",
+    "canonical_database_connected": false,
+    "counts": {
+      "occupied_rows": 42,
+      "vacancies": 2,
+      "bodies": 5,
+      "identity_groups": 4,
+      "create_actions": 110,
+      "eligible_source_queue_pairs": 113,
+      "held_source_queue_pairs": 18,
+      "canonical_evidence_links": 298,
+      "identity_decisions": {
+        "created": 38,
+        "matched_to_same_batch_create": 3
+      }
+    },
+    "locks": [
+      {
+        "path": "power-map/09-appointments-interlocks/review/outputs/appointments-pilot.2026-10-01.v0.1.1/appointments-package-lock.json",
+        "sha256": "5fc5864e6b35bbec218213a2c6fa96c71bada8debeef504c600247cb35608077",
+        "files_checked": 22,
+        "status": "pass"
+      },
+      {
+        "path": "power-map/09-appointments-interlocks/review/outputs/appointments-research.2026-10-01/appointments-research-lock.json",
+        "sha256": "c8980dfc1b951e4cf0745a450ed93c7175b1cfa52b8218d38815bba31d5a92dc",
+        "files_checked": 9,
+        "status": "pass"
+      },
+      {
+        "path": "power-map/09-appointments-interlocks/review/outputs/appointments-ingest.2026-10-01/appointments-ingest-lock.json",
+        "sha256": "6b74292e29d32a5d6c253f4e59d99de8ddd0b3a301abaa0e9585614350a91dc1",
+        "files_checked": 20,
+        "status": "pass"
+      },
+      {
+        "path": "power-map/09-appointments-interlocks/review/outputs/appointments-application.2026-10-01/appointments-application-lock.json",
+        "sha256": "81906fe7c38ac9ea564b037e8ef6449ffe9eb0b26a7470a0153d9d727208f7e8",
+        "files_checked": 14,
+        "status": "pass"
+      }
+    ]
+  },
+  "tests": {
+    "command": "POWER_MAP_TEST_DATABASE_URL=postgresql:///maw_aus_phase1_verify .venv/bin/python -m unittest discover -s tests",
+    "working_directory": "power-map/system",
+    "scope": "Disposable SQLite databases and isolated PostgreSQL verification schemas only",
+    "exit_code": 0,
+    "tests_run": 184,
+    "duration_seconds": 88.368,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "result": "OK",
+    "final_output": "...............................................................................Processing request of type ListToolsRequest\nProcessing request of type CallToolRequest\nProcessing request of type CallToolRequest\nProcessing request of type CallToolRequest\n........................................................\n----------------------------------------------------------------------\nRan 184 tests in 88.368s\n\nOK\n"
+  },
+  "live_database_audit": {
+    "before": {
+      "preflight": {
+        "status": "technical_checks_pass",
+        "manifest_id": "man-7ce393b064855ad498c2c8eee619bbf7",
+        "manifest_sha256": "86679ac59179f0b71b7716e90114b250be4dad9071412785be332ce19cc7527e",
+        "reviewer_codename": "P",
+        "endpoint_policy_approved": true,
+        "named_exact_manifest_approved": false,
+        "application_ready": false,
+        "canonical_writes": 0,
+        "receipt_migration_pending": true,
+        "planned_inserts": {
+          "entities": 38,
+          "entity_aliases": 0,
+          "events": 36,
+          "event_participants": 72,
+          "relationships": 36,
+          "relationship_events": 36,
+          "record_evidence": 298,
+          "identity_resolutions": 41
+        },
+        "planned_review_resolutions": 113,
+        "held_review_items": 18,
+        "remaining_gates": [
+          "Named approval of this exact successor manifest",
+          "Separate exact-hash application confirmation",
+          "Fresh validation under transaction locks"
+        ],
+        "deployment_authorized": false
+      },
+      "baseline": {
+        "captured_at": "2026-10-01T19:28:27.693877+00:00",
+        "read_only": true,
+        "table_fingerprints": {
+          "entities": {
+            "count": 497,
+            "sha256": "f56e1b7ddfb79cf5c2e84bda107042aeb03ad0028fe73b83daefd29b0f4ed487"
+          },
+          "entity_aliases": {
+            "count": 834,
+            "sha256": "a118b6e968ddc89f3e83261d6432a03cd18a9b4781b100e7ccd38695b01a2831"
+          },
+          "external_identifiers": {
+            "count": 570,
+            "sha256": "14bac38a0d9496a58b2da793ba9f10575d385266d89f52fe5bdb77ec8bf895d6"
+          },
+          "events": {
+            "count": 1126,
+            "sha256": "f29d879a170e9a4d8c45597fd964a4b4ecfff0a5dcb8f7349efcc248b9878dbb"
+          },
+          "event_participants": {
+            "count": 2153,
+            "sha256": "96802ee14d48654829026359f76a8a8e5a564ec7878d126779d4c80dbca053ac"
+          },
+          "event_reforms": {
+            "count": 103,
+            "sha256": "9f89f98e8106aeee584a5ba88120f9532c5cbe86d4aec76e72cb0ac7da78aa03"
+          },
+          "relationships": {
+            "count": 1124,
+            "sha256": "7ffa04e0e2648bf18006514170c29b6506a4ffd26e926f0275ed8cda11754bfe"
+          },
+          "relationship_events": {
+            "count": 1040,
+            "sha256": "ed857a362179d8ad008d5b012aaa6390fa6f9ce052e3988a2a382c50df0d61e5"
+          },
+          "claims": {
+            "count": 51,
+            "sha256": "fef7e3c6f446e6cb6e8b3c20a5e18c7e6075ee5e14173a8fe0b1f5dcec257f79"
+          },
+          "claim_evidence": {
+            "count": 57,
+            "sha256": "a84ea3563d6fd3e1a80ff877daee4c237bb93ccf34c21d2885ee1771d7a237ca"
+          },
+          "claim_corrections": {
+            "count": 0,
+            "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+          },
+          "reform_components": {
+            "count": 4,
+            "sha256": "a7f2b27a9666e869c71e729376196e08ac1f7466b5363a5177633b401da6ff3b"
+          },
+          "record_evidence": {
+            "count": 4861,
+            "sha256": "a9f6cb5bfecfa063900a48fc7b18aab64084511ccc983282da5e6f392445f7d3"
+          },
+          "evidence_sources": {
+            "count": 271,
+            "sha256": "8fefae478ec42a1ef51617bc3db7391a76c0e8b6921ca050238d9ef84078eb47"
+          },
+          "evidence_anchors": {
+            "count": 1895,
+            "sha256": "761cd3cb358ba3ae9020f998af1e9b5362cb36fdc3e31241ba25069443f75826"
+          },
+          "source_snapshots": {
+            "count": 32,
+            "sha256": "2d7a24e92b283e7113ca11c19f9ca6504ebc9ae76ac4367eac182abd68c9d025"
+          },
+          "source_catalog": {
+            "count": 34,
+            "sha256": "df7193d2524b0cd7ac93c7100c8d6b4e04e45f625fb067468bcba1dcf3906fcd"
+          },
+          "source_records": {
+            "count": 3013,
+            "sha256": "fab6b337a252a5c79d339bb9aad269ed0ff4f00a8d9df7dd45383d8fc353369c"
+          },
+          "review_queue": {
+            "count": 593,
+            "sha256": "a2eb5ff2bd0e92687f21a8ac0ac0b70322b7718ab1efb8fea0e027eeae85b446"
+          },
+          "identity_resolutions": {
+            "count": 549,
+            "sha256": "df9829c4af6c88f7a614a58a6c4fa14853b0d3b424bb7225a33045c65a1c63a9"
+          },
+          "ingest_runs": {
+            "count": 35,
+            "sha256": "dc8cd6e5df8b84a6eab4d04dd1c226bf315d1ecb772eeefab986f4f2327ea0b8"
+          }
+        }
+      }
+    },
+    "after": {
+      "preflight": {
+        "status": "technical_checks_pass",
+        "manifest_id": "man-7ce393b064855ad498c2c8eee619bbf7",
+        "manifest_sha256": "86679ac59179f0b71b7716e90114b250be4dad9071412785be332ce19cc7527e",
+        "reviewer_codename": "P",
+        "endpoint_policy_approved": true,
+        "named_exact_manifest_approved": false,
+        "application_ready": false,
+        "canonical_writes": 0,
+        "receipt_migration_pending": true,
+        "planned_inserts": {
+          "entities": 38,
+          "entity_aliases": 0,
+          "events": 36,
+          "event_participants": 72,
+          "relationships": 36,
+          "relationship_events": 36,
+          "record_evidence": 298,
+          "identity_resolutions": 41
+        },
+        "planned_review_resolutions": 113,
+        "held_review_items": 18,
+        "remaining_gates": [
+          "Named approval of this exact successor manifest",
+          "Separate exact-hash application confirmation",
+          "Fresh validation under transaction locks"
+        ],
+        "deployment_authorized": false
+      },
+      "receipt_schema_present": false,
+      "staged_sources": 131,
+      "staged_queues": 131,
+      "unmatched_sources": 131,
+      "open_queues": 131,
+      "baseline": {
+        "captured_at": "2026-10-01T19:38:09.945280+00:00",
+        "read_only": true,
+        "table_fingerprints": {
+          "entities": {
+            "count": 497,
+            "sha256": "f56e1b7ddfb79cf5c2e84bda107042aeb03ad0028fe73b83daefd29b0f4ed487"
+          },
+          "entity_aliases": {
+            "count": 834,
+            "sha256": "a118b6e968ddc89f3e83261d6432a03cd18a9b4781b100e7ccd38695b01a2831"
+          },
+          "external_identifiers": {
+            "count": 570,
+            "sha256": "14bac38a0d9496a58b2da793ba9f10575d385266d89f52fe5bdb77ec8bf895d6"
+          },
+          "events": {
+            "count": 1126,
+            "sha256": "f29d879a170e9a4d8c45597fd964a4b4ecfff0a5dcb8f7349efcc248b9878dbb"
+          },
+          "event_participants": {
+            "count": 2153,
+            "sha256": "96802ee14d48654829026359f76a8a8e5a564ec7878d126779d4c80dbca053ac"
+          },
+          "event_reforms": {
+            "count": 103,
+            "sha256": "9f89f98e8106aeee584a5ba88120f9532c5cbe86d4aec76e72cb0ac7da78aa03"
+          },
+          "relationships": {
+            "count": 1124,
+            "sha256": "7ffa04e0e2648bf18006514170c29b6506a4ffd26e926f0275ed8cda11754bfe"
+          },
+          "relationship_events": {
+            "count": 1040,
+            "sha256": "ed857a362179d8ad008d5b012aaa6390fa6f9ce052e3988a2a382c50df0d61e5"
+          },
+          "claims": {
+            "count": 51,
+            "sha256": "fef7e3c6f446e6cb6e8b3c20a5e18c7e6075ee5e14173a8fe0b1f5dcec257f79"
+          },
+          "claim_evidence": {
+            "count": 57,
+            "sha256": "a84ea3563d6fd3e1a80ff877daee4c237bb93ccf34c21d2885ee1771d7a237ca"
+          },
+          "claim_corrections": {
+            "count": 0,
+            "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+          },
+          "reform_components": {
+            "count": 4,
+            "sha256": "a7f2b27a9666e869c71e729376196e08ac1f7466b5363a5177633b401da6ff3b"
+          },
+          "record_evidence": {
+            "count": 4861,
+            "sha256": "a9f6cb5bfecfa063900a48fc7b18aab64084511ccc983282da5e6f392445f7d3"
+          },
+          "evidence_sources": {
+            "count": 271,
+            "sha256": "8fefae478ec42a1ef51617bc3db7391a76c0e8b6921ca050238d9ef84078eb47"
+          },
+          "evidence_anchors": {
+            "count": 1895,
+            "sha256": "761cd3cb358ba3ae9020f998af1e9b5362cb36fdc3e31241ba25069443f75826"
+          },
+          "source_snapshots": {
+            "count": 32,
+            "sha256": "2d7a24e92b283e7113ca11c19f9ca6504ebc9ae76ac4367eac182abd68c9d025"
+          },
+          "source_catalog": {
+            "count": 34,
+            "sha256": "df7193d2524b0cd7ac93c7100c8d6b4e04e45f625fb067468bcba1dcf3906fcd"
+          },
+          "source_records": {
+            "count": 3013,
+            "sha256": "fab6b337a252a5c79d339bb9aad269ed0ff4f00a8d9df7dd45383d8fc353369c"
+          },
+          "review_queue": {
+            "count": 593,
+            "sha256": "a2eb5ff2bd0e92687f21a8ac0ac0b70322b7718ab1efb8fea0e027eeae85b446"
+          },
+          "identity_resolutions": {
+            "count": 549,
+            "sha256": "df9829c4af6c88f7a614a58a6c4fa14853b0d3b424bb7225a33045c65a1c63a9"
+          },
+          "ingest_runs": {
+            "count": 35,
+            "sha256": "dc8cd6e5df8b84a6eab4d04dd1c226bf315d1ecb772eeefab986f4f2327ea0b8"
+          }
+        }
+      }
+    },
+    "all_21_table_fingerprints_unchanged": true,
+    "canonical_writes": 0,
+    "receipt_migration_applied": false
+  },
+  "attribution": {
+    "user_request": "Conduct P's review",
+    "actual_actor": "assistant",
+    "reviewer_role": "P",
+    "independent_human_signoff_asserted": false,
+    "exact_manifest_approved": false,
+    "canonical_apply_authorized": false,
+    "deployment_authorized": false
+  }
+}

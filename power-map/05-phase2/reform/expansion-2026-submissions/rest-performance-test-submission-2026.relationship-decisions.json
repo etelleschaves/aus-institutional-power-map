@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:31:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission relationship review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-6d78fae2a41256e79fa539ceefd94d94",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "c5ef0865310b01da08a25403abff2762058ee30fe8d4a225098daba25abffd57",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "SUBMITS_TO",
+      "qualifiers": {
+        "document": "public submission"
+      },
+      "queue_item_id": "rev-0f2ff86c3e1b5851bbe8b6eacd8796bc",
+      "rationale": "Create the declared official institutional submission source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-7d3b8e0cb0ee55f1a480d1940ecff726",
+      "source_external_key": "relationship:rest:submits-to:c2026-763205",
+      "source_record_id": "srec-3ff2fa930d6e5a4fb609219879377ca2",
+      "subject_id": "ent-2e3ae33250035cd29e06ab418b25b589"
+    }
+  ],
+  "generated_at": "2026-09-16T18:31:00Z",
+  "ingest_run_id": "run-8e87a6e5d8b55d749280e47917ea1e95",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "rest-performance-test-submission-2026",
+  "status": "approved"
+}

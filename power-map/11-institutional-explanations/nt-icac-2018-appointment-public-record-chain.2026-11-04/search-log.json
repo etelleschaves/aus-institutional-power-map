@@ -1,0 +1,190 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:nt.gov.au gazette \"Fleming\" \"Commissioner Against Corruption\" \"2018\"",
+    "site:icac.nt.gov.au \"appointed\" \"2018\" \"Fleming\"",
+    "\"Kenneth Charles Fleming\" \"31 May 2018\"",
+    "site:nt.gov.au \"2018\" \"appointment\" \"Fleming\" \"Administrator\"",
+    "site:digitalntl.nt.gov.au \"Appointment\" \"Fleming\"",
+    "\"Tabled paper 755\" \"2018\" \"Fleming\"",
+    "site:territorystories.nt.gov.au \"Kenneth Charles Fleming\"",
+    "\"Tabled paper 755\" \"Independent Commissioner\"",
+    "\"Fleming\" \"31 May 2018\" \"appointment\"",
+    "\"Fleming\" \"2018\" \"Gazette\" \"Commissioner\""
+  ],
+  "query_calls": 5,
+  "unique_network_tool_calls": 9,
+  "guarded_source_operations": 7,
+  "source_open_or_click_operations": 4,
+  "source_find_operations": 3,
+  "unique_original_targets": 4,
+  "readable_primary_publications": 3,
+  "selected_substantive_text_publications": 1,
+  "selected_index_metadata_publications": 1,
+  "navigation_shell_publications": 1,
+  "failed_source_requests": [
+    {
+      "url": "https://digitalntl.nt.gov.au/10070/383835",
+      "failure_type": "tool_inaccessible_no_status",
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "reason": "Nominationrelease recordmetadata inaccessible,exactidentity/equivalentrecoveryheld. Distinct appointmentpaper755leadnotthisunreadrelease.",
+      "retry_count": 0
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 1,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "new_unavailable_visual_requests": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_portal_or_workpapers_accessed": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/ntcrs-2023-24-credit-material-recovery-rules.2026-11-04/next-step.json",
+      "sha256": "bf3ee398677509c765f068229a5ca5175d8dd35afa4dc5d57cc064f7c529e6a3"
+    },
+    "stops_checked": 121,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://digitalntl.nt.gov.au/10070/383835",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T20:58:29.199243+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect2018nominationrelease record metadata",
+        "outcome": "Tool URLnotaccessible,no body/originstatus. Nominationrecord383835and equivalentrecoveryroutesstopped;notoriginalappointmentpaper755."
+      },
+      {
+        "url": "https://parliament.nt.gov.au/business/tabled-papers/13th-Assembly-Tabled-Papers.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T20:58:29.199412+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect official13thAssembly tabled-paper index",
+        "outcome": "Readable68pageofficialindex;publisherguidance tosearch exactTabledpapernumberinTerritoryStories. Indexnotoriginalappointmentinstrument."
+      },
+      {
+        "url": "https://parliament.nt.gov.au/business/tabled-papers/13th-Assembly-Tabled-Papers.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T20:58:54.538057+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find paper755 in previously readable index",
+        "outcome": "Request executed; output was truncated before inspection. No substantive finding attributed to this response."
+      },
+      {
+        "url": "https://parliament.nt.gov.au/business/tabled-papers/13th-Assembly-Tabled-Papers.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:01:27.593552+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find Kenneth Charles in index",
+        "outcome": "Inspected exact paper755 row on physicalPDF32/printed32 lines1805\u20131808:appointment from1July2018 dated31May2018,deemed21June2018. Index only;notinstrument."
+      },
+      {
+        "url": "https://territorystories.nt.gov.au/",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:01:47.981642+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect publisher-directed public TerritoryStories home",
+        "outcome": "Readable14line public shell with help/navigation;no paper755 record identity or appointment instrument exposed. No hiddenAPI or failednomination recovery used."
+      },
+      {
+        "url": "https://parliament.nt.gov.au/committees/previous/estimates/estimates-2019/transcripts/Estimates-Committee-Wednesday-12-June-2019.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:01:47.981816+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Open official12June2019Estimates transcript",
+        "outcome": "Readable105page official hearing transcript,identity/date checked;initial unrelated AuditorGeneral content not adopted."
+      },
+      {
+        "url": "https://parliament.nt.gov.au/committees/previous/estimates/estimates-2019/transcripts/Estimates-Committee-Wednesday-12-June-2019.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:01:56.310572+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find appointment commencement statement",
+        "outcome": "Physical22/printed22 lines961\u2013981:ChiefMinister introduces Fleming asCommissioner;Fleming reports appointment began2July2018 andActcommenced30Nov2018. Publictestimony,not originalappointment or commencementinstrument."
+      }
+    ]
+  },
+  "response_inspection_limit": "Queries6\u20137 in one mixed search/find call executed but response was lost to context truncation; no unseen candidate or fact adopted. Queries8\u201310 inspected, no direct instrument located.",
+  "coverage": "Ten queries in five search calls; one mixed search/find call. Seven source operations in five calls (four opens, three finds), nine total network calls because one call mixed search/find. Four exact targets; one failed nomination metadata request, one selected index, one public archive shell, one selected original hearing. Exact index find repeated only because prior successful-source response was truncated/uninspected; no failed request repeated.",
+  "not_opened": [
+    "No signed appointment paper755, Gazette sweep, full historical appointment/commencement law, signatures, terms, service, delegations or complete tenure/current-status record.",
+    "Nomination record383835 body unread and stopped, no equivalent host/format/cache/archive/copy recovery. Search-only preview not adopted as appointment proof.",
+    "Unrelated Inspector reports, allegations, investigations, CVs, current holders and incidental source text not researched or adopted.",
+    "No private complaint/student/person records, current-holder dossier, personal conclusions, case outcomes, source archive or visual review."
+  ],
+  "result": "Official index identifies paper755 and dates; original hearing establishes a public professional appearance and separately attributed2July/30November statements. Signed appointment and legal timing remain unverified, no absence/invalidity inference."
+}

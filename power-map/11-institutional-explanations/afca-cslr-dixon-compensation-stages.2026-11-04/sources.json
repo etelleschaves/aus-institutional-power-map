@@ -1,0 +1,89 @@
+{
+  "observed_at_utc": "2026-11-04T05:43:32.542872+00:00",
+  "sources": [
+    {
+      "id": "afca-case",
+      "url": "https://www.afca.org.au/news/current-matters/dixon-advisory-and-superannuation-services-pty-ltd-subject-to-deed-of-company-arrangement",
+      "title": "AFCA Dixon Advisory current matter",
+      "substantive_content_read": false,
+      "status": "http_403_denial",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "temporal_scope": "Current reader failed403; no body accepted."
+    },
+    {
+      "id": "afca-cslr",
+      "url": "https://www.afca.org.au/cslr",
+      "title": "AFCA CSLR page",
+      "substantive_content_read": false,
+      "status": "http_403_denial",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "temporal_scope": "Current reader failed403; no body accepted."
+    },
+    {
+      "id": "payments",
+      "url": "https://cslr.org.au/firms-the-cslr-has-made-compensation-payments-against/",
+      "title": "CSLR compensation payments by firm",
+      "substantive_content_read": true,
+      "status": "readable_HTML",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "temporal_scope": "Data current30September2026; observed4November2026, not historical capture."
+    },
+    {
+      "id": "process",
+      "url": "https://cslr.org.au/claims-process-faqs/",
+      "title": "CSLR claims process and FAQs",
+      "substantive_content_read": true,
+      "status": "readable_HTML",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "temporal_scope": "Current undated operator guidance/background observed4November2026, not proof of earlier policy wording or any individual assessment."
+    },
+    {
+      "id": "eligibility",
+      "url": "https://cslr.org.au/who-can-make-a-claim/",
+      "title": "CSLR who can make a claim",
+      "substantive_content_read": true,
+      "status": "readable_HTML",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "temporal_scope": "Current undated operator guidance/background observed4November2026, not proof of earlier policy wording or any individual assessment."
+    },
+    {
+      "id": "dass",
+      "url": "https://cslr.org.au/dixon-advisory-and-superannuation-services-dass/",
+      "title": "CSLR Dixon Advisory and Superannuation Services background",
+      "substantive_content_read": true,
+      "status": "readable_HTML",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "temporal_scope": "Current undated operator guidance/background observed4November2026, not proof of earlier policy wording or any individual assessment."
+    },
+    {
+      "id": "estimates",
+      "url": "https://cslr.org.au/cslr-announces-1st-and-2nd-levy-period-estimates/",
+      "title": "CSLR18March2024 first and second levy estimates",
+      "substantive_content_read": true,
+      "status": "readable_HTML",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "temporal_scope": "Dated18March2024 publication about prospective estimates/roles, not current legal verification or actual collection."
+    }
+  ],
+  "limits": [
+    "Five readable publications from the same scheme operator, not five independent sources or original AFCA decisions. Two AFCA pages returned403 and are stopped.",
+    "Operator reported claims/payments are not independent bank settlement or individual determination/eligibility verification. Payment-page subtotals contain retained dollar discrepancies. No visual/raw HTML archive verified.",
+    "Current guidance is attributed operator process, not verified historical legislation or legal advice. March2024 funding figures are estimates, not receipts or payments.",
+    "No AFCA expulsion date, original determination, acceptance notice, individual amount, stay/review, actual delegation, ASIC licence instrument, levy instrument/collection or recovery verified. Search snippets not upgraded.",
+    "No private claimant/portal/identity/bank records, contacts, subscriptions, underlying APIs, source bytes, PDF visual review, uploads or external actions."
+  ]
+}

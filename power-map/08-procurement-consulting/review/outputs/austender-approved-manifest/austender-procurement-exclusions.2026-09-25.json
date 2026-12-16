@@ -1,0 +1,103 @@
+{
+  "canonical_write_authorised": false,
+  "counts": {
+    "excluded_events": 5,
+    "excluded_relationships": 5,
+    "held_identities": 1
+  },
+  "excluded_contracts": [
+    {
+      "CN_ID": "CN4167571",
+      "event_id": "evt-da25a3a4641f52b3acb36806858c3348",
+      "event_source_external_key": "contract:CN4167571",
+      "reason": "A contracting-entity endpoint remains on Hold.",
+      "relationship_source_external_key": "procures:CN4167571"
+    },
+    {
+      "CN_ID": "CN4219629",
+      "event_id": "evt-8db9d4d7acd15c72ab7054e4314ab4c3",
+      "event_source_external_key": "contract:CN4219629",
+      "reason": "A contracting-entity endpoint remains on Hold.",
+      "relationship_source_external_key": "procures:CN4219629"
+    },
+    {
+      "CN_ID": "CN4227710",
+      "event_id": "evt-273ff98d3404578eaeb8de590e72f460",
+      "event_source_external_key": "contract:CN4227710",
+      "reason": "A contracting-entity endpoint remains on Hold.",
+      "relationship_source_external_key": "procures:CN4227710"
+    },
+    {
+      "CN_ID": "CN4245807",
+      "event_id": "evt-a886fc12562f564e9f4a2e59686828d4",
+      "event_source_external_key": "contract:CN4245807",
+      "reason": "A contracting-entity endpoint remains on Hold.",
+      "relationship_source_external_key": "procures:CN4245807"
+    },
+    {
+      "CN_ID": "CN4248599",
+      "event_id": "evt-27fd1bbeb77552939ebd82ea9933179a",
+      "event_source_external_key": "contract:CN4248599",
+      "reason": "A contracting-entity endpoint remains on Hold.",
+      "relationship_source_external_key": "procures:CN4248599"
+    }
+  ],
+  "generated_at": "2026-09-24T18:00:00Z",
+  "held_identities": [
+    {
+      "decision": "Hold",
+      "evidence": {
+        "agor_id": "B-002361",
+        "agor_match_method": "unresolved_role_or_date_scope",
+        "agor_official_name": "National Environment Protection Council",
+        "agor_snapshot_date": "2026-06-30",
+        "contract_dates": [
+          {
+            "cn_id": "CN4167571",
+            "end_date": "2026-10-31",
+            "start_date": "2025-06-30"
+          },
+          {
+            "cn_id": "CN4219629",
+            "end_date": "2026-08-31",
+            "start_date": "2026-01-29"
+          },
+          {
+            "cn_id": "CN4227710",
+            "end_date": "2026-09-30",
+            "start_date": "2026-03-12"
+          },
+          {
+            "cn_id": "CN4245807",
+            "end_date": "2027-06-01",
+            "start_date": "2026-06-01"
+          },
+          {
+            "cn_id": "CN4248599",
+            "end_date": "2027-06-08",
+            "start_date": "2026-06-08"
+          }
+        ],
+        "official_url": "https://www.dcceew.gov.au/environment/epbc/epbc-act-reform/greater-accountability-transparency-decision-making"
+      },
+      "rationale": "Hold for temporal attribution. DCCEEW states that the National Environmental Protection Agency commenced on 1 July 2026, but all 5 sampled AusTender contracts start earlier (2025-06-30 to 2026-06-08). The 30 June 2026 AGOR snapshot has no organisation-level match; the National Environment Protection Council is a different body. Procurement-transition or novation evidence is required.",
+      "reviewer": "Codex research review",
+      "source_external_key": "agency:national environmental protection agency",
+      "source_name": "National Environmental Protection Agency"
+    }
+  ],
+  "ledger_type": "austender_procurement_exclusions",
+  "ledger_version": "0.1.0",
+  "scope_id": "commonwealth-mas-panel-contract-notices-fy2025-26",
+  "source_locks": [
+    {
+      "path": "power-map/08-procurement-consulting/review/austender-identity-adjudication-research.2026-09-25.json",
+      "sha256": "910f6af284380edcd0dde71b9581eed37df0731d6714936f956f6caa37ea158a"
+    },
+    {
+      "path": "power-map/08-procurement-consulting/review/austender-contract-proposals.2026-09-21.json",
+      "sha256": "278094ac5d0425ea5e7f6fd410509f199dd96413caf47edc19b9debfda38ba0f"
+    }
+  ],
+  "status": "held_out_of_manifest"
+}

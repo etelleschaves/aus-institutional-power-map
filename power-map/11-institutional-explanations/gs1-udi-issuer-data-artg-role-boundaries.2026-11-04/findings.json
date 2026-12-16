@@ -1,0 +1,127 @@
+{
+  "research_only": true,
+  "original_agenda_section": "13",
+  "bounded_question": "How doGS1issuer/NPCservice roles relate toTGAUDIidentifiers,ARTGlinks and sponsor/manufacturer responsibilities?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/victorian-social-procurement-public-case.2026-11-04/findings.json",
+    "sha256": "14d3b6408aad2cef4f374119b42fe47fd4889b7f478278e11fcccb77ab12bbb9"
+  },
+  "rows": [
+    {
+      "id": "GU1",
+      "finding": "TGA guidance recognises GS1,HIBCC andICCBBA as issuing agencies;GS1 is not the sole listed route.",
+      "anchor_ids": [
+        "issuer-list"
+      ],
+      "qualification": "Publishedrecognition,not originallegalappointment/delegation or provedGS1global/localentityequivalence.",
+      "claim_type": "attributed_issuer_recognition"
+    },
+    {
+      "id": "GU2",
+      "finding": "Device-model UDI-DIs and production UDI-PIs have different roles;the PI is not stored in AusUDID.",
+      "anchor_ids": [
+        "DI-PI",
+        "same-issuer-qualifications"
+      ],
+      "qualification": "Guidance,not actualbatch/serialtrace or patientrecord. Sameissuerrequirementhassecondary/previousDIqualifications.",
+      "claim_type": "identifier_scope_distinction"
+    },
+    {
+      "id": "GU3",
+      "finding": "Multiple model-level UDI-DIs may link to one ARTG inclusion.",
+      "anchor_ids": [
+        "accepted-keys"
+      ],
+      "qualification": "No one-ARTG-one-model or one-identifier-one-actor identityrule;no actualdeviceidentifierallocatedorverified.",
+      "claim_type": "many_to_one_register_link"
+    },
+    {
+      "id": "GU4",
+      "finding": "Sponsor responsibility and ARTG linking remain separate from manufacturer data entry.",
+      "anchor_ids": [
+        "organisation-roles"
+      ],
+      "qualification": "Currentguidanceallocation,not actualpermissions,delegation/compliance or individualrecord. Globalissuer/localservice roles not canonicalidentitymerges.",
+      "claim_type": "separate_organisation_responsibilities"
+    },
+    {
+      "id": "GU5",
+      "finding": "Pre-production records do not transfer to production or satisfy UDI requirements.",
+      "anchor_ids": [
+        "test-live",
+        "organisation-roles"
+      ],
+      "qualification": "A manufacturer record may be published yet not publiclyavailable untilARTGlinking;no genericpublishedstateequatedwithcompletedcompliance.",
+      "claim_type": "data_state_and_environment_limits"
+    },
+    {
+      "id": "GU6",
+      "finding": "GS1 Australia advertises NPC as an AusUDID data-submission channel.",
+      "anchor_ids": [
+        "NPC-service"
+      ],
+      "qualification": "Operator service account; no exclusive NPC requirement or independently tested submission established,ownershipofARTGapproval or provedaccuracy/clinicalbenefit.",
+      "claim_type": "operator_channel_not_regulatory_decision"
+    },
+    {
+      "id": "GU7",
+      "finding": "Recognised identifiers include GTIN,HIBC-UPN andICCBBA-PPIC;issuedidentity,data publication and ARTG inclusion require separate evidence.",
+      "anchor_ids": [
+        "accepted-keys",
+        "stage-limit"
+      ],
+      "qualification": "No individualauthorisation,lawfulsupply,recallperformance,payment or patientoutcomeestablished. Originallegalphases/exemptions not checked.",
+      "claim_type": "identification_not_individual_authorisation"
+    },
+    {
+      "id": "GU8",
+      "finding": "Recommendation: retain issuer,identifierunit,organisationrole,ARTGlink and environment/publicationstate as distinct research fields.",
+      "anchor_ids": [
+        "issuer-list",
+        "DI-PI",
+        "accepted-keys",
+        "organisation-roles",
+        "test-live",
+        "NPC-service"
+      ],
+      "qualification": "Assistantmode2research recommendation,not adoptedidentitypolicy/schema,canonicalIDallocation orholdrelease.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "issuer_page_updated": "2026-02-24",
+    "identifier_page_updated": "2026-02-27",
+    "database_page_updated": "2026-02-19",
+    "recognised_issuer_names": [
+      "GS1",
+      "HIBCC",
+      "ICCBBA"
+    ],
+    "accepted_DI_types": [
+      "GTIN",
+      "HIBC-UPN",
+      "ICCBBA-PPIC"
+    ],
+    "UDI_DI_unit": "device model",
+    "UDI_PI_unit": "production details",
+    "UDI_PI_stored_in_AusUDID": false,
+    "multiple_model_DIs_can_link_one_ARTG": true,
+    "sponsor_retains_compliance_and_ARTG_linking_responsibility_description": true,
+    "preproduction_data_transfers_to_production": false,
+    "preproduction_data_counts_as_UDI_compliant": false,
+    "published_but_not_public_state_before_ARTG_link_described": true,
+    "GS1_Australia_NPC_channel_advertised": true
+  },
+  "stage_boundaries": {
+    "original_issuer_legal_recognition_delegation_or_phase_exemption_instruments_verified": false,
+    "GS1_global_local_legal_entities_merged": false,
+    "individual_device_UDI_ARTG_authorisation_or_compliance_verified": false,
+    "actual_data_submission_payment_recall_or_clinical_outcomes_verified": false,
+    "canonical_identifier_allocated_or_schema_policy_adopted": false,
+    "canonical_application_or_hold_release": false
+  }
+}

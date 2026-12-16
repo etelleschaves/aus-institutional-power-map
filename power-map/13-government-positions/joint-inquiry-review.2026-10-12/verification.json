@@ -1,0 +1,199 @@
+{
+  "verified_on": "2026-10-12",
+  "status": "unapplied_research_review_verified_decisions_pending",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "applied": false,
+  "approved_decisions": [],
+  "decisions_pending": [
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4",
+    "JI5",
+    "JI6",
+    "JI7"
+  ],
+  "recommended_admission_holds": [
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "recommended_descriptions": [
+    "JI5",
+    "JI6",
+    "JI7"
+  ],
+  "catalogue": {
+    "descriptions": 672,
+    "identifiable_descriptions": 615,
+    "pools": 57,
+    "contexts": 277,
+    "sources": 682,
+    "sha256": "ce9c8f5104c61eb3424d9281b9ddfc734fc20df6445ff529ee3650f8431790e7",
+    "changed": false
+  },
+  "research": {
+    "contexts": 4,
+    "html_observations": 8,
+    "primary_sources": 4,
+    "control_sources": 4,
+    "failed_routes": 3,
+    "failed_attempts": 4,
+    "source_universes": 4,
+    "selected_occurrences": 8,
+    "proposed_addition_occurrences": 3,
+    "deferred_occurrences": 4,
+    "duplicate_class_occurrences": 1,
+    "new_catalogue_descriptions": 0,
+    "remote_bytes_archived": false
+  },
+  "existing_catalogue_gate": {
+    "command": "power-map/system/.venv/bin/python power-map/13-government-positions/population-batch-22.2026-10-11/validate_batch.py",
+    "ok": true,
+    "errors": [],
+    "catalogue_descriptions": 672,
+    "contexts": 277,
+    "scope": "Existing batch22 full release gate including inherited parent and frozen review gates."
+  },
+  "existing_regression_tests": {
+    "command": "power-map/system/.venv/bin/python -m unittest discover -s power-map/13-government-positions/population-batch-22.2026-10-11 -p 'test_*.py'",
+    "tests": 100,
+    "seconds": 36.731,
+    "ok": true
+  },
+  "independent_reviews": [
+    {
+      "reviewer": "assistant / diplomacy_bilateral",
+      "scope": "Joint-source fidelity, all JSON, conditional arithmetic, preservation and final prose",
+      "result": "passed_no_blocking_findings",
+      "clarification_applied": "National Cabinet participant scope explicitly maps first-minister office classes to home jurisdictions; not all territories or source-enumerated government membership."
+    },
+    {
+      "reviewer": "assistant / diplomacy_un",
+      "scope": "Inquiry exact titles, dates, bounded pool, conditional arithmetic and preservation",
+      "result": "passed_no_blocking_findings",
+      "clarification_applied": "Exploratory linked-instrument HTML was not relied on; absence of reliance no longer mislabelled absence of inspection."
+    }
+  ],
+  "retained_prior_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "limits": "Local research and safeguards verified, not live truth, legal currentness, statutory identity, complete coverage, user approval or permission to populate. Test runs repeated by agents/root are not additive counts. Only area navigation changed outside this package.",
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 672,
+    "new_position_ids_allocated": false,
+    "population_applied": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  },
+  "gate": {
+    "ok": true,
+    "errors": [],
+    "checks": {
+      "prior_package_files": 475,
+      "canonical_files": 5,
+      "receipts": 32,
+      "receipt_file_references": 443
+    }
+  },
+  "review_tests": {
+    "command": "power-map/system/.venv/bin/python -m unittest discover -s power-map/13-government-positions/joint-inquiry-review.2026-10-12 -p 'test_*.py'",
+    "tests": 75,
+    "seconds": 2.13,
+    "ok": true,
+    "independent_repeat": {
+      "tests": 75,
+      "seconds": 2.115,
+      "ok": true,
+      "not_additive": true
+    }
+  },
+  "independent_validator_mutations": {
+    "targeted_checks": 12,
+    "rejected": 12,
+    "blocking_issues": 0,
+    "limits": "Additional read-only spot checks; not counted as extra suite tests."
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/README.md",
+      "sha256": "b5fca4be035541a0d9a1a03323b5a577149cbb3c1ae0a59dfc471bf201653f2b",
+      "bytes": 10116
+    },
+    {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+      "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+      "bytes": 4326
+    },
+    {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/preservation-baseline.json",
+      "sha256": "d89852a99cb1036f21022f1fa0e9c139f01421b0c26f8ce7c8db61dc225be8fa",
+      "bytes": 101389
+    },
+    {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+      "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+      "bytes": 19058
+    },
+    {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/scope.json",
+      "sha256": "a59bcb2867709d77ec5282a6e1c12d86478beb6e6117661e36475483df8df396",
+      "bytes": 3325
+    },
+    {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/source-universes.json",
+      "sha256": "a4f19b7c9a3e12f3dc280406725d97239446c893f0f155f5441fe4950172379a",
+      "bytes": 7722
+    },
+    {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+      "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+      "bytes": 14730
+    },
+    {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/test_research.py",
+      "sha256": "7c315ecd74d1cf3e550351c14c2bb31e5648877313f25f7104eaac667e434e18",
+      "bytes": 14292
+    },
+    {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/validate_research.py",
+      "sha256": "31aaf04874a75bd5ac3dd09d467a651eaefc3ee6dd003490febc90f7a327084a",
+      "bytes": 31011
+    }
+  ],
+  "navigation_after": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "e65d4c5f901e1aca3bb4bc680fd943c4cdbe41e0a4cfb20363414820367f032e"
+  },
+  "local_links": {
+    "checked": 75,
+    "errors": [],
+    "receipt_link_resolved_by_this_creation": true
+  },
+  "preservation": {
+    "prior_package_files": 475,
+    "prior_receipts": 32,
+    "recorded_receipt_references": 443,
+    "canonical_files": 5,
+    "errors": []
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "document_type": "government_position_authority_identity_P_review",
+  "recorded_on": "2026-10-14",
+  "reviewer": "assistant_as_P",
+  "status": "recommendations_only_pending_user_decision",
+  "scope": "Critical row-by-row research review of NT1–NT7; narrow statutory identity/authority comparisons; not legal advice or an independent human review.",
+  "source_references": [
+    {
+      "id": "ntpr-old-findings",
+      "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nt-integrity/findings.json",
+      "sha256": "7fe8f10cb54854ec773452ce856b73c42b63230dd668f6b5327158270e5bba93",
+      "json_pointers": [
+        "/recommendations/0",
+        "/recommendations/1",
+        "/recommendations/2",
+        "/recommendations/3",
+        "/recommendations/4",
+        "/recommendations/5",
+        "/recommendations/6",
+        "/identity_cases",
+        "/position_candidates",
+        "/gaps",
+        "/sources"
+      ],
+      "usage": "Frozen proposal under review and candidate inventory only. Fresh source observations below recheck decisive claims. Any reuse of earlier source metadata refers to this exact hashed /sources array; it is not represented as archived primary evidence."
+    },
+    {
+      "id": "ntpr-old-readme",
+      "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nt-integrity/README.md",
+      "sha256": "adc5d3fcbe90775427e809cbd7f67b4686d1011f3587fcb892a892d3cacada49",
+      "locator": "whole document",
+      "usage": "Frozen narrative reviewed, not edited."
+    },
+    {
+      "id": "ntpr-frozen-catalogue",
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "json_pointers": [
+        "/positions/314",
+        "/bodies/158"
+      ],
+      "usage": "Existing gpo-0315 and gpb-0159 references only; no status, identity or date changes."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ntpr-s01",
+      "title": "Integrity and Ethics Commissioner Act 2025 — current compilation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12440",
+      "observed_on": "2026-10-14",
+      "edition": "As in force 2 June 2026; 45 PDF pages",
+      "access_status": "official_source_text_accessed",
+      "visual_status": "not_visually_verified_text_only",
+      "inspected_locators": [
+        "ss4,8–11: printed pp5,7–8",
+        "s23: printed p14",
+        "ss32,37–42: printed pp16–21",
+        "ss52–64: printed pp27–33",
+        "ss69–75: printed pp35–39",
+        "endnotes: printed pp40–41"
+      ],
+      "limits": "Selected statutory design only; not a complete powers census or proof of appointments or exercise. No PDF pixels verified."
+    },
+    {
+      "id": "ntpr-s02",
+      "title": "Integrity and Ethics Commissioner Act 2025 — assented Act No.32 of 2025",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Bill/APDF?id=19372",
+      "observed_on": "2026-10-14",
+      "edition": "Assented 27 November 2025; 74 PDF pages; enacted text despite the Bill/APDF URL",
+      "access_status": "official_source_text_accessed",
+      "visual_status": "not_visually_verified_text_only",
+      "inspected_locators": [
+        "ss101–102,106: printed pp47–49",
+        "ss110,116: printed pp50,53",
+        "ss121,125: printed pp55–56",
+        "ss130–131,135–136: printed pp57–60",
+        "ss139,141: printed pp60–61",
+        "s151"
+      ],
+      "limits": "Amending operations were compared to principal texts. Repeal of an appointment provision is not automatically abolition of its office. No PDF visual verification."
+    },
+    {
+      "id": "ntpr-s03",
+      "title": "Independent Commissioner Against Corruption Act 2017 — historical compilation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF_History?id=23110",
+      "observed_on": "2026-10-14",
+      "edition": "As in force 28 November 2025; 141 PDF pages",
+      "history_listing_observation": {
+        "url": "https://legislation.nt.gov.au/Pages/Act%20History?itemId=fe812160-964f-4dcc-b972-9db389a89d41",
+        "observed_on": "2026-10-14",
+        "access_status": "official_history_listing_text_accessed",
+        "locator": "Entry for 28 November 2025–1 June 2026; linked PDF_History id 23110",
+        "limits": "Previously inspected during this review; not fetched again for this provenance correction. The listing supplies the compilation interval, not an independent legal-identity conclusion."
+      },
+      "access_status": "official_source_text_accessed",
+      "visual_status": "screenshot_attempt_failed",
+      "inspected_locators": [
+        "cover date",
+        "s17: printed p19, PDF page27",
+        "s134: printed pp101–102, PDF pages109–110",
+        "ss135–137: printed pp102–104"
+      ],
+      "limits": "Official history listing identified the 28 November 2025–1 June 2026 interval. Relevant clauses inspected, not every power. PDF page27 screenshot returned an error."
+    },
+    {
+      "id": "ntpr-s04",
+      "title": "Independent Commissioner Against Corruption Act 2017 — current compilation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12365",
+      "observed_on": "2026-10-14",
+      "edition": "As in force 1 June 2026; 130 PDF pages",
+      "access_status": "official_source_text_accessed",
+      "visual_status": "screenshot_no_viewable_pixels",
+      "inspected_locators": [
+        "s17: printed p19, PDF page27",
+        "s180(1)–(3): printed pp113–114, PDF pages121–122"
+      ],
+      "limits": "No inventory of actual saved evaluations or completion events was examined. Screenshot of PDF page121 returned a reference but no viewable pixels; not a visual pass."
+    },
+    {
+      "id": "ntpr-s05",
+      "title": "Ombudsman Act 2009 — historical compilation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF_History?id=23112",
+      "observed_on": "2026-10-14",
+      "edition": "As in force 28 November 2025; 84 PDF pages",
+      "history_listing_observation": {
+        "url": "https://legislation.nt.gov.au/Pages/Act%20History?itemId=ed877cd5-c1cd-4c88-90ba-d849a3d86b7b",
+        "observed_on": "2026-10-14",
+        "access_status": "official_history_listing_text_accessed",
+        "locator": "Entry for 28 November 2025–1 June 2026; linked PDF_History id 23112",
+        "limits": "Previously inspected during this review; not fetched again for this provenance correction. The listing supplies the compilation interval, not an independent legal-identity conclusion."
+      },
+      "access_status": "official_source_text_accessed",
+      "visual_status": "not_visually_verified_text_only",
+      "inspected_locators": [
+        "cover date",
+        "s9: printed p8, PDF page16",
+        "s4 definitions of Ombudsman and Ombudsman's Office: printed p4"
+      ],
+      "limits": "Official history listing identified the 28 November 2025–1 June 2026 interval. Office comparison only; employment and agency continuity not adjudicated."
+    },
+    {
+      "id": "ntpr-s06",
+      "title": "Ombudsman Act 2009 — current compilation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=12061",
+      "observed_on": "2026-10-14",
+      "edition": "As in force 1 June 2026; 81 PDF pages",
+      "access_status": "official_source_text_accessed",
+      "visual_status": "not_visually_verified_text_only",
+      "inspected_locators": [
+        "s9: printed p8, PDF page16"
+      ],
+      "limits": "Post-transition establishment clause checked; no Deputy Ombudsman or administrative successor decision."
+    },
+    {
+      "id": "ntpr-s07",
+      "title": "Health and Community Services Complaints Act 1998 — historical compilation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF_History?id=23107",
+      "observed_on": "2026-10-14",
+      "edition": "As in force 28 November 2025; 67 PDF pages",
+      "history_listing_observation": {
+        "url": "https://legislation.nt.gov.au/Pages/Act%20History?itemId=7109210f-2c02-473b-baac-169569b2315b",
+        "observed_on": "2026-10-14",
+        "access_status": "official_history_listing_text_accessed",
+        "locator": "Entry for 28 November 2025–1 June 2026; linked PDF_History id 23107",
+        "limits": "Previously inspected during this review; search tooling reported an older cached listing. Not fetched again for this provenance correction. The listing supplies the compilation interval, not an independent legal-identity conclusion."
+      },
+      "access_status": "official_source_text_accessed",
+      "visual_status": "not_visually_verified_text_only",
+      "inspected_locators": [
+        "cover date",
+        "ss7–10: printed p6, PDF page10",
+        "s11 and start of s12: printed p7"
+      ],
+      "limits": "Official history listing identified the 28 November 2025–1 June 2026 interval. Earlier Commission and Commissioner are distinguishable; no general savings-law assessment completed."
+    },
+    {
+      "id": "ntpr-s08",
+      "title": "Health and Community Services Complaints Act 1998 — current compilation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11847",
+      "observed_on": "2026-10-14",
+      "edition": "As in force 13 August 2026; 60 PDF pages",
+      "access_status": "official_source_text_accessed",
+      "visual_status": "not_visually_verified_text_only",
+      "inspected_locators": [
+        "s9 and notes: printed p6, PDF page10",
+        "s12 and start of s14: printed pp6–8"
+      ],
+      "limits": "This is a later post-transition compilation, not an asserted 1 June edition. Relevant substituted clause checked against the assented amending Act."
+    },
+    {
+      "id": "ntpr-s09",
+      "title": "Information Act 2002 — historical compilation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF_History?id=23040",
+      "observed_on": "2026-10-14",
+      "edition": "As in force 6 December 2025; 127 PDF pages",
+      "access_status": "official_source_text_accessed",
+      "visual_status": "not_visually_verified_text_only",
+      "inspected_locators": [
+        "cover date",
+        "s85(1)–(2): printed p55, PDF page63",
+        "Part6 Division2: printed pp58–60",
+        "endnotes: printed pp115–116"
+      ],
+      "limits": "Official search located this PDF after two timeouts on the history listing. It is a verified pre-transition edition, not certified here as the immediately preceding compilation. A 28 November 2025 compilation was also located but is not relied on instead of this later text."
+    },
+    {
+      "id": "ntpr-s10",
+      "title": "Information Act 2002 — current compilation",
+      "url": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11860",
+      "observed_on": "2026-10-14",
+      "edition": "As in force 1 June 2026; 126 PDF pages",
+      "access_status": "official_source_text_accessed",
+      "visual_status": "not_visually_verified_text_only",
+      "inspected_locators": [
+        "s85 and notes: printed p55, PDF page63"
+      ],
+      "limits": "Current office clause checked. Identical establishing wording is evidence for continuity, not by itself a completed interpretation of substitution and savings."
+    },
+    {
+      "id": "ntpr-s11",
+      "title": "Northern Territory Government Gazette S39 — commencement notice",
+      "url": "https://nt.gov.au/__data/assets/pdf_file/0020/1615304/S39.pdf",
+      "observed_on": "2026-10-14",
+      "edition": "Notice dated 21 May 2026; published 29 May 2026; sole page",
+      "access_status": "official_source_text_accessed",
+      "visual_status": "screenshot_attempt_failed",
+      "inspected_locators": [
+        "sole page: provision list and fixed commencement date"
+      ],
+      "limits": "Full extracted notice read; signatory name not retained. Screenshot failed; no source bytes archived."
+    },
+    {
+      "id": "ntpr-s12",
+      "title": "About the CEO — official agency page",
+      "url": "https://icac.nt.gov.au/about/about-the-ceo",
+      "observed_on": "2026-10-14",
+      "edition": "Page updated 18 June 2026",
+      "access_status": "official_source_text_accessed",
+      "visual_status": "html_text_only",
+      "inspected_locators": [
+        "first substantive sentence identifying the CEO position",
+        "update date"
+      ],
+      "limits": "Only the position label and agency context are used. Names, biographies and assertions of personal tenure excluded; not proof of statutory powers."
+    },
+    {
+      "id": "ntpr-s13",
+      "title": "Inspector ICAC — official transition notice",
+      "url": "https://oiicac.nt.gov.au/home",
+      "observed_on": "2026-10-14",
+      "edition": "Undated page describing the 1 June 2026 transition; observed 14 October 2026",
+      "access_status": "official_source_text_accessed",
+      "visual_status": "html_text_only",
+      "inspected_locators": [
+        "first two substantive paragraphs, role-level statements only"
+      ],
+      "limits": "Website shorthand is not a complete account of statutory savings. Holder, appointment and contact details excluded."
+    }
+  ],
+  "rows": [
+    {
+      "decision_id": "NT1",
+      "p_recommendation": "recommend_accept_as_scoped_research_model",
+      "proposed_scope": "Keep the IEC office, IEC agency and four co-held integrity offices as distinct object descriptions. Do not implement same_as or admit independently staffed posts.",
+      "rationale": "The statute differentiates establishment and co-holding. The proposed ontology distinction is supported, but does not identify administrative predecessor agencies.",
+      "evidence": [
+        {
+          "source_id": "ntpr-s01",
+          "locator": "ss4(2),8–11; printed pp5,7–8"
+        }
+      ],
+      "unresolved": [
+        "Administrative organisation continuity and operational staffing remain outside this decision."
+      ],
+      "user_decision": null,
+      "applied": false
+    },
+    {
+      "decision_id": "NT2",
+      "p_recommendation": "recommend_accept_bounded_office_continuity_interpretation",
+      "proposed_scope": "Treat continuity of the ICAC statutory office across the 1 June 2026 change as the recommended research interpretation, not an approved canonical merge.",
+      "rationale": "The historical s17 and current s17 contain the same establishing sentence. The enacted s110 targets only its note; s116 removes appointment machinery. This now has direct before/amendment/after support, not just an inference from the current compilation.",
+      "evidence": [
+        {
+          "source_id": "ntpr-s03",
+          "locator": "s17; printed p19"
+        },
+        {
+          "source_id": "ntpr-s02",
+          "locator": "ss110,116; printed pp50,53"
+        },
+        {
+          "source_id": "ntpr-s04",
+          "locator": "s17; printed p19"
+        }
+      ],
+      "unresolved": [
+        "No conclusion about continuity of the former agency, staff, individual appointment, every function or employment entitlement.",
+        "This is a legal-identity interpretation proposed to the user; no acceptance or application follows from P's review."
+      ],
+      "user_decision": null,
+      "applied": false
+    },
+    {
+      "decision_id": "NT3",
+      "p_recommendation": "recommend_accept_bounded_office_continuity_interpretation",
+      "proposed_scope": "Recommend continuity of the Ombudsman statutory office across the transition, excluding its former administrative agency and subordinate employment positions.",
+      "rationale": "Historical and current s9 preserve the office-establishing sentence. Enacted s139 changes the note; s141 changes appointment/staffing provisions. The narrow continuity recommendation survives fresh checking.",
+      "evidence": [
+        {
+          "source_id": "ntpr-s05",
+          "locator": "s9; printed p8; s4 office/agency definitions"
+        },
+        {
+          "source_id": "ntpr-s02",
+          "locator": "ss139,141; printed pp60–61"
+        },
+        {
+          "source_id": "ntpr-s06",
+          "locator": "s9; printed p8"
+        }
+      ],
+      "unresolved": [
+        "Deputy Ombudsman, agency, CEO and staff continuity require separate object-specific evidence.",
+        "No universal claim that all Ombudsman powers or arrangements remained unchanged."
+      ],
+      "user_decision": null,
+      "applied": false
+    },
+    {
+      "decision_id": "NT4",
+      "p_recommendation": "recommend_accept_post_transition_descriptions_revise_gap_rationale_retain_cross_time_holds",
+      "proposed_scope": "Accept the two separately named post-transition office descriptions for research. Preserve separate health and information cross-time identity holds; replace 'earlier texts missing' with the narrower issues below.",
+      "rationale": "Both earlier texts are now available. Information s85(1) already established the named office; current s85 repeats that sentence, strengthening a continuity hypothesis. Health s7 established a Commission body while s9 authorised appointment of its Commissioner; current s9 instead expressly establishes the Commissioner. Those are different comparisons, not a common four-office merger.",
+      "evidence": [
+        {
+          "source_id": "ntpr-s07",
+          "locator": "ss7–11; printed pp6–7"
+        },
+        {
+          "source_id": "ntpr-s08",
+          "locator": "s9; printed p6"
+        },
+        {
+          "source_id": "ntpr-s09",
+          "locator": "s85(1)–(2); printed p55"
+        },
+        {
+          "source_id": "ntpr-s10",
+          "locator": "s85; printed p55"
+        },
+        {
+          "source_id": "ntpr-s02",
+          "locator": "ss101–102,106,130–131,135–136; printed pp47–49,57–60"
+        }
+      ],
+      "unresolved": [
+        "Information: verify that the 6 December 2025 text is the immediately pre-transition s85 text, then assess the legal effect of its substitution and relevant savings before elevating the stronger continuity hypothesis to an equality recommendation.",
+        "Health: distinguish termination of the former Commission-body establishment from continuity or replacement of the Commissioner office; review relevant interpretation/savings provisions.",
+        "The prior hold was defensible, but its missing-text rationale is now partly superseded. Substitution alone proves neither abolition nor continuity."
+      ],
+      "user_decision": null,
+      "applied": false
+    },
+    {
+      "decision_id": "NT5",
+      "p_recommendation": "recommend_accept_distinct_successor_with_explicit_conditional_savings",
+      "proposed_scope": "Recommend distinct predecessor/successor oversight-office descriptions, with saved predecessor evaluation capacities. Do not assign an unconditional predecessor valid_to or claim the saved work remains active today.",
+      "rationale": "The old s134 appointment regime, repeal and new s23 establishment support the distinction. ICAC s180 preserves annual evaluation until tabling and other pre-repeal evaluation until specified action/no-action. Its subsection (3) requires the Administrator to continue exercising the old appointment power if the office becomes vacant and a pre-repeal evaluation has not been tabled.",
+      "evidence": [
+        {
+          "source_id": "ntpr-s03",
+          "locator": "s134; printed pp101–102"
+        },
+        {
+          "source_id": "ntpr-s02",
+          "locator": "ss121,125; printed pp55–56"
+        },
+        {
+          "source_id": "ntpr-s01",
+          "locator": "ss23,69,74–75; printed pp14,35–39"
+        },
+        {
+          "source_id": "ntpr-s04",
+          "locator": "s180(1)–(3); printed pp113–114"
+        },
+        {
+          "source_id": "ntpr-s13",
+          "locator": "role-level replacement notice; not controlling over s180"
+        }
+      ],
+      "unresolved": [
+        "A complete inventory of saved evaluations and the event ending each is absent.",
+        "Do not collapse s180(1)(a), (1)(b) and (3) into a single endpoint or infer actual overlap of filled appointments."
+      ],
+      "user_decision": null,
+      "applied": false
+    },
+    {
+      "decision_id": "NT6",
+      "p_recommendation": "recommend_accept_research_pathway_and_clarified_candidate_count",
+      "proposed_scope": "Retain one selected complaint pathway and seven descriptions: one existing gpo-0315 reference plus six research candidates. None is newly admitted to the catalogue.",
+      "rationale": "The cited provisions support the selected route, its conditional acting-ICAC branch and distinct operational roles. The CEO page supports a label, not powers. Staff classes, delegations and supplementary/acting roles are research leads, not enumerated occupied jobs.",
+      "evidence": [
+        {
+          "source_id": "ntpr-s01",
+          "locator": "ss32,37–42,52–64; especially s39(2),s59(1)–(2),s60"
+        },
+        {
+          "source_id": "ntpr-s12",
+          "locator": "first substantive sentence, position label only"
+        },
+        {
+          "source_id": "ntpr-old-findings",
+          "locator": "/position_candidates/0 through /position_candidates/6"
+        }
+      ],
+      "unresolved": [
+        "No actual complaint, delegation, appointment or authority exercise established.",
+        "The ordinary acting-IEC route and matter-specific acting-ICAC route must not be conflated.",
+        "Actual operational posts require dated public instruments or position-level sources; no outreach."
+      ],
+      "user_decision": null,
+      "applied": false
+    },
+    {
+      "decision_id": "NT7",
+      "p_recommendation": "recommend_accept_scoped_commencement_finding",
+      "proposed_scope": "Use 1 June 2026 only for the specified structural provisions: ss 3–7 and Parts 2–6 and 8. Keep notice, publication, assent and observation dates separate.",
+      "rationale": "The Gazette specifies the date and provision set; the compilation endnotes corroborate it. Neither this event nor the later expiry of amending Parts is a person's tenure date or an automatic catalogue-validity rewrite.",
+      "evidence": [
+        {
+          "source_id": "ntpr-s11",
+          "locator": "sole page: dated 21 May 2026, published 29 May 2026, fixed 1 June 2026"
+        },
+        {
+          "source_id": "ntpr-s01",
+          "locator": "endnotes; printed pp40–41"
+        },
+        {
+          "source_id": "ntpr-s02",
+          "locator": "s151"
+        }
+      ],
+      "unresolved": [
+        "PDF visual verification remains incomplete. Text evidence is sufficient for a labelled research finding, not a claimed rendered-page verification.",
+        "No frozen catalogue date changes authorised or made."
+      ],
+      "user_decision": null,
+      "applied": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "ntpr-gap01",
+      "decision_ids": [
+        "NT4"
+      ],
+      "question": "What is the legal effect of substitution for each office separately?",
+      "progress": "Historical health and information clauses inspected; missing-text rationale narrowed, not silently closed.",
+      "next_evidence": "Confirm final pre-transition Information s85 edition; inspect applicable Interpretation Act savings and any office-specific transition treatment; produce separate equality/successor analyses.",
+      "reopening_trigger": "Object-specific legal interpretation supported by exact before/after provisions and relevant savings, then explicit user decision."
+    },
+    {
+      "id": "ntpr-gap02",
+      "decision_ids": [
+        "NT5"
+      ],
+      "question": "Which saved predecessor evaluations, if any, remain incomplete?",
+      "next_evidence": "Public evaluation and tabling records mapped to the separate s180 endpoints.",
+      "reopening_trigger": "Complete bounded inventory with dated completion or no-action events; a website replacement notice is insufficient."
+    },
+    {
+      "id": "ntpr-gap03",
+      "decision_ids": [
+        "NT1",
+        "NT2",
+        "NT3",
+        "NT6"
+      ],
+      "question": "What are the administrative and operational continuities beneath the statutory offices?",
+      "next_evidence": "Official administrative arrangements, position descriptions and dated delegations or transfer instruments.",
+      "reopening_trigger": "Readable public evidence for a particular object; do not infer from the office continuity findings."
+    },
+    {
+      "id": "ntpr-gap04",
+      "decision_ids": [
+        "NT1",
+        "NT2",
+        "NT3",
+        "NT4",
+        "NT5",
+        "NT6",
+        "NT7"
+      ],
+      "question": "Can the decisive PDF pages be visually verified?",
+      "next_evidence": "Viewable Gazette and statute page renders.",
+      "reopening_trigger": "Successful screenshot output or user-supplied local PDFs; no source-byte archive created for this review."
+    }
+  ],
+  "boundaries": [
+    "P recommendations are not user approvals; every user_decision remains null and applied remains false.",
+    "This is an assistant performing P's requested review role, not a claimed independent human or professional legal opinion.",
+    "All pre-existing dossiers, queues, holds, prototype, catalogue and canonical ontology remain unchanged.",
+    "No same_as links, identifier allocation, database writes, holder capture, source-byte archival, email, outreach or deployment.",
+    "Primary-source URLs and locators are reference-only; source observations and local proposal-file hashes serve different purposes.",
+    "No completeness claim for all NT offices, powers, staff roles or transition mechanisms.",
+    "PDF text access was successful; visual verification remains incomplete. Screenshot errors or bare references were not counted as viewed pages."
+  ]
+}

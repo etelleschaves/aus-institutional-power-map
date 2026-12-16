@@ -1,0 +1,47 @@
+{
+  "recorded_on": "2026-10-14",
+  "validation": {
+    "status": "pass",
+    "errors": [],
+    "accepted_research_dispositions": 20,
+    "revised_scopes_included": [
+      "AL2",
+      "NT4",
+      "PA3",
+      "PA4"
+    ],
+    "retained_global_holds": 11,
+    "protected_prior_files_verified": 567,
+    "canonical_components_verified": 14,
+    "navigation_update": "separately hash-bound",
+    "catalogue_or_canonical_applications": 0,
+    "scope": "Acceptance recording, exact scope/gap equality and preservation; not new evidence or legal-truth verification."
+  },
+  "tests": {
+    "status": "pass",
+    "count": 8,
+    "command": "python -B -m unittest -v test_acceptance.py"
+  },
+  "artifacts": [
+    {
+      "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/README.md",
+      "sha256": "f2a36ca11ba8849f2930c8854dae448da6c8302f539a231a5b72c7c1472ccf7c"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "9ae8f360bd415ec18c38f0613404bace336cbee21557e9a8bbd17bd2fe72afc4"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/approval.json",
+      "sha256": "e1c45372d67f36c019d53a78894dc279f5a52640e7c7308806a9e619cc71a64f"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/test_acceptance.py",
+      "sha256": "f572de932b26d8c8d7323f6162e5f0522f5ccd1bf567eae227d15de062f0a8f0"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/validate_acceptance.py",
+      "sha256": "9e008b6e925fe7aa7edd50e88364871a88c60680b708a4c96aed2fa1714acb30"
+    }
+  ]
+}

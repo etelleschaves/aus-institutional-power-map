@@ -1,0 +1,15 @@
+# RBA bond consultation and subsequent decision
+
+3 November 2026. Follow-up to the [inaugural meeting](../rba-inaugural-policy-decision.2026-11-03/README.md) and [historical framework](../rba-statutory-framework.2026-11-03/README.md). Prior packets remain unchanged.
+
+The [August minutes](https://www.rba.gov.au/monetary-policy/rba-board-minutes/2025/2025-08-12.html) explicitly revisit April and report that GB views were sought and advice received. They attribute to GB an assessment that the moderate reduction in interest-rate risk from faster sales would be outweighed by expected financial costs and potentially greater non-financial risk. MPB then recorded a decision to continue maturity rundown and end active consideration of the question at that time. This establishes an official recipient-board account of consultation followed by a decision; the original advice and exact request/receipt dates were not located.
+
+The meeting was **11–12 August 2025**. Current metadata gives **26 August 2025** for date/creation and **27 October 2026** for modification. These do not establish original bytes or a revision history. Adjacent unanimity wording applies to the cash-rate decision, not the bond decision. The record neither proves transactions nor rules out all sales or future reconsideration. GB advice is part of the stated reasoning, not proof of exclusive causation or a veto.
+
+This adds later evidence to the [April proposal](https://www.rba.gov.au/monetary-policy/rba-board-minutes/2025/2025-04-01.html); it does not retroactively change what the April record alone established. No statutory-compliance assessment or original December2023 policy verification is made.
+
+[Four findings](findings.json), [the staged evidence chain](chain.json), [sources](sources.json), [six text anchors](anchors.json), [search limits](search-log.json) and [mode2 decisions](decisions.json) are saved. One new official HTML capture and one inherited capture have truthful provenance. No PDF/visual checks were performed in this packet. Working files in temporary storage are not governed archives. The FY2024/25 annual-report passage screened ends before the August decision and is not treated as subsequent execution evidence.
+
+[Validation](verification.json) checks **1,448 protected files**, reproduces the predecessor receipt, rechecks156 inherited handover links, two raw source hashes/fresh extractions, six ranges and date distinctions. All eleven holds and seven NSW gates remain unchanged. These are scoped checks, not a full workspace/live-database audit. Four research findings are accepted by the assistant under delegated mode2; no individual user or independent review is claimed. No canonical/catalogue/schema/queue change, outreach, publication, bypass or pending action.
+
+The bounded link check is complete. [Next](next-step.json): integrate the three RBA packets into a successor handover. Original advice, detailed consultation timing and transactions remain open; no user decision is presently required.

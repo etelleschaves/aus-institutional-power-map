@@ -1,0 +1,230 @@
+{
+  "verified_on": "2026-10-09",
+  "final_artifact_and_link_check": {
+    "ok": true,
+    "artifact_hashes_checked": 19,
+    "hash_mismatches": [],
+    "markdown_documents_checked": 2,
+    "local_links_checked": 65,
+    "missing_links": []
+  },
+  "status": "local_checks_passed_visual_review_complete_decisions_pending",
+  "research_completion": {
+    "bounded_chart_review_complete": true,
+    "supplied_pdfs": 5,
+    "complete_chart_pages_visually_inspected": 5,
+    "additional_cover_pages_visually_inspected": 1,
+    "entire_annual_report_reviewed": false,
+    "sa_comparisons": 6,
+    "nt_historical_comparisons": 8,
+    "proposal_rows": 22,
+    "additional_description_proposals": 19,
+    "corroborating_source_observations": 3,
+    "applied_descriptions": 0
+  },
+  "fresh_checks": {
+    "supplement_gate": {
+      "ok": true,
+      "errors": [],
+      "counts": {
+        "preservation_checked": true,
+        "applied_descriptions": 0,
+        "preservation": {
+          "receipts": 26,
+          "package_files": 373,
+          "canonical_files": 5
+        },
+        "catalogue_descriptions": 642,
+        "supplied_pdfs": 5,
+        "complete_page_renders": 6,
+        "institutions": 4,
+        "sa_comparisons": 6,
+        "nt_historical_comparisons": 8,
+        "recommendations": 10,
+        "proposal_rows": 22,
+        "additional_description_proposals": 19,
+        "corroborating_source_observations": 3,
+        "dated_additional_description_proposals": 13,
+        "undated_additional_description_proposals": 6
+      }
+    },
+    "supplement_tests": {
+      "test_count": 46,
+      "exit_code": 0,
+      "elapsed_seconds": 3.696,
+      "executed_by": "primary assistant; delegated run also passed",
+      "command": "power-map/system/.venv/bin/python -m unittest discover -s power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09 -p test_review.py"
+    },
+    "prior_partial_review_tests": {
+      "test_count": 159,
+      "exit_code": 0,
+      "elapsed_seconds": 3.057,
+      "executed_by": "primary assistant",
+      "command": "power-map/system/.venv/bin/python -m unittest discover -s power-map/13-government-positions/sa-nt-chart-review.2026-10-08 -p test_review.py"
+    },
+    "prior_partial_review_full_gate": {
+      "ok": true,
+      "exit_code": 0,
+      "preservation": {
+        "receipts": 25,
+        "package_files": 364,
+        "canonical_files": 5
+      }
+    },
+    "independent_semantic_review": {
+      "completed": true,
+      "role": "assistant review of evidence and normalized records",
+      "human_review_claimed": false,
+      "actionable_findings_remaining": 0
+    },
+    "primary_visual_crosscheck": {
+      "completed": true,
+      "complete_pages_viewed": 6,
+      "scope": "All five chart pages and the NT report cover were independently viewed as complete-page renders by the primary assistant after delegated inspection."
+    }
+  },
+  "actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "approval_status": "pending_user_review",
+  "applied": false,
+  "files": [
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/README.md",
+      "sha256": "90b1eee6f7e7e63ddc8021938835219185795b3dcad98c3ff93eb149c9bf3d14",
+      "bytes": 11544
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/nt/cmc-page-001.png",
+      "sha256": "30e09c1627533dbfc3d5503c062285e60c38ca1e344dbfe6523b57a582c17935",
+      "bytes": 110326
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/nt/dtf-2022-page-001.png",
+      "sha256": "c997916ae9ee768e1f1b789fb617f52cfbd53d40d48e859d071341169c7f982a",
+      "bytes": 194890
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/nt/dtf-2024-25-page-001.png",
+      "sha256": "b82b0a614221e936b51aedb1b37a2fa6c66bdda84ff199cdb00b6fcae45d7274",
+      "bytes": 1186743
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/nt/dtf-2024-25-page-011.png",
+      "sha256": "2b8e22073cab31cd2b02154c9ce20bdab6733949fe22497d8fc1fd328a8b3841",
+      "bytes": 275899
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/sa/dpc-page-1.png",
+      "sha256": "92a643e30d835554eb6aa1148eddb75e77c4b1fac82f6089049f4dbfa8034f8f",
+      "bytes": 378615
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/sa/dtf-page-1.png",
+      "sha256": "16b4f35f2f03e465e7d0aa48472b82b247a9de565c227107c19fc4fa20366218",
+      "bytes": 685592
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/sources/1-January-2022-Org-Chart.pdf",
+      "sha256": "f625bd9ee6902febceb8b70292fc07821f5a3ce9d0ac5b6f119b5308269059df",
+      "bytes": 370325
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/sources/2024-25-dtff-annual-report.pdf",
+      "sha256": "390129852ab51596562fe33fd92ebc0130457b39dbc16452f390a7103b001e62",
+      "bytes": 13568094
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/sources/DPC-organisational-chart.pdf",
+      "sha256": "731831c6f117eb87feeaf88b5213db3b52403b961ca07021afd6aa2a14e7954d",
+      "bytes": 103318
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/sources/DTF-Organisational-Structure-external-14.09.26.pdf",
+      "sha256": "dbb888f5c0e897e55ea9a01f7fa271c1e0a96b572818512055a1b446f7e1c340",
+      "bytes": 157717
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/evidence/sources/cmc-org-structure.pdf",
+      "sha256": "e2b1d8899a7040f7e8327410c696f83c49b62633e3a8de04a97a0dd62f835d09",
+      "bytes": 182361
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/preservation-baseline.json",
+      "sha256": "bff7be7539879e731afaccdf666332711b53c9aa01d3eb7b1d5af31e2bf37032",
+      "bytes": 7842
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/recommendations.json",
+      "sha256": "adc0d9adbb698f9b1097df9d508839df16d02328f4e7221cf7692cc0345bd3fa",
+      "bytes": 28486
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/research-nt.json",
+      "sha256": "360203872235f8654a1cb81468210226ea3a0559bafad1ed9850ae2573b8a4b2",
+      "bytes": 34369
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/research-sa.json",
+      "sha256": "67446f0bb371703623fb76a8b22d88af894c00dd0c6f853ef518611e7aec026a",
+      "bytes": 37132
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/scope.json",
+      "sha256": "fbadd092995d90605b3792c25ec2f63499aa05a6898ac4f1a40e01b44186faec",
+      "bytes": 3089
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/test_review.py",
+      "sha256": "d1122fc8dadc20da0080204493b2d8e1a1e06f5c0bb48eb99ec7ae901e8cbe2b",
+      "bytes": 9487
+    },
+    {
+      "path": "power-map/13-government-positions/sa-nt-chart-supplement.2026-10-09/validate_review.py",
+      "sha256": "d10673bab5fc10902de4f312c5d5493a22bbdd044e88ba3a71f1280b1bc2aee2",
+      "bytes": 30690
+    }
+  ],
+  "package_file_rule": "All 19 files listed under this package, including its nested evidence directory, are preservation targets. Future preservation checks must include descendants of the package directory, not only immediate children. The receipt itself and Python caches are excluded from its own file hash list.",
+  "preservation": {
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "f268212bea33e25602af6ecdd0d5f5082d388dddc29c795779dc75babe5114e5"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "bcabd932c220a6e9c9e6b5790bad68bf51156bcd3d5489fdf706ae3fbb427c7e",
+      "bytes": 12286
+    },
+    "scope": "26 prior receipts, 373 recorded package files and five canonical files unchanged. The only existing file changed is mutable area navigation; source originals were read, not edited."
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 642,
+    "new_position_ids_allocated": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  },
+  "unchanged_holds": [
+    "R10",
+    "R11"
+  ],
+  "limits": [
+    "User-supplied local copies were matched byte-for-byte to the archives; no independent remote byte equality, download time or publisher signature is certified.",
+    "Visual inspection confirms printed titles, dates and selected title-to-box associations, not statutory validity, legal powers or present-day establishment.",
+    "The 2024-25 report was not reviewed in full. Its cover and chart page 11 are the complete pages visually inspected.",
+    "Source PDFs and render evidence retain published names. Normalized findings exclude holder/contact records.",
+    "22 proposal rows are 19 additional source-description proposals and three corroborations, not a count of distinct enduring offices. Four head descriptions are not duplicated.",
+    "No individual continuity, alias, rename, split, merger, abolition or creation decision is applied. Historical SA Acting qualification and literal DPC A/ prefix remain explicit.",
+    "Release seals and tests validate record contracts and preservation; they are not user approval."
+  ]
+}

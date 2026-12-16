@@ -1,0 +1,13 @@
+# National Medical Stockpile: audit recommendation and follow-up
+
+3 November 2026. This bounded task advances the original handover’s unfinished audit/review priority. [Handover revision 6](../../Project_handover_overnight_v6.2026-11-03.md) integrates the completed AvSuper work and its unresolved product lineage; this new case is independent.
+
+The [2014 ANAO report](https://www.anao.gov.au/work/performance-audit/management-the-national-medical-stockpile), No. 53 of 2013–14, records recommendation 4 at paragraph 5.41 and Health’s agreement. The [2021 report](https://www.anao.gov.au/work/performance-audit/covid-19-procurements-and-deployments-the-national-medical-stockpile), No. 39 of 2020–21, expressly revisits it at 3.2–3.3. Its later drill assessment and renewed recommendation show why **agreement, activity and adequate implementation need separate evidence**.
+
+[Four findings](findings.json) distinguish the original recommendation, the documented follow-up link, ANAO’s attributed drill assessment and the later recommendation/response. The selected table records eight drills, three rated failures, with desktop drills excluded. A December 2019 pass coexists with a critical-KPI failure; the packet preserves both. These are the auditor’s reported findings, not our independent inspection of drill files or a definitive verdict on complete implementation. No subsequent effectiveness, causal audit influence, legal noncompliance or health outcome is inferred.
+
+[Sources and exact locators](sources.json) identify the selected passages and publisher-labelled dates, 26 June 2014 and 27 May 2021. These are not independently verified parliamentary tabling dates. Both pages were read through the web reader. Later normal byte downloads timed out; no retry followed. Therefore this packet has **zero raw source hashes, archives or visual checks**. [Coverage and failure log](search-log.json) preserve that limitation. No denied route or held chain was reopened.
+
+[Decisions](decisions.json) accept only bounded research under delegated authority; no individual user or independent review is claimed. The recommendation to keep these statement types separate does not adopt a policy or change schema. All eleven holds and seven unsatisfied NSW gates remain.
+
+[Validation](verification.json) checks 1,110 protected files, references, date/rating consistency, the failed-transfer log, attribution and boundaries. It checks local integrity, not source truth or live database state. The [next bounded option](next-step.json) is historical audit-authority research from official legislation; original drill evidence and later implementation remain separate gaps.

@@ -1,0 +1,64 @@
+{
+  "record_created_at_utc": "2026-11-04T16:01:31.162059+00:00",
+  "timestamp_scope": "Record creation after selected observations; each preflight time is a request-preparation time, not an exact retrieval/response or historical capture time.",
+  "sources": [
+    {
+      "id": "TSA-hub",
+      "url": "https://www.tyrestewardship.org.au/tools-and-resources/accc-authorisation",
+      "title": "TPSS Guidelines and ACCC Authorisation",
+      "date_as_stated": null,
+      "read_scope": "Selected original HTML L53-81; authoritative operator link to guidelines, operator authorisation account only. Linked ACCC determination not read.",
+      "read_type": "substantive_selected_text",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "evidence_tier": "2_primary_scheme_operator_document_or_statement",
+      "original_government_accreditation_instrument": false
+    },
+    {
+      "id": "TSA-accreditation",
+      "url": "https://www.tyrestewardship.org.au/what-we-do/about-the-tyre-product-stewardship-scheme/about-accreditation",
+      "title": "About Accreditation",
+      "date_as_stated": null,
+      "read_scope": "Selected original HTML L59-121: operator participant categories, application, handbook references and annual reporting account. No portal or individual records accessed.",
+      "read_type": "substantive_selected_text",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "evidence_tier": "2_primary_scheme_operator_document_or_statement",
+      "original_government_accreditation_instrument": false
+    },
+    {
+      "id": "TSA-guidelines",
+      "url": "https://storage.googleapis.com/tsa_craftcms_media/assets/pdf-resources/TSA-Scheme-Guidelines-2024-2.pdf",
+      "title": "Guidelines for the Tyre Product Stewardship Scheme, Amendment 2.0",
+      "date_as_stated": "2024-12-01",
+      "read_scope": "Original 40-page PDF selected text: physical pp1-3 identity/approval; pp6-8 definitions; pp10-14 scheme/background/duration; pp17-21 funding, amendment, application, audits, sanctions and resignation; p25 Part C. Part I text encountered but no participant-specific interpretation; Appendix1 conversion tables not reviewed. Physical pages are one-based; reader P indexes are zero-based.",
+      "read_type": "substantive_selected_text",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "evidence_tier": "2_primary_scheme_operator_document_or_statement",
+      "original_government_accreditation_instrument": false
+    }
+  ],
+  "publisher_provenance": {
+    "publisher_source_id": "TSA-hub",
+    "link_id": 18,
+    "linked_source_id": "TSA-guidelines",
+    "label": "Download the Tyre Product Stewardship Scheme Guidelines",
+    "publisher_identity_preflight_before_click": true,
+    "exact_resolved_URL_postcheck_passed": true
+  },
+  "limits": [
+    "Operator-origin primary guidelines, not original governmental accreditation or ACCC instruments. Approval date is explicitly TSA approval, not statutory commencement or government grant date. Current applicability to a particular signed contributor is not established.",
+    "Reference-only selected text, not complete visual review, full redline, archived bytes or hash-bound source capture. No Appendix1 conversion-table calculations.",
+    "No signed participant/contributor agreements, individual approval letters, audit workpapers, actual contributions, receipts, grants, payments or outcomes verified. Original government instrument not found within bounded searches; no absence inference."
+  ]
+}

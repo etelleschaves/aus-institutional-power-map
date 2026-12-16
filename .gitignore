@@ -1,0 +1,44 @@
+# macOS and local Obsidian state
+.DS_Store
+.Trash/
+.trash/
+.obsidian/workspace*.json
+.obsidian/cache/
+.obsidian/plugins/obsidian-git/data.json
+
+# Dependencies, caches, and temporary working files
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+tmp/
+.next/
+.vinext/
+.wrangler/
+*.tsbuildinfo
+
+# Local credentials and restricted evidence originals
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+.restricted-evidence/
+
+# Private hosting, local editor state, and personal documents
+.openai/
+.obsidian/
+.credentials/
+output/job_search/
+output/github/
+*CV*.pdf
+*CV*.html
+*Resume*.pdf
+*Resume*.html
+*.dump

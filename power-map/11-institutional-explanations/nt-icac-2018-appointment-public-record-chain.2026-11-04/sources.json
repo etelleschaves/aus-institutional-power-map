@@ -1,0 +1,60 @@
+{
+  "record_created_at_utc": "2026-11-04T21:04:16.467000+00:00",
+  "timestamp_scope": "Written after observations. Operation times are preparation/preflight times, not exact retrieval, historical capture or server dates.",
+  "sources": [
+    {
+      "id": "nomination-record",
+      "url": "https://digitalntl.nt.gov.au/10070/383835",
+      "title": "9 May 2018 nomination media-release record",
+      "read_scope": "Request failed before body or authenticated origin HTTP status. Search preview only; not paper755 or an appointment instrument.",
+      "read_type": "failed_metadata_request",
+      "readable_primary_content": false,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "parliament-index",
+      "url": "https://parliament.nt.gov.au/business/tabled-papers/13th-Assembly-Tabled-Papers.pdf",
+      "title": "Thirteenth Assembly tabled-papers index, 2016\u20132020",
+      "read_scope": "Physical PDF1/printed1 guidance L0\u201314; physical32/printed32 paper755 L1805\u20131808. Selected index text only; not the indexed instrument.",
+      "read_type": "selected_index_metadata",
+      "readable_primary_content": true,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "archive-shell",
+      "url": "https://territorystories.nt.gov.au/",
+      "title": "Territory Stories public home",
+      "read_scope": "14-line shell/navigation. No usable paper755 identity or instrument exposed. No hidden API, login or alternate recovery used.",
+      "read_type": "navigation_shell",
+      "readable_primary_content": true,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "estimates-transcript",
+      "url": "https://parliament.nt.gov.au/committees/previous/estimates/estimates-2019/transcripts/Estimates-Committee-Wednesday-12-June-2019.pdf",
+      "title": "Estimates Committee, Wednesday 12 June 2019",
+      "read_scope": "105-page official transcript; selected physical22/printed22 L961\u2013981, especially introduction and appointment/Act commencement statement. Incidental unrelated text returned was not adopted.",
+      "read_type": "selected_original_hearing_text",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    }
+  ],
+  "limits": [
+    "Index describes an appointment document but the signed paper755 was not retrieved. No appointing authority, statutory subsection, signature, term, conditions, service or legal validity established from its body.",
+    "Official hearing is an original record of public testimony and attendance, not an original appointment or legislative commencement instrument. Selected text only, no visual verification or source-byte archive.",
+    "The failed nomination record is distinct from paper755. Its body was not read or recovered through an equivalent route; technical failure is not a proven access denial.",
+    "Search snippets, unrelated reports/allegations/current holders and incidental returned text are not substantive evidence in this packet."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "recorded_on": "2026-10-05",
+  "package_status": "bounded_public_search_complete_with_limits",
+  "automated_validation": {
+    "result": "pass",
+    "selected_source_references": 10,
+    "same_url_reinspections": 4,
+    "new_source_urls": 6,
+    "findings": 8,
+    "gap_updates": 10,
+    "institutional_questions": 6,
+    "negative_guards": 8,
+    "protected_predecessor_files": 6,
+    "local_links_checked": 6,
+    "predecessor_checker": "pass: 19 sources, 11 findings, 10 gaps, six questions, ten negative guards and six earlier hash anchors",
+    "command": "power-map/system/.venv/bin/python -B power-map/12-funding-delivery/redcliffe-agreements.2026-10-05/verify.py",
+    "scope": "Structural references, declared safeguards, lineage and protected predecessor hashes; not a source truth, database or visual-layout audit."
+  },
+  "source_inspection": {
+    "official_docx_selected_text_read_in_memory": true,
+    "source_bytes_persisted": 0,
+    "all_documents_read_in_full": false,
+    "pdf_visual_verification_completed": false,
+    "docx_rendering_completed": false,
+    "pdf_docx_equivalence_verified": false,
+    "execution_signatures_verified": false,
+    "inspection_limit": "Selected body text only; headings and extraction locators, not verified rendered pages or automatic clause numbers. PDF screenshot attempts returned no inspectable images.",
+    "external_contacts_made": false,
+    "accounts_created": false,
+    "portal_login_attempted": false
+  },
+  "review": {
+    "assistant_package_review": "suitable_with_one_wording_correction_applied",
+    "review_result": "No other blocking scope or interpretation issue; separate assistant checker run passed",
+    "corrections_applied": ["Separated the prior version's effective date from current supersession wording", "Added explicit extraction-index locators alongside agreement headings"],
+    "post_correction_validation": "Root reran successor and predecessor checkers successfully",
+    "reviewer": "Separate assistant big_picture_research",
+    "review_scope": "Local records and interpretation safeguards; not independent source replication",
+    "independent_human_review": false,
+    "blind_double_coding": false,
+    "p_signoff": false,
+    "phase_4_exit": false
+  },
+  "artifact_quality": {
+    "markdown_read_back": true,
+    "rendered_layout_certified": false,
+    "writing_method": "Preserve predecessor and distinguish program commitments, commissioner accounts, executed centre terms and missing evidence."
+  },
+  "changes": {
+    "new_files": [
+      "README.md",
+      "evidence-ledger.json",
+      "protected-files.json",
+      "verify.py",
+      "verification.json"
+    ],
+    "existing_file_updated": "power-map/12-funding-delivery/README.md",
+    "canonical_changes": false,
+    "staging_changes": false,
+    "ontology_changes": false,
+    "application_changes": false,
+    "source_hold_releases": false,
+    "source_archiving": false,
+    "mcp_activation": false,
+    "publication": false
+  }
+}

@@ -1,0 +1,815 @@
+{
+  "sample_id": "state-territory-service-leadership-batch-10",
+  "observed_on": "2026-10-05",
+  "universe_status": "bounded_category_selection_not_exhaustive",
+  "selection_rule": "Four sector selections per state or territory, at most one evidenced central departmental head per sector. Public/social-housing agency exceptions are explicit. Shared heads link to the same position/context; no duplicate role per function. Selection is not an institution universe or staffing census.",
+  "jurisdiction_ids": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "ACT",
+    "NT"
+  ],
+  "categories": [
+    "health",
+    "education",
+    "transport",
+    "housing"
+  ],
+  "national_completion_percentage": null,
+  "jurisdiction_completeness": "unknown",
+  "rows": [
+    {
+      "row_id": "svc-0001",
+      "institution_key": "nsw_health",
+      "label": "NSW Ministry of Health",
+      "jurisdiction_id": "NSW",
+      "category": "health",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-nsw-health-structure"
+      ],
+      "context_ids": [
+        "gpb-0198"
+      ],
+      "position_ids": [
+        "gpo-0386"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Central Ministry head only; the wider NSW Health system is not treated as one legal entity, and this sample is not a complete institutional census.",
+        "Local health districts, hospital networks, boards, specialist agencies and deputies remain unpopulated. The source's 2026-08-25 currency statement does not certify present establishment or occupancy."
+      ]
+    },
+    {
+      "row_id": "svc-0002",
+      "institution_key": "nsw_education",
+      "label": "NSW Department of Education",
+      "jurisdiction_id": "NSW",
+      "category": "education",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-nsw-education-secretary"
+      ],
+      "context_ids": [
+        "gpb-0199"
+      ],
+      "position_ids": [
+        "gpo-0387"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Central department head only; schools, regions, early-childhood services and vocational providers remain separate future scopes.",
+        "Evidence page is dated 2024-10-09; no current establishment, legal identity continuity or occupant is certified."
+      ]
+    },
+    {
+      "row_id": "svc-0003",
+      "institution_key": "nsw_transport",
+      "label": "Transport for NSW",
+      "jurisdiction_id": "NSW",
+      "category": "transport",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-nsw-transport-organisation-attempt",
+        "b10-east-nsw-transport-inmotion"
+      ],
+      "context_ids": [
+        "gpb-0200"
+      ],
+      "position_ids": [
+        "gpo-0388"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Official organisation route failed; readable 2026 official event HTML supplies the role label, not a complete structural register.",
+        "Published Transport for NSW context and Secretary title are retained without resolving Department of Transport/TfNSW legal identity or adding a second head. Template choice is analytical.",
+        "Operators, asset bodies, deputy secretaries and other transport agencies remain unpopulated; page-effective date and current establishment are unverified."
+      ]
+    },
+    {
+      "row_id": "svc-0004",
+      "institution_key": "nsw_housing",
+      "label": "NSW Department of Communities and Justice",
+      "jurisdiction_id": "NSW",
+      "category": "housing",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-nsw-homes-context",
+        "b10-east-nsw-dcj-secretary"
+      ],
+      "context_ids": [
+        "gpb-0201"
+      ],
+      "position_ids": [
+        "gpo-0389"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Public/social-housing path is Homes NSW, whose official page places it within DCJ; this row samples the broader department Secretary, not a newly labelled housing department or a separate Homes NSW head.",
+        "Homes NSW leadership, housing corporations and local delivery offices remain unpopulated. No control relationship or legal-entity equivalence is inferred from sector selection.",
+        "2026 strategic-plan evidence does not certify current establishment; its horizon is not a role-validity interval."
+      ]
+    },
+    {
+      "row_id": "svc-0005",
+      "institution_key": "vic_health",
+      "label": "Department of Health",
+      "jurisdiction_id": "VIC",
+      "category": "health",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-vic-health-secretary"
+      ],
+      "context_ids": [
+        "gpb-0202"
+      ],
+      "position_ids": [
+        "gpo-0390"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Central departmental scope only; hospital/service-network and specialist health bodies remain outside the one-head sample.",
+        "Page updated 2025-04-14; personal commencement and prior roles are not office dates or current occupancy evidence."
+      ]
+    },
+    {
+      "row_id": "svc-0006",
+      "institution_key": "vic_education",
+      "label": "Department of Education",
+      "jurisdiction_id": "VIC",
+      "category": "education",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-vic-education-structure"
+      ],
+      "context_ids": [
+        "gpb-0203"
+      ],
+      "position_ids": [
+        "gpo-0391"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Only the department Secretary is sampled from accessible HTML; portfolio authority CEOs, deputies, schools and regional structures remain unpopulated.",
+        "Linked PDF chart was not opened. The 2026-09-29 page update does not certify current establishment or an acting/substantive holder status."
+      ]
+    },
+    {
+      "row_id": "svc-0007",
+      "institution_key": "vic_transport",
+      "label": "Department of Transport and Planning",
+      "jurisdiction_id": "VIC",
+      "category": "transport",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-vic-transport-governance"
+      ],
+      "context_ids": [
+        "gpb-0204"
+      ],
+      "position_ids": [
+        "gpo-0392"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "One department head only despite the page's expressly associated Head, Transport for Victoria capacity. No second staff post, legal appointment or holder relationship is created.",
+        "Transport brands, operators, administrative offices and deputies remain unpopulated. Planning/housing-development responsibilities do not substitute for the separate public/social-housing pathway.",
+        "Page update is 2026-08-27; personal start dates and legal powers are not adopted."
+      ]
+    },
+    {
+      "row_id": "svc-0008",
+      "institution_key": "vic_housing",
+      "label": "Department of Families, Fairness and Housing",
+      "jurisdiction_id": "VIC",
+      "category": "housing",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-vic-dffh-secretary-profile",
+        "b10-east-vic-dffh-housing-services",
+        "b10-east-vic-dffh-secretary-message"
+      ],
+      "context_ids": [
+        "gpb-0205"
+      ],
+      "position_ids": [
+        "gpo-0393"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Explicit public/social-housing service evidence supports the DFFH pathway; department name alone or DTP's planning remit is not the selection basis.",
+        "The broader Secretary is sampled once. Homes Victoria, housing-service units and subsidiary or statutory capacities are not independently populated or legally equated with the department.",
+        "2023 profile is dated context; seed uses 2026-09-10 strategic-plan HTML. The 2025 housing-service page and plan do not certify present establishment or future restructuring."
+      ]
+    },
+    {
+      "row_id": "svc-0009",
+      "institution_key": "qld_health",
+      "label": "Department of Health",
+      "jurisdiction_id": "QLD",
+      "category": "health",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-qld-health-director-attempt",
+        "b10-east-qld-health-system-navigation",
+        "b10-east-qld-health-director",
+        "b10-east-qld-health-managing",
+        "b10-east-qld-health-structure"
+      ],
+      "context_ids": [
+        "gpb-0206"
+      ],
+      "position_ids": [
+        "gpo-0394"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Head title is published as Director-General, Queensland Health; separate official HTML supports the central Department of Health context. Wider system branding is not legal-entity equivalence.",
+        "Hospital and Health Services, boards, specialist offices and all deputies remain unpopulated. Linked charts/PDFs were not inspected.",
+        "An attempted route failed before the live key-people page was reached. The 2025 head/structure pages and 2026 navigation update do not certify current establishment or occupancy."
+      ]
+    },
+    {
+      "row_id": "svc-0010",
+      "institution_key": "qld_education",
+      "label": "Department of Education",
+      "jurisdiction_id": "QLD",
+      "category": "education",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-qld-education-director"
+      ],
+      "context_ids": [
+        "gpb-0207"
+      ],
+      "position_ids": [
+        "gpo-0395"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Central departmental head only; schools, regions, subordinate executives and other portfolio bodies remain unpopulated.",
+        "Page updated 2026-09-10; no current occupancy, legal powers, board membership or complete establishment is asserted."
+      ]
+    },
+    {
+      "row_id": "svc-0011",
+      "institution_key": "qld_transport",
+      "label": "Department of Transport and Main Roads",
+      "jurisdiction_id": "QLD",
+      "category": "transport",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-qld-transport-director-attempt",
+        "b10-east-qld-transport-organisation",
+        "b10-east-qld-transport-director"
+      ],
+      "context_ids": [
+        "gpb-0208"
+      ],
+      "position_ids": [
+        "gpo-0396"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "The unsuccessful guessed route is retained; live departmental navigation led to readable direct evidence.",
+        "Substantive Director-General title is used, not older acting wording in image alternative text. No acting office or holder status is inferred.",
+        "Operators, statutory agencies and deputy roles remain unpopulated; 2026-09-25 page update is not current-establishment certification."
+      ]
+    },
+    {
+      "row_id": "svc-0012",
+      "institution_key": "qld_housing",
+      "label": "Department of Housing and Public Works",
+      "jurisdiction_id": "QLD",
+      "category": "housing",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-east-qld-housing-leadership-attempt",
+        "b10-east-qld-housing-about",
+        "b10-east-qld-housing-department",
+        "b10-east-qld-housing-leadership",
+        "b10-east-qld-housing-business"
+      ],
+      "context_ids": [
+        "gpb-0209"
+      ],
+      "position_ids": [
+        "gpo-0397"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Official service descriptions establish a housing/homelessness and social-housing pathway, not merely planning. Only the broad departmental head is sampled.",
+        "Present department wording in a biography is not projected backwards to prove historical name continuity or restructuring. Deputy, service-centre and other sector heads remain unpopulated.",
+        "One guessed leadership route failed; the live department route supplied readable evidence dated 2026-07-14. No current establishment or occupancy is certified."
+      ]
+    },
+    {
+      "row_id": "svc-0013",
+      "institution_key": "wa_health",
+      "label": "Department of Health",
+      "jurisdiction_id": "WA",
+      "category": "health",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-wa-health-about"
+      ],
+      "context_ids": [
+        "gpb-0210"
+      ],
+      "position_ids": [
+        "gpo-0398"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Department-level sample only: health-service providers, hospitals, boards, deputies and regional services remain unpopulated.",
+        "Published system-wide description does not establish current occupancy or a separate WA Health employer/head."
+      ]
+    },
+    {
+      "row_id": "svc-0014",
+      "institution_key": "wa_education",
+      "label": "Department of Education",
+      "jurisdiction_id": "WA",
+      "category": "education",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-wa-education-people"
+      ],
+      "context_ids": [
+        "gpb-0211"
+      ],
+      "position_ids": [
+        "gpo-0399"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Only the central head is sampled; regional offices, schools, training bodies, boards and deputies remain outside scope.",
+        "Role-existence description does not certify the current establishment or complete education-sector coverage."
+      ]
+    },
+    {
+      "row_id": "svc-0015",
+      "institution_key": "wa_transport",
+      "label": "Department of Transport and Major Infrastructure",
+      "jurisdiction_id": "WA",
+      "category": "transport",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-wa-transport-leadership"
+      ],
+      "context_ids": [
+        "gpb-0212"
+      ],
+      "position_ids": [
+        "gpo-0400"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "No separate Main Roads, public-transport-authority, port or portfolio-head job is minted from broader portfolio responsibilities.",
+        "Predecessor department identity, concurrent offices and operational subsidiary leadership remain unresolved."
+      ]
+    },
+    {
+      "row_id": "svc-0016",
+      "institution_key": "wa_housing",
+      "label": "Department of Housing and Works",
+      "jurisdiction_id": "WA",
+      "category": "housing",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-wa-housing-department"
+      ],
+      "context_ids": [
+        "gpb-0213"
+      ],
+      "position_ids": [
+        "gpo-0401"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Explicit public-housing and tenancy scope justifies this selection; planning alone was not used as a substitute.",
+        "Housing Authority legal identity, community providers, deputies and predecessor/transfer relationships remain unresolved; wider works functions do not add extra sector heads."
+      ]
+    },
+    {
+      "row_id": "svc-0017",
+      "institution_key": "sa_health",
+      "label": "Department for Health and Wellbeing",
+      "jurisdiction_id": "SA",
+      "category": "health",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-sa-health-directory",
+        "b10-south-sa-health-hansard-attempt"
+      ],
+      "context_ids": [
+        "gpb-0214"
+      ],
+      "position_ids": [
+        "gpo-0402"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Failed Hansard route is not role evidence; the official government directory is the readable direct source.",
+        "Local health networks, hospitals, ambulance service, preventive-health agencies and deputies remain unpopulated."
+      ]
+    },
+    {
+      "row_id": "svc-0018",
+      "institution_key": "sa_education",
+      "label": "Department for Education",
+      "jurisdiction_id": "SA",
+      "category": "education",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-sa-education-chief"
+      ],
+      "context_ids": [
+        "gpb-0215"
+      ],
+      "position_ids": [
+        "gpo-0403"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Central departmental head only; schools, preschool/regional leadership, training agencies and statutory education bodies remain outside scope.",
+        "No reporting edge, employment relationship, current holder or comprehensive departmental establishment is established."
+      ]
+    },
+    {
+      "row_id": "svc-0019",
+      "institution_key": "sa_transport",
+      "label": "Department for Infrastructure and Transport",
+      "jurisdiction_id": "SA",
+      "category": "transport",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-sa-transport-report"
+      ],
+      "context_ids": [
+        "gpb-0216"
+      ],
+      "position_ids": [
+        "gpo-0404"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Source is an HTML 2024–2025 annual report, not a live occupancy check or a complete 2026 establishment.",
+        "Subsidiary transport operations, regional services, deputies and other infrastructure delivery bodies remain unpopulated."
+      ]
+    },
+    {
+      "row_id": "svc-0020",
+      "institution_key": "sa_housing",
+      "label": "SA Housing Trust",
+      "jurisdiction_id": "SA",
+      "category": "housing",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-sa-housing-dhud-leadership",
+        "b10-south-sa-housing-people-attempt",
+        "b10-south-sa-housing-trust-leadership",
+        "b10-south-sa-housing-faq"
+      ],
+      "context_ids": [
+        "gpb-0217"
+      ],
+      "position_ids": [
+        "gpo-0405"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Public-housing service-agency exception: SA Housing Trust is selected rather than the broader Department for Housing and Urban Development; the Trust is not called a department.",
+        "The agency leadership page failed retrieval; direct title evidence comes from a dated official DHUD release and public-housing scope from its HTML FAQ.",
+        "DHUD, Renewal SA, community-housing providers and the Trust's board/deputies are not additional seeds. Past shared incumbency and SA Housing Authority naming history are not resolved into identity or person edges."
+      ]
+    },
+    {
+      "row_id": "svc-0021",
+      "institution_key": "tas_health",
+      "label": "Department of Health",
+      "jurisdiction_id": "TAS",
+      "category": "health",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-tas-health-home-attempt",
+        "b10-south-tas-health-secretary"
+      ],
+      "context_ids": [
+        "gpb-0218"
+      ],
+      "position_ids": [
+        "gpo-0406"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Department homepage returned HTTP 403; the adopted title comes from a readable official 31 October 2024 release.",
+        "Current tenure, post-release structural changes and health-service/hospital/ambulance leadership are not established by this bounded role-label sample."
+      ]
+    },
+    {
+      "row_id": "svc-0022",
+      "institution_key": "tas_education",
+      "label": "Department for Education, Children and Young People",
+      "jurisdiction_id": "TAS",
+      "category": "education",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-tas-education-about-index",
+        "b10-south-tas-education-about",
+        "b10-south-tas-education-structure",
+        "b10-south-tas-education-secretary"
+      ],
+      "context_ids": [
+        "gpb-0219"
+      ],
+      "position_ids": [
+        "gpo-0407"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Secretary is directly stated in the 2026 departmental HTML event context; no labels are adopted from the uninspected linked organisational-chart PDF.",
+        "The department spans education, child safety and youth-related functions; this is not evidence of an education-only department or one head per function.",
+        "School, regional, board, statutory-agency and deputy leadership remain unpopulated."
+      ]
+    },
+    {
+      "row_id": "svc-0023",
+      "institution_key": "tas_transport",
+      "label": "Building Tasmania",
+      "jurisdiction_id": "TAS",
+      "category": "transport",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-tas-transport-redirect",
+        "b10-south-tas-building-about-attempt",
+        "b10-south-tas-building-about",
+        "b10-south-tas-building-structure",
+        "b10-south-tas-building-secretary"
+      ],
+      "context_ids": [
+        "gpb-0220"
+      ],
+      "position_ids": [
+        "gpo-0408"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Live State Growth route redirects to Building Tasmania; historical State Growth labels are not silently substituted or merged. Canonical legal succession and any transfer/commencement date remain unresolved.",
+        "The official 2 October 2026 Secretary description and agency transport scope support this label. The image-only organisational chart was not interpreted.",
+        "Broader roads, housing and infrastructure remit does not add multiple department heads; Homes Tasmania remains the separately evidenced public-housing agency pathway."
+      ]
+    },
+    {
+      "row_id": "svc-0024",
+      "institution_key": "tas_housing",
+      "label": "Homes Tasmania",
+      "jurisdiction_id": "TAS",
+      "category": "housing",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-south-tas-homes-organisation",
+        "b10-south-tas-homes-chart-text",
+        "b10-south-tas-homes-about"
+      ],
+      "context_ids": [
+        "gpb-0221"
+      ],
+      "position_ids": [
+        "gpo-0409"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Separate statutory-agency exception for public/social-housing services; Homes Tasmania is not labelled a department or equated with Building Tasmania.",
+        "Accessible chart description as at August 2026 supplies the base Chief Executive Officer title; Interim CEO biography is not another office or an occupancy finding.",
+        "Board positions, community housing providers, branch heads and ordinary tenancy staff remain unpopulated."
+      ]
+    },
+    {
+      "row_id": "svc-0025",
+      "institution_key": "act_health",
+      "label": "Health and Community Services Directorate",
+      "jurisdiction_id": "ACT",
+      "category": "health",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-territories-act-directory",
+        "b10-territories-act-health-housing"
+      ],
+      "context_ids": [
+        "gpb-0222"
+      ],
+      "position_ids": [
+        "gpo-0410"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Central directorate leadership only; Canberra Health Services, hospitals, chief health officers, clinical professions and regional service leadership remain unpopulated.",
+        "Same description also serves the public-housing selection; cross-sector linkage is not a count of two jobs or a holder relationship."
+      ]
+    },
+    {
+      "row_id": "svc-0026",
+      "institution_key": "act_education",
+      "label": "Education Directorate",
+      "jurisdiction_id": "ACT",
+      "category": "education",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-territories-act-directory",
+        "b10-territories-act-education-about",
+        "b10-territories-act-education-disclosure"
+      ],
+      "context_ids": [
+        "gpb-0223"
+      ],
+      "position_ids": [
+        "gpo-0411"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Role evidence is an official disclosure list; organisational-chart PDF and legal/current establishment review remain outside this pass.",
+        "Deputy and group heads, public-school principals, teacher institute and board leadership are not enumerated."
+      ]
+    },
+    {
+      "row_id": "svc-0027",
+      "institution_key": "act_transport",
+      "label": "City and Environment Directorate",
+      "jurisdiction_id": "ACT",
+      "category": "transport",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-territories-act-directory",
+        "b10-territories-act-transport",
+        "b10-territories-act-infrastructure-context"
+      ],
+      "context_ids": [
+        "gpb-0224"
+      ],
+      "position_ids": [
+        "gpo-0412"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Public transport and roads business areas justify the chosen pathway, not an exhaustive transport-institution or authority map.",
+        "Infrastructure Canberra has a separately published combined leadership title but is not a second selected transport head. Transport Canberra, Roads ACT and construction-project leadership remain future work."
+      ]
+    },
+    {
+      "row_id": "svc-0028",
+      "institution_key": "act_housing",
+      "label": "Health and Community Services Directorate",
+      "jurisdiction_id": "ACT",
+      "category": "housing",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-territories-act-directory",
+        "b10-territories-act-health-housing",
+        "b10-territories-act-public-housing"
+      ],
+      "context_ids": [
+        "gpb-0222"
+      ],
+      "position_ids": [
+        "gpo-0410"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Housing ACT is explicitly a business area of the selected directorate; the same departmental head is reused from health without another position or context.",
+        "Housing operations, dedicated group leadership, planning, land release, affordability policy and construction pathways remain outside this public/social-housing leadership sample."
+      ]
+    },
+    {
+      "row_id": "svc-0029",
+      "institution_key": "nt_health",
+      "label": "NT Health",
+      "jurisdiction_id": "NT",
+      "category": "health",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-territories-nt-directory",
+        "b10-territories-nt-health-about",
+        "b10-territories-nt-health-head"
+      ],
+      "context_ids": [
+        "gpb-0225"
+      ],
+      "position_ids": [
+        "gpo-0413"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "The current HTML about page routes executive detail to a PDF not inspected here; direct head-label evidence comes from the official intergovernmental membership table.",
+        "No hospital/regional head, service-entity legal identity, health profession role or complete establishment is inferred."
+      ]
+    },
+    {
+      "row_id": "svc-0030",
+      "institution_key": "nt_education",
+      "label": "Department of Education and Training",
+      "jurisdiction_id": "NT",
+      "category": "education",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-territories-nt-directory",
+        "b10-territories-nt-education-about",
+        "b10-territories-nt-education-head",
+        "b10-territories-nt-education-about-repeat-attempt"
+      ],
+      "context_ids": [
+        "gpb-0226"
+      ],
+      "position_ids": [
+        "gpo-0414"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "The management page labels acting occupancy; the separate membership page explicitly identifies the underlying Chief Executive departmental position.",
+        "No separate acting office or committee-chair seat. School and regional leadership, deputy jobs, VET and other institution heads remain unpopulated."
+      ]
+    },
+    {
+      "row_id": "svc-0031",
+      "institution_key": "nt_transport",
+      "label": "Department of Logistics and Infrastructure",
+      "jurisdiction_id": "NT",
+      "category": "transport",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-territories-nt-directory",
+        "b10-territories-nt-transport"
+      ],
+      "context_ids": [
+        "gpb-0227"
+      ],
+      "position_ids": [
+        "gpo-0415"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "One department-level head scoped by the Transport Safety and Services division, not a separate post for every transport or infrastructure function.",
+        "Historical renaming, institutional succession, divisions, road agencies and delivery bodies require further research; chart PDF not inspected."
+      ]
+    },
+    {
+      "row_id": "svc-0032",
+      "institution_key": "nt_housing",
+      "label": "Department of Housing, Local Government and Community Development",
+      "jurisdiction_id": "NT",
+      "category": "housing",
+      "disposition": "sampled",
+      "source_ids": [
+        "b10-territories-nt-directory",
+        "b10-territories-nt-housing"
+      ],
+      "context_ids": [
+        "gpb-0228"
+      ],
+      "position_ids": [
+        "gpo-0416"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional source-backed departmental or named service-agency context, not canonical legal identity. Sector links classify this research selection only; shared directorate leadership reuses one description.",
+      "gaps": [
+        "Selected public/social-housing service pathway, not all land, planning, housing construction or local-government institutions.",
+        "Older strategic-plan forecast remains on the page; role label is recorded without certifying current establishment. Division and regional leadership remain unpopulated."
+      ]
+    }
+  ]
+}

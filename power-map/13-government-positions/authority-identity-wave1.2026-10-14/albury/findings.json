@@ -1,0 +1,768 @@
+{
+  "document_type": "albury_procurement_authority_research_findings",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-14",
+  "status": "research_complete_for_bounded_packet_partial_authority_chain_pending_user_review",
+  "scope": {
+    "institution": "Albury City Council",
+    "jurisdiction_id": "NSW-ALBURY",
+    "mechanism": "Tender coordination, evaluation and award route",
+    "purpose": "Connect office descriptions to evidenced procedural acts and identify missing operative authority",
+    "current_law_certified": false,
+    "whole_institution_complete": false,
+    "holder_collection": false,
+    "selected_historical_example": "Melrose Park Sports Pavilion, reported Council award 27 November 2023",
+    "baseline_catalogue": {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "body_id": "gpb-0035",
+      "position_ids": [
+        "gpo-0042",
+        "gpo-0043",
+        "gpo-0044",
+        "gpo-0045",
+        "gpo-0046"
+      ]
+    },
+    "temporal_rule": "Observed 14 October 2026 is a retrieval date, not commencement or current office tenure; 2023 event, 2024 proposal and July 2026 guidance remain separate."
+  },
+  "sources": [
+    {
+      "id": "al-s01",
+      "url": "https://www.alburycity.nsw.gov.au/council/our-responsibilities/policies-and-procedures/delegations-authority-council-to-mayor-and-ceo-adopted-9-december-2024",
+      "title": "Delegations of Authority Council to Mayor and CEO Adopted 9 December 2024",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "adoption_date_reported_by_title": "2024-12-09",
+        "effective_date": null
+      },
+      "access": "read",
+      "format": "html",
+      "read_scope": "Main description and document link",
+      "visual_status": "not_required_text_source",
+      "limits": "Landing-page representation, not operative clauses; 'current' is publisher wording, not independently verified currentness.",
+      "source_bytes_archived": false,
+      "holders_retained": false
+    },
+    {
+      "id": "al-s02",
+      "url": "https://alburycity.docassembler.com.au/FileDownload/ViewReportFromResolution?reportItem=7kI3pR_s2DteC28aX-MlxiuM-AbnhGMfIkCcJdAaFb3HXuu0CZuE3vXXfaDJOext",
+      "title": "Council meeting agenda CM13.11 Delegations of Authority Council to Mayor and CEO",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "report_date": "2024-11-19",
+        "meeting_date": "2024-12-09",
+        "file_reference": "FIL24/00982",
+        "attachment_reference": "DOC24/266857"
+      },
+      "access": "read",
+      "format": "pdf",
+      "read_scope": "All five extracted pages",
+      "visual_status": "text_read_visual_not_verified",
+      "limits": "Agenda report recommends adoption; not minutes or attached instrument. PDF screenshots attempted; returned references/cache miss did not provide inspectable pixels.",
+      "source_bytes_archived": false,
+      "holders_retained": false
+    },
+    {
+      "id": "al-s03",
+      "url": "https://www.olg.nsw.gov.au/councils/governance/procurement-local-government",
+      "title": "Procurement in Local Government",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "page_updated": "2026-07-10"
+      },
+      "access": "read",
+      "format": "html",
+      "read_scope": "Procurement guidance; How to use; glossary threshold and segregation of duties",
+      "visual_status": "not_required_text_source",
+      "limits": "Official explanatory guidance, not direct reading of legislation; future supplementary content statements coexist with issued first guidelines.",
+      "source_bytes_archived": false,
+      "holders_retained": false
+    },
+    {
+      "id": "al-s04",
+      "url": "https://www.olg.nsw.gov.au/sites/default/files/2026-07/procurement-guidelines-for-nsw-local-government.pdf",
+      "title": "Procurement Guidelines for NSW Local Government",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "first_published": "2026-07",
+        "knowledge_date": "2026-03",
+        "effective_date": null
+      },
+      "access": "read",
+      "format": "pdf",
+      "read_scope": "Title/imprint, sections 1.3 and 1.5, section 2.2 pp24–26, section 2.4 pp29–31",
+      "visual_status": "text_read_visual_not_verified",
+      "limits": "Official guidance under s23A as described by its landing page. Direct statute inaccessible. Screenshot of p26 returned no inspectable pixels; no layout verification.",
+      "source_bytes_archived": false,
+      "holders_retained": false
+    },
+    {
+      "id": "al-s05",
+      "url": "https://www.alburycity.nsw.gov.au/business/opportunities/tendering-and-supply/statement-business-ethics",
+      "title": "Statement of Business Ethics",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "publication_date": null,
+        "effective_date": null
+      },
+      "access": "read",
+      "format": "html",
+      "read_scope": "Definitions, relevant reference documents, content and Unauthorised communications and lobbying",
+      "visual_status": "not_required_text_source",
+      "limits": "Published conduct/procedure description; not a delegation instrument or proof of a particular exclusion decision.",
+      "source_bytes_archived": false,
+      "holders_retained": false
+    },
+    {
+      "id": "al-s06",
+      "url": "https://www.alburycity.nsw.gov.au/business/opportunities/guidelines-suppliers",
+      "title": "Guidelines for suppliers",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "publication_date": null,
+        "effective_date": null
+      },
+      "access": "read",
+      "format": "html",
+      "read_scope": "Main content and Benefit to the local region and Australian manufacturers",
+      "visual_status": "not_required_text_source",
+      "limits": "Public policy summary; does not establish a named evaluator, delegations or actual scoring in a procurement.",
+      "source_bytes_archived": false,
+      "holders_retained": false
+    },
+    {
+      "id": "al-s07",
+      "url": "https://www.alburycity.nsw.gov.au/council/future-planning/major-projects/melrose-park-sports-pavilion",
+      "title": "Melrose Park Sports Pavilion",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "relevant_entries": [
+          "2023-08-18",
+          "2023-12-01"
+        ],
+        "reported_award_meeting": "2023-11-27"
+      },
+      "access": "read",
+      "format": "html",
+      "read_scope": "Project timeline entries 18 August and 1 December 2023",
+      "visual_status": "not_required_text_source",
+      "limits": "Official retrospective project report, not signed minutes, evaluation report or executed contract; predates December 2024 instrument.",
+      "source_bytes_archived": false,
+      "holders_retained": false
+    },
+    {
+      "id": "al-s08",
+      "url": "https://www.alburycity.nsw.gov.au/business/opportunities/tenders-received",
+      "title": "Tenders received",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "publication_date": null,
+        "effective_date": null
+      },
+      "access": "read",
+      "format": "html",
+      "read_scope": "Introduction and headings including Capital Project Manager, submissions closed 25 August 2026",
+      "visual_status": "not_required_text_source",
+      "limits": "Tender-receipt page; neither an award register nor an establishment list of council jobs.",
+      "source_bytes_archived": false,
+      "holders_retained": false
+    },
+    {
+      "id": "al-s09",
+      "url": "https://www.alburycity.nsw.gov.au/council/our-responsibilities/policies-and-procedures/procurement-policy",
+      "title": "Procurement Policy",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "publication_date": null,
+        "effective_date": null
+      },
+      "access": "read",
+      "format": "html",
+      "read_scope": "Title, purpose and linked PDF",
+      "visual_status": "not_required_text_source",
+      "limits": "PDF text was blocked; policy title and general purpose alone cannot establish thresholds or delegations.",
+      "source_bytes_archived": false,
+      "holders_retained": false
+    }
+  ],
+  "findings": [
+    {
+      "id": "al-f01",
+      "statement": "Albury's delegation landing page links Council, General Manager and CEO in a delegation/subdelegation description. Its December 2024 agenda report identifies sections 377 and 378 and reports earlier tendering provisions assigned on 27 November 2023.",
+      "claim_kind": "official_framework_description",
+      "evidence": [
+        {
+          "source_id": "al-s01",
+          "locator": "Main description"
+        },
+        {
+          "source_id": "al-s02",
+          "locator": "pp1 and4"
+        }
+      ],
+      "limits": [
+        "Exact grant, adoption resolution, commencement, revocation and current CEO tender limits remain unverified.",
+        "Do not treat the agenda's recommended instrument as adopted clauses."
+      ]
+    },
+    {
+      "id": "al-f02",
+      "statement": "The July 2026 OLG guidance distinguishes delegated tender functions from decisions to outsource services currently provided by council staff; it describes the latter as requiring Council resolution under s377(1)(i).",
+      "claim_kind": "official_guidance_about_statutory_constraint",
+      "evidence": [
+        {
+          "source_id": "al-s04",
+          "locator": "p26 Delegations and approvals"
+        }
+      ],
+      "limits": [
+        "This is a guidance-derived rule, not a verified direct statutory quotation or a classification of an Albury contract."
+      ]
+    },
+    {
+      "id": "al-f03",
+      "statement": "OLG guidance describes a $250,000 GST-inclusive general tender threshold and exceptions. It is a tender-process trigger, not evidence of Albury CEO approval authority.",
+      "claim_kind": "official_guidance_about_process_threshold",
+      "evidence": [
+        {
+          "source_id": "al-s03",
+          "locator": "Glossary Threshold"
+        },
+        {
+          "source_id": "al-s04",
+          "locator": "pp5–6 Legislative context"
+        }
+      ],
+      "limits": [
+        "Do not apply as a universal legal threshold without reading all applicable statutory exceptions and specialised cases.",
+        "No CEO spending ceiling is inferred."
+      ]
+    },
+    {
+      "id": "al-f04",
+      "statement": "Albury's ethics statement reserves permitted procedural/timing contact to the appointed Tender/Quote Coordinator and describes escalation of suspected lobbying to the CEO and CEO disclosure of exclusion decisions at the Council meeting item.",
+      "claim_kind": "published_operational_procedure",
+      "evidence": [
+        {
+          "source_id": "al-s05",
+          "locator": "Unauthorised communications and lobbying"
+        }
+      ],
+      "limits": [
+        "Coordinator is a procurement-specific capacity; employment title, appointment and decision delegation are unknown.",
+        "No actual lobbying event or exclusion is alleged."
+      ]
+    },
+    {
+      "id": "al-f05",
+      "statement": "Albury's supplier guidelines specify a 10% local-region-benefit evaluation weighting for tenders and substantive quotations.",
+      "claim_kind": "published_evaluation_rule",
+      "evidence": [
+        {
+          "source_id": "al-s06",
+          "locator": "Benefit to the local region and Australian manufacturers"
+        }
+      ],
+      "limits": [
+        "No evaluated tender, evaluator identity or actual score is established."
+      ]
+    },
+    {
+      "id": "al-f06",
+      "statement": "OLG guidance separates recommendation, review, approval and execution records. The ontology should therefore distinguish those acts instead of collapsing them into a single procurement-power edge.",
+      "claim_kind": "analyst_modelling_recommendation",
+      "evidence": [
+        {
+          "source_id": "al-s04",
+          "locator": "pp30–31 Tendering documents and Contract documents"
+        }
+      ],
+      "limits": [
+        "The proposed distinction is not a schema migration or proof that Albury followed each stage in a selected transaction."
+      ]
+    },
+    {
+      "id": "al-f07",
+      "statement": "Albury's Melrose Park project timeline reports a tender advertised in August 2023 and accepted by Council at its 27 November 2023 meeting.",
+      "claim_kind": "official_report_of_historical_exercise",
+      "evidence": [
+        {
+          "source_id": "al-s07",
+          "locator": "18 August 2023 and 1 December 2023 entries"
+        }
+      ],
+      "limits": [
+        "No CEO award is inferred; underlying minutes and contract remain unexamined.",
+        "Do not attach this event to the later December 2024 instrument."
+      ]
+    },
+    {
+      "id": "al-f08",
+      "statement": "The Tenders received page lists a Capital Project Manager procurement with an August 2026 closing date. A purchased-service label does not establish an employed council position.",
+      "claim_kind": "source_occurrence_exclusion",
+      "evidence": [
+        {
+          "source_id": "al-s08",
+          "locator": "Capital Project Manager heading and submissions closed 25 August 2026"
+        }
+      ],
+      "limits": [
+        "No inference about the eventual employment or contracting arrangement."
+      ]
+    },
+    {
+      "id": "al-f09",
+      "statement": "The OLG landing page states that its new Procurement Guidelines replace the 2009 Tendering Guidelines; Albury's ethics page still names Tendering Guidelines in its reference list.",
+      "claim_kind": "source_version_reconciliation_needed",
+      "evidence": [
+        {
+          "source_id": "al-s03",
+          "locator": "How to use the Guidelines"
+        },
+        {
+          "source_id": "al-s05",
+          "locator": "Relevant reference documents and legislation"
+        }
+      ],
+      "limits": [
+        "This is a reference-version question, not a finding that Albury's operative policy is invalid or noncompliant."
+      ]
+    }
+  ],
+  "authority_chain": [
+    {
+      "id": "al-chain-1",
+      "from": "NSW legal framework",
+      "to": "Council tender process",
+      "relation": "framework_described_by_official_guidance",
+      "status": "guidance_supported_direct_law_pending",
+      "finding_refs": [
+        "al-f02",
+        "al-f03"
+      ],
+      "evidence": [
+        {
+          "source_id": "al-s04",
+          "locator": "pp5–6 and26"
+        }
+      ],
+      "operative_instrument_ref": null
+    },
+    {
+      "id": "al-chain-2",
+      "from": "Albury City Council",
+      "to": "General Manager / CEO source descriptions",
+      "relation": "delegation_reported",
+      "status": "exact_instrument_and_limits_unresolved",
+      "finding_refs": [
+        "al-f01"
+      ],
+      "evidence": [
+        {
+          "source_id": "al-s01",
+          "locator": "Main description"
+        },
+        {
+          "source_id": "al-s02",
+          "locator": "pp1 and4"
+        }
+      ],
+      "operative_instrument_ref": null
+    },
+    {
+      "id": "al-chain-3",
+      "from": "CEO",
+      "to": "staff",
+      "relation": "subdelegation_reported_generically",
+      "status": "no_procurement_specific_grantee_or_limit_verified",
+      "finding_refs": [
+        "al-f01"
+      ],
+      "evidence": [
+        {
+          "source_id": "al-s01",
+          "locator": "Main description"
+        }
+      ],
+      "operative_instrument_ref": null
+    },
+    {
+      "id": "al-chain-4",
+      "from": "appointed Tender/Quote Coordinator capacity",
+      "to": "permitted tenderer procedural enquiries",
+      "relation": "handles_published_procedural_channel",
+      "status": "published_procedure_supported",
+      "finding_refs": [
+        "al-f04"
+      ],
+      "evidence": [
+        {
+          "source_id": "al-s05",
+          "locator": "Unauthorised communications and lobbying"
+        }
+      ],
+      "operative_instrument_ref": null
+    },
+    {
+      "id": "al-chain-5",
+      "from": "Council",
+      "to": "Melrose Park tender acceptance on 27 November 2023",
+      "relation": "exercise_reported_by_project_timeline",
+      "status": "official_report_not_minutes_verified",
+      "finding_refs": [
+        "al-f07"
+      ],
+      "evidence": [
+        {
+          "source_id": "al-s07",
+          "locator": "1 December 2023 entry"
+        }
+      ],
+      "operative_instrument_ref": null
+    }
+  ],
+  "position_candidates": [
+    {
+      "candidate_id": "al-capacity-1",
+      "title": "Tender/Quote Coordinator",
+      "proposed_form": "procurement_specific_role_capacity",
+      "status": "pending_user_review",
+      "jurisdiction_id": "NSW-ALBURY",
+      "body_context": "gpb-0035",
+      "basis": "Explicitly appointed coordinator in published tender-contact procedure",
+      "evidence": [
+        {
+          "source_id": "al-s05",
+          "locator": "Unauthorised communications and lobbying"
+        }
+      ],
+      "catalogue_admission": "not_proposed_as_permanent_office",
+      "canonical_entity_id": null,
+      "employment_job_id": null,
+      "capacity": null,
+      "valid_from": null,
+      "valid_to": null,
+      "holder": null,
+      "limits": [
+        "Not a permanent new office or single full-time job.",
+        "Capacity may be carried by an existing employee; underlying job and assignment need separate evidence."
+      ]
+    }
+  ],
+  "identity_cases": [
+    {
+      "case_id": "al-identity-1",
+      "objects": [
+        "Catalogue gpo-0044 General Manager",
+        "Albury source label Chief Executive Officer"
+      ],
+      "question": "Do these labels denote the same continuing underlying office?",
+      "finding": "Contextual correspondence supported; permanent identity and historical continuity unresolved.",
+      "recommendation": "Reuse gpo-0044 as a research comparison target; preserve CEO as a source label, not a second invented office or canonical alias.",
+      "evidence": [
+        {
+          "source_id": "al-s01",
+          "locator": "Main description"
+        }
+      ],
+      "catalogue_ref": {
+        "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+        "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+        "pointer": "/positions/43"
+      },
+      "same_as_accepted": false,
+      "continuity_accepted": false,
+      "holds_released": [],
+      "approval_actor": null,
+      "applied": false
+    }
+  ],
+  "coverage": {
+    "selected_source_universe": "Nine listed public documents, read only in the stated scopes; inaccessible operative sources remain separately enumerated.",
+    "source_documents": 9,
+    "operative_chain_complete": false,
+    "occurrence_dispositions": [
+      {
+        "occurrence": "Council",
+        "source_refs": [
+          "al-s01",
+          "al-s02",
+          "al-s07"
+        ],
+        "disposition": "reuse_institutional_context_gpb-0035_not_individual_office"
+      },
+      {
+        "occurrence": "Mayor",
+        "source_refs": [
+          "al-s01",
+          "al-s02"
+        ],
+        "disposition": "reuse_gpo-0042_comparison_only_no_tender_award_authority_inferred"
+      },
+      {
+        "occurrence": "General Manager",
+        "source_refs": [
+          "al-s01"
+        ],
+        "disposition": "reuse_gpo-0044_comparison_only"
+      },
+      {
+        "occurrence": "Chief Executive Officer",
+        "source_refs": [
+          "al-s01",
+          "al-s02",
+          "al-s05"
+        ],
+        "disposition": "contextual_label_correspondence_under_al-identity-1_not_new_office"
+      },
+      {
+        "occurrence": "Tender/Quote Coordinator",
+        "source_refs": [
+          "al-s05"
+        ],
+        "disposition": "bounded_role_capacity_candidate_al-capacity-1"
+      },
+      {
+        "occurrence": "Procurement Services",
+        "source_refs": [
+          "al-s06"
+        ],
+        "disposition": "service_or_team_label_not_identified_individual_position"
+      },
+      {
+        "occurrence": "Capital Project Manager",
+        "source_refs": [
+          "al-s08"
+        ],
+        "disposition": "exclude_as_position_evidence_procurement_subject"
+      },
+      {
+        "occurrence": "Deputy Mayor, Public Officer, councillor pool",
+        "source_refs": [],
+        "disposition": "baseline_gpo-0043_gpo-0045_gpo-0046_unchanged_outside_selected_mechanism"
+      },
+      {
+        "occurrence": "Named officeholders, report authors, contact people and supplier individuals",
+        "source_refs": [
+          "al-s02",
+          "al-s08"
+        ],
+        "disposition": "exclude_holder_and_person_collection"
+      }
+    ],
+    "counts": {
+      "reused_catalogue_positions_for_comparison": 2,
+      "role_capacity_candidates": 1,
+      "new_catalogue_positions": 0,
+      "canonical_identities_resolved": 0,
+      "whole_institution_coverage_claimed": false
+    }
+  },
+  "recommendations": [
+    {
+      "decision_id": "AL1",
+      "outcome": "Accept the partial procurement pathway as evidence-tiered research",
+      "rationale": "It separates published procedure, official statutory guidance, missing operative delegation and a historical reported exercise.",
+      "finding_refs": [
+        "al-f01",
+        "al-f02",
+        "al-f03",
+        "al-f04",
+        "al-f05",
+        "al-f06",
+        "al-f07"
+      ],
+      "evidence": [
+        {
+          "source_id": "al-s04",
+          "locator": "pp26,30–31"
+        },
+        {
+          "source_id": "al-s05",
+          "locator": "Unauthorised communications and lobbying"
+        },
+        {
+          "source_id": "al-s07",
+          "locator": "1 December 2023"
+        }
+      ],
+      "approval_actor": null,
+      "applied": false
+    },
+    {
+      "decision_id": "AL2",
+      "outcome": "Accept contextual CEO to General Manager correspondence only",
+      "rationale": "Albury uses both labels in the same delegation explanation; that supports navigation, not a legally established continuous identity.",
+      "finding_refs": [
+        "al-f01"
+      ],
+      "evidence": [
+        {
+          "source_id": "al-s01",
+          "locator": "Main description"
+        }
+      ],
+      "approval_actor": null,
+      "applied": false
+    },
+    {
+      "decision_id": "AL3",
+      "outcome": "Retain Tender/Quote Coordinator as a bounded capacity candidate",
+      "rationale": "An explicit procedural capacity adds operational coverage without inventing an employed office or holder.",
+      "finding_refs": [
+        "al-f04",
+        "al-f08"
+      ],
+      "evidence": [
+        {
+          "source_id": "al-s05",
+          "locator": "Unauthorised communications and lobbying"
+        }
+      ],
+      "approval_actor": null,
+      "applied": false
+    },
+    {
+      "decision_id": "AL4",
+      "outcome": "Retain operative authority and temporal verification gaps",
+      "rationale": "No CEO monetary ceiling, procurement subdelegate, legal effective interval, current statutory certification or historical decision validity can be established from the read sources alone.",
+      "finding_refs": [
+        "al-f01",
+        "al-f02",
+        "al-f03",
+        "al-f07",
+        "al-f09"
+      ],
+      "evidence": [
+        {
+          "source_id": "al-s02",
+          "locator": "p5 attachment DOC24/266857"
+        },
+        {
+          "source_id": "al-s03",
+          "locator": "How to use the Guidelines"
+        }
+      ],
+      "approval_actor": null,
+      "applied": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "al-gap-1",
+      "question": "What exact procurement functions, limits and dates were delegated to CEO, and did the proposed December 2024 text become operative unchanged?",
+      "next_evidence": "Adopted instrument URI4406005; 9 December 2024 CM13.11 resolution/minutes; relevant 27 November 2023 tendering resolution and amendments/revocations.",
+      "reopening_trigger": "Readable official instrument and adopting resolution, or user-supplied copies, available without outreach.",
+      "blocks": [
+        "CEO dollar ceiling",
+        "operative grant",
+        "effective period"
+      ],
+      "outreach_allowed": false
+    },
+    {
+      "id": "al-gap-2",
+      "question": "Who, by role or capacity, can exercise specific staff procurement functions?",
+      "next_evidence": "Published CEO subdelegation register, financial delegations, procurement manual and contract-management procedure for the relevant date.",
+      "reopening_trigger": "Role-specific dated instruments become available.",
+      "blocks": [
+        "staff approval and signature chain",
+        "coordinator underlying job identity"
+      ],
+      "outreach_allowed": false
+    },
+    {
+      "id": "al-gap-3",
+      "question": "What are the applicable direct statutory provisions and all exceptions at the research date and at the historical exercise date?",
+      "next_evidence": "Official point-in-time Local Government Act ss55,55A,334,335,377,378,380 and Local Government (General) Regulation 2021 Part7, including history.",
+      "reopening_trigger": "Official legal text is readable for the selected dates.",
+      "blocks": [
+        "direct_law_verification",
+        "unqualified_current_legal_claims"
+      ],
+      "outreach_allowed": false
+    },
+    {
+      "id": "al-gap-4",
+      "question": "Can the reported Melrose Park award be verified against the actual decision record?",
+      "next_evidence": "27 November 2023 minutes/resolution, tender assessment report and disclosed contract record.",
+      "reopening_trigger": "Public decision/contract record accessible.",
+      "blocks": [
+        "decision_record_verified_exercise",
+        "actual evaluation/signature attribution"
+      ],
+      "outreach_allowed": false
+    },
+    {
+      "id": "al-gap-5",
+      "question": "How does Albury's operative procurement policy incorporate or interact with July 2026 guidance?",
+      "next_evidence": "Readable adopted policy DocumentViewer DocID3315025 and later reviews/version history.",
+      "reopening_trigger": "Policy body and version control available.",
+      "blocks": [
+        "policy_version_reconciliation"
+      ],
+      "outreach_allowed": false
+    }
+  ],
+  "failed_routes": [
+    {
+      "url": "https://eservice.alburycity.nsw.gov.au/ACCPublicDocs/RecordURI?URI=4406005",
+      "observed_on": "2026-10-14",
+      "result": "Web returned HTTP 403; browser navigation timed out; read-only direct retrieval timed out after 25 seconds; parent web retry returned an internal error",
+      "content_read": false
+    },
+    {
+      "url": "https://eservice.alburycity.nsw.gov.au/ACCPublicDocs/DocumentViewer.aspx?DocID=3315025",
+      "observed_on": "2026-10-14",
+      "result": "Web returned HTTP 403",
+      "content_read": false
+    },
+    {
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-1993-030",
+      "observed_on": "2026-10-14",
+      "result": "Web returned HTTP 403",
+      "content_read": false
+    },
+    {
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2026-10-14/act-1993-030",
+      "observed_on": "2026-10-14",
+      "result": "Web route unavailable and direct retrieval returned HTTP 403",
+      "content_read": false
+    },
+    {
+      "url": "https://legislation.nsw.gov.au/view/whole/pdf/inforce/2025-10-22/act-1993-030",
+      "observed_on": "2026-10-14",
+      "result": "Search snippet available but full open returned HTTP 403; snippet not used to settle the law",
+      "content_read": false
+    },
+    {
+      "url": "https://docspublished.com.au/alburycity",
+      "observed_on": "2026-10-14",
+      "result": "Web returned an empty JavaScript shell; browser navigation timed out",
+      "content_read": false
+    },
+    {
+      "url": "https://alburycity.docassembler.com.au/",
+      "observed_on": "2026-10-14",
+      "result": "Web returned a JavaScript shell; the discovered agenda PDF was accessible via an indexed official route",
+      "content_read": false
+    }
+  ],
+  "boundaries": {
+    "canonical_ontology_changed": false,
+    "catalogue_changed": false,
+    "database_writes": false,
+    "source_bytes_archived": false,
+    "holders_retained": false,
+    "aliases_approved": [],
+    "same_as_edges_created": 0,
+    "actual_assignments_created": 0,
+    "operative_authority_edges_applied": 0,
+    "approval_actor": null,
+    "holds_released": [],
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "existing_applications_changed": false
+  }
+}

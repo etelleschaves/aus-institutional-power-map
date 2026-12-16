@@ -1,0 +1,44 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:26:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission event review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-f5d257e84f315af0bff6c67289356b66",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-58cd39fbd30256b49af6e2b391ed717e",
+      "expected_candidate_sha256": "e26242cf4eb121f01b15d3b223d2bf5c47f434e738a5e4a09e5df153208d86b1",
+      "participants": [
+        {
+          "entity_id": "ent-561f3071c3485b49a2f623ee519cb7f8",
+          "role": "submitter"
+        }
+      ],
+      "queue_item_id": "rev-2e179ed3e36a53a182f4faad81d163a4",
+      "rationale": "Create the event stated by the official institutional submission.",
+      "reform_ids": [
+        "ent-20a594711c355c6fa0f906f7dc8d25d0"
+      ],
+      "source_external_key": "submission:cfa-australia:performance-test-2026",
+      "source_record_id": "srec-01765dcab5285604a51b5cff25025c23"
+    }
+  ],
+  "generated_at": "2026-09-16T18:20:00Z",
+  "ingest_run_id": "run-aa52df7324a452e582bcb1d797d44963",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "cfa-australia-performance-test-submission-2026",
+  "status": "approved"
+}

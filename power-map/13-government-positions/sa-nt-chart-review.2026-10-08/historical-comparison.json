@@ -1,0 +1,51 @@
+{
+  "recorded_on": "2026-10-08",
+  "scope": "Fresh reads of the two historical HTML executive-team sections underlying the six selected SA descriptions. Neither is a current establishment inventory.",
+  "holders_retained": false,
+  "sources": [
+    {
+      "id": "hist-sa-dpc-2025",
+      "url": "https://www.dpc.sa.gov.au/resources-and-publications/annual-reports/2024-25-annual-report/overview-about-the-agency",
+      "title": "Overview about the agency - 2024-25 Annual Report",
+      "publisher": "Department of the Premier and Cabinet, South Australia",
+      "access_state": "html_read",
+      "method": "web",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "locator": "Our executive team subsection, its opening as-at statement and selected deputy, operations and policy labels.",
+      "date_observations": [{"kind": "executive_team_as_at", "value": "2025-06-30", "basis": "Explicit date introducing the executive-team list, not the page footer."}],
+      "supports_position_ids": ["gpo-0243", "gpo-0244", "gpo-0245"],
+      "finding": "The historical executive-team section still supports the inherited deputy, operations and scoped policy labels. Chair suffixes belong to the executive-team context and do not independently establish another departmental or board office.",
+      "limits": "Same source route as the original catalogue, read again. Not independent-source corroboration, an authenticated 2025 capture, current occupancy, continuity or legal identity. Personal names and unrelated executive rows are excluded. No PDF or visual chart inspection is claimed."
+    },
+    {
+      "id": "hist-sa-dtf-2025",
+      "url": "https://www.treasury.sa.gov.au/about/Corporate-publications/annual-reports-html/annual-report-2024-25",
+      "title": "Annual Report 2024-25 - executive-team section",
+      "publisher": "Department of Treasury and Finance, South Australia",
+      "access_state": "html_read",
+      "method": "web",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "locator": "Our Executive team subsection, opening as-of statement, selected deputy/COO, accounting and budget entries, and double-asterisk footnote.",
+      "date_observations": [{"kind": "executive_team_as_at", "value": "2025-06-30", "basis": "Explicit date introducing the executive-team list, not the observation date."}],
+      "supports_position_ids": ["gpo-0247", "gpo-0248", "gpo-0249"],
+      "finding": "The historical section combines deputy and operations wording in one entry, with an Acting footnote marked after the deputy component. The accounting and budget role labels remain separately published.",
+      "limits": "The combined entry does not establish permanent legal unity, a single enduring seat or a future split. Same route re-read, not independent corroboration or current establishment. Person values, remuneration and other report topics excluded. No PDF or visual chart inspection is claimed."
+    }
+  ],
+  "qualifier_observation": {
+    "position_id": "gpo-0247",
+    "source_id": "hist-sa-dtf-2025",
+    "published_role_text": "Deputy Under Treasurer** and Chief Operating Officer",
+    "footnote": "** Acting",
+    "qualifier_scope": "Marker follows the deputy component in the published entry; do not silently extend or remove it.",
+    "inherited_treatment": "The frozen record retained a combined title but excluded the acting marker, expressly recording that limitation.",
+    "proposed_treatment": "Preserve the inherited record and carry the qualifier into this comparison. Any future amended description requires separate review; no rewrite or permanence inference is applied.",
+    "applied": false,
+    "identity_outcome": null
+  },
+  "catalogue_changed": false,
+  "identity_cases_decided": 0,
+  "approval_status": "pending_user_review"
+}

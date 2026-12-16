@@ -1,0 +1,180 @@
+{
+  "sample_id": "clinical-operational-leadership-batch-15",
+  "observed_on": "2026-10-07",
+  "universe_status": "bounded_role_selection_not_exhaustive",
+  "national_completion_percentage": null,
+  "jurisdiction_completeness": "unknown",
+  "rows": [
+    {
+      "id": "cls-0001",
+      "institution_key": "act_canberra_hospital",
+      "label": "Canberra Hospital",
+      "jurisdiction_id": "ACT",
+      "context_id": "gpb-0265",
+      "context_action": "add",
+      "scope_level": "hospital_site",
+      "related_provider_context_id": "gpb-0256",
+      "role_budget": [
+        "hospital_site_manager",
+        "hospital_site_medical_director"
+      ],
+      "position_ids": [
+        "gpo-0499",
+        "gpo-0500"
+      ],
+      "observation_ids": [
+        "cro-0001",
+        "cro-0002"
+      ],
+      "source_ids": [
+        "b15-health-chs-structure",
+        "b15-health-chs-about",
+        "b15-health-chs-governance",
+        "b15-health-canberra-location-attempt",
+        "b15-health-chs-locations-attempt"
+      ],
+      "scope_source_ids": [
+        "b15-health-chs-about",
+        "b15-health-chs-governance"
+      ],
+      "disposition": "full_sample",
+      "canonical_entity_id": null,
+      "gaps": [
+        "Full sample means only the selected role budget is evidenced, not complete or current staffing, legal establishment or a census.",
+        "Canberra Hospital is a named public hospital service-site context within CHS, not the CHS provider itself, North Canberra Hospital, University of Canberra Hospital or the endorsed charity. No separate legal personality, geographic jurisdiction or authority edge is asserted. Two location routes failed; readable About and Governance HTML supplies the bounded context.",
+        "Inherited institutional and role records are unchanged. Subordinate roles, permanent capacities, currentness and legal authority remain outside this sample."
+      ]
+    },
+    {
+      "id": "cls-0002",
+      "institution_key": "qld_cairns_hhs",
+      "label": "Cairns and Hinterland Hospital and Health Service",
+      "jurisdiction_id": "QLD",
+      "context_id": "gpb-0255",
+      "context_action": "reuse",
+      "scope_level": "health_service_provider",
+      "related_provider_context_id": null,
+      "role_budget": [
+        "provider_medical_leader"
+      ],
+      "position_ids": [
+        "gpo-0501"
+      ],
+      "observation_ids": [
+        "cro-0003"
+      ],
+      "source_ids": [
+        "b15-health-cairns-structure",
+        "b15-health-cairns-board"
+      ],
+      "scope_source_ids": [
+        "b15-health-cairns-board"
+      ],
+      "disposition": "full_sample",
+      "canonical_entity_id": null,
+      "gaps": [
+        "Full sample means only the selected role budget is evidenced, not complete or current staffing, legal establishment or a census.",
+        "Provider-wide clinical leadership, not a Cairns Hospital site position, jurisdiction-wide health officer or provider chief executive. The displayed vacancy marker is not retained as status. Clinical-director mapping does not imply equal authority with other clinical leadership titles.",
+        "Inherited institutional and role records are unchanged. Subordinate roles, permanent capacities, currentness and legal authority remain outside this sample."
+      ]
+    },
+    {
+      "id": "cls-0003",
+      "institution_key": "vic_rch",
+      "label": "The Royal Children's Hospital",
+      "jurisdiction_id": "VIC",
+      "context_id": "gpb-0254",
+      "context_action": "reuse",
+      "scope_level": "hospital_institution",
+      "related_provider_context_id": null,
+      "role_budget": [
+        "hospital_nursing_leader"
+      ],
+      "position_ids": [
+        "gpo-0502"
+      ],
+      "observation_ids": [
+        "cro-0004"
+      ],
+      "source_ids": [
+        "b15-health-rch-executive",
+        "b15-health-rch-about"
+      ],
+      "scope_source_ids": [
+        "b15-health-rch-about"
+      ],
+      "disposition": "full_sample",
+      "canonical_entity_id": null,
+      "gaps": [
+        "Full sample means only the selected role budget is evidenced, not complete or current staffing, legal establishment or a census.",
+        "One published compound description, not two inferred posts. Older biography wording adding Allied Health is excluded. Hospital-institution scope, not foundation, campus-partner or private-building-company leadership. Broad analytical clinical-leadership grouping does not equate medical and nursing powers.",
+        "Inherited institutional and role records are unchanged. Subordinate roles, permanent capacities, currentness and legal authority remain outside this sample."
+      ]
+    },
+    {
+      "id": "cls-0004",
+      "institution_key": "act_fire_rescue",
+      "label": "ACT Fire & Rescue",
+      "jurisdiction_id": "ACT",
+      "context_id": "gpb-0264",
+      "context_action": "reuse",
+      "scope_level": "service_operational_portfolio",
+      "related_provider_context_id": null,
+      "role_budget": [
+        "fire_operations_leader"
+      ],
+      "position_ids": [
+        "gpo-0503"
+      ],
+      "observation_ids": [
+        "cro-0005"
+      ],
+      "source_ids": [
+        "b15-emergency-act-structure",
+        "b15-emergency-act-public-context"
+      ],
+      "scope_source_ids": [
+        "b15-emergency-act-public-context"
+      ],
+      "disposition": "full_sample",
+      "canonical_entity_id": null,
+      "gaps": [
+        "Full sample means only the selected role budget is evidenced, not complete or current staffing, legal establishment or a census.",
+        "Exact title Superintendent is retained; Operations is a separately displayed portfolio recorded in the linked role observation. Other same-titled portfolios are not combined or counted. This is not the Chief Officer, an ESA-wide post, a station commander or an incident-command assignment. Structure dated 23 September 2026 is not a role-validity date.",
+        "Inherited institutional and role records are unchanged. Subordinate roles, permanent capacities, currentness and legal authority remain outside this sample."
+      ]
+    },
+    {
+      "id": "cls-0005",
+      "institution_key": "qld_qas",
+      "label": "Queensland Ambulance Service",
+      "jurisdiction_id": "QLD",
+      "context_id": "gpb-0262",
+      "context_action": "reuse",
+      "scope_level": "service_operational_portfolio",
+      "related_provider_context_id": null,
+      "role_budget": [
+        "ambulance_operations_leader"
+      ],
+      "position_ids": [
+        "gpo-0504"
+      ],
+      "observation_ids": [
+        "cro-0006"
+      ],
+      "source_ids": [
+        "b15-emergency-qas-structure"
+      ],
+      "scope_source_ids": [
+        "b15-emergency-qas-structure"
+      ],
+      "disposition": "full_sample",
+      "canonical_entity_id": null,
+      "gaps": [
+        "Full sample means only the selected role budget is evidenced, not complete or current staffing, legal establishment or a census.",
+        "Whole heading retained without importing the neighbouring southern position's acting prefix. This is a multi-region operational portfolio, not a single region, geographic jurisdiction, agency head or station role. The portfolio substring is analytical extraction from the exact heading, not a separately published unit or new organisational body.",
+        "Inherited institutional and role records are unchanged. Subordinate roles, permanent capacities, currentness and legal authority remain outside this sample."
+      ]
+    }
+  ]
+}

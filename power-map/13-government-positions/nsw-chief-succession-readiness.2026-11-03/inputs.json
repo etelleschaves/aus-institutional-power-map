@@ -1,0 +1,273 @@
+{
+  "recorded_on": "2026-11-03",
+  "local_inputs": {
+    "handover": {
+      "path": "power-map/Project_handover_dot_zbr.2026-11-02.md",
+      "sha256": "fc32fb42b5c01bf1b8de0e13878ac38fa1bc0e7cd34ff856987957b72533c692",
+      "locator": "section 7 continuation priorities; section 9 gates"
+    },
+    "acceptance": {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+      "locator": "/rows/0"
+    },
+    "study": {
+      "path": "power-map/13-government-positions/court-albury-instruments.2026-10-14/nsw-local-court/findings.json",
+      "sha256": "b3baa709cd5a67dc61fe4aa46c234a6953fcb9cf0ede6460f6e2937060d3ea29",
+      "locator": "/recommendations/0; /sources; /findings"
+    },
+    "catalogue": {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "locator": "/positions/317; /bodies gpb-0160"
+    },
+    "export": {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/canonical-snapshot.json",
+      "sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483",
+      "locator": "/tables/entities; /tables/entity_aliases; /tables/external_identifiers"
+    },
+    "identity": {
+      "path": "power-map/00-governance/Identity_and_review_workflow.md",
+      "sha256": "cc34bc05519db50539749b8bd95a7528025b5ba7b3ad9c2f93011e18194780a6",
+      "locator": "Identity rules; Automated resolution; Batch adjudication"
+    },
+    "assertions": {
+      "path": "power-map/00-governance/Assertion_and_evidence_policy.md",
+      "sha256": "99cd6e98bced98a8d7addb6c19fbbcef7781483727ca49456a695e8058d69311",
+      "locator": "Assertion types and review states"
+    },
+    "vocabulary": {
+      "path": "power-map/01-ontology/controlled-vocabulary.v0.2.0.json",
+      "sha256": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609",
+      "locator": "/predicates SUCCEEDS"
+    },
+    "relationship_schema": {
+      "path": "power-map/01-ontology/schemas/relationship.schema.v0.2.0.json",
+      "sha256": "ed60212e8fe41980cf4a58bb7ddb11c00e0d37502f01a0a319d8c1e0cc4f57ec",
+      "locator": "/properties"
+    },
+    "catalogue_schema": {
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/schema.json",
+      "sha256": "64898b6056d2afa21747e5f67d613bd2547510085191cf46190f4480f38c2ced",
+      "locator": "/properties/positions/items"
+    },
+    "continuity_schema": {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/continuity-schema.v0.2.0.json",
+      "sha256": "451331feb64bd40b3fdc492c1f6a2a3175fc357a2c2f2e8548c68dd0bfc4d419",
+      "locator": "/properties/proposals/items"
+    },
+    "continuity_queue": {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/continuity-proposals.v0.2.0.json",
+      "sha256": "1533ecaa02823130c24b3064e962324d4a145821dca882fc6ac9c2832d67e7ac",
+      "locator": "/proposals"
+    },
+    "endpoint_exception": {
+      "path": "power-map/00-governance/Appointments_reviewed_endpoint_exception.2026-10-01.md",
+      "sha256": "fa7d90ca45efdccae762a2e1e36cb48350e1df0844d85ceab1e85cbb54f397a4",
+      "locator": "Bounded 36-row pilot; other batches retain baseline rule"
+    },
+    "release": {
+      "path": "power-map/01-ontology/releases/ontology-release.v0.3.0.json",
+      "sha256": "18c5b4364d2516e27fc694655b7d6a314cece64f02be0f56aae48fa9ab2d3d8e",
+      "locator": "/components"
+    },
+    "authority": {
+      "path": "power-map/00-governance/delegated-research-auto-approval.2026-11-03.json",
+      "sha256": "8cbddf319b47788b9d2c8956fea2ee32a94a5c8a817fbb6c7aa15ed542972ec4",
+      "locator": "whole record"
+    }
+  },
+  "accepted_scope_snapshot": {
+    "decision_id": "LCF1",
+    "study_ref": {
+      "path": "power-map/13-government-positions/court-albury-instruments.2026-10-14/nsw-local-court/findings.json",
+      "sha256": "b3baa709cd5a67dc61fe4aa46c234a6953fcb9cf0ede6460f6e2937060d3ea29",
+      "pointer": "/recommendations/0"
+    },
+    "status": "accepted_bounded_research",
+    "user_decision": "accepted",
+    "approval_actor": "user",
+    "recorded_on": "2026-10-14",
+    "accepted_scope": "For research identity across 28 March 2026, distinguish the abolished Chief Magistrate office from the new Chief Judge office and describe the latter as its related successor. Accept the evidence-backed transition date for this comparison only. Do not merge identities, create or admit records, apply a canonical successor edge or populate operational validity fields.",
+    "research_status": "resolved_bounded_chief_office_comparison",
+    "source_unresolved_snapshot": [
+      "LCF-G1 later compilation metadata mismatch remains outside the immediate transition comparison.",
+      "No individual occupancy, appointment eligibility, rights or litigation outcome certified.",
+      "Canonical matching/application, registry function chains, Commonwealth arrangements and candidate admissions remain separate."
+    ],
+    "retained_unresolved": [
+      "LCF-G1 later compilation metadata mismatch remains outside the immediate transition comparison.",
+      "No individual occupancy, appointment eligibility, rights or litigation outcome certified.",
+      "Canonical matching/application, registry function chains, Commonwealth arrangements and candidate admissions remain separate."
+    ],
+    "reconsideration_trigger": "Reopen if an authoritative correction, court interpretation or additional operative instrument changes the scoped abolition, corresponding new-office appointment or 28 March commencement analysis; otherwise a later unrelated amendment does not by itself reopen this historical comparison.",
+    "source_gaps_snapshot": [
+      {
+        "id": "LCF-G1",
+        "question": "Why does the post-transition status interval end 9 July 2026 while the all-title history records a 10 June 2026 version?",
+        "evidence": [
+          {
+            "source_id": "LCF-S4",
+            "locator": "Status Information"
+          },
+          {
+            "source_id": "LCF-S5",
+            "locator": "Table of versions and section 43 history note"
+          }
+        ],
+        "disposition": "retain_later_compilation_metadata_discrepancy_without_reopening_scoped_transition",
+        "next_evidence": [
+          "Before relying on the compilation for dates after the March transition, verify the June/July editions and 2026 No 15 Schedule 2.88."
+        ],
+        "reopening_trigger": "A future claim requires the law during the later June/July interval or evidence links the mismatch to section 14 or Schedule 4 Part 12."
+      },
+      {
+        "id": "LCF-G2",
+        "question": "Which registry, Commonwealth and candidate-admission questions remain?",
+        "disposition": "carry_forward_LC_RG2_to_LC_RG4_unchanged",
+        "source_ref": "LCF-REVIEW",
+        "source_pointers": [
+          "/gaps/1",
+          "/gaps/2",
+          "/gaps/3"
+        ],
+        "reopening_trigger": "A separately bounded authority or admission task obtains its operative instruments."
+      }
+    ],
+    "gap_dispositions": [
+      {
+        "gap_id": "LCF-G1",
+        "current_status": "retain_later_compilation_metadata_discrepancy_without_reopening_scoped_transition",
+        "substantive_gap_closed": false
+      },
+      {
+        "gap_id": "LCF-G2",
+        "current_status": "carry_forward_LC_RG2_to_LC_RG4_unchanged",
+        "substantive_gap_closed": false
+      }
+    ],
+    "retained_source_limits": [
+      {
+        "source_id": "LCF-S1",
+        "edition": "As-made enacted Act; assented 28 October 2025; 57 PDF pages",
+        "access_status": "official_register_search_link_downloaded_and_pdf_text_read",
+        "visual_status": "PDF pages 2-8 visually inspected as rendered images; cover plus printed pages 2-7",
+        "limits": "Enactment now read directly, not inferred from a passed Bill. Selected office-transition clauses only; no comprehensive assessment of all consequential amendments, powers or individual rights."
+      },
+      {
+        "source_id": "LCF-S2",
+        "edition": "2026 No 82; signed 11 March 2026; published LW 13 March 2026; one PDF page",
+        "access_status": "official_register_search_link_downloaded_and_pdf_text_read",
+        "visual_status": "Complete single page inspected in browser and local rendered image",
+        "limits": "Commences Schedule 1 and Schedule 2 other than Schedule 2.5 and 2.40. Does not commence every consequential amendment or establish any person's occupancy."
+      },
+      {
+        "source_id": "LCF-S3",
+        "edition": "Visible status: historical version 28 October 2025 to 27 March 2026; official search requested 27 March 2026",
+        "access_status": "ordinary_official_browser_html_read",
+        "visual_status": "not_required_html; visible DOM passages and status read",
+        "limits": "The historical compilation carries an editorial note: clause 10(2), inadvertently omitted when a 2010 amendment inserted clause 10(2A), was restored in this version on 15 April 2026. This is not treated as a new 2026 office event. File-last-modified field says 13 March 2026; retain these different metadata fields without equating them."
+      },
+      {
+        "source_id": "LCF-S4",
+        "edition": "Visible status: historical version 28 March 2026 to 9 July 2026; file last modified 6 May 2026",
+        "access_status": "ordinary_official_browser_html_read",
+        "visual_status": "not_required_html; visible DOM passages and status read",
+        "limits": "The status interval is reported as displayed, not independently certified through 9 July. The separate all-title history table gives a later 10 June amendment, whose section-level entry concerns section 43. This metadata mismatch is retained as LCF-G1; it does not change the read 28 March office provisions or establish current-law completeness."
+      },
+      {
+        "source_id": "LCF-S5",
+        "edition": "All-title history observed from historical-version route; includes later 2026 amendments",
+        "access_status": "ordinary_official_browser_html_read_with_history_panels_expanded",
+        "visual_status": "not_required_html",
+        "limits": "Page expressly describes a consolidated list of all history notes, not a frozen March history. Later entries cannot be read as intervening pre-transition changes. Use actual version-status and provision text for the immediate comparison."
+      }
+    ],
+    "catalogue_applied": false,
+    "canonical_applied": false,
+    "continuity_queue_applied": false,
+    "global_holds_released": []
+  },
+  "inherited_sources": [
+    {
+      "id": "LCF-S1",
+      "url": "https://legislation.nsw.gov.au/view/pdf/asmade/act-2025-61",
+      "title": "Local Court and Bail Legislation Amendment Act 2025 No 61",
+      "observed_on": "2026-10-14",
+      "edition": "As-made enacted Act; assented 28 October 2025; 57 PDF pages",
+      "access_status": "official_register_search_link_downloaded_and_pdf_text_read",
+      "visual_status": "PDF pages 2-8 visually inspected as rendered images; cover plus printed pages 2-7",
+      "sha256": "9cdced903cefdd8d6133a6b3638bd1f403fa9b932fae39a327cca24914051989",
+      "research_copy_path": "<local-downloads>/act-2025-61.pdf",
+      "inspected_locators": [
+        "Enacted cover and assent statement, PDF page 2",
+        "Section 2, printed page 2 / PDF page 3",
+        "Schedule 1 items 1-20, printed pages 3-7 / PDF pages 4-8; especially inserted Schedule 4 Part 12 clauses 22-30"
+      ],
+      "limits": "Enactment now read directly, not inferred from a passed Bill. Selected office-transition clauses only; no comprehensive assessment of all consequential amendments, powers or individual rights."
+    },
+    {
+      "id": "LCF-S2",
+      "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2026-82",
+      "title": "Commencement Proclamation under the Local Court and Bail Legislation Amendment Act 2025 No 61",
+      "observed_on": "2026-10-14",
+      "edition": "2026 No 82; signed 11 March 2026; published LW 13 March 2026; one PDF page",
+      "access_status": "official_register_search_link_downloaded_and_pdf_text_read",
+      "visual_status": "Complete single page inspected in browser and local rendered image",
+      "sha256": "75bd5317d28cb90c578385c56c14a2c992806cd0b549eb07acfe8f3e41576c78",
+      "research_copy_path": "<local-downloads>/sl-2026-82.pdf",
+      "inspected_locators": [
+        "Enabling section 2(b), appointment of 28 March 2026, paragraphs (a)-(b), signature-date line and publication footer"
+      ],
+      "limits": "Commences Schedule 1 and Schedule 2 other than Schedule 2.5 and 2.40. Does not commence every consequential amendment or establish any person's occupancy."
+    },
+    {
+      "id": "LCF-S3",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2025-10-28/act-2007-093",
+      "title": "Local Court Act 2007 No 93 before the transition",
+      "observed_on": "2026-10-14",
+      "edition": "Visible status: historical version 28 October 2025 to 27 March 2026; official search requested 27 March 2026",
+      "access_status": "ordinary_official_browser_html_read",
+      "visual_status": "not_required_html; visible DOM passages and status read",
+      "inspected_locators": [
+        "Status Information: version interval, provisions in force, uncommenced Schedule 1, editorial correction",
+        "Section 14",
+        "Schedule 1 Part 2 clauses 10-10B",
+        "Schedule 4 contents through Part 11; Part 12 absent"
+      ],
+      "limits": "The historical compilation carries an editorial note: clause 10(2), inadvertently omitted when a 2010 amendment inserted clause 10(2A), was restored in this version on 15 April 2026. This is not treated as a new 2026 office event. File-last-modified field says 13 March 2026; retain these different metadata fields without equating them."
+    },
+    {
+      "id": "LCF-S4",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2026-03-28/act-2007-093",
+      "title": "Local Court Act 2007 No 93 at the transition",
+      "observed_on": "2026-10-14",
+      "edition": "Visible status: historical version 28 March 2026 to 9 July 2026; file last modified 6 May 2026",
+      "access_status": "ordinary_official_browser_html_read",
+      "visual_status": "not_required_html; visible DOM passages and status read",
+      "inspected_locators": [
+        "Status Information",
+        "Section 14",
+        "Schedule 4 Part 12 clauses 22-30"
+      ],
+      "limits": "The status interval is reported as displayed, not independently certified through 9 July. The separate all-title history table gives a later 10 June amendment, whose section-level entry concerns section 43. This metadata mismatch is retained as LCF-G1; it does not change the read 28 March office provisions or establish current-law completeness."
+    },
+    {
+      "id": "LCF-S5",
+      "url": "https://legislation.nsw.gov.au/view/html/inforce/2026-03-28/act-2007-093/lh",
+      "title": "Local Court Act 2007 legislative history",
+      "observed_on": "2026-10-14",
+      "edition": "All-title history observed from historical-version route; includes later 2026 amendments",
+      "access_status": "ordinary_official_browser_html_read_with_history_panels_expanded",
+      "visual_status": "not_required_html",
+      "inspected_locators": [
+        "Table of versions: 28 October 2025 and 28 March 2026 entries",
+        "Amending legislation: 2025 No 61, Schedule 1 commencement 28 March 2026 under 2026 (82); Schedule 3 assent commencement",
+        "History notes: section 14 and Schedules 1 and 4; later section 43 amendment by 2026 No 15"
+      ],
+      "limits": "Page expressly describes a consolidated list of all history notes, not a frozen March history. Later entries cannot be read as intervening pre-transition changes. Use actual version-status and provision text for the immediate comparison."
+    }
+  ],
+  "fresh_remote_retrievals": 0,
+  "source_note": "Prior source observations/visual checks are inherited, not repeated. No current-law audit, source capture or archive in this packet."
+}

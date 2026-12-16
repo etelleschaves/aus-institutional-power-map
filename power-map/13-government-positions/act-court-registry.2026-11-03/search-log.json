@@ -1,0 +1,46 @@
+{
+  "observed_on": "2026-11-03",
+  "method": "Web search discovery plus official register pages and selected official PDF texts. Search results alone were not treated as substantive proof.",
+  "queries": [
+    "site.legislation.act.gov.au Coroners Act 1997 chief coroner registrar magistrates court 8 9",
+    "site.courts.act.gov.au registrar coroners court direction records 2025",
+    "site.legislation.act.gov.au \"Coroners\" \"Deputy Registrar\" appointment",
+    "site.legislation.act.gov.au \"Court Procedures Act 2004\" \"registrar\" \"appointment\"",
+    "site.legislation.act.gov.au \"Magistrates Court Act 1930\" \"registrar\" \"appoint\"",
+    "site.legislation.act.gov.au \"Coroners\" \"11 (3)\" appointment registrar",
+    "site.courts.act.gov.au \"deputy registrars\" \"coroner\"",
+    "site.legislation.act.gov.au \"Magistrates Court\" \"Deputy Registrars\" \"Appointment\" \"2024\"",
+    "site.legislation.act.gov.au \"Coroners\" \"Registrar\" \"Notifiable instrument\"",
+    "\"Coroners\" \"deputy registrar\" \"appointment\" \"ACT\" -site:jade.io -site:legislation.act.gov.au",
+    "site.legislation.act.gov.au/ni/ \"Coroners\" \"11\" \"registrar\"",
+    "\"Coroners\" \"registrar\" appointment [domain filter: legislation.act.gov.au]",
+    "\"Coroner\" \"deputy registrar\" appointment [domain filter: courts.act.gov.au]"
+  ],
+  "inspected_routes": [
+    "Coroners Act current and R49/R50 versions; its instrument table",
+    "Magistrates Court Act current version and instrument table; no Deputy Registrar text match in returned table",
+    "Coroners Court overview, access-to-information and practice-direction pages (last two yielded no usable exercise record)",
+    "NI2024-323 official register and complete three-page extracted text",
+    "NI2019-766 official one-page instrument and register"
+  ],
+  "excluded_discovery": [
+    "Historical annual reviews and booklet title references do not themselves identify a s11(3) appointment; not advanced to substantive assertions.",
+    "Unrelated jurisdictions returned by broad searches were excluded.",
+    "NI2026-277 appeared as a registrar appointment lead; no current-holder record collected."
+  ],
+  "outcome": "No matched public exercise of s11(3) found within these searches. Search is not exhaustive, and older gazettes and every annual report were not examined.",
+  "access_limits": [
+    {
+      "action": "Read current Coroners Act HTML",
+      "outcome": "Only a three-line shell was returned; PDF text used instead."
+    },
+    {
+      "action": "Web PDF screenshots for R51 pp16-18 and R49 p18",
+      "outcome": "Tool returned reference identifiers without inspectable image payload in this runtime; no visual verification claimed."
+    },
+    {
+      "action": "Download R51 to /tmp/maw-act-coroners-r51.pdf",
+      "outcome": "Sandbox curl failed DNS resolution. Escalated attempt failed before process creation: exec-server transport disconnected. No PDF existed at the subsequent filesystem check. This was a transport failure, not an auto-review denial; no further retry attempted."
+    }
+  ]
+}

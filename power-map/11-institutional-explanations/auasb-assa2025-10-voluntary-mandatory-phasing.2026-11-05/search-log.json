@@ -1,0 +1,105 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site:legislation.gov.au \"ASSA 2025-10\"",
+    "site:auasb.gov.au \"ASSA 2025-10\" \"registered\""
+  ],
+  "query_calls": 1,
+  "unique_network_tool_calls": 4,
+  "source_operations": [
+    {
+      "url": "https://www.auasb.gov.au/media/02mpyfbh/assa2025-10_12-25.pdf",
+      "at_utc": "2026-11-05T15:44:47.315814+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable8pagePDF210lines,postedDecember2025amendment,authoritydated17December2025,paragraphs1\u20138. FooterAuthorisedVersionXXXXXXXXregisteredXX/XX/XXXXretained;notauthenticatedregisteredversion.No diagramvisual/redlineformatverification."
+    },
+    {
+      "url": "https://www.auasb.gov.au/media/nwdds2vc/assa2025-10_basisforconclusions_2025-12.pdf",
+      "at_utc": "2026-11-05T15:44:47.315963+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable6pagePDF100lines,December2025BasisforConclusions,paras1\u201312. Doesnotformpartstandard;reports17DecemberMeeting170approvalsubjectminoreditorialchanges,voluntaryphasing/resetanddirectorsdeclarationdeferred. No actualfuturemeetingororiginalsubmissionsverified."
+    },
+    {
+      "url": "https://auasb.gov.au/media/krqkb35v/assa-5010-timeline-for-audits-and-reviews-of-information-in-sustainability-reports-under-the-corporations-act-2001.pdf",
+      "at_utc": "2026-11-05T15:46:25.087794+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable11pagePDF340lines;compiledrepresentationprepared5January2026,compilationdate24December2025,F2026C00028registered15January2026;historyidentifiesF2025L01654registered23December2025/commenced24December2025. Cleanparas9\u201311matchgroupchanges;notaseparatelymadestandard/currententitycompliancecheck."
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2025L01654/asmade/details",
+      "at_utc": "2026-11-05T15:46:54.712427+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "outcome": "ToolURLnotaccessible,no body/authenticatedoriginstatus. StopdirectRegisterdetails/equivalentrecovery;registration/commencementdatesattributedtoissuercompilationhistory."
+    }
+  ],
+  "source_operations_count": 4,
+  "unique_original_targets": 4,
+  "readable_primary_publications": 3,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/F2025L01654/asmade/details",
+      "failure_type": "tool_inaccessible_no_status",
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "retry_count": 0,
+      "reason": "DirectRegisteramendmentdetailsunavailable;no alternateURL/body/formatrecovery."
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 1,
+  "requests_after_confirmed_failure": 0,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "registration_search_outcome": "Twoqueriesreturnedissuerpostedtext/compilation/news/agenda,notdirectRegisterrecord. CompilationidentifiedF2025L01654;directdetailsfetchfailed.Noinferenceofnonregistration.",
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/auasb-assa5010-original-assurance-phasing.2026-11-05/next-step.json",
+      "sha256": "858d66705b16b34d676a60d8c9eaab76ba828c288fa851b07dfbb8717843a4ad"
+    },
+    "stops_checked": 135,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 7,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": {
+      "at_utc": "2026-11-05T15:45:44.276913+00:00",
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domains_checked": [
+        "abcb.gov.au"
+      ],
+      "queries_do_not_target_stopped_sources": true
+    }
+  },
+  "coverage": "Two queries/onecall;four opens/threecalls, fourwebcalls total. Posted amendment and Basis read first; separately identified authorised issuer compilation supplies clean text/history. Direct Register details failed and was stopped. No alternate recovery, original submissions/Board minutes, historical Act or complete subsequent-amendment/entity survey. Future proposals discovered in search were not adopted."
+}

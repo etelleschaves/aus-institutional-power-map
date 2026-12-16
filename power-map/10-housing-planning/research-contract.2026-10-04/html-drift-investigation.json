@@ -1,0 +1,291 @@
+{
+  "schema_version": "0.1.0",
+  "investigated_at": "2026-10-04T11:39:59.027693+00:00",
+  "kind": "in_memory_metadata_investigation_not_archived_evidence_or_hold_release",
+  "actor": "assistant delegated metadata investigation; not an independent human review",
+  "execution_tool": {
+    "path": "tools/inspect_html_drift.py",
+    "sha256": "08350751b4b8af21b0a0d21ee491b8e97669bdeba5b6ea297578419bda494e29",
+    "offline_checks_passed": 9
+  },
+  "sealed_input_basis": [
+    {
+      "path": "scope-review.2026-10-03/source-inventory.proposed.json",
+      "sha256": "8840e4827e827c0766318de9eba9283c85809166cd9f3fb81d97146a218258aa"
+    },
+    {
+      "path": "capture-model-trial.2026-10-03/rights-preflight.json",
+      "sha256": "1533ae20c0a4e2bea1470f4f4c573432f549844d7fd93a6a23a82dd12358c39d"
+    },
+    {
+      "path": "capture-model-trial.2026-10-03/capture-receipt.json",
+      "sha256": "9fc01a851e83f6b08c7c59c5924fb5095d2ca1759ca02ebdfe237b8773366c9a"
+    }
+  ],
+  "method": {
+    "get_requests_per_url": 2,
+    "sequential": true,
+    "redirects": "refused",
+    "response_byte_cap": 8388608,
+    "source_bytes_retained": false,
+    "embedded_resources_fetched": false,
+    "scripts_executed": false,
+    "normalization": "UTF-8 strict; HTMLParser text with whitespace collapsed; comments and script/style/noscript/nav/header/footer omitted; all other text retained; links exact after HTML decoding and URL joining, without percent/plus rewriting",
+    "actual_get_requests": 4,
+    "full_page_text_retained": false,
+    "contact_information_retained": false,
+    "metadata_compaction": "Only hashes, counts, approved IDs, exact date-label assertions and paraphrased findings retained; no long source snippets or dynamic token values.",
+    "last_modified_headers_are_not_publication_dates": true
+  },
+  "records": [
+    {
+      "inventory_id": "X12",
+      "url": "https://www.planning.nsw.gov.au/plans-in-nsw/priority-growth-areas-and-precincts/waterloo-south",
+      "scope_role": "context_reference_proposed",
+      "historical_preflight": {
+        "checked_at": "2026-10-03T19:13:59.413397+00:00",
+        "sha256": "630e9354baa7c832cf96a98d94e16c3ba262d2385a6776657910b6ab4cc41b8a",
+        "byte_length": 25266,
+        "bytes_retained": false
+      },
+      "prior_capture_status": "capture_hold",
+      "prior_capture_error": "Preflight-to-capture content drift requires review",
+      "current_fetches": [
+        {
+          "checked_at": "2026-10-04T11:39:59.027914+00:00",
+          "method": "GET",
+          "http_status": 200,
+          "content_type": "text/html",
+          "etag": null,
+          "last_modified": "Sun, 04 Oct 2026 03:21:52 GMT",
+          "byte_length": 25266,
+          "sha256": "2e4702ddfc75f3de9ec6eb9f065ce7d46c97b531247c6399a8912db589aa15ac",
+          "status": "inspected_in_memory",
+          "attempt": 1,
+          "normalized_text_sha256": "0811c1883fa29d71d01a71196e0d59090f13d81067370954eac82cf3216cf63c",
+          "normalized_text_characters": 3235,
+          "normalized_links_sha256": "32c736183be298158162e334b4bef11ed777ef275aedf21c87e608c765d842ed",
+          "title": "Waterloo south | Planning",
+          "equals_historical_preflight_sha256": false
+        },
+        {
+          "checked_at": "2026-10-04T11:39:59.999703+00:00",
+          "method": "GET",
+          "http_status": 200,
+          "content_type": "text/html",
+          "etag": null,
+          "last_modified": "Sun, 04 Oct 2026 03:21:52 GMT",
+          "byte_length": 25266,
+          "sha256": "baaf19c5f395761dce277884068f08740510c6800175ebc1aeb357aed0516476",
+          "status": "inspected_in_memory",
+          "attempt": 2,
+          "normalized_text_sha256": "0811c1883fa29d71d01a71196e0d59090f13d81067370954eac82cf3216cf63c",
+          "normalized_text_characters": 3235,
+          "normalized_links_sha256": "c66f4ec3f18b9b292fe2040994899299ba1ef52d46e1949567891b22daeaa1ec",
+          "title": "Waterloo south | Planning",
+          "equals_historical_preflight_sha256": false
+        }
+      ],
+      "current_pair": {
+        "byte_identical": false,
+        "normalized_text_identical": true,
+        "normalized_link_metadata_identical": false,
+        "differing_character_spans": 50,
+        "all_changes_within_ignored_regions": false,
+        "changed_normalized_link_tuple_count": {
+          "minimum": 1,
+          "exact": null
+        },
+        "difference_reason": "Text equality under the declared normalization is established; URL/label metadata differs. Exact changed-link count/categories and the cause of changed bytes were not retained or proved. Do not call the changes non-substantive or merely dynamic tokens."
+      },
+      "hold_released": false,
+      "manual_rebaseline_required": true,
+      "manual_rebaseline_reason": "Review and explicitly accept a new exact snapshot under existing privacy/rights gates; current pair cannot reconstruct unretained historical drift.",
+      "later_2026_material": "Current normalized metadata detects references to a later 2026 proposal and the earlier 2022 planning proposal. Later-case material remains excluded except distinguishing cases; no later-case links followed, facts added or text archived."
+    },
+    {
+      "inventory_id": "X14",
+      "url": "https://www.planningportal.nsw.gov.au/ppr/finalisation/waterloo-estate-south",
+      "scope_role": "context_reference_proposed",
+      "historical_preflight": {
+        "checked_at": "2026-10-03T19:13:59.975471+00:00",
+        "sha256": "35ce2321963df83bca4f4afa23fe73f38e8304db0dcb9347807ea8fc4c74a0a0",
+        "byte_length": 61869,
+        "bytes_retained": false
+      },
+      "prior_capture_status": "capture_hold",
+      "prior_capture_error": "Preflight-to-capture content drift requires review",
+      "current_fetches": [
+        {
+          "checked_at": "2026-10-04T11:40:04.935447+00:00",
+          "method": "GET",
+          "http_status": 200,
+          "content_type": "text/html",
+          "etag": null,
+          "last_modified": "Sat, 03 Oct 2026 19:14:00 GMT",
+          "byte_length": 61869,
+          "sha256": "1ec5e712740386f8ae2810349de68f860168dff3409ff49841379908a97f0b9e",
+          "status": "inspected_in_memory",
+          "attempt": 1,
+          "normalized_text_sha256": "16f21a2d1c52f37e1f31e13012892d251e683c6a979ab4d523ff1441920bb463",
+          "normalized_text_characters": 11828,
+          "normalized_links_sha256": "ff2b02c32d76ac744084fadb449086b51b881bae0104cac73ac91ed752e29831",
+          "title": "Waterloo Estate (South) | Planning Portal - Department of Planning and Environment",
+          "equals_historical_preflight_sha256": false
+        },
+        {
+          "checked_at": "2026-10-04T11:40:06.024756+00:00",
+          "method": "GET",
+          "http_status": 200,
+          "content_type": "text/html",
+          "etag": null,
+          "last_modified": "Sat, 03 Oct 2026 19:14:00 GMT",
+          "byte_length": 61869,
+          "sha256": "898f53274106445fc3beee4c699441de14090e4af09fb4998b95bd40e78fe1a4",
+          "status": "inspected_in_memory",
+          "attempt": 2,
+          "normalized_text_sha256": "16f21a2d1c52f37e1f31e13012892d251e683c6a979ab4d523ff1441920bb463",
+          "normalized_text_characters": 11828,
+          "normalized_links_sha256": "b6dba0be0f44f236d4e8ef2d80ae5d7f3c00817bf2ee377c1cca87bc3c114980",
+          "title": "Waterloo Estate (South) | Planning Portal - Department of Planning and Environment",
+          "equals_historical_preflight_sha256": false
+        }
+      ],
+      "current_pair": {
+        "byte_identical": false,
+        "normalized_text_identical": true,
+        "normalized_link_metadata_identical": false,
+        "differing_character_spans": 22,
+        "all_changes_within_ignored_regions": false,
+        "changed_normalized_link_tuple_count": {
+          "minimum": 1,
+          "exact": null
+        },
+        "difference_reason": "Text equality under the declared normalization is established; URL/label metadata differs. Exact changed-link count/categories and the cause of changed bytes were not retained or proved. Do not call the changes non-substantive or merely dynamic tokens."
+      },
+      "hold_released": false,
+      "manual_rebaseline_required": true,
+      "manual_rebaseline_reason": "Review and explicitly accept a new exact snapshot under existing privacy/rights gates; current pair cannot reconstruct unretained historical drift.",
+      "document_url_reconciliation": [
+        {
+          "attempt": 1,
+          "current_distinct_document_urls": 119,
+          "sealed_portal_distinct_urls": 119,
+          "matched_sealed_urls": 119,
+          "matched_approved_primary_count": 32,
+          "matched_unselected_count": 87,
+          "missing_sealed_ids": [],
+          "unapproved_new_document_urls": [],
+          "approved_ids_present": [
+            "W01",
+            "W02",
+            "W03",
+            "W04",
+            "W05",
+            "W06",
+            "W07",
+            "W08",
+            "W09",
+            "W10",
+            "W11",
+            "W114",
+            "W115",
+            "W116",
+            "W117",
+            "W118",
+            "W119",
+            "W12",
+            "W13",
+            "W14",
+            "W15",
+            "W18",
+            "W20",
+            "W22",
+            "W23",
+            "W65",
+            "W72",
+            "W73",
+            "W74",
+            "W75",
+            "W76",
+            "W77"
+          ]
+        },
+        {
+          "attempt": 2,
+          "current_distinct_document_urls": 119,
+          "sealed_portal_distinct_urls": 119,
+          "matched_sealed_urls": 119,
+          "matched_approved_primary_count": 32,
+          "matched_unselected_count": 87,
+          "missing_sealed_ids": [],
+          "unapproved_new_document_urls": [],
+          "approved_ids_present": [
+            "W01",
+            "W02",
+            "W03",
+            "W04",
+            "W05",
+            "W06",
+            "W07",
+            "W08",
+            "W09",
+            "W10",
+            "W11",
+            "W114",
+            "W115",
+            "W116",
+            "W117",
+            "W118",
+            "W119",
+            "W12",
+            "W13",
+            "W14",
+            "W15",
+            "W18",
+            "W20",
+            "W22",
+            "W23",
+            "W65",
+            "W72",
+            "W73",
+            "W74",
+            "W75",
+            "W76",
+            "W77"
+          ]
+        }
+      ],
+      "approved_link_metadata_identical_across_current_pair": true,
+      "document_count_interpretation": "119 distinct published document URLs, not 119 verified distinct publications. All 32 approved primary URLs and 87 unselected URLs match the sealed inventory; no source-population expansion or attachment fetch occurred.",
+      "current_date_assertions": [
+        {
+          "location_label": "Exhibition Start-End Date",
+          "start": "03/03/2022",
+          "end": "30/04/2022",
+          "observation": "Present in both current normalized-text observations; retained as a source assertion, not an adjudicated event."
+        },
+        {
+          "location_label": "Previous exhibition dates",
+          "start": "03/03/2022",
+          "end": "29/04/2022",
+          "html_class": "field field-field-previous-exhibition-dates field-type-string-long field-label-hidden",
+          "observation": "Present in both current normalized-text observations and HTML field metadata; retained separately."
+        }
+      ],
+      "prior_narrative_date_assertion": {
+        "basis": "scope-review.2026-10-03/Source_feasibility_report.md, H2",
+        "asserted_interval": "3 March to 29 April 2022",
+        "status": "Earlier sealed report described this as portal narrative; current retained metadata confirms the 29 April interval under Previous exhibition dates, but did not isolate and retain a separate narrative sentence. No claimed fresh narrative re-verification."
+      },
+      "exhibition_date_disposition": "Retain structured and narrative assertions separately; date-field normalization is not adjudication. Original exhibition notice remains required; no closing date corrected here."
+    }
+  ],
+  "canonical_writes": 0,
+  "private_archive_writes": 0,
+  "archive_hold_releases": 0,
+  "source_population_changes": 0,
+  "historical_limit": "Old preflight and drift bytes were not retained. No historical content diff or non-substantive-drift conclusion is possible from hashes alone.",
+  "conclusion": "X12 and X14 remain content-drift holds. A manually reviewed, explicitly accepted new exact-byte baseline is still required under existing rights/privacy gates; current-pair normalized-text equality is not permission to overwrite the baseline or archive bytes.",
+  "further_authority_required": "Any renewed capture, historical-byte acquisition, additional network requests, or archive hold release requires its own scoped authorization and review."
+}

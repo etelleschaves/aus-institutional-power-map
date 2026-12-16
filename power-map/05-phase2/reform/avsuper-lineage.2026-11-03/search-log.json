@@ -1,0 +1,114 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "q": "\"AvSuper\" \"1 May 2024\" merger",
+      "domains": [
+        "australianretirementtrust.com.au"
+      ]
+    },
+    {
+      "q": "\"84421446069940\"",
+      "domains": [
+        "apra.gov.au"
+      ]
+    },
+    {
+      "q": "AvSuper merger significant event notice Growth MySuper 2024",
+      "domains": [
+        "australianretirementtrust.com.au",
+        "avsuper.com.au"
+      ]
+    },
+    {
+      "q": "\"AvSuper\" \"cancelled\" \"2024\"",
+      "domains": [
+        "apra.gov.au"
+      ]
+    },
+    {
+      "q": "\"AvSuper\" \"transfer\" \"2024\"",
+      "domains": [
+        "australianretirementtrust.com.au",
+        "avsuper.com.au"
+      ]
+    },
+    {
+      "q": "MySuper cancelled authorisations list",
+      "domains": [
+        "apra.gov.au"
+      ]
+    },
+    {
+      "q": "AvSuper \"1 May 2024\" \"Growth\"",
+      "domains": [
+        "australianretirementtrust.com.au",
+        "avsuper.com.au"
+      ]
+    },
+    {
+      "q": "AvSuper \"1 May 2024\" \"significant\"",
+      "domains": []
+    },
+    {
+      "q": "\"AvSuper\" \"Growth\" \"transfer\" \"2024\"",
+      "domains": []
+    },
+    {
+      "q": "\"AvSuper\" \"1 May 2024\"",
+      "domains": [
+        "australianretirementtrust.com.au"
+      ]
+    },
+    {
+      "q": "\"AvSuper\" \"2024\" \"financial statements\"",
+      "domains": [
+        "australianretirementtrust.com.au"
+      ]
+    }
+  ],
+  "coverage": "Bounded queries plus ART public media/governance/prescribed-information/annual-report navigation. Secondary snippets treated as leads only. No APRA cancellation record or product schedule located; not an exhaustive register search.",
+  "navigation": "Official annual-report index 2023\u201324 link29 supplied the financial PDF. Web reading preceded blocking HTML byte requests. Financial PDF was an independently identified public source and downloaded successfully in the same fixed retrieval batch.",
+  "technical_failures": [
+    {
+      "target": "https://www.avsuper.com.au/",
+      "reason": "Web fetch timeout",
+      "retried": false
+    },
+    {
+      "target": "https://cdne.australianretirementtrust.com.au/media/project/art/publicweb/pdfs/annual-reports/annual-report-2023-24.pdf",
+      "reason": "Web fetch timeout",
+      "retried": false
+    }
+  ],
+  "new_blocked_responses": [
+    {
+      "target": "https://www.australianretirementtrust.com.au/media-releases/art-and-avsuper-successfully-complete-merger",
+      "http_status": 200,
+      "classification": "blocking_response_not_source",
+      "reason": "Request unsuccessful / Incapsula response",
+      "path": "/tmp/maw-avsuper-20261103/completion.html",
+      "sha256": "c80120f88b2ef8d6ee18bb90b490935ffe0348bd3db7731483058dd95ec0de2f",
+      "bytes": 1163,
+      "response_completed_at": "2026-11-03T07:42:33.180905+00:00",
+      "retried": false,
+      "bypass_attempted": false
+    },
+    {
+      "target": "https://www.australianretirementtrust.com.au/about/annual-reports",
+      "http_status": 200,
+      "classification": "blocking_response_not_source",
+      "reason": "Request unsuccessful / Incapsula response",
+      "path": "/tmp/maw-avsuper-20261103/annual-index.html",
+      "sha256": "a960f29842cdbd264cb05f57f3a98d730d0a80550122dc2ec5f82fc719041df7",
+      "bytes": 1161,
+      "response_completed_at": "2026-11-03T07:42:33.941444+00:00",
+      "retried": false,
+      "bypass_attempted": false
+    }
+  ],
+  "prior_denied_or_failed_sources_requested": false,
+  "pending_or_uncertain_actions": false,
+  "outreach_upload_publication": false,
+  "render_warning": "Poppler emitted font-cache-write warnings, but both requested images were created, opened and inspected."
+}

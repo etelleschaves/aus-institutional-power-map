@@ -1,0 +1,29 @@
+{
+  "version": "0.1.0",
+  "status": "accepted_for_ingestion_staging_and_manifest_preparation",
+  "recorded_at": "2026-10-01T18:11:41Z",
+  "authorization_source": "Current conversation: user response to the recommended four-step sequence",
+  "user_instruction": "Approved, continue",
+  "approving_actor": "conversation user",
+  "named_manifest_reviewer": null,
+  "research_lock_sha256": "c8980dfc1b951e4cf0745a450ed93c7175b1cfa52b8218d38815bba31d5a92dc",
+  "plan_id": "aplan-d754af1a940b52ee9bcb50cf4e7db265",
+  "accepted_counts": {
+    "retain_intervals": 35,
+    "correct_intervals": 1,
+    "held_intervals": 6,
+    "same_person_groups": 4,
+    "body_choices": 5
+  },
+  "permissions": {
+    "record_research_acceptance": true,
+    "implement_and_test_ingestion": true,
+    "stage_unresolved_source_records_and_evidence": true,
+    "prepare_exact_change_manifest": true,
+    "canonical_apply": false,
+    "change_endpoint_identity_policy": false,
+    "site_deploy": false,
+    "mcp_deploy": false
+  },
+  "notes": "Approval accepts the researched recommendations, including leaving six intervals held. It is not attributed to coworker M, does not supply a named manifest reviewer, and is not the separate confirmation required to apply an exact database-change manifest. record_research_acceptance timestamp is the time this message was processed, not a claimed transport timestamp."
+}

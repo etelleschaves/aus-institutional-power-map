@@ -1,0 +1,76 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:bpeq.qld.gov.au \"assessment entities\" \"approved\"",
+    "site:jasanz.org \"suspension\" \"2024\"",
+    "site:bpeq.qld.gov.au \"Continuing registration requirements policy\" \"July 2026\""
+  ],
+  "coverage": "Three query strings in two calls; JASANZ alternative unselected. Four unique primary Board HTML targets/four substantive sources; each requested URL checked before request against60stops/alias/domain and current failures. Four guarded source operations, no failed request/retry. Selected registration, dated notice, general CPD routing and policy sections, not complete legislation/approval/history audit.",
+  "opened_primary_sources": 4,
+  "substantive_primary_sources_read": 4,
+  "metadata_only_targets": 0,
+  "failed_source_requests": [],
+  "reader_technical_errors": [],
+  "technical_failed_request_attempts": 0,
+  "accidental_duplicate_technical_requests": 0,
+  "new_access_denials": 0,
+  "HTTP403_denied_requests": 0,
+  "denied_source_retries": 0,
+  "previously_stopped_direct_requests": 0,
+  "previously_stopped_domains_requested": 0,
+  "capture_attempts": 0,
+  "successful_captures": 0,
+  "failed_captures": 0,
+  "screenshot_attempts": 0,
+  "visual_pages": 0,
+  "source_bytes_saved": 0,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/phn-o12-specification-comparison.2026-11-04/next-step.json",
+      "sha256": "15b8a376db6ebe270a2185159527ae310a1960a21a65862305d5bb1d71213dc2"
+    },
+    "stops_checked": 60,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf"
+    ],
+    "domain_stops_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open public BPEQ record",
+        "url": "https://bpeq.qld.gov.au/for-engineers/become-a-rpeq",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open public BPEQ record",
+        "url": "https://bpeq.qld.gov.au/about-us/news-and-events/news/2026/Update-to-RPEQ-CPD-requirements",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open public BPEQ record",
+        "url": "https://bpeq.qld.gov.au/for-engineers/resources-for-engineers/continuing-professional-development",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open published policy 2.02 version2",
+        "url": "https://bpeq.qld.gov.au/about-us/resources-and-policies/policies/continuing-registration-requirements-policy-july-2026",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": []
+  },
+  "excluded_RSL_artifact_accessed": false,
+  "outreach_upload_publication": false,
+  "bypass_attempted": false,
+  "pending_or_uncertain_actions": false,
+  "applicant_only_documents_accessed": false,
+  "not_opened": [
+    "All60 inherited URL stops, equivalent Hort alias and ABCB domain, including four AMLtargets",
+    "Unselected JASANZ sources, search-only assessment-entity/engineering-area list and third-party association policies",
+    "Original PEAct/Regulations editions, approval/delegation instruments, Board minutes, predecessor2020policy, exact assessment-scheme terms and audited results",
+    "Portal, RPEQ directory, application form/downloads, payment links, personal credentials/identity/reference information or practitioner records",
+    "No source bytes/extraction/archive/PDF/screenshots, forms/submissions/contact/outreach"
+  ],
+  "result": "Seven qualified findings/recommendation, including published approval/effect/notice stages and conditional ongoing oversight. No new source failure or pending action."
+}

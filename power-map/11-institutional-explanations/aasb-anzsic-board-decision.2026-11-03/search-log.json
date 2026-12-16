@@ -1,0 +1,26 @@
+{
+  "observed_on": "2026-11-03",
+  "queries": [
+    "site:aasb.gov.au \"ANZSIC\" \"Aus32.1\" \"2024\"",
+    "site:aasb.gov.au \"minutes\" \"industry-based\" \"2024\"",
+    "site:aasb.gov.au \"July 2024\" \"4.1.4\" \"industry\"",
+    "site:aasb.gov.au \"19 July 2024\" \"ANZSIC\"",
+    "site:aasb.gov.au/media/ \"04-1-4\" \"M206\"",
+    "site:aasb.gov.au \"ANZSIC\" \"19 July\" staff",
+    "site:aasb.gov.au/media/ \"M206\" \"ANZSIC\" \"Staff Paper\"",
+    "site:aasb.gov.au \"04-1-4_sp\" \"2024\""
+  ],
+  "routes": [
+    {
+      "target": "https://aasb.gov.au/board-centre/prior-board-papers/2024/",
+      "result": "Web reader returned HTTP400 timeout twice. Direct ordinary public curl read succeeded; no access-denial response or evasion."
+    },
+    {
+      "target": "Three exact primary PDFs in sources.json",
+      "result": "Public downloads succeeded; PDF text and selected-page visual review completed."
+    }
+  ],
+  "excluded": "Search surfaced 2025 project summaries and unrelated accounting material; not used as contemporaneous decision evidence. Other July agenda papers not substantively reviewed. No submission originals or meeting recording reviewed.",
+  "stop_rule": "Precise July Board decision and July/September staff explanation located; stop this bounded search. No claim of exhaustive archive coverage.",
+  "blocked_chains_reopened": false
+}

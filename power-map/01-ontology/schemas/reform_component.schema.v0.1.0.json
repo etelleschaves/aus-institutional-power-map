@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maw-aus.local/schemas/reform_component.schema.v0.1.0.json",
+  "title": "MAW-AUS reform component",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "record_type", "component_id", "reform_id", "component_key",
+    "name", "sort_order", "status", "review_status", "source_anchor_id",
+    "created_at", "updated_at"
+  ],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "record_type": {"const": "reform_component"},
+    "component_id": {"type": "string", "pattern": "^cmp-[a-f0-9]{32}$"},
+    "reform_id": {"type": "string", "pattern": "^ent-[a-z0-9][a-z0-9-]*$"},
+    "component_key": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+    "name": {"type": "string", "minLength": 1},
+    "description": {"type": ["string", "null"]},
+    "sort_order": {"type": "integer", "minimum": 1},
+    "status": {"enum": ["proposed", "adopted", "rejected", "withdrawn", "superseded"]},
+    "review_status": {"enum": ["proposed", "verified", "disputed", "rejected", "superseded"]},
+    "source_anchor_id": {"type": "string", "pattern": "^anc-[a-z0-9][a-z0-9-]*$"},
+    "created_at": {"type": "string", "format": "date-time"},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "notes": {"type": ["string", "null"]}
+  }
+}

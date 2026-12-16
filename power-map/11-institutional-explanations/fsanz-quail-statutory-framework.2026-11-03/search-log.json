@@ -1,0 +1,85 @@
+{
+  "recorded_on": "2026-11-03",
+  "coverage": "Four official FSANZ Act HTML captures, inherited original Australian Gazette/approval/selected Register records. Bounded public search for matching New Zealand publication; no exhaustive Gazette search or jurisdiction-wide implementation audit.",
+  "queries": [
+    "site.legislation.gov.au Food Standards Australia New Zealand Act1991 2025",
+    "site.gazette.govt.nz 2025 quail",
+    "site.gazette.govt.nz 2025 239 Food",
+    "site.gazette.govt.nz Food Standards 18 June 2025",
+    "site.gazette.govt.nz Amendment No.239"
+  ],
+  "web_reader_limitation": {
+    "url": "https://www.legislation.gov.au/C2004A04193/2025-06-18/text",
+    "result": "Generic tool Internal Error; no HTTP access denial identified. Independent direct official capture returned200. Not an access restriction bypass."
+  },
+  "download_attempts": [
+    {
+      "id": "act-march-meta",
+      "url": "https://www.legislation.gov.au/C2004A04193/2025-03-26/text",
+      "started_at": "2026-11-03T14:12:24.547023+00:00",
+      "final_url": "https://www.legislation.gov.au/C2004A04193/2025-03-26/text",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-fsanz-law-20261103/act-march-meta.html",
+      "bytes": 167887,
+      "sha256": "6b66589895b458426f71ab4a96c44bfb771dbc3b154c1ddc89ed53036be2e0ad",
+      "completed_at": "2026-11-03T14:12:27.131422+00:00"
+    },
+    {
+      "id": "act-june-meta",
+      "url": "https://www.legislation.gov.au/C2004A04193/2025-06-18/text",
+      "started_at": "2026-11-03T14:12:24.547249+00:00",
+      "final_url": "https://www.legislation.gov.au/C2004A04193/2025-06-18/text",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-fsanz-law-20261103/act-june-meta.html",
+      "bytes": 167887,
+      "sha256": "a44512ecacee521f46f5c943fe22bc6ad40f7fcdf426bcc1455f28c7d69d4022",
+      "completed_at": "2026-11-03T14:12:27.082691+00:00"
+    },
+    {
+      "id": "act-text",
+      "url": "https://www.legislation.gov.au/C2004A04193/2024-10-14/2024-10-14/text/original/epub/OEBPS/document_1/document_1.html",
+      "started_at": "2026-11-03T14:12:42.382773+00:00",
+      "final_url": "https://www.legislation.gov.au/C2004A04193/2024-10-14/2024-10-14/text/original/epub/OEBPS/document_1/document_1.html",
+      "status": 200,
+      "content_type": "text/html",
+      "path": "/tmp/maw-fsanz-law-20261103/act-text.html",
+      "bytes": 802910,
+      "sha256": "a05f080a9ec99a56752a5be7b90951ff687e5ed47fd42066a6c35055c878da48",
+      "completed_at": "2026-11-03T14:12:44.981287+00:00"
+    },
+    {
+      "id": "act-versions",
+      "url": "https://www.legislation.gov.au/C2004A04193/versions",
+      "started_at": "2026-11-03T14:12:42.383008+00:00",
+      "final_url": "https://www.legislation.gov.au/C2004A04193/versions",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-fsanz-law-20261103/act-versions.html",
+      "bytes": 178680,
+      "sha256": "261f891a834e68be9193c7814af6cd106e2a7bb374c69fa810d7efb922fce020",
+      "completed_at": "2026-11-03T14:12:44.991019+00:00"
+    }
+  ],
+  "stopped_targets": [
+    {
+      "url": "https://gazette.govt.nz/notice/id/2025-sl4493",
+      "result": "403 Forbidden",
+      "action": "Stopped after single web open; no alternate-route request.",
+      "discovery": "Search result titled Notice of Adoption of Amendments to Joint Food Standards; not treated as verified notice content."
+    },
+    {
+      "url": "https://gazette.govt.nz/notice/id/2025-gs3187",
+      "result": "403 Forbidden",
+      "action": "Stopped after single web open; no alternate-route request.",
+      "discovery": "Distinct original Amendment239 notice URL cited in public search result from Victoria University paper; discovery only, no substantive reliance on secondary paper. Not a route to retrieve the denied later adoption notice."
+    }
+  ],
+  "successful_new_captures": 4,
+  "new_access_denials": 2,
+  "stopped_sources_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

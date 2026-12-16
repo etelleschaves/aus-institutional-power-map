@@ -1,0 +1,901 @@
+{
+  "recorded_on": "2026-10-11",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": "user",
+  "approval_ref": "approval.json",
+  "decisions": [
+    {
+      "decision_id": "DP1",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0666",
+      "catalogue_record_created": true,
+      "title": "Ambassador to Japan",
+      "title_treatment": "Exact frozen selected role phrase; personal prefixes/suffixes excluded. Compound title components remain one description, with no permanent alias or separate-office inference.",
+      "body_id": "gpb-0274",
+      "role_type_id": "ambassador",
+      "position_form": "office",
+      "position_form_basis": "Analytical description of a published diplomatic/consular office; not statutory establishment or an employment-law finding.",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/proposals/0"
+      },
+      "context_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/0"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "The mission explicitly publishes the bilateral ambassador description. Existing ambassador template is a narrow analytical fit.",
+      "remaining_limits": "Do not infer occupancy, credentials or uninterrupted establishment from this mutable leadership page. Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation. Detailed duties remain unresearched. Mission-wide remits, service areas and administrative responsibility do not establish this office's powers, employer or formal accreditation.",
+      "evidence": [
+        {
+          "source_id": "dp-s01",
+          "catalogue_source_id": "b22-dp-s01",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../diplomacy-review.2026-10-11/sources.json",
+            "sha256": "2c78e3e46b6f31dba02d94ca79f4ae117a4a633059672df6fdb7bb488d9b682f",
+            "pointer": "/observations/0"
+          },
+          "locator": "First profile title field",
+          "limits": "No holder/contact retention, current occupancy, formal accreditation, legal establishment, specific employer or role validity certified."
+        }
+      ],
+      "date_observations": [
+        {
+          "kind": "holder_appointment_event",
+          "value": "2026-01",
+          "precision": "month",
+          "subject": "anonymous deputy profile; reported charge role appointment",
+          "locator": "Deputy paragraph, first sentence",
+          "role_validity_inferred": false
+        },
+        {
+          "kind": "holder_commencement_event",
+          "value": "2025-07",
+          "precision": "month",
+          "subject": "anonymous deputy profile; reported deputy appointment taken up",
+          "locator": "Deputy paragraph, second sentence",
+          "role_validity_inferred": false
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "decision_id": "DP2",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0667",
+      "catalogue_record_created": true,
+      "title": "Deputy Ambassador",
+      "title_treatment": "Exact frozen selected role phrase; personal prefixes/suffixes excluded. Compound title components remain one description, with no permanent alias or separate-office inference.",
+      "body_id": "gpb-0274",
+      "role_type_id": "diplomatic_mission_deputy",
+      "position_form": "office",
+      "position_form_basis": "Analytical description of a published diplomatic/consular office; not statutory establishment or an employment-law finding.",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/proposals/1"
+      },
+      "context_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/0"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "Separate deputy title field distinguishes this description from the ambassador title; existing deputy template preserves that distinction.",
+      "remaining_limits": "Adjacent paragraph reports January 2026 charge-role appointment and July 2025 deputy commencement. These are anonymous temporal controls, not validity/current acting status; no additional charge office or simultaneity inferred. Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation. Detailed duties remain unresearched. Mission-wide remits, service areas and administrative responsibility do not establish this office's powers, employer or formal accreditation.",
+      "evidence": [
+        {
+          "source_id": "dp-s01",
+          "catalogue_source_id": "b22-dp-s01",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../diplomacy-review.2026-10-11/sources.json",
+            "sha256": "2c78e3e46b6f31dba02d94ca79f4ae117a4a633059672df6fdb7bb488d9b682f",
+            "pointer": "/observations/0"
+          },
+          "locator": "Second profile title field",
+          "limits": "No holder/contact retention, current occupancy, formal accreditation, legal establishment, specific employer or role validity certified."
+        }
+      ],
+      "date_observations": [
+        {
+          "kind": "holder_appointment_event",
+          "value": "2026-01",
+          "precision": "month",
+          "subject": "anonymous deputy profile; reported charge role appointment",
+          "locator": "Deputy paragraph, first sentence",
+          "role_validity_inferred": false
+        },
+        {
+          "kind": "holder_commencement_event",
+          "value": "2025-07",
+          "precision": "month",
+          "subject": "anonymous deputy profile; reported deputy appointment taken up",
+          "locator": "Deputy paragraph, second sentence",
+          "role_validity_inferred": false
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "decision_id": "DP3",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0668",
+      "catalogue_record_created": true,
+      "title": "High Commissioner",
+      "title_treatment": "Exact frozen selected role phrase; personal prefixes/suffixes excluded. Compound title components remain one description, with no permanent alias or separate-office inference.",
+      "body_id": "gpb-0275",
+      "role_type_id": "high_commissioner",
+      "position_form": "office",
+      "position_form_basis": "Analytical description of a published diplomatic/consular office; not statutory establishment or an employment-law finding.",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/proposals/2"
+      },
+      "context_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/1"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "Official directory explicitly distinguishes the high commissioner role within Wellington; existing high-commissioner template fits.",
+      "remaining_limits": "Directory update 2026-03-05 is not role validity. Collective Wellington/Auckland representation does not allocate personal accreditation. Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation. Detailed duties remain unresearched. Mission-wide remits, service areas and administrative responsibility do not establish this office's powers, employer or formal accreditation.",
+      "evidence": [
+        {
+          "source_id": "dp-s02",
+          "catalogue_source_id": "b22-dp-s02",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../diplomacy-review.2026-10-11/sources.json",
+            "sha256": "2c78e3e46b6f31dba02d94ca79f4ae117a4a633059672df6fdb7bb488d9b682f",
+            "pointer": "/observations/1"
+          },
+          "locator": "First Key People role heading",
+          "limits": "No holder/contact retention, current occupancy, formal accreditation, legal establishment, specific employer or role validity certified."
+        }
+      ],
+      "date_observations": [
+        {
+          "kind": "source_updated",
+          "value": "2026-03-05",
+          "precision": "day",
+          "subject": "Directory page",
+          "locator": "Last updated",
+          "role_validity_inferred": false
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "decision_id": "DP4",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0669",
+      "catalogue_record_created": true,
+      "title": "Deputy High Commissioner",
+      "title_treatment": "Exact frozen selected role phrase; personal prefixes/suffixes excluded. Compound title components remain one description, with no permanent alias or separate-office inference.",
+      "body_id": "gpb-0275",
+      "role_type_id": "diplomatic_mission_deputy",
+      "position_form": "office",
+      "position_form_basis": "Analytical description of a published diplomatic/consular office; not statutory establishment or an employment-law finding.",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/proposals/3"
+      },
+      "context_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/1"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "Separate deputy heading supports one subordinate mission-leadership description using the existing deputy template.",
+      "remaining_limits": "Not a second high commissioner, permanent alias, inferred employer or accreditation. Directory update is not role validity. Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation. Detailed duties remain unresearched. Mission-wide remits, service areas and administrative responsibility do not establish this office's powers, employer or formal accreditation.",
+      "evidence": [
+        {
+          "source_id": "dp-s02",
+          "catalogue_source_id": "b22-dp-s02",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../diplomacy-review.2026-10-11/sources.json",
+            "sha256": "2c78e3e46b6f31dba02d94ca79f4ae117a4a633059672df6fdb7bb488d9b682f",
+            "pointer": "/observations/1"
+          },
+          "locator": "Second Key People role heading",
+          "limits": "No holder/contact retention, current occupancy, formal accreditation, legal establishment, specific employer or role validity certified."
+        }
+      ],
+      "date_observations": [
+        {
+          "kind": "source_updated",
+          "value": "2026-03-05",
+          "precision": "day",
+          "subject": "Directory page",
+          "locator": "Last updated",
+          "role_validity_inferred": false
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "decision_id": "DP5",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0670",
+      "catalogue_record_created": true,
+      "title": "Permanent Representative and Ambassador to the United Nations",
+      "title_treatment": "Exact frozen selected role phrase; personal prefixes/suffixes excluded. Compound title components remain one description, with no permanent alias or separate-office inference.",
+      "body_id": "gpb-0276",
+      "role_type_id": "permanent_representative",
+      "position_form": "office",
+      "position_form_basis": "Analytical description of a published diplomatic/consular office; not statutory establishment or an employment-law finding.",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/proposals/4"
+      },
+      "context_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/2"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "The mission explicitly publishes one compound head description; retain both components in one row using the representative template.",
+      "remaining_limits": "Ambassador component is not a second office. New York host geography and United Nations representation remain distinct; formal credentials unresearched. Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation. Detailed duties remain unresearched. Mission-wide remits, service areas and administrative responsibility do not establish this office's powers, employer or formal accreditation.",
+      "evidence": [
+        {
+          "source_id": "dp-s03",
+          "catalogue_source_id": "b22-dp-s03",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../diplomacy-review.2026-10-11/sources.json",
+            "sha256": "2c78e3e46b6f31dba02d94ca79f4ae117a4a633059672df6fdb7bb488d9b682f",
+            "pointer": "/observations/2"
+          },
+          "locator": "Role phrase below head section",
+          "limits": "No holder/contact retention, current occupancy, formal accreditation, legal establishment, specific employer or role validity certified."
+        }
+      ],
+      "date_observations": [],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "decision_id": "DP6",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0671",
+      "catalogue_record_created": true,
+      "title": "Deputy Permanent Representative and Ambassador to the United Nations",
+      "title_treatment": "Exact frozen selected role phrase; personal prefixes/suffixes excluded. Compound title components remain one description, with no permanent alias or separate-office inference.",
+      "body_id": "gpb-0276",
+      "role_type_id": "diplomatic_mission_deputy",
+      "position_form": "office",
+      "position_form_basis": "Analytical description of a published diplomatic/consular office; not statutory establishment or an employment-law finding.",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/proposals/5"
+      },
+      "context_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/2"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "Separate deputy section publishes one compound description; deputy template avoids equating it to the head or splitting the ambassador component.",
+      "remaining_limits": "Retain full compound label, with no inferred office equivalence, automatic acting powers or third ambassador row. Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation. Detailed duties remain unresearched. Mission-wide remits, service areas and administrative responsibility do not establish this office's powers, employer or formal accreditation.",
+      "evidence": [
+        {
+          "source_id": "dp-s03",
+          "catalogue_source_id": "b22-dp-s03",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../diplomacy-review.2026-10-11/sources.json",
+            "sha256": "2c78e3e46b6f31dba02d94ca79f4ae117a4a633059672df6fdb7bb488d9b682f",
+            "pointer": "/observations/2"
+          },
+          "locator": "Role phrase below deputy-head section",
+          "limits": "No holder/contact retention, current occupancy, formal accreditation, legal establishment, specific employer or role validity certified."
+        }
+      ],
+      "date_observations": [],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "decision_id": "DP7",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0672",
+      "catalogue_record_created": true,
+      "title": "Consul-General Los Angeles",
+      "title_treatment": "Exact frozen selected role phrase; personal prefixes/suffixes excluded. Compound title components remain one description, with no permanent alias or separate-office inference.",
+      "body_id": "gpb-0277",
+      "role_type_id": "consul_general",
+      "position_form": "office",
+      "position_form_basis": "Analytical description of a published diplomatic/consular office; not statutory establishment or an employment-law finding.",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/proposals/6"
+      },
+      "context_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/3"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "Official mission profile publishes a consul-general description; one row with the existing consular template is supported.",
+      "remaining_limits": "Page-title comma is not a second office. Neither honorary status nor formal consular district inferred; service area remains contextual. Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation. Detailed duties remain unresearched. Mission-wide remits, service areas and administrative responsibility do not establish this office's powers, employer or formal accreditation.",
+      "evidence": [
+        {
+          "source_id": "dp-s04",
+          "catalogue_source_id": "b22-dp-s04",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../diplomacy-review.2026-10-11/sources.json",
+            "sha256": "2c78e3e46b6f31dba02d94ca79f4ae117a4a633059672df6fdb7bb488d9b682f",
+            "pointer": "/observations/3"
+          },
+          "locator": "Opening role phrase after excluded personal prefix",
+          "limits": "No holder/contact retention, current occupancy, formal accreditation, legal establishment, specific employer or role validity certified."
+        }
+      ],
+      "date_observations": [],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "research_context_id": "dp-context-tokyo",
+      "new_body_id": "gpb-0274",
+      "label": "Australian Embassy — Tokyo",
+      "origin_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/0"
+      },
+      "approved_by": "user",
+      "approved_via": [
+        "DP1",
+        "DP2"
+      ],
+      "applied": true,
+      "accepted_scope": "Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation.",
+      "canonical_entity_id": null,
+      "identity_status": "provisional",
+      "frozen_context": {
+        "id": "dp-context-tokyo",
+        "label": "Australian Embassy — Tokyo",
+        "kind": "embassy",
+        "jurisdiction_id": "AU",
+        "context_kind": "institutional_context",
+        "status": "proposed_unapproved",
+        "canonical_entity_id": null,
+        "proposed_body_id": null,
+        "holder_retained": false,
+        "identity_status": "provisional",
+        "source_ids": [
+          "dp-s01",
+          "dp-s05"
+        ],
+        "depends_on": [
+          "DP1",
+          "DP2"
+        ],
+        "host_location": {
+          "city": "Tokyo",
+          "country": "Japan",
+          "country_basis": "source_reported"
+        },
+        "representation_target": "Japan",
+        "representation_target_kind": "bilateral_country",
+        "representation_target_basis": "published_mission_remit_not_formal_accreditation",
+        "formal_accreditation": null,
+        "consular_district": null,
+        "legal_identity_status": "not_assessed",
+        "employment_status": "not_assessed",
+        "scope": "Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation."
+      }
+    },
+    {
+      "research_context_id": "dp-context-wellington",
+      "new_body_id": "gpb-0275",
+      "label": "Australian High Commission — Wellington",
+      "origin_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/1"
+      },
+      "approved_by": "user",
+      "approved_via": [
+        "DP3",
+        "DP4"
+      ],
+      "applied": true,
+      "accepted_scope": "Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation.",
+      "canonical_entity_id": null,
+      "identity_status": "provisional",
+      "frozen_context": {
+        "id": "dp-context-wellington",
+        "label": "Australian High Commission — Wellington",
+        "kind": "high_commission",
+        "jurisdiction_id": "AU",
+        "context_kind": "institutional_context",
+        "status": "proposed_unapproved",
+        "canonical_entity_id": null,
+        "proposed_body_id": null,
+        "holder_retained": false,
+        "identity_status": "provisional",
+        "source_ids": [
+          "dp-s02",
+          "dp-s06",
+          "dp-s07"
+        ],
+        "depends_on": [
+          "DP3",
+          "DP4"
+        ],
+        "host_location": {
+          "city": "Wellington",
+          "country": "New Zealand",
+          "country_basis": "source_reported"
+        },
+        "representation_target": "New Zealand",
+        "representation_target_kind": "bilateral_country",
+        "representation_target_basis": "published_mission_remit_not_formal_accreditation",
+        "formal_accreditation": null,
+        "consular_district": null,
+        "legal_identity_status": "not_assessed",
+        "employment_status": "not_assessed",
+        "scope": "Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation.",
+        "collective_coverage_caution": {
+          "source_id": "dp-s07",
+          "places": [
+            "New Zealand",
+            "Tokelau",
+            "Pitcairn Islands"
+          ],
+          "subjects": "Wellington High Commission and Auckland Consulate-General collectively",
+          "allocation_to_individual_office": false
+        }
+      }
+    },
+    {
+      "research_context_id": "dp-context-un-new-york",
+      "new_body_id": "gpb-0276",
+      "label": "Permanent Mission of Australia to the United Nations — New York",
+      "origin_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/2"
+      },
+      "approved_by": "user",
+      "approved_via": [
+        "DP5",
+        "DP6"
+      ],
+      "applied": true,
+      "accepted_scope": "Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation.",
+      "canonical_entity_id": null,
+      "identity_status": "provisional",
+      "frozen_context": {
+        "id": "dp-context-un-new-york",
+        "label": "Permanent Mission of Australia to the United Nations — New York",
+        "kind": "multilateral_mission",
+        "jurisdiction_id": "AU",
+        "context_kind": "institutional_context",
+        "status": "proposed_unapproved",
+        "canonical_entity_id": null,
+        "proposed_body_id": null,
+        "holder_retained": false,
+        "identity_status": "provisional",
+        "source_ids": [
+          "dp-s03",
+          "dp-s08",
+          "dp-s16"
+        ],
+        "depends_on": [
+          "DP5",
+          "DP6"
+        ],
+        "host_location": {
+          "city": "New York",
+          "country": "United States",
+          "country_basis": "analyst_geographic_normalization_from_New_York_NY_not_source_country_field",
+          "normalization_note": "Geographical inference from New York, NY, not a source-quoted country value. The DFAT postal block's United Nations label is the represented organisation, not a host country."
+        },
+        "representation_target": "United Nations",
+        "representation_target_kind": "international_organisation",
+        "representation_target_basis": "published_mission_remit_not_formal_accreditation",
+        "formal_accreditation": null,
+        "consular_district": null,
+        "legal_identity_status": "not_assessed",
+        "employment_status": "not_assessed",
+        "scope": "Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation."
+      }
+    },
+    {
+      "research_context_id": "dp-context-los-angeles",
+      "new_body_id": "gpb-0277",
+      "label": "Australian Consulate-General — Los Angeles",
+      "origin_ref": {
+        "file": "../diplomacy-review.2026-10-11/recommendations.json",
+        "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+        "pointer": "/contexts/3"
+      },
+      "approved_by": "user",
+      "approved_via": [
+        "DP7"
+      ],
+      "applied": true,
+      "accepted_scope": "Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation.",
+      "canonical_entity_id": null,
+      "identity_status": "provisional",
+      "frozen_context": {
+        "id": "dp-context-los-angeles",
+        "label": "Australian Consulate-General — Los Angeles",
+        "kind": "consulate_general",
+        "jurisdiction_id": "AU",
+        "context_kind": "institutional_context",
+        "status": "proposed_unapproved",
+        "canonical_entity_id": null,
+        "proposed_body_id": null,
+        "holder_retained": false,
+        "identity_status": "provisional",
+        "source_ids": [
+          "dp-s04",
+          "dp-s09",
+          "dp-s10"
+        ],
+        "depends_on": [
+          "DP7"
+        ],
+        "host_location": {
+          "city": "Los Angeles",
+          "country": "United States of America",
+          "country_basis": "source_reported"
+        },
+        "representation_target": null,
+        "representation_target_kind": null,
+        "representation_target_basis": "not_assessed_for_consular_context",
+        "formal_accreditation": null,
+        "consular_district": null,
+        "legal_identity_status": "not_assessed",
+        "employment_status": "not_assessed",
+        "scope": "Selected official-source institutional setting only. Host geography does not change Australian governmental jurisdiction or certify an accreditation or authority relation.",
+        "service_area": {
+          "source_id": "dp-s10",
+          "kind": "published_consular_and_passport_service_scope",
+          "places": [
+            "Alaska",
+            "Arizona",
+            "Southern California",
+            "Colorado",
+            "New Mexico",
+            "southern Nevada (Las Vegas and Clark County)",
+            "Utah"
+          ],
+          "formal_district_inferred": false
+        }
+      }
+    }
+  ],
+  "source_universe_reconciliation": {
+    "origin_ref": {
+      "file": "../diplomacy-review.2026-10-11/source-universes.json",
+      "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+      "pointer": ""
+    },
+    "universes": [
+      {
+        "universe_id": "dp-u-tokyo",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/universes/0"
+        },
+        "body_id": "gpb-0274",
+        "source_ids": [
+          "dp-s01"
+        ],
+        "expected_occurrences": 2,
+        "scope": "Preserve the four bounded source-specific title-field selections. Not a whole-page, whole-mission, simultaneous establishment or national denominator."
+      },
+      {
+        "universe_id": "dp-u-wellington",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/universes/1"
+        },
+        "body_id": "gpb-0275",
+        "source_ids": [
+          "dp-s02"
+        ],
+        "expected_occurrences": 2,
+        "scope": "Preserve the four bounded source-specific title-field selections. Not a whole-page, whole-mission, simultaneous establishment or national denominator."
+      },
+      {
+        "universe_id": "dp-u-un",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/universes/2"
+        },
+        "body_id": "gpb-0276",
+        "source_ids": [
+          "dp-s03"
+        ],
+        "expected_occurrences": 2,
+        "scope": "Preserve the four bounded source-specific title-field selections. Not a whole-page, whole-mission, simultaneous establishment or national denominator."
+      },
+      {
+        "universe_id": "dp-u-la",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/universes/3"
+        },
+        "body_id": "gpb-0277",
+        "source_ids": [
+          "dp-s04"
+        ],
+        "expected_occurrences": 1,
+        "scope": "Preserve the four bounded source-specific title-field selections. Not a whole-page, whole-mission, simultaneous establishment or national denominator."
+      }
+    ],
+    "occurrences": [
+      {
+        "occurrence_id": "dp-o01",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/occurrences/0"
+        },
+        "proposal_id": "DP1",
+        "position_id": "gpo-0666",
+        "application": "admitted_once",
+        "duplicate_of": null
+      },
+      {
+        "occurrence_id": "dp-o02",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/occurrences/1"
+        },
+        "proposal_id": "DP2",
+        "position_id": "gpo-0667",
+        "application": "admitted_once",
+        "duplicate_of": null
+      },
+      {
+        "occurrence_id": "dp-o03",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/occurrences/2"
+        },
+        "proposal_id": "DP3",
+        "position_id": "gpo-0668",
+        "application": "admitted_once",
+        "duplicate_of": null
+      },
+      {
+        "occurrence_id": "dp-o04",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/occurrences/3"
+        },
+        "proposal_id": "DP4",
+        "position_id": "gpo-0669",
+        "application": "admitted_once",
+        "duplicate_of": null
+      },
+      {
+        "occurrence_id": "dp-o05",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/occurrences/4"
+        },
+        "proposal_id": "DP5",
+        "position_id": "gpo-0670",
+        "application": "admitted_once",
+        "duplicate_of": null
+      },
+      {
+        "occurrence_id": "dp-o06",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/occurrences/5"
+        },
+        "proposal_id": "DP6",
+        "position_id": "gpo-0671",
+        "application": "admitted_once",
+        "duplicate_of": null
+      },
+      {
+        "occurrence_id": "dp-o07",
+        "origin_ref": {
+          "file": "../diplomacy-review.2026-10-11/source-universes.json",
+          "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+          "pointer": "/occurrences/6"
+        },
+        "proposal_id": "DP7",
+        "position_id": "gpo-0672",
+        "application": "admitted_once",
+        "duplicate_of": null
+      }
+    ],
+    "counts": {
+      "universes": 4,
+      "source_scoped_contexts": 4,
+      "selected_title_occurrences": 7,
+      "admitted_descriptions": 7,
+      "repeated_mentions": 0
+    }
+  },
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "continuing_gaps_ref": {
+    "file": "../diplomacy-review.2026-10-11/gaps.json",
+    "sha256": "875f35bef127d113c2b4cfc0380115cca78de7e71e10774e8142634439bbd827",
+    "pointer": "/gaps"
+  },
+  "coverage_note": "Only the AU/diplomacy cell changes from not_surveyed to sampled, with seven source descriptions and their four primary title sources. This is research-status indexing, not national completeness, mission establishment or formal accreditation. Host countries are geographic attributes, not new Australian jurisdiction nodes. Unknown applicability, null denominator and null completion percentage remain.",
+  "boundaries": {
+    "new_role_templates": 0,
+    "new_institutional_contexts": 4,
+    "holders_included": false,
+    "aliases_approved": [],
+    "identity_cases_decided": 0,
+    "authority_edges_added": 0,
+    "canonical_import": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "new_source_reads_claimed": 0,
+    "prior_packages_unchanged": true,
+    "formal_accreditation_established": false
+  }
+}

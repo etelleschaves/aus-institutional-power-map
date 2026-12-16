@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T02:55:00Z",
+    "authorization_note": "User instructed Codex on 13 September 2026 to proceed with the recommended implementation steps; assertions were checked against the cited official source anchors.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-537e8672a745504695a14517512ceb11",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "d09382083d30e72c03d9c04b968d679dfc804b7ed8564c60e0aab7994dc0b967",
+      "object_id": "ent-2e153f69643e5b7fb74d3003ae151f5b",
+      "predicate": "ESTABLISHES",
+      "qualifiers": {
+        "scope": "performance-test component only"
+      },
+      "queue_item_id": "rev-ffa63dea44455362930ffa9f17e33730",
+      "rationale": "Create the declared Federal Register of Legislation source-backed relationship.",
+      "reform_id": "ent-dad0fdc1ef2857a283d2f39b671e6b75",
+      "relationship_id": "rel-e5403d46b18b59f6a36226c629fd5b1e",
+      "source_external_key": "relationship:C2021A00046:Schedule2:establishes:Part6A",
+      "source_record_id": "srec-bf096a408f7355449732029cdddbcc59",
+      "subject_id": "ent-dad0fdc1ef2857a283d2f39b671e6b75"
+    }
+  ],
+  "generated_at": "2026-09-14T02:55:00Z",
+  "ingest_run_id": "run-4ac28f483c795add9e0aad2fac830930",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "yfys-act-2021",
+  "status": "approved"
+}

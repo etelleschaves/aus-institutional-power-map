@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:maw-aus:appointments-browser:0.1.0",
+  "title": "Bounded offline Commonwealth appointments browser",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "kind", "counts", "provenance", "limits", "bodies", "reviewed_rows", "held_rows", "vacancies", "evidence", "record_evidence"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"}, "kind": {"const": "appointments_browser"},
+    "counts": {"const": {"occupied_source_rows": 42, "reviewed_rows": 36, "reviewed_people": 33, "bodies": 5, "held_rows": 6, "held_queue_items": 18, "vacancies": 2, "canonical_evidence_links": 298}},
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["snapshot_date", "snapshot_sha256", "manifest_id", "manifest_sha256", "receipt_sha256", "review_sha256", "applied_at", "review_actor", "approval_origin", "independent_human_signoff"],
+      "properties": {
+        "snapshot_date": {"$ref": "#/$defs/date"}, "snapshot_sha256": {"$ref": "#/$defs/hash"},
+        "manifest_id": {"type": "string", "pattern": "^man-[a-f0-9]{32}$"}, "manifest_sha256": {"$ref": "#/$defs/hash"},
+        "receipt_sha256": {"$ref": "#/$defs/hash"}, "review_sha256": {"$ref": "#/$defs/hash"},
+        "applied_at": {"type": "string", "format": "date-time"}, "review_actor": {"const": "assistant_for_P"},
+        "approval_origin": {"const": "explicit_user_authorization"}, "independent_human_signoff": {"const": false}
+      }
+    },
+    "limits": {"type": "array", "minItems": 8, "items": {"type": "string"}},
+    "bodies": {"type": "array", "minItems": 5, "maxItems": 5, "items": {"$ref": "#/$defs/body"}},
+    "reviewed_rows": {"type": "array", "minItems": 36, "maxItems": 36, "items": {"allOf": [{"$ref": "#/$defs/row"}, {"properties": {"held": {"const": false}, "canonical": {"$ref": "#/$defs/canonical"}, "interval": {"$ref": "#/$defs/interval"}, "release_condition": {"type": "null"}}}]}},
+    "held_rows": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"allOf": [{"$ref": "#/$defs/row"}, {"properties": {"held": {"const": true}, "canonical": {"type": "null"}, "interval": {"type": "null"}, "release_condition": {"type": "string", "minLength": 1}}}]}},
+    "vacancies": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/vacancy"}},
+    "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/evidence"}},
+    "record_evidence": {"type": "array", "minItems": 298, "maxItems": 298, "uniqueItems": true, "items": {
+      "type": "object", "additionalProperties": false, "required": ["record_kind", "record_id", "anchor_id", "evidence_source_id"],
+      "properties": {"record_kind": {"enum": ["entity", "event", "relationship"]}, "record_id": {"type": "string", "pattern": "^(ent|evt|rel)-[a-f0-9]{32}$"}, "anchor_id": {"$ref": "#/$defs/anchorId"}, "evidence_source_id": {"type": "string", "pattern": "^src-"}}
+    }}
+  },
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "date": {"type": "string", "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "url": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "entityId": {"type": "string", "pattern": "^ent-[a-f0-9]{32}$"},
+    "rowId": {"type": "string", "pattern": "^arow-[a-f0-9]{32}$"},
+    "anchorId": {"type": "string", "pattern": "^anc-[a-f0-9]{32}$"},
+    "anchorIds": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/anchorId"}},
+    "pageId": {"enum": ["accc-board", "apra-board", "board-of-taxation", "rba-monetary-policy-board", "rba-payments-system-board"]},
+    "interval": {"type": "object", "additionalProperties": false, "required": ["from", "to"], "properties": {"from": {"$ref": "#/$defs/date"}, "to": {"$ref": "#/$defs/date"}}},
+    "body": {
+      "type": "object", "additionalProperties": false, "required": ["page_id", "entity_id", "name", "entity_type", "rationale", "review_assessment", "evidence_anchor_ids"],
+      "properties": {"page_id": {"$ref": "#/$defs/pageId"}, "entity_id": {"$ref": "#/$defs/entityId"}, "name": {"type": "string"}, "entity_type": {"const": "arrangement"}, "rationale": {"type": "string"}, "review_assessment": {"type": "string"}, "evidence_anchor_ids": {"$ref": "#/$defs/anchorIds"}}
+    },
+    "canonical": {
+      "type": "object", "additionalProperties": false,
+      "required": ["person_id", "event_id", "relationship_id", "predicate", "assertion_type", "review_status", "confidence", "date_semantics"],
+      "properties": {"person_id": {"$ref": "#/$defs/entityId"}, "event_id": {"type": "string", "pattern": "^evt-[a-f0-9]{32}$"}, "relationship_id": {"type": "string", "pattern": "^rel-[a-f0-9]{32}$"}, "predicate": {"const": "MEMBER_OF"}, "assertion_type": {"const": "declared"}, "review_status": {"const": "verified"}, "confidence": {"const": "medium"}, "date_semantics": {"const": "reviewed_register_declaration_not_guaranteed_tenure"}}
+    },
+    "source": {
+      "type": "object", "additionalProperties": false, "required": ["url", "profile_url", "locator", "cells", "row_sha256", "original_interval"],
+      "properties": {"url": {"$ref": "#/$defs/url"}, "profile_url": {"$ref": "#/$defs/url"}, "locator": {"type": "string"}, "cells": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "string"}}, "row_sha256": {"$ref": "#/$defs/hash"}, "original_interval": {"$ref": "#/$defs/interval"}}
+    },
+    "row": {
+      "type": "object", "additionalProperties": false,
+      "required": ["row_id", "page_id", "row_number", "body_id", "name", "role", "held", "interval", "canonical", "source", "research_rationale", "identity_rationale", "identity_group_assessment", "review_verdict", "review_assessment", "release_condition", "staged_items", "evidence_anchor_ids"],
+      "properties": {
+        "row_id": {"$ref": "#/$defs/rowId"}, "page_id": {"$ref": "#/$defs/pageId"}, "row_number": {"type": "integer", "minimum": 1}, "body_id": {"$ref": "#/$defs/entityId"},
+        "name": {"type": "string", "minLength": 1}, "role": {"type": "string", "minLength": 1}, "held": {"type": "boolean"},
+        "interval": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/interval"}]}, "canonical": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/canonical"}]},
+        "source": {"$ref": "#/$defs/source"}, "research_rationale": {"type": "string"}, "identity_rationale": {"type": "string"}, "identity_group_assessment": {"type": "string"},
+        "review_verdict": {"enum": ["recommend_accept", "recommend_accept_with_caveat", "recommend_accept_correction", "maintain_hold"]}, "review_assessment": {"type": "string"}, "release_condition": {"type": ["string", "null"]},
+        "staged_items": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "object", "additionalProperties": false, "required": ["kind", "source_record_id", "queue_item_id"], "properties": {"kind": {"enum": ["entity", "event", "relationship"]}, "source_record_id": {"type": "string", "pattern": "^srec-[a-f0-9]{32}$"}, "queue_item_id": {"type": "string", "pattern": "^rev-[a-f0-9]{32}$"}}}},
+        "evidence_anchor_ids": {"$ref": "#/$defs/anchorIds"}
+      }
+    },
+    "vacancy": {
+      "type": "object", "additionalProperties": false, "required": ["row_id", "page_id", "role_as_reported", "url", "locator", "row_sha256"],
+      "properties": {"row_id": {"$ref": "#/$defs/rowId"}, "page_id": {"$ref": "#/$defs/pageId"}, "role_as_reported": {"type": "string"}, "url": {"$ref": "#/$defs/url"}, "locator": {"type": "string"}, "row_sha256": {"$ref": "#/$defs/hash"}}
+    },
+    "evidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["anchor_id", "source_id", "title", "publisher", "url", "locator", "paraphrase", "retrieved_at", "published_at", "source_review_status", "snapshot_status", "content_hash"],
+      "properties": {"anchor_id": {"$ref": "#/$defs/anchorId"}, "source_id": {"type": "string", "pattern": "^src-"}, "title": {"type": "string"}, "publisher": {"type": "string"}, "url": {"$ref": "#/$defs/url"}, "locator": {"type": "string"}, "paraphrase": {"type": ["string", "null"]}, "retrieved_at": {"type": "string", "format": "date-time"}, "published_at": {"type": ["string", "null"]}, "source_review_status": {"type": "string"}, "snapshot_status": {"type": "string"}, "content_hash": {"type": ["string", "null"]}}
+    }
+  }
+}

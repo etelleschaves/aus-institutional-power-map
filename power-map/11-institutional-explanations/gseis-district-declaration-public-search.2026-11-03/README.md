@@ -1,0 +1,17 @@
+# GSEIS: bounded search for actual district and nonoccupier declarations
+
+Eight qualified [findings](findings.json), including one assistant recommendation, are accepted under mode 2. No individual user or independent review is claimed. Both earlier GSEIS packets were first integrated into [handover revision 62](../../Project_handover_overnight_v62.2026-11-03.md), preserving all prior records.
+
+The search did not establish the actual GSEIS district appointment, responsible entity, boundary map or applicable ICA section 23(2B) nonoccupier declaration. This is a coverage finding, not proof of absence or non-exercise. Fifteen discovery queries and 30 opened targets included five Gazette subject indexes for January 2024–June 2026 and ten selected Gazette editions. Earlier and later notice bodies, other headings and one indexed 2024 notice remain outside verified coverage.
+
+An actual [Gazette declaration](https://www.gazette.tas.gov.au/editions/2025/may-2025/22491_-_Gazette_28_May_2025.pdf), printed page 415, declares TI an Irrigation Entity under WMA section 226B for 20 named districts. It is dated 7 May 2025, published 28 May, and specifies effect on publication unless revoked. The list includes Coal River, Sorell and South East Irrigation Water District, but does not expressly name Greater South East. No alias or succession mapping, actual delegation or later revocation history was established. This declaration is distinct from the district appointment and nonoccupier declaration sought.
+
+The other inspected Water Management pages concern trust elections, a Mersey catchment plan, or boundary amendments for Greater Meander and Sassafras Wesley Vale. These are distinct records. The Greater Meander notice appears under a generic index entry, illustrating why no match on “Greater” in an index cannot establish absence of a district instrument. Reduced maps and Central Plan Register records were not inspected visually.
+
+[NRE district guidance](https://nre.tas.gov.au/water/water-licences/water-districts-and-entities) and its December 2008 register fact sheet provide general context. Neither is an actual GSEIS appointment, authenticated Ministerial register direction or completed register entry. Public forms, funding, construction approval, commissioning, grant and actual delivery remain separate; all inherited title, deposit and deadline differences remain unresolved.
+
+[Sources](sources.json), [anchors](anchors.json), [search log](search-log.json) and [process](process.json) distinguish 19 substantive sources, eight navigation pages and three technical failures. A newly identified Landholder annexure PDF was unavailable; Gazette index pagination page 2 timed out and page 6 returned an error. Exact targets are stopped without retry. Search excerpts are not treated as inspected PDF evidence. No access denials, source bytes/captures/hashes, extraction, screenshots or visual review.
+
+[Decisions](decisions.json), [baseline](preservation-baseline.json) and [verification](verification.json) retain 2,597 scoped protected files, 402 handover links, 11 holds and seven unsatisfied NSW gates. No canonical/catalogue/schema/queue/hold changes, policy adoption, outreach or publication. These are scoped integrity and structural checks, not whole-workspace/live-database or source-truth assurance.
+
+[Next step](next-step.json): integrate this packet and retain actual-instrument gaps. A further search must use a permitted primary lead or explicitly bounded coverage extension; no crucial user decision is required now.

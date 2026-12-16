@@ -1,0 +1,79 @@
+{
+  "institutional_layers": [
+    {
+      "label": "Reserve Bank of Australia",
+      "kind": "institution",
+      "limit": "No legal personality or canonical identity adjudication in this packet."
+    },
+    {
+      "label": "Monetary Policy Board",
+      "kind": "decision-making body",
+      "limit": "Published inaugural meeting record, not appointment/commencement instrument."
+    },
+    {
+      "label": "Governance Board",
+      "kind": "distinct governance body",
+      "limit": "Proposed consultation recipient; no evidence here of response or veto."
+    },
+    {
+      "label": "Governor / chair capacity",
+      "kind": "office and board role",
+      "limit": "Keep functions distinct despite recorded co-occupancy; no new holder record."
+    },
+    {
+      "label": "Staff and secretariat",
+      "kind": "analytical/administrative roles",
+      "limit": "Other attendance does not confer voting or rate-setting authority."
+    }
+  ],
+  "rate_rows": [
+    {
+      "measure": "cash-rate target",
+      "value_percent": 4.1,
+      "change": "unchanged",
+      "source_ids": [
+        "minutes",
+        "statement"
+      ],
+      "note": "Minutes use cash rate; announcement expressly says target."
+    },
+    {
+      "measure": "interest on Exchange Settlement balances",
+      "value_percent": 4.0,
+      "change": "unchanged",
+      "source_ids": [
+        "minutes",
+        "statement"
+      ],
+      "note": "Distinct rate; do not equate with observed overnight market cash rate."
+    }
+  ],
+  "event_rows": [
+    {
+      "event": "Meeting",
+      "start": "2025-03-31",
+      "end": "2025-04-01",
+      "source_id": "minutes"
+    },
+    {
+      "event": "Dated decision announcement",
+      "date": "2025-04-01",
+      "source_id": "statement"
+    },
+    {
+      "event": "Minutes date/creation metadata",
+      "date": "2025-04-15",
+      "source_id": "minutes",
+      "limit": "Not date of meeting; historical publication receipt not independently verified."
+    },
+    {
+      "event": "Charter title label",
+      "label": "March 2025",
+      "source_id": "charter",
+      "limit": "Creation 3 April and modification 4 April metadata are distinct; no operative date inferred."
+    }
+  ],
+  "canonical_edges_proposed": [],
+  "schema_or_predicate_changes": false,
+  "research_only": true
+}

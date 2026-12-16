@@ -1,0 +1,32 @@
+✔ empty search preserves all eighteen records without mutation (1.913792ms)
+✔ CN, supplier, category and description searches compose (1.305916ms)
+✔ null dates remain unknown and money is explicitly currency (14.078583ms)
+✔ URL handling rejects executable links and user-info lookalikes (0.220625ms)
+✔ local canonical-note paths cannot escape their fixed subtree (0.287208ms)
+✔ held Commission rows cannot enter the reviewed profile (0.122458ms)
+✔ reviewed and held populations never mix (9.569125ms)
+✔ person search matches accents, original source spelling and multiple tokens (0.197416ms)
+✔ body and exact role filters compose (0.139375ms)
+✔ declared dates include both endpoints, never silently today (1.11075ms)
+✔ held source dates are never calculated, even with a bad date filter (0.206792ms)
+✔ invalid dates return an explicit error; calendar and leap days checked (0.165709ms)
+✔ external links exclude executable URLs and user-info lookalikes (0.180167ms)
+✔ snapshot query is exactly the schema-validated Python response (4.9625ms)
+✔ invalid dates, reversed ranges, fields and body selectors fail visibly (0.366458ms)
+✔ window clipping is non-mutating and no-match counts are explicit (1.268416ms)
+✔ union preserves a real gap and includes leap-day adjacency (0.110375ms)
+✔ same-body roles, held identities and source status remain outside derived claims (0.41475ms)
+✔ Python and JavaScript agree on 19 production and 6 synthetic cases (3252.083542ms)
+✔ empty search preserves all ten records without mutation (1.756666ms)
+✔ CN, supplier, category and description searches compose (0.844584ms)
+✔ null dates remain unknown and money is explicitly currency (13.934833ms)
+✔ URL handling rejects executable links and user-info lookalikes (0.182625ms)
+✔ local canonical-note paths cannot escape their fixed subtree (0.2595ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3321.470125

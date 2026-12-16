@@ -1,0 +1,64 @@
+{
+  "test_id": "transport-forward-test-2026-10-20",
+  "tested_on": "2026-10-20",
+  "tester": "Separate assistant /root/assembly_publication",
+  "status": "workflow_passed_with_nonblocking_limitations",
+  "protocol": {
+    "selection": "Tester selected one Australian transport article without an expected answer or instructions to consult either original pilot.",
+    "context_limit": "An existing assistant was reused; this was an isolated new-article workflow test, not a claim of fresh-context or statistically representative evaluation.",
+    "work_location": "/private/tmp/article-lens-transport.zRoqtJ",
+    "inputs": "The maintained skill, full packet reference, schema, lookup helper and pinned inventory.",
+    "writes": "Tester wrote only temporary packet, report and observations. Root subsequently preserved the exact draft packet here as review evidence, not as a third approved pilot."
+  },
+  "article": {
+    "title": "Historic day for Sydney as Metro comes alive under the city",
+    "url": "https://www.nsw.gov.au/media-releases/historic-day-for-sydney-as-metro-comes-alive-under-city",
+    "cutoff": "2024-08-19"
+  },
+  "supporting_source": "https://www.onrsr.com.au/publications/media",
+  "preserved_input": {
+    "path": "power-map/14-article-lens/review/forward-test-transport.packet.json",
+    "sha256": "cc56ff1ac3af98bf8328f603c6dc36c9c5782993e051ff8598ffc3091f621082",
+    "counts": {"entities": 4, "claims": 5, "sources": 2, "connections": 3, "gaps": 2},
+    "review_status": "draft",
+    "human_approved": false
+  },
+  "checks": [
+    "Tester reported validate_packet returned an empty error list.",
+    "Root compared the preserved packet with the temporary input byte for byte: identical.",
+    "Root reran the ordinary CLI validator on the preserved in-project copy: one packet valid.",
+    "Tester generated and inspected a temporary Markdown report. It matched renderer content apart from final blank-line handling; no production report was added."
+  ],
+  "observed_behavior": [
+    "The tester identified ONRSR as an externally documented participant omitted from the opening article, using a dated project-specific statement rather than a jurisdiction-only inference.",
+    "Safety approval reporting, announcement of service commencement and an unresolved final commencement decision-maker remained separate.",
+    "The Transport for NSW context description was not collapsed with the separately returned Secretary position or admitted as a canonical identity.",
+    "Unknown exact approval and activation dates remained unknown. No underlying statutory power or unread approval conditions were asserted."
+  ],
+  "limitations_and_followups": [
+    {
+      "issue": "A mutable media collection has individually dated updates rather than a single meaningful publication date.",
+      "workaround": "The selected update is explicitly identified and the overall page inspection is partial.",
+      "future_design": "Consider explicit selected-document and update/version metadata."
+    },
+    {
+      "issue": "The date type cannot encode completed-by bounds or date intervals.",
+      "workaround": "Unknown event date with the reported upper bound preserved in prose.",
+      "future_design": "Review interval/bound semantics before changing the versioned schema."
+    },
+    {
+      "issue": "A five-claim audit report is about 1800 words.",
+      "workaround": "The institutional conclusion appears first, with detailed evidence following.",
+      "future_design": "Provide a concise reader layer with expandable audit detail."
+    }
+  ],
+  "evaluation_limits": [
+    "This tests workflow use on one new article, not automatic extraction quality, complete entity recall or legal correctness.",
+    "The test packet did not receive separate substantive source review or human approval.",
+    "Live source text was not archived. Historical versions and underlying approval instruments remain unverified.",
+    "Root inspected the packet and workflow observations and reran structural checks; it did not independently repeat the source research."
+  ],
+  "canonical_writes": false,
+  "published": false,
+  "mcp_activated": false
+}

@@ -1,0 +1,51 @@
+{
+  "recorded_on": "2026-11-03",
+  "scope_basis": "Original checkpoint operational exercise and wider mechanisms; original agenda policy/evidence/media. A distinct external-review and contested-response case, not a duplicate source chain.",
+  "coverage": "Official ACMA report BI-631 selected portions, official investigation-index row, original ABC institutional statement. Discovery surfaced later cases and commentary, excluded. No programme viewing, full complaint correspondence, complete appendices, judicial history or follow-up remedy search.",
+  "queries_visible_this_continuation": [
+    "site.acma.gov.au ABC Fox Big Lie2022 investigation",
+    "site.abc.net.au ACMA Fox Big Lie response2022",
+    "site.acma.gov.au \"Fox\" \"2022\" \"breach\" \"Four Corners\""
+  ],
+  "earlier_query_limit": "Prior context recorded an additional two-query discovery attempt; full output was truncated, not relied on as inspected evidence.",
+  "download_attempts": [
+    {
+      "id": "report",
+      "url": "https://www.acma.gov.au/sites/default/files/2022-12/BI-631%20-%20Investigation%20Report.pdf",
+      "started_at": "2026-11-03T13:37:20.157775+00:00",
+      "status": "failed; no retry",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T13:37:55.885591+00:00"
+    },
+    {
+      "id": "abc-response",
+      "url": "https://www.abc.net.au/about/media-centre/statements-and-responses/abc-statement-acma-findings-on-four-corners-report-fox-and-the-b/103726162",
+      "started_at": "2026-11-03T13:37:20.158010+00:00",
+      "status": "failed; no retry",
+      "final_url": "https://www.abc.net.au/about/media-centre/statements-and-responses/abc-statement-acma-findings-on-four-corners-report-fox-and-the-b/103726162",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-acma-20261103/abc-response.html",
+      "error": "No module named 'bs4'",
+      "completed_at": "2026-11-03T13:37:21.763013+00:00"
+    },
+    {
+      "id": "index",
+      "url": "https://www.acma.gov.au/investigations-tv-broadcasters",
+      "started_at": "2026-11-03T13:37:20.158128+00:00",
+      "status": "failed; no retry",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T13:37:55.862643+00:00"
+    }
+  ],
+  "network_timeouts": [
+    "report",
+    "index"
+  ],
+  "local_parser_failure_repaired": "abc-response; no network retry",
+  "denied_targets_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "inherited_stops_preserved": true,
+  "new_access_denials": []
+}

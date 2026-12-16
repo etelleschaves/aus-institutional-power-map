@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maw-aus.local/schemas/event.schema.v0.1.0.json",
+  "title": "MAW-AUS event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_type",
+    "event_id",
+    "event_type",
+    "name",
+    "event_date",
+    "date_precision",
+    "decision_stage",
+    "participants",
+    "reform_ids",
+    "jurisdictions",
+    "outcome_status",
+    "review_status",
+    "confidence",
+    "source_ids",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "record_type": {"const": "event"},
+    "event_id": {"type": "string", "pattern": "^evt-[a-z0-9][a-z0-9-]*$"},
+    "event_type": {
+      "enum": [
+        "announcement", "appointment", "departure", "consultation_opened", "consultation_closed",
+        "submission_made", "bill_introduced", "parliamentary_vote", "royal_assent", "regulation_made",
+        "commencement", "decision", "test_result", "contract_awarded", "contract_varied", "grant_awarded",
+        "meeting", "litigation", "review_opened", "review_reported", "ownership_changed", "renamed",
+        "merged", "dissolved", "publication"
+      ]
+    },
+    "name": {"type": "string", "minLength": 1},
+    "description": {"type": ["string", "null"]},
+    "event_date": {"type": ["string", "null"], "format": "date"},
+    "event_end_date": {"type": ["string", "null"], "format": "date"},
+    "date_precision": {"enum": ["day", "month", "year", "range", "unknown"]},
+    "decision_stage": {
+      "type": ["string", "null"],
+      "enum": [null, "agenda_formation", "policy_design", "consultation", "authorization", "rulemaking", "funding", "implementation", "enforcement", "review", "evaluation"]
+    },
+    "participants": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["entity_id", "role"],
+        "properties": {
+          "entity_id": {"type": "string", "pattern": "^ent-[a-z0-9][a-z0-9-]*$"},
+          "role": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "reform_ids": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^ent-[a-z0-9][a-z0-9-]*$"},
+      "uniqueItems": true
+    },
+    "jurisdictions": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "outcome_status": {"enum": ["announced", "proposed", "consulting", "introduced", "enacted", "commenced", "implemented", "completed", "withdrawn", "unknown"]},
+    "attributes": {"type": "object"},
+    "review_status": {"enum": ["proposed", "verified", "disputed", "rejected", "superseded"]},
+    "confidence": {"enum": ["high", "medium", "low"]},
+    "source_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string", "pattern": "^src-[a-z0-9][a-z0-9-]*$"},
+      "uniqueItems": true
+    },
+    "created_at": {"type": "string", "format": "date-time"},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "notes": {"type": ["string", "null"]}
+  }
+}

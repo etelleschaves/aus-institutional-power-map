@@ -1,0 +1,66 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T03:07:00Z",
+    "authorization_note": "User instructed Codex on 13 September 2026 to proceed with the recommended implementation steps; assertions were checked against the cited official source anchors.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-263041ad50945fa492e877ec6fb7e979",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 2
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Strengthening the Annual Superannuation Performance Test — 2026 process",
+        "entity_type": "reform",
+        "external_identifiers": [
+          {
+            "normalized_value": "c2026-763205",
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "6a866f4b97813c3a356b14fc784d0fd18224691b0b221e4b7c051ea0c6badaea",
+      "queue_item_id": "rev-9b58d51ee3c15fe49b430f57b9d43401",
+      "rationale": "Create a canonical source-backed entity from the Australian Treasury consultation paper candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "consultation:c2026-763205",
+      "source_record_id": "srec-8456874e71765185b44f2f2841f87594",
+      "target_entity_id": "ent-20a594711c355c6fa0f906f7dc8d25d0"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Treasury",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "https://treasury.gov.au",
+            "system": "official_website",
+            "value": "https://treasury.gov.au"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "64e81638b61a3a48df4b4b8b363dd9118d4d0a4eeeb2ccf72df239edb2f1eef5",
+      "queue_item_id": "rev-66e68f2bf0355daf8712328ef51f0be0",
+      "rationale": "Create a canonical source-backed entity from the Australian Treasury consultation paper candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "organisation:australian-treasury",
+      "source_record_id": "srec-56f5870321a65c4f841dbc6d7b228240",
+      "target_entity_id": "ent-04b6dca104c55fa6bf53b31b82115529"
+    }
+  ],
+  "generated_at": "2026-09-14T03:07:00Z",
+  "ingest_run_id": "run-cd41684bcf3d56178de38c20f21b4ac6",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 2,
+    "held_decision_count": 0
+  },
+  "scope_id": "performance-test-consultation-paper-2026",
+  "status": "approved"
+}

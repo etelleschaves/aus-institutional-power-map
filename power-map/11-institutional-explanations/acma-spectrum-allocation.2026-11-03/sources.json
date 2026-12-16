@@ -1,0 +1,75 @@
+{
+  "recorded_on": "2026-11-03",
+  "evidence_class": "reference_only_web_reader",
+  "retrieval_log": {
+    "path": "/tmp/maw-spectrum-20261103/retrieval-log.json",
+    "sha256": "01971cd9f2fe403245f7e1067dff4743304ff5ed4247f85530c0ab3ed61c1673"
+  },
+  "sources": [
+    {
+      "id": "summary",
+      "url": "https://www.acma.gov.au/allocation-summary-3437-ghz-bands-2023",
+      "title": "Allocation summary \u2013 3.4/3.7 GHz bands (2023)",
+      "reader_ref": "turn17view0",
+      "version_scope": "HTML; last updated 6 August 2026; retrospective current page, not a contemporaneous snapshot",
+      "observed_on": "2026-11-03",
+      "retrieval_attempt": {
+        "id": "summary",
+        "url": "https://www.acma.gov.au/allocation-summary-3437-ghz-bands-2023",
+        "started_at": "2026-11-03T16:13:45.753003+00:00",
+        "status": "failed; no retry",
+        "error": "The read operation timed out",
+        "completed_at": "2026-11-03T16:14:26.906977+00:00"
+      },
+      "governed_archive": false,
+      "source_bytes_pinned": false,
+      "text_freshly_extracted": false,
+      "visual_review": false
+    },
+    {
+      "id": "release",
+      "url": "https://www.acma.gov.au/articles/2023-11/outcome-3437-ghz-bands-spectrum-allocation-process",
+      "title": "Outcome of 3.4/3.7 GHz bands spectrum allocation process",
+      "reader_ref": "turn18view0",
+      "version_scope": "Release dated 23 November 2023; page last updated 28 March 2024; MR 34/2023",
+      "observed_on": "2026-11-03",
+      "retrieval_attempt": {
+        "id": "release",
+        "url": "https://www.acma.gov.au/articles/2023-11/outcome-3437-ghz-bands-spectrum-allocation-process",
+        "started_at": "2026-11-03T16:13:45.753240+00:00",
+        "status": "failed; no retry",
+        "error": "The read operation timed out",
+        "completed_at": "2026-11-03T16:14:26.912063+00:00"
+      },
+      "governed_archive": false,
+      "source_bytes_pinned": false,
+      "text_freshly_extracted": false,
+      "visual_review": false
+    },
+    {
+      "id": "results",
+      "url": "https://www.acma.gov.au/sites/default/files/2023-11/Auction%20results%20-%203.4_3.7%20GHz%20bands%20(2023).pdf",
+      "title": "3.4/3.7 GHz bands allocation process results",
+      "reader_ref": "turn18view1",
+      "version_scope": "13-page PDF in 2023-11 directory; exact issue/revision date not independently established",
+      "observed_on": "2026-11-03",
+      "retrieval_attempt": {
+        "id": "results",
+        "url": "https://www.acma.gov.au/sites/default/files/2023-11/Auction%20results%20-%203.4_3.7%20GHz%20bands%20(2023).pdf",
+        "started_at": "2026-11-03T16:13:45.753386+00:00",
+        "status": "failed; no retry",
+        "error": "The read operation timed out",
+        "completed_at": "2026-11-03T16:14:26.905701+00:00"
+      },
+      "governed_archive": false,
+      "source_bytes_pinned": false,
+      "text_freshly_extracted": false,
+      "visual_review": false
+    }
+  ],
+  "limitations": [
+    "Reader text was available before capture attempts. Each local capture then timed out; no target retried.",
+    "Manual locators are research notes, not a reproducible source extraction or archival snapshot.",
+    "No exact historical retrieval time invented; timestamps describe current failed capture attempts only."
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "batch_id": "government-positions-batch-06",
+  "created_on": "2026-10-05",
+  "status": "local_research_unreviewed",
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "national_completeness_claim": false,
+  "parent_files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/catalog.json",
+      "sha256": "51b39cb175d9eae50746206efd6880f0df15510ee35e7553751dd3fb77011504"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/body-universe.json",
+      "sha256": "17198bce2d3090ee9caa192f0bf60a2a9ce18e8ae726a176103e1b4d160a7392"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/jurisdiction-sample.json",
+      "sha256": "a5e6fb52457992c3d76d950d2b8fa89c28acf0a54c2e1106029e581b4cc58250"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/verification.json",
+      "sha256": "4f50c0d7714a060d3f719204c6055d025ac5936516ede05f649b4aaa4a049699"
+    },
+    {
+      "path": "power-map/13-government-positions/spine.v0.1.0/schema.json",
+      "sha256": "d1618f76913fef9657f8ab69f836ee666018d515e0b734ffe2d77cb534371ab1"
+    },
+    {
+      "path": "power-map/13-government-positions/spine.v0.1.0/validate.py",
+      "sha256": "3b00b53c4e87a6896b0a2291e25a99cb84c1d0db303124f7a4e6bb59666fdec8"
+    }
+  ],
+  "selected_institution_keys": [
+    "qld_department_premier_cabinet",
+    "qld_treasury",
+    "tas_treasury_finance",
+    "sa_premier_cabinet",
+    "sa_treasury_finance",
+    "nt_cmc",
+    "nt_dtf"
+  ],
+  "added_position_ids": [
+    "gpo-0260",
+    "gpo-0261",
+    "gpo-0262",
+    "gpo-0263",
+    "gpo-0264",
+    "gpo-0265",
+    "gpo-0266",
+    "gpo-0267",
+    "gpo-0268",
+    "gpo-0269",
+    "gpo-0270",
+    "gpo-0271",
+    "gpo-0272",
+    "gpo-0273",
+    "gpo-0274",
+    "gpo-0275",
+    "gpo-0276"
+  ],
+  "added_source_ids": [
+    "b6-qld-dpc-structure",
+    "b6-qld-dpc-reports-index",
+    "b6-qld-dpc-prior-report-landing",
+    "b6-qld-dpc-report-landing",
+    "b6-qld-dpc-report",
+    "b6-qld-treasury-people",
+    "b6-qld-treasury-what-we-do",
+    "b6-qld-treasury-report-landing",
+    "b6-qld-treasury-report",
+    "b6-south-tas-chart-landing",
+    "b6-south-tas-chart-pdf",
+    "b6-south-sa-dpc-landing",
+    "b6-south-sa-dpc-pdf",
+    "b6-south-sa-dpc-head-html",
+    "b6-south-sa-dtf-landing",
+    "b6-south-sa-dtf-pdf",
+    "b6-south-sa-dtf-head-html",
+    "b6-nt-cmc-about",
+    "b6-nt-cmc-chart",
+    "b6-nt-dtf-about",
+    "b6-nt-dtf-chart-2022",
+    "b6-nt-dtf-annuals",
+    "b6-nt-dtf-report-2025",
+    "b6-nt-dtf-nttc-label",
+    "b6-nt-dtf-people-route"
+  ],
+  "observed_parent_position_ids": [
+    "gpo-0232",
+    "gpo-0233",
+    "gpo-0242",
+    "gpo-0243",
+    "gpo-0244",
+    "gpo-0245",
+    "gpo-0246",
+    "gpo-0247",
+    "gpo-0248",
+    "gpo-0249",
+    "gpo-0254",
+    "gpo-0258",
+    "gpo-0259"
+  ],
+  "pdf_source_ids": [
+    "b6-qld-dpc-report",
+    "b6-qld-treasury-report",
+    "b6-south-tas-chart-pdf"
+  ],
+  "expected_counts": {
+    "positions": 276,
+    "identifiable_positions": 246,
+    "position_pools": 30,
+    "role_templates": 211,
+    "institutional_contexts": 128,
+    "sources": 205,
+    "added_positions": 17,
+    "added_sources": 25,
+    "selected_institutions": 7,
+    "institutions_deepened": 3,
+    "institutions_deferred": 4,
+    "parent_observations": 13,
+    "corroborated_labels": 7,
+    "unresolved_observations": 6,
+    "pdf_inspections": 3,
+    "sources_by_access": {
+      "html_read": 171,
+      "discovery_only": 11,
+      "unavailable": 20,
+      "pdf_read": 3
+    }
+  },
+  "schema_extension": {
+    "base_version": "0.1.0",
+    "local_version": "0.1.1",
+    "change": "Source access_state permits pdf_read; all other schema fields remain unchanged apart from schema_version.",
+    "validation_bridge": "Validate the extended schema and PDF inspection receipts, then pass an in-memory compatibility projection (0.1.0; pdf_read mapped to html_read) to the unchanged legacy validator. The projection is never written or presented as source provenance.",
+    "canonical_ontology_changed": false
+  },
+  "historical_indexes": {
+    "body_universe": "Unchanged Commonwealth batch-five copy: 197 rows, 47 linked, 150 unlinked.",
+    "jurisdiction_sample": "Unchanged batch-five selected-institution snapshot, not an updated batch-six link index. Research dispositions and the reconciliation register describe this batch."
+  },
+  "limits": "Bounded office-label research, not an exhaustive agency census, current establishment, legal identity reconciliation or human approval. Source dates are evidence snapshot dates, not valid-from dates."
+}

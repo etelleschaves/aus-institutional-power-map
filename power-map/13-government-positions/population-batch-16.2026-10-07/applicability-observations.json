@@ -1,0 +1,59 @@
+{
+  "version": "0.1.0",
+  "observed_on": "2026-10-07",
+  "status": "local_research_unreviewed",
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "national_completeness_claim": false,
+  "outreach": "prohibited",
+  "baseline": {
+    "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/applicability-ledger.json",
+    "sha256": "d136590fa65d8413224357765b9da93918aea3a0d7fb96731270b7f62c132f06"
+  },
+  "baseline_modified": false,
+  "verdicts_are_substantive_approvals": false,
+  "rows": [
+    {
+      "id": "apo-au-political_executive",
+      "jurisdiction_id": "AU",
+      "domain": "political_executive",
+      "proposed_applicability_status": "applicable",
+      "review_status": "pending_review",
+      "scope_boundary": "Executive title categories within the dated 1 July 2025 source universe",
+      "role_type_ids": [
+        "minister",
+        "assistant_minister",
+        "deputy_head_government"
+      ],
+      "source_ids": [
+        "b16-ministry-s02"
+      ],
+      "rationale": "Read official role labels support these selected role categories in Commonwealth scope, not every role category or complete coverage of the domain.",
+      "denominator": null,
+      "completion_percentage": null
+    },
+    {
+      "id": "apo-au-legislature",
+      "jurisdiction_id": "AU",
+      "domain": "legislature",
+      "proposed_applicability_status": "applicable",
+      "review_status": "pending_review",
+      "scope_boundary": "Chair/deputy/explicit secretary descriptions in the three selected parliamentary committee contexts",
+      "role_type_ids": [
+        "parliament_committee_chair",
+        "parliament_committee_deputy",
+        "parliament_committee_secretary"
+      ],
+      "source_ids": [
+        "b16-committee-house-membership",
+        "b16-committee-house-home",
+        "b16-committee-senate-membership",
+        "b16-committee-jcpaa-membership",
+        "b16-committee-jcpaa-home"
+      ],
+      "rationale": "Read official role labels support these selected role categories in Commonwealth scope, not every role category or complete coverage of the domain.",
+      "denominator": null,
+      "completion_percentage": null
+    }
+  ]
+}

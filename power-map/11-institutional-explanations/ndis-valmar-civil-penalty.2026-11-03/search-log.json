@@ -1,0 +1,72 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "query": "Valmar penalty Federal Court NDIS 2024",
+      "domains": [
+        "ndiscommission.gov.au",
+        "fedcourt.gov.au"
+      ]
+    },
+    {
+      "query": "NDIS provider registration banning order decision 2025",
+      "domains": [
+        "ndiscommission.gov.au"
+      ]
+    }
+  ],
+  "coverage": "Two feasibility searches, three Commission pages and linked Federal Court judgment. Current register and unrelated providers were not opened or used. No exhaustive filing/appeal/payment search, historical law audit or outreach.",
+  "download_attempts": [
+    {
+      "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2025/2025fca0011",
+      "started_at": "2026-11-03T09:21:57.802034+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "completed_at": "2026-11-03T09:21:58.865796+00:00"
+    },
+    {
+      "url": "https://www.ndiscommission.gov.au/media-centre/ndis-commission-commences-legal-action-over-death-ndis-participant-0",
+      "started_at": "2026-11-03T09:21:58.866755+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T09:22:39.970901+00:00"
+    },
+    {
+      "url": "https://www.ndiscommission.gov.au/media-centre/highest-ever-civil-penalty-imposed-federal-court-death-ndis-participant",
+      "started_at": "2026-11-03T09:22:39.971940+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T09:23:20.754196+00:00"
+    },
+    {
+      "url": "https://www.ndiscommission.gov.au/media-centre/valmar-court-case-explainer",
+      "started_at": "2026-11-03T09:23:20.755498+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T09:24:01.235241+00:00"
+    }
+  ],
+  "court_sequence": "Initial Court web read supplied header/case metadata. One direct-byte request returned403; a preplanned web open in the same orchestration call returned declarations/orders and opening reasons. That open followed the download-start result within the script, before the combined results were evaluated by the assistant. No further Court request, Word-document access, browser, mirror or alternate route followed observation of403.",
+  "new_access_denials": [
+    {
+      "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2025/2025fca0011",
+      "reason": "Direct download HTTP403 Forbidden",
+      "action": "Stopped further access; no retry or bypass; no source bytes saved."
+    }
+  ],
+  "successful_downloads": 0,
+  "technical_download_failures": [
+    {
+      "url": "https://www.ndiscommission.gov.au/media-centre/ndis-commission-commences-legal-action-over-death-ndis-participant-0",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://www.ndiscommission.gov.au/media-centre/highest-ever-civil-penalty-imposed-federal-court-death-ndis-participant",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://www.ndiscommission.gov.au/media-centre/valmar-court-case-explainer",
+      "error": "The read operation timed out"
+    }
+  ],
+  "denied_operation_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

@@ -1,0 +1,272 @@
+{
+  "version": "0.1.0",
+  "status": "implemented_tested_review_ready_not_applied",
+  "recorded_at": "2026-10-01T19:08:45Z",
+  "reviewer": {
+    "codename": "P",
+    "designation_approved": true,
+    "exact_manifest_approved": false,
+    "agent_assistance_is_separately_labelled": true,
+    "independent_human_signoff_asserted": false
+  },
+  "tests": {
+    "started_at": "2026-10-01T19:07:07.199546+00:00",
+    "completed_at": "2026-10-01T19:08:38.307540+00:00",
+    "duration_seconds": 91.107,
+    "tests_run": 184,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true,
+    "postgresql_database": "maw_aus_phase1_verify",
+    "scope": "isolated verification schemas and disposable SQLite databases",
+    "command": "POWER_MAP_TEST_DATABASE_URL=postgresql:///maw_aus_phase1_verify .venv/bin/python -m unittest discover -s tests",
+    "new_application_tests": 29,
+    "scenarios_per_backend": 14,
+    "postgresql_only_concurrency_tests": 1
+  },
+  "regression_fix": "Updated the previously hard-coded six-migration expectation and the cross-backend required-table contract for migration 0007; no runtime application change was needed.",
+  "preflight": {
+    "status": "technical_checks_pass",
+    "manifest_id": "man-7ce393b064855ad498c2c8eee619bbf7",
+    "manifest_sha256": "86679ac59179f0b71b7716e90114b250be4dad9071412785be332ce19cc7527e",
+    "reviewer_codename": "P",
+    "endpoint_policy_approved": true,
+    "named_exact_manifest_approved": false,
+    "application_ready": false,
+    "canonical_writes": 0,
+    "receipt_migration_pending": true,
+    "planned_inserts": {
+      "entities": 38,
+      "entity_aliases": 0,
+      "events": 36,
+      "event_participants": 72,
+      "relationships": 36,
+      "relationship_events": 36,
+      "record_evidence": 298,
+      "identity_resolutions": 41
+    },
+    "planned_review_resolutions": 113,
+    "held_review_items": 18,
+    "remaining_gates": [
+      "Named approval of this exact successor manifest",
+      "Separate exact-hash application confirmation",
+      "Fresh validation under transaction locks"
+    ],
+    "deployment_authorized": false
+  },
+  "database_audit": {
+    "before": {
+      "captured_at": "2026-10-01T19:02:32.019313+00:00",
+      "read_only": true,
+      "table_fingerprints": {
+        "entities": {
+          "count": 497,
+          "sha256": "f56e1b7ddfb79cf5c2e84bda107042aeb03ad0028fe73b83daefd29b0f4ed487"
+        },
+        "entity_aliases": {
+          "count": 834,
+          "sha256": "a118b6e968ddc89f3e83261d6432a03cd18a9b4781b100e7ccd38695b01a2831"
+        },
+        "external_identifiers": {
+          "count": 570,
+          "sha256": "14bac38a0d9496a58b2da793ba9f10575d385266d89f52fe5bdb77ec8bf895d6"
+        },
+        "events": {
+          "count": 1126,
+          "sha256": "f29d879a170e9a4d8c45597fd964a4b4ecfff0a5dcb8f7349efcc248b9878dbb"
+        },
+        "event_participants": {
+          "count": 2153,
+          "sha256": "96802ee14d48654829026359f76a8a8e5a564ec7878d126779d4c80dbca053ac"
+        },
+        "event_reforms": {
+          "count": 103,
+          "sha256": "9f89f98e8106aeee584a5ba88120f9532c5cbe86d4aec76e72cb0ac7da78aa03"
+        },
+        "relationships": {
+          "count": 1124,
+          "sha256": "7ffa04e0e2648bf18006514170c29b6506a4ffd26e926f0275ed8cda11754bfe"
+        },
+        "relationship_events": {
+          "count": 1040,
+          "sha256": "ed857a362179d8ad008d5b012aaa6390fa6f9ce052e3988a2a382c50df0d61e5"
+        },
+        "claims": {
+          "count": 51,
+          "sha256": "fef7e3c6f446e6cb6e8b3c20a5e18c7e6075ee5e14173a8fe0b1f5dcec257f79"
+        },
+        "claim_evidence": {
+          "count": 57,
+          "sha256": "a84ea3563d6fd3e1a80ff877daee4c237bb93ccf34c21d2885ee1771d7a237ca"
+        },
+        "claim_corrections": {
+          "count": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "reform_components": {
+          "count": 4,
+          "sha256": "a7f2b27a9666e869c71e729376196e08ac1f7466b5363a5177633b401da6ff3b"
+        },
+        "record_evidence": {
+          "count": 4861,
+          "sha256": "a9f6cb5bfecfa063900a48fc7b18aab64084511ccc983282da5e6f392445f7d3"
+        },
+        "evidence_sources": {
+          "count": 271,
+          "sha256": "8fefae478ec42a1ef51617bc3db7391a76c0e8b6921ca050238d9ef84078eb47"
+        },
+        "evidence_anchors": {
+          "count": 1895,
+          "sha256": "761cd3cb358ba3ae9020f998af1e9b5362cb36fdc3e31241ba25069443f75826"
+        },
+        "source_snapshots": {
+          "count": 32,
+          "sha256": "2d7a24e92b283e7113ca11c19f9ca6504ebc9ae76ac4367eac182abd68c9d025"
+        },
+        "source_catalog": {
+          "count": 34,
+          "sha256": "df7193d2524b0cd7ac93c7100c8d6b4e04e45f625fb067468bcba1dcf3906fcd"
+        },
+        "source_records": {
+          "count": 3013,
+          "sha256": "fab6b337a252a5c79d339bb9aad269ed0ff4f00a8d9df7dd45383d8fc353369c"
+        },
+        "review_queue": {
+          "count": 593,
+          "sha256": "a2eb5ff2bd0e92687f21a8ac0ac0b70322b7718ab1efb8fea0e027eeae85b446"
+        },
+        "identity_resolutions": {
+          "count": 549,
+          "sha256": "df9829c4af6c88f7a614a58a6c4fa14853b0d3b424bb7225a33045c65a1c63a9"
+        },
+        "ingest_runs": {
+          "count": 35,
+          "sha256": "dc8cd6e5df8b84a6eab4d04dd1c226bf315d1ecb772eeefab986f4f2327ea0b8"
+        }
+      },
+      "receipt_schema_present": false
+    },
+    "after": {
+      "captured_at": "2026-10-01T19:05:26.434912+00:00",
+      "read_only": true,
+      "table_fingerprints": {
+        "entities": {
+          "count": 497,
+          "sha256": "f56e1b7ddfb79cf5c2e84bda107042aeb03ad0028fe73b83daefd29b0f4ed487"
+        },
+        "entity_aliases": {
+          "count": 834,
+          "sha256": "a118b6e968ddc89f3e83261d6432a03cd18a9b4781b100e7ccd38695b01a2831"
+        },
+        "external_identifiers": {
+          "count": 570,
+          "sha256": "14bac38a0d9496a58b2da793ba9f10575d385266d89f52fe5bdb77ec8bf895d6"
+        },
+        "events": {
+          "count": 1126,
+          "sha256": "f29d879a170e9a4d8c45597fd964a4b4ecfff0a5dcb8f7349efcc248b9878dbb"
+        },
+        "event_participants": {
+          "count": 2153,
+          "sha256": "96802ee14d48654829026359f76a8a8e5a564ec7878d126779d4c80dbca053ac"
+        },
+        "event_reforms": {
+          "count": 103,
+          "sha256": "9f89f98e8106aeee584a5ba88120f9532c5cbe86d4aec76e72cb0ac7da78aa03"
+        },
+        "relationships": {
+          "count": 1124,
+          "sha256": "7ffa04e0e2648bf18006514170c29b6506a4ffd26e926f0275ed8cda11754bfe"
+        },
+        "relationship_events": {
+          "count": 1040,
+          "sha256": "ed857a362179d8ad008d5b012aaa6390fa6f9ce052e3988a2a382c50df0d61e5"
+        },
+        "claims": {
+          "count": 51,
+          "sha256": "fef7e3c6f446e6cb6e8b3c20a5e18c7e6075ee5e14173a8fe0b1f5dcec257f79"
+        },
+        "claim_evidence": {
+          "count": 57,
+          "sha256": "a84ea3563d6fd3e1a80ff877daee4c237bb93ccf34c21d2885ee1771d7a237ca"
+        },
+        "claim_corrections": {
+          "count": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "reform_components": {
+          "count": 4,
+          "sha256": "a7f2b27a9666e869c71e729376196e08ac1f7466b5363a5177633b401da6ff3b"
+        },
+        "record_evidence": {
+          "count": 4861,
+          "sha256": "a9f6cb5bfecfa063900a48fc7b18aab64084511ccc983282da5e6f392445f7d3"
+        },
+        "evidence_sources": {
+          "count": 271,
+          "sha256": "8fefae478ec42a1ef51617bc3db7391a76c0e8b6921ca050238d9ef84078eb47"
+        },
+        "evidence_anchors": {
+          "count": 1895,
+          "sha256": "761cd3cb358ba3ae9020f998af1e9b5362cb36fdc3e31241ba25069443f75826"
+        },
+        "source_snapshots": {
+          "count": 32,
+          "sha256": "2d7a24e92b283e7113ca11c19f9ca6504ebc9ae76ac4367eac182abd68c9d025"
+        },
+        "source_catalog": {
+          "count": 34,
+          "sha256": "df7193d2524b0cd7ac93c7100c8d6b4e04e45f625fb067468bcba1dcf3906fcd"
+        },
+        "source_records": {
+          "count": 3013,
+          "sha256": "fab6b337a252a5c79d339bb9aad269ed0ff4f00a8d9df7dd45383d8fc353369c"
+        },
+        "review_queue": {
+          "count": 593,
+          "sha256": "a2eb5ff2bd0e92687f21a8ac0ac0b70322b7718ab1efb8fea0e027eeae85b446"
+        },
+        "identity_resolutions": {
+          "count": 549,
+          "sha256": "df9829c4af6c88f7a614a58a6c4fa14853b0d3b424bb7225a33045c65a1c63a9"
+        },
+        "ingest_runs": {
+          "count": 35,
+          "sha256": "dc8cd6e5df8b84a6eab4d04dd1c226bf315d1ecb772eeefab986f4f2327ea0b8"
+        }
+      },
+      "receipt_schema_present": false
+    },
+    "unchanged_data_tables": 21,
+    "canonical_writes": 0,
+    "staging_writes": 0,
+    "live_receipt_migration_installed": false
+  },
+  "earlier_capture_research_staging_locks": "verified",
+  "obsolete_artifacts_modified": false,
+  "deployment": {
+    "mcp": false,
+    "http": false,
+    "site": false
+  },
+  "projections_refreshed": false,
+  "next_gates": [
+    "Explicit named approval of the exact P-designated successor",
+    "Separate exact-hash application confirmation",
+    "Fresh live-state checks under transaction locks"
+  ],
+  "receipt_recovery_tests": [
+    "Atomic rollback on midwrite failure",
+    "Atomic rollback on receipt insertion failure",
+    "Missing receipt migration rolls back with failed application",
+    "Committed database receipt recovers after filesystem export failure",
+    "Idempotent retry preserves original receipt without duplication",
+    "Applied data and receipt tampering are rejected"
+  ],
+  "notes": [
+    "This packet contains no fabricated P signature and no approved-manifest artifact.",
+    "Receipt schema migration is disclosed in the intended transaction, implemented locally and tested only in isolated verification schemas.",
+    "All six held appointments and their 18 source/review items remain open; all 131 appointments source/review items are still unresolved in the live database."
+  ]
+}

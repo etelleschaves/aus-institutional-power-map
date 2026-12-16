@@ -1,0 +1,360 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-07",
+  "status": "local_sidecar_pilot_unreviewed",
+  "canonical_import_authorized": false,
+  "holders_included": false,
+  "position_validity_changed": false,
+  "document_type": "claim_time_sidecar",
+  "observations": [
+    {
+      "id": "ito-001",
+      "source_id": "ir-electoral-s04",
+      "source_record_ref": {
+        "file": "../identity-review.2026-10-07/research-electoral.json",
+        "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+        "pointer": "/sources/3"
+      },
+      "access_state": "html_read",
+      "observation_kind": "substantive_read",
+      "attempted_on": "2026-10-07",
+      "read_on": "2026-10-07",
+      "recorded_on": "2026-10-07",
+      "provenance_mode": "reused_frozen_observation_not_new_retrieval"
+    },
+    {
+      "id": "ito-002",
+      "source_id": "ir-electoral-s06",
+      "source_record_ref": {
+        "file": "../identity-review.2026-10-07/research-electoral.json",
+        "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+        "pointer": "/sources/5"
+      },
+      "access_state": "html_read",
+      "observation_kind": "substantive_read",
+      "attempted_on": "2026-10-07",
+      "read_on": "2026-10-07",
+      "recorded_on": "2026-10-07",
+      "provenance_mode": "reused_frozen_observation_not_new_retrieval"
+    },
+    {
+      "id": "ito-003",
+      "source_id": "ir-electoral-s07",
+      "source_record_ref": {
+        "file": "../identity-review.2026-10-07/research-electoral.json",
+        "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+        "pointer": "/sources/6"
+      },
+      "access_state": "html_read",
+      "observation_kind": "substantive_read",
+      "attempted_on": "2026-10-07",
+      "read_on": "2026-10-07",
+      "recorded_on": "2026-10-07",
+      "provenance_mode": "reused_frozen_observation_not_new_retrieval"
+    }
+  ],
+  "claims": [
+    {
+      "id": "itp-001",
+      "subject_id": "its-cert-statistics-page",
+      "subject_ref": {
+        "file": "../identity-review.2026-10-07/research-electoral.json",
+        "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+        "pointer": "/source_time_observations/5"
+      },
+      "subject_layer": "source_edition",
+      "claim_scope": "The certified-list statistics page displays this update date; neither publication nor membership commencement is inferred.",
+      "temporal_kind": "page_update",
+      "purpose": "source_description",
+      "claim_basis": "source_metadata",
+      "value": "2025-04-10",
+      "precision": "day",
+      "value_state": "known",
+      "value_reason": null,
+      "event_status": null,
+      "observation_id": "ito-002",
+      "evidence": {
+        "source_id": "ir-electoral-s06",
+        "source_record_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/sources/5"
+        },
+        "fact_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/source_time_observations/5/page_updated_on"
+        },
+        "claim_locator": "Page header Updated label; frozen source locator /sources/5/locator",
+        "raw_wording": "Updated: 10 April 2025",
+        "wording_basis": "recorded_source_locator_excerpt"
+      },
+      "recorded_on": "2026-10-07",
+      "review": {
+        "state": "unreviewed",
+        "reviewer": null,
+        "reviewed_on": null,
+        "rationale": null
+      },
+      "propagation_targets": [],
+      "applied": false,
+      "applicability_scope": {
+        "jurisdiction_scope": null,
+        "chamber_scope": null
+      }
+    },
+    {
+      "id": "itp-002",
+      "subject_id": "its-linked-geography-description",
+      "subject_ref": {
+        "file": "../identity-review.2026-10-07/research-electoral.json",
+        "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+        "pointer": "/source_time_observations/6"
+      },
+      "subject_layer": "source_edition",
+      "claim_scope": "The index describes linked data as at this date. The linked dataset itself was not read; this is not a determination, membership-validity or currentness claim.",
+      "temporal_kind": "document_as_at",
+      "purpose": "source_description",
+      "claim_basis": "source_metadata",
+      "value": "2025-03-04",
+      "precision": "day",
+      "value_state": "known",
+      "value_reason": null,
+      "event_status": null,
+      "observation_id": "ito-003",
+      "evidence": {
+        "source_id": "ir-electoral-s07",
+        "source_record_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/sources/6"
+        },
+        "fact_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/source_time_observations/6/linked_data_as_at"
+        },
+        "claim_locator": "Electoral divisions by ABS statistical geography note; frozen source locator /sources/6/locator",
+        "raw_wording": "4 March 2025",
+        "wording_basis": "recorded_source_locator_excerpt"
+      },
+      "recorded_on": "2026-10-07",
+      "review": {
+        "state": "unreviewed",
+        "reviewer": null,
+        "reviewed_on": null,
+        "rationale": null
+      },
+      "propagation_targets": [],
+      "applied": false,
+      "applicability_scope": {
+        "jurisdiction_scope": null,
+        "chamber_scope": null
+      }
+    },
+    {
+      "id": "itp-003",
+      "subject_id": "its-act-announcement-page",
+      "subject_ref": {
+        "file": "../identity-review.2026-10-07/research-electoral.json",
+        "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+        "pointer": "/source_time_observations/3"
+      },
+      "subject_layer": "source_edition",
+      "claim_scope": "The ACT announcement displays this page-update date; it is not the determination or election-use date.",
+      "temporal_kind": "page_update",
+      "purpose": "source_description",
+      "claim_basis": "source_metadata",
+      "value": "2026-07-08",
+      "precision": "day",
+      "value_state": "known",
+      "value_reason": null,
+      "event_status": null,
+      "observation_id": "ito-001",
+      "evidence": {
+        "source_id": "ir-electoral-s04",
+        "source_record_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/sources/3"
+        },
+        "fact_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/source_time_observations/3/page_updated_on"
+        },
+        "claim_locator": "ACT announcement Updated label; frozen source locator /sources/3/locator",
+        "raw_wording": "Updated: 8 July 2026",
+        "wording_basis": "recorded_source_locator_excerpt"
+      },
+      "recorded_on": "2026-10-07",
+      "review": {
+        "state": "unreviewed",
+        "reviewer": null,
+        "reviewed_on": null,
+        "rationale": null
+      },
+      "propagation_targets": [],
+      "applied": false,
+      "applicability_scope": {
+        "jurisdiction_scope": null,
+        "chamber_scope": null
+      }
+    },
+    {
+      "id": "itp-004",
+      "subject_id": "its-act-determination-event",
+      "subject_ref": {
+        "file": "../identity-review.2026-10-07/research-electoral.json",
+        "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+        "pointer": "/source_time_observations/3"
+      },
+      "subject_layer": "geographic_context",
+      "claim_scope": "The inspected announcement schedules formal determination on this date. It does not establish completion or an operative boundary edition.",
+      "temporal_kind": "determination",
+      "purpose": "formal_determination",
+      "claim_basis": "schedule",
+      "value": "2026-10-08",
+      "precision": "day",
+      "value_state": "known",
+      "value_reason": null,
+      "event_status": "planned",
+      "observation_id": "ito-001",
+      "evidence": {
+        "source_id": "ir-electoral-s04",
+        "source_record_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/sources/3"
+        },
+        "fact_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/source_time_observations/3/planned_determination_on"
+        },
+        "claim_locator": "ACT announcement Editor’s notes on formal determination; frozen source locator /sources/3/locator",
+        "raw_wording": "8 October 2026",
+        "wording_basis": "recorded_source_locator_excerpt"
+      },
+      "recorded_on": "2026-10-07",
+      "review": {
+        "state": "unreviewed",
+        "reviewer": null,
+        "reviewed_on": null,
+        "rationale": null
+      },
+      "propagation_targets": [],
+      "applied": false,
+      "applicability_scope": {
+        "jurisdiction_scope": "ACT announced redistribution only",
+        "chamber_scope": "House of Representatives"
+      }
+    },
+    {
+      "id": "itp-005",
+      "subject_id": "its-act-announced-electoral-use",
+      "subject_ref": {
+        "file": "../identity-review.2026-10-07/research-electoral.json",
+        "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+        "pointer": "/source_time_observations/3"
+      },
+      "subject_layer": "rule",
+      "claim_scope": "The announced changes are described for the next federal election. No calendar date, by-election applicability or role validity is inferred.",
+      "temporal_kind": "effective_from",
+      "purpose": "ordinary_federal_election_use",
+      "claim_basis": "effective_rule",
+      "value": "next federal election",
+      "precision": "event_only",
+      "value_state": "known",
+      "value_reason": null,
+      "event_status": null,
+      "observation_id": "ito-001",
+      "evidence": {
+        "source_id": "ir-electoral-s04",
+        "source_record_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/sources/3"
+        },
+        "fact_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/source_time_observations/3/electoral_use_event"
+        },
+        "claim_locator": "ACT announcement next-election paragraph; frozen source observation /source_time_observations/3/electoral_use_event",
+        "raw_wording": "next federal election",
+        "wording_basis": "recorded_observation_value"
+      },
+      "recorded_on": "2026-10-07",
+      "review": {
+        "state": "unreviewed",
+        "reviewer": null,
+        "reviewed_on": null,
+        "rationale": null
+      },
+      "propagation_targets": [],
+      "applied": false,
+      "applicability_scope": {
+        "jurisdiction_scope": "ACT announced redistribution only",
+        "chamber_scope": "House of Representatives"
+      }
+    },
+    {
+      "id": "itp-006",
+      "subject_id": "its-act-determination-event",
+      "subject_ref": {
+        "file": "../identity-review.2026-10-07/research-electoral.json",
+        "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+        "pointer": "/source_time_observations/3"
+      },
+      "subject_layer": "geographic_context",
+      "claim_scope": "Completion was not established by the inspected announcement. A null assessment is not evidence of non-occurrence or an instruction to complete the event when its scheduled date passes.",
+      "temporal_kind": "determination",
+      "purpose": "formal_determination",
+      "claim_basis": "assessment",
+      "value": null,
+      "precision": "unknown",
+      "value_state": "not_assessed",
+      "value_reason": "Only an announced future determination was inspected on 7 October 2026; no completed-determination source was read.",
+      "event_status": "not_assessed",
+      "observation_id": "ito-001",
+      "evidence": {
+        "source_id": "ir-electoral-s04",
+        "source_record_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/sources/3"
+        },
+        "fact_ref": {
+          "file": "../identity-review.2026-10-07/research-electoral.json",
+          "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+          "pointer": "/source_time_observations/3/determination_completed_on"
+        },
+        "claim_locator": "Frozen recorded completion assessment /source_time_observations/3/determination_completed_on",
+        "raw_wording": null,
+        "wording_basis": "not_applicable"
+      },
+      "recorded_on": "2026-10-07",
+      "review": {
+        "state": "unreviewed",
+        "reviewer": null,
+        "reviewed_on": null,
+        "rationale": null
+      },
+      "propagation_targets": [],
+      "applied": false,
+      "applicability_scope": {
+        "jurisdiction_scope": "ACT announced redistribution only",
+        "chamber_scope": "House of Representatives"
+      }
+    }
+  ],
+  "conflict_groups": [],
+  "limits": [
+    "Six claim-scoped pilot records reuse hashed research observations; this is not a fresh external source reading.",
+    "The schema deliberately starts with day, event-only and unknown precision. Partial dates require a reviewed extension rather than invented day precision.",
+    "No temporal claim changes source catalogue validity, capacity, currentness, holders, boundaries or canonical records.",
+    "A planned event remains planned on every later run unless separate occurrence evidence is recorded; validation never consults the current date.",
+    "This pilot contains no conflicting factual dates. The reusable validator requires explicit unresolved groups when conflicting known claims are submitted together."
+  ]
+}

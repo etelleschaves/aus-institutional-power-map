@@ -1,0 +1,166 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [],
+  "query_calls": 0,
+  "unique_network_tool_calls": 4,
+  "source_operations": [
+    {
+      "url": "https://infratil.com/investors/financial-reports/annual-report-2026/",
+      "at_utc": "2026-11-05T15:28:38.089681+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable118pagePDF9178lines. AnnualReport2026;selectedintroFY1April2025\u201331March2026. No fullreport/auditreviewclaimed."
+    },
+    {
+      "url": "https://infratil.com/investors/financial-reports/annual-report-2026/",
+      "source_ref": "turn1648view0",
+      "action": "find",
+      "patterns": [
+        "(6.1) CDC DATA CENTRES",
+        "21 May 2025",
+        "classified as financial liabilities"
+      ],
+      "source_operations": 3,
+      "at_utc": "2026-11-05T15:28:57.001574+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "readable_source_already_checked": true,
+      "outcome_pending": false,
+      "outcome": "Readable selectedlocators in samePDF. Note6/6.1 physical51\u201352;21Mayfindreturnedothercontextsnotexactcompletionproof. Incidental printed auditdate27May2025 observed, no assurance claim."
+    },
+    {
+      "url": "https://infratil.com/investors/financial-reports/annual-report-2026/",
+      "source_ref": "turn1648view0",
+      "action": "open_line",
+      "lineno": 3850,
+      "source_operations": 1,
+      "at_utc": "2026-11-05T15:29:43.599010+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "outcome": "Readable selectedCDCcarrying-value/currencyheaderlines3840\u20133851."
+    },
+    {
+      "url": "https://infratil.com/investors/financial-reports/annual-report-2026/",
+      "source_ref": "turn1648view0",
+      "action": "find",
+      "patterns": [
+        "New Zealand dollars"
+      ],
+      "source_operations": 1,
+      "at_utc": "2026-11-05T15:29:43.599066+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "outcome": "Readable currencybasisphysical40L2940\u20132957andselectedauditdate/yearcontextsphysical94/98; reportperiod2026butextractedaudittext2025,unresolved/noassuranceupgrade."
+    },
+    {
+      "url": "https://infratil.com/investors/financial-reports/annual-report-2026/",
+      "source_ref": "turn1648view0",
+      "action": "open_line",
+      "lineno": 3885,
+      "source_operations": 1,
+      "at_utc": "2026-11-05T15:30:58.439643+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "outcome": "Readablefullselectednote6/6.1L3769\u20133877withcurrencyfootnote;nearbyotherinvestmentmaterialexcluded. No isolatedacquisitionpaymentorCDCclassrightsverified."
+    }
+  ],
+  "guarded_source_groups": 5,
+  "source_operations_count": 7,
+  "unique_original_targets": 1,
+  "readable_primary_publications": 1,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "new_technical_failures": 0,
+  "new_visual_failures": 2,
+  "requests_after_confirmed_failure": 0,
+  "visual_operations": [
+    {
+      "url": "https://infratil.com/investors/financial-reports/annual-report-2026/",
+      "source_ref": "turn1648view0",
+      "zero_based_page": 51,
+      "at_utc": "2026-11-05T15:30:58.439714+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "outcome": "ScreenshotTimeoutError, no image available; no retry or alternate visual recovery.",
+      "visual_image_available": false,
+      "visually_inspected": false,
+      "result_ref": "turn1651view1"
+    },
+    {
+      "url": "https://infratil.com/investors/financial-reports/annual-report-2026/",
+      "source_ref": "turn1648view0",
+      "zero_based_page": 93,
+      "at_utc": "2026-11-05T15:30:58.439716+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "outcome": "ScreenshotTimeoutError, no image available; no retry or alternate visual recovery.",
+      "visual_image_available": false,
+      "visually_inspected": false,
+      "result_ref": "turn1651view2"
+    }
+  ],
+  "visual_pages_requested": 2,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [
+    {
+      "url": "https://infratil.com/investors/financial-reports/annual-report-2026/",
+      "zero_based_page": 51,
+      "reason": "ScreenshotTimeoutError,noinspectableimage;no repeat oralternatevisualrecovery.Textobservationsnotvisuallyverified.",
+      "source_ref": "turn1648view0",
+      "result_ref": "turn1651view1",
+      "visually_inspected": false
+    },
+    {
+      "url": "https://infratil.com/investors/financial-reports/annual-report-2026/",
+      "zero_based_page": 93,
+      "reason": "ScreenshotTimeoutError,noinspectableimage;no repeat oralternatevisualrecovery.Textobservationsnotvisuallyverified.",
+      "source_ref": "turn1648view0",
+      "result_ref": "turn1651view2",
+      "visually_inspected": false
+    }
+  ],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/future-fund-law-source-limits-cdc-acquisition-stages.2026-11-05/next-step.json",
+      "sha256": "9e2759a30ef9b53ec08254430c3c73aa612aba046133b54a9cf365cbb46119e9"
+    },
+    "stops_checked": 135,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 7,
+    "domain_copy_restrictions_checked": true
+  },
+  "coverage": "PreviouslyidentifiedofficialissuerreportURLopenedonce,threefinds(onecall),selectedopen+currencyfind(onecall),continuationopen+twoscreenshots(onecall). Fourwebcalls/seventextoperations/fiveguardgroups;onepublication,revisitedforselectedcontextnotindependentcorroboration. Two visualtimeouts,noimageorrecovery. Nofull118pagereview/shareclassaudit or settlement/outcomeverification."
+}

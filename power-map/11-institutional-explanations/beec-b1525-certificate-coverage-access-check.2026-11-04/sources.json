@@ -1,0 +1,32 @@
+{
+  "observed_at_utc": "2026-11-04T07:42:55.973499+00:00",
+  "sources": [
+    {
+      "id": "public-register",
+      "url": "https://cbdportal.cbd.gov.au/RatedBuildingSearch/",
+      "title": "Public BEEC register: exact certificate row",
+      "substantive_content_read": true,
+      "scope": "One completed address query, exact B1525-2026/17 row; public metadata only.",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "certificate-resource",
+      "url": "https://cbdportal.cbd.gov.au/api/publicdata/downloadcertificate/cbdd6629-8660-f111-a826-0022489707ef/2df37036-a060-f111-a826-00224897010a",
+      "title": "B1525-2026/17 public certificate button resource",
+      "substantive_content_read": false,
+      "scope": "Generated resource observed in documented pageAssets inventory after one public button action. Body, bytes, coverage and component expiry not inspectable; HTTP status and download success unknown. No direct underlying API call or second request.",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    }
+  ],
+  "limits": [
+    "This check did not read the certificate. It cannot establish functional-space coverage, base/whole scope, assessment periods or component-specific expiry.",
+    "One public UI certificate action returned to the register after Loading cleared. No new tab or new file in the user Downloads folder was found. This limited check does not prove no bytes downloaded elsewhere.",
+    "No observed HTTP denial/status, authentication demand, CAPTCHA or special-access requirement. Do not label this a403 or infer source removal, invalidity or unavailable-to-everyone.",
+    "The generated endpoint is provenance of the one observed action, not permission to request an underlying API directly. No replay, alternate host/path/encoding, cache, archive, copy, history or export recovery.",
+    "Manual current observations, no source-byte/hash/archive, visual PDF audit, original assessment, ownership, transaction or advertising-compliance assurance."
+  ]
+}

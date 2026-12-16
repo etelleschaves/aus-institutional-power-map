@@ -1,0 +1,123 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "4",
+    "11",
+    "25"
+  ],
+  "bounded_question": "Canpublichistoricalaccreditation/variationevidence identify theMetroCityinstrument, date andscope, distinctfromcurrentregistersummaryandperformance?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_findings_ref": {
+    "path": "power-map/11-institutional-explanations/onrsr-metro-city-accreditation-opening.2026-11-04/findings.json",
+    "sha256": "eef4a86ba1514391459e06f284170900f1831a37800f43805e69a84465a56f33"
+  },
+  "rows": [
+    {
+      "id": "RG1",
+      "finding": "The currentofficialpublicregister contains a MetroTrainsSydney accreditation/variation row.",
+      "anchor_ids": [
+        "register-publication",
+        "public-embed-provenance",
+        "operator-register-row"
+      ],
+      "qualification": "Observed4November2026, not immutable2024snapshot or guaranteedcompletelifetimehistory. Landingupdateddate not asserted asdatasetrefreshdate.",
+      "claim_type": "observed_public_register_entry"
+    },
+    {
+      "id": "RG2",
+      "finding": "The row distinguishes initialaccreditation and operational-capacity fields from laterprocessedvariations.",
+      "anchor_ids": [
+        "operator-register-row"
+      ],
+      "qualification": "NameMetroTrainsSydneyPtyLtd/codeMTS/RIM&RSO/NSW and11September2014DateofAccreditation. CodeisnotACN/ABN/canonicalID; jurisdiction/capacityfieldsnotdetailedscope/conditions or Citygrantdate.",
+      "claim_type": "date_and_identity_scope"
+    },
+    {
+      "id": "RG3",
+      "finding": "An ApprovedVariation has ApplicationProcessedDate16August2024.",
+      "anchor_ids": [
+        "variation-candidate"
+      ],
+      "qualification": "Temporallyconsistentwithprior16Augustgovernmentannouncement, but no sourceprovesthisentryistheCityextensioninstrument or thatprocesseddateequalsgranteffectivedate. No exactoriginalscope/conditions matched.",
+      "claim_type": "candidate_historical_variation_not_instrument_match"
+    },
+    {
+      "id": "RG4",
+      "finding": "The rowdoesnotsupply the originalnotice or itsfullscope/conditions.",
+      "anchor_ids": [
+        "variation-candidate",
+        "notice-scope"
+      ],
+      "qualification": "Currentguidanceplacesscopeinthenotice. SummaryApproved/RIM&RSO/NSW notproofunconditioned/blanketauthority; no inferenceoriginalnoticeabsentfrompublicrecordbeyondsearchcoverage.",
+      "claim_type": "register_vs_original_instrument"
+    },
+    {
+      "id": "RG5",
+      "finding": "Currentagencyguidance expressly separates accreditation from endorsing a safety management system or methods.",
+      "anchor_ids": [
+        "notice-scope"
+      ],
+      "qualification": "2026guidanceclarifiesevidentiarylimits, not independentlyverified2024law or actualMetrocompliance. No zero-risk, approvedtechnology or independentlymeasuredperformance finding.",
+      "claim_type": "guidance_and_performance_limit"
+    },
+    {
+      "id": "RG6",
+      "finding": "Theboundedsearch found a candidateentry but not the originalhistoricalinstrument.",
+      "anchor_ids": [
+        "search-and-access-limit",
+        "variation-candidate"
+      ],
+      "qualification": "Eightqueries/fourcalls plusread-onlypublicUI; no exhaustivearchive/FOI/currentprocedure search. No nonexistence/nonpublication/nonapproval conclusion or actualdelegate identified.",
+      "claim_type": "bounded_search_result"
+    },
+    {
+      "id": "RG7",
+      "finding": "UI navigation limitations didnotconstitute deniedsource access or an underlyingdataAPI search.",
+      "anchor_ids": [
+        "public-embed-provenance",
+        "search-and-access-limit"
+      ],
+      "qualification": "OnePageUpactiontimeout checkedwithoutretry; currentUIinspectedsuccessfully bydirectofficialpublicembed. No sourcefailed/repeated/bypassed, no privatePortal/NLXP/exports; tabclosed.",
+      "claim_type": "method_and_access_scope"
+    },
+    {
+      "id": "RG8",
+      "finding": "Recommendation: retain16August2024ApprovedVariation as a candidatependingoriginalscope/instrumentmatching.",
+      "anchor_ids": [
+        "variation-candidate",
+        "notice-scope",
+        "search-and-access-limit"
+      ],
+      "qualification": "Assistantmode2researchrecommendation only. Do not equateprocesseddatewithoriginalgrant or claimscope/performance/identityresolution. Preserveallholds; integrateandstop unless genuinelynewpermissibleprimaryinstrumentlead appears.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "candidate_fields": {
+    "operator_in_register": "Metro Trains Sydney Pty Ltd",
+    "register_code": "MTS",
+    "capacities_in_register": "RIM & RSO",
+    "jurisdiction_marked": "NSW",
+    "date_of_accreditation_column": "2014-09-11",
+    "candidate_application": "Variation",
+    "candidate_processed_date": "2024-08-16",
+    "candidate_status": "Approved",
+    "candidate_display_index_1based": 14,
+    "displayed_variation_count": 16,
+    "original_City_instrument_match_verified": false,
+    "original_grant_or_effective_date_verified": false,
+    "full_scope_or_conditions_verified": false,
+    "immutable_2024_register_snapshot_verified": false,
+    "corporate_ID_or_canonical_identity_allocated": false
+  },
+  "stage_boundaries": {
+    "original_instrument_scope_conditions_or_actual_delegation_verified": false,
+    "historical_2024_law_or_exactgrant_verified": false,
+    "complete_lifetime_register_history_or_currentlegalstatus_verified": false,
+    "safety_system_technology_approval_or_performance_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:52:00Z",
+    "authorization_note": "Approved for the governed 2026 submission pilot.",
+    "reviewer": "MAW-AUS project owner"
+  },
+  "batch_id": "rbt-8609d967510c59abab5cfa53f401848c",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "3648846b9b2577903ae0760af09857cdfc68e697f4914a94f9875bea50b173e6",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "SUBMITS_TO",
+      "qualifiers": {
+        "document": "public submission"
+      },
+      "queue_item_id": "rev-3a149fdebf0852df83127fbea8d49b80",
+      "rationale": "Create the declared public institutional submission source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-fda3bf0bfee555b693b9c535f67d1f91",
+      "source_external_key": "relationship:climate-capital-forum:submits-to:c2026-763205",
+      "source_record_id": "srec-dc417a0be5f756d59422ef3d82c6df1a",
+      "subject_id": "ent-dbc0506d193c5e0e843fa36c6b4c4e52"
+    }
+  ],
+  "generated_at": "2026-09-14T16:52:00Z",
+  "ingest_run_id": "run-2d0015a34c0558fbb5a48879630e03cb",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "climate-capital-forum-performance-test-submission-2026",
+  "status": "approved"
+}

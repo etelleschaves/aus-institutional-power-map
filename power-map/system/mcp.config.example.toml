@@ -1,0 +1,7 @@
+# Copy this block into the MCP configuration for a trusted local project.
+# Replace both absolute paths if the vault is moved. Do not commit passwords.
+
+[mcp_servers.maw_aus_power_map]
+command = "power-map/system/.venv/bin/power-map-mcp"
+cwd = "power-map/system"
+env = { POWER_MAP_DATABASE_URL = "postgresql:///maw_aus_power_map" }

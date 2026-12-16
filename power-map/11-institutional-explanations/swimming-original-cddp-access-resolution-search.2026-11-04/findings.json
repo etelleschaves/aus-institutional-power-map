@@ -1,0 +1,86 @@
+{
+  "research_only": true,
+  "original_agenda_section": "70",
+  "cross_reference_agenda_sections": [
+    "3",
+    "13",
+    "25",
+    "26"
+  ],
+  "bounded_question": "Can a publisher-linked original adopted complaints policy or independently published Board resolution establish the missing procedure/adoption link?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/swimming-integrity-adoption-complaint-routes.2026-11-04/findings.json",
+    "sha256": "3f76d13395f3b1ab9d198b79515374d00d833e622072eb7cdfaa99efb4638b08"
+  },
+  "rows": [
+    {
+      "id": "SP1",
+      "finding": "The national integrity hub publishes a named link to a complaints policy on its linked document host.",
+      "anchor_ids": [
+        "publisher-link"
+      ],
+      "qualification": "Publisher-link provenance identifies a primary target, not its readable text, formal adoption/approval, exact edition or current validity. The page and linked document remain distinct evidence records.",
+      "claim_type": "publisher_link_provenance"
+    },
+    {
+      "id": "SP2",
+      "finding": "The linked PDF was requested once and returned a technical unavailability response without an HTTP status.",
+      "anchor_ids": [
+        "reader-failure"
+      ],
+      "qualification": "The body remains unread. Do not label this an observed 403, infer removal/nonexistence or try a browser, alternate path/format, cache/archive or document copy to recover it.",
+      "claim_type": "bounded_source_access_failure"
+    },
+    {
+      "id": "SP3",
+      "finding": "The bounded search did not identify an original national Board adoption resolution within the returned public results.",
+      "anchor_ids": [
+        "resolution-search"
+      ],
+      "qualification": "Five queries in three calls were not an exhaustive filing/register/archive search. No inference of absent resolution, non-adoption or noncompliance. State-body charters and public narrative adoption accounts are different records.",
+      "claim_type": "qualified_search_outcome"
+    },
+    {
+      "id": "SP4",
+      "finding": "Original policy content, formal adoption, version and the inherited timing/procedure gaps remain unverified.",
+      "anchor_ids": [
+        "version-limit",
+        "prior-gaps"
+      ],
+      "qualification": "Filename approval/year tokens and search-only copy excerpts are not original approval evidence. Preserve prior 1/15 June 2022,2024 policy and 2026 adoption distinctions; no statutory grant, actual enforcement or safety outcome established.",
+      "claim_type": "unresolved_original_evidence"
+    },
+    {
+      "id": "SP5",
+      "finding": "Recommendation: retain prior qualified institutional accounts and hold this original-policy chain pending a specific new permissible independent lead.",
+      "anchor_ids": [
+        "publisher-link",
+        "reader-failure",
+        "resolution-search"
+      ],
+      "qualification": "Assistant mode 2 process recommendation, not policy adoption or canonical application. An independently published original Board resolution could be useful; another copy or format of the failed policy is not a recovery route. Integrate and stop.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "publisher_CDDP_link_verified": true,
+    "policy_body_read": false,
+    "original_Board_resolution_obtained": false,
+    "HTTP_access_denial_observed": false,
+    "failed_PDF_requests": 1,
+    "failed_policy_recovery_attempted": false,
+    "search_only_copy_version_or_byte_equivalence_verified": false
+  },
+  "stage_boundaries": {
+    "formal_policy_adoption_or_approval_verified": false,
+    "June2022_date_conflict_resolved": false,
+    "current_full_policy_or_2026adoption_verified": false,
+    "statutory_grant_or_actual_enforcement_verified": false,
+    "independent_safety_or_causal_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

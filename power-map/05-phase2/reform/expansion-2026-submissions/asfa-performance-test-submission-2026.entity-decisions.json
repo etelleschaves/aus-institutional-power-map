@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:12:55Z",
+    "authorization_note": "Coworker reviewer M greenlit the consolidated 2026 submission entity identity review, as confirmed by the project owner on 16 September 2026.",
+    "reviewer": "M"
+  },
+  "batch_id": "rbt-aa1795cadac357248f7229a188f59634",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Association of Superannuation Funds of Australia",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "https://www.superannuation.asn.au",
+            "system": "official_website",
+            "value": "https://www.superannuation.asn.au"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "79906ab25bfa4bdb201746d49c01e79ed8b6037b2451dbc4807377364404cc80",
+      "queue_item_id": "rev-8de5b608556a595f9d98ad9b6a9cbfd5",
+      "rationale": "Create a canonical source-backed entity from the ASFA submission candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "organisation:asfa",
+      "source_record_id": "srec-ba05aab1d812555aa189d4fab35f5910",
+      "target_entity_id": "ent-f6ced489a66456c29d578c0264050143"
+    }
+  ],
+  "generated_at": "2026-09-16T14:40:02Z",
+  "ingest_run_id": "run-63b349ce2fb15de985a017d9c0903ebb",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "asfa-performance-test-submission-2026",
+  "status": "approved"
+}

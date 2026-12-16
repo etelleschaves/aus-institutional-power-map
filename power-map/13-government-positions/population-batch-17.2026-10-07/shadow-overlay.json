@@ -1,0 +1,1609 @@
+{
+  "schema_version": "shadow_population_overlay_v1",
+  "created_on": "2026-10-07",
+  "approval_proposal_ids": [
+    "b16-ip-01",
+    "b16-ip-02"
+  ],
+  "parent_catalog_sha256": "5a4b9e996cff9f5833af049c5c96df26604d870b4c4add55b46ec41fb3bd37cd",
+  "scope": {
+    "local_only": true,
+    "holders_included": false,
+    "current_roster_claim": false,
+    "source_as_at": null,
+    "identity_decisions_applied": 0,
+    "canonical_import_authorized": false,
+    "mcp_deployed": false,
+    "outreach": "prohibited"
+  },
+  "role_types": [
+    {
+      "id": "shadow_minister",
+      "label": "Shadow minister",
+      "family_id": "parliament_membership",
+      "status": "analytical_template",
+      "existence_rule": "Requires a read, dated primary public source identifying the exact shadow portfolio title and a separately evidenced recognised parliamentary-opposition context. A dated parliamentary list is preferred; a party-primary opposition announcement supports only provisional source-described roles where authorship and context are clear. This template has legislature domain through parliament_membership and parliamentary facet only. Conventional specialist titles require contextual review; substring matching is insufficient. Preserve compound titles and Assisting qualifiers; defer unresolved variants and Shadow Assistant Treasurer. Excludes shadow assistant ministers, secretary, chamber-business, whip, party leadership, staff and automatic crossbench/private-party inclusion. office is descriptive, not statutory status or employment. No executive powers, government-body equivalence, currency, tenure, capacity or identity continuity inferred."
+    }
+  ],
+  "bodies": [
+    {
+      "id": "gpb-0269",
+      "label": "Coalition Shadow Ministry",
+      "jurisdiction_id": "AU",
+      "context_kind": "arrangement",
+      "canonical_entity_id": null,
+      "source_ids": [
+        "b17-shadow-peo",
+        "b17-shadow-feb17",
+        "b17-shadow-mar16"
+      ],
+      "identity_status": "provisional"
+    }
+  ],
+  "sources": [
+    {
+      "id": "b17-shadow-peo",
+      "url": "https://peo.gov.au/understand-our-parliament/parliament-and-its-people/people-in-parliament/ministers-and-shadow-ministers",
+      "title": "Ministers and shadow ministers",
+      "publisher": "Parliamentary Education Office",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "What is a shadow minister? explanatory section; contrast with What is a minister?",
+      "scope": "Public explanatory boundary between parliamentary opposition portfolio roles and executive government.",
+      "limits": "Not a title inventory, legal instrument, employment determination or source of executive powers. No people retained."
+    },
+    {
+      "id": "b17-shadow-feb17",
+      "url": "https://www.liberal.org.au/2026/02/17/shadow-ministerial-arrangements",
+      "title": "Shadow Ministerial Arrangements",
+      "publisher": "Liberal Party of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Main article header February 17, 2026; substantive announcement prose; complete rendered Title column of embedded Title / Minister table, including parenthetical labels.",
+      "scope": "Party-primary opposition announcement: exact source-described titles and explicitly named Coalition shadow-ministry context. Title labels only; Minister column and people excluded.",
+      "limits": "Observed HTML is mutable and not authenticated as an unchanged February snapshot. Article date is publication/announcement context, not position validity. Prose/table discrepancies and repeated labels reconciled separately. Not the October establishment, an office count, legal appointment instrument or a verified complete shadow ministry. Linked PDF and dynamic team page not adopted."
+    },
+    {
+      "id": "b17-shadow-mar16",
+      "url": "https://www.liberal.org.au/2026/03/16/appointments-to-shadow-ministry",
+      "title": "Appointments to Shadow Ministry",
+      "publisher": "Liberal Party of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Main article header March 16, 2026; opening Coalition Shadow Ministry announcement; substantive responsibility paragraphs.",
+      "scope": "Later announcement and explicit opposition context: counterevidence to treating February publication as a complete current roster.",
+      "limits": "Not an exhaustive replacement list, legal effective-date instrument or automatic retirement/continuity evidence. Related-news and contributor widgets excluded. No names or holder assignments retained."
+    },
+    {
+      "id": "b17-shadow-aph-attempt",
+      "url": "https://www.aph.gov.au/Senators_and_Members/Members/Shadow_Ministry",
+      "title": "Shadow Ministry — direct retrieval attempt",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Direct page retrieval returned 403 Forbidden on 7 October 2026.",
+      "scope": "Failed retrieval route only; party-primary route used with explicit narrower provenance.",
+      "limits": "accessed_on is an attempt date here, not a substantive read; clarified in shadow-research.json retrieval observations. No page content, snippet, linked PDF or date inferred. Failure is not evidence of public nonexistence."
+    }
+  ],
+  "positions": [
+    {
+      "id": "gpo-0588",
+      "key": "au_coalition_shadow_minister_for_the_public_service",
+      "title": "Shadow Minister for the Public Service",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 2: Shadow Minister for the Public Service",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0589",
+      "key": "au_coalition_shadow_minister_for_women",
+      "title": "Shadow Minister for Women",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 3: Shadow Minister for Women",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0590",
+      "key": "au_coalition_shadow_minister_for_indigenous_australians",
+      "title": "Shadow Minister for Indigenous Australians",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 4: Shadow Minister for Indigenous Australians",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0591",
+      "key": "au_coalition_shadow_minister_for_agriculture",
+      "title": "Shadow Minister for Agriculture",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 10: Shadow Minister for Agriculture",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0592",
+      "key": "au_coalition_shadow_minister_for_water",
+      "title": "Shadow Minister for Water",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 13: Shadow Minister for Water",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0593",
+      "key": "au_coalition_shadow_minister_for_fisheries_and_forestry",
+      "title": "Shadow Minister for Fisheries and Forestry",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 14: Shadow Minister for Fisheries and Forestry",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0594",
+      "key": "au_coalition_shadow_minister_assisting_for_fisheries_and_forestry",
+      "title": "Shadow Minister Assisting for Fisheries and Forestry",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 15: Shadow Minister Assisting for Fisheries and Forestry",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0595",
+      "key": "au_coalition_shadow_minister_for_employment_and_industrial_relations",
+      "title": "Shadow Minister for Employment and Industrial Relations",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 17: Shadow Minister for Employment and Industrial Relations",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0596",
+      "key": "au_coalition_shadow_minister_for_skills_and_training",
+      "title": "Shadow Minister for Skills and Training",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 19: Shadow Minister for Skills and Training",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0597",
+      "key": "au_coalition_shadow_attorney_general",
+      "title": "Shadow Attorney-General",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 21: Shadow Attorney-General",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0598",
+      "key": "au_coalition_shadow_minister_for_health_and_aged_care",
+      "title": "Shadow Minister for Health and Aged Care",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 23: Shadow Minister for Health and Aged Care",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0599",
+      "key": "au_coalition_shadow_minister_for_the_ndis",
+      "title": "Shadow Minister for the NDIS",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 25: Shadow Minister for the NDIS",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0600",
+      "key": "au_coalition_shadow_minister_for_sport",
+      "title": "Shadow Minister for Sport",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 26: Shadow Minister for Sport",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0601",
+      "key": "au_coalition_shadow_treasurer",
+      "title": "Shadow Treasurer",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 31: Shadow Treasurer",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0602",
+      "key": "au_coalition_shadow_minister_for_productivity_and_deregulation",
+      "title": "Shadow Minister for Productivity and Deregulation",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 32: Shadow Minister for Productivity and Deregulation",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0603",
+      "key": "au_coalition_shadow_minister_for_small_business",
+      "title": "Shadow Minister for Small Business",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 33: Shadow Minister for Small Business",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0604",
+      "key": "au_coalition_shadow_minister_for_housing_and_homelessness",
+      "title": "Shadow Minister for Housing and Homelessness",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 34: Shadow Minister for Housing and Homelessness",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0605",
+      "key": "au_coalition_shadow_minister_for_financial_services",
+      "title": "Shadow Minister for Financial Services",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 36: Shadow Minister for Financial Services",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0606",
+      "key": "au_coalition_shadow_minister_for_the_digital_economy",
+      "title": "Shadow Minister for the Digital Economy",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 37: Shadow Minister for the Digital Economy",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0607",
+      "key": "au_coalition_shadow_minister_for_industry_and_sovereign_capability",
+      "title": "Shadow Minister for Industry and Sovereign Capability",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 42: Shadow Minister for Industry and Sovereign Capability",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0608",
+      "key": "au_coalition_shadow_minister_for_energy_and_emissions_reduction",
+      "title": "Shadow Minister for Energy and Emissions Reduction",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 44: Shadow Minister for Energy and Emissions Reduction",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0609",
+      "key": "au_coalition_shadow_minister_for_resources_and_northern_australia",
+      "title": "Shadow Minister for Resources and Northern Australia",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 46: Shadow Minister for Resources and Northern Australia",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0610",
+      "key": "au_coalition_shadow_minister_for_science_technology_and_innovation",
+      "title": "Shadow Minister for Science, Technology and Innovation",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 47: Shadow Minister for Science, Technology and Innovation",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0611",
+      "key": "au_coalition_shadow_minister_for_home_affairs_and_immigration",
+      "title": "Shadow Minister for Home Affairs and Immigration",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 51: Shadow Minister for Home Affairs and Immigration",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0612",
+      "key": "au_coalition_shadow_minister_for_emergency_management",
+      "title": "Shadow Minister for Emergency Management",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 53: Shadow Minister for Emergency Management",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0613",
+      "key": "au_coalition_shadow_minister_for_cyber_security",
+      "title": "Shadow Minister for Cyber Security",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 54: Shadow Minister for Cyber Security",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0614",
+      "key": "au_coalition_shadow_minister_for_defence",
+      "title": "Shadow Minister for Defence",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 56: Shadow Minister for Defence",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0615",
+      "key": "au_coalition_shadow_minister_for_veterans_affairs",
+      "title": "Shadow Minister for Veterans’ Affairs",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 57: Shadow Minister for Veterans’ Affairs",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0616",
+      "key": "au_coalition_shadow_minister_for_finance",
+      "title": "Shadow Minister for Finance",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 61: Shadow Minister for Finance",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0617",
+      "key": "au_coalition_shadow_minister_for_government_services",
+      "title": "Shadow Minister for Government Services",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 62: Shadow Minister for Government Services",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0618",
+      "key": "au_coalition_shadow_minister_for_scrutiny_of_government_waste_and_accountability",
+      "title": "Shadow Minister for Scrutiny of Government Waste and Accountability",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 65: Shadow Minister for Scrutiny of Government Waste and Accountability",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0619",
+      "key": "au_coalition_shadow_minister_for_foreign_affairs",
+      "title": "Shadow Minister for Foreign Affairs",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 69: Shadow Minister for Foreign Affairs",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0620",
+      "key": "au_coalition_shadow_minister_for_trade_investment_and_tourism",
+      "title": "Shadow Minister for Trade, Investment and Tourism",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 70: Shadow Minister for Trade, Investment and Tourism",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0621",
+      "key": "au_coalition_shadow_minister_for_infrastructure_transport_and_regional_development",
+      "title": "Shadow Minister for Infrastructure, Transport and Regional Development",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 74: Shadow Minister for Infrastructure, Transport and Regional Development",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0622",
+      "key": "au_coalition_shadow_minister_for_regional_development_local_government_and_territories",
+      "title": "Shadow Minister for Regional Development, Local Government and Territories",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 78: Shadow Minister for Regional Development, Local Government and Territories",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0623",
+      "key": "au_coalition_shadow_minister_for_education",
+      "title": "Shadow Minister for Education",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 80: Shadow Minister for Education",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0624",
+      "key": "au_coalition_shadow_minister_for_youth",
+      "title": "Shadow Minister for Youth",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 83: Shadow Minister for Youth",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0625",
+      "key": "au_coalition_shadow_minister_for_families_and_social_services",
+      "title": "Shadow Minister for Families and Social Services",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 85: Shadow Minister for Families and Social Services",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0626",
+      "key": "au_coalition_shadow_minister_for_child_protection_and_the_prevention_of_family_violence",
+      "title": "Shadow Minister for Child Protection and the Prevention of Family Violence",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 86: Shadow Minister for Child Protection and the Prevention of Family Violence",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0627",
+      "key": "au_coalition_shadow_minister_for_communications_and_digital_safety",
+      "title": "Shadow Minister for Communications and Digital Safety",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 87: Shadow Minister for Communications and Digital Safety",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0628",
+      "key": "au_coalition_shadow_minister_for_arts",
+      "title": "Shadow Minister for Arts",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 88: Shadow Minister for Arts",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "gpo-0629",
+      "key": "au_coalition_shadow_minister_for_regional_communications",
+      "title": "Shadow Minister for Regional Communications",
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "body_id": "gpb-0269",
+      "jurisdiction_id": "AU",
+      "government_level": "commonwealth",
+      "role_type_ids": [
+        "shadow_minister"
+      ],
+      "function_facets": [
+        "parliamentary"
+      ],
+      "classification_status": "analyst_proposed",
+      "identity_status": "provisional",
+      "canonical_entity_id": null,
+      "existence_basis": "public_source_description",
+      "current_status": "not_assessed",
+      "vacancy_status": "not_assessed",
+      "observed_on": "2026-10-07",
+      "valid_from": null,
+      "valid_to": null,
+      "capacity": null,
+      "pool_boundary": null,
+      "evidence": [
+        {
+          "source_id": "b17-shadow-feb17",
+          "locator": "Embedded Title / Minister table; rendered Title-column label 89: Shadow Minister for Regional Communications",
+          "claim_scope": "existence_and_label_only"
+        }
+      ],
+      "limitations": "Bounded source-described parliamentary-opposition portfolio role, not an executive office, statutory office, organisational employment position, membership place or verified permanent seat. office is descriptive only. Exact observed label and compound wording retained; context supported separately by PEO and the dated party-primary announcements. February publication does not authenticate the mutable HTML as a February as-at roster, and the March announcement is counterevidence to October currency. No holder, legal power, appointment edge, remuneration, chamber assignment, tenure, capacity or identity continuity inferred. Classification remains analyst-proposed and the record unreviewed.",
+      "review_status": "unreviewed"
+    }
+  ],
+  "counts": {
+    "new_templates": 1,
+    "new_contexts": 1,
+    "new_sources": 4,
+    "new_positions": 42
+  }
+}

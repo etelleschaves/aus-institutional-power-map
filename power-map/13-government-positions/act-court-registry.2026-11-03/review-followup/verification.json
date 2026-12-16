@@ -1,0 +1,57 @@
+{
+  "recorded_on": "2026-11-03",
+  "resumption_check": "No review directory or temporary authoring script existed after reconnect; original packet output pins and validator passed before new writes.",
+  "command": "power-map/system/.venv/bin/python -B power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/validate_review.py",
+  "exit_code": 0,
+  "result": {
+    "ok": true,
+    "errors": [],
+    "protected_prior_files": 674,
+    "original_packet_files_checked": 11,
+    "proposals": 3,
+    "exact_statements_and_scopes_preserved": true,
+    "visual_sources": 6,
+    "visual_pages": 20,
+    "temporary_PDF_hashes_checked": 6,
+    "scope": "Integrity and boundary validation; not legal truth or research acceptance"
+  },
+  "handover_hash_check": {
+    "pins": 93,
+    "drift": []
+  },
+  "outputs": [
+    {
+      "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/REVIEW.md",
+      "sha256": "2686cb610eeb213c24136c16062fa122be407a572714c1faef747045d419150c"
+    },
+    {
+      "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/acceptance-review.json",
+      "sha256": "d4d3736398ee2a104d11b173838ab6a4cc2cf4db993773bdf8d61baa3b843c7d"
+    },
+    {
+      "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/preservation.json",
+      "sha256": "e2a187530e3ed3477dc2d227e4111ba006de87667825001aa198328d8c238dbc"
+    },
+    {
+      "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/reviewed-proposals.json",
+      "sha256": "7eebfa9cb193dd9f1d8306b0621568234e99e3c386c29e487e5cd556984e2241"
+    },
+    {
+      "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/validate_review.py",
+      "sha256": "05f50a24b5637b3f55b931b0b079e4a90b129988de946b857bd33e0d7eab386e"
+    },
+    {
+      "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/visual-review.json",
+      "sha256": "8601fcb6e5c6c6a1c6965b69c53797e5d320934e8bf1d79ce546ad28cc73ab1f"
+    }
+  ],
+  "scope": "Seven new review files including this receipt; all eleven original packet files and the inherited 674-file baseline unchanged.",
+  "previous_checks": "All five Atlas/Lens checks passed during takeover; not redundantly rerun for this review-only addition.",
+  "limits": [
+    "Same preparing assistant; no independent or human acceptance.",
+    "Temporary PDFs are hash-identified review copies, not durable governed archives.",
+    "No live database or full historical suite rerun.",
+    "No ACT-G2 expansion, catalogue/canonical application, hold release, outreach or MCP/deployment action."
+  ],
+  "next_action": "User research acceptance decision on ACT1-ACT3 in reviewed-proposals.json."
+}

@@ -1,0 +1,94 @@
+{
+  "lock_version": "0.1.0",
+  "purpose": "Identify exact scope-review basis; not an approval or canonical APPLY manifest",
+  "status": "awaiting_scope_approval",
+  "created_at": "2026-10-03T18:59:45.039Z",
+  "hash_algorithm": "sha256",
+  "paths_relative_to": "this_file_directory",
+  "files": [
+    {
+      "path": "Source_feasibility_report.md",
+      "sha256": "0797b124b75d8309cfade2ffb23c441683c9f3868ee26b93d26c1ca42d941318"
+    },
+    {
+      "path": "Waterloo_scope_decisions.md",
+      "sha256": "ff57aa4b2437495ab40f65819792974508b9a9aed9b33ac0a8b8a6b361a20e9f"
+    },
+    {
+      "path": "source-inventory.proposed.json",
+      "sha256": "8840e4827e827c0766318de9eba9283c85809166cd9f3fb81d97146a218258aa"
+    },
+    {
+      "path": "waterloo-scope.proposed.json",
+      "sha256": "9a8f446c3e6b3f9d8dbeba8b3d35ecc36f140333986ea158763c5d829a7f4d17"
+    },
+    {
+      "path": "../README.md",
+      "sha256": "c0cdad98846be870edca95e6c80c71319ef7f0eaab8baa74488dabc2e9032bcf"
+    },
+    {
+      "path": "../Housing_planning_pilot_plan.DRAFT.2026-10-03.md",
+      "sha256": "3c6de234412e179f51b620ec078f8228f29d6d7b4940271e429e4431ed524490"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "checks": [
+      {
+        "name": "Inventory IDs and resolved URLs are unique",
+        "status": "passed"
+      },
+      {
+        "name": "Proposed population is 42 items with 40 PDFs and two HTML records",
+        "status": "passed"
+      },
+      {
+        "name": "Scope IDs equal inventory primary selection",
+        "status": "passed"
+      },
+      {
+        "name": "Context population contains four pages",
+        "status": "passed"
+      },
+      {
+        "name": "Portal inventory contains 119 links and 41 header checks",
+        "status": "passed"
+      },
+      {
+        "name": "Every primary item has an access observation beyond listing",
+        "status": "passed"
+      },
+      {
+        "name": "No approval or canonical capture falsely recorded",
+        "status": "passed"
+      },
+      {
+        "name": "All resolved URLs are HTTPS",
+        "status": "passed"
+      },
+      {
+        "name": "Six holds four issue families and eight pending decisions",
+        "status": "passed"
+      },
+      {
+        "name": "Human source table matches primary IDs exactly",
+        "status": "passed"
+      },
+      {
+        "name": "All local document links exist except lock being generated",
+        "status": "passed"
+      }
+    ],
+    "limitations": [
+      "Structural packet checks only; not full source-content validation",
+      "No canonical database or app tests required because neither was changed",
+      "Agent-assisted source review is not independent human approval"
+    ]
+  },
+  "source_review": {
+    "actor": "assistant with delegated source checks",
+    "independent_human_signoff": false,
+    "approval_recorded": false
+  },
+  "temporary_inspection_files": "Removed after inspection; source PDFs remain publicly retrievable at recorded URLs."
+}

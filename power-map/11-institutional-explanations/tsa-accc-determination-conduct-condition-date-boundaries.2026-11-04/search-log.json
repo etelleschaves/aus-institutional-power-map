@@ -1,0 +1,211 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [],
+  "query_calls": 0,
+  "unique_network_tool_calls": 5,
+  "guarded_source_operations": 9,
+  "source_open_or_click_operations": 6,
+  "source_find_operations": 3,
+  "unique_original_targets": 3,
+  "readable_primary_publications": 2,
+  "selected_substantive_text_publications": 2,
+  "metadata_only_publications": 0,
+  "unread_failed_targets": 1,
+  "failed_source_requests": [
+    {
+      "url": "https://www.accc.gov.au/public-registers/authorisations-and-notifications-registers/authorisations-register/tyre-stewardship-australia-limited-0",
+      "failure_type": "tool_reported_403_forbidden",
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "reason": "Separate official register entry denied by web retrieval tool; do not retry or bypass. Operator-hosted determination was already accessed independently before this denial.",
+      "retry_count": 0
+    }
+  ],
+  "new_access_denials": 1,
+  "new_technical_failures": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "new_unavailable_visual_requests": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_portal_or_workpapers_accessed": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/tsa-original-guidelines-contribution-approval-boundaries.2026-11-04/next-step.json",
+      "sha256": "b535a6a2c622b4c10dc005df6b962354324d4a89a3dd1a6fd296f0d279c6e23c"
+    },
+    "stops_checked": 118,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://www.tyrestewardship.org.au/tools-and-resources/accc-authorisation",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T16:06:17.843571+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect official TSA hub and determination link19",
+        "outcome": "Original hub readable; link19 identifies ACCC Tyre Stewardship Scheme Determination on storage.googleapis.com. Operator2014and2September2024-2027accounts retained separately."
+      },
+      {
+        "url": "https://storage.googleapis.com/tsa_craftcms_media/assets/pdf-resources/TSA-Final-Determination-02.09.24.pdf",
+        "action": "Publisher identity preflight before click19 original ACCC determination",
+        "publisher_page": "https://www.tyrestewardship.org.au/tools-and-resources/accc-authorisation",
+        "link_id": 19,
+        "expected_label": "Download the ACCC\u2019s Tyre Stewardship Scheme Determination",
+        "expected_identity": "Original 2024 Tyre Stewardship Scheme ACCC determination, independently linked by TSA, not APRA music,VFF,BECS or another denied resource",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T16:06:32.235465+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Readable50page original ACCC-authored determination dated2September2024,AA1000655,operator-hosted copy reached through official TSAhub. Selected initial pages inspected; operative decision/conditions to follow. Not government-hosted byte/authenticity validation."
+      },
+      {
+        "url": "https://storage.googleapis.com/tsa_craftcms_media/assets/pdf-resources/TSA-Final-Determination-02.09.24.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T16:06:50.505082+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find heading6.Determination",
+        "outcome": "No exact heading match; readable PDF search returned no match, not source access failure."
+      },
+      {
+        "url": "https://storage.googleapis.com/tsa_craftcms_media/assets/pdf-resources/TSA-Final-Determination-02.09.24.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T16:06:50.505264+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find comes into effect",
+        "outcome": "Selected commencement and surrounding text readable; conditional24September2024date,not unconditional2Septemberstart."
+      },
+      {
+        "url": "https://storage.googleapis.com/tsa_craftcms_media/assets/pdf-resources/TSA-Final-Determination-02.09.24.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T16:06:50.505327+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find Condition of authorisation",
+        "outcome": "Selected operative/background/condition context readable; full operative paragraphs need selected open."
+      },
+      {
+        "url": "https://www.accc.gov.au/public-registers/authorisations-and-notifications-registers/authorisations-register/tyre-stewardship-australia-limited-0",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T16:06:50.505393+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect separate original ACCC register entry for provenance/status corroboration",
+        "outcome": "Tool reported Failed to fetch (403) Forbidden; no body. Origin response/authentication not independently established. Route stopped immediately; no retry,alternate encoding,cache or copy recovery."
+      },
+      {
+        "url": "https://storage.googleapis.com/tsa_craftcms_media/assets/pdf-resources/TSA-Final-Determination-02.09.24.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T16:07:22.954623+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected operative paragraphs5.1-5.11 and Table2 text",
+        "current_task_failed_targets_checked": 1,
+        "outcome": "Existing operator-hosted copy remains readable; operative selected text inspected. No exact law-to-table-row mapping or performance-table values adopted without visual/table review. Conditional dates/version lock and reporting requirements,not actual implementation."
+      },
+      {
+        "url": "https://storage.googleapis.com/tsa_craftcms_media/assets/pdf-resources/TSA-Final-Determination-02.09.24.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T16:07:22.954807+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected condition5.9,delegation5.10,date5.11-6.1 and AttachmentA disclaimer text",
+        "current_task_failed_targets_checked": 1,
+        "outcome": "Existing operator-hosted copy remains readable; operative selected text inspected. No exact law-to-table-row mapping or performance-table values adopted without visual/table review. Conditional dates/version lock and reporting requirements,not actual implementation."
+      },
+      {
+        "url": "https://storage.googleapis.com/tsa_craftcms_media/assets/pdf-resources/TSA-Final-Determination-02.09.24.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T16:07:57.145545+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected historical/regulatory narrative paragraphs2.3,2.16-2.22",
+        "current_task_failed_targets_checked": 1,
+        "outcome": "Readable original-determination narrative states initial2013authorisation and governmental voluntary accreditation March2021-March2026. Not original2013decision/governmentgrant/renewal or present status verification. No linked stopped register requests repeated."
+      }
+    ]
+  },
+  "coverage": "Official hub lead, no discovery queries. Nine guarded operations in five calls: six open/click,threefind;one publisher identity preflight/exactpostcheck,eight exactpreflights. Copy accessed before403; three subsequent successful-copy reads also checked newly failed target. No-matchfind not accessfailure. No new requests after reconnect; persisted ledger used.",
+  "not_opened": [
+    "Denied register not retried or recovered via equivalents/cache/archive/proxy/copy. No government-hosted PDF byte comparison.",
+    "Original2013/2018decisions, application guidelines/redline, review/stay/current variations, original government grant/renewal not established.",
+    "Actual reporting agreements/designations/reports, individual terms/contributions, audit workpapers or independent outcomes not examined; no visual table audit.",
+    "Inherited stops/domain/extra/copy restrictions, excludedRSLartifact, unavailable visuals/private portals untouched."
+  ],
+  "result": "Bounded original decision review complete with provenance/version/condition/date limits. One new register403stop; no retry or fallback topic. Mac disconnection prevented first write; absence of partial outputs checked on reconnect before new writes."
+}

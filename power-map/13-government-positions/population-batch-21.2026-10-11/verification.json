@@ -1,0 +1,263 @@
+{
+  "verified_on": "2026-10-11",
+  "status": "user_approved_application_verified",
+  "approval": {
+    "actor": "user",
+    "user_instruction": "PS1-PS4 approved",
+    "approved_decisions": [
+      "PS1",
+      "PS2",
+      "PS3",
+      "PS4"
+    ],
+    "recommendation_actor": {
+      "kind": "assistant",
+      "role": "P",
+      "human_review_claimed": false
+    },
+    "approval_file": "approval.json",
+    "application_ledger": "application-ledger.json"
+  },
+  "gate": {
+    "ok": true,
+    "errors": [],
+    "summary": {
+      "descriptions": 665,
+      "identifiable_descriptions": 608,
+      "pools": 57,
+      "role_templates": 217,
+      "used_role_templates": 99,
+      "mechanically_represented_families": 17,
+      "contexts": 273,
+      "sources": 671,
+      "sources_by_access": {
+        "html_read": 536,
+        "discovery_only": 16,
+        "unavailable": 112,
+        "pdf_read": 7
+      },
+      "new_descriptions": 4,
+      "new_templates": 0,
+      "new_contexts": 3,
+      "adopted_html_source_observations": 4,
+      "generic_controls_not_projected": 6,
+      "new_source_reads": 0,
+      "coverage": {
+        "sampled": 100,
+        "not_surveyed": 372,
+        "route_only": 8
+      },
+      "continuing_holds": [
+        "C3",
+        "R10",
+        "R11",
+        "gpo-0648",
+        "gpo-0650",
+        "gpo-0651",
+        "gpo-0652"
+      ],
+      "individual_identity_cases_approved": 0,
+      "aliases_approved": 0,
+      "canonical_import": false
+    },
+    "checks": {
+      "preservation": {
+        "ok": true,
+        "errors": [],
+        "counts": {
+          "prior_package_files": 441,
+          "receipts": 29,
+          "canonical_files": 5
+        }
+      },
+      "parent_batch20": {
+        "ok": true,
+        "errors": [],
+        "summary": {
+          "descriptions": 661,
+          "identifiable_descriptions": 604,
+          "pools": 57,
+          "role_templates": 217,
+          "used_role_templates": 96,
+          "contexts": 270,
+          "sources": 667,
+          "sources_by_access": {
+            "html_read": 532,
+            "discovery_only": 16,
+            "unavailable": 112,
+            "pdf_read": 7
+          },
+          "new_descriptions": 19,
+          "corroborating_observations": 3,
+          "new_templates": 0,
+          "new_contexts": 0,
+          "adopted_pdf_source_observations": 4,
+          "historical_comparison_only_pdfs": 1,
+          "new_source_reads": 0,
+          "new_descriptions_with_classification_pending": 4,
+          "coverage": {
+            "sampled": 100,
+            "not_surveyed": 372,
+            "route_only": 8
+          },
+          "continuing_holds": [
+            "R10",
+            "R11"
+          ],
+          "individual_identity_cases_approved": 0,
+          "aliases_approved": 0,
+          "canonical_import": false
+        }
+      },
+      "frozen_political_staff_review": {
+        "ok": true,
+        "errors": []
+      }
+    },
+    "wall_seconds": 19.865
+  },
+  "tests": {
+    "exit_code": 0,
+    "output": ".................................................................................................\n----------------------------------------------------------------------\nRan 97 tests in 37.384s\n\nOK\n",
+    "wall_seconds": 37.512
+  },
+  "independent_review": {
+    "actor": "assistant_subagent",
+    "human_review_claimed": false,
+    "result": "passed",
+    "description_mappings_checked": 4,
+    "hash_bound_pointers_checked": 52,
+    "manifest_dependencies_checked": 21,
+    "findings": "No substantive issues remain. Unrelated Paddington boilerplate removed from PS1 and PS2 and rechecked.",
+    "catalogue_sha256": "cbc02a19ae45b1b2c835bd51c1274dfca2ee3c1979044d9f3c6bcc32c293a174"
+  },
+  "coverage_recomputation": {
+    "cells_checked": 480,
+    "membership_mismatches": []
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/README.md",
+      "sha256": "5394125923d9a812de27ceeb36574b36f380cc19da3a97686f32315d85d5263d",
+      "bytes": 7243
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/additions.json",
+      "sha256": "cf9635493943956af32ea2e862fa47e82bccd328e0768cb02bea94ed780e6aec",
+      "bytes": 17722
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/application-ledger.json",
+      "sha256": "f8392e90019bcace1a885a1669c93b532dd9411ecfa52724af91ace8b4be0358",
+      "bytes": 23222
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/approval.json",
+      "sha256": "3bc92b10d5af3f6e58ecb3a7ca91b3bac5e91fc8b895302b838964f472689d3c",
+      "bytes": 1278
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/assemble_batch.py",
+      "sha256": "e4bc1e5c3b47f66f5040c5bdba44bfe3e9b7918907640698ed5b57fdb3ffa459",
+      "bytes": 12667
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/batch-manifest.json",
+      "sha256": "abeeaab1cca486306a516a4e52978a9f2f16f0a52e97df1724d2718da49842d6",
+      "bytes": 6356
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/catalog.json",
+      "sha256": "cbc02a19ae45b1b2c835bd51c1274dfca2ee3c1979044d9f3c6bcc32c293a174",
+      "bytes": 1911025
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/preservation-baseline.json",
+      "sha256": "5a50c6e36adcb04b1f9a749a771592f475212633a303bd28273865f19843e7a1",
+      "bytes": 94184
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/source-adapters.json",
+      "sha256": "ed8a5c067ef6a99f3d66d9ada48586c5a12ccab38a478bd4bf402572dbd727a2",
+      "bytes": 14262
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/test_batch.py",
+      "sha256": "20d309af0156653ed1165eec28c04c636ae173ab991facd46fad239cc716e9ac",
+      "bytes": 14902
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-21.2026-10-11/validate_batch.py",
+      "sha256": "902064c0be9e7717fba788cc71c1df0a1b6bd5221f67efbba75d6f292b9b5245",
+      "bytes": 30019
+    }
+  ],
+  "preservation": {
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "c5e055dfc40c61ea582a387a65709931f9dcd7fd995d5b890e84f8cb203ececd"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "dc3e6b35c5c780beab6e460d52ad1b37770924d69612e6e1ffc1bf2444974ea6",
+      "bytes": 14060
+    },
+    "prior_package_files": 441,
+    "receipts": 29,
+    "recorded_receipt_file_references": 412,
+    "canonical_files": 5,
+    "scope": "All prior government-position packages, including the frozen political-staff review and nested historical evidence, preserved. Only mutable area navigation changes outside this batch."
+  },
+  "application_counts": {
+    "new_descriptions": 4,
+    "new_contexts": 3,
+    "new_templates": 0,
+    "projected_primary_sources": 4,
+    "generic_controls_not_projected": 6,
+    "inherited_descriptions_preserved": 661,
+    "combined_descriptions": 665,
+    "distinct_source_universes": 4,
+    "selected_title_occurrences": 7,
+    "repeated_mentions_not_admitted_again": 3
+  },
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "boundaries": {
+    "new_role_templates": 0,
+    "new_institutional_contexts": 3,
+    "holders_included": false,
+    "aliases_approved": [],
+    "identity_cases_decided": 0,
+    "authority_edges_added": 0,
+    "canonical_import": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "new_source_reads_claimed": 0,
+    "prior_packages_unchanged": true
+  },
+  "final_artifact_and_link_check": {
+    "ok": true,
+    "artifact_hashes_checked": 11,
+    "navigation_hash_checked": true,
+    "hash_mismatches": [],
+    "markdown_documents_checked": 2,
+    "local_links_checked": 70,
+    "missing_links": []
+  },
+  "limits": [
+    "Four source-description admissions, not four current or enduring offices. PS2 is historical retrospective evidence; PS1, PS3 and PS4 are advertised descriptions.",
+    "Source observation, publication and application deadlines remain separate from validity, occupancy and recruitment outcomes.",
+    "Function facets remain unknown because detailed duties were not researched. Existing template mappings and organisational_job forms do not certify employment or statutory status.",
+    "Political_executive coverage membership is inherited taxonomy indexing; no executive-power or employment inference for opposition/electorate staff.",
+    "No new source reads. Local hashes bind frozen research files, not external HTML bytes.",
+    "Artifact hashes exclude this receipt and Python caches. Passing tests is not independent proof of the source assertions."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "extension_id": "school-leadership-labels-batch-14",
+  "observed_on": "2026-10-07",
+  "status": "local_research_unreviewed",
+  "canonical_ontology_version": "0.3.0",
+  "canonical_ontology_changed": false,
+  "schema_version": "0.1.1",
+  "inherited_template_count": 211,
+  "added_template_count": 2,
+  "combined_template_count": 213,
+  "templates": [
+    {
+      "id": "school_associate_principal",
+      "label": "Public school associate principal",
+      "family_id": "public_institutions",
+      "status": "analytical_template",
+      "existence_rule": "Requires institution-specific public evidence for Associate Principal wording, including any published qualifiers. This is a label-preserving analytical category, not a universal synonym for Deputy Principal or another leadership title. A grouped description has unknown capacity and does not establish seniority, reporting powers, seats or people."
+    },
+    {
+      "id": "school_assistant_principal",
+      "label": "Public school assistant principal",
+      "family_id": "public_institutions",
+      "status": "analytical_template",
+      "existence_rule": "Requires institution-specific public evidence for Assistant Principal wording, including any published qualifiers. This is a label-preserving analytical category, not a universal synonym for Deputy Principal or another leadership title. A grouped description has unknown capacity and does not establish seniority, reporting powers, seats or people."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "sld-0001",
+      "role_type_id": "school_associate_principal",
+      "institution_key": "wa_perth_modern",
+      "observation_ids": [
+        "slo-0001"
+      ],
+      "source_ids": [
+        "b14-schools-perth-leadership"
+      ],
+      "decision": "distinct_label_preserving_template",
+      "same_as_role_type_ids": [],
+      "hierarchy_asserted": false,
+      "universal_applicability_asserted": false,
+      "rationale": "The observed Associate Principal wording is retained separately from the inherited school_deputy template. The published unqualified title supports a school-scoped category. Repeated entries are collapsed as text observations, not enumerated positions.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "sld-0002",
+      "role_type_id": "school_assistant_principal",
+      "institution_key": "nt_darwin_high",
+      "observation_ids": [
+        "slo-0002"
+      ],
+      "source_ids": [
+        "b14-schools-darwin-staff"
+      ],
+      "decision": "distinct_label_preserving_template",
+      "same_as_role_type_ids": [],
+      "hierarchy_asserted": false,
+      "universal_applicability_asserted": false,
+      "rationale": "The observed Assistant Principal wording is retained separately from the inherited school_deputy template. Only qualified titles were observed. The common prefix supports an analytical grouped category; all distinct published qualifiers are retained, not converted into seats or an unqualified post.",
+      "review_status": "unreviewed"
+    }
+  ],
+  "inherited_school_deputy_changed": false,
+  "inherited_deputy_gaps_resolved": false,
+  "limits": "Local analytical extension only. No equivalence, hierarchy, legal classification, national applicability, staffing counts or canonical release is implied. Unchanged schema supports extensible templates; two new labels are vocabulary additions, not schema changes."
+}

@@ -1,0 +1,116 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:legislation.gov.au \"Corporations Act 2001\" \"2024-04-02\" \"1064\"",
+    "site:legislation.gov.au \"Financial Services Compensation Scheme of Last Resort\" \"2024\" \"1063\"",
+    "site:legislation.gov.au \"Treasury Laws Amendment (Financial Services Compensation Scheme of Last Resort) Act 2023\"",
+    "site:legislation.gov.au \"Financial Services Compensation Scheme of Last Resort\" \"Commencement\" \"2 April 2024\"",
+    "site:legislation.gov.au/C2023A00046 \"Compensation\"",
+    "site:legislation.gov.au \"CSLR\" \"2024-04-02\" \"1069\"",
+    "site:legislation.gov.au \"Financial Services Compensation Scheme of Last Resort\" \"First Levy Period\"",
+    "site:legislation.gov.au \"Compensation Scheme of Last Resort\" \"2 April 2024\" -\"Aged Care\"",
+    "\"First Levy Period\" \"Determination\" \"2023\" CSLR",
+    "\"Financial Services Compensation Scheme of Last Resort Levy Regulations 2023\"",
+    "\"Financial Services Compensation Scheme of Last Resort Levy (First Levy Period) Determination 2024\" site:legislation.gov.au",
+    "\"First Levy Period\" \"F2024\""
+  ],
+  "query_calls": 6,
+  "unique_primary_targets": 4,
+  "readable_primary_metadata_records": 1,
+  "guarded_source_operations": 4,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2023A00046",
+      "kind": "technical_reader_unavailable",
+      "reason": "URL not accessible via this tool. No HTTP/authentication status observed; one request, no alternate recovery."
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2024N00120/asmade",
+      "kind": "technical_reader_unavailable",
+      "reason": "URL not accessible via this tool. No HTTP/authentication status observed; one request, no alternate recovery."
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2023A00044/latest/text",
+      "kind": "technical_reader_unavailable",
+      "reason": "URL not accessible via this tool. No HTTP/authentication status observed; one request, no alternate recovery."
+    }
+  ],
+  "technical_failed_request_attempts": 3,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/afca-cslr-dixon-compensation-stages.2026-11-04/next-step.json",
+      "sha256": "e32a99a9f7f91c1f32a28325762c32b9ed66b5647622cad44f912a5dd8bf6b74"
+    },
+    "stops_checked": 90,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.legislation.gov.au/C2023A00046",
+        "operation": "open_independent_2023_enacting_Act_identifier",
+        "stops_at_preflight": 90,
+        "preflight_passed": true,
+        "outcome": "technical_reader_unavailable"
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2024N00120/asmade",
+        "operation": "open_independent_first_levy_period_instrument",
+        "stops_at_preflight": 91,
+        "preflight_passed": true,
+        "outcome": "technical_reader_unavailable"
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2023A00044/latest/authorises",
+        "operation": "open_independent_Levy_Act_authorises_metadata",
+        "stops_at_preflight": 91,
+        "preflight_passed": true,
+        "outcome": "readable_Levy_Act_metadata"
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2023A00044/latest/text",
+        "operation": "open_distinct_Levy_Act_text_after_metadata_identifies_C01",
+        "stops_at_preflight": 92,
+        "preflight_passed": true,
+        "outcome": "technical_reader_unavailable"
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://www.legislation.gov.au/C2023A00046",
+        "kind": "technical_reader_unavailable",
+        "reason": "URL not accessible via this tool. No HTTP/authentication status observed; one request, no alternate recovery."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2024N00120/asmade",
+        "kind": "technical_reader_unavailable",
+        "reason": "URL not accessible via this tool. No HTTP/authentication status observed; one request, no alternate recovery."
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2023A00044/latest/text",
+        "kind": "technical_reader_unavailable",
+        "reason": "URL not accessible via this tool. No HTTP/authentication status observed; one request, no alternate recovery."
+      }
+    ]
+  },
+  "coverage": "Twelvequeries/sixcalls, including one two-query empty result. Four distinct preflighted targets: enacting Act90stops, first-period instrument and separate Levy Act metadata91stops, then Levy Act text92stops. One readable metadata record, three unread bodies stopped once each. Separate Levy Act/determination records are independent instruments, not copies or recovery of the failed enacting Act. No alternate recovery after each failure.",
+  "not_opened": [
+    "Existing Corporations Act /versions and stopped historical editions/routes; both AFCA403targets untouched. No current/later Corporations body substituted for2024law.",
+    "Search-only ATOcopy of the failed enacting Act explicitly not opened; no AustLII/commentary/industry submission, government FAQ, original Levy Act searchhit or current regulations/estimate instrument used as historical text.",
+    "No private portals/claimant/student/USI/bank records, original AFCA decision, contact/subscription, browser/API/download, source bytes, visual review or excluded RSL artifact/validator."
+  ],
+  "result": "Five accepted metadata/gap findings; substantive historical CSLR verification remains incomplete. Three technical failures/new primary stops, no repeated request or observed new access denial."
+}

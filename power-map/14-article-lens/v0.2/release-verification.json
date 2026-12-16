@@ -1,0 +1,270 @@
+{
+  "version": "0.2.0",
+  "verified_on": "2026-10-20",
+  "status": "bounded_local_release_checks_passed",
+  "summary": {
+    "tests": 132,
+    "lens02_python_tests": 81,
+    "legacy_python_tests": 39,
+    "reader_node_tests": 12,
+    "reader_cases": 3,
+    "preserved_files": 36,
+    "reviewed_annotation_claims": 111,
+    "typed_connections": 47,
+    "grattan_recommendations": 39,
+    "selected_quantities": 9,
+    "calculations": 2
+  },
+  "checks": [
+    {
+      "id": "lens02_tests",
+      "command": "power-map/system/.venv/bin/python -B -m unittest discover -s power-map/14-article-lens/v0.2/tests -p 'test_*.py'",
+      "exit_code": 0,
+      "output": ".................................................................................\n----------------------------------------------------------------------\nRan 81 tests in 10.940s\n\nOK\n"
+    },
+    {
+      "id": "legacy_tests",
+      "command": "power-map/system/.venv/bin/python -B -m unittest discover -s power-map/14-article-lens/tests -p 'test_*.py'",
+      "exit_code": 0,
+      "output": ".......................................\n----------------------------------------------------------------------\nRan 39 tests in 7.505s\n\nOK\n"
+    },
+    {
+      "id": "reader_tests",
+      "command": "node --test power-map/apps/article-lens/reader.test.cjs",
+      "exit_code": 0,
+      "output": "✔ only safe HTTPS source links are offered (0.950417ms)\n✔ local artifact links cannot escape or become protocols (0.433542ms)\n✔ unknown dates are not converted into an event date (0.135958ms)\n✔ strict cutoff excludes late and unknown publication sources (0.410375ms)\n✔ strict cutoff excludes an explicitly later content version (0.119625ms)\n✔ a mixed pre/post-cutoff evidence basis is not rewritten (0.118833ms)\n✔ metadata alone does not make an undated substantive claim eligible (0.136917ms)\n✔ authority filter does not promote a conditional power to an action (0.137375ms)\n✔ entity discovery and contextual qualifications are searchable (0.198625ms)\n✔ real bundle keeps all 39 Grattan recommendations in proposal mode (15.878875ms)\n✔ real bundle exposes late BBC company evidence separately (1.957666ms)\n✔ all eight views and claim dialogs render for all three real cases (114.911708ms)\nℹ tests 12\nℹ suites 0\nℹ pass 12\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 339.554875\n"
+    },
+    {
+      "id": "reader_syntax",
+      "command": "node --check power-map/apps/article-lens/reader.js",
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "id": "lens02_validate",
+      "command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/lens_v02.py validate",
+      "exit_code": 0,
+      "output": "{\n  \"ok\": true,\n  \"packets\": 3,\n  \"mode\": \"validate\"\n}\n"
+    },
+    {
+      "id": "legacy_validate",
+      "command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/tools/lens.py validate",
+      "exit_code": 0,
+      "output": "{\n  \"ok\": true,\n  \"packets\": 3,\n  \"mode\": \"validate\"\n}\n"
+    },
+    {
+      "id": "legacy_reports",
+      "command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/tools/lens.py render --check",
+      "exit_code": 0,
+      "output": "{\n  \"ok\": true,\n  \"packets\": 3,\n  \"mode\": \"render\",\n  \"reports\": [\n    \"power-map/14-article-lens/reports/bbc-openai-2026-09-24.md\",\n    \"power-map/14-article-lens/reports/grattan-gas-2026-05-31.md\",\n    \"power-map/14-article-lens/reports/regis-underground-2024-05-07.md\"\n  ],\n  \"wrote\": false\n}\n"
+    },
+    {
+      "id": "reader_and_reports",
+      "command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/build_reader.py --check",
+      "exit_code": 0,
+      "output": "{\n  \"ok\": true,\n  \"wrote\": false,\n  \"outputs\": [\n    \"power-map/apps/article-lens/data.js\",\n    \"power-map/14-article-lens/v0.2/reports/bbc-openai-2026-09-24-lens02.md\",\n    \"power-map/14-article-lens/v0.2/reports/grattan-gas-2026-05-31-lens02.md\",\n    \"power-map/14-article-lens/v0.2/reports/regis-underground-2024-05-07-lens02.md\"\n  ]\n}\n"
+    },
+    {
+      "id": "preservation",
+      "command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/build_reader.py --preservation",
+      "exit_code": 0,
+      "output": "{\"ok\": true, \"errors\": [], \"files\": 36}\n"
+    },
+    {
+      "id": "skill_format",
+      "command": "/usr/bin/python3 <local-codex>/skills/.system/skill-creator/scripts/quick_validate.py power-map/14-article-lens/skills/institutional-article-lens",
+      "exit_code": 0,
+      "output": "Skill is valid!\n"
+    },
+    {
+      "id": "legacy_preservation",
+      "command": "shasum -a 256 -c power-map/14-article-lens/preservation.sha256",
+      "exit_code": 0,
+      "output": "Australian_institutional_power_map to provide.md: OK\npower-map/06-phase3/local-refresh.2026-10-01/canonical-snapshot.json: OK\npower-map/13-government-positions/population-batch-23.2026-10-12/catalog.json: OK\npower-map/apps/institutional-atlas/index.html: OK\npower-map/apps/institutional-atlas/core.js: OK\npower-map/apps/institutional-atlas/tools/build_data.py: OK\npower-map/apps/institutional-atlas/tools/build_atlas.py: OK\npower-map/11-institutional-explanations/case-format.2026-10-05/schema.json: OK\npower-map/11-institutional-explanations/case-format.2026-10-05/cases/yfys-2021.case.json: OK\n"
+    }
+  ],
+  "independent_annotation_review": "power-map/14-article-lens/v0.2/review/annotation-review.json",
+  "forward_test": {
+    "packet": "power-map/14-article-lens/v0.2/forward-test/sydney-metro-opening-2024-08-19-forward-lens02.json",
+    "receipt": "power-map/14-article-lens/v0.2/forward-test/TEST-RECEIPT.md",
+    "claims": 5,
+    "sources": 2,
+    "omitted_actor_additions": 1,
+    "status": "draft_unreviewed",
+    "included_in_reader": false,
+    "exact_report_match": true
+  },
+  "browser": {
+    "surface": "Codex in-app browser, temporary loopback-only preview at 127.0.0.1:8768",
+    "http_head_status": 200,
+    "manual_checks": [
+      "Initial Grattan situation and readable desktop/narrow-desktop layout.",
+      "Case switching to BBC and Regis.",
+      "Search for c-solrlimit; exact evidence/conditions/qualifiers and two scheduled commencements in dialog.",
+      "Escape closes dialog; close control receives initial focus.",
+      "Cutoff filter hides the later SoLR claim (0 of 79 matching), without rewriting it.",
+      "BBC announcement filter retains c-review-team as announcement, not completed participation.",
+      "Regis jurisdiction-lead filter exposes DEMIRS and Shire context without project-approval inference.",
+      "Seven recommendation tables with 39 represented of 39 enumerated and linked claims.",
+      "Quantity view shows 67.2357 percent versus printed 61 and 0.095 PJ/year conversion with caveats.",
+      "Timeline separates final rule, transitional and substantive scheduled commencement, and unknown exercise.",
+      "Open questions and provenance views retain gaps and bounded assistant-review status."
+    ],
+    "console_errors_and_warnings": [],
+    "direct_file_navigation": "Not verified: browser tool rejected file protocol; no alternate browser or bypass attempted.",
+    "limits": [
+      "No mobile viewport or full keyboard/screen-reader audit.",
+      "Local archive links were checked by path/hash and link-helper tests, not opened through the app-only preview server.",
+      "The final screenshot was visually inspected in tool output; no saved screenshot artifact is claimed."
+    ],
+    "temporary_server_stopped": true,
+    "temporary_qa_tab_closed": true
+  },
+  "resolved_findings": [
+    "Preparer now rejects symlinked input/output paths, checks preservation and validates the entire batch before writing.",
+    "Fresh parent-null reports no longer claim preserved originals or inherited review.",
+    "Situation and selected sourced claims now precede audit annotations.",
+    "Reader/report wording distinguishes parent-null cases and cases actually included in the built bundle.",
+    "Calculation display uses rounded readable values with exact output retained; percentage discrepancy labelled in percentage points."
+  ],
+  "post_review_edits": "Root recorded bounded review metadata without changing reviewed content digests. Root subsequently adjusted generated-report lead/order and fresh-case wording, and reader display wording/dynamic case count/rounded delta. Final tests and deterministic output checks passed; these UI/report edits are not falsely attributed to the earlier annotation reviewer.",
+  "review_content_bindings_match": 3,
+  "artifacts": [
+    {
+      "path": "power-map/14-article-lens/README.md",
+      "sha256": "3777183ada64990758d16bb39549bfcc2f443cfde48b055f7fa0d4a97669b153"
+    },
+    {
+      "path": "power-map/14-article-lens/skills/institutional-article-lens/SKILL.md",
+      "sha256": "5afb39f23ed89391dbf96e7e54ea6867f1c0f98e49231a432db1625fc44db9e6"
+    },
+    {
+      "path": "power-map/14-article-lens/skills/institutional-article-lens/references/packet-format-0.2.md",
+      "sha256": "6a784589cb1888a43004607ad28a1e769ae25f0b9f360f5c98601353c8465fc9"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/README.md",
+      "sha256": "bbb78d72092c313dded308f883dc861c97f7d193204bd0ffbd4a1bc611526949"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/forward-test/TEST-RECEIPT.md",
+      "sha256": "bb453f3b78f7f8de450e13e9c5dd4d1cf18c73558cb144b18089389e3ffcb4a3"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/forward-test/sydney-metro-opening-2024-08-19-forward-lens02.json",
+      "sha256": "3e973acf7a53461486c445d30342b203e04ac6a8f2ce6e0d044df6f65f8ad00b"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/forward-test/sydney-metro-opening-2024-08-19-forward-report.md",
+      "sha256": "8b6a1443d570f85a689de612028bdf4b8a5ec4b05a8f4d7b80eee880f35f34c7"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/packets/bbc-openai-2026-09-24-lens02.json",
+      "sha256": "97d7da5eb3c403e26f5f6a9c2ddf0d18ea7316ac03ea9ac5fde092d0f47d437a"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/packets/grattan-gas-2026-05-31-lens02.json",
+      "sha256": "34a2f0dcec8893d937f4bc22915ebd598c956e4c92e8ad2181bd457b393fa14c"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/packets/regis-underground-2024-05-07-lens02.json",
+      "sha256": "1966bf1f6513fcc3121da340f5ed7ff15e4e280656ee441a2019fa90e429d436"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/preservation.json",
+      "sha256": "a220d985b1e3353a36721cca62727045a12f3ba3f164da5ca7ac916a99a77508"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/regressions.json",
+      "sha256": "992feeb72284616ea9c4a31ac788a77d67d9ef58a6d87d3928583ac4161962d3"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/reports/bbc-openai-2026-09-24-lens02.md",
+      "sha256": "814d626f29ef13df5c582b1b778cb10d2450968c722a164f776011f5850afc80"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/reports/grattan-gas-2026-05-31-lens02.md",
+      "sha256": "6d389d32dc9602b6655709e4d1c7b673bfd6b5326d23c11b089e65cb1ad2c182"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/reports/regis-underground-2024-05-07-lens02.md",
+      "sha256": "f095a4351c0e4e031e490b44a62da8ccb891d0317fb170eaf903644492224648"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/review/annotation-review.json",
+      "sha256": "79c6b78a10d887915f715f71a20976a713fbc3d93d83e34afdca831fa7850171"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/schema.json",
+      "sha256": "0c4e98f1dfd70ebaddabf3c76b38678567e7c9f552d03a07f0629171525582d3"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/tests/test_contract.py",
+      "sha256": "7380a6d5ff8ebc9e359e8d51d12b02341210ca16d91b8181b3c15c749d0981c8"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/tests/test_forward_report.py",
+      "sha256": "222073b4f40668261ac741b9ed512275e68d24fcdfeba758e85a8607aa3b2c8f"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/tests/test_preparer_safety.py",
+      "sha256": "8b4d9853a8788eaa5d58cb18a21b42212af23b6410fa9895b196770cdfa54b31"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/tests/test_regressions.py",
+      "sha256": "455f950dc14ba2f46d3ba09f70d348bfc95cfb445441906c9d84f849216b8153"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/tools/build_reader.py",
+      "sha256": "acfd6099ff8968c8888ec41969497f291fd14a834691375ca0e8898cd03b7a3a"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/tools/lens_v02.py",
+      "sha256": "217d0b9cf082b32a7b9175f2168a87d36934364ee3c3b04c9320920064f17d18"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/tools/prepare_derivatives.py",
+      "sha256": "51b3383d151283d45cab30a0086db1d16228d8fc865894805fc43f187e1d7b98"
+    },
+    {
+      "path": "power-map/apps/article-lens/README.md",
+      "sha256": "9bfbdf96f7aaba8f78603e5f6263cc1f7283c0dbb99e1532e6e5a0c8abcb9520"
+    },
+    {
+      "path": "power-map/apps/article-lens/data.js",
+      "sha256": "f92e1434debf3093fdc9929ca0392b5cc2dd3017dfa30fe0168d5af08c023eea"
+    },
+    {
+      "path": "power-map/apps/article-lens/index.html",
+      "sha256": "ad4381d9cfb367c9b8383e007c874fdbdc2fc8c42c5e8ec72089a457b8884a34"
+    },
+    {
+      "path": "power-map/apps/article-lens/reader.js",
+      "sha256": "cb67e3b11d2aff0263564905db1e0d43594ff4d8e6b9c48bb67eb9b1704e79cd"
+    },
+    {
+      "path": "power-map/apps/article-lens/reader.test.cjs",
+      "sha256": "b660add5bbb22c96968696787d2ca06cf52a1a3495cbcd2e99855c1278c0c469"
+    },
+    {
+      "path": "power-map/apps/article-lens/styles.css",
+      "sha256": "2b7a28f1bb1b3bab734857421232e8e8b0e2654466c981a701f9beed9f62645b"
+    }
+  ],
+  "controls": {
+    "local_files_only": true,
+    "original_reviewed_packet_overwrites": false,
+    "canonical_writes": false,
+    "published": false,
+    "mcp_activated": false,
+    "outreach": false,
+    "temporary_preview_active": false
+  },
+  "limits": [
+    "Consistency and provenance checks do not prove factual/legal truth or research completeness.",
+    "The fresh skill test performed bounded public-source browsing; local storage is not a guarantee of offline model processing.",
+    "Original substantive gaps, Treasury ambiguity and unassessed historical fields remain open.",
+    "Broader project discovery and substantive local-only source support remain future work.",
+    "Hash manifest excludes this receipt to avoid circular hashing; it is not a signed attestation or whole-vault backup."
+  ]
+}

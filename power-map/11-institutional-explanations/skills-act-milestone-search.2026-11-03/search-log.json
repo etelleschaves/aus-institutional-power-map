@@ -1,0 +1,184 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "query": "site.act.gov.au \"completions\" \"milestone\" \"2026\"",
+      "domain_filter": []
+    },
+    {
+      "query": "site.dewr.gov.au \"ACT\" \"completions\" \"report\" \"2026\"",
+      "domain_filter": []
+    },
+    {
+      "query": "site.federalfinancialrelations.gov.au \"ACT\" \"completions\" \"certificate\"",
+      "domain_filter": []
+    },
+    {
+      "query": "site.act.gov.au \"Improved Completions\" report",
+      "domain_filter": []
+    },
+    {
+      "query": "site.dewr.gov.au \"ACT\" \"milestone\" \"572,000\"",
+      "domain_filter": []
+    },
+    {
+      "query": "site.act.gov.au \"National Skills Agreement\" \"certificate\"",
+      "domain_filter": []
+    },
+    {
+      "query": "\"Improved Completions\" \"ACT\"",
+      "domain_filter": [
+        "act.gov.au",
+        "dewr.gov.au",
+        "federalfinancialrelations.gov.au"
+      ]
+    },
+    {
+      "query": "\"National Skills Agreement\" \"certificate\" \"2025-26\"",
+      "domain_filter": [
+        "act.gov.au",
+        "dewr.gov.au"
+      ]
+    },
+    {
+      "query": "\"completions\" \"milestone\" \"acceptance\" \"ACT\"",
+      "domain_filter": [
+        "act.gov.au",
+        "dewr.gov.au",
+        "federalfinancialrelations.gov.au"
+      ]
+    },
+    {
+      "query": "\"National Skills Agreement\" \"Implementation update\" \"24 February\" 2026",
+      "domain_filter": [
+        "parliament.act.gov.au",
+        "hansard.act.gov.au"
+      ]
+    },
+    {
+      "query": "\"Improved Completions\" \"2026\" \"report\"",
+      "domain_filter": [
+        "act.gov.au",
+        "dewr.gov.au",
+        "transparency.gov.au"
+      ]
+    },
+    {
+      "query": "\"National Skills Agreement\" \"matched\" \"certificate\" ACT",
+      "domain_filter": [
+        "act.gov.au",
+        "dewr.gov.au",
+        "federalfinancialrelations.gov.au"
+      ]
+    },
+    {
+      "query": "\"Improved Completions\" \"certificate\" \"ACT\"",
+      "domain_filter": [
+        "act.gov.au",
+        "dewr.gov.au"
+      ]
+    },
+    {
+      "query": "\"Improved Completions\" \"accepted\" \"ACT\"",
+      "domain_filter": [
+        "act.gov.au",
+        "dewr.gov.au"
+      ]
+    },
+    {
+      "query": "\"2025-26\" \"annual report\" \"Skills Canberra\" \"completions\"",
+      "domain_filter": [
+        "act.gov.au"
+      ]
+    }
+  ],
+  "coverage": "15 web queries; opened four relevant official sources plus a body-empty Transparency highlights page; selected text/range inspection and FFR ACT attachment links. Search engine sometimes returned off-domain/unrelated results; these were not substantive evidence.",
+  "opened_sources": [
+    "https://federalfinancialrelations.gov.au/agreements/improved-completions-especially-priority-groups",
+    "https://ministers.dewr.gov.au/giles/14-million-boost-help-act-vet-students-complete-their-training-and-get-rewarding-jobs",
+    "https://www.act.gov.au/__data/assets/pdf_file/0005/3052175/ACT-VET-Completions-Grants-Program-2026-Guidelines.pdf",
+    "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/P260224.pdf",
+    "https://www.transparency.gov.au/publications/employment-and-workplace-relations/department_of_employment_and_workplace_relations/department-of-employment-and-workplace-relations-annual-report-2025-26/highlights/national-skills-agreement-and-joint-stewardship-model"
+  ],
+  "not_exhaustive": [
+    "No complete ACT/DEWR annual-report corpus or FOI disclosure-log crawl.",
+    "No government internal correspondence, financial systems, signed certificate or milestone register accessed.",
+    "No SmartyGrants login, application, outreach or request filed.",
+    "Search-result mentions of impact statement, budget, forum, paper index and older FOI release were screened as contextual; their full attachments were not examined.",
+    "No grants-recipient list search undertaken; a separate future lead, not the requested intergovernmental acceptance evidence."
+  ],
+  "download_attempts": [
+    {
+      "id": "register",
+      "url": "https://federalfinancialrelations.gov.au/agreements/improved-completions-especially-priority-groups",
+      "final_url": "https://federalfinancialrelations.gov.au/agreements/improved-completions-especially-priority-groups",
+      "status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "started_at": "2026-11-03T13:12:48.991984+00:00",
+      "completed_at": "2026-11-03T13:12:50.546437+00:00",
+      "path": "/tmp/maw-skills-evidence-20261103/register.html",
+      "bytes": 30017,
+      "sha256": "5bb5680e74148f42bf3a2ff1366e6cb02fcc61f813d53ca29a8dfbd3b7b5221a",
+      "extraction_stderr": ""
+    },
+    {
+      "id": "launch",
+      "url": "https://ministers.dewr.gov.au/giles/14-million-boost-help-act-vet-students-complete-their-training-and-get-rewarding-jobs",
+      "started_at": "2026-11-03T13:12:50.546749+00:00",
+      "completed_at": "2026-11-03T13:13:31.844693+00:00",
+      "error": "The read operation timed out",
+      "status": "failed; no retry"
+    },
+    {
+      "id": "guidelines",
+      "url": "https://www.act.gov.au/__data/assets/pdf_file/0005/3052175/ACT-VET-Completions-Grants-Program-2026-Guidelines.pdf",
+      "started_at": "2026-11-03T13:13:31.847084+00:00",
+      "completed_at": "2026-11-03T13:13:32.840276+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "status": "failed; no retry"
+    },
+    {
+      "id": "hansard",
+      "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/P260224.pdf",
+      "started_at": "2026-11-03T13:13:32.842463+00:00",
+      "completed_at": "2026-11-03T13:13:34.859096+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "status": "failed; no retry"
+    }
+  ],
+  "new_access_denials": [
+    {
+      "id": "guidelines",
+      "url": "https://www.act.gov.au/__data/assets/pdf_file/0005/3052175/ACT-VET-Completions-Grants-Program-2026-Guidelines.pdf",
+      "started_at": "2026-11-03T13:13:31.847084+00:00",
+      "completed_at": "2026-11-03T13:13:32.840276+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "status": "failed; no retry"
+    },
+    {
+      "id": "hansard",
+      "url": "https://www.hansard.act.gov.au/hansard/11th-assembly/2026/PDF/P260224.pdf",
+      "started_at": "2026-11-03T13:13:32.842463+00:00",
+      "completed_at": "2026-11-03T13:13:34.859096+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "status": "failed; no retry"
+    }
+  ],
+  "technical_failures": [
+    {
+      "id": "launch",
+      "url": "https://ministers.dewr.gov.au/giles/14-million-boost-help-act-vet-students-complete-their-training-and-get-rewarding-jobs",
+      "started_at": "2026-11-03T13:12:50.546749+00:00",
+      "completed_at": "2026-11-03T13:13:31.844693+00:00",
+      "error": "The read operation timed out",
+      "status": "failed; no retry"
+    }
+  ],
+  "failure_handling": "Direct capture ran sequentially in a background session; web text/screenshot requests already underway before the denial results surfaced. No new source request after denial results were received. No bypass or denied-target retry.",
+  "NT403_retried": false,
+  "denied_targets_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "inherited_stops_preserved": true
+}

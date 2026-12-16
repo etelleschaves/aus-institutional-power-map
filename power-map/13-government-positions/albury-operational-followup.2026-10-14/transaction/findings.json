@@ -1,0 +1,232 @@
+{
+  "document_type": "albury_2023_delegation_and_melrose_transaction_followup",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-14",
+  "reviewer": "assistant_as_P",
+  "status": "pending_user_review_research_only",
+  "source_references": [
+    {
+      "id": "AT-ACCEPTED-ALF1",
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+      "pointer": "/rows/1",
+      "scope": "Accepted historical 2024 delegation remains frozen; no backdating or currentness inference."
+    },
+    {
+      "id": "AT-ACCEPTED-ALF2",
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+      "pointer": "/rows/2",
+      "scope": "Accepted unresolved transaction and instrument questions; this study proposes only bounded narrowing."
+    },
+    {
+      "id": "AT-PRIOR-GAP",
+      "path": "power-map/13-government-positions/court-albury-instruments.2026-10-14/albury/findings.json",
+      "sha256": "490cd44f1f617a5020a3981a01face29614ee0de19d4709c53e70016b2b6ad75",
+      "pointer": "/gaps/3",
+      "scope": "alf-gap-4: 2023 delegation, Melrose resolution, assessment and execution."
+    }
+  ],
+  "sources": [
+    {
+      "id": "AT-S1",
+      "url": "https://alburycity.docassembler.com.au/#resolutionregister",
+      "title": "AlburyCity Resolution Register 27 November 2023",
+      "observed_on": "2026-10-14",
+      "edition": "Public register records for Council Meeting Agenda 27 November 2023; date filter 27/11/2023 to 27/11/2023",
+      "access_status": "official_public_browser_register_read",
+      "visual_status": "Complete selected resolution text read; CM13.4 decision visually checked in browser",
+      "limits": "Published resolution register, not the full confirmed or signed minutes PDF. No independent proof of corrections, confirmation, contract execution or legal compliance. Personal names in source not retained.",
+      "inspected_locators": ["CM13.4 Melrose Park Sports Pavilion Contract No. 23/01041, carried resolution", "CM13.11 Social and Sustainable Procurement Policy Update, carried resolution paragraphs a-d"],
+      "retrieval_notes": "Initial page briefly showed a generic dashboard before public register loaded. Date filter returned 25 decisions. Title filters Melrose and Procurement isolated the selected records. No login or communication was used."
+    },
+    {
+      "id": "AT-S2",
+      "url": "https://alburycity.docassembler.com.au/FileDownload/ViewReportFromResolution?reportItem=ZtvzjukzEE84S4FY8-BSc5qrp6ObC2rQ8kAcTaMS-9FekPQHIfKZxX_icXtu8GgW",
+      "title": "CM13.4 Melrose Park Sports Pavilion Contract No. 23/01041",
+      "observed_on": "2026-10-14",
+      "edition": "Report dated 17 November 2023, meeting 27 November 2023, FIL23/01041-02, 10 PDF pages",
+      "access_status": "public_link_downloaded_to_temporary_reading_folder_and_text_read",
+      "visual_status": "Complete PDF pages 1, 2, 3, 8, 9 and 10 rendered and visually checked; all 10 pages text-read",
+      "limits": "Officer assessment and recommendation, not the decision or executed contract. Tender submissions, underlying scoring worksheets and attachments were not independently audited. Body varies Construction/Constructions; percentage comparisons differ between pages 8 and 10. No derived aggregate score or corrected percentage is adopted.",
+      "inspected_locators": ["Page 1 report date, project budget, contribution and closing date", "Page 2 assessment roles and conformity", "Page 3 qualitative assessment", "Pages 8-10 price assessment, summary and recommendation"],
+      "temporary_reading_path": "/tmp/albury-transaction.r0t55G/melrose-report.pdf",
+      "retrieved_bytes_sha256": "806dcadaf56bdc3c82b84552ad1a21e8223da7f888c1bd8a8e1f3a06a8e7f779"
+    },
+    {
+      "id": "AT-S3",
+      "url": "https://alburycity.docassembler.com.au/FileDownload/ViewReportFromResolution?reportItem=C3l4hVIkCRXCLAWAcAwN4k2AeikzHXj8pRlhhkf1oAJ-Pqe8DJsRG4LqjJmOcfhs",
+      "title": "CM13.11 Social and Sustainable Procurement Policy Update",
+      "observed_on": "2026-10-14",
+      "edition": "Report dated 14 November 2023, meeting 27 November 2023, FIL23/00411, 16 PDF pages",
+      "access_status": "public_link_downloaded_to_temporary_reading_folder_and_selected_text_read",
+      "visual_status": "Complete PDF pages 1, 7, 12 and 16 rendered and visually checked",
+      "limits": "Recommendation and historical narrative, not an operative staff grant, confirmed minute or independent statement of statutory currentness. Page 16 lacks the carried resolution's added paragraph d. The policy attachment DOC22/190642 is identified but not included in this 16-page report.",
+      "inspected_locators": ["Page 1 date and purpose", "Pages 6-7 tender award discussion and earlier authority assertions", "Pages 9-10 proposed changes", "Page 12 contract register and options", "Page 16 recommendation and attachment references"],
+      "temporary_reading_path": "/tmp/albury-transaction.r0t55G/delegation-report.pdf",
+      "retrieved_bytes_sha256": "e573dbbb46ae420157a8c1e41ea924dc08d41b8e476534b3eab7d931bb93cbaf"
+    },
+    {
+      "id": "AT-S4",
+      "url": "https://www.alburycity.nsw.gov.au/council/future-planning/major-projects/melrose-park-sports-pavilion",
+      "title": "Melrose Park Sports Pavilion project page",
+      "observed_on": "2026-10-14",
+      "edition": "Live official page with dated 2023-2024 project updates",
+      "access_status": "official_web_html_read",
+      "visual_status": "HTML text read; no PDF layout claim",
+      "limits": "Project reporting, not the original resolution, executed contract, final account or completion certificate. Closing date, grant amount and contractor spelling differ from the assessment or resolution.",
+      "inspected_locators": ["About this project", "18 August 2023 tender update", "1 December 2023 acceptance update", "6 September 2024 completion update"]
+    },
+    {
+      "id": "AT-S5",
+      "url": "https://www.alburycity.nsw.gov.au/business/opportunities/tendering-and-supply",
+      "title": "Tendering and supply",
+      "observed_on": "2026-10-14",
+      "edition": "Live landing page observed 14 October 2026",
+      "access_status": "official_web_html_read",
+      "visual_status": "HTML text read",
+      "limits": "Exposes a contract register download; its listing is not evidence of the contents or coverage of that document.",
+      "inspected_locators": ["Contracts register, Download 73.54 KB DOCX"]
+    },
+    {
+      "id": "AT-S6",
+      "url": "https://eservice.alburycity.nsw.gov.au/ACCPublicDocs/DocumentViewer.aspx?DocID=3300458",
+      "title": "Albury Contracts register linked document",
+      "observed_on": "2026-10-14",
+      "edition": "Unknown; advertised as DOCX on AT-S5",
+      "access_status": "unread_web_403_and_bounded_public_download_timeout_40_seconds_zero_bytes",
+      "visual_status": "not_available",
+      "limits": "No conclusion about whether the register contains Contract 23/01041, its dates or execution. Access failure is not absence.",
+      "inspected_locators": ["Link identity only; document body not inspected"]
+    },
+    {
+      "id": "AT-S7",
+      "url": "https://www.alburycity.nsw.gov.au/council/about-council/business-papers/council-meeting-27-november-2023",
+      "title": "Council Meeting 27 November 2023",
+      "observed_on": "2026-10-14",
+      "edition": "Official historical meeting landing page",
+      "access_status": "official_web_html_read",
+      "visual_status": "HTML text read",
+      "limits": "Lists agenda and minutes; full minutes DocID4007854 remain unread. Large 195.55 MB agenda not downloaded because individual reports were recovered.",
+      "inspected_locators": ["Meeting date", "Agenda 195.55 MB PDF", "Minute 153.77 KB PDF linked to DocID4007854"]
+    },
+    {
+      "id": "AT-S8",
+      "url": "https://docspublished.com.au/alburycity",
+      "title": "AlburyCity published agendas and minutes portal",
+      "observed_on": "2026-10-14",
+      "edition": "Live archive controls observed 14 October 2026",
+      "access_status": "public_browser_archive_controls_read",
+      "visual_status": "Visible UI text read",
+      "limits": "Year menu exposed only 2026, 2025 and 2024; All Years archive included isolated older agenda titles but did not expose the target 27 November 2023 meeting. This limited UI result is not evidence that the historical record does not exist elsewhere.",
+      "inspected_locators": ["Archived Documents", "All Years dropdown", "End of visible archive listing"]
+    }
+  ],
+  "findings": [
+    {
+      "id": "AT-F1",
+      "claim": "The published 27 November 2023 CM13.11 carried resolution grants the CEO operational procurement methods and acceptance of Council-invited section 55 tenders up to AUD 1,000,000 including GST, lists responses under regulation 178(1)(b), 178(3)(a)-(d) and (f), authorises formal-instrument amendments with immediate effect, and adds advance notification for tenders between $250K and $1M exceeding the approved budget allocation.",
+      "evidence": [{"source_id": "AT-S1", "locator": "CM13.11 carried resolution paragraphs a-d"}],
+      "limits": "Historical grant, not current ceiling, unrestricted budget or signature power. Notification clause does not separately restate GST basis. Paragraph (e) is not added to the listed regulation grant. Formal amendment, confirmed minutes and complete intervening history remain separate. Source legislative references are not independent legal compliance certification."
+    },
+    {
+      "id": "AT-F2",
+      "claim": "CM13.11's report recommendation contains a-c; the carried resolution additionally contains d, the prior-notification condition. Recommendation and adopted decision cannot be treated as identical.",
+      "evidence": [{"source_id": "AT-S3", "locator": "Page 16 recommendation"}, {"source_id": "AT-S1", "locator": "CM13.11 carried paragraph d"}],
+      "limits": "The notification mechanism described by Council does not authorise this project to send emails or contact anyone."
+    },
+    {
+      "id": "AT-F3",
+      "claim": "The published 27 November 2023 CM13.4 carried resolution records Council accepting Premier Building Constructions Pty Ltd's tender for Melrose Park Sports Pavilion Contract 23/01041 at the lump sum AUD 2,692,599.62 including GST.",
+      "evidence": [{"source_id": "AT-S1", "locator": "CM13.4 complete carried resolution"}, {"source_id": "AT-S2", "locator": "Page 10 matching recommendation"}],
+      "limits": "Decision attribution is Council, not CEO. Acceptance is not proof of executed contract, signatory authority, payment, completion certification or compliance. The full confirmed minutes PDF remains unread. Contractor wording is source-scoped; no corporate identity merge."
+    },
+    {
+      "id": "AT-F4",
+      "claim": "The 17 November 2023 report describes nine submissions, seven conforming tenders and an assessment panel comprising Sourcing Coordinator, Open Space Coordinator, Senior Design Lead and Team Leader Project Delivery. Premier's qualitative score is 75, compared with Monarch's 92; Premier has the lowest price and quantitative rating 100. The report judges Premier best value within a stated AUD 3.85 million GST-inclusive allocation.",
+      "evidence": [{"source_id": "AT-S2", "locator": "Pages 1-3 and 8-10"}],
+      "limits": "Reported assessment, not independent audit. No combined score formula inferred; the local-benefit component is 10% within the qualitative criteria. Participation is not proof of a permanent appointment or delegated award power. Personal holder names not retained."
+    },
+    {
+      "id": "AT-F5",
+      "claim": "The official project page reports the Council acceptance and later construction completion, but differs from the report on the advertised closing date, grant contribution and contractor wording.",
+      "evidence": [{"source_id": "AT-S4", "locator": "About this project; 18 August and 1 December 2023; 6 September 2024"}, {"source_id": "AT-S2", "locator": "Pages 1, 4, 8 and 10"}, {"source_id": "AT-S1", "locator": "CM13.4"}],
+      "limits": "Report says closing 19 September 2023 and grant $275,000; page says 12 September and $257,000. Possible extension or transcription difference remains unproved. Progress reporting is not contractual execution, completion certificate or final account. No misconduct inference.",
+      "discrepancies": [
+        {"field": "tender_closing_date", "report": "2023-09-19 at 12 noon", "project_page": "2023-09-12 in update dated 2023-08-18", "resolution": null},
+        {"field": "Stronger_Country_Communities_contribution", "report": "AUD 275000", "project_page": "AUD 257000", "resolution": null},
+        {"field": "contractor_wording", "report": "Constructions in tables/recommendation; Construction in narrative", "project_page": "Premier Building Construction Pty Ltd", "resolution": "Premier Building Constructions Pty Ltd"}
+      ]
+    },
+    {
+      "id": "AT-F6",
+      "claim": "A public contract-register download is identified as DocID3300458 but its contents remain unread. The historical meeting page identifies full minutes DocID4007854; this follow-up instead recovered the decisions through the separate public resolution register and individual reports.",
+      "evidence": [{"source_id": "AT-S5", "locator": "Contracts register download"}, {"source_id": "AT-S6", "locator": "Failed retrieval"}, {"source_id": "AT-S7", "locator": "Minute link"}, {"source_id": "AT-S1", "locator": "2023 selected resolutions"}],
+      "limits": "Do not turn access failures into findings that records are absent, invalid or noncompliant. No requests, emails or login were used."
+    }
+  ],
+  "recommendations": [
+    {
+      "decision_id": "AT1",
+      "proposed_scope": "Accept a bounded 27 November 2023 research description with two distinct findings: CM13.11's historical CEO tender delegation including its carried prior-notification condition, and CM13.4's separate Council acceptance of the Melrose Park Sports Pavilion tender for AUD 2,692,599.62 including GST with the report-level assessment. Narrow only those parts of alf-gap-4. Retain final-instrument and confirmed-minute reconciliation, staff authority, source discrepancies, executed-contract, payment and compliance questions; do not classify Melrose as CEO exercise, treat AUD 1 million as current or populate operative authority fields.",
+      "rationale": "The official resolution register directly publishes both carried decisions, and individually accessible reports corroborate their context. It is now unnecessary to hold the decision description solely because full minutes and contract execution remain unread. The added notification paragraph demonstrates why the agenda and decision must remain separate evidence types.",
+      "evidence": [{"source_id": "AT-S1", "locator": "CM13.11 and CM13.4 carried resolutions"}, {"source_id": "AT-S2", "locator": "Pages 1-3 and 8-10"}, {"source_id": "AT-S3", "locator": "Page 16"}],
+      "unresolved": [
+        "AT-G1: full confirmed/corrected minutes and amended 2023 formal delegation text; complete historical interval and statutory applicability",
+        "AT-G2: executed contract, signature authority, contract-register entry, payments, final account and transaction compliance",
+        "AT-G3: closing-date, grant-amount and contractor-wording discrepancies; underlying submissions and scoring worksheets not independently audited",
+        "AT-G4: actual staff subdelegations and capacity appointments remain distinct from reported assessment participation",
+        "Later delegation changes require the separate temporal review; the accepted 2024 historical record remains frozen"
+      ],
+      "reconsideration_trigger": "A corrected official resolution, confirmed minute, operative instrument, executed contract or authoritative reconciliation materially changes the scoped historical grant, condition, Council decision, amount, party wording or assessment description. Reopen only the affected conclusion; absence of execution evidence alone does not erase the readable Council decision.",
+      "user_decision": null,
+      "applied": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "AT-G1",
+      "prior_gap": "alf-gap-4",
+      "status": "narrowed_pending_user_review",
+      "question": "How do the published carried decisions reconcile with full confirmed or corrected minutes and the amended 2023 formal instrument?",
+      "new_evidence": "CM13.11 and CM13.4 carried decisions read from the official register; exact report PDFs read.",
+      "next_evidence": "Full minutes DocID4007854, any confirmation/correction, amended formal instrument after CM13.11 and intervening changes.",
+      "trigger": "Specific public or user-supplied records become readable; no repeated blocked route probing or outreach."
+    },
+    {
+      "id": "AT-G2",
+      "prior_gap": "alf-gap-4",
+      "status": "retained_unresolved",
+      "question": "What contract was executed, by whom under which authority, and what was paid or certified?",
+      "next_evidence": "Readable Contract 23/01041 entry from DocID3300458 or a dated historical register, executed contract and amendments, signing authority, acceptance and completion records, final account where publicly available.",
+      "trigger": "Actual transaction records, not acceptance resolution or a project progress report alone.",
+      "access_limit": "DocID3300458 web403; one public curl download timed out at40 seconds with0bytes."
+    },
+    {
+      "id": "AT-G3",
+      "status": "retained_source_discrepancies",
+      "question": "Which closing date, grant contribution and corporate party wording are authoritative for the transaction?",
+      "next_evidence": "Tender notice and any closing extension, grant agreement or correction, executed contract party details. Underlying assessment worksheets would be required for an independent scoring audit.",
+      "trigger": "A claim requires exact chronology, funding reconciliation, legal corporate identity or independent assessment validation."
+    },
+    {
+      "id": "AT-G4",
+      "prior_gap": "alf-gap-2",
+      "status": "retained_outside_transaction_description",
+      "question": "What authority or appointment did the reported assessment participants actually hold?",
+      "next_evidence": "Dated staff subdelegation and appointment-to-capacity records, addressed by the sibling staff-authority review.",
+      "trigger": "Operative role-specific records, not report authorship or participation alone."
+    }
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_identity_changed": false,
+    "continuity_queue_changed": false,
+    "database_writes": false,
+    "outreach": false,
+    "mcp_deployed": false,
+    "source_bytes_archived": false,
+    "holder_names": [],
+    "holds_released": []
+  }
+}

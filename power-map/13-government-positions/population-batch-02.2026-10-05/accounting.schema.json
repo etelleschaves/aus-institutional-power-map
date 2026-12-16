@@ -1,0 +1,359 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:maw-aus:government-positions:batch-02-accounting:0.1.0",
+  "title": "Government position batch two accounting",
+  "type": "object",
+  "properties": {
+    "universe": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": "0.1.0"
+        },
+        "observed_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "source_id": {
+          "const": "batch2-cw-index"
+        },
+        "universe_definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "enumeration_state": {
+          "const": "complete_for_inspected_index_only"
+        },
+        "scope_review": {
+          "const": "unreviewed"
+        },
+        "expected_row_count": {
+          "const": 197
+        },
+        "source_storage": {
+          "const": "reference_only"
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "national_position_denominator": {
+          "type": "null"
+        },
+        "national_completion_percentage": {
+          "type": "null"
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "row_id": {
+                "type": "string",
+                "pattern": "^cwu-[0-9]{4}$"
+              },
+              "row_number": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 197
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_id": {
+                "const": "batch2-cw-index"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              },
+              "detail_url": {
+                "type": "null"
+              },
+              "disposition": {
+                "enum": [
+                  "candidate_context_link",
+                  "unlinked"
+                ]
+              },
+              "context_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "position_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "link_basis": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "position_coverage": {
+                "enum": [
+                  "sampled",
+                  "not_started"
+                ]
+              },
+              "legal_status_review": {
+                "const": "not_assessed"
+              },
+              "canonical_entity_id": {
+                "type": "null"
+              }
+            },
+            "required": [
+              "row_id",
+              "row_number",
+              "label",
+              "source_id",
+              "locator",
+              "detail_url",
+              "disposition",
+              "context_ids",
+              "position_ids",
+              "link_basis",
+              "position_coverage",
+              "legal_status_review",
+              "canonical_entity_id"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 197,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "version",
+        "observed_on",
+        "source_id",
+        "universe_definition",
+        "enumeration_state",
+        "scope_review",
+        "expected_row_count",
+        "source_storage",
+        "attribution",
+        "license_url",
+        "national_position_denominator",
+        "national_completion_percentage",
+        "rows"
+      ],
+      "additionalProperties": false
+    },
+    "manifest": {
+      "type": "object",
+      "properties": {
+        "batch_id": {
+          "const": "government-positions-batch-02"
+        },
+        "created_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "catalog_schema_version": {
+          "const": "0.1.0"
+        },
+        "status": {
+          "const": "local_research_unreviewed"
+        },
+        "holders_included": {
+          "const": false
+        },
+        "canonical_import_authorized": {
+          "const": false
+        },
+        "source_row_accounting": {
+          "type": "object",
+          "properties": {
+            "secretary_rows": {
+              "const": 16
+            },
+            "new_secretary_positions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "existing_secretary_positions_reused": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "new_governance_positions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "new_state_territory_positions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total_new_positions": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "secretary_rows",
+            "new_secretary_positions",
+            "existing_secretary_positions_reused",
+            "new_governance_positions",
+            "new_state_territory_positions",
+            "total_new_positions"
+          ],
+          "additionalProperties": false
+        },
+        "parent_files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": [
+              "path",
+              "sha256"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 3,
+          "uniqueItems": true
+        },
+        "parent_position_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 46,
+          "uniqueItems": true
+        },
+        "new_position_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "new_source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "department_secretary_dispositions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "row_number": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 16
+              },
+              "source_id": {
+                "const": "batch2-secretaries"
+              },
+              "body_label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_locator": {
+                "type": "string",
+                "minLength": 1
+              },
+              "disposition": {
+                "enum": [
+                  "existing_position_reused",
+                  "new_position"
+                ]
+              },
+              "position_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "row_number",
+              "source_id",
+              "body_label",
+              "source_locator",
+              "disposition",
+              "position_id"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 16,
+          "uniqueItems": true
+        },
+        "directory_row_count": {
+          "const": 197
+        },
+        "national_completeness_claim": {
+          "const": false
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "batch_id",
+        "created_on",
+        "catalog_schema_version",
+        "status",
+        "holders_included",
+        "canonical_import_authorized",
+        "source_row_accounting",
+        "parent_files",
+        "parent_position_ids",
+        "new_position_ids",
+        "new_source_ids",
+        "department_secretary_dispositions",
+        "directory_row_count",
+        "national_completeness_claim",
+        "notes"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "universe",
+    "manifest"
+  ],
+  "additionalProperties": false
+}

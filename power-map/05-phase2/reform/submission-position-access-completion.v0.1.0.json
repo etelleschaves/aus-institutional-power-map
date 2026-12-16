@@ -1,0 +1,55 @@
+{
+  "batch_manifest_version": "0.1.0",
+  "batch_id": "performance-test-submission-position-access-completion-2026-09-16",
+  "snapshot_date": "2026-09-16",
+  "reform_external_id": {
+    "system": "treasury_consultation_id",
+    "value": "c2026-763205"
+  },
+  "component_manifest": "power-map/05-phase2/reform/performance-test-components-2026.json",
+  "coverage": {
+    "kind": "manual_access_completion_public_submission_batch",
+    "is_complete_submission_universe": false,
+    "selection_rule": "Official institutional PDFs manually downloaded by the user after automated acquisition was access-blocked.",
+    "non_inference": "This completion batch resolves two acquisition exceptions only; it does not make the public-source register a complete submission universe."
+  },
+  "review_order": [
+    "entity",
+    "event",
+    "relationship",
+    "claim"
+  ],
+  "sources": [
+    {
+      "package_id": "asfa-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/asfa-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-asfa-performance-test-submission-2026",
+      "sha256": "771c0f5c08d12effb77a1af75d8ed8b1395b0ab080381fbc757e85777ac0a0a1",
+      "expected_records": {
+        "entity": 1,
+        "event": 1,
+        "relationship": 1,
+        "claim": 4
+      }
+    },
+    {
+      "package_id": "australiansuper-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/australiansuper-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-australiansuper-performance-test-submission-2026",
+      "sha256": "e4904f6bcf6598d101f82e5c0ef562189b60ed4e6db7f9029491b95c23deab26",
+      "expected_records": {
+        "entity": 0,
+        "event": 1,
+        "relationship": 1,
+        "claim": 4
+      }
+    }
+  ],
+  "expected_totals": {
+    "sources": 2,
+    "entity": 1,
+    "event": 2,
+    "relationship": 2,
+    "claim": 8
+  }
+}

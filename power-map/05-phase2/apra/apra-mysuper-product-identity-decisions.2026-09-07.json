@@ -1,0 +1,1026 @@
+{
+  "adapter_name": "apra_mysuper_products",
+  "approval": {
+    "approved_at": "2026-09-12T18:15:32Z",
+    "authorization_note": "The workspace user approved the MySuper product model on 12 September 2026. Create each product only where its APRA Product Unique Identifier is present, unique within the complete 50-product scope and free of canonical identifier conflicts.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-dc1a5434252955daa4a5778a4a207421",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 50
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Default Lifecycle",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "16457520308485",
+            "system": "apra_product_unique_identifier",
+            "value": "16457520308485"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "a89b24c4c70001575d80cb62583fef76dd96dd490a094370f9894b8a4877e8bf",
+      "queue_item_id": "rev-7adc3d06f8985332b6f042fa4d183deb",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:16457520308485",
+      "source_record_id": "srec-20a9bc7fa0a5584a990fe91849b38661",
+      "target_entity_id": "ent-b5cf5d1fe04c533a9d4e6d7390dab552"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Tailored MySuper - Lutheran Superannuation",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "19905422981019",
+            "system": "apra_product_unique_identifier",
+            "value": "19905422981019"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "f832d6766365813c224133f907d27b32cd462f674dcf95c3c394b93984ee4b10",
+      "queue_item_id": "rev-3a577afd0f0f53c2bdbf1dea547b1033",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:19905422981019",
+      "source_record_id": "srec-4dd56ab739aa5f87969d3f834c6b52f1",
+      "target_entity_id": "ent-8b8dbae6c56e5e9086b785799030dd5e"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Virgin Money MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "19905422981031",
+            "system": "apra_product_unique_identifier",
+            "value": "19905422981031"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "27e638ff81ac205b0c4be813d6c1b3e4eda5846fb06c12a1cd877a07c17c085f",
+      "queue_item_id": "rev-e1b18acafed3558c8054404a95048c3c",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:19905422981031",
+      "source_record_id": "srec-7078f46ca982575188be326113cef9c5",
+      "target_entity_id": "ent-2d3155ec23355792827543a7bdb85fc4"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Mercer Tailored (CRG) MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "19905422981236",
+            "system": "apra_product_unique_identifier",
+            "value": "19905422981236"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "bcc637a56b47e25623f4a7193608222f77db964aad1f4ecdb81abb2361547081",
+      "queue_item_id": "rev-3e688e9c949c59eda868af23296cad48",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:19905422981236",
+      "source_record_id": "srec-eb08d9cdf5275e9a9ffe4fc53fc1f4dc",
+      "target_entity_id": "ent-f9c0ff73c2ae586dacc485eddcaba8e3"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Mercer SmartPath",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "19905422981252",
+            "system": "apra_product_unique_identifier",
+            "value": "19905422981252"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "a1749fc9e7fea835c67fc9b9d667605f3e98bf6510a231b595496b0b988799d3",
+      "queue_item_id": "rev-6650bc9d83195f5f80f5fb251904e0f8",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:19905422981252",
+      "source_record_id": "srec-d757a7ff849f57c2803c29929d368791",
+      "target_entity_id": "ent-f85444151f365d7cb4694c46acd38a04"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Mercer WGSP MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "19905422981588",
+            "system": "apra_product_unique_identifier",
+            "value": "19905422981588"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "10e4e225db9471725fc9366f00d34180f52529b7dd098784a2eb613854be44c2",
+      "queue_item_id": "rev-a4fe5afef2c0575aaad6809984c95baf",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:19905422981588",
+      "source_record_id": "srec-faaf5d39faff587d9b471f73aa5fba84",
+      "target_entity_id": "ent-a150e89d98fe5d6f9bd01c19796fcb1b"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Macquarie Group Superannuation MySuper Product",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "19905422981705",
+            "system": "apra_product_unique_identifier",
+            "value": "19905422981705"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "26cd55d647101600e6ad6e717a1bfa28a47d40ef34fc55b23989145fada64ad6",
+      "queue_item_id": "rev-206bc643a3d150f4ba1db8278b486366",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:19905422981705",
+      "source_record_id": "srec-597ae9e229bd5ccebcf166f0b3231d14",
+      "target_entity_id": "ent-7487f819c35b5e258a23970228acc0dc"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Mercer Santos MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "19905422981977",
+            "system": "apra_product_unique_identifier",
+            "value": "19905422981977"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "5045a1551ace869b020d2930b4df94ed9e051d6ab1db519d48fe0889fd3d3056",
+      "queue_item_id": "rev-34f60e53a5ac58669ed4c9802c8c23cb",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:19905422981977",
+      "source_record_id": "srec-8a90a25e238a54c4b1ae2b24479d99e7",
+      "target_entity_id": "ent-7280771753805dc7ae35203572ebcd5a"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "LGIASuper MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "23053121564638",
+            "system": "apra_product_unique_identifier",
+            "value": "23053121564638"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "05d12907e3d6c6f54989cdaed6f03c5fa33a6f0dd260bed8327dbb3c91001faa",
+      "queue_item_id": "rev-468affdad45453c788ec0207f6f1ee8a",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:23053121564638",
+      "source_record_id": "srec-78421a5e8bdc5427876e15c3a563df63",
+      "target_entity_id": "ent-8816d8faddb45f09975e2a419d7a79cf"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Active Super Lifestage Product",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "24496637884287",
+            "system": "apra_product_unique_identifier",
+            "value": "24496637884287"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "9719b84dc59c683e7ae4cc37021bbe9cf1a1314b69db16154b4792608e10fee6",
+      "queue_item_id": "rev-d5858074d61f5e9ab07393e9cbc56063",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:24496637884287",
+      "source_record_id": "srec-41bec77b81e55c6597a1e206118b221f",
+      "target_entity_id": "ent-2ec92c0696225dab8e7e9c1059eedf44"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Vision MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "24496637884417",
+            "system": "apra_product_unique_identifier",
+            "value": "24496637884417"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "490b11b0659970842067e83c18fd2d11110d16ab87f5c0e3a6d94d796636b29f",
+      "queue_item_id": "rev-2cf97c520d94547e997d85f324f7b6dd",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:24496637884417",
+      "source_record_id": "srec-bef9a1425163581b935772d03327a482",
+      "target_entity_id": "ent-fc74d38cf5ea5bb4b1dcaeb3d4a0186f"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "FirstChoice Employer Super",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "26458298557013",
+            "system": "apra_product_unique_identifier",
+            "value": "26458298557013"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "090d08e563b2fc6ccbce53eec6268c7632068c6d56e99df10f2d86d616b5e508",
+      "queue_item_id": "rev-e465c46a3b16569787eeea1b582590dc",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:26458298557013",
+      "source_record_id": "srec-3594bbb3edb456cda68f828ba38e673f",
+      "target_entity_id": "ent-7341abb68e215d659c8aaa97ddd29ae7"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Vanguard MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "27923449966549",
+            "system": "apra_product_unique_identifier",
+            "value": "27923449966549"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c75da600c6e720495ecfe10ec6138ac3921f9b89fa5dd857efd84829e20a29d1",
+      "queue_item_id": "rev-6a547a152bf8535cab022c05da76e925",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:27923449966549",
+      "source_record_id": "srec-f25fce2e25e55110a1c6dab20ed828f4",
+      "target_entity_id": "ent-90a847f96e4d552ebcd187c2e489be80"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "AMIST MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "28342064803589",
+            "system": "apra_product_unique_identifier",
+            "value": "28342064803589"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "762c816d064d322f3617b099eea35303146d2d0b5a8cd017f7e6426e8033c243",
+      "queue_item_id": "rev-261a0a10e4f35f5b957cad8f55f86709",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:28342064803589",
+      "source_record_id": "srec-9cee54aa6a8a52dc84dd63e3928a1caf",
+      "target_entity_id": "ent-250dde6c09ec5dc1aa7874ef9f741aa2"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Equipsuper MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "33813823017672",
+            "system": "apra_product_unique_identifier",
+            "value": "33813823017672"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "acdbcfcdc9d671ce047c85ae37e983cec26adba74544a96c6431f6bf08d7519e",
+      "queue_item_id": "rev-4c125456013a52efa3ac6d1e342d50e9",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:33813823017672",
+      "source_record_id": "srec-74f2aed24d2f5f4ca94f73a1643eb85a",
+      "target_entity_id": "ent-e831c3babc365857a7eb29f3b2914fef"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MyCatholicSuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "33813823017752",
+            "system": "apra_product_unique_identifier",
+            "value": "33813823017752"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "b77c3fca56efdbb2c705e01e3853a6d654842743dced549d3d0d68ee47bdc3a1",
+      "queue_item_id": "rev-cf3dbb6e7ab654cc9f998c0bcf21b24f",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:33813823017752",
+      "source_record_id": "srec-a8e81663a7ae5472a738e1ac09700483",
+      "target_entity_id": "ent-f73183a91e90549c9ea4b17a18ef02d7"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MySuper Passive Balanced",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "43905581638357",
+            "system": "apra_product_unique_identifier",
+            "value": "43905581638357"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "add4a2a21b7ee47476b893108acb5f9c8b6f9cd2f70904110d6ac1a43853c04a",
+      "queue_item_id": "rev-af8e0261731758fc94c7dd9cff9a5241",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:43905581638357",
+      "source_record_id": "srec-b50d98dcee245a77a0faf9dc259b612e",
+      "target_entity_id": "ent-f4a1ea171f0b55cbb13a31f62ebf7823"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Balanced (accumulation)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "49633667743656",
+            "system": "apra_product_unique_identifier",
+            "value": "49633667743656"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "f9fa89d91ab54930b426695a7b1e9601ced391f0d2d8eb577aa3972f31980f04",
+      "queue_item_id": "rev-daa339f4e06d599fa0199b2809d8306e",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:49633667743656",
+      "source_record_id": "srec-ec85eb336be75bb3bf15dd9354ba005c",
+      "target_entity_id": "ent-b5318182de0f5042a08bea73c3d2fac7"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MySuper Lifecycle",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "53226460365073",
+            "system": "apra_product_unique_identifier",
+            "value": "53226460365073"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "bfd305fb64162764a4136fe08dbf17c3258729b952da86ffb0db4cb5e1227609",
+      "queue_item_id": "rev-459f77b87eb25b9abedfe341e0cb81d4",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:53226460365073",
+      "source_record_id": "srec-1547d38319c75904b894012d48488cc9",
+      "target_entity_id": "ent-0863eb0cbddc5063bd981e8b870c3818"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "First Super MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "56286625181006",
+            "system": "apra_product_unique_identifier",
+            "value": "56286625181006"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "aabdf5af78bbace5df0fe0a53473c1e19d3708932dc4b5789c3e9a52f6620e1c",
+      "queue_item_id": "rev-9e19ac1a171b516ebea3c37d22919ce4",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:56286625181006",
+      "source_record_id": "srec-225f10164472516697092dd34e16fff3",
+      "target_entity_id": "ent-a0bd679c2eb551beb8bd36d64874efba"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Essential Super",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "56601925435969",
+            "system": "apra_product_unique_identifier",
+            "value": "56601925435969"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "8c41c58f1367c33514f6eef4044f1f36669c0d62601d97c3124efc168a5b231f",
+      "queue_item_id": "rev-d39f9fd3d8f259039b9d70859513fe36",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:56601925435969",
+      "source_record_id": "srec-e2eacc4402f95420af6115ac09b934b6",
+      "target_entity_id": "ent-c9a0b4c23cd9532592a159ff80eaa81e"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Bendigo MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "57526653420603",
+            "system": "apra_product_unique_identifier",
+            "value": "57526653420603"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "b29d30248ed7af4b879d48d1c893bdebd401bb7e4395be45b7939dc30f165348",
+      "queue_item_id": "rev-8eb75769bc05578b83add6486a0a47fb",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:57526653420603",
+      "source_record_id": "srec-6c5bab85a253597394877510e6fabe45",
+      "target_entity_id": "ent-f125fa0e6478590b93710f492bcef037"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MySuper Balanced",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "60346078879190",
+            "system": "apra_product_unique_identifier",
+            "value": "60346078879190"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "ef8b49ac0ab28884dc509147dacb030822652a0df8df7b96291a39fa00883bbd",
+      "queue_item_id": "rev-895a7da85b1758ccb236d52beea59661",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:60346078879190",
+      "source_record_id": "srec-7b49ab8d0ed45fb8ba9afab7d0802eb5",
+      "target_entity_id": "ent-f629d292a156599c861af2ef991f31df"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "60562335823668",
+            "system": "apra_product_unique_identifier",
+            "value": "60562335823668"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "fe98ea9dfa8154f9a0d9b68c4aef2529ba5e9fd25f53e7d0fab75eb3835b4a81",
+      "queue_item_id": "rev-dc2e102a2a265b65863699af01ed6d24",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:60562335823668",
+      "source_record_id": "srec-c0d7bcbe738756718134a4ba5203b99e",
+      "target_entity_id": "ent-d5674fba708c57bc942c78f041a8d400"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "QSuper Lifetime",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "60905115063050",
+            "system": "apra_product_unique_identifier",
+            "value": "60905115063050"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "fac63d4292bc289ffe9ac617acf0464c417ee5a2c364d9f3240091243d707acc",
+      "queue_item_id": "rev-7544043f39d05374883a2b2045e66f62",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:60905115063050",
+      "source_record_id": "srec-e09f1285123152b79dfaf221935e8f15",
+      "target_entity_id": "ent-1dd6e5b80978533ba83c93e364ce4ecb"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Super Savings_Lifecycle Investment Strategy",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "60905115063256",
+            "system": "apra_product_unique_identifier",
+            "value": "60905115063256"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "f9f530cbfd2b133daeefff39c58c3c0abe1b13407e2c0bde9d2a709d64b91828",
+      "queue_item_id": "rev-6428b1f676c958b3897090194ce54c3a",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:60905115063256",
+      "source_record_id": "srec-283c97bb8d3d583492562fab02007da2",
+      "target_entity_id": "ent-bcc2e81200fb55a8a3b5ddcf4d016966"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "ANZ Smart Choice Super for QBE Management Services Pty Ltd and their employees",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "61808189263065",
+            "system": "apra_product_unique_identifier",
+            "value": "61808189263065"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "6c4ad6cdebbfb1c1415e8afa4dc03e1984a4be4c1f5270d915fecb52a460c342",
+      "queue_item_id": "rev-b297c642d99951019780e4090b2d5005",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:61808189263065",
+      "source_record_id": "srec-96fe8123d6915251a2dad876031821cf",
+      "target_entity_id": "ent-b0617ec9ab535d3bbee360158a2138de"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "ANZ Smart Choice Super for employers and their employees",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "61808189263840",
+            "system": "apra_product_unique_identifier",
+            "value": "61808189263840"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "770e54cc4553e632d85ad284722cbec9548677a4f47178573ec74af9fda0d9f3",
+      "queue_item_id": "rev-03fe2ce6e5b2527d8b5f1d4990741671",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:61808189263840",
+      "source_record_id": "srec-451cb0adf4cf5461879ae2ec357fabc7",
+      "target_entity_id": "ent-e696063b5a1e5288ae6fbc48a5e3b561"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "REST Super",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "62653671394831",
+            "system": "apra_product_unique_identifier",
+            "value": "62653671394831"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "9d9b5b1caf4d66e0445bf70f8fa1405c32a91ff4b7f359124f88cc206d2d0b24",
+      "queue_item_id": "rev-d284759e964d5a3caea78b1980fdc6d3",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:62653671394831",
+      "source_record_id": "srec-23a06787ab005b93a513672fdef24391",
+      "target_entity_id": "ent-ae97581927965a7493d61739b2a65198"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "HESTA MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "64971749321585",
+            "system": "apra_product_unique_identifier",
+            "value": "64971749321585"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "dbfa8b6534c967706bc20b255dccaabbf8c944750bc2665f721a30f563c67506",
+      "queue_item_id": "rev-ad236b24cda65a04a26d50938cc0a2ec",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:64971749321585",
+      "source_record_id": "srec-0ef7095cd728573380e60d7e7a751794",
+      "target_entity_id": "ent-9d4e81a2d403555bbfaa7ab8e1f1dc6e"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "PSSap MySuper Balanced",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "65127917725842",
+            "system": "apra_product_unique_identifier",
+            "value": "65127917725842"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "b66a666aa1de67199b9c7b52854a6a18fab6fcff85fe66d5f90b24dffbfed288",
+      "queue_item_id": "rev-17819e6658015af89ca06b10a2eff498",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:65127917725842",
+      "source_record_id": "srec-286422df568359a79be52d3073ec2233",
+      "target_entity_id": "ent-ed62dab915a959bcba68edc934c1b079"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "AustralianSuper MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "65714394898856",
+            "system": "apra_product_unique_identifier",
+            "value": "65714394898856"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "74b029969da66328c2654290a1251fbbb74709137cea4496ce552276435ca1d9",
+      "queue_item_id": "rev-b99897d0fb4450839029cdf90f67f3a2",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:65714394898856",
+      "source_record_id": "srec-02c1435c2a0a54a49d0b842b082398a1",
+      "target_entity_id": "ent-f96c64fad99e5fd7a073d8ca0ebfdf13"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Balanced option",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "68657495890198",
+            "system": "apra_product_unique_identifier",
+            "value": "68657495890198"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "e0d22f30aafbd9cb39ff0c5e669cb15489171c79e7ab737001a9f3192c5785cc",
+      "queue_item_id": "rev-693bda41310d536abd353184e2ed7c5c",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:68657495890198",
+      "source_record_id": "srec-3e9012e18dc1589d902ddf7286afcf5c",
+      "target_entity_id": "ent-cd08d821d5035ebaa4c422264d9575a3"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "smartMonday Lifecycle",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "68964712340051",
+            "system": "apra_product_unique_identifier",
+            "value": "68964712340051"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "8954283edb798989e8afe848c295b1c4217eb39c8e041ba64c7504a60674e645",
+      "queue_item_id": "rev-ff97c1cd1eda5c448828660c1f785961",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:68964712340051",
+      "source_record_id": "srec-fe7a060988a15ae3a5dc50ffe6e519e2",
+      "target_entity_id": "ent-12cfd82f2a05514584cfcf817affd885"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "NAB Staff MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "70732426024770",
+            "system": "apra_product_unique_identifier",
+            "value": "70732426024770"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "1b6bb6fd6d3ed08affd92fbd9a636fe2bb3a40f64f2eb33b1ac74024f70b8f78",
+      "queue_item_id": "rev-24665394baf7598abb0748b326b9b26d",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:70732426024770",
+      "source_record_id": "srec-af16180372d45507ba719967f253bbdc",
+      "target_entity_id": "ent-bcea1ff402e053c6a9b9dfce74004f51"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "70732426024883",
+            "system": "apra_product_unique_identifier",
+            "value": "70732426024883"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "29afe0b6f38d6215bb04fb7acb2cfda9185b45bb2bef10bf2c1a6eae3ad3c01f",
+      "queue_item_id": "rev-978699241218598fb13ce42c2a87fa41",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:70732426024883",
+      "source_record_id": "srec-4b7de735cf05584999a1ca55da2fa62c",
+      "target_entity_id": "ent-12d9d9bf0ac65e93bf2f5ba1eff80c6f"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "IOOF MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "70815369818036",
+            "system": "apra_product_unique_identifier",
+            "value": "70815369818036"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "428cccd4878087e46853dc4a2b625302d34bb556872a6443c2341de8c7981848",
+      "queue_item_id": "rev-4d390be7db5153c591ad706fd3ae171c",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:70815369818036",
+      "source_record_id": "srec-eb72515fec6750538854c5c3dff91ae1",
+      "target_entity_id": "ent-498092cab8dc58b58372b1595a3849f7"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "NESS MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "72229227691044",
+            "system": "apra_product_unique_identifier",
+            "value": "72229227691044"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "a3e68611e076a8a8392cf86823e7cb06a91c74f92f416b2ca6128fe12f65b0b7",
+      "queue_item_id": "rev-6f233b01961f5f8783891e97b5f937e7",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:72229227691044",
+      "source_record_id": "srec-0464bf04d73b59e9861dd26cfbd9cad2",
+      "target_entity_id": "ent-181052bedac25462898cfe4a4fd94807"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Diversified (MySuper)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "73549180515789",
+            "system": "apra_product_unique_identifier",
+            "value": "73549180515789"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "6a29e0a6d3d3c34d439a2cb40eeabb6d1bfea7c83d3bada73c38b876bd9beab4",
+      "queue_item_id": "rev-a31c10d5eb65522a8f4bbbcfdf6302c3",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:73549180515789",
+      "source_record_id": "srec-847c9e70d27b5a3987d3b05d9f8ee825",
+      "target_entity_id": "ent-480f66c9c90757d28048ac001c79401d"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Balanced (MySuper)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "74559365913178",
+            "system": "apra_product_unique_identifier",
+            "value": "74559365913178"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "654c9fc480e9f9fcd0dc9d0ed4145477fe19f47aa4d354f04a97fed00a9971bf",
+      "queue_item_id": "rev-741b9b958061589f83674425849bab75",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:74559365913178",
+      "source_record_id": "srec-6e3b99300738598b9155baf411f261ca",
+      "target_entity_id": "ent-fad24168fe8c5ca8a27ff15cd2205a24"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Growth (Cbus MySuper)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "75493363262473",
+            "system": "apra_product_unique_identifier",
+            "value": "75493363262473"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "4bb14632aa98af64fc5ad50f28f46e5eed159bada4fbcffafc555c64ad315137",
+      "queue_item_id": "rev-80405696a8145823ab4bbd41651335df",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:75493363262473",
+      "source_record_id": "srec-0721459ce6775e8b8af8f8aa79306136",
+      "target_entity_id": "ent-b310816d9bf65b40963b481bbc73c857"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Balanced",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "76641658449129",
+            "system": "apra_product_unique_identifier",
+            "value": "76641658449129"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "9416322d7bfafa8ef7c04779dbafc391123530036b3b625c7e08e89132ec465e",
+      "queue_item_id": "rev-f6b328f11c825b44bddcac5c310a7ee8",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:76641658449129",
+      "source_record_id": "srec-b1eecb53f28d56a78c35a696353c670e",
+      "target_entity_id": "ent-159933eed0765cb3b719f4d9d093829e"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "AFLPA & AFL Industry MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "78421957449083",
+            "system": "apra_product_unique_identifier",
+            "value": "78421957449083"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c7009e4945dcc1f5cd6c9bb7e26459ae7737ffbdd98eef0cd1db8162bbcfdb12",
+      "queue_item_id": "rev-3bfa936c64bd5d1bb2378b86f61c949c",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:78421957449083",
+      "source_record_id": "srec-b7480a4cf09a5be8851336efaeecdfd9",
+      "target_entity_id": "ent-0dc5080478b75040983e8c875e0de99f"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "AMP MySuper No.3",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "78421957449538",
+            "system": "apra_product_unique_identifier",
+            "value": "78421957449538"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "f40d1672af3bbe6003fc572823fe0b9c2e25ffad05673346bae86198fa66cb5a",
+      "queue_item_id": "rev-936b80161d6957c2a867b92765795c62",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:78421957449538",
+      "source_record_id": "srec-91ab65f2ddb55c478baec5eb79df01d3",
+      "target_entity_id": "ent-65ded6930c1353c397f743f73f244bdb"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Water Corporation MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "78421957449725",
+            "system": "apra_product_unique_identifier",
+            "value": "78421957449725"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "44887a61946852fabf5caeb168241067abab2565630f59d45c9515bafa592121",
+      "queue_item_id": "rev-b8d1f4222c475e75be7303550d55050d",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:78421957449725",
+      "source_record_id": "srec-521d24bb2f3b578fbe95b1327237dc3f",
+      "target_entity_id": "ent-ccf15155f3285f0ca13ed5afb0af61eb"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "ANZ Staff MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "83810127567770",
+            "system": "apra_product_unique_identifier",
+            "value": "83810127567770"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "29f34e5cf49bdfb9bca4678e19dfacdd09839cbfd1f0e319fdfb57773970e3ef",
+      "queue_item_id": "rev-9469836bfd7c58449abb635a892004ac",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:83810127567770",
+      "source_record_id": "srec-bfac6c78e3fc58298ab286bf7fe6ab7e",
+      "target_entity_id": "ent-4db720e7fda15881b0d476804ffe7730"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "BUSSQ MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "85571332201413",
+            "system": "apra_product_unique_identifier",
+            "value": "85571332201413"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "0cec579816c2d9463d0402fbb02d52f21baa847efbc87450c079bca27f578474",
+      "queue_item_id": "rev-2ced96c39dfe53789399ebe0375ba67f",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:85571332201413",
+      "source_record_id": "srec-ed9716f8793e5e4d812d4e45a4e0d2d8",
+      "target_entity_id": "ent-edbf06a4507b5d819748d91586433c92"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "GoalTracker",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "89384753567742",
+            "system": "apra_product_unique_identifier",
+            "value": "89384753567742"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "15f29af0857a16ef40e4226d7673d78542878eb026652d8e251aad49fe602b42",
+      "queue_item_id": "rev-33f5675fa9515821bbbf1fe9450d6820",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:89384753567742",
+      "source_record_id": "srec-234eab0a1ae45eb387387862c47a41b3",
+      "target_entity_id": "ent-44717523ab7758c5b876a6e8d40ecff9"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "ADF MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "90302247344958",
+            "system": "apra_product_unique_identifier",
+            "value": "90302247344958"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "77a3e519246a92b0f295158e6f5a0c528d53a0901ec3eea8fa4b47653ac67a18",
+      "queue_item_id": "rev-523847a535db540b90fb9c30a4960b4f",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:90302247344958",
+      "source_record_id": "srec-d8ba623c2824583f84c462323a5587ba",
+      "target_entity_id": "ent-3cfcc4d627765200b951ecded3d47756"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "UniSuper Balanced",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "91385943850448",
+            "system": "apra_product_unique_identifier",
+            "value": "91385943850448"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "382134c114afdefcb88c4e44aea8000d219fe339c429a61376224c9cbc964d5f",
+      "queue_item_id": "rev-b668c4d3fd385c4eab3871d8122f0bb4",
+      "rationale": "Create a canonical MySuper product entity from the APRA register candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "product:91385943850448",
+      "source_record_id": "srec-3362962840a05e87b09081beca7f3a62",
+      "target_entity_id": "ent-b06e73c327a6553f9bbdfb65f6e9a616"
+    }
+  ],
+  "generated_at": "2026-09-12T18:15:32Z",
+  "ingest_run_id": "run-cf9e738ba89c58f2ac4f0ee27bcc94e6",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 50,
+    "held_decision_count": 0
+  },
+  "scope_id": "apra-mysuper-rses-2026-09-07",
+  "status": "approved"
+}

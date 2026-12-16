@@ -1,0 +1,66 @@
+{
+  "rows": [
+    {
+      "id": "SAPNP-F1",
+      "assertion_type": "official_approval_record",
+      "statement": "AER records approval on21May2025 for the1July2025\u201330June2026 pricing period; May2025 reasons confirm tariffs due to commence1July.",
+      "source_ids": [
+        "decision",
+        "reasons"
+      ],
+      "anchor_ids": [
+        "approval",
+        "reasons-approval"
+      ],
+      "qualification": "Distinct from30April multi-year determination and7May proposal stage. No original signed approval instrument, exact individual tariff schedule, actual commencement in billing systems or later variation census examined."
+    },
+    {
+      "id": "SAPNP-F2",
+      "assertion_type": "attributed_regulatory_assessment",
+      "statement": "AER reports checking consistency with NER and the2025\u201330 determination and accepting the consumption forecasts as reasonable.",
+      "source_ids": [
+        "decision",
+        "reasons"
+      ],
+      "anchor_ids": [
+        "approval",
+        "consumption-assessment"
+      ],
+      "qualification": "This establishes the regulator\u2019s reported assessment, not our independent historical-law or model-compliance determination. Approval is not evidence of capital expenditure or reliability outcomes."
+    },
+    {
+      "id": "SAPNP-F3",
+      "assertion_type": "conditional_network_charge_estimate",
+      "statement": "AER estimates annual network-charge changes of\u2212$31.02 for residential and+$27.48 for small-business customers relative to2024\u201325, using5504kWh Residential Single Rate and6539kWh Business Single Rate assumptions.",
+      "source_ids": [
+        "reasons"
+      ],
+      "anchor_ids": [
+        "reasons-approval",
+        "residential-assumption",
+        "business-assumption",
+        "reasons-drivers"
+      ],
+      "qualification": "These are scoped network-charge estimates, not all customers\u2019 retail bills or measured outcomes. Retailers determine retail price reflection; tariff and usage differences matter. Graph values and exact tariff components were not independently reproduced."
+    },
+    {
+      "id": "SAPNP-F4",
+      "assertion_type": "recovery_and_expenditure_boundary",
+      "statement": "The reasons distinguish allowed revenue from actual receipts, explain forecast/actual differences and subsequent true-up adjustments, and attribute part of2025\u201326 movements to earlier over-recovery being returned.",
+      "source_ids": [
+        "reasons"
+      ],
+      "anchor_ids": [
+        "reasons-drivers",
+        "true-up",
+        "consumption-assessment"
+      ],
+      "qualification": "No ledger, settlement, customer refund, actual2025\u201326 recovery or spending record was checked. This is a regulator explanation and adjustment mechanism, not quantified cash-flow proof or evidence the money funded a specific project."
+    }
+  ],
+  "historical_law_or_model_compliance_independently_verified": false,
+  "complete_approved_tariff_schedule_verified": false,
+  "actual_bills_collections_expenditure_or_outcomes_verified": false,
+  "source_conflicts_resolved": false,
+  "raw_source_or_visual_verification_completed": false
+}

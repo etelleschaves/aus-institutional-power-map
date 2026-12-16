@@ -1,0 +1,17 @@
+# 2025 minimum-wage case — bounded source feasibility
+
+3 November 2026. Completed as a feasibility assessment; the primary authority–decision–order chain remains unresolved. This packet adds qualified research, not catalogue or canonical records.
+
+The October checkpoint lists industrial-relations mechanisms with dated evidence as unfinished work (priority table, industrial relations row). The handover prioritises specific decisions and operational instruments, with feasibility checked before a new case grows. This case would distinguish rule-making, public explanation and downstream implementation. Existing ACT exercise, Queensland delegation and denied NSW/Assembly source routes were not reopened. The NSW endpoint-policy revision 2 remains **unadopted**, with all seven gates unsatisfied.
+
+The accessible [FWO historical statement](https://www.fairwork.gov.au/about-us/workplace-laws/annual-wage-review/annual-wage-review-2024-2025) distinguishes the Commission tribunal from the Ombudsman advisory role. It reports the 2025 increase and pay-period timing recorded in FW-F2. Those observations support institutional separation and a bounded account of agency reporting. They do not establish the complete statutory chain or actual employer compliance.
+
+The Commission annual-review page returned HTTP 403; its order page returned HTTP 429. Neither was retried, and no alternate route was used to obtain the blocked content. Search snippets remain leads, not inspected decision/order evidence. The Register page supplied a provision inventory only; no historical compilation was verified. A present-day table of contents cannot prove the law applicable to the 2025 decision.
+
+[Findings](findings.json) separates each stage and its evidence ceiling. [Sources](sources.json) records exact URLs and anchors; [search log](search-log.json) records targets, access outcomes and search limits. Only web-reader text was inspected. No PDFs were downloaded or visually reviewed; no page response was archived; exact retrieval times are unknown. The historical FWO page displays publication and update dates; these are not capture timestamps or proof that its final text existed on the earlier publication date.
+
+Under [delegated research authority](../../00-governance/Delegated_research_auto_approval.2026-11-03.md), the assistant accepts FW-F1 and FW-F2 only at the stated institutional-reporting scope and accepts FW-F3 as a feasibility disposition. This is not individual user review or independent review. [Decisions](decisions.json) records the rationale and unresolved chain. No endpoint, predicate, policy adoption, import or hold release is proposed.
+
+The next useful independent task is a bounded inventory of the historically applicable Fair Work Act authority and expert-panel rules from the Federal Register. It can proceed without retrieving blocked Commission material, but cannot close the exercise chain. Resuming the decision/order limb requires a new permitted source lead or materially changed access evidence; general approval alone is not a substitute. No further task is started here. [Next step and blockers](next-step.json) preserves this boundary.
+
+Validation checks inherited protected hashes, this packet's source/finding references, decision attribution, policy non-adoption and retained holds. It does not certify historical legal completeness, live database state or source truth independently. See [verification](verification.json).

@@ -1,0 +1,108 @@
+{
+  "verified_on": "2026-10-05",
+  "batch_id": "government-positions-batch-02",
+  "status": "passed",
+  "validator_ok": true,
+  "tests": {
+    "original_spine": 27,
+    "batch": 20,
+    "total": 47,
+    "exit_codes": [
+      0,
+      0
+    ]
+  },
+  "parent_snapshot": {
+    "verified_file_count": 9,
+    "all_recorded_hashes_unchanged": true
+  },
+  "canonical_hashes_unchanged": true,
+  "review": {
+    "type": "assistant_checks_not_human_approval",
+    "integration_review": "No actionable integration defect found.",
+    "scope": [
+      "All 22 board and leadership seed mappings",
+      "All 24 directory context links and 197-row identifier/sequence integrity",
+      "16-row secretary accounting",
+      "Preservation of inherited records and three manifest parent hashes"
+    ],
+    "limitations": [
+      "Not an independent transcription audit of all 197 source labels.",
+      "Not fresh independent source verification for every research stream.",
+      "No P or coworker approval is claimed."
+    ]
+  },
+  "counts": {
+    "new_position_records": 50,
+    "identifiable_positions": 87,
+    "position_pools": 9,
+    "role_templates": 211,
+    "institutional_contexts": 75,
+    "directory_rows": 197,
+    "directory_rows_linked_to_sampled_contexts": 24,
+    "directory_rows_awaiting_position_research": 173
+  },
+  "files": [
+    {
+      "sha256": "e80979cc4f4496ef5569bb17b1bcf4932e2e57e9a0b9388318f434c044bc5b30",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/catalog.json"
+    },
+    {
+      "sha256": "64ca767de89ccdcf2baf861d03debf2bb5e5f91c62ff12603eb336d465089dac",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/body-universe.json"
+    },
+    {
+      "sha256": "ac63138254649408faf2e1ff5148211b4669f5abde2d76f653f768804535b4e7",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/batch-manifest.json"
+    },
+    {
+      "sha256": "21185533403823da7371ae5ae2929b19ee19fa9badf49f02bd978853c9e438b0",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/research-departments.json"
+    },
+    {
+      "sha256": "f5021504bc6f26763b041bc1974d6a5983a4743448bc6546ebd592e9b1113ea2",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/research-boards.json"
+    },
+    {
+      "sha256": "0d54a24cf3894ed5ac81932b410082e1e8b2f43193bb36010dcd92d1056c0dbd",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/research-stable-offices.json"
+    },
+    {
+      "sha256": "9627ad3eecae48b77352016b214bfc077de61e8b4f71962170ec1066821cd3a9",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/accounting.schema.json"
+    },
+    {
+      "sha256": "15fb697ccdfaff94dddafe984e1d98f6170b15e4b0bb43518a8614f343d4d3a5",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/validate_batch.py"
+    },
+    {
+      "sha256": "e1591552fc97f83c603fc003c5765494bab2d742d4eb06fd118863df9bdec3f6",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/test_batch.py"
+    },
+    {
+      "sha256": "b5f84ad1a0b1aebc2895f3d47c58bcf1bfdf1923abe4bdc5a68cf5d8ad8e3c6d",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/README.md"
+    },
+    {
+      "sha256": "ddd5465e1fcf6139b909e419fb2d327c3f1e429bf0e33664968252ab002b2f28",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/Position_register.md"
+    },
+    {
+      "sha256": "a4228e5baa5058983df8c033d35168285da016cbab41f6fcfd0d8f6403647d15",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/Body_research_ledger.md"
+    },
+    {
+      "sha256": "20aa3d51ded2d3855f56971cbbbd059e84ef3689c2fa41da237c85ac57890d16",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/Sources_and_gaps.md"
+    },
+    {
+      "sha256": "02d0f41abdde5f6b7ca900c4b44222f5111a7916f00c69a451857882dab33713",
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/Stable_office_comparison.md"
+    }
+  ],
+  "limits": [
+    "Structural checks do not prove source meaning, legal currency, canonical identity or exhaustive coverage.",
+    "National completeness remains unknown; the Directory index is not a national office denominator.",
+    "No holders, canonical import, outreach or MCP deployment."
+  ]
+}

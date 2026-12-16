@@ -1,0 +1,44 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:26:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission event review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-cd59f2988e495041b3cfdf2e135051de",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-8d9a8e817b9b580c8d86d471be14fb2a",
+      "expected_candidate_sha256": "e6eb301a52a89e46876060a4fb0e9873954afc33f4d3cbc01060c30eda2af586",
+      "participants": [
+        {
+          "entity_id": "ent-8d7ee6e8cf095546adbf1747dc0cab06",
+          "role": "submitter"
+        }
+      ],
+      "queue_item_id": "rev-643112c62022503b9f4547004f9ef222",
+      "rationale": "Create the event stated by the official institutional submission.",
+      "reform_ids": [
+        "ent-20a594711c355c6fa0f906f7dc8d25d0"
+      ],
+      "source_external_key": "submission:ceig:performance-test-2026",
+      "source_record_id": "srec-1be18fde660451df869c66302532983f"
+    }
+  ],
+  "generated_at": "2026-09-16T18:20:00Z",
+  "ingest_run_id": "run-c825a57dbf4a5908b42a2668c605a547",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "ceig-performance-test-submission-2026",
+  "status": "approved"
+}

@@ -1,0 +1,324 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "riaa-performance-test-submission-2026",
+  "title": "RIAA Submission: Strengthening the superannuation performance test",
+  "catalog_source_id": "src-riaa-performance-test-submission-2026",
+  "canonical_url": "https://cdn.prod.website-files.com/67a17dcc2362afe3723b9c97/6a39e489536154d2e1e95b90_RIAA%20Submission_Performance%20Test%202026%20Proposed%20Reforms.pdf",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-19",
+  "expected_sha256": "12e4ab8acfe97927339672a823028aa70f0b0013d91d8584e8acff634951a36b",
+  "records": [
+    {
+      "source_external_key": "organisation:riaa",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, institutional identification",
+        "required_terms": [
+          "Responsible Investment Association Australasia",
+          "RIAA"
+        ],
+        "paraphrase": "The submission identifies Responsible Investment Association Australasia as its institutional author."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": [
+          "industry_peak_body"
+        ],
+        "canonical_name": "Responsible Investment Association Australasia",
+        "aliases": [
+          {
+            "name": "RIAA",
+            "alias_type": "acronym",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.responsibleinvestment.org",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "tags": [
+          "CAP",
+          "CONS",
+          "INFO"
+        ],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:riaa:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "Strengthening the superannuation performance test",
+          "thanks the Australian Treasury"
+        ],
+        "paraphrase": "Responsible Investment Association Australasia identifies the document as a response to the Treasury consultation."
+      },
+      "payload": {
+        "event_id": "evt-a5fdf415485a5879b9d03952d7d9f799",
+        "event_type": "submission_made",
+        "name": "Responsible Investment Association Australasia submission on the 2026 performance-test consultation",
+        "description": "Public institutional submission responding to Treasury's 2026 performance-test options.",
+        "event_date": "2026-06-19",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "consultation",
+        "participant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.responsibleinvestment.org",
+            "role": "submitter"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {
+          "document_sha256": "12e4ab8acfe97927339672a823028aa70f0b0013d91d8584e8acff634951a36b"
+        }
+      }
+    },
+    {
+      "source_external_key": "relationship:riaa:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "Strengthening the superannuation performance test",
+          "thanks the Australian Treasury"
+        ],
+        "paraphrase": "Responsible Investment Association Australasia declares that the document responds to the Treasury consultation."
+      },
+      "payload": {
+        "subject_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.responsibleinvestment.org"
+          }
+        ],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": [
+          "CONSULTATIVE"
+        ],
+        "decision_stages": [
+          "consultation"
+        ],
+        "qualifiers": {
+          "document": "public submission"
+        },
+        "basis_event_ids": [
+          "evt-a5fdf415485a5879b9d03952d7d9f799"
+        ]
+      }
+    },
+    {
+      "source_external_key": "claim:riaa:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 9,
+        "locator": "PDF p. 9, Option 1.1 response",
+        "required_terms": [
+          "overwhelming majority",
+          "supported the use of a CPI + X benchmark"
+        ],
+        "paraphrase": "RIAA reports strong member preference for CPI+X, subject to safeguards."
+      },
+      "payload": {
+        "claim_id": "clm-a8d90692df9c5089903c694249753f04",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.responsibleinvestment.org"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-a5fdf415485a5879b9d03952d7d9f799",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Prefer an Option 1.1 CPI+X benchmark where no suitable index exists, with strong safeguards and broader reform.",
+        "reasons": [
+          "Reduce disincentives for long-horizon assets",
+          "Align with existing CPI+X practice",
+          "Guard against misuse and oversimplification"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:riaa:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 13,
+        "locator": "PDF p. 13, Option 2 response",
+        "required_terms": [
+          "Almost all RIAA member feedback did not support Option 2",
+          "introduces new risks and complexity"
+        ],
+        "paraphrase": "RIAA records near-unanimous member opposition to Option 2 as proposed."
+      },
+      "payload": {
+        "claim_id": "clm-07d8a525568459b5b18d9b583ced750b",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.responsibleinvestment.org"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-a5fdf415485a5879b9d03952d7d9f799",
+        "claim_kind": "position",
+        "stance": "opposes",
+        "statement": "Do not adopt Option 2 as the primary test; consider any reference portfolio only as a supplementary metric after further work.",
+        "reasons": [
+          "Almost all member feedback was negative",
+          "May worsen herding and procyclicality",
+          "Volatility is an insufficient risk proxy"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:riaa:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 15,
+        "locator": "PDF p. 15, Option 3 response",
+        "required_terms": [
+          "generally supportive of Option 3",
+          "broad support for routine and periodic review"
+        ],
+        "paraphrase": "RIAA reports broad member support for routine benchmark review."
+      },
+      "payload": {
+        "claim_id": "clm-9c690c0fef9052b98b4f3b5fdc85d577",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.responsibleinvestment.org"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-a5fdf415485a5879b9d03952d7d9f799",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support periodic benchmark review through a flexible regulator-administered instrument and independent expert input.",
+        "reasons": [
+          "Keep benchmarks fit for purpose",
+          "Reduce inflexibility and politicisation",
+          "Respond to new markets and indices"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:riaa:externally-directed-products",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 17,
+        "locator": "PDF p. 17, Option 4 response",
+        "required_terms": [
+          "generally supportive of expanding the scope",
+          "externally directed accumulation products"
+        ],
+        "paraphrase": "RIAA reports qualified member support for extending the test to externally directed products."
+      },
+      "payload": {
+        "claim_id": "clm-d828ad63871c5350b74348fafb375c9c",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.responsibleinvestment.org"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-a5fdf415485a5879b9d03952d7d9f799",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Support extending the test to externally directed accumulation products, subject to product diversity and implementation safeguards.",
+        "reasons": [
+          "Promote consistent member protection",
+          "Avoid inappropriate uniform treatment",
+          "Preserve specialised product diversity"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

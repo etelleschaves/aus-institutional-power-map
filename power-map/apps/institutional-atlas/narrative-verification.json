@@ -1,0 +1,85 @@
+{
+  "application": "institutional-atlas",
+  "change": "Evidence-linked historical narrative for the APRA example",
+  "reviewed_on": "2026-10-20",
+  "review_type": "assistant_implementation_checks_not_independent_human_acceptance",
+  "initial_verification_retained_at": "verification.json",
+  "index_sha256": "28965153bf12437450d9dba389566839973e3e21e916df7f7a1b21da4f894ff7",
+  "data_sha256": "4062d4b5261a8b60bc14442ba21d62bfa02f2999eac4d7aa51d07dad67b3bb7c",
+  "narrative": {
+    "paragraphs": 5,
+    "player_cards": 8,
+    "evidence_buttons": 29,
+    "case_id": "local:case:yfys-2021",
+    "case_sha256": "61ad483f288d797e7f7b76981f7421c43bbdc99aa99a8951fa17c033cab862bc",
+    "canonical_record": false,
+    "complete_frozen_case_preserved": true,
+    "canonical_graph_nodes_before_and_after": 11,
+    "canonical_graph_relationships_before_and_after": 12,
+    "neighborhood_semantic_sha256_before_and_after": "5fe8a08496b0db583ee556f25cd29f601937ab8babfdd41cb45983c1705e7d5d"
+  },
+  "automated_checks": {
+    "python_data_tests": 21,
+    "python_narrative_tests": 19,
+    "python_build_security_tests": 21,
+    "javascript_core_tests": 42,
+    "total": 103,
+    "status": "passed",
+    "checks_include": [
+      "Deterministic rebuild and pinned input hashes",
+      "Entire frozen case preserved without source or status mutation",
+      "Every paragraph and player citation resolves to its exact indexed evidence",
+      "Invalid citation kinds, IDs, indices, source references and canonical flags rejected",
+      "Case-local trustee categories remain distinct and no actors are promoted into graph nodes",
+      "Existing canonical neighborhood payload unchanged",
+      "Original month precision, retrospective publication dates and unknown action dates preserved",
+      "Offline embedding, CSP hashes, safe links and existing security tests pass"
+    ]
+  },
+  "browser_checks": {
+    "method": "CUA interaction with temporary loopback-only static preview",
+    "status": "passed_for_listed_scenarios",
+    "scenarios": [
+      "APRA overview shows a collapsed historical account with an expandable story",
+      "Five narrative paragraphs and eight player cards render",
+      "All 29 evidence buttons open a populated inspector and focus its heading",
+      "All 29 return buttons restore focus to the originating citation",
+      "Canonical event citations and case-local research citations have distinct labels",
+      "Y1 displays 2021-05 with month precision and no inferred receipt date",
+      "Y6 separates unknown action dates, 2022 publication and 2021 deadline",
+      "Original source mode, text inspection and incomplete visual checks are visible",
+      "No graph node remains selected while story evidence is selected",
+      "Procurement search CN4193553 returns one record and a separate procurement explanation",
+      "Historical-story shortcut clears procurement search, restores two historical relationships and focuses story heading",
+      "Collapse, research-view transition and no-match search clear stale story evidence",
+      "320-pixel story cards and keyboard source navigation have no page overflow or clipped player cards",
+      "Dark appearance and presentation mode render the narrative",
+      "Final rebuilt bundle boots and all 29 citation interactions pass again",
+      "Final browser error and warning log is empty"
+    ],
+    "viewport_override_restored": true,
+    "temporary_preview_tab_closed": true,
+    "temporary_preview_server_stopped": true,
+    "user_file_tab_changed": false,
+    "external_source_links_followed": false,
+    "direct_file_protocol_boot_tested": false,
+    "network_packet_capture_performed": false,
+    "note": "Responsive and transition checks span the implementation passes. Final rebuilt HTML was reloaded, all citations rechecked and presentation/overview visually inspected. The original prototype verification remains attached to its original hashes."
+  },
+  "preservation": {
+    "original_inputs_hash_verified": true,
+    "canonical_changes": 0,
+    "research_admissions": 0,
+    "new_source_acquisitions": 0,
+    "original_case_changes": 0,
+    "older_application_changes": 0,
+    "mcp_activation": false,
+    "hosted_registration": false,
+    "publication": false
+  },
+  "remaining": [
+    "Independent friend or coworker usability review",
+    "Additional canonical examples and their own bounded narrative accounts",
+    "Direct file-protocol launch is not covered by this browser QA"
+  ]
+}

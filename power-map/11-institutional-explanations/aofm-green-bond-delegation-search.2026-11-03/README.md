@@ -1,0 +1,13 @@
+# Green-bond delegation: bounded original-record search
+
+3 November 2026. Four additional queries and two official institutional accounts did **not locate the original Commonwealth Inscribed Stock (Treasurer) Delegations 2023 or resolve its commencement**. The [historical framework packet](../aofm-green-bond-statutory-framework.2026-11-03/README.md) remains unchanged. Its section 2 dependency is still open. This limited search does not prove absence, non-publication or invalidity.
+
+The [current AOFM governance account](https://www.aofm.gov.au/about/governance) describes delegated Treasurer powers, an annual issuance submission and Treasury/CEO oversight. It is not a historical June 2024 snapshot or the missing instrument. [ANAO's 22 February 2024 audit](https://www.anao.gov.au/work/performance-audit/aofm-management-the-australian-government-debt), paragraph 2.4, describes operational debt-issuance delegations. Its borrowing analysis covers January 2020–June 2023. Neither its narrative nor the current governance account establishes the original Governor-General instrument, Part 2 commencement or authorisation of the June 2024 transaction.
+
+[Four findings](findings.json) were [accepted as bounded research](decisions.json) by the assistant acting under [auto-approval mode 2](../../00-governance/auto-approval-mode2.2026-11-03/README.md). There is no individual user or independent review claim. A crucial decision or major roadblock may be escalated, but this honest unresolved source gap does not require routine confirmation.
+
+[Coverage and access log](search-log.json) records four new queries, beyond three targeted searches in the prior packet. Both new direct captures timed out; the successful web-reader text is **reference-only**, with [manual locators](sources.json), no new raw-source hashes and no visual review. The two requests completed; neither was denied, retried or left uncertain. Earlier failed/denied routes were not accessed. No outreach occurred.
+
+[Verification](verification.json) checks 1,329 protected files, the mode 2 authority, source/reference consistency, two failure-log entries, eleven holds and seven unsatisfied NSW gates. It also reruns the prior law packet's six captured-input checks. This is scoped integrity checking, not verification of absent records or a live-database audit. No catalogue, canonical, schema, queue, ID, policy or hold changes occurred.
+
+The [next step](next-step.json) is consolidation and a different substantive priority. Reopen this chain only with a specific new original-record lead. Allocation, spending and outcomes remain separately unproved.

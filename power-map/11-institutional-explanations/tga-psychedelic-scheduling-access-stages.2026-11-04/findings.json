@@ -1,0 +1,147 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "4",
+    "25"
+  ],
+  "bounded_question": "What did TGA decide in 2023 about MDMA/psilocybine scheduling, through which access and actor gates, and what is distinct from product registration and actual clinical implementation?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/dixon-cslr-historical-legislation-access-limits.2026-11-04/findings.json",
+    "sha256": "c3f95a1bc678308cb3cee2ee13180ca482b5ab01183c6dd6cdbc0ce1e69a1e2b"
+  },
+  "rows": [
+    {
+      "id": "PS1",
+      "finding": "The public notice records two separate final scheduling decisions, not one product approval.",
+      "anchor_ids": [
+        "formal-notice"
+      ],
+      "qualification": "The notice dated 3 February 2023 records a Secretary delegate varying interim decisions under regulation 42ZCZR, with consolidated reasons for two independent substance decisions. This is an original public decision notice. The exact historical Act/Regulations and actual delegation instrument/signatory remain unverified.",
+      "claim_type": "observed_public_decision_record"
+    },
+    {
+      "id": "PS2",
+      "finding": "The scheduling changes are indication-limited and retain separate clinical-trial and other-use boundaries.",
+      "anchor_ids": [
+        "entries"
+      ],
+      "qualification": "The notice gives Schedule 8 psilocybine for treatment-resistant depression and MDMA for post-traumatic stress disorder, Schedule 9 boundaries for other uses, and an Appendix D specialist psychiatrist with section 19(5) authority OR approved/notified clinical-trial route. Do not describe general legalisation or erase the trial alternative. The extracted notice is not a consolidated Standard/current state-law check or coloured-markup audit.",
+      "claim_type": "bounded_decision_scope"
+    },
+    {
+      "id": "PS3",
+      "finding": "HREC approval, TGA authorisation and supply/state controls are separate gates.",
+      "anchor_ids": [
+        "gateways",
+        "implementation"
+      ],
+      "qualification": "The notice describes approval by an NHMRC-registered HREC before TGA/AP authorisation, with regular reporting, state/territory and import/supply controls. No actual HREC or TGA grant, importer/manufacturer permit, report submission, supply or condition compliance was established. No patient/prescriber portal accessed.",
+      "claim_type": "conditional_access_mechanism"
+    },
+    {
+      "id": "PS4",
+      "finding": "Authorised access to an unapproved medicine is distinct from ARTG registration.",
+      "anchor_ids": [
+        "product-status",
+        "gateways"
+      ],
+      "qualification": "The 10 February 2023 Q&A says no MDMA/psilocybin products were included/evaluated on the ARTG, while describing AP access. This does not establish 2026 product status, a product-registration approval, PBS subsidy, general efficacy/safety or an individual treatment recommendation.",
+      "claim_type": "dated_registration_boundary"
+    },
+    {
+      "id": "PS5",
+      "finding": "The agency distinguishes the delegate from advisory and ministerial roles.",
+      "anchor_ids": [
+        "decision-maker",
+        "formal-notice"
+      ],
+      "qualification": "The Q&A says a senior TGA medical officer acting under Secretary delegation, rather than the Minister/Government, considered ACMS/expert-panel advice and submissions. Exact delegation, original ACMS advice/vote and underlying statutory requirements were not independently read. Advice and participation are not decision authority or proof of veto/capture.",
+      "claim_type": "attributed_actor_roles"
+    },
+    {
+      "id": "PS6",
+      "finding": "Reasons document the delegate\u2019s balance and controls, not demonstrated clinical outcomes.",
+      "anchor_ids": [
+        "reasons"
+      ],
+      "qualification": "The original notice attributes the changed position to narrower uses and AP/HREC controls, while acknowledging that therapeutic value was not established. Record that stated judgment without independently endorsing clinical effectiveness, inferring treatment safety, actual benefit or stakeholder causation. No original studies were clinically reviewed.",
+      "claim_type": "attributed_reasons_not_outcomes"
+    },
+    {
+      "id": "PS7",
+      "finding": "Submission counts and consideration show process participation without unique-person or influence proof.",
+      "anchor_ids": [
+        "participation"
+      ],
+      "qualification": "Keep per-substance/per-round totals of 6,650/3,442 and 6,505/3,403 with their written-component subsets. Do not sum these as unique people/votes or treat a majority as an approval mandate. The delegate\u2019s account of consideration and need is attributed, not causal proof that an actor changed the decision. Original submissions/advice were not read.",
+      "claim_type": "process_not_causal_influence"
+    },
+    {
+      "id": "PS8",
+      "finding": "The original notice and Q&A disagree on the interim-decision date.",
+      "anchor_ids": [
+        "date-conflict"
+      ],
+      "qualification": "The notice identifies 21 October 2022 twice; the Q&A says December 2022. Preserve both with sources and leave unresolved. Do not silently replace either account or conflate them with the 2021 round. Final publication on 3 February and implementation on 1 July 2023 remain separate.",
+      "claim_type": "unresolved_temporal_conflict"
+    },
+    {
+      "id": "PS9",
+      "finding": "July follow-through reports an access pathway but explicitly warns of approval/supply delay.",
+      "anchor_ids": [
+        "implementation"
+      ],
+      "qualification": "The 3 July statement does not prove actual prescribers/patients, treatment counts, compliance, adverse-event rates, reimbursement or health outcomes. Analyst recommendation under mode 2: a later bounded public TGA aggregate authorisation/uptake record could test reported exercise with definitions and reporting periods, retaining original-law/delegation, state-adoption, ARTG and date-conflict gaps. No IDs, policy adoption, canonical application or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "notice_publication_date": "2023-02-03",
+    "qa_updated_date": "2023-02-10",
+    "implementation_date_in_notice": "2023-07-01",
+    "july_update_publication_date": "2023-07-03",
+    "independent_final_decisions_in_notice": 2,
+    "notice_interim_decision_date": "2022-10-21",
+    "qa_interim_decision_month": "2022-12",
+    "interim_date_conflict_unresolved": true,
+    "indication_map": {
+      "psilocybine": "treatment-resistant depression",
+      "MDMA": "post-traumatic stress disorder"
+    },
+    "submissions_as_reported": {
+      "psilocybine_premeeting": {
+        "total": 6650,
+        "written_component": 2332
+      },
+      "psilocybine_interim": {
+        "total": 3442,
+        "written_component": 1758
+      },
+      "MDMA_premeeting": {
+        "total": 6505,
+        "written_component": 2068
+      },
+      "MDMA_interim": {
+        "total": 3403,
+        "written_component": 1658
+      }
+    },
+    "original_PDF_pages": 11,
+    "publications_read": 4,
+    "individual_approvals_or_patients_verified": 0
+  },
+  "stage_boundaries": {
+    "historical_Act_Regulations_consolidated_standard_or_actual_delegation_verified": false,
+    "original_ACMS_advice_vote_or_stakeholder_causation_verified": false,
+    "individual_HREC_AP_import_state_authorisations_or_compliance_verified": false,
+    "current2026_ARTG_or_reimbursement_status_verified": false,
+    "actual_patient_treatments_reports_or_health_outcomes_verified": false,
+    "interim_date_conflict_resolved": false,
+    "canonical_application_or_hold_release": false
+  }
+}

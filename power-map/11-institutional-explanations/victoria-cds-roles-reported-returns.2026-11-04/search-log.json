@@ -1,0 +1,117 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:vic.gov.au \"VicReturn\" \"network operators\" \"2023\"",
+    "site:vic.gov.au \"container deposit scheme\" \"annual report\" \"2023-24\"",
+    "site:premier.vic.gov.au \"container deposit\" \"November 2024\" \"billion\"",
+    "site:epa.vic.gov.au \"Who operates CDS Vic\""
+  ],
+  "coverage": "Four query strings in two calls. Five unique requested targets/five guarded operations; three substantive HTML records and two technical failures. Overview automatically redirected from oldgovURL to EPA; resolved URL checked against stops on return, not a separate request/retry. Separate anniversary release read as its own publication, not recovery of stopped annualreport. Detailed operator-page search snippet not accepted as inspected body.",
+  "opened_primary_sources": 5,
+  "substantive_primary_sources_read": 3,
+  "metadata_only_targets": 0,
+  "failed_source_requests": [
+    {
+      "url": "https://www.deeca.vic.gov.au/__data/assets/pdf_file/0033/722769/2023-24-deeca-annual-report.pdf",
+      "route": "One preflight-checked official annual-report PDF open",
+      "failure": "Failed to fetch(400): Content length is too large:12740019. Tool size-limit rejection; no PDF body/pages.",
+      "outcome": "technical_size_limit_stopped_without_retry",
+      "attempts": 1
+    },
+    {
+      "url": "https://www.epa.vic.gov.au/who-operates-cds-vic",
+      "route": "One preflight-checked detailed EPA operator-page open",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTPstatus/body.",
+      "outcome": "technical_unavailable_stopped_without_retry",
+      "attempts": 1
+    }
+  ],
+  "reader_technical_errors": [
+    {
+      "url": "https://www.deeca.vic.gov.au/__data/assets/pdf_file/0033/722769/2023-24-deeca-annual-report.pdf",
+      "route": "One preflight-checked official annual-report PDF open",
+      "failure": "Failed to fetch(400): Content length is too large:12740019. Tool size-limit rejection; no PDF body/pages.",
+      "outcome": "technical_size_limit_stopped_without_retry",
+      "attempts": 1
+    },
+    {
+      "url": "https://www.epa.vic.gov.au/who-operates-cds-vic",
+      "route": "One preflight-checked detailed EPA operator-page open",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTPstatus/body.",
+      "outcome": "technical_unavailable_stopped_without_retry",
+      "attempts": 1
+    }
+  ],
+  "technical_failed_request_attempts": 2,
+  "accidental_duplicate_technical_requests": 0,
+  "new_access_denials": 0,
+  "HTTP403_denied_requests": 0,
+  "denied_source_retries": 0,
+  "previously_stopped_direct_requests": 0,
+  "previously_stopped_domains_requested": 0,
+  "capture_attempts": 0,
+  "successful_captures": 0,
+  "failed_captures": 0,
+  "screenshot_attempts": 0,
+  "visual_pages": 0,
+  "source_bytes_saved": 0,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/bpeq-historical-regulation-act-gap.2026-11-04/next-step.json",
+      "sha256": "15f00e4a55bfce467a856e19358294db81d43b4e18eebed3f81ac972cb56d5e9"
+    },
+    "stops_checked": 61,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf"
+    ],
+    "domain_stops_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open selected official CDS record",
+        "url": "https://www.premier.vic.gov.au/victorians-benefit-new-container-deposit-scheme",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open selected official CDS record",
+        "url": "https://www.deeca.vic.gov.au/__data/assets/pdf_file/0033/722769/2023-24-deeca-annual-report.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open public scheme page linked by announcement",
+        "url": "https://www.vic.gov.au/container-deposit-scheme",
+        "preflight_passed": true,
+        "resolved_url": "https://www.epa.vic.gov.au/container-deposit-scheme",
+        "automatic_redirect_checked_on_return": true
+      },
+      {
+        "operation": "open independently published CDS record",
+        "url": "https://www.premier.vic.gov.au/victorias-cds-hits-one-billion-returns-first-year",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open independently published CDS record",
+        "url": "https://www.epa.vic.gov.au/who-operates-cds-vic",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": [
+      "https://www.deeca.vic.gov.au/__data/assets/pdf_file/0033/722769/2023-24-deeca-annual-report.pdf",
+      "https://www.epa.vic.gov.au/who-operates-cds-vic"
+    ]
+  },
+  "excluded_RSL_artifact_accessed": false,
+  "outreach_upload_publication": false,
+  "bypass_attempted": false,
+  "pending_or_uncertain_actions": false,
+  "applicant_only_documents_accessed": false,
+  "not_opened": [
+    "All61 inherited URL stops, equivalent Hort alias and ABCBdomain including four AMLtargets and BPEQAct",
+    "Alternative annual-report copies/mirrors/archives/caches or detailed EPA operator-page retries; no stopped-source body reconstruction",
+    "Search-only Council/Parliament/Hansard/other annual reports, how-it-works/access-standard results and related pages",
+    "Original statutory editions, coordinator/operator contracts, appointment/transfer instruments, underlying refund/collection/material-flow datasets and company/shareholder records",
+    "Portal, personal refund accounts, charity registration, applications/contact/subscription; no PDF/download/extraction/archive/map/screenshot review"
+  ],
+  "result": "Six qualified findings/recommendation. First-year annual-report audit could not be completed; readable anniversary reporting accepted only as an attributed claim. Two new technical stops, no repeated failed request or pending action."
+}

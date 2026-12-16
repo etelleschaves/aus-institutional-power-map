@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local decision case 0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "kind", "canonical_record", "case_id", "title", "recorded_on", "scope", "controls", "inputs", "canonical_references", "sources", "actors", "mechanisms", "records", "questions", "comparisons", "gaps", "counter_evidence"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "kind": {"const": "local_decision_case"},
+    "canonical_record": {"const": false},
+    "case_id": {"type": "string", "pattern": "^local:case:.+"},
+    "title": {"$ref": "#/$defs/text"},
+    "recorded_on": {"$ref": "#/$defs/day"},
+    "scope": {
+      "type": "object", "additionalProperties": false,
+      "required": ["jurisdiction", "subject", "decision_window", "included", "excluded"],
+      "properties": {
+        "jurisdiction": {"$ref": "#/$defs/text"},
+        "subject": {"$ref": "#/$defs/text"},
+        "decision_window": {
+          "type": "object", "additionalProperties": false,
+          "required": ["start", "end"],
+          "properties": {"start": {"$ref": "#/$defs/day"}, "end": {"$ref": "#/$defs/day"}}
+        },
+        "included": {"$ref": "#/$defs/texts"},
+        "excluded": {"$ref": "#/$defs/texts"}
+      }
+    },
+    "controls": {
+      "type": "object", "additionalProperties": false,
+      "required": ["canonical_promotion_allowed", "staging_import_allowed", "mcp_deployment", "independent_human_signoff", "phase4_exit_passed"],
+      "properties": {
+        "canonical_promotion_allowed": {"const": false},
+        "staging_import_allowed": {"const": false},
+        "mcp_deployment": {"const": false},
+        "independent_human_signoff": {"const": false},
+        "phase4_exit_passed": {"const": false}
+      }
+    },
+    "inputs": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/input"}},
+    "canonical_references": {"type": "array", "items": {"$ref": "#/$defs/canonical_reference"}},
+    "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+    "actors": {"type": "array", "items": {"$ref": "#/$defs/actor"}},
+    "mechanisms": {"type": "array", "items": {"$ref": "#/$defs/mechanism"}},
+    "records": {"type": "array", "items": {"$ref": "#/$defs/record"}},
+    "questions": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"$ref": "#/$defs/question"}},
+    "comparisons": {"type": "array", "items": {"$ref": "#/$defs/comparison"}},
+    "gaps": {"type": "array", "items": {"$ref": "#/$defs/gap"}},
+    "counter_evidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "note"],
+      "properties": {"status": {"const": "not_systematically_assessed"}, "note": {"$ref": "#/$defs/text"}}
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "texts": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "refs": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "day": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "format": "date"},
+    "nullable_text": {"type": ["string", "null"], "minLength": 1},
+    "origin": {
+      "type": "object", "additionalProperties": false,
+      "required": ["input_id", "pointer"],
+      "properties": {"input_id": {"$ref": "#/$defs/text"}, "pointer": {"type": "string"}}
+    },
+    "input": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "path", "sha256", "purpose"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "path": {"$ref": "#/$defs/text"},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "purpose": {"$ref": "#/$defs/text"}
+      }
+    },
+    "canonical_reference": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "kind", "input_id", "pointer", "usage"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "kind": {"const": "entity"},
+        "input_id": {"$ref": "#/$defs/text"}, "pointer": {"type": "string"}, "usage": {"const": "reference_only"}
+      }
+    },
+    "date": {
+      "type": "object", "additionalProperties": false,
+      "required": ["value", "precision", "role", "source_id", "basis"],
+      "properties": {
+        "value": {"type": ["string", "null"]},
+        "precision": {"enum": ["day", "month", "year", "unknown"]},
+        "role": {"enum": ["document_date", "publication_date", "release_date", "announced_effective_date", "legal_application_date", "deadline", "action_date", "version_start", "version_end", "entry_date"]},
+        "source_id": {"$ref": "#/$defs/text"}, "basis": {"$ref": "#/$defs/text"}
+      },
+      "allOf": [
+        {"if": {"properties": {"precision": {"const": "unknown"}}}, "then": {"properties": {"value": {"type": "null"}}}, "else": {"properties": {"value": {"type": "string"}}}},
+        {"if": {"properties": {"precision": {"const": "day"}}}, "then": {"properties": {"value": {"$ref": "#/$defs/day"}}}},
+        {"if": {"properties": {"precision": {"const": "month"}}}, "then": {"properties": {"value": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}$"}}}},
+        {"if": {"properties": {"precision": {"const": "year"}}}, "then": {"properties": {"value": {"type": "string", "pattern": "^[0-9]{4}$"}}}}
+      ]
+    },
+    "anchor": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "locators", "role"],
+      "properties": {
+        "source_id": {"$ref": "#/$defs/text"},
+        "locators": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}},
+        "role": {"enum": ["support", "counter", "context", "metadata"]}
+      }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "title", "role", "temporal_use", "origin", "metadata", "asset_path", "dates", "availability_at_decision_end"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "title": {"$ref": "#/$defs/text"},
+        "role": {"enum": ["primary_evidence", "context_only", "discovery_lead"]},
+        "temporal_use": {"enum": ["decision_period", "earlier_framework", "retrospective", "metadata_only"]},
+        "origin": {"$ref": "#/$defs/origin"}, "metadata": {"type": "object"},
+        "asset_path": {"$ref": "#/$defs/nullable_text"},
+        "dates": {"type": "array", "items": {"$ref": "#/$defs/date"}},
+        "availability_at_decision_end": {"enum": ["not_established", "published_by_cutoff", "published_after_cutoff"]}
+      }
+    },
+    "actor": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "label", "kind", "role", "canonical_ref", "evidence", "limit"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "label": {"$ref": "#/$defs/text"},
+        "kind": {"enum": ["organisation", "body", "office", "collective", "institution"]},
+        "role": {"$ref": "#/$defs/text"}, "canonical_ref": {"$ref": "#/$defs/nullable_text"},
+        "evidence": {"type": "array", "items": {"$ref": "#/$defs/anchor"}}, "limit": {"$ref": "#/$defs/text"}
+      }
+    },
+    "mechanism": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "label", "record_ids", "limit"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "label": {"$ref": "#/$defs/text"},
+        "record_ids": {"$ref": "#/$defs/refs"}, "limit": {"$ref": "#/$defs/text"}
+      }
+    },
+    "record": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "kind", "statement", "actor_ids", "mechanism_ids", "dates", "evidence", "gap_ids", "limits", "origin", "metrics"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"},
+        "kind": {"enum": ["request", "recommendation", "announced_decision", "enacted_rule", "authority_framework", "procedural_notice", "stated_reasoning", "analyst_comparison", "reported_action", "version_metadata", "context", "official_response"]},
+        "statement": {"$ref": "#/$defs/text"}, "actor_ids": {"$ref": "#/$defs/refs"},
+        "mechanism_ids": {"$ref": "#/$defs/refs"},
+        "dates": {"type": "array", "items": {"$ref": "#/$defs/date"}},
+        "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/anchor"}},
+        "gap_ids": {"$ref": "#/$defs/refs"},
+        "limits": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}},
+        "origin": {"$ref": "#/$defs/origin"}, "metrics": {"type": ["object", "null"]}
+      }
+    },
+    "question": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "question", "scope", "answer", "status", "original_status", "record_ids", "source_ids", "gap_ids", "origin"],
+      "properties": {
+        "id": {"enum": ["Q1", "Q2", "Q3", "Q4", "Q5", "Q6"]},
+        "question": {"$ref": "#/$defs/text"}, "scope": {"$ref": "#/$defs/text"},
+        "answer": {"$ref": "#/$defs/text"}, "status": {"enum": ["supported", "partial", "unassessed"]},
+        "original_status": {"$ref": "#/$defs/text"}, "record_ids": {"$ref": "#/$defs/refs"},
+        "source_ids": {"$ref": "#/$defs/refs"}, "gap_ids": {"$ref": "#/$defs/refs"},
+        "origin": {"$ref": "#/$defs/origin"}
+      }
+    },
+    "comparison": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "comparison_record_id", "request_record_ids", "recommendation_record_ids", "documented_response", "outcome_record_ids", "causal_influence_established"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "comparison_record_id": {"$ref": "#/$defs/text"},
+        "request_record_ids": {"$ref": "#/$defs/refs"}, "recommendation_record_ids": {"$ref": "#/$defs/refs"},
+        "documented_response": {
+          "type": "object", "additionalProperties": false,
+          "required": ["state", "record_ids", "gap_ids"],
+          "properties": {
+            "state": {"enum": ["not_established", "documented"]},
+            "record_ids": {"$ref": "#/$defs/refs"}, "gap_ids": {"$ref": "#/$defs/refs"}
+          }
+        },
+        "outcome_record_ids": {"$ref": "#/$defs/refs"}, "causal_influence_established": {"const": false}
+      }
+    },
+    "gap": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "status", "description", "lead_source_ids", "next_evidence", "boundary", "origin"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"}, "status": {"$ref": "#/$defs/text"},
+        "description": {"$ref": "#/$defs/text"}, "lead_source_ids": {"$ref": "#/$defs/refs"},
+        "next_evidence": {"$ref": "#/$defs/nullable_text"}, "boundary": {"$ref": "#/$defs/text"},
+        "origin": {"$ref": "#/$defs/origin"}
+      }
+    }
+  }
+}

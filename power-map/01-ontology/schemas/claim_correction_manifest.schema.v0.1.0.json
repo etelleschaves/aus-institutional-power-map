@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maw-aus.local/schemas/claim_correction_manifest.schema.v0.1.0.json",
+  "title": "MAW-AUS governed claim correction manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "correction_version",
+    "correction_id",
+    "record_kind",
+    "status",
+    "generated_at",
+    "reason_code",
+    "rationale",
+    "approval",
+    "precondition",
+    "replacement",
+    "decision_sha256",
+    "apply_requires_explicit_confirmation"
+  ],
+  "properties": {
+    "correction_version": {"const": "0.1.0"},
+    "correction_id": {"type": "string", "pattern": "^cor-[a-f0-9]{32}$"},
+    "record_kind": {"const": "claim"},
+    "status": {"enum": ["draft", "approved"]},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "reason_code": {
+      "enum": [
+        "adjudication_correction",
+        "evidence_correction",
+        "identity_correction",
+        "interpretation_correction",
+        "scope_correction",
+        "other"
+      ]
+    },
+    "rationale": {"type": "string", "minLength": 1},
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reviewer", "approved_at", "authorization_note"],
+      "properties": {
+        "reviewer": {"type": ["string", "null"]},
+        "approved_at": {"type": ["string", "null"], "format": "date-time"},
+        "authorization_note": {"type": ["string", "null"]}
+      }
+    },
+    "precondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["predecessor_claim_id", "expected_claim_sha256", "expected_review_status"],
+      "properties": {
+        "predecessor_claim_id": {"type": "string", "pattern": "^clm-[a-f0-9]{32}$"},
+        "expected_claim_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "expected_review_status": {"const": "verified"}
+      }
+    },
+    "replacement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claim_id",
+        "claimant_id",
+        "reform_id",
+        "component_id",
+        "submission_event_id",
+        "claim_kind",
+        "stance",
+        "statement",
+        "reasons",
+        "valid_from",
+        "valid_to",
+        "assertion_type",
+        "confidence",
+        "evidence"
+      ],
+      "properties": {
+        "claim_id": {"type": "string", "pattern": "^clm-[a-f0-9]{32}$"},
+        "claimant_id": {"type": "string", "pattern": "^ent-[a-z0-9][a-z0-9-]*$"},
+        "reform_id": {"type": "string", "pattern": "^ent-[a-z0-9][a-z0-9-]*$"},
+        "component_id": {"type": "string", "pattern": "^cmp-[a-f0-9]{32}$"},
+        "submission_event_id": {
+          "type": ["string", "null"],
+          "pattern": "^evt-[a-z0-9][a-z0-9-]*$"
+        },
+        "claim_kind": {"enum": ["position", "recommendation", "diagnosis", "prediction"]},
+        "stance": {"enum": ["supports", "opposes", "mixed", "conditional", "neutral", "unclear"]},
+        "statement": {"type": "string", "minLength": 1},
+        "reasons": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "valid_from": {"type": ["string", "null"], "format": "date"},
+        "valid_to": {"type": ["string", "null"], "format": "date"},
+        "assertion_type": {"enum": ["observed", "declared", "derived", "hypothesis"]},
+        "confidence": {"enum": ["high", "medium", "low"]},
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["evidence_source_id", "anchor_id"],
+            "properties": {
+              "evidence_source_id": {"type": "string", "pattern": "^src-[a-z0-9][a-z0-9-]*$"},
+              "anchor_id": {"type": "string", "pattern": "^anc-[a-z0-9][a-z0-9-]*$"}
+            }
+          }
+        }
+      }
+    },
+    "decision_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "apply_requires_explicit_confirmation": {"const": true}
+  }
+}

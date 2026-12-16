@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:31:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission relationship review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-3aa1420206d05d2aa6369cdd91fc3c70",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "1c4fcecc6ab0506836738abdd7b97a60d12824f2de973057fd3bd9eb355ece4f",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "SUBMITS_TO",
+      "qualifiers": {
+        "document": "public submission"
+      },
+      "queue_item_id": "rev-ef9203bbbad05978afb5ec9c1fe185fc",
+      "rationale": "Create the declared official institutional submission source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-905c316a957f5e82994e21f52272de7d",
+      "source_external_key": "relationship:cfa-australia:submits-to:c2026-763205",
+      "source_record_id": "srec-91c1a172c16a534e84479ef19a7aa63a",
+      "subject_id": "ent-561f3071c3485b49a2f623ee519cb7f8"
+    }
+  ],
+  "generated_at": "2026-09-16T18:31:00Z",
+  "ingest_run_id": "run-aa52df7324a452e582bcb1d797d44963",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "cfa-australia-performance-test-submission-2026",
+  "status": "approved"
+}

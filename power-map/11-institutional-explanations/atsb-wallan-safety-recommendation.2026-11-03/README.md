@@ -1,0 +1,13 @@
+# Wallan passenger-safety recommendation and follow-through
+
+The original transport priority supports a bounded study of **RO-2020-002-SI-12**, rather than further expansion of the completed CGC comparison. The [ATSB final-report page](https://www.atsb.gov.au/investigations/ro-2020-002) identifies the passenger-information issue arising from the 20 February 2020 Wallan occurrence, with final report released 9 August 2023. Its safety findings are not liability findings. The [institutional description](https://www.atsb.gov.au/about-the-atsb) distinguishes investigation and recommendations from compulsory safety enforcement; historical legislation remains unverified here.
+
+The [public issue history](https://www.atsb.gov.au/safety-issues/RO-2020-002-SI-12) separates proactive action **PSA-122** from recommendation **SR-22**. Initial signage was insufficient in ATSB’s assessment; plans and monitoring preceded a NSW Trains account of implementation on **18 June 2025** and ATSB closure on **22 July 2025**. This establishes published reporting and assessment, not independently measured fleet performance, passenger comprehension or reduced injuries.
+
+Preserved source issues: proactive ATSB response date **07/12/0023**, compared with **07/12/2023** in the recommendation history; final-response receipt **21 July 2025** under PSA-122 and **22 July 2025** under SR-22. No silent correction or assumed single correspondence date. Report release, issue release, reported implementation, receipt and assessment are different events.
+
+Four [qualified findings](findings.json) are [assistant-accepted under delegated mode 2](decisions.json), without individual user or independent review. [Sources](sources.json), [seven reference-only locators](anchors.json), [process and dates](process.json), [search coverage](search-log.json), [verification](verification.json), [next boundary](next-step.json).
+
+All three pages were text-readable but their local captures timed out once; all are stopped. There are **no raw HTML/PDF captures, fresh extractions, visual checks or governed archives**. Original correspondence, cards/scripts, audit data and outcomes remain unverified. All eleven holds and seven NSW gates remain unchanged; no canonical/catalogue/schema/queue changes, outreach or publication.
+
+[Handover 41](../../Project_handover_overnight_v41.2026-11-03.md) integrates both CGC packets, retains the 20/21 June discrepancy and unverified consultation/payments, and checks 2065 protected files/291 links. This ATSB packet is a subsequent addition, not yet integrated there. Source: Australian Transport Safety Bureau; NSW Trains responses are attributed through that publisher.

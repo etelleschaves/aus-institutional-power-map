@@ -1,0 +1,57 @@
+{
+  "version": "0.1.0",
+  "created_on": "2026-10-07",
+  "status": "local_research_protocol_not_canonical_release",
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "national_completeness_claim": false,
+  "outreach": "prohibited",
+  "ledger_rule": "A denominator belongs to one named source edition and extraction unit. Reconcile every selected source row to add, reuse, duplicate, defer or exclude. A fully transcribed source is not a complete establishment or national census.",
+  "ledgers": [
+    {
+      "kind": "principal_institutions",
+      "universes": [
+        {
+          "id": "univ-cw-directory-197-observed-2026-10-05",
+          "jurisdiction_id": "AU",
+          "source_snapshot": {
+            "path": "power-map/13-government-positions/population-batch-15.2026-10-07/body-universe.json",
+            "sha256": "17198bce2d3090ee9caa192f0bf60a2a9ce18e8ae726a176103e1b4d160a7392"
+          },
+          "source_id": "batch2-cw-index",
+          "description": "The Title table on one Australian Government Directory Commonwealth entities and companies index, observed on 5 October 2026; all 197 listed body labels retained. Not all AGOR bodies, all government organisations, or all offices.",
+          "observed_on": "2026-10-05",
+          "document_as_at": null,
+          "publication_date": null,
+          "effective_from": null,
+          "effective_to": null,
+          "count_unit": "body label row in one inspected Directory index",
+          "source_row_count": 197,
+          "extraction_state": "complete_for_inspected_index_only",
+          "row_dispositions": {
+            "linked_to_sampled_descriptions": 47,
+            "position_research_not_started": 150
+          },
+          "position_completeness_denominator": null,
+          "identity_review_status": "unreviewed"
+        }
+      ],
+      "limits": "Empty ledger means no eligible universe recorded here, not no institutions, sites, classes or positions. Bounded sample cohorts are not silently promoted into complete source universes."
+    },
+    {
+      "kind": "internal_units_or_sites",
+      "universes": [],
+      "limits": "Empty ledger means no eligible universe recorded here, not no institutions, sites, classes or positions. Bounded sample cohorts are not silently promoted into complete source universes."
+    },
+    {
+      "kind": "office_or_membership_classes",
+      "universes": [],
+      "limits": "Empty ledger means no eligible universe recorded here, not no institutions, sites, classes or positions. Bounded sample cohorts are not silently promoted into complete source universes."
+    },
+    {
+      "kind": "publicly_enumerated_positions",
+      "universes": [],
+      "limits": "Empty ledger means no eligible universe recorded here, not no institutions, sites, classes or positions. Bounded sample cohorts are not silently promoted into complete source universes."
+    }
+  ]
+}

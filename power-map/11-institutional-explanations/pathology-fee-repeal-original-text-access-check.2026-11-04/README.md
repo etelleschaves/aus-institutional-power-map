@@ -1,0 +1,11 @@
+# Pathology fee repeal: original-text access check
+
+The bounded original-instrument check attempted the [candidate Register as-made text route](https://www.legislation.gov.au/C2025A00040/asmade/text) once after preflight. It returned **Internal Error / not accessible via this tool**, without an observed HTTP status or original text. The route is stopped; no alternate representation, metadata, host, browser, cache, archive or copy was used.
+
+[Four qualified process findings](findings.json), with [process and inherited-evidence anchors](anchors.json), record the failed read, an unverified search lead and the continuing evidence gap. Search results identified a candidate 2025 fee-repeal Act, C2025A00040; search snippets and bill speeches are not accepted enactment, commencement, application or refund evidence. No original legal provisions or current payable fee are asserted.
+
+[Sources](sources.json) and the [search log](search-log.json) distinguish four queries/two calls, one guarded target, zero readable primary legal publications and one technical access failure. This is not an observed HTTP403 or proof the Act does not exist. The frozen predecessor's Services Australia/MBS fee difference and narrow RACGP Category M Victoria inspection account remain unresolved. No new guidance fetch, individual approval, refund, claim/payment or clinical outcome was established.
+
+The assistant [accepted the four bounded process dispositions](decisions.json) under mode 2, without individual user or independent review. [Process controls](process.json) preserve all holds, seven unsatisfied NSW gates and protected state. [Verification](verification.json) checks 3,660 scoped protected files and rechecks 954 revision133 links, reproducing the safe predecessor receipt without excluded RSL artifact/validator access. This is not whole-workspace/live-database or independent legal/financial/clinical assurance.
+
+[Next step](next-step.json): integrate and stop this chain pending genuinely new permissible primary evidence or relevant authorisation. There are now 101 stopped resources and four retained aliases; ABCB domain, extra/copy/visual restrictions, BEEC transfer uncertainty and all inherited gaps survive. No retry, private access, source-byte capture, upload/publication, canonical change or pending action.

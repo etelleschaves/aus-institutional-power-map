@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-09",
+  "status": "research_complete_decisions_pending",
+  "authorization": "Resume the approved SA/NT chart research after the user supplied the five requested PDFs in <local-workspace>. Produce assistant-as-P recommendations for subsequent user approval, without applying catalogue changes.",
+  "parent_review": "power-map/13-government-positions/sa-nt-chart-review.2026-10-08",
+  "catalogue": "power-map/13-government-positions/population-batch-19.2026-10-08/catalog.json",
+  "actor": {"kind": "assistant", "role": "P", "human_review_claimed": false},
+  "approval_actor": null,
+  "applied": false,
+  "institutions": [
+    {"key": "sa_premier_cabinet", "body_id": "gpb-0122", "jurisdiction": "SA"},
+    {"key": "sa_treasury_finance", "body_id": "gpb-0123", "jurisdiction": "SA"},
+    {"key": "nt_cmc", "body_id": "gpb-0127", "jurisdiction": "NT"},
+    {"key": "nt_dtf", "body_id": "gpb-0128", "jurisdiction": "NT"}
+  ],
+  "inherited_sa_comparisons": ["gpo-0243", "gpo-0244", "gpo-0245", "gpo-0247", "gpo-0248", "gpo-0249"],
+  "candidate_selection": {
+    "maximum_per_institution": 6,
+    "unit": "Source-scoped administrative or executive position description, including separately identified corroboration proposals",
+    "rule": "Prioritise six inherited SA comparisons, then selected explicit executive role boxes. This is a bounded research sample, not a census, office count or admission quota.",
+    "new_role_from_chart_requires": "Successful visual inspection of the complete relevant page, a readable role label and its organisational context.",
+    "corroboration_is_not_new_admission": true
+  },
+  "evidence_scope": {
+    "supplied_pdf_count": 5,
+    "chart_pages": "Page 1 of each four single-page charts and page 11 of the 127-page NT Treasury annual report. The annual-report cover, page 1, was also visually inspected to verify its title and report period.",
+    "complete_pages_visually_inspected": 6,
+    "entire_annual_report_reviewed": false,
+    "provenance": "User-supplied local copies matching the requested filenames and visible agency/chart content; byte-identical archives retained. No independent remote byte-match or download-time claim.",
+    "source_binaries": "Preserved unchanged, including any public personal names printed by the publishers. No holder or contact values are transcribed into normalized research records.",
+    "time_rule": "9 October 2026 is the local read and visual inspection date. Printed source dates remain separate from validity, event dates and currentness. An undated chart remains undated; PDF metadata does not supply an as-at date."
+  },
+  "unchanged_holds": ["R10", "R11"],
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 642,
+    "new_position_ids_allocated": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  }
+}

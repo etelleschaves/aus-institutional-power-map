@@ -1,0 +1,29 @@
+{
+  "version": "0.1.0",
+  "status": "approved_scoped_endpoint_exception",
+  "recorded_at": "2026-10-01T18:44:10Z",
+  "authorization_source": "Conversation user: approval of the scoped exception and designation of reviewer codename",
+  "user_instruction": "Approved. Used codename P for the reviewer (you will sometimes be tasked to do P's job as if you were him)",
+  "approving_actor": "conversation user",
+  "reviewer_codename": "P",
+  "research_plan_id": "aplan-d754af1a940b52ee9bcb50cf4e7db265",
+  "research_lock_sha256": "c8980dfc1b951e4cf0745a450ed93c7175b1cfa52b8218d38815bba31d5a92dc",
+  "approved_contract": "power-map/09-appointments-interlocks/review/Reviewed_endpoint_contract.DRAFT.2026-10-01.md",
+  "permissions": {
+    "scoped_reviewed_canonical_id_endpoints": true,
+    "implement_and_test_application": true,
+    "prepare_successor_manifest": true,
+    "exact_manifest_approved": false,
+    "canonical_apply": false,
+    "mcp_deploy": false,
+    "http_deploy": false,
+    "site_deploy": false
+  },
+  "attribution": {
+    "P_is_designated_reviewer_not_a_claim_of_completed_review": true,
+    "agent_assistance_must_be_labelled": true,
+    "agent_work_is_not_an_independent_human_signoff": true,
+    "future_role_tasks_require_specific_instruction": true
+  },
+  "notes": "This accepts the previously drafted safeguards for the 36 eligible appointments only, preserving all six holds. recorded_at is local processing time, not a transport timestamp. Designating P does not approve a successor manifest that has not yet been presented. No database migration or canonical application is authorized by this record."
+}

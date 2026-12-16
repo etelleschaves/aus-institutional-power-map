@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:23:00Z",
+    "authorization_note": "Approved for the governed 2026 submission pilot.",
+    "reviewer": "MAW-AUS project owner"
+  },
+  "batch_id": "rbt-8d6a032286245e7f9baeca6040a3fced",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "National Seniors Australia",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "https://nationalseniors.com.au",
+            "system": "official_website",
+            "value": "https://nationalseniors.com.au"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c510ed358b7cb509c5d23ad5ac330f1b50cd42e197d0a7a4449fb398d055d5ec",
+      "queue_item_id": "rev-0daf5499efe6536f86c13e523d94cff5",
+      "rationale": "Create a canonical source-backed entity from the public institutional submission candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "organisation:national-seniors-australia",
+      "source_record_id": "srec-643e51632fd35f8f98c9dc60c4f3abe7",
+      "target_entity_id": "ent-f19af54f174256f7927b03c88cfc46bd"
+    }
+  ],
+  "generated_at": "2026-09-14T16:23:00Z",
+  "ingest_run_id": "run-2de0fcd14fd4505fae6ab1a0895cc466",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "national-seniors-performance-test-submission-2026",
+  "status": "approved"
+}

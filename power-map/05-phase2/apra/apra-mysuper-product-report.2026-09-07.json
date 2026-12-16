@@ -1,0 +1,1277 @@
+{
+  "checks": {
+    "all_offering_rses_are_in_scope": true,
+    "all_offers_have_evidence": true,
+    "all_offers_materialised": true,
+    "all_offers_verified": true,
+    "all_products_are_product_entities": true,
+    "all_products_have_evidence": true,
+    "all_products_have_mysuper_subtype": true,
+    "all_products_materialised": true,
+    "all_products_verified": true,
+    "all_puis_present_and_unique": true,
+    "all_relationships_use_offers": true,
+    "all_source_records_resolved": true,
+    "employer_fields_not_persisted": true,
+    "every_product_has_one_offering_rse": true,
+    "offer_count_matches_scope": true,
+    "open_review_items": 0,
+    "product_count_matches_scope": true,
+    "product_type_counts_match_scope": true,
+    "rse_count_matches_scope": true
+  },
+  "coverage": {
+    "canonical_offers": 50,
+    "canonical_products": 50,
+    "offering_rses": 37,
+    "product_type_counts": {
+      "Generic": 37,
+      "Large Employer": 11,
+      "Material Goodwill": 2
+    },
+    "products_per_rse_distribution": {
+      "1": 30,
+      "2": 5,
+      "3": 1,
+      "7": 1
+    }
+  },
+  "generated_at": "2026-09-12T18:19:51Z",
+  "ingest": {
+    "adapter_name": "apra_mysuper_products",
+    "adapter_version": "0.1.0",
+    "current_resolution_counts": {
+      "created": 100
+    },
+    "declared_counts": {
+      "created": 0,
+      "error": 0,
+      "matched": 0,
+      "parsed": 100,
+      "rejected": 0,
+      "unmatched": 100
+    },
+    "ingest_run_id": "run-cf9e738ba89c58f2ac4f0ee27bcc94e6"
+  },
+  "mappings": [
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-90a847f96e4d552ebcd187c2e489be80",
+      "product_name": "Vanguard MySuper",
+      "pui": "27923449966549",
+      "relationship_id": "rel-db41e9c8ee125399b570af9ecf0d09e0",
+      "review_status": "verified",
+      "rse_entity_id": "ent-fcf141c0625e5a39a3ccb15b7bfd6e00",
+      "rse_name": "Vanguard Super",
+      "rse_registration": "R0001777"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-ae97581927965a7493d61739b2a65198",
+      "product_name": "REST Super",
+      "pui": "62653671394831",
+      "relationship_id": "rel-33425319c4795481bf3b811a8690f5f0",
+      "review_status": "verified",
+      "rse_entity_id": "ent-2e3ae33250035cd29e06ab418b25b589",
+      "rse_name": "Retail Employees Superannuation Trust",
+      "rse_registration": "R1000016"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-cd08d821d5035ebaa4c422264d9575a3",
+      "product_name": "Balanced option",
+      "pui": "68657495890198",
+      "relationship_id": "rel-29b6cd1aab8a5a02b3729ce3e5a73618",
+      "review_status": "verified",
+      "rse_entity_id": "ent-3c95608db6e05e41859c8296f6bb1ec2",
+      "rse_name": "HOSTPLUS Superannuation Fund",
+      "rse_registration": "R1000054"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-181052bedac25462898cfe4a4fd94807",
+      "product_name": "NESS MySuper",
+      "pui": "72229227691044",
+      "relationship_id": "rel-d9c816664ad656d4aa7654f719d6647b",
+      "review_status": "verified",
+      "rse_entity_id": "ent-40fc430d34b753adaa5c51e6305d8e39",
+      "rse_name": "NESS Super",
+      "rse_registration": "R1000115"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-f125fa0e6478590b93710f492bcef037",
+      "product_name": "Bendigo MySuper",
+      "pui": "57526653420603",
+      "relationship_id": "rel-5b0833f8f3705deeb4e40e9b4a81405b",
+      "review_status": "verified",
+      "rse_entity_id": "ent-750226c5cf97522da7d88b9281b8d3ac",
+      "rse_name": "The Bendigo Superannuation Plan",
+      "rse_registration": "R1000139"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-8816d8faddb45f09975e2a419d7a79cf",
+      "product_name": "LGIASuper MySuper",
+      "pui": "23053121564638",
+      "relationship_id": "rel-9c17fa9509d05225abc90890b8768ae4",
+      "review_status": "verified",
+      "rse_entity_id": "ent-67df8b645ca35fdfa4d87d578a7fe70d",
+      "rse_name": "Brighter Super Fund",
+      "rse_registration": "R1000160"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-e831c3babc365857a7eb29f3b2914fef",
+      "product_name": "Equipsuper MySuper",
+      "pui": "33813823017672",
+      "relationship_id": "rel-8783bd717ea3560fae7b8bcdf6bb8ed6",
+      "review_status": "verified",
+      "rse_entity_id": "ent-4ad40ea8557f54cb842b7df876f5e2dc",
+      "rse_name": "equipsuper",
+      "rse_registration": "R1000177"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-f73183a91e90549c9ea4b17a18ef02d7",
+      "product_name": "MyCatholicSuper",
+      "pui": "33813823017752",
+      "relationship_id": "rel-a0258a311de85b0ca5246f70ac7f839d",
+      "review_status": "verified",
+      "rse_entity_id": "ent-4ad40ea8557f54cb842b7df876f5e2dc",
+      "rse_name": "equipsuper",
+      "rse_registration": "R1000177"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-d5674fba708c57bc942c78f041a8d400",
+      "product_name": "MySuper",
+      "pui": "60562335823668",
+      "relationship_id": "rel-376ed0c970615723bc4eb5116dff07a1",
+      "review_status": "verified",
+      "rse_entity_id": "ent-09cbf8993790567c9e231def9f53f743",
+      "rse_name": "Prime Super",
+      "rse_registration": "R1000276"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-44717523ab7758c5b876a6e8d40ecff9",
+      "product_name": "GoalTracker",
+      "pui": "89384753567742",
+      "relationship_id": "rel-5beff1c69c9a5c56aff1d38501ed1730",
+      "review_status": "verified",
+      "rse_entity_id": "ent-0feea7e6aa3f5cb7aa913437e1ca818a",
+      "rse_name": "Russell Investments Master Trust",
+      "rse_registration": "R1000351"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-159933eed0765cb3b719f4d9d093829e",
+      "product_name": "Balanced",
+      "pui": "76641658449129",
+      "relationship_id": "rel-61392a1d3be65e90b8f381c8e428cabd",
+      "review_status": "verified",
+      "rse_entity_id": "ent-12f12b57084458d293119dc14384bb0e",
+      "rse_name": "Rei Super",
+      "rse_registration": "R1000412"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-12cfd82f2a05514584cfcf817affd885",
+      "product_name": "smartMonday Lifecycle",
+      "pui": "68964712340051",
+      "relationship_id": "rel-5211a141613b507eb91e2f747bb35777",
+      "review_status": "verified",
+      "rse_entity_id": "ent-115a1f272cef5645864aad0bd43a0af9",
+      "rse_name": "Smart Future Trust",
+      "rse_registration": "R1000566"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-2ec92c0696225dab8e7e9c1059eedf44",
+      "product_name": "Active Super Lifestage Product",
+      "pui": "24496637884287",
+      "relationship_id": "rel-ff7cf8d9e12e59bebae67cf4713077df",
+      "review_status": "verified",
+      "rse_entity_id": "ent-c6b211811b9d593199efd55b8d76a85f",
+      "rse_name": "Local Authorities Superannuation Fund",
+      "rse_registration": "R1000603"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-fc74d38cf5ea5bb4b1dcaeb3d4a0186f",
+      "product_name": "Vision MySuper",
+      "pui": "24496637884417",
+      "relationship_id": "rel-d7b054915ac155879c42d66c8ad54a1e",
+      "review_status": "verified",
+      "rse_entity_id": "ent-c6b211811b9d593199efd55b8d76a85f",
+      "rse_name": "Local Authorities Superannuation Fund",
+      "rse_registration": "R1000603"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-498092cab8dc58b58372b1595a3849f7",
+      "product_name": "IOOF MySuper",
+      "pui": "70815369818036",
+      "relationship_id": "rel-ccec8358c14a5b6e85e7450fdb346666",
+      "review_status": "verified",
+      "rse_entity_id": "ent-8a298464b0d6571a872a3c6977da2da9",
+      "rse_name": "IOOF Portfolio Service Superannuation Fund",
+      "rse_registration": "R1000627"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-480f66c9c90757d28048ac001c79401d",
+      "product_name": "Diversified (MySuper)",
+      "pui": "73549180515789",
+      "relationship_id": "rel-2deee1fd591b59d2a28a6d989c539f03",
+      "review_status": "verified",
+      "rse_entity_id": "ent-6c46414e50c85a1982ce87280aa2748e",
+      "rse_name": "NGS Super",
+      "rse_registration": "R1000818"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-4db720e7fda15881b0d476804ffe7730",
+      "product_name": "ANZ Staff MySuper",
+      "pui": "83810127567770",
+      "relationship_id": "rel-91fb02529ef65e9cbe8557e2ff53d659",
+      "review_status": "verified",
+      "rse_entity_id": "ent-58f281d01e675b0aa93f79ecb6c0d0ad",
+      "rse_name": "ANZ Australian Staff Superannuation Scheme",
+      "rse_registration": "R1000863"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-b310816d9bf65b40963b481bbc73c857",
+      "product_name": "Growth (Cbus MySuper)",
+      "pui": "75493363262473",
+      "relationship_id": "rel-9ff38178fbc85e49bb601c4c4c8dbee1",
+      "review_status": "verified",
+      "rse_entity_id": "ent-77997c4ff0775796b7e3dc64c81c039a",
+      "rse_name": "CONSTRUCTION AND BUILDING UNIONS SUPERANNUATION FUND",
+      "rse_registration": "R1000979"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-b0617ec9ab535d3bbee360158a2138de",
+      "product_name": "ANZ Smart Choice Super for QBE Management Services Pty Ltd and their employees",
+      "pui": "61808189263065",
+      "relationship_id": "rel-7527ed6fab8b5fad9ad83d0a296e8444",
+      "review_status": "verified",
+      "rse_entity_id": "ent-2b46f7e410b5597aa1f7c4ea76877db1",
+      "rse_name": "Retirement Portfolio Service",
+      "rse_registration": "R1000986"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-e696063b5a1e5288ae6fbc48a5e3b561",
+      "product_name": "ANZ Smart Choice Super for employers and their employees",
+      "pui": "61808189263840",
+      "relationship_id": "rel-e0e0b9e5d03055fc9d7b21465168f0e3",
+      "review_status": "verified",
+      "rse_entity_id": "ent-2b46f7e410b5597aa1f7c4ea76877db1",
+      "rse_name": "Retirement Portfolio Service",
+      "rse_registration": "R1000986"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-f4a1ea171f0b55cbb13a31f62ebf7823",
+      "product_name": "MySuper Passive Balanced",
+      "pui": "43905581638357",
+      "relationship_id": "rel-de8755be5a575ddbb95347df3e4e4b62",
+      "review_status": "verified",
+      "rse_entity_id": "ent-eb4579e7e496544d8bce630cec59bdae",
+      "rse_name": "OneSuper",
+      "rse_registration": "R1001341"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-f96c64fad99e5fd7a073d8ca0ebfdf13",
+      "product_name": "AustralianSuper MySuper",
+      "pui": "65714394898856",
+      "relationship_id": "rel-62f0f3310ee05eb881806d3c4fdb78d9",
+      "review_status": "verified",
+      "rse_entity_id": "ent-3987d1702e27584bb62699e870eb1202",
+      "rse_name": "AustralianSuper",
+      "rse_registration": "R1001693"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-b06e73c327a6553f9bbdfb65f6e9a616",
+      "product_name": "UniSuper Balanced",
+      "pui": "91385943850448",
+      "relationship_id": "rel-96f5ca9621a85a97a0f4c3e745f957b6",
+      "review_status": "verified",
+      "rse_entity_id": "ent-724d3eda702b54d89f0acbe508241bc2",
+      "rse_name": "Unisuper",
+      "rse_registration": "R1001716"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-250dde6c09ec5dc1aa7874ef9f741aa2",
+      "product_name": "AMIST MySuper",
+      "pui": "28342064803589",
+      "relationship_id": "rel-cb30f35b6c6f5b9184c746b7f7e5861c",
+      "review_status": "verified",
+      "rse_entity_id": "ent-44727679308d5b5c851b8d47a6b6f362",
+      "rse_name": "Australian Meat Industry Superannuation Trust",
+      "rse_registration": "R1001778"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-fad24168fe8c5ca8a27ff15cd2205a24",
+      "product_name": "Balanced (MySuper)",
+      "pui": "74559365913178",
+      "relationship_id": "rel-55dd839c0b9d581890473431e6168514",
+      "review_status": "verified",
+      "rse_entity_id": "ent-400b9388c0ab5bd68d10051aef70dc53",
+      "rse_name": "CareSuper",
+      "rse_registration": "R1004373"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-9d4e81a2d403555bbfaa7ab8e1f1dc6e",
+      "product_name": "HESTA MySuper",
+      "pui": "64971749321585",
+      "relationship_id": "rel-ae3519af6ca053449d91c8d82f9ea0fe",
+      "review_status": "verified",
+      "rse_entity_id": "ent-b4834be8f66c50bcaf1abbd8081d04b4",
+      "rse_name": "HESTA",
+      "rse_registration": "R1004489"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-ed62dab915a959bcba68edc934c1b079",
+      "product_name": "PSSap MySuper Balanced",
+      "pui": "65127917725842",
+      "relationship_id": "rel-69e23e1d16e05dd486a7c82f2dd166c1",
+      "review_status": "verified",
+      "rse_entity_id": "ent-3e601a6b47a85899876bc40bfb480267",
+      "rse_name": "Public Sector Superannuation Accumulation Plan",
+      "rse_registration": "R1004601"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-b5318182de0f5042a08bea73c3d2fac7",
+      "product_name": "Balanced (accumulation)",
+      "pui": "49633667743656",
+      "relationship_id": "rel-6d8452954d375689b4fb0345312d6982",
+      "review_status": "verified",
+      "rse_entity_id": "ent-cf34eee0d1405cd3a0ebe64ce24418ec",
+      "rse_name": "Australian Ethical Retail Superannuation Fund",
+      "rse_registration": "R1004731"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-0863eb0cbddc5063bd981e8b870c3818",
+      "product_name": "MySuper Lifecycle",
+      "pui": "53226460365073",
+      "relationship_id": "rel-3e366fea90925e7fa3ea4bd182b1b756",
+      "review_status": "verified",
+      "rse_entity_id": "ent-bcd7f0dfed685aeebd414847b870615c",
+      "rse_name": "Aware Super",
+      "rse_registration": "R1005134"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-edbf06a4507b5d819748d91586433c92",
+      "product_name": "BUSSQ MySuper",
+      "pui": "85571332201413",
+      "relationship_id": "rel-35f93d21a07a5c1c81c54d92386461cb",
+      "review_status": "verified",
+      "rse_entity_id": "ent-55e61ceb8c585d2eaff4ff7d525c9369",
+      "rse_name": "Building Unions Superannuation Scheme (Queensland)",
+      "rse_registration": "R1055870"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-7341abb68e215d659c8aaa97ddd29ae7",
+      "product_name": "FirstChoice Employer Super",
+      "pui": "26458298557013",
+      "relationship_id": "rel-c373a3dc512c5f71a6fcc516d2820912",
+      "review_status": "verified",
+      "rse_entity_id": "ent-678f44b0e3c95effb9681ccfb129910b",
+      "rse_name": "Colonial First State FirstChoice Superannuation Trust",
+      "rse_registration": "R1056150"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-0dc5080478b75040983e8c875e0de99f",
+      "product_name": "AFLPA & AFL Industry MySuper",
+      "pui": "78421957449083",
+      "relationship_id": "rel-d093687253ba568797266b4282a2f87b",
+      "review_status": "verified",
+      "rse_entity_id": "ent-cf7b33c2600355fb949aa90a841ffc86",
+      "rse_name": "AMP Super Fund",
+      "rse_registration": "R1056433"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-65ded6930c1353c397f743f73f244bdb",
+      "product_name": "AMP MySuper No.3",
+      "pui": "78421957449538",
+      "relationship_id": "rel-d646328e6d105133b84f7525b8c8a984",
+      "review_status": "verified",
+      "rse_entity_id": "ent-cf7b33c2600355fb949aa90a841ffc86",
+      "rse_name": "AMP Super Fund",
+      "rse_registration": "R1056433"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-ccf15155f3285f0ca13ed5afb0af61eb",
+      "product_name": "Water Corporation MySuper",
+      "pui": "78421957449725",
+      "relationship_id": "rel-a35702c4ff725f2a91eac3ac4cd68846",
+      "review_status": "verified",
+      "rse_entity_id": "ent-cf7b33c2600355fb949aa90a841ffc86",
+      "rse_name": "AMP Super Fund",
+      "rse_registration": "R1056433"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-f629d292a156599c861af2ef991f31df",
+      "product_name": "MySuper Balanced",
+      "pui": "60346078879190",
+      "relationship_id": "rel-5fdc3ed20ce25445b94552f373f3767b",
+      "review_status": "verified",
+      "rse_entity_id": "ent-f41b50a889d95068b8c19952207617c8",
+      "rse_name": "legalsuper",
+      "rse_registration": "R1056501"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-b5cf5d1fe04c533a9d4e6d7390dab552",
+      "product_name": "Default Lifecycle",
+      "pui": "16457520308485",
+      "relationship_id": "rel-2d1334b7dde0531fa5ab618afbe8cf2e",
+      "review_status": "verified",
+      "rse_entity_id": "ent-743a5e3b8e0251419de8b56f4b3bda60",
+      "rse_name": "Team Superannuation Fund",
+      "rse_registration": "R1056563"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-8b8dbae6c56e5e9086b785799030dd5e",
+      "product_name": "Tailored MySuper - Lutheran Superannuation",
+      "pui": "19905422981019",
+      "relationship_id": "rel-b8a78a4d64175979af68a93c192cc978",
+      "review_status": "verified",
+      "rse_entity_id": "ent-66113323692853fbb8cad9404b8f1633",
+      "rse_name": "Mercer Super Trust",
+      "rse_registration": "R1067088"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Material Goodwill",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-2d3155ec23355792827543a7bdb85fc4",
+      "product_name": "Virgin Money MySuper",
+      "pui": "19905422981031",
+      "relationship_id": "rel-6d73c833b3c85ef580028267e7152bb9",
+      "review_status": "verified",
+      "rse_entity_id": "ent-66113323692853fbb8cad9404b8f1633",
+      "rse_name": "Mercer Super Trust",
+      "rse_registration": "R1067088"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-f9c0ff73c2ae586dacc485eddcaba8e3",
+      "product_name": "Mercer Tailored (CRG) MySuper",
+      "pui": "19905422981236",
+      "relationship_id": "rel-3f58739bb64c58dbb0a4667524b3d4e3",
+      "review_status": "verified",
+      "rse_entity_id": "ent-66113323692853fbb8cad9404b8f1633",
+      "rse_name": "Mercer Super Trust",
+      "rse_registration": "R1067088"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-f85444151f365d7cb4694c46acd38a04",
+      "product_name": "Mercer SmartPath",
+      "pui": "19905422981252",
+      "relationship_id": "rel-a028298c2b4f50eabfa7896e4cbe0ae0",
+      "review_status": "verified",
+      "rse_entity_id": "ent-66113323692853fbb8cad9404b8f1633",
+      "rse_name": "Mercer Super Trust",
+      "rse_registration": "R1067088"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-a150e89d98fe5d6f9bd01c19796fcb1b",
+      "product_name": "Mercer WGSP MySuper",
+      "pui": "19905422981588",
+      "relationship_id": "rel-b1b420d1ed8450f5b8a333ba3969c041",
+      "review_status": "verified",
+      "rse_entity_id": "ent-66113323692853fbb8cad9404b8f1633",
+      "rse_name": "Mercer Super Trust",
+      "rse_registration": "R1067088"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-7487f819c35b5e258a23970228acc0dc",
+      "product_name": "Macquarie Group Superannuation MySuper Product",
+      "pui": "19905422981705",
+      "relationship_id": "rel-c3b27dcf79525f70a640f46e8604d063",
+      "review_status": "verified",
+      "rse_entity_id": "ent-66113323692853fbb8cad9404b8f1633",
+      "rse_name": "Mercer Super Trust",
+      "rse_registration": "R1067088"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-7280771753805dc7ae35203572ebcd5a",
+      "product_name": "Mercer Santos MySuper",
+      "pui": "19905422981977",
+      "relationship_id": "rel-0c82015c2c165e73a04d7ab64dd69301",
+      "review_status": "verified",
+      "rse_entity_id": "ent-66113323692853fbb8cad9404b8f1633",
+      "rse_name": "Mercer Super Trust",
+      "rse_registration": "R1067088"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-a0bd679c2eb551beb8bd36d64874efba",
+      "product_name": "First Super MySuper",
+      "pui": "56286625181006",
+      "relationship_id": "rel-4b5479c8eaf7542d9d501820af845fd2",
+      "review_status": "verified",
+      "rse_entity_id": "ent-23cab1058dbf5544b840b040180666fd",
+      "rse_name": "First Super",
+      "rse_registration": "R1067385"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-1dd6e5b80978533ba83c93e364ce4ecb",
+      "product_name": "QSuper Lifetime",
+      "pui": "60905115063050",
+      "relationship_id": "rel-9b2aeaf0218957689564fe2d993ba447",
+      "review_status": "verified",
+      "rse_entity_id": "ent-7367fdb907b453e1aa276e9fdf2c4b6c",
+      "rse_name": "Australian Retirement Trust",
+      "rse_registration": "R1073034"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Material Goodwill",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-bcc2e81200fb55a8a3b5ddcf4d016966",
+      "product_name": "Super Savings_Lifecycle Investment Strategy",
+      "pui": "60905115063256",
+      "relationship_id": "rel-7a53c7bbb5fc51aebb361a6c36cbbc28",
+      "review_status": "verified",
+      "rse_entity_id": "ent-7367fdb907b453e1aa276e9fdf2c4b6c",
+      "rse_name": "Australian Retirement Trust",
+      "rse_registration": "R1073034"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-c9a0b4c23cd9532592a159ff80eaa81e",
+      "product_name": "Essential Super",
+      "pui": "56601925435969",
+      "relationship_id": "rel-c0af25f842ce5407b51b51d6e475c1c4",
+      "review_status": "verified",
+      "rse_entity_id": "ent-e3cb497be1235eb6ac212611467f5357",
+      "rse_name": "Essential Super",
+      "rse_registration": "R1075199"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-3cfcc4d627765200b951ecded3d47756",
+      "product_name": "ADF MySuper",
+      "pui": "90302247344958",
+      "relationship_id": "rel-bfb7a4c2cbaf5518b8fa7f4d10cef5fc",
+      "review_status": "verified",
+      "rse_entity_id": "ent-93544203ff195e3f863222796aa00a5b",
+      "rse_name": "Australian Defence Force Superannuation Scheme",
+      "rse_registration": "R1077063"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Large Employer",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-bcea1ff402e053c6a9b9dfce74004f51",
+      "product_name": "NAB Staff MySuper",
+      "pui": "70732426024770",
+      "relationship_id": "rel-ddef08e009ba5f0c9673b93aaaab9ca1",
+      "review_status": "verified",
+      "rse_entity_id": "ent-00f2fd1e889a59a8909c5a7d0e8dcfc8",
+      "rse_name": "MLC Super Fund",
+      "rse_registration": "R1077223"
+    },
+    {
+      "as_of": "2026-09-07",
+      "confidence": "high",
+      "mysuper_product_type": "Generic",
+      "predicate": "OFFERS",
+      "product_entity_id": "ent-12d9d9bf0ac65e93bf2f5ba1eff80c6f",
+      "product_name": "MySuper",
+      "pui": "70732426024883",
+      "relationship_id": "rel-bddacbd998b05c128be456b3ccb994c7",
+      "review_status": "verified",
+      "rse_entity_id": "ent-00f2fd1e889a59a8909c5a7d0e8dcfc8",
+      "rse_name": "MLC Super Fund",
+      "rse_registration": "R1077223"
+    }
+  ],
+  "products": [
+    {
+      "canonical_name": "Default Lifecycle",
+      "entity_id": "ent-b5cf5d1fe04c533a9d4e6d7390dab552",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "16457520308485",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Tailored MySuper - Lutheran Superannuation",
+      "entity_id": "ent-8b8dbae6c56e5e9086b785799030dd5e",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "19905422981019",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Virgin Money MySuper",
+      "entity_id": "ent-2d3155ec23355792827543a7bdb85fc4",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "19905422981031",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Mercer Tailored (CRG) MySuper",
+      "entity_id": "ent-f9c0ff73c2ae586dacc485eddcaba8e3",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "19905422981236",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Mercer SmartPath",
+      "entity_id": "ent-f85444151f365d7cb4694c46acd38a04",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "19905422981252",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Mercer WGSP MySuper",
+      "entity_id": "ent-a150e89d98fe5d6f9bd01c19796fcb1b",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "19905422981588",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Macquarie Group Superannuation MySuper Product",
+      "entity_id": "ent-7487f819c35b5e258a23970228acc0dc",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "19905422981705",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Mercer Santos MySuper",
+      "entity_id": "ent-7280771753805dc7ae35203572ebcd5a",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "19905422981977",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "LGIASuper MySuper",
+      "entity_id": "ent-8816d8faddb45f09975e2a419d7a79cf",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "23053121564638",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Active Super Lifestage Product",
+      "entity_id": "ent-2ec92c0696225dab8e7e9c1059eedf44",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "24496637884287",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Vision MySuper",
+      "entity_id": "ent-fc74d38cf5ea5bb4b1dcaeb3d4a0186f",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "24496637884417",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "FirstChoice Employer Super",
+      "entity_id": "ent-7341abb68e215d659c8aaa97ddd29ae7",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "26458298557013",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Vanguard MySuper",
+      "entity_id": "ent-90a847f96e4d552ebcd187c2e489be80",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "27923449966549",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "AMIST MySuper",
+      "entity_id": "ent-250dde6c09ec5dc1aa7874ef9f741aa2",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "28342064803589",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Equipsuper MySuper",
+      "entity_id": "ent-e831c3babc365857a7eb29f3b2914fef",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "33813823017672",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "MyCatholicSuper",
+      "entity_id": "ent-f73183a91e90549c9ea4b17a18ef02d7",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "33813823017752",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "MySuper Passive Balanced",
+      "entity_id": "ent-f4a1ea171f0b55cbb13a31f62ebf7823",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "43905581638357",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Balanced (accumulation)",
+      "entity_id": "ent-b5318182de0f5042a08bea73c3d2fac7",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "49633667743656",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "MySuper Lifecycle",
+      "entity_id": "ent-0863eb0cbddc5063bd981e8b870c3818",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "53226460365073",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "First Super MySuper",
+      "entity_id": "ent-a0bd679c2eb551beb8bd36d64874efba",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "56286625181006",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Essential Super",
+      "entity_id": "ent-c9a0b4c23cd9532592a159ff80eaa81e",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "56601925435969",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Bendigo MySuper",
+      "entity_id": "ent-f125fa0e6478590b93710f492bcef037",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "57526653420603",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "MySuper Balanced",
+      "entity_id": "ent-f629d292a156599c861af2ef991f31df",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "60346078879190",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "MySuper",
+      "entity_id": "ent-d5674fba708c57bc942c78f041a8d400",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "60562335823668",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "QSuper Lifetime",
+      "entity_id": "ent-1dd6e5b80978533ba83c93e364ce4ecb",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "60905115063050",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Super Savings_Lifecycle Investment Strategy",
+      "entity_id": "ent-bcc2e81200fb55a8a3b5ddcf4d016966",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "60905115063256",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "ANZ Smart Choice Super for QBE Management Services Pty Ltd and their employees",
+      "entity_id": "ent-b0617ec9ab535d3bbee360158a2138de",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "61808189263065",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "ANZ Smart Choice Super for employers and their employees",
+      "entity_id": "ent-e696063b5a1e5288ae6fbc48a5e3b561",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "61808189263840",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "REST Super",
+      "entity_id": "ent-ae97581927965a7493d61739b2a65198",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "62653671394831",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "HESTA MySuper",
+      "entity_id": "ent-9d4e81a2d403555bbfaa7ab8e1f1dc6e",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "64971749321585",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "PSSap MySuper Balanced",
+      "entity_id": "ent-ed62dab915a959bcba68edc934c1b079",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "65127917725842",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "AustralianSuper MySuper",
+      "entity_id": "ent-f96c64fad99e5fd7a073d8ca0ebfdf13",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "65714394898856",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Balanced option",
+      "entity_id": "ent-cd08d821d5035ebaa4c422264d9575a3",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "68657495890198",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "smartMonday Lifecycle",
+      "entity_id": "ent-12cfd82f2a05514584cfcf817affd885",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "68964712340051",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "NAB Staff MySuper",
+      "entity_id": "ent-bcea1ff402e053c6a9b9dfce74004f51",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "70732426024770",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "MySuper",
+      "entity_id": "ent-12d9d9bf0ac65e93bf2f5ba1eff80c6f",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "70732426024883",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "IOOF MySuper",
+      "entity_id": "ent-498092cab8dc58b58372b1595a3849f7",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "70815369818036",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "NESS MySuper",
+      "entity_id": "ent-181052bedac25462898cfe4a4fd94807",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "72229227691044",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Diversified (MySuper)",
+      "entity_id": "ent-480f66c9c90757d28048ac001c79401d",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "73549180515789",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Balanced (MySuper)",
+      "entity_id": "ent-fad24168fe8c5ca8a27ff15cd2205a24",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "74559365913178",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Growth (Cbus MySuper)",
+      "entity_id": "ent-b310816d9bf65b40963b481bbc73c857",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "75493363262473",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Balanced",
+      "entity_id": "ent-159933eed0765cb3b719f4d9d093829e",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "76641658449129",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "AFLPA & AFL Industry MySuper",
+      "entity_id": "ent-0dc5080478b75040983e8c875e0de99f",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "78421957449083",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "AMP MySuper No.3",
+      "entity_id": "ent-65ded6930c1353c397f743f73f244bdb",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "78421957449538",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "Water Corporation MySuper",
+      "entity_id": "ent-ccf15155f3285f0ca13ed5afb0af61eb",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "78421957449725",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "ANZ Staff MySuper",
+      "entity_id": "ent-4db720e7fda15881b0d476804ffe7730",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "83810127567770",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "BUSSQ MySuper",
+      "entity_id": "ent-edbf06a4507b5d819748d91586433c92",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "85571332201413",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "GoalTracker",
+      "entity_id": "ent-44717523ab7758c5b876a6e8d40ecff9",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "89384753567742",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "ADF MySuper",
+      "entity_id": "ent-3cfcc4d627765200b951ecded3d47756",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "90302247344958",
+      "review_status": "verified"
+    },
+    {
+      "canonical_name": "UniSuper Balanced",
+      "entity_id": "ent-b06e73c327a6553f9bbdfb65f6e9a616",
+      "entity_subtypes": [
+        "mysuper_product"
+      ],
+      "entity_type": "product",
+      "pui": "91385943850448",
+      "review_status": "verified"
+    }
+  ],
+  "report_id": "apra-mysuper-products-2026-09-07",
+  "report_version": "0.1.0",
+  "scope_id": "apra-mysuper-rses-2026-09-07",
+  "semantic_boundary": {
+    "entity_subtype": "mysuper_product",
+    "entity_type": "product",
+    "identifier_system": "apra_product_unique_identifier",
+    "predicate": "OFFERS",
+    "trustee_relationship": "No direct trustee-to-product responsibility is asserted from worksheet adjacency alone.",
+    "validity": "Current as of the APRA extract date; no authorisation commencement date is inferred."
+  },
+  "source": {
+    "sha256": "f6370e6781be9b8d1e9c31feb77d0aaf31af2f28242f7efa06ae5067609e5740",
+    "snapshot_id": "snap-f6370e6781be9b8d1e9c31feb77d0aaf",
+    "storage_path": "raw/src-apra-super-register/2026/09/f6/f6370e6781be9b8d1e9c31feb77d0aaf31af2f28242f7efa06ae5067609e5740.xlsx",
+    "worksheet": "MySuper Products!A1:I51"
+  }
+}

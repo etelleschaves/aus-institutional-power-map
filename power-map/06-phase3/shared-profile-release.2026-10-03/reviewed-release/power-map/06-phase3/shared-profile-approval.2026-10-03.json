@@ -1,0 +1,65 @@
+{
+  "version": "0.1.0",
+  "status": "approved_local_shared_renderer",
+  "recorded_at": "2026-10-03 17:57:38 UTC",
+  "authorization_quote": "yes let's do it",
+  "approval_origin": "explicit_user_authorization",
+  "scope": {
+    "adapter_keys": [
+      "apra",
+      "accc"
+    ],
+    "snapshot_date": "2026-10-01",
+    "new_app_path": "power-map/apps/institutional-profiles",
+    "preserve_original_apps_and_sealed_releases": true
+  },
+  "preserved_predecessors": [
+    {
+      "path": "power-map/06-phase3/apra-profile-release.2026-10-03/apra-profile-release-lock.json",
+      "sha256": "cdd8f506214d4eab495db8f386533dcebf1d2fa64c10ac520ad5d5883f0f4017"
+    },
+    {
+      "path": "power-map/06-phase3/accc-profile-release.2026-10-03/accc-profile-release-lock.json",
+      "sha256": "113e282f4fce1e2aca29cb18a8878a38b1b900c685641856109926194c6ad94b"
+    },
+    {
+      "path": "power-map/06-phase3/accc-profile-release.2026-10-03/Reusable_template_assessment.md",
+      "sha256": "1228202f6f800afd7aa62d28a591fe8ae062209f35fe23ffa47ebc2da3e652db"
+    }
+  ],
+  "source_models": [
+    {
+      "key": "apra",
+      "path": "power-map/apps/institutional-profile/data/apra-profile.v0.1.0.json",
+      "sha256": "65c46bac03d783408372f93c2fb203e835eeb6926a6462e51610a1ec5ebdce55"
+    },
+    {
+      "key": "accc",
+      "path": "power-map/apps/accc-institutional-profile/data/accc-profile.v0.1.0.json",
+      "sha256": "ca93fb8c22a87af12e157e263dcf71f23453d5db891f6dc9f4a68a0d6cf33714"
+    }
+  ],
+  "authorized": [
+    "shared_offline_renderer",
+    "two_explicit_adapters",
+    "lossless_fixture_parity",
+    "row_by_row_browser_acceptance",
+    "agent_assisted_P_review",
+    "local_preview",
+    "successor_roadmap_update"
+  ],
+  "not_authorized": [
+    "canonical_write",
+    "identity_merge",
+    "new_parent_edge",
+    "held_record_release",
+    "new_population",
+    "source_acquisition",
+    "rewrite_original_apps_or_packets",
+    "hosted_registration",
+    "HTTP_deployment",
+    "MCP_activation",
+    "publication"
+  ],
+  "independent_human_review_asserted": false
+}

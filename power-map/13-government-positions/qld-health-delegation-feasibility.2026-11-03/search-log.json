@@ -1,0 +1,58 @@
+{
+  "observed_on": "2026-11-03",
+  "search_scope": "Bounded indexed-web discovery plus selected public source opens/finds. Not exhaustive inventories, full-text corpus or all disclosure-log attachments.",
+  "queries": [
+    "site.health.qld.gov.au \"delegation\" \"chief executive\" \"instrument\"",
+    "site.health.qld.gov.au \"delegations\" \"decision\" \"Hospital\"",
+    "site.oic.qld.gov.au \"Hospital\" \"instrument of delegation\"",
+    "\"Hospital and Health\" \"delegations\" \"manual\" filetype:pdf",
+    "site.qirc.qld.gov.au \"Hospital\" \"delegation\" \"instrument\"",
+    "\"Hospital and Health\" \"instrument of delegation\" Queensland",
+    "site.queenslandjudgments.com.au \"health\" \"delegation\" \"2022\"",
+    "site.health.qld.gov.au \"delegations\" \"Intranet\"",
+    "\"Children’s Health Queensland\" \"delegations\" \"decision\"",
+    "\"Hospital\" \"delegation\" \"site:queenslandjudgments.com.au\"",
+    "\"Metro North\" \"Instrument of Delegation\"",
+    "\"McCloskey\" \"2023\" \"360\" \"qirc.qld.gov.au\"",
+    "\"Children\" \"Health\" \"Delegations Manual\" \"2.05\"",
+    "\"Children’s Health Queensland\" \"delegations\" filetype:pdf",
+    "McCloskey QIRC 360 2023 decision [domain filters: qirc.qld.gov.au, queenslandjudgments.com.au, archive.sclqld.org.au]",
+    "\"McCloskey\" \"qirc\" \"pdf\"",
+    "\"Children\" \"Health\" \"HR\" \"delegations\" site:childrens.health.qld.gov.au",
+    "\"McCloskey v State of Queensland\"",
+    "\"Children’s Health Queensland Human Resources Delegations Manual\"",
+    "\"Health Employment Directive\" \"12/21\" site:health.qld.gov.au"
+  ],
+  "selection": "Secondary search hits located the case citation; findings rely on the opened primary judgment. Broad leads including Metro North archive catalogue, generic standards and unrelated jurisdictions were not treated as instruments.",
+  "source_ids_opened": [
+    "QLD-S1",
+    "QLD-S2",
+    "QLD-S3",
+    "QLD-S4"
+  ],
+  "manual_result": "No executed CHQ instrument or event-effective manual located in these searches.",
+  "failed_web_opens": [
+    {
+      "url": "https://www.qirc.qld.gov.au/decisions",
+      "outcome": "tool reported URL inaccessible; HTTP status not supplied"
+    },
+    {
+      "url": "https://human-rights-case-notes.project.uq.edu.au/s/home/item?Search=&property%5B0%5D%5Bproperty%5D=36&property%5B0%5D%5Btext%5D=Children%E2%80%99s+Health+Queensland+Human+Resources+Delegations+Manual&property%5B0%5D%5Btype%5D=sw",
+      "outcome": "tool reported URL inaccessible; HTTP status not supplied"
+    },
+    {
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/2021-12-08/act-2011-032",
+      "outcome": "tool reported URL inaccessible; HTTP status not supplied; event-date law unresolved"
+    }
+  ],
+  "pdf_review": "Text inspected. Screenshot attempts for QLD-S2 pp1 and3 returned references without inspectable images; no successful visual review recorded.",
+  "stopping_condition_met": "Specific evidence gap identified; no full chain claimed.",
+  "no_actions": [
+    "No JACS request or alternate-route attempt",
+    "No internal QHEPS access",
+    "No outreach or RTI submission",
+    "No person directory",
+    "No upload or source archival",
+    "No ACT exercise search"
+  ]
+}

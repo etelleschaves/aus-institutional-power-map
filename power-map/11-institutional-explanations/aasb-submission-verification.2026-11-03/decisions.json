@@ -1,0 +1,81 @@
+{
+  "recorded_on": "2026-11-03",
+  "approval_actor": "assistant_acting_under_delegated_authority",
+  "delegating_actor": "user",
+  "individual_user_review": false,
+  "independent_review": false,
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "holds_released": [],
+  "policy_adopted": false,
+  "catalogue_or_canonical_application": false,
+  "canonical_ids_allocated": [],
+  "blocked_routes_requested": 0,
+  "uploads": 0,
+  "external_communications": 0,
+  "authority_ref": {
+    "path": "power-map/00-governance/delegated-research-auto-approval.2026-11-03.json",
+    "sha256": "8cbddf319b47788b9d2c8956fea2ee32a94a5c8a817fbb6c7aa15ed542972ec4"
+  },
+  "prior_packet_ref": {
+    "path": "power-map/11-institutional-explanations/aasb-anzsic-board-decision.2026-11-03/verification.json",
+    "sha256": "d2e9b5f6dfd5a6b6337fda897a1e499ba9e1eea0d98c2bfa1409f8ff3e4574a9"
+  },
+  "document_refs": [
+    {
+      "path": "power-map/11-institutional-explanations/aasb-submission-verification.2026-11-03/README.md",
+      "sha256": "917fba5272080c7c3d12d8cfb85f3b0106aee4b2a9125f4172b288a50b1aef31"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/aasb-submission-verification.2026-11-03/sources.json",
+      "sha256": "53b28d1f1527a624a824b3163f12e78fb62c69be39a10f89c82e91f6cbd056b4"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/aasb-submission-verification.2026-11-03/comparison-status.json",
+      "sha256": "939f28a48f78d4abb3b3e9c29ed03422e6daa8ccc3b2273a2db8c7c4d4d25155"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/aasb-submission-verification.2026-11-03/search-log.json",
+      "sha256": "08674c1ae525acdae9f51e1bf1b10952aa988e179cfc932669cb1723aacc6cbb"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/aasb-submission-verification.2026-11-03/visual-review.json",
+      "sha256": "33dcf987d27155827501159bc8598c35e8367b5786337f3203b827dc301504e5"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/aasb-submission-verification.2026-11-03/next-step.json",
+      "sha256": "8093b3db7a999015c5ac9cd98f2603e47101070e976dfeb7060ac0fb71357918"
+    }
+  ],
+  "rows": [
+    {
+      "finding_id": "SV-F1",
+      "status": "accepted_bounded_research",
+      "scope": "Search-bounded provenance finding, not proof that the originals or a public crosswalk do not exist, and not proof either numbered letter is confidential.",
+      "rationale": "Direct inspection of public table and public cover memo supports limited provenance conclusion."
+    },
+    {
+      "finding_id": "SV-C20",
+      "status": "unresolved_not_accepted",
+      "scope": "Requested original comparison remains incomplete.",
+      "rationale": "Number-to-original mapping not established; do not guess."
+    },
+    {
+      "finding_id": "SV-C6",
+      "status": "unresolved_not_accepted",
+      "scope": "Requested original comparison remains incomplete.",
+      "rationale": "Number-to-original mapping not established; do not guess."
+    }
+  ]
+}

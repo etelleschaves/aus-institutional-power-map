@@ -1,0 +1,74 @@
+{
+  "record_kind": "bounded_research_review_receipt",
+  "recorded_on": "2026-10-05",
+  "status": "passed_for_reference_only_research_with_recorded_gaps",
+  "fully_resolved_cases": false,
+  "full_ndis_report_read": false,
+  "phase4_exit_passed": false,
+  "independent_human_signoff": false,
+  "predecessor": {
+    "path": "../research-exercise.2026-10-05/packet-lock.json",
+    "sha256": "8497e7c6964fdc7844f9f5ec36215aa9a70a72f9d6d9abcadd96452b2eed6ff9",
+    "read_only_validator": "passed",
+    "canonical_snapshot_sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483",
+    "existing_source_byte_checks_passed": 11,
+    "sealed_packet_modified": false
+  },
+  "research_outputs": {
+    "six_question_briefs": 2,
+    "yfys_original_submissions": 4,
+    "yfys_request_comparisons": 5,
+    "yfys_regulator_reported_implementation_records": 2,
+    "ndis_local_findings": 11,
+    "source_reference_records": 18,
+    "complete_stakeholder_coverage": false,
+    "causal_influence_established": false
+  },
+  "checks_completed": [
+    "Both JSON ledgers parsed successfully.",
+    "Source identifiers are unique within each ledger.",
+    "YFYS request, final-instrument and six-question evidence references resolve.",
+    "NDIS finding and six-question source and gap references resolve.",
+    "Both briefs address six questions without declaring every answer complete.",
+    "Two retained legal-source hashes match their recorded values.",
+    "Eleven local Markdown links resolved before this receipt was created; the receipt link is checked on final readback.",
+    "The predecessor validator passed, including its locked-file integrity and source-byte checks.",
+    "The ASIC follow-up is labelled retrospective, and NDIS earlier/later evidence is not substituted for the missing July version.",
+    "Requests, final-text comparisons, official announcements and observed-action reports remain distinct."
+  ],
+  "software_regression": "No application or service code was changed; no new software regression suite is claimed.",
+  "source_inspection": {
+    "remote_pdfs": "Selected relevant extracted text and surrounding qualifications were inspected. Failed rendering attempts are logged in the case ledgers; no remote PDF visual verification is claimed.",
+    "yfys_submissions": "Four original Treasury-hosted submissions inspected by a research assistant and selected material checked by the primary assistant.",
+    "asic_review": "Primary assistant inspected the retrospective report's sample, notice, contact-detail and corrective-action passages. Underlying member notices and trustee websites were not inspected.",
+    "ndis": "Research assistants inspected the listed historical authority, review, original AHPA submission and related sources. Primary assistant additionally checked the report recommendation and reasoning, AHPA recommendations and official extension notice.",
+    "local_legal_visual_checks": {
+      "act_pdf_pages": [21, 24, 26, 32],
+      "regulation_pdf_pages": [9, 15, 16],
+      "method": "Poppler full-page renders inspected by primary assistant",
+      "new_pdf_authored": false
+    },
+    "layout_limit": "Markdown content was read back. No rendered application or document-layout acceptance is claimed."
+  },
+  "peer_review": {
+    "reviewer_type": "separate_assistant",
+    "scope": "Both briefs and ledgers: date roles, source attribution, interpretation limits and no causal or canonical promotion",
+    "blocking_findings": 0,
+    "visual_source_certification": false,
+    "human_P_approval": false
+  },
+  "unchanged_boundaries": {
+    "canonical_writes": 0,
+    "staging_writes": 0,
+    "identity_merges": 0,
+    "new_source_archives": 0,
+    "source_downloads": 0,
+    "source_hold_releases": 0,
+    "external_contacts": 0,
+    "application_deployments": 0,
+    "mcp_changes": false,
+    "ontology_changes": false,
+    "waterloo_enquiries_sent": false
+  },
+  "next_step": "Design the small shared local case format against both briefs, keeping unresolved evidence visible. No canonical import or MCP deployment is a prerequisite or authorized by this receipt."
+}

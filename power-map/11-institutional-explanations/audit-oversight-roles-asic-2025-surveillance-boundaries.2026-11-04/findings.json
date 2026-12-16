@@ -1,0 +1,146 @@
+{
+  "research_only": true,
+  "original_agenda_section": "26.1;13",
+  "bounded_question": "How do oversight, standard setting and ASIC\u2019s FY2024\u201325 audit surveillance differ, and what do reported findings establish?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/cpa-historical-framework-act-sa-notifications.2026-11-04/findings.json",
+    "sha256": "8db4e0befc78da3520c20e226ae59a6e73d535c02e3a33121cd167c2085f1946"
+  },
+  "rows": [
+    {
+      "id": "AO1",
+      "finding": "FRC\u2019s page describes broad oversight and advice while distinguishing direction or veto of a particular standard.",
+      "anchor_ids": [
+        "FRC-role",
+        "FRC-time"
+      ],
+      "qualification": "Attributed role account only. Mixed-age body/banner prevents current 2026 or historically applicable 2025 legal/holder certification; no actual direction or influence inferred.",
+      "claim_type": "attributed_oversight_boundary"
+    },
+    {
+      "id": "AO2",
+      "finding": "AUASB\u2019s dated 2023 submission distinguishes its standards role from ASIC compliance regulation and separates auditing from other-purpose assurance standards\u2019 legal effect.",
+      "anchor_ids": [
+        "AUASB-role",
+        "program-role"
+      ],
+      "qualification": "Original Acts/standards and continuity to 2025/2026 were not verified. The published submission is not adopted policy or evidence a standard was followed.",
+      "claim_type": "dated_standard_setter_regulator_roles"
+    },
+    {
+      "id": "AO3",
+      "finding": "REP819 separates the company-only 10 files/eight firms from the wider 15 files/nine firms including five RSEs.",
+      "anchor_ids": [
+        "cohorts",
+        "made-agreed",
+        "publication"
+      ],
+      "qualification": "Released 31 October 2025; surveillance period 1 July 2024\u201330 June 2025. RSE findings reported separately. Do not combine units/cohorts or treat publication date as audit financial year.",
+      "claim_type": "cohort_and_period_distinction"
+    },
+    {
+      "id": "AO4",
+      "finding": "The 2024\u201325 company audit files were selected after financial-report concerns and reviewed at key audit areas.",
+      "anchor_ids": [
+        "risk-method"
+      ],
+      "qualification": "Not a random population sample or firm benchmark. No national audit-failure prevalence, whole-file assurance or causal outcome estimate calculated.",
+      "claim_type": "selection_and_denominator_limit"
+    },
+    {
+      "id": "AO5",
+      "finding": "ASIC distinguishes audit findings from proof of actual material misstatement and from other findings.",
+      "anchor_ids": [
+        "finding-types"
+      ],
+      "qualification": "Table 11 counts 1 no findings, 1 audit-only, 6 both and 2 other-only across 10 surveillances. Nine with any finding does not mean nine proven materially misstated reports or a population 90% failure rate. Text-only table review.",
+      "claim_type": "regulator_finding_not_misstatement"
+    },
+    {
+      "id": "AO6",
+      "finding": "ASIC reports comment forms, firm responses and proposed remediation, with one firm adding procedures in its current-year audit.",
+      "anchor_ids": [
+        "remediation"
+      ],
+      "qualification": "Attributed process account. No private comment form, underlying workpaper, completed plan or independent sustained improvement verified; a reported procedure does not prove effective remediation.",
+      "claim_type": "response_not_demonstrated_effectiveness"
+    },
+    {
+      "id": "AO7",
+      "finding": "ASIC\u2019s 18 entities/19 areas measure combines changes already made with changes agreed.",
+      "anchor_ids": [
+        "made-agreed",
+        "risk-method"
+      ],
+      "qualification": "Not 18 completed remediations, cash recovery or causal benefit. Individual financial reports and disclosure changes were not independently inspected.",
+      "claim_type": "mixed_action_status_not_completed_outcome"
+    },
+    {
+      "id": "AO8",
+      "finding": "ASIC describes external panel review of methods and a small anonymised findings sample; source age and internal wording variations remain limits.",
+      "anchor_ids": [
+        "panel",
+        "wording-variation",
+        "FRC-time"
+      ],
+      "qualification": "Panel account is not independent review of this packet or all private audit work. Preserve property/proprietary variation without resolving company identity/type. No current FRC/ASIC policy inferred from historical web body.",
+      "claim_type": "review_and_source_scope_limits"
+    },
+    {
+      "id": "AO9",
+      "finding": "Recommendation: retain oversight, standard setting, surveillance selection, finding category, response and implemented outcome as distinct research stages.",
+      "anchor_ids": [
+        "FRC-role",
+        "AUASB-role",
+        "cohorts",
+        "risk-method",
+        "finding-types",
+        "remediation",
+        "made-agreed"
+      ],
+      "qualification": "Assistant mode 2 recommendation only; no schema/policy adoption, identity allocation, legal certification, canonical application or hold release. No evidence that FRC caused these ASIC actions.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "report": "REP819",
+    "report_released": "2025-10-31",
+    "surveillance_start": "2024-07-01",
+    "surveillance_end": "2025-06-30",
+    "AUASB_submission_dated": "2023-10-05",
+    "FRC_body_mixed_age_not_current_certification": true,
+    "company_financial_reports_reviewed": 254,
+    "company_financial_reporting_surveillances": 22,
+    "company_audit_files": 10,
+    "company_audit_firms": 8,
+    "wider_company_RSE_files": 15,
+    "wider_company_RSE_firms": 9,
+    "RSE_files_separately_reported": 5,
+    "company_findings_counts": {
+      "none": 1,
+      "audit_only": 1,
+      "audit_and_other": 6,
+      "other_only": 2
+    },
+    "entities_made_or_agreed_changes": 18,
+    "areas_of_concern": 19,
+    "random_population_sample": false,
+    "finding_proves_actual_material_misstatement": false,
+    "all_changes_completed": false,
+    "property_proprietary_wording_variation_preserved": true,
+    "panel_small_sample_not_independent_packet_review": true
+  },
+  "stage_boundaries": {
+    "original_Acts_standards_or_current_historical_framework_verified": false,
+    "actual_FRC_direction_or_causal_influence_on_ASIC_verified": false,
+    "population_failure_rate_or_individual_material_misstatement_established": false,
+    "private_audit_files_or_full_remediation_effectiveness_verified": false,
+    "actual_payment_consumer_investor_benefit_or_causal_outcome_verified": false,
+    "canonical_identifier_allocated_or_schema_policy_adopted": false,
+    "canonical_application_or_hold_release": false
+  }
+}

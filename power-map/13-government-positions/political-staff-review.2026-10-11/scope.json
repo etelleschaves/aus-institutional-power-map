@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-11",
+  "status": "research_authorized_decisions_pending",
+  "authorization": "User accepted the recommendation to research a bounded Commonwealth political-staff pilot and prepare P recommendations for approval before application.",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "jurisdiction": "AU",
+  "family": "political_staff",
+  "selected_context_kinds": [
+    "ministerial_office",
+    "opposition_office",
+    "electorate_office"
+  ],
+  "maximum_contexts": 3,
+  "maximum_candidates_per_context": 6,
+  "selection_rule": "At most one source-scoped office context of each selected kind. Up to six candidate descriptions per context is an analyst ceiling, not a quota or government denominator. Current or historical descriptions may qualify, but their periods must remain separate; no composite current staffing inventory.",
+  "source_universe_rule": "Selected, explicitly bounded HTML sections only. Preserve exact titles and distinguish job titles, classification labels and organisational or office context. Reconcile all selected occurrences to proposed_addition, reuse, duplicate, defer or exclude. Generic staff classes and allocations remain control evidence, never positions.",
+  "exclusions": [
+    "Holder and contact fields",
+    "Private party employment",
+    "Departmental and parliamentary-service jobs reclassified by proximity",
+    "Generic salary bands or staffing allocations as actual positions",
+    "Inferred authority or reporting edges",
+    "National completeness and current establishment claims"
+  ],
+  "source_time_rule": "Observation, page publication/update, advertisement closing, historical experience periods and stated event dates remain distinct. Unknown values and all position validity/capacity fields stay null. A closed advertisement does not imply filled, abolished or continuing.",
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 661,
+    "new_position_ids_allocated": false,
+    "population_applied": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  }
+}

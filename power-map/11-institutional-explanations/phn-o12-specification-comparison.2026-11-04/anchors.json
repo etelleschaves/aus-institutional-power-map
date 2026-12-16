@@ -1,0 +1,86 @@
+{
+  "manual_rows": [
+    {
+      "id": "edition-links",
+      "source_id": "edition-page",
+      "locator": "Browser AX nodes 114\u2013130 (2025/2018 headings and PDF links), node 116 (2021\u201322 application), nodes 133\u2013136 (page label)",
+      "pdf_pages": [],
+      "analyst_observation": "Resolved exact original PDF targets; source page verified, not a hidden API or alternate recovery route.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "old-cover",
+      "source_id": "spec2018",
+      "locator": "Physical PDF p1; reader L1\u20134",
+      "pdf_pages": [
+        1
+      ],
+      "analyst_observation": "September 2018 cover label.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "old-O12",
+      "source_id": "spec2018",
+      "locator": "Physical PDF p66; reader L2461\u20132500",
+      "pdf_pages": [
+        66
+      ],
+      "analyst_observation": "Individual PHN annual reporting, active contracts without added lifecycle definition, Capable Organisations/commissioning-cycle outcome, count criterion, active numerator/total-executed denominator and initial output-only qualification.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "old-version",
+      "source_id": "spec2018",
+      "locator": "Physical PDF p70; reader L2620\u20132632",
+      "pdf_pages": [
+        70
+      ],
+      "analyst_observation": "Version 1.0 effective 1 July 2018; 1.1 effective 1 September 2018. This history lists other changes, not a full intervening amendment record.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "new-cover",
+      "source_id": "spec2025",
+      "locator": "Physical PDF p1; reader L0\u20135",
+      "pdf_pages": [
+        1
+      ],
+      "analyst_observation": "February 2025 document explicitly for the 2021\u201322 annual report.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "new-definition",
+      "source_id": "spec2025",
+      "locator": "Physical PDF pp49\u201350; reader L1894\u20131916",
+      "pdf_pages": [
+        49,
+        50
+      ],
+      "analyst_observation": "Adds explicit commenced/continuing/ceased within the financial year; changes theme/outcome to Addressing Needs/local needs. Original active-contract phrase remains.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "new-calculation",
+      "source_id": "spec2025",
+      "locator": "Physical PDF p50; reader L1917\u20131935",
+      "pdf_pages": [
+        50
+      ],
+      "analyst_observation": "Count criterion, data source, numerator/denominator and initial-output qualification retained; percentage presentation expressly says total contracts.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "new-version",
+      "source_id": "spec2025",
+      "locator": "Physical PDF pp52,55; reader L1970\u20132029,2141\u20132144",
+      "pdf_pages": [
+        52,
+        55
+      ],
+      "analyst_observation": "Version 1.1 stated through 2020\u201321 reports; 1.2 effective 1 September 2024 applies 2021\u201322 report, with O12 definition/theme/calculation changes recorded.",
+      "source_hash_bound": false
+    }
+  ],
+  "visual_review": [],
+  "scope": "Eight manually inspected source/page pairs across two PDFs; physical page numbers one-based, reader P indices zero-based. Browser edition page observed as accessibility text only."
+}

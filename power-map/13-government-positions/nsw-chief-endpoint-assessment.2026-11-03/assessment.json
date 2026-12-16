@@ -1,0 +1,142 @@
+{
+  "recorded_on": "2026-11-03",
+  "draft_ref": {
+    "path": "power-map/13-government-positions/nsw-chief-endpoint-options.2026-11-03/endpoint-policy-draft.json",
+    "sha256": "9b30664d1800d281f684b6fc2aa35182e1e3130c11c006e0c39ae100631a7de0"
+  },
+  "recommendation": "revise_before_considering_adoption",
+  "policy_adopted": false,
+  "current_baseline": "NSW-EP-A / existing external-identifier relationship rule",
+  "findings": [
+    {
+      "id": "EP-A1",
+      "topic": "Exact scope and type",
+      "disposition": "compatible_with_revisions",
+      "input_keys": [
+        "identity",
+        "vocabulary",
+        "readiness"
+      ],
+      "draft_safeguards": [
+        "EP-S2",
+        "EP-S3",
+        "EP-S5"
+      ],
+      "assessment": "Enforce the exact Local Court predecessor/successor pair in addition to office type and NSW jurisdiction; do not conflate body, office or person.",
+      "required_revision_or_boundary": "Split create and match paths; stop on potential existing matches rather than silently changing action."
+    },
+    {
+      "id": "EP-A2",
+      "topic": "Internal identifier lifecycle",
+      "disposition": "incomplete",
+      "input_keys": [
+        "identity",
+        "draft"
+      ],
+      "draft_safeguards": [
+        "EP-S4"
+      ],
+      "assessment": "Stable internal IDs can label reviewed entities but cannot establish identity.",
+      "required_revision_or_boundary": "Specify immutable decision-key allocation, uniqueness, collision handling and evidence-refresh deduplication; no IDs allocated during research."
+    },
+    {
+      "id": "EP-A3",
+      "topic": "Temporal claims",
+      "disposition": "incomplete",
+      "input_keys": [
+        "acceptance",
+        "assertions"
+      ],
+      "draft_safeguards": [
+        "EP-S6"
+      ],
+      "assessment": "LCF1 accepts a transition date only; lifecycle, relationship interval and source dates differ.",
+      "required_revision_or_boundary": "Decide interval conventions and each supported date claim separately; retain null where unresolved without implying currentness."
+    },
+    {
+      "id": "EP-A4",
+      "topic": "Evidence and assertion review",
+      "disposition": "incomplete",
+      "input_keys": [
+        "study",
+        "assertions",
+        "review_code"
+      ],
+      "draft_safeguards": [
+        "EP-S2",
+        "EP-S6"
+      ],
+      "assessment": "Endpoint and relationship propositions need precise source anchors and separate review; generic create writes verified.",
+      "required_revision_or_boundary": "Require an explicit evidence and assertion/review-state decision before any creation path; do not treat schema validity as substantive verification."
+    },
+    {
+      "id": "EP-A5",
+      "topic": "Drift and precommit failure",
+      "disposition": "compatible_not_implemented_for_pair",
+      "input_keys": [
+        "identity",
+        "draft"
+      ],
+      "draft_safeguards": [
+        "EP-S7",
+        "EP-S8"
+      ],
+      "assessment": "Exact manifests, live checks and atomicity fit baseline governance.",
+      "required_revision_or_boundary": "Demonstrate rollback and retry behaviour in a future authorized implementation; no such runtime tests occurred here."
+    },
+    {
+      "id": "EP-A6",
+      "topic": "Postcommit correction",
+      "disposition": "missing_release_detail",
+      "input_keys": [
+        "identity",
+        "assertions",
+        "postgres_schema"
+      ],
+      "draft_safeguards": [
+        "EP-S8"
+      ],
+      "assessment": "Transaction rollback does not undo committed errors; claim-correction policy does not automatically implement office/relationship correction.",
+      "required_revision_or_boundary": "Require dependency inventory, reviewed compensating correction, preserved history/receipts and query-behaviour verification; no delete/recreate shortcut or assumed backup restore."
+    },
+    {
+      "id": "EP-A7",
+      "topic": "Reviewer attribution",
+      "disposition": "requires_design_decision",
+      "input_keys": [
+        "authority",
+        "review_code",
+        "postgres_schema"
+      ],
+      "draft_safeguards": [
+        "EP-S9"
+      ],
+      "assessment": "Database methods human_create/human_match and generic code labels must not misrepresent delegated assistant review.",
+      "required_revision_or_boundary": "Reconcile method semantics and actual actor evidence explicitly; do not claim a new method is allowed or that schema change is already authorized."
+    },
+    {
+      "id": "EP-A8",
+      "topic": "Authority and release boundary",
+      "disposition": "research_can_continue",
+      "input_keys": [
+        "authority",
+        "identity",
+        "exception",
+        "draft"
+      ],
+      "draft_safeguards": [
+        "EP-S1",
+        "EP-S10"
+      ],
+      "assessment": "Research recommendation is authorized; current instructions exclude policy adoption, implementation and application.",
+      "required_revision_or_boundary": "Keep policy unchanged; obtain separate exact governance authorization only when adoption is actually sought. Continue read-only evidence preparation independently."
+    }
+  ],
+  "priority_revisions": [
+    "Exact pair plus separate create/match controls",
+    "Immutable identity-key lifecycle and truthful review attribution",
+    "Explicit temporal/evidence claim design",
+    "Postcommit correction/dependency procedure"
+  ],
+  "research_recommendation_only": true
+}

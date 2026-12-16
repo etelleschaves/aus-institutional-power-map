@@ -1,0 +1,180 @@
+{
+  "verified_on": "2026-10-05",
+  "batch_id": "government-positions-batch-06",
+  "status": "passed",
+  "validator_ok": true,
+  "tests": {
+    "original_spine": 27,
+    "batch_two": 20,
+    "batch_three": 62,
+    "batch_four": 73,
+    "batch_five": 103,
+    "batch_six": 164,
+    "total": 449,
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "batch_six_duration_seconds": 44.997
+  },
+  "parent_snapshots": {
+    "checks": [
+      {
+        "version": "spine.v0.1.0",
+        "checkedFiles": 9,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-02.2026-10-05",
+        "checkedFiles": 14,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-03.2026-10-05",
+        "checkedFiles": 12,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-04.2026-10-05",
+        "checkedFiles": 12,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-05.2026-10-05",
+        "checkedFiles": 13,
+        "all_ok": true
+      }
+    ],
+    "total_recorded_files": 60,
+    "all_recorded_hashes_unchanged": true
+  },
+  "canonical_hashes_unchanged": true,
+  "commonwealth_index_byte_identical": true,
+  "historical_jurisdiction_sample_byte_identical": true,
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "outreach_performed": false,
+  "mcp_deployed": false,
+  "counts": {
+    "positions": 276,
+    "identifiable_positions": 246,
+    "position_pools": 30,
+    "role_templates": 211,
+    "institutional_contexts": 128,
+    "sources": 205,
+    "added_positions": 17,
+    "added_sources": 25,
+    "selected_institutions": 7,
+    "institutions_deepened": 3,
+    "institutions_deferred": 4,
+    "parent_observations": 13,
+    "corroborated_labels": 7,
+    "unresolved_observations": 6,
+    "pdf_inspections": 3,
+    "sources_by_access": {
+      "html_read": 171,
+      "discovery_only": 11,
+      "unavailable": 20,
+      "pdf_read": 3
+    }
+  },
+  "review": {
+    "type": "assistant_checks_not_human_approval",
+    "result": "No blocking data-integration defect found. Same-route recheck caveats were made explicit. All new titles, physical PDF page mappings, receipt hashes and inherited object preservation were independently checked within this assistant workflow.",
+    "scope": [
+      "17 new office descriptions visually supported by the selected official PDF pages; no new holder, occupancy or reporting-edge records.",
+      "13 inherited-position observations accounted for exactly once: seven label corroborations, six unresolved. Existing records not replaced.",
+      "Three PDF receipt hashes matched downloaded temporary bytes. Pages and chart dates distinguish physical versus printed pagination.",
+      "Local schema 0.1.1 changes only schema_version and the pdf_read source access enum. PDF evidence checks precede the unpersisted legacy compatibility projection.",
+      "Independent data QA, full local validator run, 164 adversarial batch-six tests and all 285 prior tests.",
+      "All 60 earlier recorded file hashes and five canonical protected files unchanged. Two historical indexes copied byte-identically.",
+      "Markdown position, source, receipt and observation references checked against JSON. Final text read back."
+    ],
+    "caveats": [
+      "Not P or coworker approval, a legal-currentness audit or exhaustive office census.",
+      "Charts for four institutions remain visually unverified; no new roles adopted from those PDF routes.",
+      "Corroboration may re-read the same official URL; it is not necessarily independent-source confirmation.",
+      "PDF and PNG source bytes remain in temporary storage only; stored receipts do not constitute a permanent source archive.",
+      "Only recorded PDF pages were visually inspected. Offline tests check stored claims and invariants, not live source truth.",
+      "Role-template classifications and canonical identities remain provisional. Markdown layout was not rendered for visual QA."
+    ]
+  },
+  "source_byte_checks": {
+    "downloaded_pdfs_checked": 3,
+    "all_receipt_hashes_match": true,
+    "raw_pdf_or_images_in_vault_batch": false,
+    "local_temp_paths_required_for_validation": false
+  },
+  "readable_register_checks": {
+    "new_position_rows": 17,
+    "reconciliation_rows": 13,
+    "new_source_rows": 25,
+    "institution_rows": 7,
+    "pdf_receipt_rows": 3,
+    "all_references_match": true,
+    "markdown_read_back": true,
+    "rendered_layout_verified": false
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/Position_register.md",
+      "sha256": "68af87b435a90a78a7e93f6cac0bf34b6d37dd24d09b676a40ad47a5127c6d45"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/README.md",
+      "sha256": "422db3df8a4a89d73b9a0f229b70a3bf3974f96c1877c2f008a32a29486a278e"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/Reconciliation_register.md",
+      "sha256": "00e4113715d58ea172b773e82fa6e0ec5f9cff994a0fc735ea273821446e4aa8"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/Sources_and_gaps.md",
+      "sha256": "0553d0afa8bf4a7163cc57317d0b668d6b75c12addc882bb1eb87510293e8d93"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/batch-manifest.json",
+      "sha256": "dacf30d9627165d6bb138fecc4cedc8c547442f11b4f1c75333f888abb77748f"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/body-universe.json",
+      "sha256": "17198bce2d3090ee9caa192f0bf60a2a9ce18e8ae726a176103e1b4d160a7392"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/catalog.json",
+      "sha256": "edcc1236fbaa57aa73961d7d7db333366690429a827ce35e813c0110e54a636a"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/jurisdiction-sample.json",
+      "sha256": "a5e6fb52457992c3d76d950d2b8fa89c28acf0a54c2e1106029e581b4cc58250"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/research-nt.json",
+      "sha256": "418d3bc052dca6975f3ffb67228275236c1b0774e67383ce04276fb3869febf6"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/research-qld.json",
+      "sha256": "5f7f25e1a863c084470244cb7c474b194292277bb63278c1785615cbe84c29a2"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/research-south.json",
+      "sha256": "4cbb56deb976f269d10e5be12c1f3146e417cc336c666d56fffe145510535388"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/schema.json",
+      "sha256": "64898b6056d2afa21747e5f67d613bd2547510085191cf46190f4480f38c2ced"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/test_batch.py",
+      "sha256": "074cecf77e6d0764b590b4cf1f597acc97635e759cd1cbd18b3a152b2c987b54"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-06.2026-10-05/validate_batch.py",
+      "sha256": "4f9cfcff028e8bce1d3ae829f220b0bee3bbcce099eecff4850186694cfea0ab"
+    }
+  ]
+}

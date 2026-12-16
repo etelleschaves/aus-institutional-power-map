@@ -1,0 +1,13 @@
+# NBA: historical statutory and financial-authority framework
+
+The official [NBA Act body](https://www.legislation.gov.au/C2004A01114/2016-07-01/2016-07-01/text/original/epub/OEBPS/document_1/document_1.html), [PGPA Act body](https://www.legislation.gov.au/C2013A00123/2017-08-23/2017-08-23/text/1/epub/OEBPS/document_1/document_1.html) and [March 2025 Rule body](https://www.legislation.gov.au/F2014L00911/2025-03-15/2025-03-15/text/original/epub/OEBPS/document_1/document_1.html) were independently read. Nine qualified [findings](findings.json), including a labelled recommendation, were accepted by the assistant under mode 2. No individual user or independent review is claimed.
+
+The framework separates NBA management and Board advice, policy principles, arrangements/commitments, delegation, approval recording, special-account appropriation, execution and payment. Available powers do not prove actual instruments or transactions. Statutory reporting routes do not certify every narrative/KPI or establish clinical outcomes. The [original funding study](../nba-lifeblood-funding-supply.2026-11-03/README.md), including its $775.9m/$775.5m difference and unread variation, remains unchanged.
+
+Edition scope is explicit: NBA C09 and PGPA C04 are corroborated by official latest metadata/headers; C59 Rule is checked for the reported 27 March variation, not earlier FY approvals. The PGPA versions-list request was unavailable through the tool. The independently linked title/body were accessible. No denial is inferred, and the failed route was not retried. No actual delegation, approval record, operative policy instrument, account balance, quantitative appropriation or payment was verified.
+
+[Sources](sources.json), [anchors](anchors.json), [search log](search-log.json) and [process](process.json) record five queries, nine primary targets, eight substantive sources and fifteen HTML anchors. No captures, source bytes, extraction, PDFs or visual review. Subsidiary financial requirements and modifications were not exhaustively audited. No variation-PDF request, portal access, outreach or publication.
+
+[Decisions](decisions.json), [baseline](preservation-baseline.json) and [verification](verification.json) preserve 2,494 scoped protected files, 375 inherited handover links, all 11 holds and seven unsatisfied NSW gates. No canonical/catalogue/schema/queue/hold changes. Integrity checks are not a whole-workspace/live-database audit, legal opinion or independent transaction assurance.
+
+[Next step](next-step.json): integrate both packets. Any further execution/payment or funding reconciliation requires a concrete permitted primary lead; no explanation is manufactured from statutory authority.

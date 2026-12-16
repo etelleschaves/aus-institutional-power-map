@@ -1,0 +1,146 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site:remtribunal.gov.au \"2024\" \"annual\" \"parliament\"",
+    "site:remtribunal.gov.au \"2024\" \"3.5\"",
+    "site:legislation.gov.au \"Remuneration Tribunal\" \"Members of Parliament\" \"2024\"",
+    "\"2024 Remuneration Review Statement\"",
+    "\"Remuneration Tribunal (Members of Parliament) Determination 2024\""
+  ],
+  "query_calls": 2,
+  "unique_network_tool_calls": 6,
+  "source_operations": [
+    {
+      "url": "https://www.remtribunal.gov.au/sites/default/files/2024-09/MP%20-%20RT%20%20Principal%20determination%202024.pdf",
+      "at_utc": "2026-11-05T17:23:17.222019+00:00",
+      "preflight_passed": true,
+      "stops_checked": 140,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable public issuer PDF/index; turn1724view0"
+    },
+    {
+      "url": "https://www.remtribunal.gov.au/sites/default/files/2024-06/RT%20MP%20Determination%202024%20-%20Explanatory%20Statement.pdf",
+      "at_utc": "2026-11-05T17:23:17.222223+00:00",
+      "preflight_passed": true,
+      "stops_checked": 140,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable public issuer PDF/index; turn1724view1"
+    },
+    {
+      "url": "https://www.remtribunal.gov.au/document-library-search?collection=remuneration-tribunal&keys=&page=9&profile=doclib&sort=date&start_rank=41",
+      "at_utc": "2026-11-05T17:23:17.222322+00:00",
+      "preflight_passed": true,
+      "stops_checked": 140,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "turn1724view2 tool inaccessible, no index body or authenticated originHTTPstatus. Corrected from cached tail; not readable as initially provisionally recorded."
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2024L00799/asmade/details",
+      "at_utc": "2026-11-05T17:23:34.261438+00:00",
+      "preflight_passed": true,
+      "stops_checked": 140,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable original Register details82lines,turn1725view0; registration28June2024,metadataeffective28June\u201324August2024,tableddates/exemption; not bodycommencementproof."
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2024L00799/asmade/text",
+      "at_utc": "2026-11-05T17:24:26.683620+00:00",
+      "preflight_passed": true,
+      "stops_checked": 140,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "current_failures_checked": 1,
+      "outcome": "Readable Registeroriginaltexttab81lines,turn1726view0; originaldocumentText20 visible; metadata not operative body."
+    },
+    {
+      "ref_id": "turn1726view0",
+      "link_id": 20,
+      "known_link_identity": "Text: original registeredF2024L00799legislativeinstrument, independent of failed issuer library index",
+      "preflight_passed": true,
+      "stops_checked": 140,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "current_failures_checked": 1,
+      "outcome_pending": false,
+      "resolved_url_postcheck_required": true,
+      "url": "https://www.legislation.gov.au/F2024L00799/asmade/2024-06-28/text/original/epub/OEBPS/document_1/document_1.html",
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable original registeredbody437lines,turn1727view0; actualbodytitle2024/c1.2commencement1July/base233660,displayedsourceheading2019anomaly and HTMLnumbering collapse preserved."
+    }
+  ],
+  "source_operations_count": 6,
+  "unique_original_targets": 6,
+  "readable_primary_publications": 3,
+  "readable_source_views": 5,
+  "substantive_primary_documents": 2,
+  "failed_source_requests": [
+    {
+      "url": "https://www.remtribunal.gov.au/document-library-search?collection=remuneration-tribunal&keys=&page=9&profile=doclib&sort=date&start_rank=41",
+      "failure_type": "tool_inaccessible_no_status",
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "retry_count": 0,
+      "ref": "turn1724view2",
+      "reason": "Public library query URL inaccessible. No alternate query/page/filter recovery. Original determination/ES and Register are separate publications,not recovery of failed index."
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 1,
+  "requests_after_confirmed_failure": 0,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "additional_query_preflight": {
+    "passed": true,
+    "scope": "Exact historical publication titles; initial discovery returned current indexes,not the2024originals. No failed target or recovery."
+  },
+  "cached_failure_reconciliation": "Index failure lay beyond initially displayed portion; read from stored result and corrected before any further request to that target. No repeat. Independent Register metadata request already completed,not index recovery.",
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/patents-act49-authority-regulations72-version-gap.2026-11-05/next-step.json",
+      "sha256": "f34db5e5c11fab0fa3314ba2308af7876c09bdb03f035953444c1a3089a4629d"
+    },
+    "stops_checked": 140,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 7,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": {
+      "at_utc": "2026-11-05T17:22:42.709647+00:00",
+      "stops_checked": 140,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domains_checked": [
+        "abcb.gov.au"
+      ],
+      "queries_do_not_target_stopped_sources": true,
+      "scope": "Distinct original-agenda RemunerationTribunal2024parliamentarypay-setting case. No matching prior packet/stopped target; public review/determination evidence,not personal payroll or recovery of held PatentsRegulations."
+    }
+  },
+  "coverage": "Fivequeries/twocalls;issuerPDF+ESPDF+historicalindexopen/onecall(indexfailed);independentRegisterdetailsopen/onecall;Registertexttabopen/onecall;originalText20click/onecall. Sixwebcalls,sixsourceoperations/sixURLs. Five readable views of threepublicationgroups(Determination issuer/Register copies,ES,Registermetadata/index);two substantive publicationgroups. SelectedPDF/HTMLtext,nofull14page/437linebyteaudit,originalreviewstatement,prior2023orcurrent2026sourceinspection. Cached indexfailure reconciled without new index request; separate Register publication not recovery. No failed request retry,visual/archive/private/form/external action or further topic."
+}

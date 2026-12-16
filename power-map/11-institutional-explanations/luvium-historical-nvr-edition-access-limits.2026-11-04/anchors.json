@@ -1,0 +1,72 @@
+{
+  "manual_rows": [
+    {
+      "id": "c25",
+      "source_id": "series",
+      "locator": "Series all-versions text L12-14,L64-71",
+      "observation": "Latest C25/C2024C00461 from14October2024; includes C2024A00039 schedule15items17,18,33.",
+      "claim_type": "primary_metadata",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "c24",
+      "source_id": "series",
+      "locator": "Series text L73-81",
+      "observation": "C24/C2024C00284 is6July2024-13October2024, before the recorded Luvium decision/effect dates.",
+      "claim_type": "primary_metadata",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "date-mapping",
+      "source_id": "series",
+      "locator": "Series L64-81 compared with frozen predecessor registered_fields",
+      "observation": "All six recorded decision/effect dates fall after the14October2024 C25 start. This is an analyst temporal comparison of metadata, not an original-notice or legislative-application determination.",
+      "claim_type": "analyst_comparison",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "unread-body",
+      "source_id": "compilation",
+      "locator": "Single reader response to C2024C00461",
+      "observation": "Reader reports not accessible via this tool. No text, HTTP/authentication status or exact statutory conditions were obtained. One attempt, stopped.",
+      "claim_type": "access_result_not_legislation",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    }
+  ],
+  "edition_metadata_transcription": {
+    "series_id": "C2011A00012",
+    "compilation_id": "C2024C00461",
+    "compilation_number": 25,
+    "effective_from": "2024-10-14",
+    "previous_compilation_id": "C2024C00284",
+    "previous_effective_to": "2024-10-13",
+    "series_lists_as_latest": true,
+    "dates_compared": [
+      "2024-10-18",
+      "2024-10-19",
+      "2024-11-15",
+      "2024-11-22",
+      "2024-12-19",
+      "2024-12-27"
+    ],
+    "metadata_matches_all_six_dates": true,
+    "body_read": false,
+    "s39_s56_text_verified": false,
+    "amendment_metadata": {
+      "id": "C2024A00039",
+      "schedule": 15,
+      "items": [
+        17,
+        18,
+        33
+      ]
+    },
+    "amending_act_or_commencement_text_read": false
+  },
+  "visual_review": [],
+  "scope": "Three metadata/comparison locators and one explicit failure observation. Current reader text only, no source-byte or visual verification."
+}

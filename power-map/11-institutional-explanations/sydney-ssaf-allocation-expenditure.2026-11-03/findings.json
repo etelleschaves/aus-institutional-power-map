@@ -1,0 +1,164 @@
+{
+  "research_only": true,
+  "original_agenda_section": "44",
+  "bounded_question": "What does University of Sydney2024 SSAF reporting establish about student-service allocation and reported expenditure, compared with financial accounts and assurance scope?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/nba-statutory-financial-framework.2026-11-03/findings.json",
+    "sha256": "e63c95e27d7cd4cce7c347f68ee81ca9deef6c88111ab2726141741c18343f5f"
+  },
+  "rows": [
+    {
+      "id": "SSA1",
+      "finding": "The provider reports a base/contestable allocation process with student consultation preceding the2024 budget.",
+      "anchor_ids": [
+        "base-contestable",
+        "consultation"
+      ],
+      "qualification": "Reported process only: underlying minutes, proposals, signed annual agreements and influence on the decision not independently established.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "SSA2",
+      "finding": "2024 forecast revenue, funds available, allocated expenditure, reported actual expense and carryover are distinct.",
+      "anchor_ids": [
+        "revenue",
+        "spending"
+      ],
+      "qualification": "Do not relabel a budget as a payment, all available funds as current revenue, or reported expenditure as bank settlement.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "SSA3",
+      "finding": "Recipient tables distinguish SRC/SUPRA/USU from SUSF and report amounts/percentages with a revenue denominator.",
+      "anchor_ids": [
+        "student-led",
+        "nonstudent-recipient",
+        "student-recipients"
+      ],
+      "qualification": "Source descriptions of independent representative organisations and the form\u2019s student-led classification are different criteria; no legal-identity or governance verification. Rounded displayed percentages should not be added as exact shares.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "SSA4",
+      "finding": "Table arithmetic retains a negative study-skills figure and distinguishes aggregate from subcategory rows, charges from revenue and service estimates from unique beneficiaries.",
+      "anchor_ids": [
+        "charges",
+        "spending",
+        "revenue"
+      ],
+      "qualification": "No correction, refund cause or over/undercharge conclusion. Counts/estimates cannot establish unique people served, demand met or causal benefit.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "SSA5",
+      "finding": "Financial note36(h) broadly aligns available funds at displayed precision but does not fully reconcile expense and carryover with the allocation report.",
+      "anchor_ids": [
+        "financial-note",
+        "revenue",
+        "spending"
+      ],
+      "qualification": "Annual note is parent-only in $000. Displayed differences are retained, not attributed to rounding or error. Neither aggregate report independently proves recipient settlement.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "SSA6",
+      "finding": "The allocation form, provider-reported acquittal auditing, financial-statement audit and compliance certification have distinct assurance scopes.",
+      "anchor_ids": [
+        "form-assurance",
+        "base-contestable",
+        "audit-opinion",
+        "authority-statement",
+        "attestation"
+      ],
+      "qualification": "Underlying recipient acquittals and auditor reports not inspected. Financial auditor expressly excludes assurance over operational effectiveness and appropriateness of SSAF compliance certifications; no blanket compliance/impact claim.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "SSA7",
+      "finding": "The report uses student-led/40% terminology; annual narrative places a new allocation requirement from1January2025.",
+      "anchor_ids": [
+        "student-led",
+        "later-rule",
+        "attestation",
+        "current-discovery"
+      ],
+      "qualification": "Historical HESA/Guidelines not independently checked here. Do not impose a2025 requirement retrospectively on2024 or treat current2026 page as historical rule/page evidence.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "SSA8",
+      "finding": "Research recommendation: model fee authority, consultation, allocation, agreement, transfer, expenditure, assurance and outcomes as separately evidenced stages.",
+      "anchor_ids": [
+        "base-contestable",
+        "revenue",
+        "student-recipients",
+        "financial-note",
+        "audit-opinion"
+      ],
+      "qualification": "Assistant research recommendation under mode2, not adopted schema or policy. Further law, execution, payment and outcome evidence is required for those stages; no actor IDs or canonical changes.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "reported_measures": {
+    "forecast_revenue": "21934257",
+    "actual_revenue": "22649975",
+    "opening": "7459014",
+    "forecast_available": "29393271",
+    "actual_available": "30108989",
+    "forecast_carryover": "2915016",
+    "actual_carryover": "6062374",
+    "allocated_spending": "26478255.24",
+    "reported_actual_spending": "24046614.62",
+    "fulltime_charges": "18138070.56",
+    "parttime_charges": "4513208.76",
+    "fulltime_students": 52424,
+    "parttime_students": 24709,
+    "reported_students": 77133,
+    "study_skills_spending": "-10069.83",
+    "SRC": "2901247",
+    "SUPRA": "2927820",
+    "USU": "8504772",
+    "SUSF": "6846174",
+    "student_led_total": "14333839",
+    "displayed_percentages": [
+      13,
+      13,
+      38
+    ],
+    "displayed_aggregate_percentage": 63,
+    "annual_note_2024_thousands": {
+      "opening": 7459,
+      "SAHELP": 3731,
+      "student_fees": 18919,
+      "available": 30109,
+      "expenses": 24046,
+      "closing": 6063
+    }
+  },
+  "analyst_arithmetic": {
+    "charge_sum": "22651279.32",
+    "charge_sum_less_revenue": "1304.32",
+    "recipient_student_led_sum": "14333839",
+    "available_less_carryover": "24046615",
+    "available_less_carryover_less_spend": "0.38",
+    "allocation_expense_less_annual_display": "614.62",
+    "annual_closing_display_less_allocation_carryover": "626",
+    "individual_displayed_percentages_sum": 64,
+    "scope": "Differences between displayed measures/precision; no source-confirmed reconciliation or cause."
+  },
+  "stage_boundaries": {
+    "historical_legislation_independently_verified": false,
+    "underlying_recipient_acquittal_audit_verified": false,
+    "agreements_execution_verified": false,
+    "recipient_bank_settlement_verified": false,
+    "funding_differences_reconciled": false,
+    "individual_charge_correctness_verified": false,
+    "unique_beneficiary_count_verified": false,
+    "causal_outcome_verified": false,
+    "political_influence_verified": false
+  }
+}

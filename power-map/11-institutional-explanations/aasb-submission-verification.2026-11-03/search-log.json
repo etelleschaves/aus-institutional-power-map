@@ -1,0 +1,68 @@
+{
+  "observed_on": "2026-11-03",
+  "query_groups": [
+    "ED SR1 submission numbers20/6 and ANZSIC",
+    "EDSR1 CL20/CL6 and comment letter6",
+    "ED SR1 list of respondents/numbered respondent combinations",
+    "EDSR1 ABS/Basford/BDO discovery queries"
+  ],
+  "successful_routes": [
+    "Dedicated official ED SR1 list discovered and downloaded",
+    "Public July cover memo and existing staff paper",
+    "Pending and outreach pages read for navigation; neither resolved mapping"
+  ],
+  "failures": [
+    {
+      "target": "https://aasb.gov.au/archive/archived-work-in-progress-documents/",
+      "action": "Read public archive through web reader and direct curl",
+      "result": "Web open/find returned HTTP400 timeout; curl exited28 after30seconds with zero bytes. No access denial and no successful archive capture."
+    },
+    {
+      "target": "https://aasb.gov.au/media/yvkj1hku/edsr1_abs.pdf",
+      "action": "Read discovered candidate",
+      "result": "Web reader timed out; ordinary public curl succeeded. Opening text did not establish the requested number; no match accepted."
+    },
+    {
+      "target": "https://aasb.gov.au/media/bitnmupt/ps_climate_10-25.pdf",
+      "action": "Open later summary for navigation links only",
+      "result": "Web timeout; no substantive reliance."
+    }
+  ],
+  "incidental_sources_not_used_to_match": [
+    {
+      "url": "https://aasb.gov.au/media/yvkj1hku/edsr1_abs.pdf",
+      "inputs": [
+        {
+          "path": "/tmp/maw-aasb-submissions-20261103/abs.pdf",
+          "sha256": "d6d6a828c1c1e70893a926944193f604b6277b255ad52dd921ec1917867410d2",
+          "bytes": 184936
+        },
+        {
+          "path": "/tmp/maw-aasb-submissions-20261103/abs.txt",
+          "sha256": "b5407bf04ad1460494a8d6a943fa04b538f1b301f5328538e4a4906914ab9895",
+          "bytes": 44817
+        }
+      ],
+      "scope": "Opening author text inspected only; no claimed correspondence with20 or6."
+    },
+    {
+      "url": "https://aasb.gov.au/media/2thi4j1y/edsr1_basfordconsulting.pdf",
+      "scope": "Web text of candidate inspected; no explicit requested number verified; not substituted."
+    },
+    {
+      "url": "https://aasb.gov.au/media/p2mpzqqw/03-1_sp_sr_preliminaryedsr1feedbacksummary_m203_pp.pdf",
+      "input": {
+        "path": "/tmp/maw-aasb-submissions-20261103/overview.pdf",
+        "sha256": "cb7d693817d62589e8d1f6f213ec765895f1a62900d5c19f86488eb20f75c494",
+        "bytes": 569835
+      },
+      "scope": "Preliminary May presentation inspected for index; aggregate charts did not establish requested mappings. No substantive finding from this presentation; public-document restriction respected."
+    },
+    {
+      "url": "https://aasb.gov.au/media/gypbgsly/05-0_cm_climate_m204_pp.pdf",
+      "scope": "June cover memo inspected for supporting-material lead; no mapping found."
+    }
+  ],
+  "not_attempted": "No request for Board-only paper4.1.8, member area, confidential documents, external outreach or blocked NSW/FWC/JACS routes.",
+  "stop_rule": "Stop numbered comparison pending reliable public crosswalk; do not enumerate all submissions or guess authors from content."
+}

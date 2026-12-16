@@ -1,0 +1,137 @@
+{
+  "rows": [
+    {
+      "id": "GL-F1",
+      "assertion_type": "declared",
+      "statement": "The Act edition for the June 2024 reported launch/issue is compilation 21, C2023C00415, effective 20 October 2023 and registered 10 November. The face-value direction is compilation 1, F2020C01052, effective 7 October 2020.",
+      "source_ids": [
+        "act",
+        "act-versions",
+        "direction",
+        "direction-metadata"
+      ],
+      "anchor_ids": [
+        "act-edition",
+        "direction-edition",
+        "direction-history"
+      ],
+      "qualification": "Version mapping supports the selected historical framework; it does not verify transaction authorisation, all modifying laws or compliance."
+    },
+    {
+      "id": "GL-F2",
+      "assertion_type": "declared",
+      "statement": "Section 3A permits Treasurer borrowing by Australian-currency stock. Sections 4 and 7 separately address creation in signed writing and directed manner, prices and terms of issue; section 4(2) requires borrowing authority for loan-raising stock, subject to its Financial Agreement alternative. Section 13C permits related arrangements.",
+      "source_ids": [
+        "act"
+      ],
+      "anchor_ids": [
+        "borrow",
+        "create",
+        "issue",
+        "arrangements"
+      ],
+      "qualification": "A statutory grant is distinct from its exercise. No original issue terms, creation instrument, dealing record or settlement was obtained. Part VA section 51A has a subsection (3) restriction on new loans; the Treasury Bond label alone is not a basis for attributing this issue to its legacy route."
+    },
+    {
+      "id": "GL-F3",
+      "assertion_type": "declared",
+      "statement": "Sections 51H and 51J distinguish Governor-General delegation to the Treasurer, Treasurer authorisation of specified persons or offices, and directions. Section 51JA separately permits delegation of listed Treasurer powers and requires delegated section 3A borrowing to follow applicable directions.",
+      "source_ids": [
+        "act"
+      ],
+      "anchor_ids": [
+        "GG-delegation",
+        "directions",
+        "Treasurer-delegation"
+      ],
+      "qualification": "A power to delegate is not the original delegation. Actual office-holder status, directions and transaction-specific exercise remain unverified."
+    },
+    {
+      "id": "GL-F4",
+      "assertion_type": "declared",
+      "statement": "The published 2023 portfolio instrument names the AOFM CEO, Head of Funding, Strategy and Research, Head of Sustainable Finance, and the RBA Head and Deputy Head of Domestic Markets for section 4/7 authorisation and Schedule 1 section 3A borrowing delegation. It also contains same-agency successor-role provisions; Schedule item 2 lists the AOFM CEO for section 13C.",
+      "source_ids": [
+        "delegation",
+        "delegation-metadata"
+      ],
+      "anchor_ids": [
+        "delegation-edition",
+        "delegation-p6",
+        "delegation-p8",
+        "delegation-p13",
+        "delegation-p14"
+      ],
+      "qualification": "This verifies instrument content, not complete operative-chain validity in June 2024. Section 2 makes Part 2 dependent on Commonwealth Inscribed Stock (Treasurer) Delegations 2023; that separate instrument was not located in three targeted searches. No inference of absence or invalidity. No names, occupants or actual decision maker inferred."
+    },
+    {
+      "id": "GL-F5",
+      "assertion_type": "declared",
+      "statement": "Register metadata gives the portfolio instrument version as 18 December 2023 to 30 September 2025, but section 2 uses different commencement triggers: general provisions the day after registration, and Part 2 immediately after the separate Treasurer Delegations instrument commences.",
+      "source_ids": [
+        "delegation",
+        "delegation-metadata"
+      ],
+      "anchor_ids": [
+        "delegation-edition",
+        "delegation-p1",
+        "delegation-p5"
+      ],
+      "qualification": "Registration on 18 December implies 19 December for the general-provision limb; it does not resolve Part 2 commencement. The 2025 amendment is not retroactively applied, and metadata alone is insufficient to close this gap."
+    },
+    {
+      "id": "GL-F6",
+      "assertion_type": "declared",
+      "statement": "Direction section 6 fixes $1,200 billion as the specified aggregate face-value maximum. Act section 51JA supplies exclusions and the indexed-bond valuation rule; its subsections (3) and (4) address delegate compliance and tabling directions within 15 sitting days of each House. Portfolio section 5(4) directs prudent, cost-effective budget financing and support for the government bond market.",
+      "source_ids": [
+        "act",
+        "direction",
+        "delegation"
+      ],
+      "anchor_ids": [
+        "Treasurer-delegation",
+        "face-value-limit",
+        "delegation-p8",
+        "delegation-p9",
+        "delegation-p13"
+      ],
+      "qualification": "This is an aggregate framework, not a $1.2 trillion green programme budget, annual permission or verified headroom. Schedule item 1 says no item-specific limitation; it does not remove statutory/directional constraints. Actual stock totals, tabling and compliance were not audited."
+    },
+    {
+      "id": "GL-F7",
+      "assertion_type": "declared",
+      "statement": "Section 13AA appropriates the Consolidated Revenue Fund for principal, interest and specified depository-interest payments; section 13A covers issue, sale and management expenses including syndication fees.",
+      "source_ids": [
+        "act"
+      ],
+      "anchor_ids": [
+        "debt-service",
+        "issue-costs"
+      ],
+      "qualification": "These specified debt-related appropriations do not establish a green-project expenditure authority or payment. No project-specific spending statute, appropriation, contract, drawdown or appropriation balance was verified; no actual debt payment is inferred."
+    },
+    {
+      "id": "GL-F8",
+      "assertion_type": "analyst_evidence_distinction",
+      "statement": "The historical framework can be connected analytically to the prior attributed $7 billion issuance report, while retaining separate evidence requirements for transaction authority, settlement/net proceeds, green allocation, project expenditure and realised effects.",
+      "source_ids": [
+        "act",
+        "direction",
+        "delegation"
+      ],
+      "anchor_ids": [
+        "borrow",
+        "face-value-limit",
+        "debt-service",
+        "delegation-p5",
+        "delegation-p8"
+      ],
+      "qualification": "Prior report/framework download limits remain. No allocation figures, ring-fencing, assurance result, project payment, beneficial ownership or environmental outcome accepted. The original packet is immutable; the newly found portfolio instrument narrows but does not close its authorisation gap."
+    }
+  ],
+  "full_delegation_chain_verified": false,
+  "part2_commencement_verified": false,
+  "transaction_authorisation_or_compliance_verified": false,
+  "settlement_or_net_proceeds_verified": false,
+  "allocation_or_project_payment_verified": false,
+  "outcomes_verified": false
+}

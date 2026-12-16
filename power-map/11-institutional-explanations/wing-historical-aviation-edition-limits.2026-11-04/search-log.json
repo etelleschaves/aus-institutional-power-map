@@ -1,0 +1,146 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "\"Civil Aviation Act 1988\" \"2019\" \"9A\" legislation.gov.au"
+    },
+    {
+      "q": "\"Civil Aviation Safety Regulations 1998\" \"2019\" \"11.160\" legislation.gov.au"
+    },
+    {
+      "q": "\"Civil Aviation Act 1988\" \"2019\" \"C2019\" \"legislation.gov.au\""
+    },
+    {
+      "q": "\"Civil Aviation Safety Regulations 1998\" \"2019\" \"F2019C\" \"legislation.gov.au\""
+    },
+    {
+      "q": "\"C2019A00099\" \"legislation.gov.au\""
+    },
+    {
+      "q": "\"Civil Aviation Amendment Act 2019\" \"commencement\" \"November\""
+    }
+  ],
+  "query_calls": 3,
+  "unique_opened_primary_targets": 5,
+  "guarded_source_operations": 5,
+  "readable_Register_metadata_records": 2,
+  "historical_legal_bodies_read": 0,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2016C01097",
+      "reason": "Reader reports URL not accessible via this tool; no substantive body or explicit HTTP/authentication status returned.",
+      "failure_type": "reader_unavailable",
+      "attempts": 1,
+      "denial": false,
+      "retried": false
+    },
+    {
+      "url": "https://www.legislation.gov.au/F1998B00220/2019-04-05/text",
+      "reason": "Reader reports URL not accessible via this tool; no substantive body or explicit HTTP/authentication status returned.",
+      "failure_type": "reader_unavailable",
+      "attempts": 1,
+      "denial": false,
+      "retried": false
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2019A00099/asmade/text",
+      "reason": "Reader reports URL not accessible via this tool; no substantive body or explicit HTTP/authentication status returned.",
+      "failure_type": "reader_unavailable",
+      "attempts": 1,
+      "denial": false,
+      "retried": false
+    }
+  ],
+  "technical_failed_request_attempts": 3,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/casa-wing-act-permissions-response.2026-11-04/next-step.json",
+      "sha256": "7c5cf5a8dd1b79db7c21cbe29a6a96855a0b51bdf654ec8f8f59800d5e8fdf82"
+    },
+    "stops_checked_initially": 84,
+    "stops_after_first_two_failures": 86,
+    "stops_after_all_failures": 87,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open independent Register series metadata for historical Act/regulation edition selection; not the stopped exemption",
+        "url": "https://www.legislation.gov.au/Series/C2004A03656",
+        "preflight_passed": true,
+        "stops_at_preflight": 84
+      },
+      {
+        "operation": "open independent Register series metadata for historical Act/regulation edition selection; not the stopped exemption",
+        "url": "https://www.legislation.gov.au/Series/F1998B00220",
+        "preflight_passed": true,
+        "stops_at_preflight": 84
+      },
+      {
+        "operation": "select historical statutory edition via successful Register history or target-date endpoint, not original Wing exemption",
+        "url": "https://www.legislation.gov.au/C2016C01097",
+        "preflight_passed": true,
+        "stops_at_preflight": 84
+      },
+      {
+        "operation": "select historical statutory edition via successful Register history or target-date endpoint, not original Wing exemption",
+        "url": "https://www.legislation.gov.au/F1998B00220/2019-04-05/text",
+        "preflight_passed": true,
+        "stops_at_preflight": 84
+      },
+      {
+        "operation": "open separate2019 amending Act identified in successful series history; does not recover unread2016 Act body or stopped exemption",
+        "url": "https://www.legislation.gov.au/C2019A00099/asmade/text",
+        "preflight_passed": true,
+        "stops_at_preflight": 86
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://www.legislation.gov.au/C2016C01097",
+        "reason": "Reader reports URL not accessible via this tool; no substantive body or explicit HTTP/authentication status returned.",
+        "failure_type": "reader_unavailable",
+        "attempts": 1,
+        "denial": false,
+        "retried": false
+      },
+      {
+        "url": "https://www.legislation.gov.au/F1998B00220/2019-04-05/text",
+        "reason": "Reader reports URL not accessible via this tool; no substantive body or explicit HTTP/authentication status returned.",
+        "failure_type": "reader_unavailable",
+        "attempts": 1,
+        "denial": false,
+        "retried": false
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2019A00099/asmade/text",
+        "reason": "Reader reports URL not accessible via this tool; no substantive body or explicit HTTP/authentication status returned.",
+        "failure_type": "reader_unavailable",
+        "attempts": 1,
+        "denial": false,
+        "retried": false
+      }
+    ]
+  },
+  "coverage": "Six query strings in three calls. Two primary series histories readable. One selected historical Act body and one CASR target-date body unavailable. A separate2019 amending Act, independently identified by the successful history, was attempted for the November transition, not as a recovery copy of unread earlier law; it too was unavailable. No further source request.",
+  "not_opened": [
+    "All84 inherited targets/two aliases/ABCB untouched, including stopped CASA EX40/19 and prior NRFC targets.",
+    "Search-only ANAO audit, unofficial legal databases/encyclopaedias, Scribd, other operator exemptions, current CASA guidance and unrelated foreign legislation not inspected or used as legal text.",
+    "No alternate path/text/PDF/HTML/host/browser/cache/archive/copy recovery of three failed bodies; C62 body not substituted. No complete historical CASR list, original2019 instrument, current permission register or private safety/compliance record.",
+    "No source bytes/archive/download/extraction, visual review, contact/subscription/upload/publication or excluded RSL artifact/validator access."
+  ],
+  "result": "Partial historical verification: primary Act version intervals and regulatory-series relationship only. Six qualified findings, three technical stops, no retry or bypass. Exact legal framework and Wing exercise remain unverified."
+}

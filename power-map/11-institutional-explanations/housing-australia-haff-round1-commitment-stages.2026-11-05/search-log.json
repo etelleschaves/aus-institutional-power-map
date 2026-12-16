@@ -1,0 +1,182 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site.legislation.gov.au \"Inspector-General of Taxation Act 2003\" \"2019\" \"15\"",
+    "\"Inspector-General of Taxation Act 2003\" \"Federal Register\"",
+    "site.legislation.gov.au \"Inspector-General of Taxation\" \"2017\"",
+    "site.housingaustralia.gov.au HAFF first round September 2024 conditional funding 185 projects",
+    "site.housingaustralia.gov.au HAFF round one funding contracts homes 2024"
+  ],
+  "initial_queries": [
+    "site.legislation.gov.au \"Inspector-General of Taxation Act 2003\" \"2019\" \"15\"",
+    "\"Inspector-General of Taxation Act 2003\" \"Federal Register\"",
+    "site.legislation.gov.au \"Inspector-General of Taxation\" \"2017\""
+  ],
+  "fallback_queries": [
+    "site.housingaustralia.gov.au HAFF first round September 2024 conditional funding 185 projects",
+    "site.housingaustralia.gov.au HAFF round one funding contracts homes 2024"
+  ],
+  "query_calls": 3,
+  "unique_network_tool_calls": 7,
+  "source_operations": [
+    {
+      "url": "https://taxombudsman.gov.au/about-us/legislation-jurisdiction/",
+      "at_utc": "2026-11-05T20:51:51.965266+00:00",
+      "preflight_passed": true,
+      "stops_checked": 143,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable89linecurrentjurisdictionpage;navigationonlyfor2019law;observedActlink25.",
+      "tool_ref": "turn1758view0",
+      "current_task_failures_checked": 0,
+      "known_link_identity": "Observedofficialnavigationlink7",
+      "link_id": 7,
+      "preflight_identity": "https://taxombudsman.gov.au/reviews_reports/review-into-the-australian-taxation-offices-use-of-garnishee-notices/#link7",
+      "resolved_url_postcheck_required": true
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A01106/latest/text",
+      "at_utc": "2026-11-05T20:52:00.444691+00:00",
+      "preflight_passed": true,
+      "stops_checked": 143,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable115linecurrentindexC08dated5December2025;identity/navigationonly,notappliedas2019law.",
+      "tool_ref": "turn1759view0",
+      "current_task_failures_checked": 0,
+      "known_link_identity": "Observedofficialnavigationlink25",
+      "link_id": 25,
+      "preflight_identity": "https://taxombudsman.gov.au/about-us/legislation-jurisdiction/#link25",
+      "resolved_url_postcheck_required": true
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A01106/2019-03-13/text",
+      "at_utc": "2026-11-05T20:52:16.695107+00:00",
+      "preflight_passed": true,
+      "stops_checked": 143,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "ToolInternalError/notaccessible;nobodyornoauthenticatedoriginHTTPstatus. Historicalframeworkunverified;stopwithoutalternateID/date/format/copyrecovery.Moveunblockedtopicperuser.",
+      "tool_ref": "turn1760view0",
+      "current_task_failures_checked": 0
+    },
+    {
+      "url": "https://ministers.treasury.gov.au/ministers/clare-oneil-2024/media-releases/albanese-government-greenlights-housing-over-decade",
+      "at_utc": "2026-11-05T20:53:19.586358+00:00",
+      "preflight_passed": true,
+      "stops_checked": 143,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "current_task_failures_checked": 1,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable47lines;16Sep2024,185projectsrecommendedforcontractnegotiations;13742dwellingssubjecttonegotiations;forecastinvestmentandconstructionnotcompletion.",
+      "tool_ref": "turn1762view0"
+    },
+    {
+      "url": "https://www.housingaustralia.gov.au/annual-report-2023-24",
+      "at_utc": "2026-11-05T20:53:19.586561+00:00",
+      "preflight_passed": true,
+      "stops_checked": 143,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "current_task_failures_checked": 1,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Toolreportedfetch500InternalServerError;nobodyread,originstatusnotindependentlyauthenticated.Stopwithoutalternativepage/PDF/host/copyrecovery.",
+      "tool_ref": "turn1762view1"
+    },
+    {
+      "url": "https://www.housingaustralia.gov.au/media/released-housing-australia-annual-report-2024-2025",
+      "at_utc": "2026-11-05T20:53:19.586658+00:00",
+      "preflight_passed": true,
+      "stops_checked": 143,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "current_task_failures_checked": 1,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable103lineissuerrelease1Dec2025,redirectedfromnhfic.gov.au;FY2024\u201325highlights177signedRound1contracts13600+homes;notactualcontracts/payment/completion.",
+      "tool_ref": "turn1762view2",
+      "original_url": "https://nhfic.gov.au/media/released-housing-australia-annual-report-2024-2025",
+      "redirect_observed": true
+    }
+  ],
+  "source_operations_count": 6,
+  "unique_original_targets": 6,
+  "readable_primary_publications": 4,
+  "readable_source_views": 4,
+  "substantive_primary_documents": 2,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2004A01106/2019-03-13/text",
+      "tool_ref": "turn1760view0",
+      "category": "technical_inaccessibility",
+      "reason": "Internal Error: URL is not accessible via this tool.",
+      "origin_HTTP_status": null,
+      "body_received": false,
+      "retried": false,
+      "stop": true,
+      "scope": "Stopthe2019IGTOtexttargetandfailedhistoricalcontent;noalternateID/date/format/host/copyrecovery.Nocurrent2025bodyappliedto2019.Moveindependentagendaquestionperuser."
+    },
+    {
+      "url": "https://www.housingaustralia.gov.au/annual-report-2023-24",
+      "tool_ref": "turn1762view1",
+      "category": "technical_fetch_failure",
+      "reason": "Failed to fetch: (500) Internal Server Error.",
+      "reported_HTTP_status": 500,
+      "origin_HTTP_status_authenticated": false,
+      "body_received": false,
+      "retried": false,
+      "stop": true,
+      "scope": "StopHousingAustralia2023\u201324annualreportlandingpageandfailedcontent;norecoveryviaalternatepath/PDF/host/copy. Treasury2024releaseandHousing2025releaseareseparatepublicationsrequestedbeforefailureconfirmed."
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 2,
+  "requests_after_confirmed_failure": 3,
+  "after_failure_count_scope": "Sourceoperationsonly:threeindependentHousingoperationsafterIGTfailure;twofallbackqueriesinonecallalsooccurredafterthatfailure.Norequestfollowedconfirmationofsecondfailure.",
+  "failed_target_retries_after_failure": 0,
+  "failed_content_recovery_operations": 0,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "process_status_command_retried": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/igt-garnishee-2-2-implementation-search.2026-11-05/next-step.json",
+      "sha256": "5cd4307f85dfa2c15b96e8b39bad516ed6b405b20c5a5f9d0149edcc1a5c24f4"
+    },
+    "stops_checked": 143,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 7,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": "H195143primary stops,5aliases,7extras,domain/copy restrictions checked;noIGTActtargetstopped. NoATOannualreport,ALRChistoryorOSprocess-statusretry.",
+    "fallback_query_preflight": "OriginalagendaHousingAustralianode,H195143stopsplus1newIGTtechnicalstop,5aliases,7extras,domain/copyboundarieschecked;norecoveryoffailedIGTcontentorOSdenialretry."
+  },
+  "coverage": "Initialthreequeries/twocallsdidnotdirectlylocatehistoricalRegistertext. Followedpreviouslyobservedofficialjurisdictionlink7thenActlink25;currentindexidentityonly;13March2019texttargetfailed. MovedindependentHousingquestionwithtwoqueries/onecall;openedthreeindependentprimarypublicationsinonecall,oneannualreportlandingfailed,two releasesreadable. Sixsourceoperations/foursourcecalls,sevenwebcallsincludingqueries.Noadditionalnetworkaftersecondfailure,alternativecontentrecovery,visual/archive/private/form/OS/externalactionorfurthercase.",
+  "search_only_leads_not_opened": [
+    "IGTOannualreports,corporateplan,third-partyActreferences/amendmentcommentary:notusedas2019operativeActtext.",
+    "Housinginstitutionalinvestorpage,ANAO2026HAFFauditandannualreportPDFs:notopened/recovered;searchsnippetsnotadopted."
+  ],
+  "fallback_scope": "OneboundedHousingcaseincludesinitialIGTsource-feasibilitylimit;notclaimedastwocompletedsubstantiveresearchcases.",
+  "local_transport_recovery": "ValidatorlaunchCreateProcessfailedwith exec-servertransportdisconnected. Subsequentreadconfirmedhelper,validator,candidate,receipt,H196configandhandoverabsent. Nosourceoruncertainwriteretry;continuedauthorisedlocalworkafterconnectionreadsuccess."
+}

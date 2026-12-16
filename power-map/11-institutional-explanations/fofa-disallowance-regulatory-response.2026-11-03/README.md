@@ -1,0 +1,19 @@
+# FOFA: reported disallowance and ASIC’s regulatory response
+
+3 November 2026. This bounded study adds a distinct mechanism from the original parliamentary/delegated-legislation programme: parliamentary disallowance, executive remaking and regulator administration. It does not infer exercise from a general legal power.
+
+The [ASIC overview](https://www.asic.gov.au/regulatory-resources/financial-services/regulatory-reforms/future-of-financial-advice-fofa-reforms) and [Treasury account](https://treasury.gov.au/future-financial-advice) report commencement of the Streamlining FOFA Regulation on 1 July 2014 and Senate disallowance on 19 November 2014. These are official accounts; the Senate resolution, vote and statutory-effect conditions were not independently checked. The original regulation’s Register link could not be read.
+
+ASIC’s [14-307MR release](https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2014-releases/14-307mr-disallowance-of-fofa-regulations), with captured metadata dated 19 November 2014, announces administration of the law as it stood and a facilitative approach until 1 July 2015, recognising systems changes in areas including fee disclosure and remuneration. This is an announced regulatory approach, not evidence of a statutory exemption, suspended duty, particular enforcement decision or actual compliance. The earlier general facilitative period ending 1 July 2014 is a separate event.
+
+The overview pages describe selected provisions being remade, including a reported 16 December 2014 commencement for the Revising Regulation. [Register metadata](https://www.legislation.gov.au/Details/F2014L01707) identifies F2014L01707 but its substantive text was not read. No full reversal, remaking consent or exact legal-effect reconciliation is claimed. The metadata’s15–16December interval and current status alone cannot determine continuing amendment effects.
+
+An adjacent later chronology remains inconsistent: ASIC says the Bill passed Parliament on 2 March 2016; Treasury says the House passed the amended Bill on 1 March 2016. These may describe different events or contain an error; neither explanation is established. It is recorded outside the bounded 2014 response question, without silent correction.
+
+[Four qualified findings](findings.json) are [accepted by the assistant under mode 2](decisions.json), without individual user or independent review. [Sources](sources.json), [seven exact text ranges, one manual metadata locator and release metadata](anchors.json), [actor/time distinctions](mechanism.json) and [access stops](search-log.json) are saved. Three HTML captures succeeded with current UTC timestamps and hashes; they remain temporary working copies, not historical snapshots or governed archives. Register metadata remains reference-only.
+
+Access stopped at the APH robots restriction, the ATO PDF403 and a non-retryable Streamlining Register redirect failure. No stopped target was retried, mirrored or opened in a browser. The separate accessible Revising metadata did not supply the denied ATO document body. No pending or uncertain action remains.
+
+[Validation](verification.json) checks 1,571 protected files, revision 22’s 191 links, the predecessor receipt, three hashes/fresh extractions, seven exact text anchors, release metadata and preserved holds. All eleven holds and seven NSW gates remain unchanged. No canonical/catalogue/schema/queue or policy change occurred. This is scoped integrity checking, not a full workspace/live-database audit, historical legal certification or outcome evaluation.
+
+The [next bounded task](next-step.json) is independent historical verification of the general disallowance/revival/remaking framework, using an accessible original legislative edition and preserving all stopped-source boundaries.

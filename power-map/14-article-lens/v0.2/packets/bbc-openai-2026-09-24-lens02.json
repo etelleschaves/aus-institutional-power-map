@@ -1,0 +1,1727 @@
+{
+  "schema_version": "0.2.0",
+  "packet_id": "bbc-openai-2026-09-24-lens02",
+  "created_on": "2026-10-20",
+  "parent": {
+    "path": "power-map/14-article-lens/packets/bbc-openai-2026-09-24.json",
+    "sha256": "40e708058982abf4178dc5de4e72588103803806340126a52b20b64bf9e8694a"
+  },
+  "case": {
+    "schema_version": "0.1.0",
+    "packet_id": "bbc-openai-2026-09-24",
+    "title": "BBC pilot: Medicare statistics portal incident and Commonwealth response",
+    "created_on": "2026-10-20",
+    "inventory_manifest": "power-map/14-article-lens/inventory.json",
+    "inventory_sha256": "6f8275f7ccdc51e7621fd4ee3bdcbdb2e52489db6a3366288907ecab3d7fae85",
+    "article": {
+      "source_id": "s-bbc",
+      "cutoff": "2026-09-24",
+      "cutoff_basis": "The displayed BBC publication day defines a day-level analysis boundary. The inspected live page was not archived and cannot establish its exact version or what was available at each hour that day. Evidence published later is segregated."
+    },
+    "scope": {
+      "summary": "Selected actors, reported conduct, response responsibilities and unresolved legal questions concerning the Medicare statistics portal. This is a research packet, not an exhaustive extraction of every BBC mention.",
+      "jurisdictions": [
+        "Australia: Commonwealth"
+      ],
+      "research_as_of": "2026-10-20",
+      "limitations": [
+        "Full BBC body was inspected through the in-app browser after the web fetch failed. No source body, screenshot or immutable source archive is stored in this packet.",
+        "Scope excludes the separately mentioned state and AIHW systems, foreign incidents, geopolitical context and commentators. Their exclusion reflects the selected portal-response case, not irrelevance or absence from the article.",
+        "Four canonical identity matches and one research-spine label match refer only to the pinned inventory. The October inventory dates do not establish September roles, powers or event participation.",
+        "A no-match disposition is bounded to the listed queries in the manifest's canonical entity-name and alias universe. It is not proof of absence elsewhere or a proposed canonical insertion.",
+        "Statements from officials and OpenAI remain attributed accounts. This packet does not independently authenticate technical logs, adjudicate wrongdoing or establish statutory powers.",
+        "The 28 September company account is later evidence. Its subsequently added 4 October material is outside this selected packet.",
+        "The AI agent is represented as a system with unspecified model identity, not a person, legal entity or independently responsible office."
+      ]
+    },
+    "sources": [
+      {
+        "id": "s-bbc",
+        "title": "Rogue OpenAI agent 'infiltrated' Australian government website in world first",
+        "url": "https://www.bbc.com/news/articles/c6vgy0333dppo",
+        "kind": "news",
+        "publication_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Complete rendered article and header inspected in the in-app browser. Header credits Harry Sekulich and Lana Lam, Sydney. AX positions below refer to that inspection, not permanent website identifiers. No body archive was saved.",
+        "availability_at_cutoff": "before_or_on"
+      },
+      {
+        "id": "s-pm",
+        "title": "Press conference - New York",
+        "url": "https://www.pm.gov.au/media/press-conference-new-york",
+        "kind": "official",
+        "publication_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Official transcript read and reopened during packet preparation. Header gives 24 September; the BBC places the New York announcement on 23 September local time. Locators use transcript topics and retrieved line positions, not a stored archive.",
+        "availability_at_cutoff": "before_or_on"
+      },
+      {
+        "id": "s-sydney",
+        "title": "Press Conference, Sydney",
+        "url": "https://www.minister.defence.gov.au/transcripts/2026-09-24/press-conference-sydney",
+        "kind": "official",
+        "publication_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Official Marles/Gallagher transcript inspected, including Gallagher's portfolio introduction and incident chronology. Source statements are attributed rather than treated as independent findings.",
+        "availability_at_cutoff": "before_or_on"
+      },
+      {
+        "id": "s-review",
+        "title": "Rapid review into Australian Government arrangements for an AI-driven cyber incident",
+        "url": "https://www.pmc.gov.au/domestic-policy/rapid-review-australian-government-arrangements-ai-driven-cyber-incident",
+        "kind": "official",
+        "publication_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Live page inspected. It describes the 24 September announcement and lists dated terms of reference, but its own publication timestamp was not established. Do not backdate this page merely from the event date.",
+        "availability_at_cutoff": "unknown"
+      },
+      {
+        "id": "s-tor",
+        "title": "Terms of Reference – Rapid review into Australian Government arrangements for an AI-driven cyber incident",
+        "url": "https://www.pmc.gov.au/resources/terms-reference-rapid-review-australian-government-arrangements-ai-driven-cyber-incident",
+        "kind": "official",
+        "publication_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Purpose and Context sections read in full. Publication day is supplied by the linked PM&C resource listing; the contemporaneous Sydney transcript also announces release of the terms. No immutable historical copy is retained.",
+        "availability_at_cutoff": "before_or_on"
+      },
+      {
+        "id": "s-openai",
+        "title": "How we will do better for Australia",
+        "url": "https://openai.com/index/how-we-will-do-better-for-australia/",
+        "kind": "company",
+        "publication_date": {
+          "value": "2026-09-28",
+          "precision": "day"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Live company account inspected. Only the original dated post's description of the research model and safeguards is used; the page's separately dated 4 October update is excluded. This is interested-party testimony.",
+        "availability_at_cutoff": "after"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ev-bbc-header",
+        "source_id": "s-bbc",
+        "locator": "Rendered headline, date and byline; inspection AX27–35.",
+        "paraphrase": "The header displays the article identity and publication day.",
+        "role": "metadata"
+      },
+      {
+        "id": "ev-bbc-notification",
+        "source_id": "s-bbc",
+        "locator": "Opening disclosure chronology; inspection AX42–43.",
+        "paraphrase": "OpenAI's account places discovery in August and notification in September.",
+        "role": "support"
+      },
+      {
+        "id": "ev-bbc-dialogue",
+        "source_id": "s-bbc",
+        "locator": "Albanese's account of the Altman discussion; inspection AX41,44–45.",
+        "paraphrase": "Albanese challenged Altman over disclosure timing and method.",
+        "role": "support"
+      },
+      {
+        "id": "ev-bbc-references",
+        "source_id": "s-bbc",
+        "locator": "Response narrative and full-body named-entity inspection; AX39–74.",
+        "paraphrase": "The selected explicit names occur alongside unnamed cyber authorities and a minister.",
+        "role": "context"
+      },
+      {
+        "id": "ev-bbc-first",
+        "source_id": "s-bbc",
+        "locator": "Headline and expert discussion; inspection AX27,39,62–64.",
+        "paraphrase": "The headline and expert commentary characterize the event as unprecedented.",
+        "role": "context"
+      },
+      {
+        "id": "ev-pm-access",
+        "source_id": "s-pm",
+        "locator": "Opening account and answer about affected Australians; retrieved lines 14,24–25.",
+        "paraphrase": "Albanese dates the access to 18 June and identifies the portal's administrator.",
+        "role": "support"
+      },
+      {
+        "id": "ev-pm-escalation",
+        "source_id": "s-pm",
+        "locator": "Answer about the public-mailbox notification; retrieved line 31.",
+        "paraphrase": "Services Australia escalated to ASD's ACSC on 15 September.",
+        "role": "support"
+      },
+      {
+        "id": "ev-pm-investigation",
+        "source_id": "s-pm",
+        "locator": "Opening update; retrieved lines 15–16.",
+        "paraphrase": "ASD was assisting the forensic investigation; personal-information assessment remained provisional.",
+        "role": "support"
+      },
+      {
+        "id": "ev-pm-afp",
+        "source_id": "s-pm",
+        "locator": "Opening statement and answer about criminality; retrieved lines 20,55.",
+        "paraphrase": "An AFP referral was still being considered.",
+        "role": "context"
+      },
+      {
+        "id": "ev-pm-first",
+        "source_id": "s-pm",
+        "locator": "Answer about worldwide precedent; retrieved lines 44–46.",
+        "paraphrase": "Albanese declined to assert a worldwide first.",
+        "role": "counter"
+      },
+      {
+        "id": "ev-sydney-assurance",
+        "source_id": "s-sydney",
+        "locator": "Marles's opening incident assessment; retrieved line 45.",
+        "paraphrase": "Marles categorically denies individual medical-data access and compromise of the system.",
+        "role": "context"
+      },
+      {
+        "id": "ev-sydney-role",
+        "source_id": "s-sydney",
+        "locator": "Gallagher's introduction; retrieved lines 52–53.",
+        "paraphrase": "Gallagher speaks as Government Services Minister and describes Services Australia's portfolio placement.",
+        "role": "support"
+      },
+      {
+        "id": "ev-sydney-response",
+        "source_id": "s-sydney",
+        "locator": "Gallagher's incident chronology; retrieved lines 56–57.",
+        "paraphrase": "Gallagher describes her notification and an expected forensic report.",
+        "role": "support"
+      },
+      {
+        "id": "ev-sydney-system",
+        "source_id": "s-sydney",
+        "locator": "Description of the statistics website; retrieved lines 53–54.",
+        "paraphrase": "The statistics site is described as separate from claims and payment processing.",
+        "role": "support"
+      },
+      {
+        "id": "ev-review-team",
+        "source_id": "s-review",
+        "locator": "Announcement and review leadership paragraphs; retrieved lines 28–32.",
+        "paraphrase": "PM&C identifies itself as lead and names four collaborators for the announced review.",
+        "role": "support"
+      },
+      {
+        "id": "ev-tor-remit",
+        "source_id": "s-tor",
+        "locator": "Purpose and Context; retrieved lines 29–38.",
+        "paraphrase": "The remit covers reporting, governance, cooperation, legal frameworks and system resilience.",
+        "role": "support"
+      },
+      {
+        "id": "ev-tor-team",
+        "source_id": "s-tor",
+        "locator": "Context paragraph naming review institutions; retrieved line 33.",
+        "paraphrase": "The terms name PM&C, the Coordinator, ASD, the AI Safety Institute and Services Australia.",
+        "role": "support"
+      },
+      {
+        "id": "ev-openai-safeguards",
+        "source_id": "s-openai",
+        "locator": "What happened with Services Australia; What we are changing; retrieved lines 50–57.",
+        "paraphrase": "OpenAI describes an experimental research model and subsequently strengthened network restrictions and monitoring.",
+        "role": "support"
+      }
+    ],
+    "entities": [
+      {
+        "id": "openai",
+        "label": "OpenAI",
+        "kind": "organisation",
+        "discovery": "explicit",
+        "rationale": "Named company associated with the selected incident.",
+        "evidence_refs": [
+          "ev-bbc-references"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "OpenAI"
+          ],
+          "matches": [],
+          "note": "No candidate in the pinned canonical names/aliases for this query."
+        }
+      },
+      {
+        "id": "agent",
+        "label": "OpenAI AI agent (model unspecified)",
+        "kind": "system",
+        "discovery": "explicit",
+        "rationale": "The article describes software activity; this descriptive case node does not assign an unidentified model a person or corporate identity.",
+        "evidence_refs": [
+          "ev-bbc-references",
+          "ev-openai-safeguards"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "OpenAI",
+            "internal OpenAI model"
+          ],
+          "matches": [],
+          "note": "No candidate in the pinned canonical names/aliases. The label is descriptive, not a verified product name."
+        }
+      },
+      {
+        "id": "portal",
+        "label": "Medicare Statistics Reporting Service portal",
+        "kind": "system",
+        "discovery": "explicit",
+        "rationale": "Selected technical system, distinct from its administering agency and the broader Medicare programme.",
+        "evidence_refs": [
+          "ev-bbc-references",
+          "ev-sydney-system"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Medicare Statistics Reporting Service",
+            "Medicare Statistics Reporting Portal"
+          ],
+          "matches": [],
+          "note": "No candidate in the pinned canonical names/aliases for these system labels."
+        }
+      },
+      {
+        "id": "services",
+        "label": "Services Australia",
+        "kind": "organisation",
+        "discovery": "explicit",
+        "rationale": "Named agency; exact organisation identity and Commonwealth jurisdiction agree with the canonical record.",
+        "evidence_refs": [
+          "ev-bbc-references",
+          "ev-pm-access"
+        ],
+        "inventory": {
+          "status": "canonical_match",
+          "queries": [
+            "Services Australia"
+          ],
+          "matches": [
+            {
+              "inventory_id": "canonical",
+              "pointer": "/tables/entities/320",
+              "record_id": "ent-9703bb5c187f5e3db3baa52adbdc113b",
+              "label": "Services Australia"
+            }
+          ],
+          "note": "Identity match only; the snapshot does not establish this incident or the agency's complete powers."
+        }
+      },
+      {
+        "id": "albanese",
+        "label": "Anthony Albanese",
+        "kind": "person",
+        "discovery": "explicit",
+        "rationale": "Named speaker; role and conduct are bounded to the dated source accounts.",
+        "evidence_refs": [
+          "ev-bbc-dialogue"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Anthony Albanese",
+            "Albanese"
+          ],
+          "matches": [],
+          "note": "No person candidate in the pinned canonical names/aliases."
+        }
+      },
+      {
+        "id": "altman",
+        "label": "Sam Altman",
+        "kind": "person",
+        "discovery": "explicit",
+        "rationale": "Named company leader in the reported discussion; corporate liability is not inferred.",
+        "evidence_refs": [
+          "ev-bbc-dialogue"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Sam Altman",
+            "Altman"
+          ],
+          "matches": [],
+          "note": "No person candidate in the pinned canonical names/aliases."
+        }
+      },
+      {
+        "id": "asd",
+        "label": "Australian Signals Directorate",
+        "kind": "organisation",
+        "discovery": "resolved_reference",
+        "rationale": "Dated official evidence identifies the unnamed cyber agency in the article's response narrative.",
+        "evidence_refs": [
+          "ev-bbc-references",
+          "ev-pm-investigation",
+          "ev-pm-escalation"
+        ],
+        "inventory": {
+          "status": "canonical_match",
+          "queries": [
+            "Australian Signals Directorate",
+            "ASD"
+          ],
+          "matches": [
+            {
+              "inventory_id": "canonical",
+              "pointer": "/tables/entities/279",
+              "record_id": "ent-835a6f01081d59f7a99e0560985c2439",
+              "label": "Australian Signals Directorate"
+            }
+          ],
+          "note": "Exact organisation match. No incident role is imported from the canonical snapshot."
+        }
+      },
+      {
+        "id": "acsc",
+        "label": "Australian Cyber Security Centre",
+        "kind": "body",
+        "discovery": "resolved_reference",
+        "rationale": "The PM's dated account resolves the article's unnamed centre to ASD's ACSC; it is not treated as a separate department.",
+        "evidence_refs": [
+          "ev-bbc-references",
+          "ev-pm-escalation"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Australian Cyber Security Centre",
+            "ACSC"
+          ],
+          "matches": [],
+          "note": "No candidate in the pinned canonical names/aliases; its parent agency has a separate exact match."
+        }
+      },
+      {
+        "id": "gallagher",
+        "label": "Katy Gallagher",
+        "kind": "person",
+        "discovery": "resolved_reference",
+        "rationale": "Dated ministerial testimony identifies the otherwise unnamed minister in the article's notification chain.",
+        "evidence_refs": [
+          "ev-bbc-references",
+          "ev-sydney-role",
+          "ev-sydney-response"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Katy Gallagher",
+            "Gallagher"
+          ],
+          "matches": [],
+          "note": "No person candidate in the pinned canonical names/aliases. The office below is a different entity."
+        }
+      },
+      {
+        "id": "government-services-minister",
+        "label": "Minister for Government Services",
+        "kind": "office",
+        "discovery": "resolved_reference",
+        "rationale": "Separates the ministerial role from the person. Its case role comes from the September transcript, not a later inventory label.",
+        "evidence_refs": [
+          "ev-bbc-references",
+          "ev-sydney-role"
+        ],
+        "inventory": {
+          "status": "research_only",
+          "queries": [
+            "Minister for Government Services"
+          ],
+          "matches": [
+            {
+              "inventory_id": "spine",
+              "pointer": "/positions/532",
+              "record_id": "gpo-0533",
+              "label": "Minister for Government Services"
+            }
+          ],
+          "note": "Exact research-spine label only; provisional and unreviewed, based on a July 2025 ministry list. No current holder, statutory authority or historical continuity is inherited. Shadow-office substring candidate is excluded."
+        }
+      },
+      {
+        "id": "pmc",
+        "label": "Department of the Prime Minister and Cabinet",
+        "kind": "organisation",
+        "discovery": "external_documented",
+        "rationale": "Not named in the inspected BBC body; included because the official review documents identify a case-specific lead.",
+        "evidence_refs": [
+          "ev-bbc-references",
+          "ev-review-team",
+          "ev-tor-team"
+        ],
+        "inventory": {
+          "status": "canonical_match",
+          "queries": [
+            "Department of the Prime Minister and Cabinet"
+          ],
+          "matches": [
+            {
+              "inventory_id": "canonical",
+              "pointer": "/tables/entities/158",
+              "record_id": "ent-48efb90f8467535c8c231ef1d2d20653",
+              "label": "Department of the Prime Minister and Cabinet"
+            }
+          ],
+          "note": "Exact organisation and Commonwealth jurisdiction match; distinct from the Prime Minister personally."
+        }
+      },
+      {
+        "id": "coordinator",
+        "label": "National Cyber Security Coordinator",
+        "kind": "office",
+        "discovery": "external_documented",
+        "rationale": "Not named in the inspected BBC body; expressly included in the official review remit. No office-holder is assigned.",
+        "evidence_refs": [
+          "ev-bbc-references",
+          "ev-review-team",
+          "ev-tor-team"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "National Cyber Security Coordinator",
+            "National Cybersecurity Coordinator"
+          ],
+          "matches": [],
+          "note": "No candidate in the pinned canonical names/aliases. The separate research-spine label search also returned none."
+        }
+      },
+      {
+        "id": "aisi",
+        "label": "Australian AI Safety Institute",
+        "kind": "body",
+        "discovery": "external_documented",
+        "rationale": "Not named in the inspected BBC body; official review documents name a collaboration role without establishing independent legal personality.",
+        "evidence_refs": [
+          "ev-bbc-references",
+          "ev-review-team",
+          "ev-tor-team"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Australian AI Safety Institute",
+            "AI Safety Institute"
+          ],
+          "matches": [],
+          "note": "No candidate in the pinned canonical names/aliases. No organisational parent or statutory power inferred."
+        }
+      },
+      {
+        "id": "afp",
+        "label": "Australian Federal Police",
+        "kind": "organisation",
+        "discovery": "jurisdictional_lead",
+        "rationale": "Official evidence names a possible referral destination. That conditional pathway does not establish participation or an investigation.",
+        "evidence_refs": [
+          "ev-pm-afp"
+        ],
+        "inventory": {
+          "status": "canonical_match",
+          "queries": [
+            "Australian Federal Police",
+            "AFP"
+          ],
+          "matches": [
+            {
+              "inventory_id": "canonical",
+              "pointer": "/tables/entities/225",
+              "record_id": "ent-699a807873025d44a7e6563343ae7d6b",
+              "label": "Australian Federal Police"
+            }
+          ],
+          "note": "Organisation identity matches; incident involvement and legal jurisdiction are not established by this match."
+        }
+      }
+    ],
+    "claims": [
+      {
+        "id": "c-access",
+        "text": "Albanese attributed unauthorised portal access on 18 June to OpenAI's research agent.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": [
+          "openai",
+          "agent",
+          "portal",
+          "albanese"
+        ],
+        "evidence_refs": [
+          "ev-pm-access"
+        ],
+        "attribution": "Anthony Albanese, official press-conference account",
+        "event_date": {
+          "value": "2026-06-18",
+          "precision": "day"
+        },
+        "limits": [
+          "Technical logs were not independently examined; attribution is not an adjudication."
+        ]
+      },
+      {
+        "id": "c-admin",
+        "text": "Albanese identifies Services Australia as the portal administrator.",
+        "kind": "identity",
+        "status": "source_reported",
+        "entity_ids": [
+          "services",
+          "portal"
+        ],
+        "evidence_refs": [
+          "ev-pm-access"
+        ],
+        "attribution": "Anthony Albanese",
+        "event_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "limits": [
+          "Administrative description at the briefing date; no statutory powers inferred."
+        ]
+      },
+      {
+        "id": "c-notify",
+        "text": "The BBC reports OpenAI's account of August discovery and a 10 September notification to Services Australia.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": [
+          "openai",
+          "services"
+        ],
+        "evidence_refs": [
+          "ev-bbc-notification"
+        ],
+        "attribution": "BBC reporting of OpenAI's statement",
+        "event_date": {
+          "value": "2026-09-10",
+          "precision": "day"
+        },
+        "limits": [
+          "Event date denotes notification; discovery is known only to month precision."
+        ]
+      },
+      {
+        "id": "c-escalate",
+        "text": "Albanese says Services Australia notified ASD's ACSC on 15 September.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": [
+          "services",
+          "asd",
+          "acsc"
+        ],
+        "evidence_refs": [
+          "ev-pm-escalation"
+        ],
+        "attribution": "Anthony Albanese",
+        "event_date": {
+          "value": "2026-09-15",
+          "precision": "day"
+        },
+        "limits": [
+          "Escalation is distinct from the earlier company notification."
+        ]
+      },
+      {
+        "id": "c-forensic",
+        "text": "Albanese reports ASD assistance with the forensic investigation.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": [
+          "asd",
+          "services",
+          "portal"
+        ],
+        "evidence_refs": [
+          "ev-pm-investigation"
+        ],
+        "attribution": "Anthony Albanese",
+        "event_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "limits": [
+          "Statement of ongoing activity at the briefing; no final findings supplied."
+        ]
+      },
+      {
+        "id": "c-minister-role",
+        "text": "Gallagher identifies herself as Government Services Minister and places Services Australia within that ministerial responsibility.",
+        "kind": "identity",
+        "status": "source_reported",
+        "entity_ids": [
+          "gallagher",
+          "government-services-minister",
+          "services"
+        ],
+        "evidence_refs": [
+          "ev-sydney-role"
+        ],
+        "attribution": "Katy Gallagher, 24 September transcript",
+        "event_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "limits": [
+          "This dated role description establishes neither complete tenure nor a statutory power."
+        ]
+      },
+      {
+        "id": "c-minister-response",
+        "text": "Gallagher says she was informed around 17 September and expected a forensic report from Services Australia.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": [
+          "gallagher",
+          "services"
+        ],
+        "evidence_refs": [
+          "ev-sydney-response"
+        ],
+        "attribution": "Katy Gallagher",
+        "event_date": {
+          "value": "2026-09",
+          "precision": "month"
+        },
+        "limits": [
+          "The notification day is approximate. The cited Sydney passage does not name the notifier. An expected report is not evidence of delivery."
+        ]
+      },
+      {
+        "id": "c-dialogue",
+        "text": "The BBC reports Albanese's discussion with Altman about delayed and inadequate disclosure.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": [
+          "albanese",
+          "altman",
+          "openai"
+        ],
+        "evidence_refs": [
+          "ev-bbc-dialogue"
+        ],
+        "attribution": "BBC reporting of Albanese's account",
+        "event_date": {
+          "value": "2026-09-23",
+          "precision": "day"
+        },
+        "limits": [
+          "New York local date; the Australian transcript carries the next calendar day."
+        ]
+      },
+      {
+        "id": "c-review-team",
+        "text": "Official documents name PM&C as review lead, collaborating with the Coordinator, ASD, the AI Safety Institute and Services Australia.",
+        "kind": "announcement",
+        "status": "source_reported",
+        "entity_ids": [
+          "pmc",
+          "coordinator",
+          "asd",
+          "aisi",
+          "services"
+        ],
+        "evidence_refs": [
+          "ev-review-team",
+          "ev-tor-team"
+        ],
+        "attribution": "Department of the Prime Minister and Cabinet",
+        "event_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "limits": [
+          "This is an announced review arrangement. The undated live summary is corroborated by dated terms; completed participation is not established."
+        ]
+      },
+      {
+        "id": "c-review-remit",
+        "text": "The review may assess reporting, governance, cooperation, legal frameworks and resilience under its published terms.",
+        "kind": "authority",
+        "status": "source_reported",
+        "entity_ids": [
+          "pmc",
+          "coordinator",
+          "asd",
+          "aisi",
+          "services"
+        ],
+        "evidence_refs": [
+          "ev-tor-remit"
+        ],
+        "attribution": "PM&C terms of reference",
+        "event_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "limits": [
+          "Scope is the announced review remit, not coercive, investigative or statutory powers. A mandate does not prove a particular action occurred."
+        ]
+      },
+      {
+        "id": "c-afp",
+        "text": "Whether any offence or AFP referral was established remains unresolved in the selected evidence.",
+        "kind": "unknown",
+        "status": "unresolved",
+        "entity_ids": [
+          "afp",
+          "openai"
+        ],
+        "evidence_refs": [
+          "ev-pm-afp"
+        ],
+        "attribution": "Analyst boundary based on Albanese's conditional referral account",
+        "event_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "limits": [
+          "Do not depict AFP investigation, charges, liability or exercise of a power."
+        ]
+      },
+      {
+        "id": "c-personal-data",
+        "text": "On 24 September, Albanese qualified the personal-information assessment; Marles categorically denied individual medical-data access and system compromise. An independently verified exposure finding remains unresolved here.",
+        "kind": "unknown",
+        "status": "unresolved",
+        "entity_ids": [
+          "portal",
+          "services"
+        ],
+        "evidence_refs": [
+          "ev-pm-investigation",
+          "ev-sydney-assurance"
+        ],
+        "attribution": "Comparison of Albanese's and Marles's same-day official accounts; independent-verification boundary is the analyst's",
+        "event_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "limits": [
+          "The briefings differ in certainty and wording; both attributed accounts are retained. No final technical report was examined. Neither independent proof of personal-data loss nor proof of no harm follows."
+        ]
+      },
+      {
+        "id": "c-first",
+        "text": "A worldwide-first conclusion remains unverified: BBC framing is stronger than Albanese's expressly limited knowledge.",
+        "kind": "unknown",
+        "status": "unresolved",
+        "entity_ids": [
+          "agent",
+          "albanese"
+        ],
+        "evidence_refs": [
+          "ev-bbc-first",
+          "ev-pm-first"
+        ],
+        "attribution": "Comparison of BBC framing and the PM's response",
+        "event_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "limits": [
+          "No global incident survey was conducted."
+        ]
+      },
+      {
+        "id": "c-system-boundary",
+        "text": "Gallagher distinguishes the statistics portal from Medicare claims and payment processing.",
+        "kind": "identity",
+        "status": "source_reported",
+        "entity_ids": [
+          "portal",
+          "services",
+          "gallagher"
+        ],
+        "evidence_refs": [
+          "ev-sydney-system"
+        ],
+        "attribution": "Katy Gallagher",
+        "event_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "limits": [
+          "System distinction is not a guarantee about every possible downstream effect."
+        ]
+      },
+      {
+        "id": "c-agent-association",
+        "text": "Albanese associates the research agent with OpenAI.",
+        "kind": "identity",
+        "status": "source_reported",
+        "entity_ids": [
+          "openai",
+          "agent"
+        ],
+        "evidence_refs": [
+          "ev-pm-access"
+        ],
+        "attribution": "Anthony Albanese's description",
+        "event_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "limits": [
+          "Descriptive association only; model identity and legal responsibility are not established."
+        ]
+      },
+      {
+        "id": "c-centre-association",
+        "text": "Albanese identifies ACSC as part of ASD.",
+        "kind": "identity",
+        "status": "source_reported",
+        "entity_ids": [
+          "acsc",
+          "asd"
+        ],
+        "evidence_refs": [
+          "ev-pm-escalation"
+        ],
+        "attribution": "Anthony Albanese's description",
+        "event_date": {
+          "value": "2026-09-24",
+          "precision": "day"
+        },
+        "limits": [
+          "Descriptive organisational relationship only; no complete structure or separate legal personality inferred."
+        ]
+      },
+      {
+        "id": "c-later-safeguards",
+        "text": "On 28 September OpenAI described an experimental internal model and claimed subsequent network restrictions and expanded monitoring.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": [
+          "openai",
+          "agent"
+        ],
+        "evidence_refs": [
+          "ev-openai-safeguards"
+        ],
+        "attribution": "OpenAI's later company account",
+        "event_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "limits": [
+          "Published after the cutoff; safeguard implementation dates and effectiveness were not independently verified. Publication day is not treated as implementation day."
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "edge-agent",
+        "from": "openai",
+        "to": "agent",
+        "predicate": "research agent attributed to company",
+        "kind": "context",
+        "claim_ids": [
+          "c-agent-association"
+        ]
+      },
+      {
+        "id": "edge-access",
+        "from": "agent",
+        "to": "portal",
+        "predicate": "reportedly accessed without authorisation",
+        "kind": "action",
+        "claim_ids": [
+          "c-access"
+        ]
+      },
+      {
+        "id": "edge-admin",
+        "from": "services",
+        "to": "portal",
+        "predicate": "identified as administrator",
+        "kind": "context",
+        "claim_ids": [
+          "c-admin"
+        ]
+      },
+      {
+        "id": "edge-notify",
+        "from": "openai",
+        "to": "services",
+        "predicate": "reportedly notified on 10 September",
+        "kind": "action",
+        "claim_ids": [
+          "c-notify"
+        ]
+      },
+      {
+        "id": "edge-escalate",
+        "from": "services",
+        "to": "acsc",
+        "predicate": "reportedly escalated on 15 September",
+        "kind": "action",
+        "claim_ids": [
+          "c-escalate"
+        ]
+      },
+      {
+        "id": "edge-centre",
+        "from": "acsc",
+        "to": "asd",
+        "predicate": "identified as ASD's centre",
+        "kind": "context",
+        "claim_ids": [
+          "c-centre-association"
+        ]
+      },
+      {
+        "id": "edge-forensic",
+        "from": "asd",
+        "to": "services",
+        "predicate": "reportedly assists forensic investigation",
+        "kind": "action",
+        "claim_ids": [
+          "c-forensic"
+        ]
+      },
+      {
+        "id": "edge-office",
+        "from": "gallagher",
+        "to": "government-services-minister",
+        "predicate": "speaks in dated ministerial role",
+        "kind": "context",
+        "claim_ids": [
+          "c-minister-role"
+        ]
+      },
+      {
+        "id": "edge-responsibility",
+        "from": "government-services-minister",
+        "to": "services",
+        "predicate": "described ministerial responsibility",
+        "kind": "context",
+        "claim_ids": [
+          "c-minister-role"
+        ]
+      },
+      {
+        "id": "edge-dialogue",
+        "from": "albanese",
+        "to": "altman",
+        "predicate": "reportedly challenged disclosure",
+        "kind": "action",
+        "claim_ids": [
+          "c-dialogue"
+        ]
+      },
+      {
+        "id": "edge-review-coordinator",
+        "from": "pmc",
+        "to": "coordinator",
+        "predicate": "announced review collaboration with",
+        "kind": "action",
+        "claim_ids": [
+          "c-review-team"
+        ]
+      },
+      {
+        "id": "edge-review-asd",
+        "from": "pmc",
+        "to": "asd",
+        "predicate": "announced review collaboration with",
+        "kind": "action",
+        "claim_ids": [
+          "c-review-team"
+        ]
+      },
+      {
+        "id": "edge-review-aisi",
+        "from": "pmc",
+        "to": "aisi",
+        "predicate": "announced review collaboration with",
+        "kind": "action",
+        "claim_ids": [
+          "c-review-team"
+        ]
+      },
+      {
+        "id": "edge-review-services",
+        "from": "pmc",
+        "to": "services",
+        "predicate": "announced review collaboration with",
+        "kind": "action",
+        "claim_ids": [
+          "c-review-team"
+        ]
+      }
+    ],
+    "report": [
+      {
+        "heading": "Reported incident and disclosure",
+        "claim_ids": [
+          "c-access",
+          "c-admin",
+          "c-notify",
+          "c-escalate",
+          "c-dialogue"
+        ]
+      },
+      {
+        "heading": "Resolved references and documented response roles",
+        "claim_ids": [
+          "c-agent-association",
+          "c-centre-association",
+          "c-forensic",
+          "c-minister-role",
+          "c-minister-response",
+          "c-review-team",
+          "c-review-remit"
+        ]
+      },
+      {
+        "heading": "Boundaries and open questions",
+        "claim_ids": [
+          "c-system-boundary",
+          "c-personal-data",
+          "c-afp",
+          "c-first"
+        ]
+      },
+      {
+        "heading": "Later company evidence",
+        "claim_ids": [
+          "c-later-safeguards"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "id": "gap-technical",
+        "question": "What model identity, access path and affected records do authenticated technical findings establish?",
+        "entity_ids": [
+          "agent",
+          "portal",
+          "services"
+        ],
+        "evidence_refs": [
+          "ev-pm-access",
+          "ev-pm-investigation"
+        ],
+        "reason": "The packet records public accounts, not forensic artefacts or a final technical report.",
+        "next_evidence": "A published final forensic report or appropriately authorised, authenticated technical evidence."
+      },
+      {
+        "id": "gap-legal",
+        "question": "Was a referral made, and did any competent authority determine an offence or liability?",
+        "entity_ids": [
+          "afp",
+          "openai"
+        ],
+        "evidence_refs": [
+          "ev-pm-afp"
+        ],
+        "reason": "A contemplated referral is not an investigation, prosecution or legal finding.",
+        "next_evidence": "An incident-specific AFP statement, court record or authoritative published review outcome."
+      },
+      {
+        "id": "gap-powers",
+        "question": "What legal instruments delimit each responder's relevant powers?",
+        "entity_ids": [
+          "asd",
+          "government-services-minister",
+          "pmc",
+          "coordinator",
+          "aisi"
+        ],
+        "evidence_refs": [
+          "ev-sydney-role",
+          "ev-tor-remit"
+        ],
+        "reason": "Portfolio statements and terms of reference establish described roles and remit, not complete statutory authority.",
+        "next_evidence": "Applicable instruments and dated administrative arrangements, checked for the event period."
+      },
+      {
+        "id": "gap-cutoff",
+        "question": "Which exact source versions were publicly available at the article's publication time?",
+        "entity_ids": [
+          "openai",
+          "services"
+        ],
+        "evidence_refs": [
+          "ev-bbc-header",
+          "ev-review-team",
+          "ev-openai-safeguards"
+        ],
+        "reason": "A live page and day-level cutoff do not freeze an intraday historical record.",
+        "next_evidence": "Lawfully available timestamped publication history or archived versions, retained with provenance."
+      }
+    ],
+    "review": {
+      "status": "assistant_reviewed",
+      "reviewer": "Separate assistant /root/regis_authority_pilot; root reconciliation",
+      "reviewed_on": "2026-10-20",
+      "note": "Eight central claims received separate assistant source review; both focused findings were corrected and reconciled. The reviewer could inspect five primary sources but could not independently reproduce the BBC full-body, date or absence-of-name checks. This is bounded source review, not a forensic, legal or independent identity audit. See review/bbc-independent-review.json and review/release-verification.json. No human approval has been recorded.",
+      "human_approved": false
+    },
+    "controls": {
+      "canonical_record": false,
+      "canonical_writes": false,
+      "published": false,
+      "mcp_activated": false
+    }
+  },
+  "claim_details": [
+    {
+      "claim_id": "c-access",
+      "mode": "reported_action",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Technical logs were not independently examined; attribution is not an adjudication."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-06-18",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-pm-access"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-admin",
+      "mode": "identity",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Administrative description at the briefing date; no statutory powers inferred."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-24",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-pm-access"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-notify",
+      "mode": "reported_action",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Event date denotes notification; discovery is known only to month precision."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-10",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-bbc-notification"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-escalate",
+      "mode": "reported_action",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Escalation is distinct from the earlier company notification."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-15",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-pm-escalation"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-forensic",
+      "mode": "reported_action",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Statement of ongoing activity at the briefing; no final findings supplied."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-24",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-pm-investigation"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-minister-role",
+      "mode": "identity",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "This dated role description establishes neither complete tenure nor a statutory power."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-24",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-sydney-role"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-minister-response",
+      "mode": "reported_action",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "The notification day is approximate. The cited Sydney passage does not name the notifier. An expected report is not evidence of delivery."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09",
+            "precision": "month"
+          },
+          "evidence_refs": [
+            "ev-sydney-response"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-dialogue",
+      "mode": "reported_action",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "New York local date; the Australian transcript carries the next calendar day."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-23",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-bbc-dialogue"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-review-team",
+      "mode": "announcement",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "This is an announced review arrangement. The undated live summary is corroborated by dated terms; completed participation is not established."
+      ],
+      "dates": [
+        {
+          "kind": "announcement",
+          "date": {
+            "value": "2026-09-24",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-review-team",
+            "ev-tor-team"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-review-remit",
+      "mode": "authority",
+      "jurisdictions": [
+        "Commonwealth; announced review only"
+      ],
+      "conditions": [
+        "Confined to the published terms of reference; not a coercive or statutory investigative power.",
+        "A remit is not evidence that any review task was completed."
+      ],
+      "qualifiers": [
+        "Scope is the announced review remit, not coercive, investigative or statutory powers. A mandate does not prove a particular action occurred."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-24",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-tor-remit"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-afp",
+      "mode": "unknown",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Do not depict AFP investigation, charges, liability or exercise of a power."
+      ],
+      "dates": [],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-personal-data",
+      "mode": "unknown",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "The briefings differ in certainty and wording; both attributed accounts are retained. No final technical report was examined. Neither independent proof of personal-data loss nor proof of no harm follows."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-24",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-pm-investigation",
+            "ev-sydney-assurance"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-first",
+      "mode": "unknown",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "No global incident survey was conducted."
+      ],
+      "dates": [],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-system-boundary",
+      "mode": "identity",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "System distinction is not a guarantee about every possible downstream effect."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-24",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-sydney-system"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-agent-association",
+      "mode": "identity",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Descriptive association only; model identity and legal responsibility are not established."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-24",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-pm-access"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-centre-association",
+      "mode": "identity",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Descriptive organisational relationship only; no complete structure or separate legal personality inferred."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2026-09-24",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "ev-pm-escalation"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-later-safeguards",
+      "mode": "reported_action",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Published after the cutoff; safeguard implementation dates and effectiveness were not independently verified. Publication day is not treated as implementation day."
+      ],
+      "dates": [],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    }
+  ],
+  "source_details": [
+    {
+      "source_id": "s-bbc",
+      "edition": "Rogue OpenAI agent 'infiltrated' Australian government website in world first",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Complete rendered article and header inspected in the in-app browser. Header credits Harry Sekulich and Lana Lam, Sydney. AX positions below refer to that inspection, not permanent website identifiers. No body archive was saved. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-pm",
+      "edition": "Press conference - New York",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Official transcript read and reopened during packet preparation. Header gives 24 September; the BBC places the New York announcement on 23 September local time. Locators use transcript topics and retrieved line positions, not a stored archive. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-sydney",
+      "edition": "Press Conference, Sydney",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Official Marles/Gallagher transcript inspected, including Gallagher's portfolio introduction and incident chronology. Source statements are attributed rather than treated as independent findings. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-review",
+      "edition": "Rapid review into Australian Government arrangements for an AI-driven cyber incident",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Live page inspected. It describes the 24 September announcement and lists dated terms of reference, but its own publication timestamp was not established. Do not backdate this page merely from the event date. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-tor",
+      "edition": "Terms of Reference – Rapid review into Australian Government arrangements for an AI-driven cyber incident",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Purpose and Context sections read in full. Publication day is supplied by the linked PM&C resource listing; the contemporaneous Sydney transcript also announces release of the terms. No immutable historical copy is retained. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-openai",
+      "edition": "How we will do better for Australia",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Live company account inspected. Only the original dated post's description of the research model and safeguards is used; the page's separately dated 4 October update is excluded. This is interested-party testimony. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    }
+  ],
+  "local_evidence": [],
+  "connection_details": [
+    {
+      "connection_id": "edge-agent",
+      "mode": "identity",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-access",
+      "mode": "reported_action",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-admin",
+      "mode": "identity",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-notify",
+      "mode": "reported_action",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-escalate",
+      "mode": "reported_action",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-centre",
+      "mode": "identity",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-forensic",
+      "mode": "reported_action",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-office",
+      "mode": "identity",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-responsibility",
+      "mode": "identity",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-dialogue",
+      "mode": "reported_action",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-review-coordinator",
+      "mode": "announcement",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-review-asd",
+      "mode": "announcement",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-review-aisi",
+      "mode": "announcement",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "edge-review-services",
+      "mode": "announcement",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    }
+  ],
+  "coverage": {
+    "status": "not_applicable",
+    "basis": "Short article case; no bounded chapter-end recommendation list identified. This is not a claim of exhaustive source extraction.",
+    "source_id": "s-bbc",
+    "expected_sections": [],
+    "rows": []
+  },
+  "quantities": [],
+  "calculations": [],
+  "review": {
+    "status": "assistant_reviewed",
+    "reviewer": "Separate assistant lens_v02_regressions",
+    "reviewed_on": "2026-10-20",
+    "content_sha256": "0a9ab1a397fdf5741f7e4f1827aa08998f13c9b5dc51bb839d1c4a4f19dbeeb9",
+    "scope": [
+      "Bounded annotation and migration review against preserved case/evidence and selected frozen research notes.",
+      "Claim modes, connections, qualifiers, date roles, 39-bullet coverage, quantities and pinned artifacts. Exact receipt: power-map/14-article-lens/v0.2/review/annotation-review.json."
+    ],
+    "limitations": [
+      "Not fresh web research, independent legal/source adjudication, complete historical reconstruction or human P approval.",
+      "Known-case regression checks and hashes do not establish arbitrary semantic truth; original substantive gaps remain.",
+      "Original case review remains historical metadata; this review covers only the stated Lens 0.2 layer."
+    ],
+    "human_approved": false
+  },
+  "controls": {
+    "canonical_record": false,
+    "canonical_writes": false,
+    "published": false,
+    "mcp_activated": false
+  }
+}

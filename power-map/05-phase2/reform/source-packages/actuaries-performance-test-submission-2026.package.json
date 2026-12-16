@@ -1,0 +1,185 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "actuaries-performance-test-submission-2026",
+  "title": "Strengthening the Superannuation Performance Test — Consultation Paper Response",
+  "catalog_source_id": "src-actuaries-performance-test-submission-2026",
+  "canonical_url": "https://content.actuaries.asn.au/resources/resource-ce6yyqn64sx3-2093352434-60871",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-22",
+  "expected_sha256": "b5f124ae101a486320e92cb6e9e0cc2c756390e51481a2f860e8effd644b3910",
+  "records": [
+    {
+      "source_external_key": "organisation:actuaries-institute",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, letterhead and introduction",
+        "required_terms": ["Actuaries Institute", "22 June 2026"],
+        "paraphrase": "The dated submission identifies the Actuaries Institute as author."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": ["professional_body"],
+        "canonical_name": "Actuaries Institute",
+        "aliases": [{"name": "The Institute", "alias_type": "document_alias", "valid_from": "2026-06-22", "valid_to": null}],
+        "external_ids": [{"system": "official_website", "value": "https://www.actuaries.asn.au", "valid_from": null, "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["PROF", "CONS", "INFO"],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:actuaries-institute:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, date and opening",
+        "required_terms": ["22 June 2026", "Consultation Paper Response"],
+        "paraphrase": "The Institute's dated document responds to the 2026 consultation paper."
+      },
+      "payload": {
+        "event_id": "evt-b89917a02f575ddd80bc213abf254f4a",
+        "event_type": "submission_made",
+        "name": "Actuaries Institute submission on the 2026 performance-test consultation",
+        "description": "Professional-body response to Treasury's 2026 performance-test options.",
+        "event_date": "2026-06-22",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "consultation",
+        "participant_external_ids": [{"system": "official_website", "value": "https://www.actuaries.asn.au", "role": "submitter"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {"document_sha256": "b5f124ae101a486320e92cb6e9e0cc2c756390e51481a2f860e8effd644b3910"}
+      }
+    },
+    {
+      "source_external_key": "relationship:actuaries-institute:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, opening paragraphs",
+        "required_terms": ["welcomes the opportunity to respond", "Treasury's consultation paper"],
+        "paraphrase": "The Institute declares that it is responding to Treasury's consultation."
+      },
+      "payload": {
+        "subject_external_ids": [{"system": "official_website", "value": "https://www.actuaries.asn.au"}],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "valid_from": "2026-06-22",
+        "valid_to": null,
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": ["CONSULTATIVE"],
+        "decision_stages": ["consultation"],
+        "qualifiers": {"document": "public submission"},
+        "basis_event_ids": ["evt-b89917a02f575ddd80bc213abf254f4a"]
+      }
+    },
+    {
+      "source_external_key": "claim:actuaries:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, key recommendations for Options 1.1 and 1.2",
+        "required_terms": ["Not our preferred standalone reform", "would be additive"],
+        "paraphrase": "The Institute sees asset-class expansion as additive but not a preferred standalone reform."
+      },
+      "payload": {
+        "claim_id": "clm-dcefdf09a87e5ac98b48974c821bbce8",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://www.actuaries.asn.au"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-b89917a02f575ddd80bc213abf254f4a",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Treat asset-class expansion as an additive, lower-transition-cost measure, not the preferred standalone reform.",
+        "reasons": ["Retains shortcomings of benchmark-relative testing", "Could still reduce some investment constraints"],
+        "valid_from": "2026-06-22",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:actuaries:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, key recommendation for Option 2",
+        "required_terms": ["Our preferred option where a single-metric test is retained", "subject to the transition"],
+        "paraphrase": "The Institute conditionally prefers the simple reference portfolio if one metric is retained."
+      },
+      "payload": {
+        "claim_id": "clm-447d864006065912a3b54cff027f126a",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://www.actuaries.asn.au"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-b89917a02f575ddd80bc213abf254f4a",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Prefer a risk-adjusted simple reference portfolio if a single metric remains, subject to design, buffer and orderly transition safeguards.",
+        "reasons": ["Better measures risk-return outcomes", "Needs transparent liquid indices", "Transition costs are material"],
+        "valid_from": "2026-06-22",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:actuaries:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, key recommendation for Option 3",
+        "required_terms": ["Support, regardless of the test methodology", "five-yearly cycle"],
+        "paraphrase": "The Institute supports independent five-yearly review of the entire framework."
+      },
+      "payload": {
+        "claim_id": "clm-7d5670b3dfd15d3f882c56fed6d7cf5b",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://www.actuaries.asn.au"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-b89917a02f575ddd80bc213abf254f4a",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support independent five-yearly review of the framework, regardless of the adopted test methodology.",
+        "reasons": ["Strengthen governance", "Review parameters and unintended consequences, not benchmarks alone"],
+        "valid_from": "2026-06-22",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:actuaries:externally-directed-products",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, key recommendation for Option 4",
+        "required_terms": ["Support extension in principle", "considerable implementation costs"],
+        "paraphrase": "The Institute supports expansion in principle, subject to careful design and implementation."
+      },
+      "payload": {
+        "claim_id": "clm-8af9aeccb88a5467a24d26fd885264c4",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://www.actuaries.asn.au"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-b89917a02f575ddd80bc213abf254f4a",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Support extending the test to diversified externally directed accumulation products in principle, with careful scope, transition and consequences design.",
+        "reasons": ["Close a scrutiny gap", "Avoid incentives toward less-scrutinised products", "Implementation costs are substantial"],
+        "valid_from": "2026-06-22",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

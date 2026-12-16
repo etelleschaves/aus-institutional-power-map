@@ -1,0 +1,43 @@
+{
+  "record_kind": "local_bounded_research_findings",
+  "recorded_on": "2026-10-05",
+  "case": "YFYS 2021 performance test",
+  "canonical_reform_id_reference_only": "ent-dad0fdc1ef2857a283d2f39b671e6b75",
+  "decision_window": {"start": "2021-04-28", "end": "2021-08-31"},
+  "implementation_followup": {"notice_deadline": "2021-09-27", "retrospective_report_published": "2022-06-24", "available_at_decision_date": false},
+  "controls": {"canonical_writes": 0, "staging_writes": 0, "identity_merges": 0, "new_source_archives": 0, "external_contacts": 0, "mcp_changes": false, "independent_human_signoff": false, "phase4_exit_passed": false},
+  "sample": {"type": "purposive", "submissions": 4, "request_rows": 5, "complete_consultation_coverage": false, "viewpoint_labels_are_ontology_types": false},
+  "sources": [
+    {"id": "SCA", "url": "https://treasury.gov.au/sites/default/files/2021-08/c2021-162375_super_consumers_australia.pdf", "document_date": "2021-05", "date_precision": "month", "pdf_pages": 18, "selected_pages": [9, 10, 11], "mode": "reference_only", "text_inspected": true, "visual_check_completed": false, "accessed_on": "2026-10-05"},
+    {"id": "ASFA", "url": "https://treasury.gov.au/sites/default/files/2021-08/c2021-162375_asfa.pdf", "document_date": "2021-05-25", "date_precision": "day", "pdf_pages": 14, "selected_pages": [5], "printed_pages": [2], "mode": "reference_only", "text_inspected": true, "visual_check_completed": false, "accessed_on": "2026-10-05"},
+    {"id": "ACTU", "url": "https://treasury.gov.au/sites/default/files/2021-08/c2021-162375_actu.pdf", "document_date": "2021-05-25", "date_precision": "day", "pdf_pages": 3, "selected_pages": [2], "mode": "reference_only", "text_inspected": true, "visual_check_completed": false, "accessed_on": "2026-10-05"},
+    {"id": "CONEXUS", "url": "https://treasury.gov.au/sites/default/files/2021-08/c2021-162375_the_conexus_institute.pdf", "document_date": "2021-05-25", "date_precision": "day", "pdf_pages": 23, "selected_pages": [11], "mode": "reference_only", "text_inspected": true, "visual_check_completed": false, "accessed_on": "2026-10-05"},
+    {"id": "ACT", "path": "../../system/data/raw/src-yfys-act-2021/2026/09/f6/f6ecfd6fc236243c5ab11a1ae717292e7dfba5d9f45bc21562508f0eb075dde5.pdf", "sha256": "f6ecfd6fc236243c5ab11a1ae717292e7dfba5d9f45bc21562508f0eb075dde5", "mode": "existing_unchanged_archive", "text_inspected": true, "pages_visually_checked": [21, 24, 26, 32], "inspection_date": "2026-10-05"},
+    {"id": "REG", "path": "../../system/data/raw/src-yfys-underperformance-regulations-2021/2026/09/76/761e6e4af54d858ed0677316687a19c37cd05dc0f23d11b21a1cd3002595b552.pdf", "sha256": "761e6e4af54d858ed0677316687a19c37cd05dc0f23d11b21a1cd3002595b552", "mode": "existing_unchanged_archive", "text_inspected": true, "pages_visually_checked": [9, 15, 16], "inspection_date": "2026-10-05"},
+    {"id": "ASIC729", "url": "https://download.asic.gov.au/media/k1chrsc4/rep729-published-24-june-2022.pdf", "publication_date": "2022-06-24", "publication_date_source": "https://www.asic.gov.au/regulatory-resources/find-a-document/reports/rep-729-review-of-trustee-communications-about-the-mysuper-performance-test/", "pdf_pages": 22, "selected_pages": [2, 6, 13, 14, 15, 20], "mode": "reference_only", "text_inspected": true, "visual_check_completed": false, "accessed_on": "2026-10-05"}
+  ],
+  "comparison_semantics": {"kind": "analyst_comparison_of_declared_request_and_enacted_text", "documented_individual_government_response": false, "causal_influence_established": false, "universal_policy_rejection_inferred": false, "new_canonical_claims": 0},
+  "requests": [
+    {"id": "Y1", "source_id": "SCA", "locator": "PDF p9, Underperformance test", "request": "No delay to MySuper testing from 1 July 2021.", "comparison": "consistent_on_application_date", "final_source_ids": ["ACT"], "final_locators": ["Schedule 2 item 10, PDF p32"], "limit": "Application is not publication or influence."},
+    {"id": "Y2", "source_id": "ASFA", "locator": "PDF p5 / printed p2, section 6 and recommendation 2", "request": "Two-year test trial without failure consequences.", "comparison": "not_reflected_in_selected_provisions", "final_source_ids": ["ACT"], "final_locators": ["s60E, PDF pp24-25", "s60F, PDF p26", "Schedule 2 item 10, PDF p32"], "limit": "Consecutive-failure restriction is not a consequence-free trial."},
+    {"id": "Y3", "source_id": "ACTU", "locator": "PDF p2, paragraph beginning No worker should", "request": "Benchmark all superannuation funds.", "comparison": "enacted_scope_narrower_than_broad_request", "final_source_ids": ["ACT", "REG"], "final_locators": ["s60B-s60C, PDF p21", "Schedule 2 item 10, PDF p32", "9AB.2, PDF pp9-10"], "limit": "Fund-level language is not a complete product-category position."},
+    {"id": "Y4", "source_id": "CONEXUS", "locator": "PDF p11, section 4.2.2", "request": "Add a historical risk-adjusted-return metric.", "comparison": "separate_metric_not_in_selected_final_measure", "final_source_ids": ["REG"], "final_locators": ["9AB.10, PDF pp15-16"], "limit": "No finding about every APRA supervisory tool or decision motive."},
+    {"id": "Y5", "source_id": "SCA", "locator": "PDF pp10-11, Single-sector options and Retirement products", "request": "Test single-sector and retirement account-based-pension options, or use a like test; nuanced treatment for emerging CIPRs.", "comparison": "categories_not_in_9AB2_definition", "final_source_ids": ["REG"], "final_locators": ["9AB.2(2)(a)-(b), PDF p9"], "limit": "Alternative like-test coverage is unassessed."}
+  ],
+  "implementation_observations": [
+    {"id": "Y6", "source_id": "ASIC729", "locators": ["PDF p6", "PDF pp13-14", "PDF p20"], "evidence_type": "regulator_reported_observed_action", "review_sample_trustees": 30, "failed_product_trustees": 12, "failed_products": 13, "trustees_sending_notices": 11, "products_in_notice_account": 12, "relief_trustees": 1, "notices_received_by_deadline": 11, "notices_sent_by_deadline_only": 1, "universal_member_receipt_verified": false, "underlying_notices_inspected": false, "limit": "Incorrect contact details affected some members; notices are not a recipient census."},
+    {"id": "Y7", "source_id": "ASIC729", "locators": ["PDF p15"], "evidence_type": "regulator_reported_observed_action", "trustees_with_corrective_website_disclosure": 6, "exact_action_dates": null, "individual_identities_inferred": false, "underlying_websites_inspected": false, "welfare_effect_established": false}
+  ],
+  "questions": [
+    {"id": "Q1", "status": "supported_with_delegation_gaps", "evidence": ["ACT", "REG"]},
+    {"id": "Q2", "status": "information_and_reported_delivery_supported_money_and_appointments_unassessed", "evidence": ["Y6", "Y7"]},
+    {"id": "Q3", "status": "four_public_submissions_supported_private_and_comparative_access_unknown", "evidence": ["SCA", "ASFA", "ACTU", "CONEXUS"]},
+    {"id": "Q4", "status": "selected_component_requests_and_implementation_supported", "evidence": ["Y1", "Y2", "Y3", "Y4", "Y5", "Y6", "Y7"]},
+    {"id": "Q5", "status": "mechanisms_and_reported_actions_supported_causation_unestablished", "evidence": ["ACT", "REG", "Y6", "Y7"]},
+    {"id": "Q6", "status": "locators_recorded_remote_visual_checks_incomplete", "evidence": ["SCA", "ASFA", "ACTU", "CONEXUS", "ACT", "REG", "ASIC729"]}
+  ],
+  "access_limits": {"submission_screenshot_attempts": 8, "submission_screenshots_visually_inspected": 0, "asic_screenshot_attempts": 7, "asic_screenshots_visually_inspected": 0, "pdf_render_errors": ["cache_miss", "content_type_resolution_error"], "browser_fallback": "no_browser_available", "aph_restricted_chapter_retried": false, "source_bytes_downloaded": false, "source_reuse_clearance_inferred_from_readability": false},
+  "remaining_gaps": ["Individual official response and decision reasoning", "Private and comparative access", "Underlying delivery records and measured effects", "Canonical identity and claim review", "Independent blind coding", "Full knowledge-time replay"],
+  "earlier_connective_candidates_applied": false,
+  "current_2026_positions_backdated": false
+}

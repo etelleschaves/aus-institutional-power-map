@@ -1,0 +1,92 @@
+{
+  "recorded_on": "2026-10-14",
+  "validation": {
+    "status": "pass",
+    "errors": [],
+    "prior_files_verified": 553,
+    "canonical_components_verified": 14,
+    "navigation_unchanged": true,
+    "unique_pointer_bindings_verified": 43,
+    "studies": 4,
+    "pending_unapplied_rows": 20,
+    "new_source_observations": 43,
+    "revised_rows": [
+      "AL2",
+      "NT4",
+      "PA3",
+      "PA4"
+    ],
+    "scope": "Structure, joins and protected-file preservation only; not legal truth, completeness or universal PDF visual verification."
+  },
+  "unit_tests": {
+    "status": "pass",
+    "count": 9,
+    "command": "python -B -m unittest -v test_review.py"
+  },
+  "cross_review": {
+    "status": "completed",
+    "findings": "One NT history-listing provenance omission corrected; no remaining substantive blockers reported.",
+    "scope": "NT/NSW court cross-review and independently checked Assembly PDF pages; not independent human review."
+  },
+  "artifacts": [
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/README.md",
+      "sha256": "fd0c992a6b2323b105601a79648775ccc8cbcf23116b34c11dcf6b0259c56252"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/albury/README.md",
+      "sha256": "33e7ed31d0ce614665c911d48e663b197b5f34db214363e2a7e63167c4af5ff1"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/albury/review.json",
+      "sha256": "8ef76927053a71dfc68a579047f48e0f6ce2483a0908d557514a5ae258fd2d4a"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nsw-assembly/README.md",
+      "sha256": "aba61aaee20805ce645825fab8dfe34900bbd70b07f05ed6af90806553358b93"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nsw-assembly/review.json",
+      "sha256": "6edeea0342ae178b1980480d304c111ae723c4449b4a3d91fe274d5ec32fffc3"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nsw-local-court/README.md",
+      "sha256": "09166f1e8e2473769f18e11bd28eb41f0e12a95723aa9f948ba342164a183f37"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nsw-local-court/review.json",
+      "sha256": "6c43492b4ec8e4dd741da7f0dc6b648f4b4407cd4ac961c4c30183964b2bb587"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nt-integrity/README.md",
+      "sha256": "9e4c8f4d5892ed4fb202d0ecd8c1db2fe0f828d714b09fa4e491e170570d966e"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nt-integrity/review.json",
+      "sha256": "fed0a5345ba269f62d9ac79a8c67b4bbcced6109f58c0a265a4455e3affb8801"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/preservation-baseline.json",
+      "sha256": "c071720c310d5b87c513971d1de0d8fdaced20342d209697509b9fd7a807fbd0"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/review-index.json",
+      "sha256": "40b1f8fd31c0c046ce7cc202e480d9f12da07aed3d3db89e682bf80a57be0a08"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/test_review.py",
+      "sha256": "31637d3d1d63c43afa455d1758c764eec6ed08cb68557653388951bd1d7a2283"
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/validate_review.py",
+      "sha256": "6cae8f4d55e7ac71d16a51d4ffe1f1542c563c453ec2b527636c3834554c66c2"
+    }
+  ],
+  "original_wave_regression": {
+    "status": "pass",
+    "unit_tests": 12,
+    "validator_status": "pass",
+    "findings": 37,
+    "recommendations_pending_unapplied": 20
+  }
+}

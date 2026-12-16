@@ -1,0 +1,454 @@
+{
+  "document_type": "joint_arrangement_descriptive_review_application",
+  "schema_version": "0.1.0",
+  "review_version": 1,
+  "recorded_on": "2026-10-12",
+  "status": "four_descriptive_acceptances_recorded_catalogue_holds_retained",
+  "application_kind": "review_status_only",
+  "approval_actor": "user",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_record": "approval.json",
+  "decision_semantics": "Accepted research descriptions and held catalogue admissions are separate outcomes. This ledger records the former without changing case_admitted or other fields in the frozen prototype. It does not accept every adjacent source assertion or candidate identity.",
+  "frozen_study_refs": [
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/recommendations.json",
+      "sha256": "95217842190dccdedd6bb8ee7922182d7f2bcb146407902fe54a4262b804a721"
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+      "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98"
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/README.md",
+      "sha256": "983329b39cf629798e80f22ada1f045c75a14ebbb4354c9d32c655ba9183107d"
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/verification.json",
+      "sha256": "61e000d8f626dbe2970913547c5cea2fa16ed97981833c6a6f2aa1de23bebe2d"
+    }
+  ],
+  "descriptive_acceptances_applied": [
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "catalogue_admissions_applied": [],
+  "holds_released": [],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "cases": [
+    {
+      "decision_id": "JI1",
+      "source_label": "Prime Minister (Chair)",
+      "review_unit": "source_scoped_research_description",
+      "descriptive_status": "accepted",
+      "approval_actor": "user",
+      "accepted_on": "2026-10-12",
+      "approved_choice": "B",
+      "recommendation_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/recommendations.json",
+        "sha256": "95217842190dccdedd6bb8ee7922182d7f2bcb146407902fe54a4262b804a721",
+        "pointer": "/cases/0"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/0",
+        "role_id": "ja-role-1"
+      },
+      "accepted_scope": {
+        "recommendation": "accept_observed_office_class_linked_chair_description_only",
+        "source_scope": {
+          "kind": "observed_mutable_html",
+          "observed_on": "2026-10-12",
+          "edition_date": null,
+          "rule_effect_from": null,
+          "rule_effect_to": null
+        },
+        "confidence": {
+          "selected_description": "high",
+          "office_identity": "not_adjudicated",
+          "actual_assignment": "not_assessed",
+          "currentness": "not_certified"
+        }
+      },
+      "evidence_bindings": [
+        {
+          "observation_id": "jcs-s01",
+          "use": "primary_description",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/0"
+          }
+        },
+        {
+          "observation_id": "jcs-s02",
+          "use": "context_and_corroboration",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/1"
+          }
+        }
+      ],
+      "catalogue_admission": "retain_hold",
+      "hold_id": "JI1",
+      "frozen_prototype_case_admitted": false,
+      "accepted_underlying_office_links": [],
+      "actual_assignments": [],
+      "government_membership_edges": [],
+      "authority_edges": [],
+      "candidate_office_ids_for_future_review": [
+        "gpo-0002"
+      ],
+      "candidate_links_accepted": false,
+      "retained_unknowns": [
+        "Role effect and validity dates",
+        "Meeting-specific chair exercise",
+        "Acting-chair succession",
+        "Specific office identity",
+        "Independent establishment and powers"
+      ],
+      "next_evidence": "Bounded source-description reconciliation of existing Prime Minister record; stronger temporal or acting claims require separate evidence.",
+      "role_valid_from": null,
+      "role_valid_to": null,
+      "numeric_capacity": null
+    },
+    {
+      "decision_id": "JI2",
+      "source_label": "State Premiers and the Territory Chief Ministers",
+      "review_unit": "source_scoped_research_description",
+      "descriptive_status": "accepted",
+      "approval_actor": "user",
+      "accepted_on": "2026-10-12",
+      "approved_choice": "B",
+      "recommendation_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/recommendations.json",
+        "sha256": "95217842190dccdedd6bb8ee7922182d7f2bcb146407902fe54a4262b804a721",
+        "pointer": "/cases/1"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/1",
+        "role_id": "ja-role-2"
+      },
+      "accepted_scope": {
+        "recommendation": "accept_one_observed_plural_participation_class_only",
+        "source_scope": {
+          "kind": "observed_mutable_html",
+          "observed_on": "2026-10-12",
+          "edition_date": null,
+          "rule_effect_from": null,
+          "rule_effect_to": null
+        },
+        "confidence": {
+          "selected_description": "high",
+          "office_identity": "not_adjudicated",
+          "actual_assignment": "not_assessed",
+          "currentness": "not_certified"
+        }
+      },
+      "evidence_bindings": [
+        {
+          "observation_id": "jcs-s01",
+          "use": "primary_description",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/0"
+          }
+        },
+        {
+          "observation_id": "jcs-s02",
+          "use": "context_and_corroboration",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/1"
+          }
+        }
+      ],
+      "catalogue_admission": "retain_hold",
+      "hold_id": "JI2",
+      "frozen_prototype_case_admitted": false,
+      "accepted_underlying_office_links": [],
+      "actual_assignments": [],
+      "government_membership_edges": [],
+      "authority_edges": [],
+      "candidate_office_ids_for_future_review": [
+        "gpo-0091",
+        "gpo-0025",
+        "gpo-0027",
+        "gpo-0092",
+        "gpo-0093",
+        "gpo-0094",
+        "gpo-0038",
+        "gpo-0095"
+      ],
+      "candidate_links_accepted": false,
+      "retained_unknowns": [
+        "Individual office identities",
+        "Historical role intervals",
+        "Meeting participation and qualifying acting approvals",
+        "Exhaustive roster or establishment"
+      ],
+      "count_unit": "one_selected_source_class_fragment",
+      "chair_excluded_from_membership": false,
+      "government_scope_status": "analyst_mapping_not_membership_edges",
+      "next_evidence": "Reconcile eight existing home-office candidates by source and jurisdiction; keep invitation, representation, accompaniment and support separate.",
+      "role_valid_from": null,
+      "role_valid_to": null,
+      "numeric_capacity": null
+    },
+    {
+      "decision_id": "JI3",
+      "source_label": "Chair of the Ministerial Council",
+      "review_unit": "source_scoped_research_description",
+      "descriptive_status": "accepted",
+      "approval_actor": "user",
+      "accepted_on": "2026-10-12",
+      "approved_choice": "B",
+      "recommendation_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/recommendations.json",
+        "sha256": "95217842190dccdedd6bb8ee7922182d7f2bcb146407902fe54a4262b804a721",
+        "pointer": "/cases/2"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/2",
+        "role_id": "ja-role-3"
+      },
+      "accepted_scope": {
+        "recommendation": "accept_historical_dependent_chair_rule_only",
+        "source_scope": {
+          "kind": "historical_compilation_with_separate_newer_corroboration",
+          "primary_edition_date": "2025-07-01",
+          "corroborating_edition_date": "2026-09-05",
+          "observed_on": "2026-10-12",
+          "continuous_validity_claimed": false,
+          "rule_effect_from": null,
+          "rule_effect_to": null
+        },
+        "confidence": {
+          "selected_rule_reading": "high",
+          "office_identity": "not_adjudicated",
+          "actual_assignment": "not_assessed",
+          "current_law": "not_certified"
+        }
+      },
+      "evidence_bindings": [
+        {
+          "observation_id": "jcs-s03",
+          "use": "primary_historical_rule",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/2"
+          }
+        },
+        {
+          "observation_id": "jcs-s04",
+          "use": "qualified_discrepancy_observation",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/3"
+          }
+        },
+        {
+          "observation_id": "jcs-s05",
+          "use": "edition_metadata_only",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/4"
+          }
+        },
+        {
+          "observation_id": "jcs-s06",
+          "use": "separate_newer_corroboration",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/5"
+          }
+        }
+      ],
+      "catalogue_admission": "retain_hold",
+      "hold_id": "JI3",
+      "frozen_prototype_case_admitted": false,
+      "accepted_underlying_office_links": [],
+      "actual_assignments": [],
+      "government_membership_edges": [],
+      "authority_edges": [],
+      "candidate_office_ids_for_future_review": [],
+      "candidate_links_accepted": false,
+      "retained_unknowns": [
+        "Actual qualifying Commonwealth appointment",
+        "Specific underlying office",
+        "Acting-chair claims",
+        "Role validity and complete legal applicability",
+        "Independent occupied-post count"
+      ],
+      "depends_on_decision_id": "JI4",
+      "prototype_dependency": {
+        "from": "ja-rule-3",
+        "to": "ja-rule-4",
+        "kind": "rule_not_actual_assignment"
+      },
+      "next_evidence": "For an assignment question, establish qualifying Commonwealth appointment, dates and office mapping after an explicit as-of and scope choice.",
+      "role_valid_from": null,
+      "role_valid_to": null,
+      "numeric_capacity": null
+    },
+    {
+      "decision_id": "JI4",
+      "source_label": "Minister of each of the Contracting Governments",
+      "review_unit": "source_scoped_research_description",
+      "descriptive_status": "accepted",
+      "approval_actor": "user",
+      "accepted_on": "2026-10-12",
+      "approved_choice": "B",
+      "recommendation_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/recommendations.json",
+        "sha256": "95217842190dccdedd6bb8ee7922182d7f2bcb146407902fe54a4262b804a721",
+        "pointer": "/cases/3"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/3",
+        "role_id": "ja-role-4"
+      },
+      "accepted_scope": {
+        "recommendation": "accept_historical_ministerial_class_and_appointment_rule_only",
+        "source_scope": {
+          "kind": "historical_compilation_with_separate_newer_corroboration",
+          "primary_edition_date": "2025-07-01",
+          "corroborating_edition_date": "2026-09-05",
+          "observed_on": "2026-10-12",
+          "continuous_validity_claimed": false,
+          "rule_effect_from": null,
+          "rule_effect_to": null
+        },
+        "confidence": {
+          "selected_rule_reading": "high",
+          "office_identity": "not_adjudicated",
+          "actual_assignment": "not_assessed",
+          "current_law": "not_certified"
+        }
+      },
+      "evidence_bindings": [
+        {
+          "observation_id": "jcs-s03",
+          "use": "primary_historical_rule",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/2"
+          }
+        },
+        {
+          "observation_id": "jcs-s04",
+          "use": "qualified_discrepancy_observation",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/3"
+          }
+        },
+        {
+          "observation_id": "jcs-s05",
+          "use": "edition_metadata_only",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/4"
+          }
+        },
+        {
+          "observation_id": "jcs-s06",
+          "use": "separate_newer_corroboration",
+          "ref": {
+            "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+            "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+            "pointer": "/observations/5"
+          }
+        }
+      ],
+      "catalogue_admission": "retain_hold",
+      "hold_id": "JI4",
+      "frozen_prototype_case_admitted": false,
+      "accepted_underlying_office_links": [],
+      "actual_assignments": [],
+      "government_membership_edges": [],
+      "authority_edges": [],
+      "candidate_office_ids_for_future_review": [],
+      "candidate_links_accepted": false,
+      "retained_unknowns": [
+        "Individual qualifying appointments",
+        "Acting and substitution events",
+        "Specific underlying offices",
+        "Role cessation and validity",
+        "Issue-specific decision participation",
+        "Continuous institutional identity"
+      ],
+      "count_unit": "one_selected_ministerial_class_not_establishment_count",
+      "negative_evidence_policy": "Missing public appointment evidence is unverified, not proof of vacancy, nonmembership or invalidity.",
+      "next_evidence": "Appointment instruments or other authoritative evidence of the qualifying written appointment, dates and government; individual office reconciliation and acting/cessation questions separate.",
+      "role_valid_from": null,
+      "role_valid_to": null,
+      "numeric_capacity": null
+    }
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_schema_changed": false,
+    "canonical_changed": false,
+    "coverage_cells_changed": 0,
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "coverage_cells": 480,
+    "new_catalogue_position_ids": [],
+    "new_catalogue_body_ids": [],
+    "accepted_underlying_office_links": 0,
+    "actual_assignments_asserted": 0,
+    "government_membership_edges_added": 0,
+    "authority_edges_added": 0,
+    "identity_cases_decided": 0,
+    "aliases_approved": [],
+    "holders_included": false,
+    "role_validity_changed": false,
+    "numeric_capacity_changed": false,
+    "current_law_certified": false,
+    "prototype_modified": false,
+    "query_interface_modified": false,
+    "fresh_source_reads": 0,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "holds_released": [],
+    "office_reference_review_started": false
+  },
+  "next_recommended_step": "A separately scoped review of nine existing first-minister home-office candidates, without holders. No such review or identity linkage is applied by this approval recording."
+}

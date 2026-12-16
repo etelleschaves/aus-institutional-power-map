@@ -1,0 +1,138 @@
+{
+  "research_only": true,
+  "original_agenda_section": "73, accredited schemes; GreenPower transition follow-up",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_findings_ref": {
+    "path": "power-map/11-institutional-explanations/greenpower-accreditation-surrender-audit-boundaries.2026-11-04/findings.json",
+    "sha256": "d2d1b3a5a76878f2e7513f0db77162122d8330cb7679502d5aa1afc7eff53eab"
+  },
+  "predecessor_audit_anchors_ref": {
+    "path": "power-map/11-institutional-explanations/greenpower-accreditation-surrender-audit-boundaries.2026-11-04/anchors.json",
+    "sha256": "f992c6328f0c43f6549d02b0338c49353a74ca43f6c06ae70b2793882035e357"
+  },
+  "bounded_question": "What original evidence supports the v11.1-to-v11.2 transition, and which dates or proposed rules must remain qualified?",
+  "rows": [
+    {
+      "id": "RT1",
+      "finding": "The original archived v11.1 PDF is labelled April 2024; the publisher notice dated 29 April 2024 describes it as published and then the latest applicable rules.",
+      "anchor_ids": [
+        "R11-cover",
+        "N11-date"
+      ],
+      "qualification": "Direct original-document identity and attributed dated publication account. No exact earlier start date, statutory commencement, complete notice history or provider-specific incorporation is established.",
+      "claim_type": "observed_document_and_declared_publication"
+    },
+    {
+      "id": "RT2",
+      "finding": "The v11.1 archive page carries Published 1 January 2019 and Last updated 29 April 2024 beside the April 2024 PDF.",
+      "anchor_ids": [
+        "A11-metadata",
+        "R11-cover"
+      ],
+      "qualification": "These are different metadata fields. Do not infer v11.1 existed or became operative in 2019, silently correct the publisher or backdate an archive capture. Cover month is not a precise commencement date.",
+      "claim_type": "observed_metadata_boundary"
+    },
+    {
+      "id": "RT3",
+      "finding": "The provider own-use purchase requirement appears in v11.1 s3.10 and v11.2 s3.12, retaining the retail-arm minimum and manager-agreement mechanism.",
+      "anchor_ids": [
+        "R11-own-use",
+        "R12-own-use"
+      ],
+      "qualification": "Selected substantive correspondence, with clarified Guidelines reference in 11.2, not a finding that all clauses/versions are identical or a complete redline. No provider agreement, logo entitlement, actual purchase, consumption level or compliance independently verified.",
+      "claim_type": "observed_text_comparison"
+    },
+    {
+      "id": "RT4",
+      "finding": "The January-June/July-December 2025 timetable is explicit in October 2024 draft v12 s6.2; the selected final v11.2 s6.2 does not contain that block.",
+      "anchor_ids": [
+        "D12-cover",
+        "D12-split",
+        "R12-annual"
+      ],
+      "qualification": "Draft proposal is not an adopted v11.2 applicability rule. No universal absence claim about every possible notice or other clause; no verified final half-year split. A text-find or index cannot substitute for an adoption/notification record.",
+      "claim_type": "observed_proposal_final_difference"
+    },
+    {
+      "id": "RT5",
+      "finding": "The draft proposed recognising mandatory RPP in consumption-based products from 1 July 2025; the current official index says that proposal did not proceed.",
+      "anchor_ids": [
+        "D12-RPP",
+        "Index-nonadoption"
+      ],
+      "qualification": "Attributed final publisher account of this specific rejected proposal, not proof every draft change was rejected, draft v12 was merely renamed 11.2, or particular submissions caused the outcome. Underlying adoption minutes/submissions and final implementation not audited.",
+      "claim_type": "declared_proposal_disposition"
+    },
+    {
+      "id": "RT6",
+      "finding": "The publisher notice dated 15 April 2026 says v11.3 removed the planned v11.2 ACT restriction that would have applied from 1 July 2026.",
+      "anchor_ids": [
+        "N13-reversal",
+        "Index-nonadoption"
+      ],
+      "qualification": "Publisher-reported later development prevents carrying the superseded planned restriction forward as an unqualified current rule. Original v11.3 PDF, exact operative legal date and actual provider implementation not independently inspected. No stakeholder-causation or customer-outcome finding.",
+      "claim_type": "declared_later_change"
+    },
+    {
+      "id": "RT7",
+      "finding": "Original v11.1 access closes that document-identity gap, but a precise general start date and binding 2025 allocation for final v11.2 remain unverified in this bounded study.",
+      "anchor_ids": [
+        "N11-date",
+        "R11-cover",
+        "R12-cover",
+        "D12-split",
+        "R12-annual",
+        "Index-nonadoption"
+      ],
+      "qualification": "Recommendation: retain source/version, cover/publication dates, proposed dates and explicit applicability evidence separately; do not turn draft timetable, June cover month or the frozen auditor reference to two versions into a verified universal interval. No schema/policy adoption or hold release.",
+      "claim_type": "analyst_research_recommendation"
+    }
+  ],
+  "version_evidence": {
+    "v11.1_cover_month": "2024-04",
+    "v11.1_publication_notice_date": "2024-04-29",
+    "v11.1_archive_Published_field": "2019-01-01",
+    "v11.1_archive_Last_updated_field": "2024-04-29",
+    "v11.2_cover_month": "2025-06",
+    "draft_v12_cover_month": "2024-10",
+    "draft_prior_version_interval": [
+      "2025-01-01",
+      "2025-06-30"
+    ],
+    "draft_new_version_interval": [
+      "2025-07-01",
+      "2025-12-31"
+    ],
+    "draft_new_version_label": "12, draft for public consultation",
+    "final_v11.2_exact_general_start_date": null,
+    "final_v11.2_half_year_split_verified": false,
+    "own_use_clause_mapping": {
+      "11.1": "3.10",
+      "11.2": "3.12"
+    },
+    "v11.3_publisher_notice_date": "2026-04-15",
+    "v11.2_planned_ACT_restriction_date_as_reported": "2026-07-01",
+    "v11.3_original_body_read": false
+  },
+  "resolved_and_unresolved": {
+    "original_v11.1_document_identity_gap_closed": true,
+    "draft_timetable_identity_and_status_verified": true,
+    "selected_own_use_requirement_correspondence_verified": true,
+    "exact_final_transition_and_provider_notifications_verified": false,
+    "complete_historical_rule_inventory_verified": false,
+    "prior_Genuity_registry_and_impact_gaps_unchanged": true
+  },
+  "stage_boundaries": {
+    "draft_timetable_adopted_as_final": false,
+    "CMS_publication_field_used_as_commencement": false,
+    "all_draft_changes_assumed_rejected_or_renamed": false,
+    "universal_final_v11.2_interval_verified": false,
+    "individual_provider_compliance_or_registry_event_verified": false,
+    "causal_stakeholder_influence_or_environmental_impact_verified": false,
+    "v11.3_original_rule_body_or_actual_implementation_verified": false,
+    "canonical_policy_schema_adoption_or_hold_release": false
+  }
+}

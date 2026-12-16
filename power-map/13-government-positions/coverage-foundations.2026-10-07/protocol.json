@@ -1,0 +1,133 @@
+{
+  "version": "0.1.0",
+  "created_on": "2026-10-07",
+  "status": "local_research_protocol_not_canonical_release",
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "national_completeness_claim": false,
+  "outreach": "prohibited",
+  "input_files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-15.2026-10-07/catalog.json",
+      "sha256": "586eddf42d8aac35f02de8e2edd7622d2323504b816093156620ef1f013ecbb9"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-15.2026-10-07/body-universe.json",
+      "sha256": "17198bce2d3090ee9caa192f0bf60a2a9ce18e8ae726a176103e1b4d160a7392"
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/coverage-audit.json",
+      "sha256": "910450769f2f7f95fc4619c8ebf7e4ad939f0b6a8fd9cb3fa0c545d1f1826268"
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/deferred-audit.json",
+      "sha256": "6fb5ba4cc19fb4d43d83afc9f25c3241132e09d294a560df87e606d81c28b55f"
+    }
+  ],
+  "applicability_states": [
+    "unassessed",
+    "applicable",
+    "functions_represented_elsewhere",
+    "structurally_inapplicable",
+    "unresolved"
+  ],
+  "applicability_rule": "Applicability is separate from sampled/route_only/not_surveyed. No verdict follows automatically from a blank cell or source failure. Every non-unassessed observation needs a scoped rationale, read evidence and review status. Applicability does not certify complete coverage or all role types within a domain.",
+  "universe_kinds": [
+    "principal_institutions",
+    "internal_units_or_sites",
+    "office_or_membership_classes",
+    "publicly_enumerated_positions"
+  ],
+  "universe_rule": "A denominator belongs to one named source edition and extraction unit. Reconcile every selected source row to add, reuse, duplicate, defer or exclude. A fully transcribed source is not a complete establishment or national census.",
+  "identity_rules": [
+    {
+      "id": "IR1",
+      "rule": "Preserve immutable local IDs and inherited observations. A matching title is a candidate identity link, not canonical approval."
+    },
+    {
+      "id": "IR2",
+      "rule": "Keep an exact published role title separate from portfolio, chamber, committee, provider, site and unit scope. A portfolio is not necessarily an employer or legal body."
+    },
+    {
+      "id": "IR3",
+      "rule": "Separate office, organisational job, statutory capacity, membership class, appointment and person. Several labels attached to one source row do not establish several people."
+    },
+    {
+      "id": "IR4",
+      "rule": "Preserve a compound title as one description unless the source explicitly identifies separate roles. Separately printed title rows can be separate descriptions without importing their shared occupant."
+    },
+    {
+      "id": "IR5",
+      "rule": "Retain a bounded pool where individual persistent places are not evidenced. Do not create numbered seats or derive permanent capacity from a roster."
+    },
+    {
+      "id": "IR6",
+      "rule": "Retain acting, interim, honorary, ex officio and other qualifiers as observations. Do not strip them to assert an unqualified permanent office, tenure or vacancy."
+    },
+    {
+      "id": "IR7",
+      "rule": "Renaming, transfer, split, merger, abolition and recreation require a recorded continuity proposal with before/after evidence and a separate substantive decision. No continuity is inferred here."
+    },
+    {
+      "id": "IR8",
+      "rule": "Source observation date, document as-at date, publication/update date, legal effectiveness and electoral use date are distinct. Do not copy any of them into position validity without reviewed support."
+    },
+    {
+      "id": "IR9",
+      "rule": "Role templates and function facets are analytical. Similar wording does not establish legal equivalence, authority, rank, parliamentary status or universal jurisdictional applicability."
+    },
+    {
+      "id": "IR10",
+      "rule": "Government inclusion needs an explicit context basis; public funding, statutory origin or directory inclusion alone is insufficient for all posts."
+    },
+    {
+      "id": "IR11",
+      "rule": "A role source must be substantively read and have a claim-specific locator. A search snippet or unavailable source remains a lead. Shared pages and repeated URLs are not independent corroboration."
+    },
+    {
+      "id": "IR12",
+      "rule": "Do not infer reporting, appointment, control, delegation, employment or powers from a title, chart layout, website, portfolio or scope parent."
+    }
+  ],
+  "source_time_fields": {
+    "observed_on": "Date researcher read the evidence",
+    "document_as_at": "Date the document says its description is as at; not role commencement",
+    "publication_date": "Publication date only when explicitly established",
+    "source_last_updated": "Page update date, not legal validity",
+    "effective_from": "Claim-specific legal/administrative effect, if evidenced",
+    "effective_to": "Claim-specific ending effect, if evidenced",
+    "electoral_use_from": "Election or event at which geographic arrangements apply; separate from determination or enrolment",
+    "position_validity": "Remains unknown until a reviewed role-specific continuity/effectiveness claim"
+  },
+  "source_time_rule": "Store dates with source ID, date meaning and locator; preserve unknowns as null. Do not use a future scheduled event as a completed event.",
+  "continuity_decision_fields": [
+    "local_decision_id",
+    "before_description_ids",
+    "after_candidate_keys",
+    "proposed_relation",
+    "evidence",
+    "temporal_scope",
+    "alternatives",
+    "status",
+    "reviewer_decision"
+  ],
+  "continuity_relations": [
+    "same_office_renamed",
+    "scope_changed",
+    "split",
+    "merged",
+    "abolished",
+    "new_office",
+    "concurrent_capacity",
+    "unresolved"
+  ],
+  "release_gates": [
+    "Source observation and safe local description",
+    "Substantive identity or boundary review",
+    "Canonical reconciliation and release proposal",
+    "Exact canonical apply authorisation if requested",
+    "Holder layer and MCP deployment only as separately authorised work"
+  ],
+  "admission_rule": "This protocol permits provisional local research using inherited templates; it grants no substantive approval and cannot override unresolved identity or taxonomy evidence. Source-backed label admission is not legal establishment certification.",
+  "new_pilot_scope": "Commonwealth dated ministry title universe; three selected parliamentary committees; shadow-office taxonomy and House division identity reviewed as proposals only. No state/territory expansion, full electoral census, holders or authority edges in this pilot."
+}

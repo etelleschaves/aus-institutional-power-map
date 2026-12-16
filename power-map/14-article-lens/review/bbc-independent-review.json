@@ -1,0 +1,186 @@
+{
+  "review_id": "bbc-independent-review-2026-10-20",
+  "packet_path": "power-map/14-article-lens/packets/bbc-openai-2026-09-24.json",
+  "packet_sha256_reviewed": "fda997423eb45703b0ffdd1a86ee5154f780d4af54b94367e873bc9fa45f9f57",
+  "packet_sha256_at_completion_check": "52c938967ac27c1232cb1798e315b6dba9fd9ade5b566a8371e06f4375bf3275",
+  "packet_changed_during_review_completion": true,
+  "reviewed_on": "2026-10-20",
+  "reviewer": "Separate assistant subagent /root/regis_authority_pilot; not the BBC packet author",
+  "status": "completed_findings_resolved_with_access_limitations",
+  "human_approved": false,
+  "scope": {
+    "description": "Read the complete packet, independently checked eight central claims against cited primary pages, and examined adjacent attribution and graph boundaries. This is a bounded substantive review, not an exhaustive legal or forensic audit.",
+    "central_claim_ids": [
+      "c-access",
+      "c-escalate",
+      "c-minister-role",
+      "c-minister-response",
+      "c-review-team",
+      "c-review-remit",
+      "c-later-safeguards",
+      "c-personal-data"
+    ],
+    "additional_spot_checks": [
+      "c-admin",
+      "c-forensic",
+      "c-afp",
+      "c-system-boundary",
+      "c-first",
+      "edge-afp",
+      "review collaboration edges"
+    ],
+    "structural_check": "The shared lens.py validate command passed for the reviewed hash. This does not establish substantive truth.",
+    "mutation_scope": "Only this review file was created. The reviewed packet, inventories, canonical data, applications and MCP configuration were not edited."
+  },
+  "sources_checked": [
+    {
+      "source_id": "s-pm",
+      "url": "https://www.pm.gov.au/media/press-conference-new-york",
+      "access": "full_text",
+      "locators": "Displayed 24 September 2026 header; opening paragraphs; answers about 18 June, 15 September escalation, provisional exposure, precedent and possible AFP referral.",
+      "result": "Supports the attributed access chronology, administration and ASD assistance. Referral remains conditional; the PM declines to establish a worldwide first."
+    },
+    {
+      "source_id": "s-sydney",
+      "url": "https://www.minister.defence.gov.au/transcripts/2026-09-24/press-conference-sydney",
+      "access": "full_text",
+      "locators": "Displayed 24 September 2026 date; Marles opening assessment, retrieved line 45; Gallagher introduction and chronology, lines 52–59.",
+      "result": "Supports Gallagher's role, approximate notification and expected report. Also contains a stronger exposure assessment omitted from the packet; see F1."
+    },
+    {
+      "source_id": "s-review",
+      "url": "https://www.pmc.gov.au/domestic-policy/rapid-review-australian-government-arrangements-ai-driven-cyber-incident",
+      "access": "full_text",
+      "locators": "Review announcement and leadership paragraphs; resource listing dated Thursday 24 September 2026.",
+      "result": "Confirms the named lead/collaborators and the linked terms' listing date. The summary page's own publication date remains unverified, as the packet discloses."
+    },
+    {
+      "source_id": "s-tor",
+      "url": "https://www.pmc.gov.au/resources/terms-reference-rapid-review-australian-government-arrangements-ai-driven-cyber-incident",
+      "access": "full_text",
+      "locators": "Purpose and complete Context section, including the collaboration paragraph and five remit bullets.",
+      "result": "Supports the announced review team and bounded remit. The packet correctly avoids treating these terms as coercive or complete statutory powers."
+    },
+    {
+      "source_id": "s-openai",
+      "url": "https://openai.com/index/how-we-will-do-better-for-australia/",
+      "access": "full_text",
+      "locators": "Displayed 28 September 2026 date; Services Australia section and What we are changing; separate 4 October update heading.",
+      "result": "Supports the attributed description of an experimental internal model and claimed safeguard changes. Implementation dates and efficacy remain unverified, as stated."
+    },
+    {
+      "source_id": "s-bbc",
+      "url": "https://www.bbc.com/news/articles/c6vgy0333dppo",
+      "access": "blocked",
+      "locators": "Direct web retrieval and browser availability check.",
+      "result": "Web retrieval failed with cache-miss error; the reviewer's computer-use browser lookup reported no browser available. The author's claimed full-body/header inspection was not independently replicated and is neither confirmed nor contradicted by this review."
+    }
+  ],
+  "claim_checks": [
+    {
+      "claim_id": "c-access",
+      "result": "supported_as_attributed",
+      "note": "The PM's chronology identifies the date and company-associated research activity. The packet appropriately preserves attribution and the lack of independent technical evidence."
+    },
+    {
+      "claim_id": "c-escalate",
+      "result": "supported_as_attributed",
+      "note": "The PM explicitly names Services Australia, ASD's ACSC and 15 September. The corresponding action edge matches that account."
+    },
+    {
+      "claim_id": "c-minister-role",
+      "result": "supported_as_attributed",
+      "note": "Gallagher explicitly speaks in the Government Services role; the person and office remain separate. No complete statutory power is inferred."
+    },
+    {
+      "claim_id": "c-minister-response",
+      "result": "supported_with_existing_limits",
+      "note": "The approximate day and future report are faithfully qualified. The packet does not invent a notifier from the cited Sydney passage."
+    },
+    {
+      "claim_id": "c-review-team",
+      "result": "supported_as_announced",
+      "note": "The terms name all five packet participants. Edges say announced collaboration rather than completed participation."
+    },
+    {
+      "claim_id": "c-review-remit",
+      "result": "supported_with_existing_limits",
+      "note": "The terms substantiate the review's remit. The explicit restriction to that remit makes the authority classification acceptable for this packet."
+    },
+    {
+      "claim_id": "c-later-safeguards",
+      "result": "supported_as_attributed_later_evidence",
+      "note": "The live company page supports the claim and distinguishes the later update. The packet does not equate publication day with implementation day."
+    },
+    {
+      "claim_id": "c-personal-data",
+      "result": "analyst_uncertainty_is_defensible_but_material_source_nuance_omitted",
+      "note": "The PM's uncertainty supports the analyst boundary, but the packet should also preserve Marles's stronger contemporaneous account; see F1."
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "medium",
+      "category": "omitted_material_source_qualification",
+      "packet_pointers": ["/claims/11", "/evidence", "/report/2"],
+      "claim_ids": ["c-personal-data"],
+      "summary": "Preserve the stronger same-day official exposure assessment alongside the PM's provisional wording.",
+      "detail": "The cited Sydney transcript records Marles asserting no individual medical data was accessed and no system compromise. The packet retains only the PM's earlier qualification. An unresolved analyst conclusion is reasonable, but readers should see the difference between the official accounts.",
+      "source_url": "https://www.minister.defence.gov.au/transcripts/2026-09-24/press-conference-sydney",
+      "source_locator": "Marles opening statement, retrieved line 45.",
+      "recommended_resolution": "Add a concise attributed Marles account or counter/context anchor and explain that the underlying technical result remains independently unverified. Do not upgrade either official assessment into a proven forensic finding."
+    },
+    {
+      "id": "F2",
+      "severity": "low",
+      "category": "graph_direction_ambiguity",
+      "packet_pointers": ["/connections/14"],
+      "claim_ids": ["c-afp"],
+      "summary": "The possible-referral edge should identify AFP as a possible recipient, not imply an AFP action toward OpenAI.",
+      "detail": "The reviewed graph runs AFP to OpenAI with a predicate about possible referral. The source instead describes government consideration of referral to AFP. Hypothesis typing limits certainty but does not remove the directional ambiguity.",
+      "source_url": "https://www.pm.gov.au/media/press-conference-new-york",
+      "source_locator": "Opening statement, retrieved line 20; answer about criminality, line 55.",
+      "recommended_resolution": "Omit this edge while retaining the unresolved claim, or use an explicitly qualified recipient relationship that preserves the direction and actors actually stated."
+    }
+  ],
+  "limitations": [
+    "The review covers the recorded packet hash; later packet edits require root reconciliation and are not silently approved by this review.",
+    "The BBC article's full text, displayed date, exact quotations and absence-of-name assertions could not be independently checked in this review session.",
+    "Current primary pages were inspected, not immutable historical versions; no source bodies or screenshots were archived.",
+    "Canonical matching was not independently re-adjudicated in this source-focused review; the validator checked structural references.",
+    "No technical logs, statutory power analysis, court files or subsequent review outcomes were examined.",
+    "This is separate assistant review, not human P approval or canonical admission."
+  ],
+  "overall_assessment": "The original review found the central reported chronology and response-role claims supported by accessible primary records, subject to two focused findings. Both findings are resolved in the reconciled hash below. The independent BBC-access limitation remains; this is assistant review, not human approval.",
+  "resolution_history": [
+    {
+      "reconciled_on": "2026-10-20",
+      "reviewer": "Separate assistant subagent /root/regis_authority_pilot",
+      "packet_sha256": "52c938967ac27c1232cb1798e315b6dba9fd9ade5b566a8371e06f4375bf3275",
+      "comparison_basis": "Checked the revised evidence anchor, personal-data claim, report inclusion, AFP claim and all AFP-related connections against the original findings and the primary passages already independently inspected.",
+      "finding_resolutions": [
+        {
+          "finding_id": "F1",
+          "status": "resolved",
+          "observed_change": "The packet adds ev-sydney-assurance at Marles's opening assessment and revises c-personal-data to retain both ministers' differing certainty while leaving independent verification unresolved.",
+          "assessment": "The added attribution and source locator match the checked Sydney passage. The claim remains included in the report and does not adopt either account as a proven forensic conclusion."
+        },
+        {
+          "finding_id": "F2",
+          "status": "resolved",
+          "observed_change": "edge-afp is removed and no AFP-related connection remains. The unresolved c-afp claim and its limits remain visible in the report.",
+          "assessment": "Removing the ambiguous directed edge resolves the concern without erasing the open referral question or implying AFP action."
+        }
+      ],
+      "structural_check": "lens.py validate passed for the reconciled packet.",
+      "remaining_limitations": [
+        "The BBC article's full text, displayed date and absence-of-name assertions were not independently accessible to this reviewer.",
+        "The original bounded review's technical, legal, historical-version and inventory-adjudication limits remain.",
+        "This reconciliation covers the specified hash and does not approve later changes."
+      ],
+      "outcome": "Both substantive findings resolved; no outstanding correction from this bounded review. Packet review metadata was not changed by this reviewer.",
+      "human_approved": false
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "observed_on": "2026-10-07",
+  "research_status": "analyst_proposal_pending_review",
+  "scope": {
+    "purpose": "Evidence and design review for shadow-role taxonomy, House division-linked membership identity, coverage applicability and dated universes.",
+    "holders_included": false,
+    "division_inventory_populated": false,
+    "new_templates_added": false,
+    "identity_decisions_approved": false,
+    "canonical_changes_authorized": false,
+    "outreach": "prohibited",
+    "limits": "Official explanatory pages inform design; this file is not legal advice, an establishment census, a substantive identity approval or an instruction to create relationships. Source-derived facts and analyst modelling proposals are separated. No source bytes, holder names, personal contacts, election results or electorate address records are stored."
+  },
+  "local_material_reviewed": [
+    {
+      "path": "../spine.v0.1.0/README.md",
+      "locator": "The model; Identity and time rules; Scope and boundaries; Population sequence",
+      "finding": "Immutable research IDs; no name-only merges or invented permanent places; separate office, pool, context and occupancy; continuity requires evidence; observation is not validity."
+    },
+    {
+      "path": "../population-batch-15.2026-10-07/catalog.json",
+      "locator": "All 214 role_types; positions gpo-0004 and gpo-0005",
+      "finding": "No dedicated shadow-minister template exists. Parliament-membership family already includes recognised opposition and party roles. The House membership pool is not a division register, and the Senate pool only describes state-representing places. Neither pool supplies persistent individual seat IDs."
+    },
+    {
+      "path": "../coverage-checkpoint.2026-10-07/README.md",
+      "locator": "Membership and place identity need their own workstream; Recommended sequence",
+      "finding": "The accepted next tranche calls for foundations before bounded legislative and political-executive population."
+    }
+  ],
+  "sources": [
+    {
+      "id": "b16-identity-peo-shadow",
+      "url": "https://peo.gov.au/understand-our-parliament/parliament-and-its-people/people-in-parliament/ministers-and-shadow-ministers",
+      "title": "Ministers and shadow ministers",
+      "publisher": "Parliamentary Education Office",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "What is a minister?; What is a shadow minister?",
+      "scope": "Official distinction between executive ministers and opposition shadow roles.",
+      "limits": "General explanatory source, not an inventory of current shadow titles or a legal-establishment instrument. No current-holder data, fixed shadow/ministry correspondence, powers or occupancy imported."
+    },
+    {
+      "id": "b16-identity-aph-infosheet-attempt",
+      "url": "https://www.aph.gov.au/About_Parliament/House_of_Representatives/Powers_practice_and_procedure/00_-_Infosheets/Infosheet_19_-_The_House_government_and_opposition",
+      "title": "Infosheet 19 - The House, government and opposition — retrieval attempt",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Direct page open returned 403 Forbidden.",
+      "scope": "Failed retrieval route only.",
+      "limits": "Search snippets do not upgrade this to read evidence. PEO's separately readable page supports the adopted boundary finding."
+    },
+    {
+      "id": "b16-identity-aph-practice-attempt",
+      "url": "https://www.aph.gov.au/About%20Parliament/House%20of%20Representatives/Powers%20practice%20and%20procedure/Practice7/HTML/Chapter2/7chap02_2_6.html",
+      "title": "The (official) Opposition, House of Representatives Practice, seventh edition — retrieval attempt",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Direct page open returned 403 Forbidden.",
+      "scope": "Failed historical-practice route only.",
+      "limits": "No edition-specific remuneration, title history, procedure or current shadow establishment adopted from discovery snippets."
+    },
+    {
+      "id": "b16-identity-aec-glossary",
+      "url": "https://www.aec.gov.au/footer/Glossary.htm",
+      "title": "Glossary",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Division; House of Representatives; Seat; header Updated: 24 August 2026",
+      "scope": "Distinguishes geographic electoral division and elected House membership; identifies the one-member-per-division basis.",
+      "limits": "No current national count or individual membership identity is derived. Other glossary entries are outside this selected claim scope."
+    },
+    {
+      "id": "b16-identity-aec-redistribution-faq",
+      "url": "https://www.aec.gov.au/faqs/Redistributions.htm",
+      "title": "Redistributions – Frequently Asked Questions",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "When can the names of electorates be changed?; When do the new and/or changed electorates come into effect?; Updated: 16 September 2026",
+      "scope": "General distinction between a redistribution determination and the electoral event to which changed divisions apply.",
+      "limits": "Explanatory guidance, not proof of any selected division's determination, commencement or continuity. State and territory parliamentary constituencies require separate research."
+    },
+    {
+      "id": "b16-identity-aec-naming",
+      "url": "https://www.aec.gov.au/Electorates/Redistributions/guidelines.htm",
+      "title": "Guidelines for naming federal electoral divisions",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Opening qualification; Other criteria; Updated: 24 February 2022",
+      "scope": "Naming guidance discusses retained names, changed names, transferred names and partial combinations.",
+      "limits": "Guidelines are expressly non-binding. They do not supply a project continuity rule, a mandatory formula, or an identity decision for any division."
+    },
+    {
+      "id": "b16-identity-aec-gis-index",
+      "url": "https://www.aec.gov.au/electorates/gis/gis_datadownload.htm",
+      "title": "Federal electoral boundary GIS data for free download",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Datasets for download table: separate Status, Redistribution that created this boundary, Federal election boundary applied columns; Updated: 4 March 2025",
+      "scope": "Public dataset index demonstrates that boundary edition and electoral application are separately described.",
+      "limits": "Only the index was read. No GIS files, feature IDs, geometries or metadata packages were downloaded or inspected; the index's Current label is not adopted as a certification of today's complete electoral geography."
+    },
+    {
+      "id": "b16-identity-aec-act-announcement",
+      "url": "https://www.aec.gov.au/media/2026/07-08.htm",
+      "title": "ACT federal redistribution: Electorate changes for the ACT",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Updated: 8 July 2026; retained-name and next-election paragraphs; Editor's notes on formal determination planned for 8 October 2026",
+      "scope": "Concrete example of unchanged names with changed boundaries and an announcement preceding a planned formal determination.",
+      "limits": "Announcement only. On the research date, the mentioned 8 October determination is future; no completed determination or exact electoral-effective date is asserted. Linked determination, maps and report were not inspected. No divisions or membership records are populated."
+    }
+  ],
+  "source_time_observations": [
+    {
+      "source_id": "b16-identity-peo-shadow",
+      "observed_on": "2026-10-07",
+      "publication_date": null,
+      "page_updated_on": null,
+      "limits": "No publication or update date established from the selected readable page."
+    },
+    {
+      "source_id": "b16-identity-aec-glossary",
+      "observed_on": "2026-10-07",
+      "publication_date": null,
+      "page_updated_on": "2026-08-24",
+      "limits": "Displayed page-update label only, not an office-validity date."
+    },
+    {
+      "source_id": "b16-identity-aec-redistribution-faq",
+      "observed_on": "2026-10-07",
+      "publication_date": null,
+      "page_updated_on": "2026-09-16",
+      "limits": "Displayed page-update label only, not a selected redistribution's operative date."
+    },
+    {
+      "source_id": "b16-identity-aec-naming",
+      "observed_on": "2026-10-07",
+      "publication_date": null,
+      "page_updated_on": "2022-02-24",
+      "limits": "Displayed page-update label only; no claim that these guidelines legally establish continuity."
+    },
+    {
+      "source_id": "b16-identity-aec-gis-index",
+      "observed_on": "2026-10-07",
+      "publication_date": null,
+      "page_updated_on": "2025-03-04",
+      "limits": "Index-page label and per-row dataset versions must remain distinct."
+    },
+    {
+      "source_id": "b16-identity-aec-act-announcement",
+      "observed_on": "2026-10-07",
+      "publication_date": null,
+      "page_updated_on": "2026-07-08",
+      "reported_announcement_on": "2026-07-08",
+      "planned_determination_on": "2026-10-08",
+      "determination_completed_on": null,
+      "electoral_effective_on": null,
+      "reported_effective_event": "next federal election",
+      "limits": "The source describes a planned event after observation. Do not convert it into completed legal commencement or schedule an automatic merge."
+    }
+  ],
+  "source_findings": [
+    {
+      "id": "b16-if-01",
+      "source_ids": ["b16-identity-peo-shadow"],
+      "finding": "The PEO distinguishes ministers in the executive government from opposition shadow ministers who scrutinise government and speak on assigned policy areas. Shadow Cabinet is an opposition arrangement, not Cabinet."
+    },
+    {
+      "id": "b16-if-02",
+      "source_ids": ["b16-identity-aec-glossary"],
+      "finding": "The AEC describes a division as an electoral geographic area and House representation as one elected member per division. The common word seat does not itself resolve a persistent office identifier."
+    },
+    {
+      "id": "b16-if-03",
+      "source_ids": ["b16-identity-aec-redistribution-faq"],
+      "finding": "AEC guidance says changed divisions apply to electing House members at the next federal election, while enrolment changes follow determination; an intervening by-election uses existing divisions."
+    },
+    {
+      "id": "b16-if-04",
+      "source_ids": ["b16-identity-aec-naming", "b16-identity-aec-act-announcement"],
+      "finding": "Naming guidance permits retention or change of names in redistribution and is non-binding. The ACT announcement supplies an example where names persist despite boundary changes; its formal determination date was still future at observation."
+    },
+    {
+      "id": "b16-if-05",
+      "source_ids": ["b16-identity-aec-gis-index"],
+      "finding": "The GIS index separately records dataset status, redistribution edition and election application. A geographic dataset label is therefore not a sufficient substitute for a versioned membership-universe specification."
+    }
+  ],
+  "proposed_decisions": [
+    {
+      "id": "b16-ip-01",
+      "topic": "Shadow-role classification boundary",
+      "status": "pending_review",
+      "source_ids": ["b16-identity-peo-shadow"],
+      "proposal": "Never classify a shadow-minister description as minister, assistant_minister or political_adviser merely by matching or shortening its title. Preserve Shadow wording and opposition context. Keep ministerial office, shadow role, parliamentary membership and any portfolio responsibility separate.",
+      "approval_needed": "Specific taxonomy and scope review before adding a new template or shadow-role description.",
+      "limits": "This is a project modelling proposal, not a claim that every party spokesperson is a government office."
+    },
+    {
+      "id": "b16-ip-02",
+      "topic": "Candidate shadow-role taxonomy extension",
+      "status": "pending_review",
+      "source_ids": ["b16-identity-peo-shadow"],
+      "proposal": "Consider a dedicated shadow_minister template, provisionally within parliament_membership because that family already covers recognised opposition and party roles. A separate parliamentary-political-role family is an alternative requiring explicit taxonomy migration. Shadow assistant-minister and party spokesperson categories need separate title evidence and must not be silently included.",
+      "approval_needed": "Choose family, inclusion rule and existence rule after reviewing a dated official shadow-ministry source. No template is added in this file.",
+      "limits": "Family placement is analyst inference. It does not assign executive powers, employment status, legal office character or a one-to-one correspondence with the government ministry."
+    },
+    {
+      "id": "b16-ip-03",
+      "topic": "House membership versus geography",
+      "status": "pending_review",
+      "source_ids": ["b16-identity-aec-glossary", "b16-identity-aec-gis-index"],
+      "proposal": "Future division-linked membership descriptions should reference a separately versioned electoral-division context and a chamber-specific membership basis. Retain gpo-0005 as the historical aggregate; record any later decomposition mapping without recycling its ID or adding the aggregate to individual-place counts.",
+      "approval_needed": "Review the chosen dated universe, source edition, division scope and membership identity rules before population.",
+      "limits": "No individual division-linked places, boundary geometry, current capacity or holder assignments are created here. This model must not be copied directly to Senate places, multi-member constituencies or wards."
+    },
+    {
+      "id": "b16-ip-04",
+      "topic": "Redistribution and continuity",
+      "status": "pending_review",
+      "source_ids": ["b16-identity-aec-naming", "b16-identity-aec-act-announcement"],
+      "proposal": "Treat name match, name change, spatial overlap and reused external codes as candidate links, not identity verdicts. Require a dated continuity review for rename, transfer, abolition, creation, split or merge, with before/after source versions and an explicit outcome: continue, distinct, related-successor or unresolved.",
+      "approval_needed": "Evidence-backed reviewer decision for each continuity event; no automatic canonical or local-ID merge.",
+      "limits": "An official naming recommendation does not determine ontology identity. Pending evidence leaves records distinct or unresolved rather than forced into continuity."
+    },
+    {
+      "id": "b16-ip-05",
+      "topic": "Claim-scoped time",
+      "status": "pending_review",
+      "source_ids": ["b16-identity-aec-redistribution-faq", "b16-identity-aec-act-announcement", "b16-identity-aec-gis-index"],
+      "proposal": "Use a sidecar for separate observation, page publication/update, source-edition, announcement, determination and purpose-specific effective-event fields. Each asserted date needs a locator and claim scope; unknown dates stay null. Permit event text when an exact date is not evidenced. Never copy accessed_on into role validity.",
+      "approval_needed": "Review temporal field semantics and dated evidence before changing any inherited valid_from or valid_to.",
+      "limits": "A source update does not reverify every claim it contains, and a planned future event is not completed merely because it has a date."
+    }
+  ],
+  "foundation_design_review": {
+    "status": "analyst_recommendations_not_approval",
+    "applicability_ledger": {
+      "recommendation": "Create one sidecar entry for each of the 480 inherited jurisdiction-domain cells, initialized unassessed, while preserving inherited sampled, route_only and not_surveyed research statuses unchanged.",
+      "reason": "Research effort and substantive applicability answer different questions. Empty cells do not prove that a government structure lacks the relevant function.",
+      "required_review_fields": ["jurisdiction_id", "domain", "applicability_status", "evidence_refs", "reason", "review_status", "reviewed_on"],
+      "guardrails": [
+        "A proposed not_applicable disposition requires official evidence and an explicit rationale; absence of records or failed access is insufficient.",
+        "Distinguish locally established bodies from functions delivered by another jurisdiction; local absence does not settle cross-jurisdiction applicability.",
+        "Every non-unassessed disposition remains pending until substantive review. Mechanical validation is not reviewer approval.",
+        "Do not use the applicability ledger as a national completeness denominator or erase source/status history."
+      ]
+    },
+    "universe_kinds": [
+      {
+        "kind": "institution",
+        "unit": "One listed institutional context in a specified dated source universe",
+        "excludes": "Positions, sites and legal-identity approval; a source listing does not prove public-sector inclusion."
+      },
+      {
+        "kind": "unit_site",
+        "unit": "One named unit, branch, service location or site within a specified provider and source edition",
+        "excludes": "Independent legal body or employer status inferred merely from a heading or address."
+      },
+      {
+        "kind": "office_membership_class",
+        "unit": "One explicitly defined office or membership class in a named chamber, committee, instrument or source edition",
+        "excludes": "People, unnamed individual seats and capacities inferred from a class label."
+      },
+      {
+        "kind": "published_position",
+        "unit": "One distinguishable published position description or source row under a recorded counting rule",
+        "excludes": "Automatic conversion of combined labels into multiple jobs or a claim to the complete staffing establishment."
+      }
+    ],
+    "universe_review_criteria": [
+      "State source edition, scope, source time, observation date, inclusion/exclusion rules and denominator unit.",
+      "Record whether the source itself is complete for its stated bounded universe; an analyst selection size is not an official-universe denominator.",
+      "Retain explicit row dispositions and references; do not count repeated rows or multiple template tags as multiple offices.",
+      "Do not sum overlapping universes or mixed units. If overlap is unresolved, publish separate counts with a non-additivity warning.",
+      "Membership class, published title row and distinct legal office can differ; choose the unit before computing coverage."
+    ],
+    "continuity_review_criteria": [
+      "Identify the exact research records, body or chamber context, source editions and event type.",
+      "Preserve official title wording; document conflict and ambiguous alternatives.",
+      "Attach claim-specific before-and-after evidence plus purpose-specific effective dates or explicit unknowns.",
+      "Store recommendation separately from reviewer outcome, authorisation and any later apply operation.",
+      "Do not infer holder continuity, appointment authority, reporting, legal powers or current establishment from an identity recommendation."
+    ]
+  },
+  "suggested_test_cases": [
+    {"id": "b16-it-01", "case": "Shadow title mapped to minister after prefix stripping", "expected": "Reject classification or require explicit taxonomy review; published title must retain its full wording."},
+    {"id": "b16-it-02", "case": "Same policy label appears in ministry and shadow ministry", "expected": "Keep the distinct roles and source contexts; do not merge by portfolio label."},
+    {"id": "b16-it-03", "case": "Pool decomposed into a future division-linked inventory", "expected": "Preserve gpo-0005 and record the decomposition; reject ID reuse and aggregate-plus-components headcount."},
+    {"id": "b16-it-04", "case": "Repeated division name in two boundary editions", "expected": "Keep dated boundary references and leave office continuity pending until explicitly reviewed."},
+    {"id": "b16-it-05", "case": "Division renamed or old name reused elsewhere", "expected": "No name-based merge or automatic new permanent-office assertion; require continuity evidence."},
+    {"id": "b16-it-06", "case": "Determination event and later electoral-application event differ", "expected": "Permit separate purpose-scoped events; do not collapse all effects into a single inferred date."},
+    {"id": "b16-it-07", "case": "Future planned event recorded as completed", "expected": "Reject unsupported completion; retain planned status and null completed date."},
+    {"id": "b16-it-08", "case": "Page update copied into valid_from", "expected": "Reject absent position-specific effective evidence; observation, publication and validity remain separate."},
+    {"id": "b16-it-09", "case": "Unavailable route used to declare a cell not applicable", "expected": "Reject absence inference; preserve research failure and unassessed applicability."},
+    {"id": "b16-it-10", "case": "480-cell initialization", "expected": "Exactly one sidecar row per inherited jurisdiction-domain key, no duplicates or omissions, all unassessed initially, and original coverage rows unchanged."},
+    {"id": "b16-it-11", "case": "Institution and published-position universe counts combined", "expected": "Reject mixed-unit completion calculation; present the universes separately."},
+    {"id": "b16-it-12", "case": "External division identifier reused in a later dataset", "expected": "Namespace by source and edition; do not treat unverified external-code reuse as permanent office continuity."},
+    {"id": "b16-it-13", "case": "Single-member House rule applied to a Senate pool or multi-member constituency", "expected": "Reject cross-model inference and require separate chamber-specific membership evidence."},
+    {"id": "b16-it-14", "case": "Source index marked Current but source edition is older than observation", "expected": "Retain the label as source metadata with edition/date; no inferred whole-universe freshness certification."},
+    {"id": "b16-it-15", "case": "Passing automated tests used to mark pending proposal approved", "expected": "Reject approval escalation; substantive reviewer decision and any apply authorisation remain separate."}
+  ]
+}

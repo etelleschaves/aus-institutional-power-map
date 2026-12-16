@@ -1,0 +1,82 @@
+{
+  "recorded_on": "2026-11-03",
+  "refs": {
+    "draft": {
+      "path": "power-map/13-government-positions/nsw-chief-endpoint-options.2026-11-03/endpoint-policy-draft.json",
+      "sha256": "9b30664d1800d281f684b6fc2aa35182e1e3130c11c006e0c39ae100631a7de0"
+    },
+    "prior_decisions": {
+      "path": "power-map/13-government-positions/nsw-chief-endpoint-options.2026-11-03/decisions.json",
+      "sha256": "55d2f443a50815ec1c21e1c3d3d7f8cd89071b1f2cc10f24e064c26e0e775cfe"
+    },
+    "acceptance": {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db"
+    },
+    "study": {
+      "path": "power-map/13-government-positions/court-albury-instruments.2026-10-14/nsw-local-court/findings.json",
+      "sha256": "b3baa709cd5a67dc61fe4aa46c234a6953fcb9cf0ede6460f6e2937060d3ea29"
+    },
+    "readiness": {
+      "path": "power-map/13-government-positions/nsw-chief-succession-readiness.2026-11-03/readiness.json",
+      "sha256": "e7b9400767fdc1604acbd1bf65e20a0febf5d6e1028eb975d628c4356d7ca259"
+    },
+    "identity": {
+      "path": "power-map/00-governance/Identity_and_review_workflow.md",
+      "sha256": "cc34bc05519db50539749b8bd95a7528025b5ba7b3ad9c2f93011e18194780a6"
+    },
+    "assertions": {
+      "path": "power-map/00-governance/Assertion_and_evidence_policy.md",
+      "sha256": "99cd6e98bced98a8d7addb6c19fbbcef7781483727ca49456a695e8058d69311"
+    },
+    "exception": {
+      "path": "power-map/00-governance/Appointments_reviewed_endpoint_exception.2026-10-01.md",
+      "sha256": "fa7d90ca45efdccae762a2e1e36cb48350e1df0844d85ceab1e85cbb54f397a4"
+    },
+    "authority": {
+      "path": "power-map/00-governance/delegated-research-auto-approval.2026-11-03.json",
+      "sha256": "8cbddf319b47788b9d2c8956fea2ee32a94a5c8a817fbb6c7aa15ed542972ec4"
+    },
+    "review_code": {
+      "path": "power-map/system/src/power_map/review.py",
+      "sha256": "e71f2c2ed6c8547ce5466bff4d00c85d5a071fb99d1507b60d29c5b410699287"
+    },
+    "postgres_schema": {
+      "path": "power-map/system/migrations/postgresql/0001_initial.sql",
+      "sha256": "bfc7ac3d1a24a28c74329ca759333cf93544563cc6d549595e25dc91f95bc2be"
+    },
+    "vocabulary": {
+      "path": "power-map/01-ontology/controlled-vocabulary.v0.2.0.json",
+      "sha256": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609"
+    }
+  },
+  "local_reading_copy_checks": [
+    {
+      "source_id": "LCF-S1",
+      "path": "<local-downloads>/act-2025-61.pdf",
+      "exists": true,
+      "bytes": 314216,
+      "sha256": "9cdced903cefdd8d6133a6b3638bd1f403fa9b932fae39a327cca24914051989",
+      "expected_sha256": "9cdced903cefdd8d6133a6b3638bd1f403fa9b932fae39a327cca24914051989",
+      "checked_on": "2026-11-03",
+      "remote_retrieved_at": null,
+      "governed_archive_created": false,
+      "new_visual_review": false
+    },
+    {
+      "source_id": "LCF-S2",
+      "path": "<local-downloads>/sl-2026-82.pdf",
+      "exists": true,
+      "bytes": 126173,
+      "sha256": "75bd5317d28cb90c578385c56c14a2c992806cd0b549eb07acfe8f3e41576c78",
+      "expected_sha256": "75bd5317d28cb90c578385c56c14a2c992806cd0b549eb07acfe8f3e41576c78",
+      "checked_on": "2026-11-03",
+      "remote_retrieved_at": null,
+      "governed_archive_created": false,
+      "new_visual_review": false
+    }
+  ],
+  "remote_requests": 0,
+  "independent_review": false,
+  "scope": "Read existing files and hash existing local PDF copies; no network, application or source archive."
+}

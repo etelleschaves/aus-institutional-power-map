@@ -1,0 +1,77 @@
+{
+  "release_version": "0.3.0",
+  "status": "frozen_implementation_baseline",
+  "frozen_at": "2026-09-17",
+  "approval": {
+    "decision_record": "04-validation/human-review-and-ontology-freeze.2026-09-17.md",
+    "basis": "Project-owner attestation that the coworker approved all artifacts presented for review without requesting corrections.",
+    "scope_exclusion": "APRA 2021 result-to-PUI candidates generated after the approval remain outside this approval."
+  },
+  "validation": {
+    "automated_corpus_checks": 15,
+    "automated_corpus_failures": 0,
+    "canonical_claims_checked": 51,
+    "independent_coding_packet_validated": true,
+    "independent_coding_response_filed": false,
+    "inter_coder_agreement_claimed": false,
+    "exception": "The blind 16-cell coding response and adjudication were not filed; the owner accepted this limitation for the implementation-baseline freeze."
+  },
+  "components": [
+    {
+      "path": "01-ontology/Canonical_glossary.md",
+      "sha256": "8f827df26b83020df411318917c97902b4bfb811b88acacd47f1f6d4e1f98b28"
+    },
+    {
+      "path": "01-ontology/controlled-vocabulary.v0.2.0.json",
+      "sha256": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609"
+    },
+    {
+      "path": "01-ontology/schemas/entity.schema.v0.2.0.json",
+      "sha256": "7f652a06d56954347f4fb7e051acc0101d79f6fa5a6c73ac2404f0a519758e79"
+    },
+    {
+      "path": "01-ontology/schemas/relationship.schema.v0.2.0.json",
+      "sha256": "ed60212e8fe41980cf4a58bb7ddb11c00e0d37502f01a0a319d8c1e0cc4f57ec"
+    },
+    {
+      "path": "01-ontology/schemas/event.schema.v0.1.0.json",
+      "sha256": "530e0b0426944f0601392a1cb39d1970286bbc1c8b088edae200c721243af0d1"
+    },
+    {
+      "path": "01-ontology/schemas/evidence.schema.v0.1.0.json",
+      "sha256": "f9dc118fcbb32d6e3ce98f9852f5573facb576c73c38ee18edcf2126422214b3"
+    },
+    {
+      "path": "01-ontology/schemas/reform_component.schema.v0.1.0.json",
+      "sha256": "5bf4ef19c7fecdd5d07f6f5f9a3f024ee07e7af18b6107fb020dfde1e2f19074"
+    },
+    {
+      "path": "01-ontology/schemas/claim.schema.v0.1.0.json",
+      "sha256": "090a4a895aaf542507f29aba425a76fa63fc248d5579ea8c3cf0f8e37fedbe8e"
+    },
+    {
+      "path": "01-ontology/schemas/claim_correction_manifest.schema.v0.1.0.json",
+      "sha256": "831e6b6a6a59e7fde899dda0d051f8b8d5880d6fba4f5a88f32d70c9d00a73cf"
+    },
+    {
+      "path": "01-ontology/schemas/submission_coverage_register.schema.v0.1.0.json",
+      "sha256": "869eba40db8985836068340e7ecd690aeaa83ec2d03cdc3b684518b0ca8d5023"
+    },
+    {
+      "path": "00-governance/Assertion_and_evidence_policy.md",
+      "sha256": "99cd6e98bced98a8d7addb6c19fbbcef7781483727ca49456a695e8058d69311"
+    },
+    {
+      "path": "00-governance/Identity_and_review_workflow.md",
+      "sha256": "cc34bc05519db50539749b8bd95a7528025b5ba7b3ad9c2f93011e18194780a6"
+    },
+    {
+      "path": "00-governance/MySuper_product_model.md",
+      "sha256": "e9204479e98a4e65adac64614be09bf664be2dca627ef237bf090ec11a797201"
+    },
+    {
+      "path": "04-validation/human-review-and-ontology-freeze.2026-09-17.md",
+      "sha256": "dadde11b53c72a85e1dc7e05cc22f0cc5f302bbdfcde547ec086d209f502f00c"
+    }
+  ]
+}

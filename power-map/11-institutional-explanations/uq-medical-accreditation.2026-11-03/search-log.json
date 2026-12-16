@@ -1,0 +1,81 @@
+{
+  "recorded_on": "2026-11-03",
+  "selection": "Original handover professional accreditation priority; local search found no existing AMC case in institutional explanations. UQ 2022 report selected after public-source feasibility. Not a national medical regulation survey.",
+  "queries": [
+    {
+      "query": "University Queensland medical program accreditation 2023 report",
+      "domains": [
+        "amc.org.au"
+      ]
+    },
+    {
+      "query": "accreditation Australian Medical Council approved programs Medical Board accreditation approval",
+      "domains": [
+        "medicalboard.gov.au"
+      ]
+    },
+    {
+      "query": "\"Queensland\" \"2029\" \"2022\"",
+      "domains": [
+        "medicalboard.gov.au"
+      ]
+    },
+    {
+      "query": "\"Queensland\" \"September 2022\" accreditation",
+      "domains": [
+        "medicalboard.gov.au"
+      ]
+    },
+    {
+      "query": "\"Health Practitioner Regulation National Law\" \"2022\" \"48\" \"49\"",
+      "domains": [
+        "legislation.qld.gov.au"
+      ]
+    }
+  ],
+  "denied_actions": [
+    {
+      "target": "https://www.medicalboard.gov.au/Accreditation",
+      "action": "web open",
+      "reason": "HTTP403 Forbidden",
+      "completed": "AMC report read; search lead identified",
+      "outcome": "Stopped; not retried or accessed through alternate route",
+      "pending_or_uncertain": false
+    },
+    {
+      "target": "https://www.medicalboard.gov.au/News/Newsletters/November-2022",
+      "action": "web open",
+      "reason": "HTTP403 Forbidden",
+      "completed": "Search snippet lead only; no substantive page inspection",
+      "outcome": "Stopped; approval conclusion remains unverified; no alternate route",
+      "pending_or_uncertain": false
+    }
+  ],
+  "technical_limits": [
+    {
+      "target": "https://www.legislation.qld.gov.au/view/whole/html/inforce/2022-09-15/act-2009-045",
+      "result": "Web tool reported not accessible; substantive text not read"
+    },
+    {
+      "target": "https://www.legislation.qld.gov.au/view/pdf/inforce/2022-09-15/act-2009-045",
+      "result": "Web tool 400 redirect loop; no bytes obtained"
+    },
+    {
+      "target": "https://www.legislation.qld.gov.au/view/html/inforce/2022-09-15/act-2009-045",
+      "result": "HTML shell only; linked history read; historical effective-date link at /view/html/2021-12-06/act-2009-045 also yielded shell only"
+    },
+    {
+      "target": "https://www.amc.org.au/wp-content/uploads/2022/11/2022-UQ-Accreditation-Report-secured.pdf",
+      "result": "Initial sandbox curl DNS failure; separately reviewed network-enabled request succeeded. Not a source 403/429 or denied-route bypass."
+    },
+    {
+      "target": "https://www.amc.org.au/wp-content/uploads/2022/11/2022-UQ-Accreditation-Report-secured.pdf",
+      "result": "Web screenshot requests for zero-based pages 4\u20137 and repeated page 5 yielded reference strings, not images visible to assistant. Replaced by actual local page renders after permitted download."
+    }
+  ],
+  "local_processing": "PyMuPDF unavailable; used installed Poppler. Fontconfig cache warning did not prevent four renders, subsequently inspected. No software installation.",
+  "denied_routes_retried": 0,
+  "prior_denied_sources_requested": false,
+  "external_communications": false,
+  "stop": "Bounded accreditor decision case complete with explicit Board, legal-edition and implementation gaps. No more source attempts."
+}

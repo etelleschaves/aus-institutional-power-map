@@ -1,0 +1,13 @@
+# Public case: VSBA, Hutchinson Builders and Fruit2Work
+
+The [government case](https://www.buyingfor.vic.gov.au/social-procurement-annual-report-2021-22/supporting-safe-and-fair-workplaces-2021-22) reports a head-contractor/subcontractor chain for kitchen consumables at five New Schools 2023 Bundle A project sites. [Six qualified findings](findings.json), with [six locators](anchors.json), separate that account from certification, selection, signed terms and payment. The reported financial year is 2021–22; the project label does not change it. Nearly $7,500 and 130 employment hours remain reported figures, not verified settlement, wage rates, timesheets or causal jobs.
+
+The 94% (15 of 16) external-transition figure concerns wider Fruit2Work staff. It is not established as this subcontract's cohort or effect. The additional-employee status breakdown is incomplete. Personal stories and sensitive employee details were not used or reproduced. Contractor attestation remains distinct from independent compliance evidence.
+
+The [report-period supplier guidance](https://www.buyingfor.vic.gov.au/social-procurement-annual-report-2021-22/how-suppliers-work-social-procurement-framework-2021-22) retains Social Traders certification or Map for Impact listing and due-diligence requirements. Later guidance's Map removal must not be applied retrospectively. Neither source proves Fruit2Work's individual certificate, precise legal identity, award date, original contract, acceptance or payment. Both pages are sections of one government report, updated 6 October 2023, not independent corroboration or a complete legal history.
+
+[Sources](sources.json) and the [search log](search-log.json) record nine queries/four calls and two guarded HTML opens. Search coverage is incomplete; failure to establish an exact award/certificate record is not proof none exists. No stopped operator-pack recovery,private records/portal,source bytes/archive/visual review,contact/request,payment,upload/publication or external action.
+
+The assistant [accepted six bounded findings](decisions.json) under mode2 without user/independent review. [Controls](process.json) preserve holds/protected state. [Verification](verification.json) checks 3,744 scoped files and 1,002 revision139 links, reproducing the safe predecessor receipt without excluded RSL artifact/validator access;not whole-workspace/live-database or independent legal/financial assurance.
+
+[Next step](next-step.json): integrate and stop pending a genuinely new public primary lead. All11holds,sevenNSWgates,104stops,fouraliases,inheritedgaps andBEECtransferuncertainty remain. No canonical application,further task or pending action.

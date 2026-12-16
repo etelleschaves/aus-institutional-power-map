@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:31:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission relationship review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-6e861816b9cc5d109eb3307c575f84e7",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "c105a54a8a7a38108efb129d1adfbb9b97b2b824589fe31c39de971278d655fd",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "SUBMITS_TO",
+      "qualifiers": {
+        "document": "public submission"
+      },
+      "queue_item_id": "rev-a41577301cad5faf8cff816c973b3ac1",
+      "rationale": "Create the declared official institutional submission source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-01130b7d43735b2e8b50f73d2d43f54c",
+      "source_external_key": "relationship:asfa:submits-to:c2026-763205",
+      "source_record_id": "srec-c5391c27a9ee570db73dc0a106cc85ed",
+      "subject_id": "ent-f6ced489a66456c29d578c0264050143"
+    }
+  ],
+  "generated_at": "2026-09-16T18:31:00Z",
+  "ingest_run_id": "run-63b349ce2fb15de985a017d9c0903ebb",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "asfa-performance-test-submission-2026",
+  "status": "approved"
+}

@@ -1,0 +1,118 @@
+{
+  "lock_version": "0.1.0",
+  "purpose": "Approved contract activation and bounded noncanonical successor checkpoint; not an APPLY manifest",
+  "created_at": "2026-10-04T19:27:45.798087+00:00",
+  "approval_id": "waterloo-rc1-rc6-2026-10-04",
+  "parent_locks": {
+    "scope-review.2026-10-03": "a11a3dde3670d1aefea54309a3ee9bd3b461bbbf06c3cfb7e5071529a34d35f1",
+    "capture-model-trial.2026-10-03": "a1350b3c6bbaed750cf3f1e69fa6e7ef25a3ab7d3910f7f8cf1b68048e514d52",
+    "research-contract.2026-10-04": "80071eddee2b5e534b0c0690c43633fa52d24c8bae544cdb55f3f094d0d56b50"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "81f9329dfe46320fb1be8feaf57d98b4817cc7f501568efd9b5cb952ee9a33e2"
+    },
+    {
+      "path": "acquisition-attempt-notes.json",
+      "sha256": "580745a3f866b70c2233f74d184017799a0802ce676514724965d1b8a42a3084"
+    },
+    {
+      "path": "approval-receipt.json",
+      "sha256": "2c84ce9ec91ba15fc9d09a472e8d2c34c8ee674b4c336f59d6be2044e90e6912"
+    },
+    {
+      "path": "archive-decisions.json",
+      "sha256": "3f2e6d238bea862d61af84cd3b25e9ea961f40391b8ce550a3908a793c1b3e8c"
+    },
+    {
+      "path": "baseline-review.json",
+      "sha256": "cc24a5e809914fab4a78917ccd87daf62a7fea6180b2405d470bf5d1b1ea9123"
+    },
+    {
+      "path": "capture-x12.json",
+      "sha256": "23b9ee202dce224a14924066292e0f6ea9f540d82fa6b0b13b1c509ddbf1e4b2"
+    },
+    {
+      "path": "capture-x14.json",
+      "sha256": "5473a1e476af84a8798a887d3b89a7a38dca29d16afdf0194ba7befd0903cb84"
+    },
+    {
+      "path": "legislation-rights-review.json",
+      "sha256": "39eac85d5ce9d6fc5f7fde8e93bcfeac3dd48efa73223a13558e037bb9ecfcdc"
+    },
+    {
+      "path": "model-supplement.json",
+      "sha256": "f14c6f50862e52a7211e936a6473002192e3e3eb9d1ebe24bc50bbb43611ddf4"
+    },
+    {
+      "path": "review-and-test-results.json",
+      "sha256": "7d307ae75b3282664b6c60bfbad40ca6a8cd6ea9fd93654ee07c013ce4741c7b"
+    },
+    {
+      "path": "source-dispositions.json",
+      "sha256": "c6f52e012f2b782978e5625414bd495eb094aa40400bc8718f10931b665c8262"
+    },
+    {
+      "path": "tools/capture_baselines.py",
+      "sha256": "cb2033c875b647781712a7e62b92e4df15005caba64f65bd0557bebe93c84f4e"
+    },
+    {
+      "path": "tools/test_activation.py",
+      "sha256": "2388e4f25b2074d8a8fef6a3ecd390001563c29f17e39ede0623e1d34c9e8af1"
+    },
+    {
+      "path": "tools/validate_activation.py",
+      "sha256": "44c0d30a356c460d82063abcab10a1a2752cffa10313311cfe115996604c6118"
+    },
+    {
+      "path": "validation-results.json",
+      "sha256": "7b76caaf681e910338dbcb0c7cdb23db6655cc92fb4518d3b9d2aa67f5c235f1"
+    },
+    {
+      "path": "w75-rights-followup.json",
+      "sha256": "2d8db4304b77973537960eee54be831c2c002c08659d2a2babafdca42af9f273"
+    },
+    {
+      "path": "w75-rights-review.json",
+      "sha256": "8317ce9fcc1f9241cc1e1999bd55dcdff65e9071b81a185b34f00ce9337a5f81"
+    },
+    {
+      "path": "../STATUS.contract-activation.2026-10-04.md",
+      "sha256": "7beb6aee9f01533acd0a9f409a599232e1e259c3ab82717091f2c58c9ad26fe0"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "network_requests": 0,
+    "historical_locked_files_verified": 40,
+    "approved_decisions": 6,
+    "selected_source_references": 46,
+    "new_captures": 2,
+    "accepted_baselines": 2,
+    "new_bounded_assertions": 4,
+    "supplemented_trial_slots": 1,
+    "unchanged_seed_records": 12,
+    "source_dispositions": {
+      "archived_restricted": 7,
+      "pending_rights_review": 34,
+      "pending_access_method_review": 5
+    },
+    "H1_H6_closed": [],
+    "canonical_writes": 0,
+    "validation_is_not_factual_or_legal_signoff": true
+  },
+  "unit_tests_passed": 14,
+  "predecessor_contract_tests_passed": 61,
+  "predecessor_html_checks_passed": 9,
+  "approval_decisions": {
+    "RC1": "approved",
+    "RC2": "approved",
+    "RC3": "approved",
+    "RC4": "approved",
+    "RC5": "approved",
+    "RC6": "approved"
+  },
+  "independent_human_source_signoff": false,
+  "canonical_writes": 0
+}

@@ -1,0 +1,52 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:arc.gov.au 2021 2022 six applications national interest Minister recommended funding Discovery Projects",
+    "site:education.gov.au 2021 2022 six grants veto ARC discovery national interest",
+    "site:legislation.gov.au \"Australian Research Council Act 2001\" \"2021\" \"47\"",
+    "site:legislation.gov.au \"C2004A00773\" \"28 May 2021\"",
+    "site:arc.gov.au \"24 December 2021\" \"six\""
+  ],
+  "coverage": "Five discovery queries; six unique primary targets, four readable (three substantive plus navigation index), two failed. Only selection report, current announcement-date index and Act-series metadata support substantive findings. No full historical law, original signed decision/reason, grant schedule, data portal, agreement or payment inspected.",
+  "opened_primary_sources": 6,
+  "substantive_primary_sources_read": 3,
+  "navigation_only_targets": 1,
+  "reader_technical_errors": [],
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2021C00227",
+      "route": "single open of C25 identifier discovered in official-series search result; series itself inspected separately",
+      "failure": "URL is not accessible via this tool. No HTTP status or substantive Act text. Not classified as access denial.",
+      "outcome": "uninspectable_target_stopped"
+    },
+    {
+      "url": "https://www.arc.gov.au/news-publications/media/media-releases/supporting-great-research-discoveries-arc-discovery-projects-announced-2022",
+      "route": "single click of announcement link 7 in public ARC DP2022 index",
+      "failure": "Failed to fetch (404) Not Found. No release text. Technical missing target, not access denial.",
+      "outcome": "HTTP_404_target_stopped"
+    }
+  ],
+  "new_access_denials": 0,
+  "denied_source_retries": 0,
+  "previously_stopped_direct_requests": 0,
+  "capture_attempts": 0,
+  "successful_captures": 0,
+  "failed_captures": 0,
+  "screenshot_attempts": 0,
+  "visual_pages": 0,
+  "source_bytes_saved": 0,
+  "technical_failed_request_attempts": 2,
+  "accidental_duplicate_technical_requests": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "outreach_upload_publication": false,
+  "bypass_attempted": false,
+  "pending_or_uncertain_actions": false,
+  "applicant_only_documents_accessed": false,
+  "not_opened": [
+    "Every inherited stopped target and PLMSP inspection route",
+    "Alternative historical Act date/PDF/text/host or repaired release URL after failure",
+    "Later 2024 Act PDF, 2023 review, 2026 security update, evaluation or annual-report PDFs discovered in search",
+    "Linked RMS/ARC Data Portal, original grant schedules, individual application identities/reasons, committees minutes, CEO recommendations, acting/delegation documents, agreements and bank/payment records"
+  ],
+  "result": "Eight bounded report/metadata findings. Historical Act target uninspectable without HTTP status; linked release HTTP404. Both stopped, no denial/retry/bypass. Underlying legal framework and individual reasons/settlement/outcomes remain unverified."
+}

@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:31:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission relationship review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-a24fa3aac8e454afab0da180498c7187",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "d5c7a867c7b8d013a815a66caa5f237b8c7305c4d1294b922b1484bffc4c525e",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "SUBMITS_TO",
+      "qualifiers": {
+        "document": "public submission"
+      },
+      "queue_item_id": "rev-0d3788a7b6495322966f72c54b0d6e0d",
+      "rationale": "Create the declared official institutional submission source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-0b8db8a8dd2553ce85d67e78da82a9e9",
+      "source_external_key": "relationship:aic:submits-to:c2026-763205",
+      "source_record_id": "srec-345d5aec583e507eb07574ae92cd5046",
+      "subject_id": "ent-eb7c045e72215735a1e4e4734ed254be"
+    }
+  ],
+  "generated_at": "2026-09-16T18:31:00Z",
+  "ingest_run_id": "run-f70db9c08aa35f9db53a802a79c718f5",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "aic-performance-test-submission-2026",
+  "status": "approved"
+}

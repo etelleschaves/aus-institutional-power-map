@@ -1,0 +1,78 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    "site.legislation.gov.au/C2012A00168/2018 \"Australian Charities\" \"90-10\"",
+    "site.legislation.gov.au \"Australian Charities and Not-for-profits Commission Act 2012\" \"2018\" \"Compilation\""
+  ],
+  "reader_limitations": [
+    {
+      "url": "https://www.legislation.gov.au/C2012A00168/2018-05-15/text",
+      "status": "generic not accessible via this tool; no HTTP status or access-denial message supplied",
+      "resolution": "Direct ordinary official-source capture through approved network execution returned200."
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2013L00401/2018-05-15/text",
+      "status": "generic not accessible via this tool; no HTTP status or access-denial message supplied",
+      "resolution": "Direct ordinary official-source capture through approved network execution returned200."
+    }
+  ],
+  "capture_attempts": [
+    {
+      "id": "act-meta",
+      "url": "https://www.legislation.gov.au/C2012A00168/2018-05-15/text",
+      "started_at": "2026-11-03T16:03:37.653806+00:00",
+      "final_url": "https://www.legislation.gov.au/C2012A00168/2018-05-15/text",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-rsl-law-20261103/act-meta.html",
+      "bytes": 262248,
+      "sha256": "f84d7cce000b229df5de0452d73a332ce1db584d086155c1ac186655210a829f",
+      "completed_at": "2026-11-03T16:03:40.446999+00:00"
+    },
+    {
+      "id": "reg-meta",
+      "url": "https://www.legislation.gov.au/F2013L00401/2018-05-15/text",
+      "started_at": "2026-11-03T16:03:37.654032+00:00",
+      "final_url": "https://www.legislation.gov.au/F2013L00401/2018-05-15/text",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-rsl-law-20261103/reg-meta.html",
+      "bytes": 105321,
+      "sha256": "3ad846d1d2ff6eb57c453931769aceac7e35c34c655f08d333d6e1519079e91d",
+      "completed_at": "2026-11-03T16:03:40.194105+00:00"
+    },
+    {
+      "id": "act-text",
+      "url": "https://www.legislation.gov.au/C2012A00168/2016-03-05/2016-03-05/text/original/epub/OEBPS/document_1/document_1.html",
+      "started_at": "2026-11-03T16:03:55.769948+00:00",
+      "final_url": "https://www.legislation.gov.au/C2012A00168/2016-03-05/2016-03-05/text/original/epub/OEBPS/document_1/document_1.html",
+      "status": 200,
+      "content_type": "text/html",
+      "path": "/tmp/maw-rsl-law-20261103/act-text.html",
+      "bytes": 824993,
+      "sha256": "52a3d5301004042bdcca0b396377492d7f3f3be4743470721d41abd3f116e88b",
+      "completed_at": "2026-11-03T16:03:58.316442+00:00"
+    },
+    {
+      "id": "reg-text",
+      "url": "https://www.legislation.gov.au/F2013L00401/2013-07-01/2013-07-01/text/1/epub/OEBPS/document_1/document_1.html",
+      "started_at": "2026-11-03T16:03:55.770198+00:00",
+      "final_url": "https://www.legislation.gov.au/F2013L00401/2013-07-01/2013-07-01/text/1/epub/OEBPS/document_1/document_1.html",
+      "status": 200,
+      "content_type": "text/html",
+      "path": "/tmp/maw-rsl-law-20261103/reg-text.html",
+      "bytes": 179248,
+      "sha256": "d4ac1ebebf4bd3047de0181cf2ffd51b62d3eff13745af2da6ac675c334ee774",
+      "completed_at": "2026-11-03T16:03:57.660338+00:00"
+    }
+  ],
+  "successful_captures": 4,
+  "new_access_denials": 0,
+  "source_capture_failures": 0,
+  "stopped_source_requests": 0,
+  "excluded_report_opened_hashed_or_used": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "validation_boundary": "Prior packet and its frozen receipt are hash-checked as project files. Its validator is deliberately not rerun because it hashes the excluded2021report. No excluded report bytes, text or images are opened in this task."
+}

@@ -1,0 +1,339 @@
+{
+  "vocabulary_version": "0.2.0",
+  "entity_types": [
+    "organisation",
+    "office",
+    "person",
+    "arrangement",
+    "scheme",
+    "product",
+    "asset",
+    "place",
+    "reform"
+  ],
+  "entity_subtypes": [
+    "constitutional_body",
+    "department",
+    "regulator",
+    "tribunal",
+    "integrity_body",
+    "government_company",
+    "company",
+    "registered_organisation",
+    "representative_body",
+    "charity",
+    "service_provider",
+    "superannuation_entity",
+    "rse_licensee",
+    "superannuation_trustee",
+    "mysuper_product",
+    "fund_trustee",
+    "investment_manager",
+    "professional_body",
+    "research_body",
+    "media_body",
+    "consultation_body",
+    "political_party",
+    "informal_network"
+  ],
+  "node_tags": {
+    "SOV": "Elected or constitutional authority",
+    "EXEC": "Department, ministry, cabinet or central agency",
+    "REG": "Regulator, inspector, tribunal or integrity body",
+    "FISC": "Tax, grant, procurement or budget allocator",
+    "CAP": "Large capital allocator or asset owner",
+    "DEL": "Delegated public authority, accreditation or standard-setting",
+    "DELIV": "Publicly funded or contracted service delivery",
+    "PEAK": "Recognised representative or negotiating body",
+    "CONS": "Consultation, deliberation or community-engagement intermediary",
+    "PMC": "Professional, managerial, legal, accounting, engineering or advisory intermediary",
+    "INFO": "Media, research, data or knowledge-production node",
+    "PIPE": "Personnel, credential or elite-reproduction pipeline",
+    "LOBBY": "Government relations, campaigning or access brokerage",
+    "VETO": "Node able to delay, invalidate, litigate, regulate or condition policy",
+    "PARTY": "Party, faction, campaign or aligned institutional infrastructure"
+  },
+  "predicates": [
+    {
+      "name": "HOLDS_OFFICE",
+      "description": "A person occupies an office for a dated period.",
+      "subject_types": ["person"],
+      "object_types": ["office"]
+    },
+    {
+      "name": "APPOINTS",
+      "description": "The subject has and exercises authority to appoint the object or its occupant.",
+      "subject_types": ["organisation", "office", "person", "arrangement"],
+      "object_types": ["office", "person", "organisation"]
+    },
+    {
+      "name": "RESPONSIBLE_FOR",
+      "description": "The subject has a documented formal responsibility for the object.",
+      "subject_types": ["organisation", "office", "arrangement"],
+      "object_types": ["organisation", "scheme", "product", "asset", "reform", "place"]
+    },
+    {
+      "name": "ADMINISTERS",
+      "description": "The subject operationally administers the object under a documented mandate.",
+      "subject_types": ["organisation", "office", "arrangement"],
+      "object_types": ["scheme", "asset", "reform"]
+    },
+    {
+      "name": "OFFERS",
+      "description": "The subject makes the product available under a documented registration, authorisation or formal product arrangement.",
+      "subject_types": ["organisation"],
+      "object_types": ["product"]
+    },
+    {
+      "name": "REGULATES",
+      "description": "The subject possesses regulatory authority over the object.",
+      "subject_types": ["organisation", "office", "arrangement"],
+      "object_types": ["organisation", "person", "scheme", "product", "asset"]
+    },
+    {
+      "name": "AUDITS",
+      "description": "The subject formally audits or assures the object.",
+      "subject_types": ["organisation", "office"],
+      "object_types": ["organisation", "scheme", "asset"]
+    },
+    {
+      "name": "REVIEWS_DECISION_OF",
+      "description": "The subject can or did formally review a decision of the object.",
+      "subject_types": ["organisation", "office", "arrangement"],
+      "object_types": ["organisation", "office", "scheme"]
+    },
+    {
+      "name": "FUNDS_GRANT",
+      "description": "The subject awards grant funding to the object.",
+      "subject_types": ["organisation", "office", "scheme"],
+      "object_types": ["organisation", "person", "scheme"]
+    },
+    {
+      "name": "PROCURES_FROM",
+      "description": "The subject purchases goods or services from the object.",
+      "subject_types": ["organisation", "scheme"],
+      "object_types": ["organisation", "person"]
+    },
+    {
+      "name": "OWNS",
+      "description": "The subject possesses a documented ownership interest in the object.",
+      "subject_types": ["organisation", "person", "scheme"],
+      "object_types": ["organisation", "asset", "scheme"]
+    },
+    {
+      "name": "OPERATES",
+      "description": "The subject operates the object, regardless of ultimate ownership.",
+      "subject_types": ["organisation"],
+      "object_types": ["asset", "scheme", "organisation"]
+    },
+    {
+      "name": "INVESTS_IN",
+      "description": "The subject holds or allocates investment capital to the object.",
+      "subject_types": ["organisation", "scheme", "person"],
+      "object_types": ["organisation", "asset", "scheme"]
+    },
+    {
+      "name": "NOMINATES_DIRECTOR_TO",
+      "description": "The subject has a documented right or practice of nominating a director to the object.",
+      "subject_types": ["organisation", "arrangement"],
+      "object_types": ["organisation"]
+    },
+    {
+      "name": "MEMBER_OF",
+      "description": "The subject is a formally documented member of the object.",
+      "subject_types": ["organisation", "person"],
+      "object_types": ["organisation", "arrangement"]
+    },
+    {
+      "name": "REPRESENTS",
+      "description": "The subject has a declared or formal representative mandate for the object.",
+      "subject_types": ["organisation", "office", "person"],
+      "object_types": ["organisation", "person", "place", "arrangement"]
+    },
+    {
+      "name": "CONSULTS",
+      "description": "The subject formally seeks input from the object in a defined process.",
+      "subject_types": ["organisation", "office", "arrangement"],
+      "object_types": ["organisation", "person", "arrangement"]
+    },
+    {
+      "name": "SITS_ON_ADVISORY_BODY",
+      "description": "The subject occupies a documented membership or seat on the object.",
+      "subject_types": ["organisation", "person", "office"],
+      "object_types": ["organisation", "arrangement"]
+    },
+    {
+      "name": "SUBMITS_TO",
+      "description": "The subject makes a documented submission to the object or its formal process.",
+      "subject_types": ["organisation", "person"],
+      "object_types": ["organisation", "arrangement", "reform"]
+    },
+    {
+      "name": "SUPPORTS_REFORM",
+      "description": "The subject has a dated, documented supportive position or action concerning the reform or a specified component.",
+      "subject_types": ["organisation", "office", "person", "arrangement"],
+      "object_types": ["reform"]
+    },
+    {
+      "name": "OPPOSES_REFORM",
+      "description": "The subject has a dated, documented opposing position or action concerning the reform or a specified component.",
+      "subject_types": ["organisation", "office", "person", "arrangement"],
+      "object_types": ["reform"]
+    },
+    {
+      "name": "IMPLEMENTS",
+      "description": "The subject performs a documented implementation role for the object.",
+      "subject_types": ["organisation", "office", "arrangement"],
+      "object_types": ["reform", "scheme"]
+    },
+    {
+      "name": "ESTABLISHES",
+      "description": "The subject reform or formal arrangement creates the object in law or authoritative policy.",
+      "subject_types": ["reform", "arrangement"],
+      "object_types": ["organisation", "office", "scheme", "arrangement"]
+    },
+    {
+      "name": "PROPOSES_CHANGE_TO",
+      "description": "The subject reform proposes or considers a change to an existing reform or scheme; it does not imply adoption.",
+      "subject_types": ["reform"],
+      "object_types": ["reform", "scheme"]
+    },
+    {
+      "name": "AMENDS",
+      "description": "The subject legally or formally changes the object. Use only after the change is made or enacted.",
+      "subject_types": ["reform", "scheme"],
+      "object_types": ["reform", "scheme"]
+    },
+    {
+      "name": "NOTIFIES",
+      "description": "The subject has a documented duty or act of notifying the object.",
+      "subject_types": ["organisation", "office"],
+      "object_types": ["organisation", "person", "arrangement"]
+    },
+    {
+      "name": "PUBLISHES",
+      "description": "The subject publishes an official result, record or information product represented by the object.",
+      "subject_types": ["organisation", "office", "person"],
+      "object_types": ["scheme", "reform", "organisation"]
+    },
+    {
+      "name": "HAS_DEFAULT_FLOW_TO",
+      "description": "A rule or arrangement directs a default compulsory or quasi-compulsory flow to the object.",
+      "subject_types": ["scheme", "arrangement", "organisation"],
+      "object_types": ["organisation", "scheme"]
+    },
+    {
+      "name": "FORMER_ROLE_AT",
+      "description": "A person formerly occupied a documented role at the object.",
+      "subject_types": ["person"],
+      "object_types": ["organisation", "office"]
+    },
+    {
+      "name": "SHARES_DIRECTOR_WITH",
+      "description": "Two organisations had at least one verified director in common during an overlapping period; normally derived.",
+      "subject_types": ["organisation"],
+      "object_types": ["organisation"]
+    },
+    {
+      "name": "LOBBIES_FOR",
+      "description": "The subject conducts documented lobbying or government-relations activity for the object.",
+      "subject_types": ["organisation", "person"],
+      "object_types": ["organisation", "person", "reform"]
+    },
+    {
+      "name": "DELIVERS_SERVICE_FOR",
+      "description": "The subject delivers a documented service on behalf of the object.",
+      "subject_types": ["organisation", "person"],
+      "object_types": ["organisation", "scheme"]
+    },
+    {
+      "name": "CAN_VETO_BY",
+      "description": "The subject has a specified formal or operational mechanism capable of blocking or conditioning the object.",
+      "subject_types": ["organisation", "office", "person", "arrangement"],
+      "object_types": ["reform", "scheme"]
+    },
+    {
+      "name": "SUCCEEDS",
+      "description": "The subject formally succeeds to some or all functions of the object without being treated as the same entity.",
+      "subject_types": ["organisation", "office", "arrangement", "scheme"],
+      "object_types": ["organisation", "office", "arrangement", "scheme"]
+    }
+  ],
+  "resistance_channels": [
+    "LEGISLATIVE",
+    "EXECUTIVE",
+    "JUDICIAL_REVIEW",
+    "FEDERALISM",
+    "REGULATORY",
+    "FISCAL",
+    "CAPITAL",
+    "PROFESSIONAL",
+    "DELIVERY",
+    "INFORMATION",
+    "CONSULTATIVE",
+    "INDUSTRIAL",
+    "ELECTORAL",
+    "REPUTATIONAL"
+  ],
+  "decision_stages": [
+    "agenda_formation",
+    "policy_design",
+    "consultation",
+    "authorization",
+    "rulemaking",
+    "funding",
+    "implementation",
+    "enforcement",
+    "review",
+    "evaluation"
+  ],
+  "event_types": [
+    "announcement",
+    "appointment",
+    "departure",
+    "consultation_opened",
+    "consultation_closed",
+    "submission_made",
+    "bill_introduced",
+    "parliamentary_vote",
+    "royal_assent",
+    "regulation_made",
+    "commencement",
+    "decision",
+    "test_result",
+    "contract_awarded",
+    "contract_varied",
+    "grant_awarded",
+    "meeting",
+    "litigation",
+    "review_opened",
+    "review_reported",
+    "ownership_changed",
+    "renamed",
+    "merged",
+    "dissolved",
+    "publication"
+  ],
+  "source_types": [
+    "legislation",
+    "regulation",
+    "explanatory_material",
+    "official_register",
+    "parliamentary_record",
+    "court_or_tribunal_record",
+    "procurement_record",
+    "grant_record",
+    "statutory_disclosure",
+    "annual_report",
+    "consultation_page",
+    "consultation_submission",
+    "official_publication",
+    "official_statement",
+    "organisation_governance_page",
+    "foi_release",
+    "academic_research",
+    "credible_journalism",
+    "specialist_dataset",
+    "archived_webpage"
+  ]
+}

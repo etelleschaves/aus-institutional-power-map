@@ -1,0 +1,324 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "cfa-australia-performance-test-submission-2026",
+  "title": "Treasury Consultation Paper: Strengthening the Superannuation Performance Test",
+  "catalog_source_id": "src-cfa-australia-performance-test-submission-2026",
+  "canonical_url": "https://cfas.org.au/wp-content/uploads/2026/07/CFASA-Treasury-Submission-Strengthening-the-superannuation-performance-test.pdf",
+  "source_type": "consultation_submission",
+  "published_at": null,
+  "expected_sha256": "fd16b342185dd9e20a29ba4efe1d37ca219fb04933311599171d916db7b76b4f",
+  "records": [
+    {
+      "source_external_key": "organisation:cfa-australia",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, institutional identification",
+        "required_terms": [
+          "CFA Society Australia",
+          "CFA Institute"
+        ],
+        "paraphrase": "The submission identifies CFA Society Australia as its institutional author."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": [
+          "professional_body"
+        ],
+        "canonical_name": "CFA Society Australia",
+        "aliases": [
+          {
+            "name": "CFASA",
+            "alias_type": "acronym",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://cfas.org.au",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "tags": [
+          "CAP",
+          "CONS",
+          "INFO"
+        ],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:cfa-australia:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "Strengthening the Superannuation Performance Test",
+          "welcomes the opportunity"
+        ],
+        "paraphrase": "CFA Society Australia identifies the document as a response to the Treasury consultation."
+      },
+      "payload": {
+        "event_id": "evt-58cd39fbd30256b49af6e2b391ed717e",
+        "event_type": "submission_made",
+        "name": "CFA Society Australia submission on the 2026 performance-test consultation",
+        "description": "Public institutional submission responding to Treasury's 2026 performance-test options.",
+        "event_date": null,
+        "event_end_date": null,
+        "date_precision": "unknown",
+        "decision_stage": "consultation",
+        "participant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://cfas.org.au",
+            "role": "submitter"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {
+          "document_sha256": "fd16b342185dd9e20a29ba4efe1d37ca219fb04933311599171d916db7b76b4f"
+        }
+      }
+    },
+    {
+      "source_external_key": "relationship:cfa-australia:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "Strengthening the Superannuation Performance Test",
+          "welcomes the opportunity"
+        ],
+        "paraphrase": "CFA Society Australia declares that the document responds to the Treasury consultation."
+      },
+      "payload": {
+        "subject_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://cfas.org.au"
+          }
+        ],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "valid_from": null,
+        "valid_to": null,
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": [
+          "CONSULTATIVE"
+        ],
+        "decision_stages": [
+          "consultation"
+        ],
+        "qualifiers": {
+          "document": "public submission"
+        },
+        "basis_event_ids": [
+          "evt-58cd39fbd30256b49af6e2b391ed717e"
+        ]
+      }
+    },
+    {
+      "source_external_key": "claim:cfa-australia:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 5,
+        "locator": "PDF p. 5, Option 1.2 response",
+        "required_terms": [
+          "supports improving the Alternatives covered-asset class",
+          "over the introduction of a CPI + X benchmark"
+        ],
+        "paraphrase": "CFA Society Australia prefers reforming the Alternatives category to Option 1.1."
+      },
+      "payload": {
+        "claim_id": "clm-363c37ad0069536c896241819548d783",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://cfas.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-58cd39fbd30256b49af6e2b391ed717e",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Improve the existing Alternatives covered asset class rather than introduce a CPI+X benchmark.",
+        "reasons": [
+          "Use mandate-relevant benchmarks",
+          "Address involuntary tracking error",
+          "Avoid a non-investable absolute-return hurdle"
+        ],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:cfa-australia:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 7,
+        "locator": "PDF p. 7, Option 2 response",
+        "required_terms": [
+          "would be a step toward better risk-adjusted performance evaluation",
+          "other considerations"
+        ],
+        "paraphrase": "CFA Society Australia conditionally supports a reference-portfolio direction with material design qualifications."
+      },
+      "payload": {
+        "claim_id": "clm-b21925891ae859918a57d9a169a7e744",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://cfas.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-58cd39fbd30256b49af6e2b391ed717e",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "A simple reference portfolio could improve risk-adjusted evaluation, but only with broader risk measures and empirical calibration.",
+        "reasons": [
+          "Current test overlooks differences in risk",
+          "Volatility alone is incomplete",
+          "The failure buffer requires empirical modelling"
+        ],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:cfa-australia:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 8,
+        "locator": "PDF p. 8, Option 3 response",
+        "required_terms": [
+          "supports a routine benchmark review",
+          "structured, transparent, and predictable process"
+        ],
+        "paraphrase": "CFA Society Australia supports a formal, prospective review cycle."
+      },
+      "payload": {
+        "claim_id": "clm-9e8b4131ae2a5a12933634bf2b7ce797",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://cfas.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-58cd39fbd30256b49af6e2b391ed717e",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support a structured, transparent and predictable routine benchmark review with prospective changes and independent technical input.",
+        "reasons": [
+          "Markets and mandates evolve",
+          "Avoid ad hoc adjustments",
+          "Provide certainty and notice to trustees"
+        ],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:cfa-australia:externally-directed-products",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 9,
+        "locator": "PDF p. 9, Option 4 response",
+        "required_terms": [
+          "Rather than extending the test to additional products",
+          "recommend that the regulator"
+        ],
+        "paraphrase": "CFA Society Australia recommends disclosure rather than extending the test beyond its current scope."
+      },
+      "payload": {
+        "claim_id": "clm-02ecc17d82035005a212158cf8da8be3",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://cfas.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-58cd39fbd30256b49af6e2b391ed717e",
+        "claim_kind": "position",
+        "stance": "opposes",
+        "statement": "Do not extend the mechanistic pass/fail test to additional products; use standardised performance disclosure instead.",
+        "reasons": [
+          "Limited trustee control over some outcomes",
+          "Implementation difficulty across diverse products",
+          "GIPS-style disclosure can provide comparability"
+        ],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

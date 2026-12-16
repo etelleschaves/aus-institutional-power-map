@@ -1,0 +1,88 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "Darwin Ship Lift investment decision 300 million",
+      "domains": [
+        "naif.gov.au"
+      ]
+    },
+    {
+      "q": "Darwin Ship Lift financial close loan",
+      "domains": [
+        "naif.gov.au"
+      ]
+    },
+    {
+      "q": "Darwin shiplift contractual close November 2020 loan agreement",
+      "domains": [
+        "naif.gov.au"
+      ]
+    }
+  ],
+  "query_calls": 2,
+  "unique_opened_primary_targets": 3,
+  "guarded_source_operations": 4,
+  "substantive_source_records_read": 3,
+  "original_contracts_or_statutory_access_instruments_read": 0,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/onrsr-metro-historical-register-search.2026-11-04/next-step.json",
+      "sha256": "a228cb4cbc46f5d699d13009b0f4dffc17f45d84a78288570a10083bc9d20158"
+    },
+    "stops_checked": 80,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open independently published NAIF investment announcement/project account or selecteddecisionregister entry",
+        "url": "https://www.naif.gov.au/media-centre/naif-announces-300-million-funding-to-darwin-shiplift-project/",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "open independently published NAIF investment announcement/project account or selecteddecisionregister entry",
+        "url": "https://www.naif.gov.au/our-projects/nt-government-darwin-shiplift-project/",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "open independently published NAIF investment announcement/project account or selecteddecisionregister entry",
+        "url": "https://www.naif.gov.au/our-investments/how-and-where-we-invest/investment-decisions/",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "find selected DarwinShiplift decision entry within successful investmentdecisions page",
+        "url": "https://www.naif.gov.au/our-investments/how-and-where-we-invest/investment-decisions/",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Threequerystrings/twocalls; threepublicNAIFtargetsopened and onefindlocatedselectedDarwindecisionentry. Contractualclose remainsagencycurrentpageaccount; no separateoriginal2020loanagreement/announcement inspected. Allfouroperationspreflighted; no failures/retries.",
+  "not_opened": [
+    "All80inheritedstops/twoaliases/ABCBdomain, deniedAMSA/ACCC, restrictedannexures/privatecasefiles untouched.",
+    "Search-only2021-22/2024-25/2025-26annualreports, unrelatedprojectdecisions,NTprojectpage/operator/TraditionalOwnerwebsites and underlyingindependentbenefitmodel notopened.",
+    "Originalloan/ministerial/board/mandate/operating/NTaccessinstruments, commercialdocuments/drawdownledger, procurement/IESreceipts and privatecommunityrecords notobtained.",
+    "No contact/subscription/ratings/CAPTCHA/termsacceptance/outreach/upload/publication or sourcebytes/download/archive/extraction/visualreview/excludedRSLartifact/validator."
+  ],
+  "result": "Ninequalifiedfinancing/identity/conditions/forecast/reportingfindings. Originalcontracts/statutoryframework/actualcash/completion/benefits remainunverified. No newsourcefailure/stop;all80stops preserved."
+}

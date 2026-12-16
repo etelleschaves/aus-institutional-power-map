@@ -1,0 +1,1490 @@
+{
+  "schema_version": "0.2.0",
+  "packet_id": "regis-underground-2024-05-07-lens02",
+  "created_on": "2026-10-20",
+  "parent": {
+    "path": "power-map/14-article-lens/packets/regis-underground-2024-05-07.json",
+    "sha256": "666bc14bd56925a27b05f1b6016e146baff4a8034c9a174048d09cfb755c6c25"
+  },
+  "case": {
+    "schema_version": "0.1.0",
+    "packet_id": "regis-underground-2024-05-07",
+    "title": "Regis underground development: corporate decision and regulatory boundaries",
+    "created_on": "2026-10-20",
+    "inventory_manifest": "power-map/14-article-lens/inventory.json",
+    "inventory_sha256": "6f8275f7ccdc51e7621fd4ee3bdcbdb2e52489db6a3366288907ecab3d7fae85",
+    "article": {
+      "source_id": "s-news",
+      "cutoff": "2024-05-07",
+      "cutoff_basis": "Working event cutoff inferred from the article URL segment 07052024 and the dated company announcement of 6 May 2024. The inspected news text did not display a publication date; the URL is not treated as verified publication metadata."
+    },
+    "scope": {
+      "summary": "Bounded analysis of the Garden Well Main and Rosemont Stage 3 development announcement, its corporate decision-makers, relevant Western Australian regulatory context and selected omitted actors.",
+      "jurisdictions": [
+        "Australia",
+        "Western Australia",
+        "Shire of Laverton"
+      ],
+      "research_as_of": "2026-10-20",
+      "limitations": [
+        "This is noncanonical research, not a legal opinion or a complete approvals audit.",
+        "Source links were inspected live; source bodies have not been archived and live contents may change.",
+        "The DWER amendment and licence register were inspectable through search-index text only; direct retrieval of the amendment failed.",
+        "Later company reports are identified as retrospective or contextual evidence, not information shown to have been public at the cutoff.",
+        "Corporate investment approval, mining tenure, existing operating permissions and permission for a new development are distinct questions.",
+        "Inventory results are bounded to the manifest's pinned name/alias universe and separate research spine; no-match is not project-wide absence."
+      ]
+    },
+    "sources": [
+      {
+        "id": "s-news",
+        "title": "Regis to develop two underground mines in Western Australia",
+        "url": "https://globalminingreview.com/mining/07052024/regis-to-develop-two-underground-mines-in-western-australia/",
+        "kind": "news",
+        "publication_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Inspected the extracted headline, article body and byline. No publication date was displayed in that text. The dated URL supplies only the disclosed cutoff assumption.",
+        "availability_at_cutoff": "unknown"
+      },
+      {
+        "id": "s-asx",
+        "title": "Development approval for two underground mines and underground reserves increase",
+        "url": "https://announcements.asx.com.au/asxpdf/20240506/pdf/06389d4bc8qx9v.pdf",
+        "kind": "company",
+        "publication_date": {
+          "value": "2024-05-06",
+          "precision": "day"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Read relevant extracted text from the 59-page ASX-hosted company filing, including its dated cover and JORC appendix; PDF page numbers below are one-based. No independent tenement-register or permit adjudication.",
+        "availability_at_cutoff": "before_or_on"
+      },
+      {
+        "id": "s-quarter",
+        "title": "Regis Resources quarterly report to 30 June 2024",
+        "url": "https://wcsecure.weblink.com.au/pdf/RRL/02831129.pdf",
+        "kind": "company",
+        "publication_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Inspected extracted company report text, especially p.4. The reporting period ends after the cutoff; exact publication date was not verified. Reporting-period end is not substituted for publication or decision date.",
+        "availability_at_cutoff": "unknown"
+      },
+      {
+        "id": "s-rename",
+        "title": "WA Government: New name for department",
+        "url": "https://www.wa.gov.au/government/announcements/new-name-department",
+        "kind": "official",
+        "publication_date": {
+          "value": "2023-12-01",
+          "precision": "day"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Inspected official rename notice, first published 1 December 2023 and shown as updated 24 March 2025. Used for the historical rename and unchanged functions; no archived December 2023 version inspected.",
+        "availability_at_cutoff": "before_or_on"
+      },
+      {
+        "id": "s-oag",
+        "title": "WA Auditor General: Compliance with Mining Environmental Conditions",
+        "url": "https://audit.wa.gov.au/reports-and-publications/reports/compliance-with-mining-environmental-conditions/",
+        "kind": "official",
+        "publication_date": {
+          "value": "2022-12-20",
+          "precision": "day"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Inspected report date and Background discussion identifying regulatory functions and legislation. The report uses the earlier DMIRS name; the rename notice supports continuity into May 2024.",
+        "availability_at_cutoff": "before_or_on"
+      },
+      {
+        "id": "s-dwer-amend",
+        "title": "DWER L8578/2011/1 amendment report, 23 April 2024",
+        "url": "https://www.der.wa.gov.au/images/documents/our-work/licences-and-works-approvals/Decisions_/L8578/L8578_20240423_AR.pdf",
+        "kind": "official",
+        "publication_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "search_only",
+        "inspection_note": "Search-index text exposed the dated cover, holder, ACN, premises, revised-licence decision and delegated signatory. Direct web retrieval failed; a public HTTP fetch returned 403. Substantive amendment scope was not inspected. Report date is not claimed as publication date.",
+        "availability_at_cutoff": "unknown"
+      },
+      {
+        "id": "s-dwer-register",
+        "title": "DWER licence register entry L8578/2011/1",
+        "url": "https://www.der.wa.gov.au/our-work/licences-and-works-approvals/lwa-available-for-public-appeal/item/24021-l8578-2011-1",
+        "kind": "official",
+        "publication_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "search_only",
+        "inspection_note": "Inspected indexed official register fields identifying the holder, premises and Laverton Shire. The live entry includes amendments through 2026; it is not an archived May 2024 register.",
+        "availability_at_cutoff": "unknown"
+      },
+      {
+        "id": "s-sustainability",
+        "title": "Regis Resources Sustainability Report 2024",
+        "url": "https://regisresources.com.au/wp-content/uploads/2025/01/Regis-SR24-22.10.24-singles.pdf",
+        "kind": "company",
+        "publication_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Inspected extracted FY24 community and agreement sections. Exact publication date was not independently established from the filename or upload directory. The completed-FY24 account is later than the cutoff.",
+        "availability_at_cutoff": "unknown"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "e-news-decision",
+        "source_id": "s-news",
+        "locator": "Headline and first two body paragraphs",
+        "paraphrase": "Regis announces two developments; Beyer is identified as managing director and CEO.",
+        "role": "support"
+      },
+      {
+        "id": "e-news-target",
+        "source_id": "s-news",
+        "locator": "Beyer quotation, paragraph beginning With Garden Well Main",
+        "paraphrase": "Beyer describes a future Duketon production ambition.",
+        "role": "support"
+      },
+      {
+        "id": "e-asx-company",
+        "source_id": "s-asx",
+        "locator": "p.1, opening statement and first bullet",
+        "paraphrase": "Approval is attributed to Regis.",
+        "role": "support"
+      },
+      {
+        "id": "e-asx-permits",
+        "source_id": "s-asx",
+        "locator": "p.36 Environmental row; p.38 Other row",
+        "paraphrase": "New underground applications and existing permissions have different statuses.",
+        "role": "support"
+      },
+      {
+        "id": "e-asx-tenure",
+        "source_id": "s-asx",
+        "locator": "p.24 Garden Well tenure row; p.46 Rosemont Stage 3 tenure row",
+        "paraphrase": "Regis and its subsidiary are named in tenure disclosures.",
+        "role": "support"
+      },
+      {
+        "id": "e-asx-social",
+        "source_id": "s-asx",
+        "locator": "p.38 Social row",
+        "paraphrase": "The engaged Aboriginal community is unnamed.",
+        "role": "context"
+      },
+      {
+        "id": "e-quarter-board",
+        "source_id": "s-quarter",
+        "locator": "p.4, Duketon South Operation, final paragraph",
+        "paraphrase": "The subsequent quarterly account attributes the development decision to the Board.",
+        "role": "support"
+      },
+      {
+        "id": "e-rename",
+        "source_id": "s-rename",
+        "locator": "Main announcement; first published date; final paragraph",
+        "paraphrase": "DMIRS became DEMIRS on 1 December 2023 without changing its other regulatory functions.",
+        "role": "support"
+      },
+      {
+        "id": "e-oag-mines",
+        "source_id": "s-oag",
+        "locator": "Background, regulator-responsibility bullets and statutory footnotes 5–6",
+        "paraphrase": "The audit identifies separate mining-condition, clearing, water and environmental responsibilities.",
+        "role": "support"
+      },
+      {
+        "id": "e-dwer-amend",
+        "source_id": "s-dwer-amend",
+        "locator": "Search-index extract of cover page i, dated 23 April 2024",
+        "paraphrase": "The indexed cover records a revised Duketon licence for Regis, signed by a delegated officer.",
+        "role": "support"
+      },
+      {
+        "id": "e-dwer-place",
+        "source_id": "s-dwer-register",
+        "locator": "Search-index extract: Holder, Premises name and Local Government fields",
+        "paraphrase": "Duketon's register entry identifies Regis and Laverton Shire.",
+        "role": "support"
+      },
+      {
+        "id": "e-mndc",
+        "source_id": "s-sustainability",
+        "locator": "Printed p.47 / PDF p.49, Working Together Agreement",
+        "paraphrase": "Regis reports a FY24 agreement with MNDC concerning community support, opportunities and heritage management.",
+        "role": "support"
+      }
+    ],
+    "entities": [
+      {
+        "id": "regis",
+        "label": "Regis Resources Limited",
+        "kind": "organisation",
+        "discovery": "explicit",
+        "rationale": "Named corporate actor; the licence record supplies the full legal name.",
+        "evidence_refs": [
+          "e-news-decision",
+          "e-dwer-amend"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Regis Resources",
+            "Regis Resources Limited"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for these queries; no broader absence claim."
+        }
+      },
+      {
+        "id": "beyer",
+        "label": "Jim Beyer",
+        "kind": "person",
+        "discovery": "explicit",
+        "rationale": "Named spokesperson; retained separately from his company and its Board.",
+        "evidence_refs": [
+          "e-news-decision"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Jim Beyer"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for this query; no broader absence claim."
+        }
+      },
+      {
+        "id": "garden",
+        "label": "Garden Well Main underground development",
+        "kind": "project",
+        "discovery": "explicit",
+        "rationale": "One of the announced developments; distinct from existing Garden Well operations.",
+        "evidence_refs": [
+          "e-news-decision",
+          "e-asx-permits"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Garden Well Main",
+            "Garden Well"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for these queries; no broader absence claim."
+        }
+      },
+      {
+        "id": "rosemont",
+        "label": "Rosemont Stage 3 underground development",
+        "kind": "project",
+        "discovery": "explicit",
+        "rationale": "The other announced development; tenure evidence relates to the underlying Rosemont mine.",
+        "evidence_refs": [
+          "e-news-decision",
+          "e-asx-tenure"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Rosemont Stage 3",
+            "Rosemont"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for these queries; no broader absence claim."
+        }
+      },
+      {
+        "id": "duketon",
+        "label": "Duketon Gold Project",
+        "kind": "project",
+        "discovery": "resolved_reference",
+        "rationale": "The article's Duketon setting is connected to the named premises in the regulatory register.",
+        "evidence_refs": [
+          "e-news-target",
+          "e-dwer-place"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Duketon Gold Project",
+            "Duketon"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for these queries; no broader absence claim."
+        }
+      },
+      {
+        "id": "wa",
+        "label": "Western Australia",
+        "kind": "place",
+        "discovery": "explicit",
+        "rationale": "The article's state location supplies the jurisdictional starting point.",
+        "evidence_refs": [
+          "e-news-decision"
+        ],
+        "inventory": {
+          "status": "research_only",
+          "queries": [
+            "Western Australia"
+          ],
+          "matches": [
+            {
+              "inventory_id": "spine",
+              "pointer": "/jurisdictions/5",
+              "record_id": "WA",
+              "label": "Western Australia"
+            }
+          ],
+          "note": "No canonical candidate returned. The exact research-spine jurisdiction matches this place context; substring candidates for government, parliamentary, judicial and other bodies or offices are different organisational layers and were not assigned."
+        }
+      },
+      {
+        "id": "board",
+        "label": "Regis Resources Board",
+        "kind": "body",
+        "discovery": "external_documented",
+        "rationale": "A later company report identifies the decision-making body omitted from the article.",
+        "evidence_refs": [
+          "e-quarter-board"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Regis Resources Board",
+            "Regis Board"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for these queries; no broader absence claim."
+        }
+      },
+      {
+        "id": "subsidiary",
+        "label": "Duketon Resources Pty Ltd",
+        "kind": "organisation",
+        "discovery": "external_documented",
+        "rationale": "An omitted legal entity appears in the contemporaneous tenure disclosure.",
+        "evidence_refs": [
+          "e-asx-tenure"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Duketon Resources"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for this query; no broader absence claim."
+        }
+      },
+      {
+        "id": "demirs",
+        "label": "Department of Energy, Mines, Industry Regulation and Safety (May 2024)",
+        "kind": "body",
+        "discovery": "jurisdictional_lead",
+        "rationale": "Historical name and regulatory remit establish a relevant lead; no project-specific grant was verified.",
+        "evidence_refs": [
+          "e-rename",
+          "e-oag-mines"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Department of Energy Mines Industry Regulation and Safety",
+            "DEMIRS",
+            "Department of Mines Industry Regulation and Safety",
+            "DMIRS"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for these historical names. No broader absence claim or identity assignment to a present-day successor."
+        }
+      },
+      {
+        "id": "dwer",
+        "label": "Department of Water and Environmental Regulation",
+        "kind": "body",
+        "discovery": "external_documented",
+        "rationale": "An official site-specific licensing record supplies more than generic jurisdictional relevance.",
+        "evidence_refs": [
+          "e-dwer-amend",
+          "e-oag-mines"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Department of Water and Environmental Regulation",
+            "DWER"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for these queries; no broader absence claim."
+        }
+      },
+      {
+        "id": "shire",
+        "label": "Shire of Laverton",
+        "kind": "body",
+        "discovery": "jurisdictional_lead",
+        "rationale": "Official register geography establishes local-government context only.",
+        "evidence_refs": [
+          "e-dwer-place"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Shire of Laverton",
+            "Laverton Shire"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for these queries; no broader absence claim."
+        }
+      },
+      {
+        "id": "mndc",
+        "label": "Mantjintjarra Ngalia Development Corporation Pty Ltd",
+        "kind": "organisation",
+        "discovery": "context_only",
+        "rationale": "A later company account documents a community relationship without establishing project consent or permit authority.",
+        "evidence_refs": [
+          "e-mndc"
+        ],
+        "inventory": {
+          "status": "no_match",
+          "queries": [
+            "Mantjintjarra Ngalia Development Corporation",
+            "MNDC"
+          ],
+          "matches": [],
+          "note": "The pinned canonical name/alias and research-spine lookups returned no candidates for these queries; no broader absence claim."
+        }
+      }
+    ],
+    "claims": [
+      {
+        "id": "c-news",
+        "text": "The article reports Regis's announcement of Garden Well Main and Rosemont Stage 3 developments in Western Australia.",
+        "kind": "announcement",
+        "status": "source_reported",
+        "entity_ids": [
+          "regis",
+          "garden",
+          "rosemont",
+          "wa"
+        ],
+        "evidence_refs": [
+          "e-news-decision"
+        ],
+        "attribution": "Global Mining Review",
+        "event_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "limits": [
+          "Article publication date is unverified; the cutoff uses a disclosed URL-date assumption."
+        ]
+      },
+      {
+        "id": "c-beyer",
+        "text": "The article identifies Jim Beyer as Regis's managing director and CEO and quotes him explaining the strategy.",
+        "kind": "identity",
+        "status": "source_reported",
+        "entity_ids": [
+          "beyer",
+          "regis"
+        ],
+        "evidence_refs": [
+          "e-news-decision"
+        ],
+        "attribution": "Global Mining Review",
+        "event_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "limits": [
+          "This is his role in the event account, not a claim about his present office or personal permitting powers."
+        ]
+      },
+      {
+        "id": "c-forecast",
+        "text": "Beyer describes an ambition for four to five Duketon underground mines producing 200,000–250,000 ounces annually.",
+        "kind": "announcement",
+        "status": "source_reported",
+        "entity_ids": [
+          "beyer",
+          "regis",
+          "duketon"
+        ],
+        "evidence_refs": [
+          "e-news-target"
+        ],
+        "attribution": "Jim Beyer, quoted by Global Mining Review",
+        "event_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "limits": [
+          "A forecast and strategic ambition, not achieved production or verified operating mine count."
+        ]
+      },
+      {
+        "id": "c-company",
+        "text": "On 6 May, Regis announced its approval of both developments.",
+        "kind": "announcement",
+        "status": "source_reported",
+        "entity_ids": [
+          "regis",
+          "garden",
+          "rosemont"
+        ],
+        "evidence_refs": [
+          "e-asx-company"
+        ],
+        "attribution": "Regis ASX announcement",
+        "event_date": {
+          "value": "2024-05-06",
+          "precision": "day"
+        },
+        "limits": [
+          "Announcement date; exact internal decision date unverified."
+        ]
+      },
+      {
+        "id": "c-permits",
+        "text": "Regis described Garden Well underground approvals as being submitted, while separately describing existing operational permissions.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": [
+          "regis",
+          "garden"
+        ],
+        "evidence_refs": [
+          "e-asx-permits"
+        ],
+        "attribution": "Regis JORC appendix",
+        "event_date": {
+          "value": "2024-05-06",
+          "precision": "day"
+        },
+        "limits": [
+          "Reported status on announcement date; not independently audited."
+        ]
+      },
+      {
+        "id": "c-tenure",
+        "text": "Regis names itself as Garden Well's holder and itself with wholly owned Duketon Resources as Rosemont's holders.",
+        "kind": "identity",
+        "status": "source_reported",
+        "entity_ids": [
+          "regis",
+          "subsidiary",
+          "garden",
+          "rosemont"
+        ],
+        "evidence_refs": [
+          "e-asx-tenure"
+        ],
+        "attribution": "Regis tenure disclosure",
+        "event_date": {
+          "value": "2024-05-06",
+          "precision": "day"
+        },
+        "limits": [
+          "Underlying mine tenure, not a separate development permission."
+        ]
+      },
+      {
+        "id": "c-board",
+        "text": "The report to 30 June 2024 attributes approval of Garden Well Main's commencement and Rosemont Stage 3's extension to the Regis Board during that quarter.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": [
+          "board",
+          "garden",
+          "rosemont",
+          "regis"
+        ],
+        "evidence_refs": [
+          "e-quarter-board"
+        ],
+        "attribution": "Regis quarterly report",
+        "event_date": {
+          "value": "2024",
+          "precision": "year"
+        },
+        "limits": [
+          "Retrospective report covering a quarter ending after the cutoff; its exact publication date is unverified. The decision is located in the quarter ending 30 June, with no verified exact day."
+        ]
+      },
+      {
+        "id": "c-demirs-name",
+        "text": "DEMIRS was the applicable department name in May 2024, following the 1 December 2023 rename of DMIRS with other regulatory functions preserved.",
+        "kind": "identity",
+        "status": "supported",
+        "entity_ids": [
+          "demirs"
+        ],
+        "evidence_refs": [
+          "e-rename"
+        ],
+        "attribution": "WA Government rename notice",
+        "event_date": {
+          "value": "2023-12-01",
+          "precision": "day"
+        },
+        "limits": [
+          "Historical identity only; later successor organisations are not substituted for this actor."
+        ]
+      },
+      {
+        "id": "c-demirs-remit",
+        "text": "The predecessor department's documented remit covered mining environmental-condition compliance and mine-related vegetation clearing; continuity makes DEMIRS a relevant May 2024 jurisdictional lead.",
+        "kind": "jurisdiction",
+        "status": "supported",
+        "entity_ids": [
+          "demirs",
+          "wa",
+          "garden",
+          "rosemont"
+        ],
+        "evidence_refs": [
+          "e-oag-mines",
+          "e-rename"
+        ],
+        "attribution": "WA Auditor General; WA Government rename notice; bounded inference of relevance",
+        "event_date": {
+          "value": "2024-05",
+          "precision": "month"
+        },
+        "limits": [
+          "General remit, not evidence that DEMIRS granted either development an approval; the audit cites the Mining Act 1978 and delegated clearing functions under the Environmental Protection Act 1986."
+        ]
+      },
+      {
+        "id": "c-dwer-remit",
+        "text": "DWER's documented remit includes enforcing conditions protecting water resources and limiting environmental harm under environmental and water legislation.",
+        "kind": "jurisdiction",
+        "status": "supported",
+        "entity_ids": [
+          "dwer",
+          "wa"
+        ],
+        "evidence_refs": [
+          "e-oag-mines"
+        ],
+        "attribution": "WA Auditor General, Background",
+        "event_date": {
+          "value": "2022-12-20",
+          "precision": "day"
+        },
+        "limits": [
+          "General remit described by the dated audit; cited laws include the Environmental Protection Act 1986 and Rights in Water and Irrigation Act 1914. The underlying legislative powers were not independently audited."
+        ]
+      },
+      {
+        "id": "c-dwer-record",
+        "text": "The indexed DWER cover records a revised Duketon licence L8578/2011/1 granted to Regis Resources Limited, ACN 009 174 761, dated 23 April 2024.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": [
+          "dwer",
+          "regis",
+          "duketon"
+        ],
+        "evidence_refs": [
+          "e-dwer-amend"
+        ],
+        "attribution": "Official DWER report cover, inspected through search-index text",
+        "event_date": {
+          "value": "2024-04-23",
+          "precision": "day"
+        },
+        "limits": [
+          "Index-only evidence; the amendment's substantive scope and original publication date remain unverified. It is not evidence of approval for either named underground development."
+        ]
+      },
+      {
+        "id": "c-shire",
+        "text": "The official licence register identifies Laverton Shire as the local government for the Duketon Gold Project.",
+        "kind": "jurisdiction",
+        "status": "source_reported",
+        "entity_ids": [
+          "shire",
+          "duketon"
+        ],
+        "evidence_refs": [
+          "e-dwer-place"
+        ],
+        "attribution": "Official DWER register, inspected through search-index text",
+        "event_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "limits": [
+          "Current register context; no dated May 2024 archive or Shire approval of these developments was verified."
+        ]
+      },
+      {
+        "id": "c-mndc",
+        "text": "Regis's later FY24 report identifies MNDC as a community agreement counterpart, representing Mantjintjarra Ngalia People and Mulga Queen Community interests; the relationship covers support, opportunities and heritage management.",
+        "kind": "identity",
+        "status": "source_reported",
+        "entity_ids": [
+          "regis",
+          "mndc",
+          "duketon"
+        ],
+        "evidence_refs": [
+          "e-mndc"
+        ],
+        "attribution": "Regis Sustainability Report 2024",
+        "event_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "limits": [
+          "Attributed company evidence; exact agreement date relative to 7 May is unknown. No inference of project consent, statutory power or native-title determination."
+        ]
+      },
+      {
+        "id": "c-distinction",
+        "text": "The announcement establishes a corporate development decision, not proof of complete government permission.",
+        "kind": "analysis",
+        "status": "supported",
+        "entity_ids": [
+          "regis",
+          "board",
+          "garden",
+          "rosemont"
+        ],
+        "evidence_refs": [
+          "e-asx-company",
+          "e-asx-permits",
+          "e-quarter-board"
+        ],
+        "attribution": "Article Lens analysis",
+        "event_date": {
+          "value": "2024-05-06",
+          "precision": "day"
+        },
+        "limits": [
+          "Existing permissions do not resolve new-development requirements."
+        ]
+      },
+      {
+        "id": "c-unresolved",
+        "text": "Project-specific approval instruments and the identity of Garden Well's cited Aboriginal interlocutor remain unverified in this bounded run.",
+        "kind": "unknown",
+        "status": "unresolved",
+        "entity_ids": [
+          "garden",
+          "rosemont",
+          "demirs",
+          "dwer",
+          "mndc"
+        ],
+        "evidence_refs": [
+          "e-asx-permits",
+          "e-asx-social",
+          "e-dwer-amend",
+          "e-mndc"
+        ],
+        "attribution": null,
+        "event_date": {
+          "value": null,
+          "precision": "unknown"
+        },
+        "limits": [
+          "Missing verification is not evidence that approval, rights or engagement were absent."
+        ]
+      }
+    ],
+    "connections": [
+      {
+        "id": "r-beyer",
+        "from": "beyer",
+        "to": "regis",
+        "predicate": "is identified as managing director and CEO in the account",
+        "kind": "context",
+        "claim_ids": [
+          "c-beyer"
+        ]
+      },
+      {
+        "id": "r-regis-garden",
+        "from": "regis",
+        "to": "garden",
+        "predicate": "announces corporate development approval",
+        "kind": "action",
+        "claim_ids": [
+          "c-company"
+        ]
+      },
+      {
+        "id": "r-regis-rosemont",
+        "from": "regis",
+        "to": "rosemont",
+        "predicate": "announces corporate development approval",
+        "kind": "action",
+        "claim_ids": [
+          "c-company"
+        ]
+      },
+      {
+        "id": "r-board-garden",
+        "from": "board",
+        "to": "garden",
+        "predicate": "is later reported to have approved commencement",
+        "kind": "action",
+        "claim_ids": [
+          "c-board"
+        ]
+      },
+      {
+        "id": "r-board-rosemont",
+        "from": "board",
+        "to": "rosemont",
+        "predicate": "is later reported to have approved the extension",
+        "kind": "action",
+        "claim_ids": [
+          "c-board"
+        ]
+      },
+      {
+        "id": "r-tenure",
+        "from": "subsidiary",
+        "to": "rosemont",
+        "predicate": "is disclosed as an underlying mine tenement holder",
+        "kind": "context",
+        "claim_ids": [
+          "c-tenure"
+        ]
+      },
+      {
+        "id": "r-demirs",
+        "from": "demirs",
+        "to": "wa",
+        "predicate": "is a relevant historical mining-regulation lead",
+        "kind": "context",
+        "claim_ids": [
+          "c-demirs-remit"
+        ]
+      },
+      {
+        "id": "r-dwer",
+        "from": "dwer",
+        "to": "duketon",
+        "predicate": "records a revised site licence; amendment scope unverified",
+        "kind": "action",
+        "claim_ids": [
+          "c-dwer-record"
+        ]
+      },
+      {
+        "id": "r-shire",
+        "from": "shire",
+        "to": "duketon",
+        "predicate": "is identified as local government in the licence register",
+        "kind": "context",
+        "claim_ids": [
+          "c-shire"
+        ]
+      },
+      {
+        "id": "r-mndc",
+        "from": "mndc",
+        "to": "regis",
+        "predicate": "is a later-reported community agreement counterpart",
+        "kind": "context",
+        "claim_ids": [
+          "c-mndc"
+        ]
+      }
+    ],
+    "report": [
+      {
+        "heading": "What the article reports",
+        "claim_ids": [
+          "c-news",
+          "c-beyer",
+          "c-forecast"
+        ]
+      },
+      {
+        "heading": "Corporate decision and omitted actors",
+        "claim_ids": [
+          "c-company",
+          "c-board",
+          "c-tenure"
+        ]
+      },
+      {
+        "heading": "Regulatory context and actual records",
+        "claim_ids": [
+          "c-demirs-name",
+          "c-demirs-remit",
+          "c-dwer-remit",
+          "c-dwer-record",
+          "c-shire"
+        ]
+      },
+      {
+        "heading": "Approval boundary",
+        "claim_ids": [
+          "c-permits",
+          "c-distinction"
+        ]
+      },
+      {
+        "heading": "Community context and open questions",
+        "claim_ids": [
+          "c-mndc",
+          "c-unresolved"
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "id": "g-approvals",
+        "question": "Which dated mining and environmental instruments specifically authorised Garden Well Main and Rosemont Stage 3, and what remained outstanding on 7 May 2024?",
+        "entity_ids": [
+          "garden",
+          "rosemont",
+          "demirs",
+          "dwer"
+        ],
+        "evidence_refs": [
+          "e-asx-permits",
+          "e-dwer-amend"
+        ],
+        "reason": "General jurisdiction and an existing site licence do not establish the complete development approval pathway.",
+        "next_evidence": "Contemporaneous mining proposal decisions, their conditions and full dated DWER instruments mapped to each development."
+      },
+      {
+        "id": "g-dwer-scope",
+        "question": "What did the 23 April 2024 licence amendment change?",
+        "entity_ids": [
+          "dwer",
+          "regis",
+          "duketon"
+        ],
+        "evidence_refs": [
+          "e-dwer-amend"
+        ],
+        "reason": "Only the indexed cover was inspectable; no project-specific scope claim is justified.",
+        "next_evidence": "The complete amendment report and operative revised licence, including schedules."
+      },
+      {
+        "id": "g-community",
+        "question": "Who was the Aboriginal interlocutor in the Garden Well licensing disclosure, and did the later MNDC agreement concern these particular developments?",
+        "entity_ids": [
+          "garden",
+          "rosemont",
+          "mndc",
+          "regis"
+        ],
+        "evidence_refs": [
+          "e-asx-social",
+          "e-mndc"
+        ],
+        "reason": "The contemporaneous actor is unnamed; the later named relationship cannot be silently substituted for it.",
+        "next_evidence": "Dated consultation records, agreement scope and relevant rights-holder records, with primary community evidence where available."
+      },
+      {
+        "id": "g-news-date",
+        "question": "What is the verified original publication timestamp of the news article?",
+        "entity_ids": [],
+        "evidence_refs": [
+          "e-news-decision"
+        ],
+        "reason": "The extracted page omitted publication metadata; the cutoff is a disclosed URL-based assumption.",
+        "next_evidence": "Publisher metadata or an archived page showing the original date."
+      }
+    ],
+    "review": {
+      "status": "assistant_reviewed",
+      "reviewer": "Separate assistant /root/bbc_article_pilot; root reconciliation",
+      "reviewed_on": "2026-10-20",
+      "note": "Eight central checks received separate assistant source review with no blocking factual issue found. The DWER licence association was only partially reproduced from search-index material; full cover details, operative scope, legal powers and identities were not independently audited. Publication-date uncertainties and the full-instrument gap remain. See review/regis-independent-review.json and review/release-verification.json. No human approval has been recorded.",
+      "human_approved": false
+    },
+    "controls": {
+      "canonical_record": false,
+      "canonical_writes": false,
+      "published": false,
+      "mcp_activated": false
+    }
+  },
+  "claim_details": [
+    {
+      "claim_id": "c-news",
+      "mode": "announcement",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Article publication date is unverified; the cutoff uses a disclosed URL-date assumption."
+      ],
+      "dates": [],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-beyer",
+      "mode": "identity",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "This is his role in the event account, not a claim about his present office or personal permitting powers."
+      ],
+      "dates": [],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-forecast",
+      "mode": "announcement",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "A forecast and strategic ambition, not achieved production or verified operating mine count."
+      ],
+      "dates": [],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-company",
+      "mode": "announcement",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Announcement date; exact internal decision date unverified."
+      ],
+      "dates": [
+        {
+          "kind": "announcement",
+          "date": {
+            "value": "2024-05-06",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "e-asx-company"
+          ],
+          "note": "Corporate announcement; not an environmental or mining permission."
+        },
+        {
+          "kind": "decision",
+          "date": {
+            "value": null,
+            "precision": "unknown"
+          },
+          "evidence_refs": [
+            "e-asx-company"
+          ],
+          "note": "Exact internal corporate decision day unverified."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-permits",
+      "mode": "reported_action",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Reported status on announcement date; not independently audited."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2024-05-06",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "e-asx-permits"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-tenure",
+      "mode": "identity",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Underlying mine tenure, not a separate development permission."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2024-05-06",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "e-asx-tenure"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-board",
+      "mode": "reported_action",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Retrospective report covering a quarter ending after the cutoff; its exact publication date is unverified. The decision is located in the quarter ending 30 June, with no verified exact day."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2024",
+            "precision": "year"
+          },
+          "evidence_refs": [
+            "e-quarter-board"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-demirs-name",
+      "mode": "identity",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Historical identity only; later successor organisations are not substituted for this actor."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2023-12-01",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "e-rename"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-demirs-remit",
+      "mode": "jurisdiction",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "General remit, not evidence that DEMIRS granted either development an approval; the audit cites the Mining Act 1978 and delegated clearing functions under the Environmental Protection Act 1986."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2024-05",
+            "precision": "month"
+          },
+          "evidence_refs": [
+            "e-oag-mines",
+            "e-rename"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-dwer-remit",
+      "mode": "jurisdiction",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "General remit described by the dated audit; cited laws include the Environmental Protection Act 1986 and Rights in Water and Irrigation Act 1914. The underlying legislative powers were not independently audited."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2022-12-20",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "e-oag-mines"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-dwer-record",
+      "mode": "reported_action",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Index-only evidence; the amendment's substantive scope and original publication date remain unverified. It is not evidence of approval for either named underground development."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2024-04-23",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "e-dwer-amend"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-shire",
+      "mode": "jurisdiction",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Current register context; no dated May 2024 archive or Shire approval of these developments was verified."
+      ],
+      "dates": [],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-mndc",
+      "mode": "identity",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Attributed company evidence; exact agreement date relative to 7 May is unknown. No inference of project consent, statutory power or native-title determination."
+      ],
+      "dates": [],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-distinction",
+      "mode": "analysis",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Existing permissions do not resolve new-development requirements."
+      ],
+      "dates": [
+        {
+          "kind": "reported_event",
+          "date": {
+            "value": "2024-05-06",
+            "precision": "day"
+          },
+          "evidence_refs": [
+            "e-asx-company",
+            "e-asx-permits",
+            "e-quarter-board"
+          ],
+          "note": "Original case's bounded date retained. This label alone does not establish a legal decision, commencement or exercise."
+        }
+      ],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    },
+    {
+      "claim_id": "c-unresolved",
+      "mode": "unknown",
+      "jurisdictions": [],
+      "conditions": [],
+      "qualifiers": [
+        "Missing verification is not evidence that approval, rights or engagement were absent."
+      ],
+      "dates": [],
+      "assessment_note": "Annotation of the preserved reviewed case, not new source research. Unspecified jurisdiction, conditions or dates have not been independently reconstructed."
+    }
+  ],
+  "source_details": [
+    {
+      "source_id": "s-news",
+      "edition": "Regis to develop two underground mines in Western Australia",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Inspected the extracted headline, article body and byline. No publication date was displayed in that text. The dated URL supplies only the disclosed cutoff assumption. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-asx",
+      "edition": "Development approval for two underground mines and underground reserves increase",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Read relevant extracted text from the 59-page ASX-hosted company filing, including its dated cover and JORC appendix; PDF page numbers below are one-based. No independent tenement-register or permit adjudication. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-quarter",
+      "edition": "Regis Resources quarterly report to 30 June 2024",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Inspected extracted company report text, especially p.4. The reporting period ends after the cutoff; exact publication date was not verified. Reporting-period end is not substituted for publication or decision date. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-rename",
+      "edition": "WA Government: New name for department",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Inspected official rename notice, first published 1 December 2023 and shown as updated 24 March 2025. Used for the historical rename and unchanged functions; no archived December 2023 version inspected. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-oag",
+      "edition": "WA Auditor General: Compliance with Mining Environmental Conditions",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Inspected report date and Background discussion identifying regulatory functions and legislation. The report uses the earlier DMIRS name; the rename notice supports continuity into May 2024. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-dwer-amend",
+      "edition": "DWER L8578/2011/1 amendment report, 23 April 2024",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Search-index text exposed the dated cover, holder, ACN, premises, revised-licence decision and delegated signatory. Direct web retrieval failed; a public HTTP fetch returned 403. Substantive amendment scope was not inspected. Report date is not claimed as publication date. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-dwer-register",
+      "edition": "DWER licence register entry L8578/2011/1",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Inspected indexed official register fields identifying the holder, premises and Laverton Shire. The live entry includes amendments through 2026; it is not an archived May 2024 register. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    },
+    {
+      "source_id": "s-sustainability",
+      "edition": "Regis Resources Sustainability Report 2024",
+      "content_date": {
+        "value": null,
+        "precision": "unknown"
+      },
+      "inspection_note": "Inspected extracted FY24 community and agreement sections. Exact publication date was not independently established from the filename or upload directory. The completed-FY24 account is later than the cutoff. Lens 0.2 adds no new online inspection. Publication date is not proof of a mutable page's historical contents.",
+      "artifact": null
+    }
+  ],
+  "local_evidence": [],
+  "connection_details": [
+    {
+      "connection_id": "r-beyer",
+      "mode": "identity",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "r-regis-garden",
+      "mode": "announcement",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "r-regis-rosemont",
+      "mode": "announcement",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "r-board-garden",
+      "mode": "reported_action",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "r-board-rosemont",
+      "mode": "reported_action",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "r-tenure",
+      "mode": "identity",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "r-demirs",
+      "mode": "jurisdiction",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "r-dwer",
+      "mode": "reported_action",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "r-shire",
+      "mode": "jurisdiction",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    },
+    {
+      "connection_id": "r-mndc",
+      "mode": "identity",
+      "note": "Typed from the same cited claim. Original predicate and qualifications remain unchanged; an announcement or proposal is not performance."
+    }
+  ],
+  "coverage": {
+    "status": "not_applicable",
+    "basis": "Short article case; no bounded chapter-end recommendation list identified. This is not a claim of exhaustive source extraction.",
+    "source_id": "s-news",
+    "expected_sections": [],
+    "rows": []
+  },
+  "quantities": [],
+  "calculations": [],
+  "review": {
+    "status": "assistant_reviewed",
+    "reviewer": "Separate assistant lens_v02_regressions",
+    "reviewed_on": "2026-10-20",
+    "content_sha256": "9c6ee5c70baf1f7f75071a9235b02e46c439a18f6a491c31bddc7ada2621e1dd",
+    "scope": [
+      "Bounded annotation and migration review against preserved case/evidence and selected frozen research notes.",
+      "Claim modes, connections, qualifiers, date roles, 39-bullet coverage, quantities and pinned artifacts. Exact receipt: power-map/14-article-lens/v0.2/review/annotation-review.json."
+    ],
+    "limitations": [
+      "Not fresh web research, independent legal/source adjudication, complete historical reconstruction or human P approval.",
+      "Known-case regression checks and hashes do not establish arbitrary semantic truth; original substantive gaps remain.",
+      "Original case review remains historical metadata; this review covers only the stated Lens 0.2 layer."
+    ],
+    "human_approved": false
+  },
+  "controls": {
+    "canonical_record": false,
+    "canonical_writes": false,
+    "published": false,
+    "mcp_activated": false
+  }
+}

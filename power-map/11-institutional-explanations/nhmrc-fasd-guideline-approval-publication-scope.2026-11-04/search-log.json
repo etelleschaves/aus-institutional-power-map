@@ -1,0 +1,239 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:planning.nsw.gov.au Waterloo \"16 March 2021\" \"appointment\"",
+    "site:planningportal.nsw.gov.au Waterloo \"instrument\" \"Secretary\" \"2021\"",
+    "site.nhmrc.gov.au notfound",
+    "site:nhmrc.gov.au \"approved\" \"2025\" \"guidelines\" \"section 14A\""
+  ],
+  "query_calls": 2,
+  "unique_network_tool_calls": 7,
+  "guarded_source_operations": 8,
+  "source_open_or_click_operations": 5,
+  "source_find_operations": 2,
+  "source_screenshot_operations": 1,
+  "unique_original_targets": 5,
+  "readable_primary_publications": 4,
+  "selected_substantive_text_publications": 3,
+  "selected_approver_metadata_publications": 1,
+  "failed_source_requests": [
+    {
+      "url": "https://child-health-research.centre.uq.edu.au/files/11771/Main-guidelines_full-version.pdf",
+      "failure_type": "tool_content_length_limit",
+      "tool_error": "400 Content length is too large: 10485761+",
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "retry_count": 0,
+      "reason": "Original full guideline exceeds tool limit. Do not recover through equivalent routes or imply full approval-scope inspection."
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 1,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "new_unavailable_visual_requests": [
+    {
+      "url": "https://child-health-research.centre.uq.edu.au/files/11772/Main-guidelines_brief-version.pdf",
+      "physical_pdf_page": 2,
+      "zero_based_page": 1,
+      "outcome": "Tool returned citation handle only, no image exposed to assistant for inspection. Text remained readable; no visual/signature verification claimed.",
+      "retry_count": 0,
+      "scope": "No screenshot retry/equivalent visual recovery. Not a new body-source failure or origin denial."
+    }
+  ],
+  "visual_pages_requested": 1,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_portal_or_workpapers_accessed": false,
+  "clinical_advice_or_patient_data": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nt-icac-2018-appointment-public-record-chain.2026-11-04/next-step.json",
+      "sha256": "f84d62335eac85151aadaaacf4eb0488d68d3daccd39a8fd4545ddc7feffa482"
+    },
+    "stops_checked": 122,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://www.nhmrc.gov.au/guidelinesforguidelines/nhmrc-approval/nhmrc-approved-guidelines",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:45:34.450486+00:00",
+        "stops_checked": 122,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Open official NHMRC approval list",
+        "outcome": "Readable HTML342lines; selected2025entries and programme identity. FASD/UQ listed approval24March2025; listing is not signed decision or actual clinical use."
+      },
+      {
+        "url": "https://www.nhmrc.gov.au/about-us/publications/procedures-and-requirements-meeting-nhmrc-standards-clinical-practice-guidelines",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:45:34.450676+00:00",
+        "stops_checked": 122,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Open current2025procedures publication",
+        "outcome": "Readable HTML624lines; selectedL44\u201381 differentiates recommendations from supportingtext,approval from development and eligibility. Current guidance not automatically applicable to earlier2025approval."
+      },
+      {
+        "url": "https://child-health-research.centre.uq.edu.au/fasd-guidelines",
+        "publisher_identity": "NHMRC approval list link14, Australian Guidelines for the Assessment and Diagnosis of FASD; developer University of Queensland, child-health-research.centre.uq.edu.au",
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:45:58.303718+00:00",
+        "stops_checked": 122,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "reason": "Distinct developer guideline linked by official approver, no identity/domain overlap with inherited stopped UQaccreditation Board sources or other held chains; no private portal or copy recovery.",
+        "resolved_URL_postcheck_passed": true,
+        "action": "Follow approver linked UQ guideline developer page",
+        "outcome": "Readable developer page redirected to/fasd-guidelines;L56\u201370 records24March2025CEO approval of recommendations for5years,author/governmentview separation andDepartmentfunding account. No signedapprovaldecision or clinical use checked.",
+        "requested_link_resolved_via_redirect": "https://child-health-research.centre.uq.edu.au/australian-guidelines-assessment-and-diagnosis-fetal-alcohol-spectrum-disorder"
+      },
+      {
+        "url": "https://www.nhmrc.gov.au/about-us/publications/procedures-and-requirements-meeting-nhmrc-standards-clinical-practice-guidelines",
+        "preflight_passed": true,
+        "preflight_type": "earlier_exact_target_preflight_reused_no_separate_pre_request_entry",
+        "at_utc": "2026-11-04T21:45:34.450676+00:00",
+        "record_reconciled_after_request": true,
+        "stops_checked": 122,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find 4 years in previously successful current procedures page",
+        "outcome": "No matching text. No finding of absent approval term or publication date inferred. Target exact preflight already existed before request; separate operation ledger entry was omitted before request and reconciled honestly after."
+      },
+      {
+        "url": "https://www.nhmrc.gov.au/about-us/publications/procedures-and-requirements-meeting-nhmrc-standards-clinical-practice-guidelines",
+        "preflight_passed": true,
+        "preflight_type": "earlier_exact_target_preflight_reused_no_separate_pre_request_entry",
+        "at_utc": "2026-11-04T21:45:34.450676+00:00",
+        "record_reconciled_after_request": true,
+        "stops_checked": 122,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find June in previously successful current procedures page",
+        "outcome": "No matching text. No finding of absent approval term or publication date inferred. Target exact preflight already existed before request; separate operation ledger entry was omitted before request and reconciled honestly after."
+      },
+      {
+        "url": "https://child-health-research.centre.uq.edu.au/files/11772/Main-guidelines_brief-version.pdf",
+        "publisher_identity": "UQ /fasd-guidelines link29, Main guidelines brief version PDF4.2MB",
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:46:28.203839+00:00",
+        "stops_checked": 122,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "reason": "Distinct original publication linked from approver-identified developer; no overlap with held accreditation Board/other sources. Only frontmatter/approval statement planned, no clinical/patient advice or full38.6MBvolume.",
+        "resolved_URL_postcheck_passed": true,
+        "action": "Inspect original developer linked abridged publication frontmatter",
+        "outcome": "Readable16pagePDF,physical2/printed2. Publication13May2025,developerGroup,reportedDepartmentfunding600000/11organisationconsortium/GO2647,CEOapproval24March2025for5years. Approvalstatementreferspages25\u201337,which are not present in16pageabridgement;scope not silently repaired. Clinical criteria/incidentalmembernames not adopted."
+      },
+      {
+        "url": "https://child-health-research.centre.uq.edu.au/files/11772/Main-guidelines_brief-version.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:46:51.030203+00:00",
+        "stops_checked": 122,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Request visual frontmatter check physicalPDF2",
+        "outcome": "Screenshot call returned a citation handle only; no page image was exposed for inspection in this response. No visual review claimed. This is not a new failed body request; visual state recorded separately and no screenshot retry planned."
+      },
+      {
+        "url": "https://child-health-research.centre.uq.edu.au/files/11771/Main-guidelines_full-version.pdf",
+        "publisher_identity": "UQ /fasd-guidelines link28, Main guidelines full version PDF38.6MB",
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:47:03.637673+00:00",
+        "stops_checked": 122,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "reason": "Distinct full version originally linked by developer, not recovery of failed source. One first request only; inspect publication identity and approval scope, not clinical advice. If unreadable stop without alternate recovery.",
+        "resolved_URL_postcheck_passed": true,
+        "action": "First request original full guideline linked by developer",
+        "outcome": "Tool failed to fetch:400contentlengthtoo large10485761+. No full body or authenticated origin HTTP response. Exactfullvolume/equivalentrecovery stopped, no alternate host/range/compressed/format/copy requests."
+      }
+    ],
+    "separate_pre_request_entries": 6,
+    "reused_target_entries_reconciled_after": 2
+  },
+  "preflight_recording_limitation": "Two successful-current-guidance finds reused the earlier exact-target preflight,without separate ledger entries before those requests. Reconciled after with the actual earlier timestamp and explicit type;no newly invented pre-request timestamp or claim all8had distinct contemporaneous entries. No stopped or failed target was retried.",
+  "coverage": "Four exploratory queries in two calls:twoWaterloo metadata searches found no new original instrument;twoNHMRCqueries included one malformed query with no evidentiary use. NHMRC then8sourceoperations in5calls(5open/click,2find,1screenshot);7totalnetworkcalls. Five canonical target identities,4readable/1failedfullvolume. Three publisher-identity preflights/resolved postchecks;3exact entries and2earlier-target-check reuses. No full Gazette/archive/clinical review.",
+  "Waterloo_prescreen": {
+    "metadata_queries": 2,
+    "new_original_instrument_located": false,
+    "source_documents_requested": 0,
+    "rights_held_references": 34,
+    "access_method_held_references": 5,
+    "retained_references": 7,
+    "source_dispositions_mutated": false,
+    "case_holds_released": false,
+    "outreach": false,
+    "scope": "No new permissible instrument lead within2queries. Existing34rights/5accessmethodholds retained;no permission-held text inspected or old search recovered."
+  },
+  "not_opened": [
+    "Waterloo34rights-held/5access-method-held source content,originalappointment/delegation,adoptedDesignGuide or permissionterms;no unchanged blocked route retried.",
+    "NHMRC original signed CEO approval/delegation,full approved recommendation set,exact applicable historical Act/Regulations/procedures,firstoperative date,renewal/suspension/currentstatus.",
+    "Original GO2647award/agreement/recipientobligations or paymentrecords;no private patient records,individualdiagnosis,clinical recommendations,actual use,outcomes or causal assessment.",
+    "UQ38.6MBfullvolume beyond failedfirstrequest;no alternativehost,range,compression,format,cache,archive or copy recovery. No sourcebytes saved or inspectedvisualpage.",
+    "UQimplementation/evaluation andtechnicalreports are new linked leads,not inspected. No promises or report titles equated to actual implementation."
+  ],
+  "result": "Six qualified approval/authorship/funding/date/scope findings. Exact approval-range mapping and historical procedural/legal framework unresolved. Full-volume technical stop and citation-only uninspectable screenshot preserved."
+}

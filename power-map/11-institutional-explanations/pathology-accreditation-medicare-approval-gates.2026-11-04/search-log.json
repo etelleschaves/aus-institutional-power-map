@@ -1,0 +1,153 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site.health.gov.au pathology laboratory accreditation NATA approved pathology laboratory Medicare",
+    "site.nata.com.au pathology accreditation Minister approval Medicare RCPA"
+  ],
+  "query_calls": 1,
+  "unique_primary_targets": 5,
+  "readable_primary_publications": 5,
+  "guarded_source_operations": 7,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "technical_failed_request_attempts": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/accc-2025-cyclone-monitoring-methods.2026-11-04/next-step.json",
+      "sha256": "829c913bb6595303fbfdb99e62e7397087afd0b8be98ac01def7bbf18c2a9250"
+    },
+    "stops_checked": 100,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://nata.com.au/accreditation/medical-laboratory-accreditation-iso-15189/",
+        "action": "Read distinct public technical-assessment/government-approval/claiming or exception guidance",
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:33:59.330361+00:00",
+        "outcome": "Readable public primary HTML returned;no source failure/access denial."
+      },
+      {
+        "url": "https://www.servicesaustralia.gov.au/accredited-pathology-laboratories?context=20",
+        "action": "Read distinct public technical-assessment/government-approval/claiming or exception guidance",
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:33:59.330691+00:00",
+        "outcome": "Readable public primary HTML returned;no source failure/access denial."
+      },
+      {
+        "url": "https://www.servicesaustralia.gov.au/pathology-services-for-health-professionals?context=20",
+        "action": "Read distinct public technical-assessment/government-approval/claiming or exception guidance",
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:33:59.330692+00:00",
+        "outcome": "Readable public primary HTML returned;no source failure/access denial."
+      },
+      {
+        "url": "https://www.safetyandquality.gov.au/accreditation/national-pathology-accreditation-scheme",
+        "action": "Read distinct public technical-assessment/government-approval/claiming or exception guidance",
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:33:59.330693+00:00",
+        "outcome": "Readable public primary HTML returned;no source failure/access denial."
+      },
+      {
+        "url": "https://www9.health.gov.au/mbs/fullDisplay.cfm?q=PN.8.2&qt=noteID&type=note",
+        "action": "Read distinct public technical-assessment/government-approval/claiming or exception guidance",
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:33:59.330694+00:00",
+        "outcome": "Readable public primary HTML returned;no source failure/access denial."
+      },
+      {
+        "url": "https://nata.com.au/accreditation/medical-laboratory-accreditation-iso-15189/",
+        "action": "Read NATAassessment/programme and standards-version account",
+        "reader_line_requested": 196,
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "outcome": "Readable remaining public body text;roles,standards and programme process described,not original statutory grant or individual case."
+      },
+      {
+        "url": "https://www.safetyandquality.gov.au/accreditation/national-pathology-accreditation-scheme",
+        "action": "Read Commissionstandards/accreditation/Medicare-role account",
+        "reader_line_requested": 200,
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "outcome": "Readable remaining public body text;roles,standards and programme process described,not original statutory grant or individual case."
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Two queries in one call,five public primary HTMLopens plus two body-text followups. NATAprogramme,Services AustraliaAPL/overview,CommissionNPAS and MBSnotePN.8.2. No original statute/Principles/fee-repeal/appointment,paid standards or individual case.",
+  "not_opened": [
+    "HPOS/NATAportal,patient/providerprivate records,actual laboratory certificate/report/approval/claim/payment,application/upload/contact/payment/FOI/request forms or private systems.",
+    "Original HealthInsuranceAct/2017Principles,fee-repeal/history,inspection designation/exception,individual ministerial appointments/delegations,full ISO/NPAACstandards not read.",
+    "Search-onlybrochure,RCPA,olderALRC,other accreditation schemes and individual directory entries not accepted as additional evidence.",
+    "Public bank-payment details and NPAACmember names returned incidentally,not used/reproduced. No stopped medical-board/other-source recovery,source bytes/hash/archive,visual audit or external action."
+  ],
+  "result": "Eight bounded research conclusions for a distinct professional assessment/Medicare approval mechanism. Fee-description conflict and inspection exception retained,not legally resolved. No new failure/stop,retry/private access;prior holds/gaps/BEECuncertainty preserved."
+}

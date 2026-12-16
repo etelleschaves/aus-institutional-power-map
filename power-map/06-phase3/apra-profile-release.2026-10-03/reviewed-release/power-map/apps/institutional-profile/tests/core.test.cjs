@@ -1,0 +1,8 @@
+const test = require("node:test"), assert = require("node:assert/strict");
+const {filterNotices, shortDate, money, safeExternalURL, safeNotePath} = require("../core.js");
+const model = require("../data/apra-profile.v0.1.0.json");
+test("empty search preserves all ten records without mutation", () => {const before=JSON.stringify(model);assert.equal(filterNotices(model.procurement.notices,"").length,10);assert.equal(JSON.stringify(model),before);});
+test("CN, supplier, category and description searches compose", () => {for(const n of model.procurement.notices){assert.deepEqual(filterNotices(model.procurement.notices,n.notice_id),[n]);assert(filterNotices(model.procurement.notices,n.supplier.name).includes(n));}assert.equal(filterNotices(model.procurement.notices,"not-a-real-notice").length,0);});
+test("null dates remain unknown and money is explicitly currency",()=>{assert.equal(shortDate(null),"Not recorded");assert.equal(shortDate("2021-08-06"),"6 Aug 2021");assert.equal(money("1234.50"),"$1,234.50");});
+test("URL handling rejects executable links and user-info lookalikes",()=>{for(const u of ["javascript:alert(1)","https://evil@example.com","http://example.com","file:///etc/passwd"]){assert.equal(safeExternalURL(u),null);}assert.equal(safeExternalURL("https://apra.gov.au/example"),"https://apra.gov.au/example");});
+test("local canonical-note paths cannot escape their fixed subtree",()=>{assert(safeNotePath(model.organisation.record.note_path));for(const p of ["../../../../etc/passwd","../../07-obsidian/generated/entities/../../private.md","https://example.com/a.md"]){assert.equal(safeNotePath(p),null);}});

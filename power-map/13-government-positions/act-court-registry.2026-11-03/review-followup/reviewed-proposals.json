@@ -1,0 +1,193 @@
+{
+  "document_type": "act_research_review_successor",
+  "recorded_on": "2026-11-03",
+  "status": "pending_user_research_acceptance",
+  "review_actor": "preparing_assistant",
+  "independent_review": false,
+  "human_approval": false,
+  "change_scope": "Separate analyst modelling recommendations from their declared statutory basis. Correct ACT1/ACT2 derived metadata without changing the three exact recommendation statements, evidence scopes, alternatives or substantive gaps. The common separation is also explicit for ACT3; its statutory basis remains declared. This is a local research format, not a canonical schema change.",
+  "original_findings": {
+    "path": "power-map/13-government-positions/act-court-registry.2026-11-03/findings.json",
+    "sha256": "c9a63de6c7fc8ad60f7f8e741ebb85a2d2be844839b5d6d2dfcdda73b691de81"
+  },
+  "proposals": [
+    {
+      "id": "ACT1",
+      "position_ids": [
+        "gpo-0348",
+        "gpo-0382"
+      ],
+      "proposed_disposition": "concurrent_capacity",
+      "review_status": "proposed",
+      "statement": "Model Chief Coroner as a statutory concurrent capacity attached to occupancy of Chief Magistrate; retain distinct role descriptions without a name-based merge.",
+      "alternatives": [
+        "Separate descriptions are useful, but treating the titles as evidence of independently staffed posts is unsupported.",
+        "A single merged catalogue office would discard the court-specific capacity distinction."
+      ],
+      "limitations": [
+        "No holder, oath compliance, acting arrangement or observed judicial act established.",
+        "The three Coroners Act editions support a bounded text comparison, not the entire office lifecycle."
+      ],
+      "gap_ids": [
+        "ACT-G1",
+        "ACT-G4"
+      ],
+      "record_kind": "analyst_research_recommendation",
+      "original_assertion_type": "derived",
+      "canonical_assertion_type": null,
+      "statutory_basis": {
+        "assertion_type": "declared",
+        "statement": "Section 6 supplies the link; no separate coronial appointment is specified for that pairing. The Chief Magistrate appointment originates under Magistrates Court Act s7.",
+        "evidence": [
+          {
+            "source_id": "ACT-S2",
+            "locator": "s6, printed p8"
+          },
+          {
+            "source_id": "ACT-S3",
+            "locator": "s6, printed p8"
+          },
+          {
+            "source_id": "ACT-S4",
+            "locator": "s6, printed p8"
+          },
+          {
+            "source_id": "ACT-S6",
+            "locator": "s7, printed p5"
+          }
+        ],
+        "review_status": "proposed"
+      },
+      "original_pointer": "/findings/0",
+      "source_reference": {
+        "path": "power-map/13-government-positions/act-court-registry.2026-11-03/findings.json",
+        "sha256": "c9a63de6c7fc8ad60f7f8e741ebb85a2d2be844839b5d6d2dfcdda73b691de81"
+      },
+      "accepted": false,
+      "applied": false
+    },
+    {
+      "id": "ACT2",
+      "position_ids": [
+        "gpo-0349",
+        "gpo-0383"
+      ],
+      "proposed_disposition": "concurrent_capacity",
+      "review_status": "proposed",
+      "statement": "Treat the coronial registrar description as a statutory concurrent capacity of the Magistrates Court registrar; reassess the existing organisational-job classification separately.",
+      "alternatives": [
+        "Two source labels do not prove two separately staffed registries.",
+        "The existing job label alone misses the statutory appointment basis; this packet does not silently recode it."
+      ],
+      "limitations": [
+        "No canonical classification, capacity field, holder or appointment interval applied.",
+        "Registrar, deputy registrar and deputy coroner remain different capacities."
+      ],
+      "gap_ids": [
+        "ACT-G1",
+        "ACT-G4"
+      ],
+      "record_kind": "analyst_research_recommendation",
+      "original_assertion_type": "derived",
+      "canonical_assertion_type": null,
+      "statutory_basis": {
+        "assertion_type": "declared",
+        "statement": "Coroners Act s11(1) supplies the link. Magistrates Court Act s9(1) provides ministerial appointment of the underlying registrar.",
+        "evidence": [
+          {
+            "source_id": "ACT-S2",
+            "locator": "s11(1), printed p10"
+          },
+          {
+            "source_id": "ACT-S3",
+            "locator": "s11(1), printed p10"
+          },
+          {
+            "source_id": "ACT-S4",
+            "locator": "s11(1), printed p10"
+          },
+          {
+            "source_id": "ACT-S6",
+            "locator": "s9(1), printed p10"
+          }
+        ],
+        "review_status": "proposed"
+      },
+      "original_pointer": "/findings/1",
+      "source_reference": {
+        "path": "power-map/13-government-positions/act-court-registry.2026-11-03/findings.json",
+        "sha256": "c9a63de6c7fc8ad60f7f8e741ebb85a2d2be844839b5d6d2dfcdda73b691de81"
+      },
+      "accepted": false,
+      "applied": false
+    },
+    {
+      "id": "ACT3",
+      "position_ids": [
+        "gpo-0349",
+        "gpo-0383"
+      ],
+      "proposed_disposition": "conditional_authority_with_unresolved_exercise",
+      "review_status": "proposed",
+      "statement": "Record a bounded coronial deputy-registrar appointment mechanism; leave actual exercise unresolved.",
+      "alternatives": [
+        "An automatic capacity link under s11(2) does not prove a discretionary s11(3) appointment.",
+        "NI2024-323 is a Chief Magistrate jurisdiction authorisation, not the sought registrar appointment.",
+        "NI2019-766 is an Executive deputy-coroner appointment, not a deputy-registrar appointment."
+      ],
+      "limitations": [
+        "No public s11(3) exercise record found in the documented search; no inference that none exists or that the power was unused.",
+        "The dictionary includes deputies within registrar. Which actors may use s11(3), and applicable general appointment rules, require further construction before asserting an exhaustive actor or form requirement."
+      ],
+      "gap_ids": [
+        "ACT-G2",
+        "ACT-G3",
+        "ACT-G4"
+      ],
+      "record_kind": "analyst_research_recommendation",
+      "original_assertion_type": "declared",
+      "canonical_assertion_type": null,
+      "statutory_basis": {
+        "assertion_type": "declared",
+        "statement": "Section 11(2) automatically links Magistrates Court deputies to coronial deputy capacity. Separately, s11(3) permits coronial deputies considered necessary for the Act.",
+        "evidence": [
+          {
+            "source_id": "ACT-S2",
+            "locator": "s11(2)-(3), printed p10; dictionary registrar, printed p82"
+          },
+          {
+            "source_id": "ACT-S3",
+            "locator": "s11(2)-(3), printed p10"
+          },
+          {
+            "source_id": "ACT-S4",
+            "locator": "s11(2)-(3), printed p10"
+          }
+        ],
+        "review_status": "proposed"
+      },
+      "original_pointer": "/findings/2",
+      "source_reference": {
+        "path": "power-map/13-government-positions/act-court-registry.2026-11-03/findings.json",
+        "sha256": "c9a63de6c7fc8ad60f7f8e741ebb85a2d2be844839b5d6d2dfcdda73b691de81"
+      },
+      "accepted": false,
+      "applied": false
+    }
+  ],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "canonical_changes": false,
+  "catalogue_changes": false
+}

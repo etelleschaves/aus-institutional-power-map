@@ -1,0 +1,202 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:dcceew.gov.au \"ANZRP\" \"annual report\" \"2023-24\" \"audit\"",
+    "site:dcceew.gov.au \"co-regulatory arrangement annual reports\" \"2023\"",
+    "site:dcceew.gov.au NTCRS \"independent\" \"assurance\"",
+    "site:dcceew.gov.au \"co-regulatory\" \"audit report\" \"opinion\"",
+    "\"NTCRS\" \"independent audit report\"",
+    "\"NTCRS\" \"independent auditor\" \"opinion\"",
+    "site:anzrp.com.au \"audit\" \"financial statements\""
+  ],
+  "query_calls": 3,
+  "unique_network_tool_calls": 8,
+  "guarded_source_operations": 7,
+  "source_open_or_click_operations": 4,
+  "source_find_operations": 3,
+  "unique_original_targets": 3,
+  "readable_primary_publications": 2,
+  "selected_substantive_text_publications": 1,
+  "metadata_only_publications": 1,
+  "unread_failed_targets": 1,
+  "failed_source_requests": [
+    {
+      "url": "https://acncpubfilesprodstorage.blob.core.windows.net/public/377eb79b-38af-e811-a963-000d3ad24077-6f0da70b-2e62-46a8-8b8c-c2d71a7d872f-Financial%20Report-345d51bf-44b0-e811-a963-000d3ad24077-150630_Financials_with_Auditors_report_-_FINAL_SIGNED.pdf",
+      "failure_type": "tool_inaccessible_no_status",
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "entity_or_opinion_verified": false,
+      "reason": "Search-identified possiblefinancialauditPDFunread,toolinaccessible;noidentity/NTCRSarrangementmatchclaimed. No alternateformat/encoding/cache/registrycopy recovery.",
+      "retry_count": 0
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 1,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "new_unavailable_visual_requests": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_portal_or_workpapers_accessed": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/ntcrs-historical-2021-transition-commencement-boundaries.2026-11-04/next-step.json",
+      "sha256": "74e7f09ba3557984381e5dd9fa4483ea79728062d6149d499d4968469033abf5"
+    },
+    "stops_checked": 120,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://www.dcceew.gov.au/environment/protection/waste/publications/australia-and-nz-recycling-platform-annual-report-2023-24",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T18:26:58.604864+00:00",
+        "stops_checked": 120,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect official ANZRP2023-24report landing page",
+        "outcome": "Readable originalHTML:2024publication,ANZRP,period1July2023-30June2024;PDF2.6MBlink2andDOCXlink3identified. Annualreportlandingaloneisnotauditopinion."
+      },
+      {
+        "url": "https://www.dcceew.gov.au/sites/default/files/documents/anzrp-annual-report-2024.pdf",
+        "action": "Publisher identity preflight before original2023-24ANZRPpdf",
+        "publisher_page": "https://www.dcceew.gov.au/environment/protection/waste/publications/australia-and-nz-recycling-platform-annual-report-2023-24",
+        "link_id": 2,
+        "expected_identity": "Official-hosted ANZRP2023-24annualreport PDF2.6MB,not any stopped source/recovery",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T18:27:14.418357+00:00",
+        "stops_checked": 120,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Readable38pageoriginalANZRPannualreport2023-24,publication30October2024stated;identity,selectedmanagement/recyclingtextread. Noindependentopinionestablishedfromlandingorinitialselectedpages."
+      },
+      {
+        "url": "https://www.dcceew.gov.au/sites/default/files/documents/anzrp-annual-report-2024.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T18:27:34.775687+00:00",
+        "stops_checked": 120,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find auditor in ANZRPannualreport",
+        "outcome": "Selectedreportertext namesERMrecycleraudits anddescribesprotocol/cadence;not ERMsignedopinion or fullauditworkpapers."
+      },
+      {
+        "url": "https://www.dcceew.gov.au/sites/default/files/documents/anzrp-annual-report-2024.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T18:27:34.775845+00:00",
+        "stops_checked": 120,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find opinion in ANZRPannualreport",
+        "outcome": "No matchingtext;limitedreadertextsearch,notproofnoindependentauditexists."
+      },
+      {
+        "url": "https://www.dcceew.gov.au/sites/default/files/documents/anzrp-annual-report-2024.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T18:27:34.775906+00:00",
+        "stops_checked": 120,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find audit in ANZRPannualreport",
+        "outcome": "Selectedmanagementaccount ofcollection/logistics/recycleraudits,monitoringandcorrectiveactionsread;noindependent statutoryannualperformanceassuranceopinion established."
+      },
+      {
+        "url": "https://acncpubfilesprodstorage.blob.core.windows.net/public/377eb79b-38af-e811-a963-000d3ad24077-6f0da70b-2e62-46a8-8b8c-c2d71a7d872f-Financial%20Report-345d51bf-44b0-e811-a963-000d3ad24077-150630_Financials_with_Auditors_report_-_FINAL_SIGNED.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T20:37:24.015546+00:00",
+        "stops_checked": 120,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect search-identified possible2015financial/auditorreport;entityunknownbeforeaccess",
+        "outcome": "Tool reports URLnotaccessible;no body,entity,date,opinionororiginHTTPstatusverified. Exacttargetandencoding/copyrecoveryare stopped,noretry. NotattributedtoANZRPandnotexcludedRSLartifact."
+      },
+      {
+        "url": "https://www.dcceew.gov.au/sites/default/files/documents/anzrp-annual-report-2024.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T20:38:12.441292+00:00",
+        "stops_checked": 120,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect selected2023-24recycling/credit/recovery/access narrative",
+        "current_task_failed_targets_checked": 1,
+        "outcome": "ExistingoriginalPDFreadable;physicalp13recycling19574tonnes,priorcredit3241towards22815target,material16387/83.72percentand90notreached. Physicalp15-17sites/accessnarrativeinspected. Managementclaims,not independentopinion,currentcomplianceor nationaloutcomes. Nochart/tablevisualmappingaccepted."
+      }
+    ]
+  },
+  "reconnection_reconciliation": {
+    "ledger_ops_before_resume": 5,
+    "pending_ops_before_resume": 0,
+    "last_candidate_preflight_append_persisted": false,
+    "packet_directory_existed": false,
+    "handover163_outputs_existed": false,
+    "candidate_was_not_requested_before_disconnect": true,
+    "candidate_preflight_then_requested_once_after_reconciliation": true
+  },
+  "coverage": "Sevenqueries/threecalls;7guardedoperations(4open/click,3find),8webcalls.3identities:landingmetadata,38pageannualselectedtext,unreadentityunknowncandidate.1publisheridentity/exactpostcheck,6exactpreflights.5opspersistedbeforedisconnect,nocandidateappend/request;reconciledbeforeonecandidateattempt/lastsuccessfulannualread.Secondwriteinterruptionleftnobuilder/packet,absencecheckedbefore replay.Nofailedrequestrepeated.",
+  "not_opened": [
+    "SignedindependentannualNTCRSperformanceopinion,originalERMreports/engagement,assurancecriteria/qualification/materiality/workpapersandactualclosuresnotestablished.",
+    "Failedcandidateentity/period/opinionunverified,noformat/encoding/cache/archive/registrycopyrecovery.NoexcludedRSLartifact/validatoraccess.",
+    "Otheroperator/department/member/councilfinancialreports/search-onlyresultsnotadoptedasschemearrangementperformanceaudits.",
+    "OriginalLCA/applicable2023-24law/credits/exceptions/regulatordisposition/rawdata/sourcechartsnotaudited.Noarchive/visual/private/externalaction."
+  ],
+  "result": "Boundedcheckcompletewithindependentassurancegap,notfinishedopinionreview;8qualifiedoperator/search/arithmeticfindings,candidate technicalstop121,noother topic."
+}

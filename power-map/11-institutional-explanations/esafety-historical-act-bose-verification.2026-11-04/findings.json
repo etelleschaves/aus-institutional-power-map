@@ -1,0 +1,91 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "16",
+    "25"
+  ],
+  "bounded_question": "Can permissible primary Register records independently establish the historical Online Safety Act and BOSE text applicable to the eSafety-X notice and response in February-March2023?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_findings_ref": {
+    "path": "power-map/11-institutional-explanations/esafety-x-reporting-review-consent-penalty.2026-11-04/findings.json",
+    "sha256": "cb04d5f33466ead0adb0f73eb99a0027aff1c285782016418e6e86a2e6eb4c45"
+  },
+  "rows": [
+    {
+      "id": "HL1",
+      "finding": "The original Act record does not establish the edition applicable to the 2023 notice.",
+      "anchor_ids": [
+        "original-act-range"
+      ],
+      "qualification": "The displayed original-version range ends22January2022. Title-level status and a table of contents do not establish the law at22February or29March2023.",
+      "claim_type": "temporal_metadata_limit"
+    },
+    {
+      "id": "HL2",
+      "finding": "The accessible Act page contains selected headings, not independently inspected provision bodies.",
+      "anchor_ids": [
+        "original-act-shell"
+      ],
+      "qualification": "Do not upgrade prior Court-described ss45/46,56/57,162 or a delegation heading into independently verified historic statutory content, penalty maxima, commencement or actual delegation.",
+      "claim_type": "source_depth_limit"
+    },
+    {
+      "id": "HL3",
+      "finding": "Three requested Register targets were technically unavailable and are stopped.",
+      "anchor_ids": [
+        "act-history-gap",
+        "bose-history-gap",
+        "bose-original-gap"
+      ],
+      "qualification": "One request each, no HTTP status established. The failed version-history pages and original BOSE text were not recovered through other routes. This is access coverage, not evidence that legislation did not exist or a power was not exercised.",
+      "claim_type": "bounded_search_result"
+    },
+    {
+      "id": "HL4",
+      "finding": "Historical Act/BOSE applicability, provisions and amendment/commencement coverage remain unverified.",
+      "anchor_ids": [
+        "original-act-range",
+        "act-history-gap",
+        "bose-history-gap",
+        "bose-original-gap"
+      ],
+      "qualification": "No original determination date/commencement, expectations scope or unchangedness through notice/response/contravention-end dates established. Search snippets/current text/later guidance are not substitutes. No notice, service, delegation, merger, appeal, payment or outcome finding added.",
+      "claim_type": "unresolved_historical_verification"
+    },
+    {
+      "id": "HL5",
+      "finding": "Recommendation: retain the prior study as Court-described authority and preserve the independent historical-law gap.",
+      "anchor_ids": [
+        "original-act-range",
+        "original-act-shell",
+        "act-history-gap",
+        "bose-history-gap",
+        "bose-original-gap"
+      ],
+      "qualification": "Assistant mode2 research decision on source limits only. No legal validation, policy adoption, canonical application, hold release or assertion of invalid notice. Integrate and stop this chain pending a new permissible primary lead.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "temporal_scope": {
+    "case_notice": "2023-02-22",
+    "case_response_deadline": "2023-03-29",
+    "case_contravention_end": "2023-05-05",
+    "read_original_version_start": "2021-07-23",
+    "read_original_version_end": "2022-01-22",
+    "original_version_covers_case_dates": false
+  },
+  "stage_boundaries": {
+    "historical_Act_provision_bodies_verified": false,
+    "historical_BOSE_provision_bodies_verified": false,
+    "applicable_2023_editions_established": false,
+    "commencement_amendment_or_unchangedness_verified": false,
+    "actual_notice_service_delegation_merger_instruments_verified": false,
+    "appeal_recovered_or_restricted_annexures_accessed": false,
+    "payment_or_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

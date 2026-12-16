@@ -1,0 +1,73 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-12",
+  "status": "research_authorized_decisions_pending",
+  "authorization": "User said continue after the recommended bounded joint/intergovernmental and inquiry pilot. Research and recommendations only; new admissions return for approval.",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "family": "joint_inquiry",
+  "coverage_domain": "boards",
+  "research_targets": [
+    {
+      "id": "ji-context-national-cabinet",
+      "label": "National Cabinet",
+      "kind": "intergovernmental_forum"
+    },
+    {
+      "id": "ji-context-basin-council",
+      "label": "Murray–Darling Basin Ministerial Council",
+      "kind": "intergovernmental_council"
+    },
+    {
+      "id": "ji-context-robodebt",
+      "label": "Royal Commission into the Robodebt Scheme",
+      "kind": "commonwealth_royal_commission"
+    },
+    {
+      "id": "ji-context-covid",
+      "label": "Commonwealth Government COVID-19 Response Inquiry",
+      "kind": "commonwealth_non_royal_inquiry"
+    }
+  ],
+  "maximum_contexts": 4,
+  "maximum_candidates_per_context": 3,
+  "selection_rule": "Purposive contrast of two intergovernmental arrangements and two historical Commonwealth inquiries. Up to three role classes per setting, no admission quota. Only selected explicit class/title occurrences, not whole bodies, staffing establishments or a national census.",
+  "source_universe_rule": "One official HTML page per universe; explicitly delimit selected role/class phrases and reconcile each selected occurrence once. Supporting pages are controls, not extra offices. Roster size does not establish independent positions or capacities.",
+  "jurisdiction_rule": "AU means Commonwealth, not all Australia. AUS is only a national scope container, not an office-bearing government. Joint contexts remain research-only with null catalogue jurisdiction unless a separate reviewed model supports them; hosting, funding, chairing or secretariat support does not assign Commonwealth ownership.",
+  "lifecycle_rule": "Inquiry establishment, report deadlines/delivery/publication and source updates are distinct observations, not individual office validity. Historic descriptions do not certify a current establishment or legal termination.",
+  "exclusions": [
+    "Holder names and personal biographical prose",
+    "Numbered seats or roster-derived headcounts",
+    "Military justice, territorial administration and special statutory administrators in this pilot",
+    "Authority, appointment, reporting, employment or intergovernmental graph edges",
+    "New jurisdiction nodes, aliases, legal identity and continuity decisions",
+    "Email, outreach and MCP deployment"
+  ],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 672,
+    "new_position_ids_allocated": false,
+    "population_applied": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-17T13:10:29Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission claim review on 17 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-a843170bca5851d28e8aeaa9064cff0f",
+  "batch_type": "claim_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 2
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "claim_id": "clm-ee8e9e1dc2765bc4bd854cf556d3d3ad",
+      "claimant_id": "ent-eb7c045e72215735a1e4e4734ed254be",
+      "component_id": "cmp-3af608d9df725bbcbc90a36d7fb837ed",
+      "expected_candidate_sha256": "7f7f9d8f2464574e49a25985c40a920b07a17d017e1232fd1eca27e51116ed6b",
+      "queue_item_id": "rev-2d2b6af166eb59688bc90974a6bd8c11",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:aic:emerging-alternative-assets",
+      "source_record_id": "srec-6dc0c96cf4ab52a79e5d00251b7274a5",
+      "submission_event_id": "evt-e1974b35c38e58ddb20c47519b77fb42"
+    },
+    {
+      "action": "create",
+      "claim_id": "clm-446bb03da72b5075b492bf78a66f6e4e",
+      "claimant_id": "ent-eb7c045e72215735a1e4e4734ed254be",
+      "component_id": "cmp-4c4cafb9968e5af997cc3e80edc18db0",
+      "expected_candidate_sha256": "7db61c00acbc7da88c3d4d3fe36f9612feb02015ccced8cfe977063bd0f64ff5",
+      "queue_item_id": "rev-5108ecca120558a795876d5ede5d489d",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:aic:risk-adjusted-returns",
+      "source_record_id": "srec-2ad8f864432f587e8d046919b97771f8",
+      "submission_event_id": "evt-e1974b35c38e58ddb20c47519b77fb42"
+    }
+  ],
+  "generated_at": "2026-09-16T18:36:00Z",
+  "ingest_run_id": "run-f70db9c08aa35f9db53a802a79c718f5",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_claims": [],
+    "expected_open_item_count": 2,
+    "held_decision_count": 0
+  },
+  "scope_id": "aic-performance-test-submission-2026",
+  "status": "approved"
+}

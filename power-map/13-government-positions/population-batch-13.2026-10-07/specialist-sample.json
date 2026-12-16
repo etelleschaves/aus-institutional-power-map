@@ -1,0 +1,779 @@
+{
+  "sample_id": "state-territory-specialist-courts-batch-09",
+  "observed_on": "2026-10-05",
+  "universe_status": "bounded_category_selection_not_exhaustive",
+  "selection_rule": "Four analytical research categories per state/territory: intermediate court, coronial leadership, children's/youth jurisdiction and one land/environment pathway. At most one distinct leadership description and one senior registry description per selection. Categories are not an exhaustive court universe; deferral is not absence.",
+  "jurisdiction_ids": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "ACT",
+    "NT"
+  ],
+  "categories": [
+    "intermediate_court",
+    "coroners_court",
+    "childrens_court",
+    "land_environment"
+  ],
+  "national_completion_percentage": null,
+  "jurisdiction_completeness": "unknown",
+  "rows": [
+    {
+      "row_id": "scs-0001",
+      "institution_key": "nsw_intermediate_court",
+      "label": "District Court of New South Wales",
+      "jurisdiction_id": "NSW",
+      "category": "intermediate_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-nsw-district-about",
+        "b9-east-nsw-district-roles"
+      ],
+      "context_ids": [
+        "gpb-0176"
+      ],
+      "position_ids": [
+        "gpo-0358",
+        "gpo-0359"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Bounded court context only; no autonomous legal-entity or legal singleton-capacity conclusion.",
+        "Judicial Registrar, ordinary judicial seats, regional registry heads and deputies remain unpopulated; the Principal Registrar evidence specifies Sydney.",
+        "2025 page updates do not verify the current establishment or occupancy."
+      ]
+    },
+    {
+      "row_id": "scs-0002",
+      "institution_key": "nsw_coroners_court",
+      "label": "Coroners Court of New South Wales",
+      "jurisdiction_id": "NSW",
+      "category": "coroners_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-nsw-coroners-about-attempt",
+        "b9-east-nsw-coroners-roles"
+      ],
+      "context_ids": [
+        "gpb-0177"
+      ],
+      "position_ids": [
+        "gpo-0360"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Specialist coronial context, not a separate generic Local Court magistrate or a legal-entity-independence assertion.",
+        "No separately scoped senior registry job was verified in this bounded HTML pass; deputy and regional coroners remain unpopulated.",
+        "The failed about-us route is preserved as an access limitation; the readable role page was updated 2026-06-08, not independently current-establishment verified."
+      ]
+    },
+    {
+      "row_id": "scs-0003",
+      "institution_key": "nsw_childrens_court",
+      "label": "Children's Court of New South Wales",
+      "jurisdiction_id": "NSW",
+      "category": "childrens_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-nsw-childrens-about-attempt",
+        "b9-east-nsw-childrens-structure"
+      ],
+      "context_ids": [
+        "gpb-0178"
+      ],
+      "position_ids": [
+        "gpo-0361"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Specialist court context includes shared judicial and local-registry arrangements; no separate autonomous legal entity or holder linkage is inferred.",
+        "The source explicitly describes a Registrar for each registry; no court-wide senior registry singleton is invented, and local registrars/Children's Registrars remain unpopulated.",
+        "Current establishment is unverified despite the 2026-03-27 page update; failed about-us retrieval is retained."
+      ]
+    },
+    {
+      "row_id": "scs-0004",
+      "institution_key": "nsw_land_environment",
+      "label": "Land and Environment Court of New South Wales",
+      "jurisdiction_id": "NSW",
+      "category": "land_environment",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-nsw-land-environment-roles"
+      ],
+      "context_ids": [
+        "gpb-0179"
+      ],
+      "position_ids": [
+        "gpo-0362",
+        "gpo-0363"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Named specialist court is the bounded context, not a complete land/environment field or legal-entity classification.",
+        "Commissioners, ordinary judges, senior deputy registrars and case-type roles remain unpopulated; generic Registrar has not been upgraded to Principal Registrar.",
+        "The page was updated 2026-08-10 but contains older departmental terminology; current establishment is unverified."
+      ]
+    },
+    {
+      "row_id": "scs-0005",
+      "institution_key": "vic_intermediate_court",
+      "label": "County Court of Victoria",
+      "jurisdiction_id": "VIC",
+      "category": "intermediate_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-vic-county-attempt",
+        "b9-east-vic-csv-heads"
+      ],
+      "context_ids": [
+        "gpb-0180"
+      ],
+      "position_ids": [
+        "gpo-0364"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Intermediate-court context only, not legal-entity certification or an extra Courts Council membership position.",
+        "County Court homepage was unavailable; Court Services Victoria supplies readable head-label evidence. No senior registry job was verified in this bounded HTML pass.",
+        "The shared governance page was updated 2026-02-02; current establishment and ordinary judges/deputies remain unverified and unpopulated."
+      ]
+    },
+    {
+      "row_id": "scs-0006",
+      "institution_key": "vic_coroners_court",
+      "label": "Coroners Court of Victoria",
+      "jurisdiction_id": "VIC",
+      "category": "coroners_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-vic-csv-heads",
+        "b9-east-vic-coroners-people"
+      ],
+      "context_ids": [
+        "gpb-0181"
+      ],
+      "position_ids": [
+        "gpo-0365"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Specialist coronial context does not establish a separate holder or additional County Court judicial capacity, or autonomous legal-entity status.",
+        "No senior registry head was verified; deputies and regional arrangements remain unpopulated.",
+        "The court people page is dated 2018-12-13 and used only as historical context. The seed uses Court Services Victoria's 2026-02-02 page; current establishment is unverified."
+      ]
+    },
+    {
+      "row_id": "scs-0007",
+      "institution_key": "vic_childrens_court",
+      "label": "Children's Court of Victoria",
+      "jurisdiction_id": "VIC",
+      "category": "childrens_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-vic-csv-heads",
+        "b9-east-vic-childrens-practice",
+        "b9-east-vic-childrens-about"
+      ],
+      "context_ids": [
+        "gpb-0182"
+      ],
+      "position_ids": [
+        "gpo-0366"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Specialist court and its divisions are scoped descriptively, not as separate autonomous legal entities or extra division-head seats.",
+        "No senior registry head was verified in this bounded HTML pass; ordinary judicial and local-registry roles remain unpopulated.",
+        "Only the Court Services Victoria page has an observed 2026-02-02 update; practice/about page effective dates and present establishment are unverified."
+      ]
+    },
+    {
+      "row_id": "scs-0008",
+      "institution_key": "vic_land_environment",
+      "label": "Victorian Civil and Administrative Tribunal — planning and environment jurisdiction",
+      "jurisdiction_id": "VIC",
+      "category": "land_environment",
+      "disposition": "deferred",
+      "source_ids": [
+        "b9-east-vic-vcat-planning-attempt",
+        "b9-east-vic-vcat-organisation-attempt",
+        "b9-east-vic-planning-report-context"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Research selection only. No body or position minted; the evidence/identity boundary remains open. Deferral is not absence, abolition, vacancy or a legal-system equivalence.",
+      "gaps": [
+        "Deferred scoped tribunal jurisdiction, not a newly established court or autonomous body; the 2021 report's division wording is historical context only.",
+        "VCAT planning and organisation pages could not be read. No separately identifiable current specialist head or registry job was verified, and absence is not asserted.",
+        "The inherited VCAT President and Principal Registrar are not duplicated. Division/list identity and any specifically scoped leadership require fresh substantive evidence."
+      ]
+    },
+    {
+      "row_id": "scs-0009",
+      "institution_key": "qld_intermediate_court",
+      "label": "District Court of Queensland",
+      "jurisdiction_id": "QLD",
+      "category": "intermediate_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-qld-district-judges",
+        "b9-east-qld-district-registry"
+      ],
+      "context_ids": [
+        "gpb-0183"
+      ],
+      "position_ids": [
+        "gpo-0367"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Intermediate-court context is descriptive only; no separate legal-entity or legal singleton-capacity assertion.",
+        "Registry evidence is local/regional and includes shared specialist services; it does not identify a distinct statewide senior registry job. Ordinary judges and deputy/local roles remain unpopulated.",
+        "The page-effective date and current establishment are unverified; table appointment dates are not adopted."
+      ]
+    },
+    {
+      "row_id": "scs-0010",
+      "institution_key": "qld_coroners_court",
+      "label": "Coroners Court of Queensland",
+      "jurisdiction_id": "QLD",
+      "category": "coroners_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-qld-coroners-route-attempt",
+        "b9-east-qld-coroners-about",
+        "b9-east-qld-coroners-home",
+        "b9-east-qld-coroners-heads",
+        "b9-east-qld-coroners-registry"
+      ],
+      "context_ids": [
+        "gpb-0184"
+      ],
+      "position_ids": [
+        "gpo-0368"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Specialist coronial context within a wider service environment, not an autonomous legal-entity or new generic magistrate assertion.",
+        "Registry HTML describes streams and teams, not a distinct senior registry job. Deputy, regional and generic registrar positions remain unpopulated.",
+        "One court route failed; the dedicated official site was readable. Page-effective dates and current establishment are unverified."
+      ]
+    },
+    {
+      "row_id": "scs-0011",
+      "institution_key": "qld_childrens_court",
+      "label": "Childrens Court of Queensland",
+      "jurisdiction_id": "QLD",
+      "category": "childrens_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-qld-district-registry",
+        "b9-east-qld-childrens-landing",
+        "b9-east-qld-childrens-judges"
+      ],
+      "context_ids": [
+        "gpb-0185"
+      ],
+      "position_ids": [
+        "gpo-0369"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "The explicit specialist President description is sampled; District Court and Magistrates Court contexts are not asserted to be autonomous entities or separate holders.",
+        "District Court registry services are shared/local. No separate court-wide senior registry job or magistrates-level specialist head is inferred.",
+        "Ordinary judicial capacities are not duplicated; page-effective dates and current establishment are unverified."
+      ]
+    },
+    {
+      "row_id": "scs-0012",
+      "institution_key": "qld_land_environment",
+      "label": "Land Court of Queensland",
+      "jurisdiction_id": "QLD",
+      "category": "land_environment",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-east-qld-land-members",
+        "b9-east-qld-land-registry"
+      ],
+      "context_ids": [
+        "gpb-0186"
+      ],
+      "position_ids": [
+        "gpo-0370"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Land Court is one bounded land/environment context, not a complete field or independent legal-entity certification; Planning and Environment Court and Land Appeal Court are left for separate research.",
+        "The registry is shared with other named adjudicative contexts; its generic Registrar reference is not a distinct Land Court-only senior registry head. Judicial Registrar is not assumed to be that administrative head and remains unpopulated.",
+        "Ordinary members and other specialist roles remain unpopulated; page-effective date and current establishment are unverified."
+      ]
+    },
+    {
+      "row_id": "scs-0013",
+      "institution_key": "wa_intermediate_court",
+      "label": "District Court of Western Australia",
+      "jurisdiction_id": "WA",
+      "category": "intermediate_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-south-wa-district-practice"
+      ],
+      "context_ids": [
+        "gpb-0187"
+      ],
+      "position_ids": [
+        "gpo-0371",
+        "gpo-0372"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Only two HTML-described leadership/registry roles are sampled; ordinary judges, deputies, circuits, local registry staff and complete establishment remain unexamined.",
+        "Both labels rely on one correlated court page; retrieval and its update date do not establish current occupancy."
+      ]
+    },
+    {
+      "row_id": "scs-0014",
+      "institution_key": "wa_coroners_court",
+      "label": "Coroner's Court (Western Australia)",
+      "jurisdiction_id": "WA",
+      "category": "coroners_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-south-wa-coroner-role",
+        "b9-south-wa-courts-almanac"
+      ],
+      "context_ids": [
+        "gpb-0188"
+      ],
+      "position_ids": [
+        "gpo-0373"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Almanac has an Acting Principal Registrar entry; an underlying unqualified registry establishment and distinction from an acting assignment are not resolved here, so no registry seed is added.",
+        "Deputy and ordinary coroners, regional arrangements and shared roles remain outside this bounded sample; non-adoption is not vacancy or abolition."
+      ]
+    },
+    {
+      "row_id": "scs-0015",
+      "institution_key": "wa_childrens_court",
+      "label": "Children's Court of Western Australia",
+      "jurisdiction_id": "WA",
+      "category": "childrens_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-south-wa-childrens-roles",
+        "b9-south-wa-courts-almanac"
+      ],
+      "context_ids": [
+        "gpb-0189"
+      ],
+      "position_ids": [
+        "gpo-0374",
+        "gpo-0375"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Registrar legal classification and relationship to Almanac Manager/Clerk of Court entries are unresolved; no synonym merge or extra jobs are inferred.",
+        "Deputy President, ordinary magistrates, regional assignments and full establishment remain unpopulated."
+      ]
+    },
+    {
+      "row_id": "scs-0016",
+      "institution_key": "wa_land_environment",
+      "label": "State Administrative Tribunal — Development and Resources list",
+      "jurisdiction_id": "WA",
+      "category": "land_environment",
+      "disposition": "deferred",
+      "source_ids": [
+        "b9-south-wa-sat-members",
+        "b9-south-wa-sat-jurisdiction"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Research selection only. No body or position minted; the evidence/identity boundary remains open. Deferral is not absence, abolition, vacancy or a legal-system equivalence.",
+      "gaps": [
+        "Official HTML identifies the Development and Resources list/subject area within SAT, not an autonomous land/environment court.",
+        "A senior-member biography describes list management across tribunal streams, but a separately titled unique head or dedicated registry office is not established; no ordinary Senior Member seat is minted.",
+        "Existing SAT President and Principal Registrar records are not duplicated into the list. Other possible specialist pathways are not exhaustively researched; deferred does not mean absence or abolition."
+      ]
+    },
+    {
+      "row_id": "scs-0017",
+      "institution_key": "sa_intermediate_court",
+      "label": "District Court of South Australia",
+      "jurisdiction_id": "SA",
+      "category": "intermediate_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-south-sa-judiciary",
+        "b9-south-sa-district-location",
+        "b9-south-sa-district-registry"
+      ],
+      "context_ids": [
+        "gpb-0190"
+      ],
+      "position_ids": [
+        "gpo-0376"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Registry HTML overlaps inherited Supreme Court court-registrar/higher-courts support descriptions and explicitly describes a centralised criminal registry; no additional independent registrar job is assumed.",
+        "Ordinary judicial seats, associate judges, circuits and complete registry staffing remain unpopulated."
+      ]
+    },
+    {
+      "row_id": "scs-0018",
+      "institution_key": "sa_coroners_court",
+      "label": "Coroners Court (South Australia)",
+      "jurisdiction_id": "SA",
+      "category": "coroners_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-south-sa-judiciary",
+        "b9-south-sa-coroner-location"
+      ],
+      "context_ids": [
+        "gpb-0191"
+      ],
+      "position_ids": [
+        "gpo-0377"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "A clearly distinct senior registry head was not substantiated in the selected HTML; deputy/ordinary coroner seats and detailed staffing remain unpopulated.",
+        "Court context is jurisdiction-qualified for disambiguation, not a legal-personality or separate-employer finding."
+      ]
+    },
+    {
+      "row_id": "scs-0019",
+      "institution_key": "sa_childrens_court",
+      "label": "Youth Court of South Australia",
+      "jurisdiction_id": "SA",
+      "category": "childrens_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-south-sa-judiciary",
+        "b9-south-sa-youth-location",
+        "b9-south-sa-youth-registry"
+      ],
+      "context_ids": [
+        "gpb-0192"
+      ],
+      "position_ids": [
+        "gpo-0378",
+        "gpo-0379"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "District Court judicial-office overlap and any shared incumbent remain unresolved; no person or appointment relationship is added.",
+        "The Court Registrar description spans the Youth Court registry and Conferencing Unit, not two jobs. Deputy Registrar, specialist magistrates, team leaders, country registries and ordinary staff remain unpopulated.",
+        "Registry page bears a 2021 timestamp; this sample does not certify a current establishment."
+      ]
+    },
+    {
+      "row_id": "scs-0020",
+      "institution_key": "sa_land_environment",
+      "label": "Environment, Resources and Development Court (South Australia)",
+      "jurisdiction_id": "SA",
+      "category": "land_environment",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-south-sa-judiciary",
+        "b9-south-sa-erd-location"
+      ],
+      "context_ids": [
+        "gpb-0193"
+      ],
+      "position_ids": [
+        "gpo-0380"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Senior Judge label is retained without upgrading to Chief Judge; relationships to other judicial offices remain unresolved.",
+        "Dedicated registry leadership, permanent/sessional commissioners and ordinary judge seats are not adopted from the selected HTML. No capacity or powers inference follows from the court-category label."
+      ]
+    },
+    {
+      "row_id": "scs-0021",
+      "institution_key": "tas_intermediate_court",
+      "label": "Tasmania intermediate-court selection",
+      "jurisdiction_id": "TAS",
+      "category": "intermediate_court",
+      "disposition": "deferred",
+      "source_ids": [
+        "b9-south-tas-hierarchy"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Research selection only. No body or position minted; the evidence/identity boundary remains open. Deferral is not absence, abolition, vacancy or a legal-system equivalence.",
+      "gaps": [
+        "Supreme Court's published description states a two-level state court hierarchy. No separate intermediate-court head is invented or duplicated from inherited Supreme/Magistrates Court roles.",
+        "This bounded contextual check is not an exhaustive legal-absence determination, and deferred is not an abolition or vacancy finding."
+      ]
+    },
+    {
+      "row_id": "scs-0022",
+      "institution_key": "tas_coroners_court",
+      "label": "Magistrates Court of Tasmania — Coronial Division",
+      "jurisdiction_id": "TAS",
+      "category": "coroners_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-south-tas-coroner-about"
+      ],
+      "context_ids": [
+        "gpb-0194"
+      ],
+      "position_ids": [
+        "gpo-0381"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "The Coronial Division is a scoped Magistrates Court context, not an autonomous court or separate employer.",
+        "Relationship of the Chief Coroner label to inherited Chief Magistrate and other judicial offices remains unresolved; no additional person is inferred.",
+        "Dedicated registry leadership, ordinary coroners and complete divisional establishment remain unpopulated."
+      ]
+    },
+    {
+      "row_id": "scs-0023",
+      "institution_key": "tas_childrens_court",
+      "label": "Magistrates Court of Tasmania — Youth Justice Division",
+      "jurisdiction_id": "TAS",
+      "category": "childrens_court",
+      "disposition": "deferred",
+      "source_ids": [
+        "b9-south-tas-youth-court",
+        "b9-south-tas-youth-guide"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Research selection only. No body or position minted; the evidence/identity boundary remains open. Deferral is not absence, abolition, vacancy or a legal-system equivalence.",
+      "gaps": [
+        "Official HTML describes the Youth Justice Division within the Magistrates Court and a magistrate hearing/running proceedings, but does not securely establish a distinct titled leadership or senior registry office.",
+        "A single-Magistrate description is not converted into a unique statewide establishment seat or ordinary magistrate pool; inherited Chief Magistrate is not duplicated.",
+        "Deferred records an evidence/identity boundary, not absence of youth-court work, vacancy or abolition."
+      ]
+    },
+    {
+      "row_id": "scs-0024",
+      "institution_key": "tas_land_environment",
+      "label": "Tasmanian Civil and Administrative Tribunal — Resource and Planning Stream",
+      "jurisdiction_id": "TAS",
+      "category": "land_environment",
+      "disposition": "deferred",
+      "source_ids": [
+        "b9-south-tas-tascat-membership",
+        "b9-south-tas-planning-stream"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Research selection only. No body or position minted; the evidence/identity boundary remains open. Deferral is not absence, abolition, vacancy or a legal-system equivalence.",
+      "gaps": [
+        "Resource and Planning Stream is within TASCAT General Division, not presumed to be a separate court or employer.",
+        "HTML identifies broad General Division leadership, not a separately titled stream head. No dedicated leadership/registry seat or ordinary member pool is inferred.",
+        "Inherited TASCAT President and Principal Registrar are not cloned into this stream. Stream consolidation context does not establish role continuity, capacity or current occupancy."
+      ]
+    },
+    {
+      "row_id": "scs-0025",
+      "institution_key": "act_intermediate_court",
+      "label": "ACT intermediate court selection",
+      "jurisdiction_id": "ACT",
+      "category": "intermediate_court",
+      "disposition": "deferred",
+      "source_ids": [
+        "b9-territories-act-courts"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Research selection only. No body or position minted; the evidence/identity boundary remains open. Deferral is not absence, abolition, vacancy or a legal-system equivalence.",
+      "gaps": [
+        "No separate District or County Court head is established by the inspected court directory. Do not substitute an existing Supreme Court, Court of Appeal or Magistrates Court head.",
+        "Deferred selection is not a legal finding of nonexistence; no new context or position created."
+      ]
+    },
+    {
+      "row_id": "scs-0026",
+      "institution_key": "act_coroners_court",
+      "label": "ACT Coroners Court",
+      "jurisdiction_id": "ACT",
+      "category": "coroners_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-territories-act-coroners"
+      ],
+      "context_ids": [
+        "gpb-0195"
+      ],
+      "position_ids": [
+        "gpo-0382",
+        "gpo-0383"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "The two labels are expressly concurrent capacities of Magistrates Court leadership, not two extra staff posts or a holder linkage.",
+        "Ordinary coroners, specialist assignments, deputies and complete registry staffing remain outside the sample."
+      ]
+    },
+    {
+      "row_id": "scs-0027",
+      "institution_key": "act_childrens_court",
+      "label": "ACT Childrens Court",
+      "jurisdiction_id": "ACT",
+      "category": "childrens_court",
+      "disposition": "deferred",
+      "source_ids": [
+        "b9-territories-act-childrens",
+        "b9-territories-act-registry"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Research selection only. No body or position minted; the evidence/identity boundary remains open. Deferral is not absence, abolition, vacancy or a legal-system equivalence.",
+      "gaps": [
+        "The selected HTML identifies a Magistrates Court jurisdiction and generic magistrate/registry wording, not a unique specialist leadership office or registry head.",
+        "Ordinary Childrens Court Magistrate declarations and any multiple assignments require separate scoped research. No singleton head, institution context or inherited-head duplicate created."
+      ]
+    },
+    {
+      "row_id": "scs-0028",
+      "institution_key": "act_land_environment",
+      "label": "ACT land and environment review selection",
+      "jurisdiction_id": "ACT",
+      "category": "land_environment",
+      "disposition": "deferred",
+      "source_ids": [
+        "b9-territories-act-planning-review"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Research selection only. No body or position minted; the evidence/identity boundary remains open. Deferral is not absence, abolition, vacancy or a legal-system equivalence.",
+      "gaps": [
+        "The inspected route is within ACAT; no separately scoped specialist leadership title was established.",
+        "No duplicate ACAT President/Registrar and no inferred standalone land/environment court. Deferred is not a finding of absence."
+      ]
+    },
+    {
+      "row_id": "scs-0029",
+      "institution_key": "nt_intermediate_court",
+      "label": "Northern Territory intermediate court selection",
+      "jurisdiction_id": "NT",
+      "category": "intermediate_court",
+      "disposition": "deferred",
+      "source_ids": [
+        "b9-territories-nt-court-levels"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Research selection only. No body or position minted; the evidence/identity boundary remains open. Deferral is not absence, abolition, vacancy or a legal-system equivalence.",
+      "gaps": [
+        "The official overview describes Local and Supreme Court levels. A separate District or County Court leadership role is not instantiated.",
+        "No Court of Appeal or Local Court head substituted; deferral is not an exhaustive absence finding."
+      ]
+    },
+    {
+      "row_id": "scs-0030",
+      "institution_key": "nt_coroners_court",
+      "label": "Northern Territory coronial jurisdiction",
+      "jurisdiction_id": "NT",
+      "category": "coroners_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-territories-nt-judges",
+        "b9-territories-nt-coroners",
+        "b9-territories-nt-registry"
+      ],
+      "context_ids": [
+        "gpb-0196"
+      ],
+      "position_ids": [
+        "gpo-0384"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "Functional coronial context is not a newly asserted autonomous court or employer.",
+        "The inspected Coroner's Office contact route does not identify a senior registry job. Deputy coroners, counsel assisting and ordinary coroner capacities remain unsampled."
+      ]
+    },
+    {
+      "row_id": "scs-0031",
+      "institution_key": "nt_childrens_court",
+      "label": "Youth Justice Court of the Northern Territory",
+      "jurisdiction_id": "NT",
+      "category": "childrens_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b9-territories-nt-judges",
+        "b9-territories-nt-jurisdiction-unavailable",
+        "b9-territories-nt-jurisdiction",
+        "b9-territories-nt-registry"
+      ],
+      "context_ids": [
+        "gpb-0197"
+      ],
+      "position_ids": [
+        "gpo-0385"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Analyst-scoped court or specialist functional context supported by title evidence, not canonical legal identity, autonomous institution, separate employer, distinct staff count, shared-holder relationship or complete establishment.",
+      "gaps": [
+        "The selected category uses the published Youth Justice Court scope; it does not assert that all children's and child-protection work is the same jurisdiction.",
+        "The Darwin Children's Court Registrar is a location-scoped lead. It is not added as a territory-wide Youth Justice Court registry head without identity reconciliation."
+      ]
+    },
+    {
+      "row_id": "scs-0032",
+      "institution_key": "nt_land_environment",
+      "label": "Northern Territory land and environment review selection",
+      "jurisdiction_id": "NT",
+      "category": "land_environment",
+      "disposition": "deferred",
+      "source_ids": [
+        "b9-territories-nt-planning-route"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Research selection only. No body or position minted; the evidence/identity boundary remains open. Deferral is not absence, abolition, vacancy or a legal-system equivalence.",
+      "gaps": [
+        "NTCAT's enabling-law list supplies a land/planning route, not a separate specialist head or legal identity.",
+        "No duplicate NTCAT President/Registrar and no inferred current successor or abolition of a historical land tribunal."
+      ]
+    }
+  ]
+}

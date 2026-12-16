@@ -1,0 +1,215 @@
+{
+  "observed_on": "2026-10-07",
+  "sources": [
+    {
+      "id": "b14-schools-perth-leadership",
+      "url": "https://www.perthmodern.wa.edu.au/school-leadership-team/",
+      "title": "School Leadership Team",
+      "publisher": "Perth Modern School",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "School Executive section; repeated entries explicitly use the unqualified Associate Principal label.",
+      "scope": "Direct school-scoped evidence for an unquantified Associate Principal category; no portfolio qualifier was observed for those entries.",
+      "limits": "No page-update date was established. Repeated displayed entries are not permanent seats, headcount, numerical capacity or distinct people. The category is not equated with Deputy Principal or Assistant Principal. Section placement is not a legal hierarchy, reporting edge or appointment power. Names, images, contacts, unrelated staff and forms are excluded. Current occupancy and establishment are not verified."
+    },
+    {
+      "id": "b14-schools-perth-public-context",
+      "url": "https://www.perthmodern.wa.edu.au/independent-school-report/",
+      "title": "Independent Public School Report",
+      "publisher": "Perth Modern School",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Heading and opening HTML paragraphs describe the school's 2023 public-school review and the Department of Education public-school review context.",
+      "scope": "Explicit public-school institutional context, not a funding-only classification or a leadership-role source.",
+      "limits": "The substantive account concerns a 2023 review, not a fresh certification of 2026 legal status. Only the HTML introduction was read; the linked PDF was not inspected. Review findings, reviewer identities, educational outcomes and statutory relationships are not adopted. No established page-update date was found."
+    },
+    {
+      "id": "b14-schools-darwin-staff",
+      "url": "https://darwinhigh.nt.edu.au/staff/",
+      "title": "Staff Contacts",
+      "publisher": "Darwin High School",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "All staff section contains qualified Assistant Principal entries; Teaching and Learning appears in repeated entries.",
+      "scope": "Direct school-scoped evidence for one unquantified Assistant Principal category, preserving six distinct qualifier strings as observations.",
+      "limits": "A bare unqualified Assistant Principal entry was not verified: the base category provisionally groups a shared title prefix. Repeated labels are deduplicated as text observations, not seats or people. Qualifiers do not establish hierarchy, powers, permanence, disjoint roles or campus boundaries. No staff-list update date was established; the 2016 copyright footer and September 2026 news-widget date are not role-validity dates. Names, contacts, other staff, student information and personal records are excluded."
+    },
+    {
+      "id": "b14-schools-darwin-public-context",
+      "url": "https://nt.gov.au/learning/primary-and-secondary-students/independent-public-schools",
+      "title": "Independent public schools",
+      "publisher": "Northern Territory Government",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Opening statement places independent public schools within the public education system; the list explicitly names Darwin High School.",
+      "scope": "Explicit public-system context for Darwin High School, not a funding-only inference.",
+      "limits": "No page-update date was established. The list also names Darwin Middle School; this does not resolve school continuity, merger history or campus identity. The list total is not adopted as a current census. Board powers, membership, selection processes and institutional headcounts are outside scope."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "wa_perth_modern_associate_principal_pool",
+      "title": "Associate Principal roles — grouped description",
+      "body": "Perth Modern School",
+      "jurisdiction": "WA",
+      "family_key": "public_institutions",
+      "role_type_ids": [
+        "school_associate_principal"
+      ],
+      "cardinality_kind": "pool",
+      "position_form": "aggregate",
+      "source_ids": [
+        "b14-schools-perth-leadership"
+      ],
+      "locator": "School Executive section; repeated entries explicitly use the unqualified Associate Principal label.",
+      "limit": "Published title evidence supports a provisional school-scoped analytical grouping only. The published unqualified title supports a school-scoped category. Repeated entries are collapsed as text observations, not enumerated positions. One unquantified school-scoped Associate Principal category. Repeated entries do not establish permanent seats, numerical capacity or distinct people. No equivalence, hierarchy or disjointness with Principal, Deputy Principal or Assistant Principal is inferred. No holders, contacts, student data, occupancy, vacancy, current establishment, numerical capacity, validity dates, appointment or reporting edges are established. Source and footer dates are not role-validity dates.",
+      "role_kind": "school_associate_principal_pool",
+      "pool_boundary": "One unquantified school-scoped Associate Principal category. Repeated entries do not establish permanent seats, numerical capacity or distinct people. No equivalence, hierarchy or disjointness with Principal, Deputy Principal or Assistant Principal is inferred."
+    },
+    {
+      "key": "nt_darwin_high_assistant_principal_pool",
+      "title": "Assistant Principal roles — grouped description",
+      "body": "Darwin High School",
+      "jurisdiction": "NT",
+      "family_key": "public_institutions",
+      "role_type_ids": [
+        "school_assistant_principal"
+      ],
+      "cardinality_kind": "pool",
+      "position_form": "aggregate",
+      "source_ids": [
+        "b14-schools-darwin-staff"
+      ],
+      "locator": "All staff section contains qualified Assistant Principal entries; Teaching and Learning appears in repeated entries.",
+      "limit": "Published title evidence supports a provisional school-scoped analytical grouping only. Only qualified titles were observed. The common prefix supports an analytical grouped category; all distinct published qualifiers are retained, not converted into seats or an unqualified post. One unquantified school-scoped Assistant Principal category formed from the shared title prefix. Published qualifiers are preserved in the linked observations, not separately enumerated seats, permanent positions, hierarchy, capacity or distinct people. Repeated wording does not imply multiple substantive posts. No equivalence or disjointness with Principal, Deputy Principal or Associate Principal is inferred. No holders, contacts, student data, occupancy, vacancy, current establishment, numerical capacity, validity dates, appointment or reporting edges are established. Source and footer dates are not role-validity dates.",
+      "role_kind": "school_assistant_principal_pool",
+      "pool_boundary": "One unquantified school-scoped Assistant Principal category formed from the shared title prefix. Published qualifiers are preserved in the linked observations, not separately enumerated seats, permanent positions, hierarchy, capacity or distinct people. Repeated wording does not imply multiple substantive posts. No equivalence or disjointness with Principal, Deputy Principal or Associate Principal is inferred."
+    }
+  ],
+  "title_observations": [
+    {
+      "id": "slo-0001",
+      "institution_key": "wa_perth_modern",
+      "body_id": "gpb-0257",
+      "base_label": "Associate Principal",
+      "unqualified_label_observed": true,
+      "labels": [
+        {
+          "exact_label": "Associate Principal",
+          "qualifier": null
+        }
+      ],
+      "source_ids": [
+        "b14-schools-perth-leadership"
+      ],
+      "locator": "School Executive section; repeated entries explicitly use the unqualified Associate Principal label.",
+      "interpretation": "The published unqualified title supports a school-scoped category. Repeated entries are collapsed as text observations, not enumerated positions.",
+      "counts_as_positions": false,
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "slo-0002",
+      "institution_key": "nt_darwin_high",
+      "body_id": "gpb-0260",
+      "base_label": "Assistant Principal",
+      "unqualified_label_observed": false,
+      "labels": [
+        {
+          "exact_label": "Assistant Principal HR, Operations and Work Health Safety",
+          "qualifier": "HR, Operations and Work Health Safety"
+        },
+        {
+          "exact_label": "Assistant Principal Teaching and Learning",
+          "qualifier": "Teaching and Learning"
+        },
+        {
+          "exact_label": "Assistant Principal Wellbeing",
+          "qualifier": "Wellbeing"
+        },
+        {
+          "exact_label": "Assistant Principal Year 11",
+          "qualifier": "Year 11"
+        },
+        {
+          "exact_label": "Assistant Principal Year 12 and SIEU",
+          "qualifier": "Year 12 and SIEU"
+        },
+        {
+          "exact_label": "Assistant Principal Year 10",
+          "qualifier": "Year 10"
+        }
+      ],
+      "source_ids": [
+        "b14-schools-darwin-staff"
+      ],
+      "locator": "All staff section contains qualified Assistant Principal entries; Teaching and Learning appears in repeated entries.",
+      "interpretation": "Only qualified titles were observed. The common prefix supports an analytical grouped category; all distinct published qualifiers are retained, not converted into seats or an unqualified post.",
+      "counts_as_positions": false,
+      "review_status": "unreviewed"
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "institution_key": "wa_perth_modern",
+      "label": "Perth Modern School",
+      "jurisdiction": "WA",
+      "body_id": "gpb-0257",
+      "role_budget": [
+        "school_associate_principal_pool"
+      ],
+      "status": "category_evidenced",
+      "source_ids": [
+        "b14-schools-perth-leadership",
+        "b14-schools-perth-public-context"
+      ],
+      "scope_source_ids": [
+        "b14-schools-perth-public-context"
+      ],
+      "seed_keys": [
+        "wa_perth_modern_associate_principal_pool"
+      ],
+      "observation_ids": [
+        "slo-0001"
+      ],
+      "parent_selection_id": "fls-0005",
+      "parent_deputy_gap_status": "unchanged_deferred",
+      "gaps": [
+        "The added category is separately labelled and does not resolve the earlier Deputy Principal research slot or establish equivalence, hierarchy, absence or disjointness.",
+        "The public-school context concerns a 2023 review. Repeated Associate Principal entries are not adopted as permanent seats or a headcount.",
+        "Reused institutional context remains provisional. Campus boundaries, school continuity, legal identity, capacities and current establishment remain unresolved."
+      ],
+      "selection_basis": "Bounded school-leadership title distinction follow-up"
+    },
+    {
+      "institution_key": "nt_darwin_high",
+      "label": "Darwin High School",
+      "jurisdiction": "NT",
+      "body_id": "gpb-0260",
+      "role_budget": [
+        "school_assistant_principal_pool"
+      ],
+      "status": "category_evidenced",
+      "source_ids": [
+        "b14-schools-darwin-staff",
+        "b14-schools-darwin-public-context"
+      ],
+      "scope_source_ids": [
+        "b14-schools-darwin-public-context"
+      ],
+      "seed_keys": [
+        "nt_darwin_high_assistant_principal_pool"
+      ],
+      "observation_ids": [
+        "slo-0002"
+      ],
+      "parent_selection_id": "fls-0008",
+      "parent_deputy_gap_status": "unchanged_deferred",
+      "gaps": [
+        "The added category is separately labelled and does not resolve the earlier Deputy Principal research slot or establish equivalence, hierarchy, absence or disjointness.",
+        "Only qualified Assistant Principal entries were observed. The six distinct qualifier strings are observations, not six permanent positions; repeated wording is deduplicated as text. SIEU is not expanded without separate evidence.",
+        "Reused institutional context remains provisional. Campus boundaries, school continuity, legal identity, capacities and current establishment remain unresolved."
+      ],
+      "selection_basis": "Bounded school-leadership title distinction follow-up"
+    }
+  ]
+}

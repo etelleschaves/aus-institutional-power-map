@@ -1,0 +1,625 @@
+{
+  "automated_status": "pass",
+  "checks": [
+    {
+      "check_id": "verified_claims",
+      "expectation": "All canonical claims in the analytical corpus have review_status=verified.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Every canonical claim is verified"
+    },
+    {
+      "check_id": "declared_positions",
+      "expectation": "A public position is encoded as declared, not observed influence or effect.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Position claims retain declared assertion semantics"
+    },
+    {
+      "check_id": "component_reform_consistency",
+      "expectation": "claim.reform_id equals reform_component.reform_id.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Every claim component belongs to the same reform"
+    },
+    {
+      "check_id": "claim_evidence",
+      "expectation": "At least one claim_evidence link exists for every claim.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Every verified claim has precise evidence"
+    },
+    {
+      "check_id": "anchor_source_consistency",
+      "expectation": "claim_evidence.evidence_source_id equals the anchor's evidence_source_id.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Every evidence anchor belongs to the linked source"
+    },
+    {
+      "check_id": "anchor_precision",
+      "expectation": "Claim anchors are exact and independently inspectable.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Every claim anchor has a locator, paraphrase and extracted text"
+    },
+    {
+      "check_id": "submission_event",
+      "expectation": "Position claims identify the source event that carried the declaration.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Every position claim links to a submission event"
+    },
+    {
+      "check_id": "claimant_event_participation",
+      "expectation": "event_participants links claimant and submission event with role=submitter or joint_submitter.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Every claimant is a submitter in its linked event"
+    },
+    {
+      "check_id": "event_reform_link",
+      "expectation": "event_reforms links the submission event to the claim reform.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Every submission event is linked to the reform"
+    },
+    {
+      "check_id": "submission_relationship",
+      "expectation": "Persistent institutional claimants have a verified claimant-to-reform edge based on the same event; a document-specific joint_policy_submission arrangement is represented by its joint_submitter event role instead.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Institutional claimants have a verified event-backed SUBMITS_TO relationship"
+    },
+    {
+      "check_id": "claim_event_dates",
+      "expectation": "When both dates are known, claim.valid_from equals event.event_date.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Dated claims begin on their dated submission event"
+    },
+    {
+      "check_id": "semantic_duplicates",
+      "expectation": "At most one claim exists per claimant, component, submission event and claim kind.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "No actor/component/source-context claim is double counted"
+    },
+    {
+      "check_id": "actor_identifier_collisions",
+      "expectation": "No external identifier resolves to multiple claim actors.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Claim actors do not share authoritative identifiers"
+    },
+    {
+      "check_id": "declared_reasons",
+      "expectation": "Claims preserve the source's stated rationale rather than stance alone.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Every claim retains at least one non-empty declared reason"
+    },
+    {
+      "check_id": "superseded_claim_lineage",
+      "expectation": "Superseded claims remain stored and link through an approved correction record to a separately identified verified successor.",
+      "failure_count": 0,
+      "failures": [],
+      "status": "pass",
+      "title": "Every superseded claim has a verified, same-reform successor"
+    }
+  ],
+  "controls": {
+    "calibration": "Automated checks do not decide whether stance wording or component assignment is substantively correct; the stratified sample requires human review.",
+    "corrections": "A corrected claim receives a new canonical ID; the predecessor and its evidence remain stored with superseded status and an auditable correction link.",
+    "influence": "A submission or shared position does not establish coordination, adoption, implementation, or influence.",
+    "joint_submissions": "A time-bounded joint_policy_submission arrangement is provenance for a jointly authored position, not a persistent institution; its joint_submitter event role replaces a redundant SUBMITS_TO edge.",
+    "silence": "A missing actor/component cell means no claim was encoded from the reviewed source; it is not opposition, neutrality, or absence of a view."
+  },
+  "counts": {
+    "actors": 14,
+    "automated_checks": 15,
+    "claim_evidence_links": 57,
+    "claims": 51,
+    "components": 4,
+    "failed_checks": 0,
+    "missing_actor_component_cells": 5
+  },
+  "distributions": {
+    "actor_types": {
+      "advocacy_network": 1,
+      "consumer_advocacy_organisation": 1,
+      "industry_peak_body": 6,
+      "joint_policy_submission": 1,
+      "professional_body": 2,
+      "research_institute": 1,
+      "superannuation_entity": 2
+    },
+    "claim_kinds": {
+      "position": 51
+    },
+    "claims_per_actor": {
+      "Actuaries Institute": 4,
+      "Association of Superannuation Funds of Australia": 4,
+      "Australian Investment Council": 2,
+      "Australian Sustainable Finance Institute": 4,
+      "AustralianSuper": 4,
+      "CFA Society Australia": 4,
+      "CPA Australia and CA ANZ joint 2026 performance-test position": 4,
+      "Clean Energy Investor Group": 3,
+      "Climate Capital Forum": 4,
+      "National Seniors Australia": 2,
+      "Responsible Investment Association Australasia": 4,
+      "Retail Employees Superannuation Trust": 4,
+      "Super Members Council of Australia": 4,
+      "The Conexus Institute": 4
+    },
+    "components": {
+      "emerging_alternative_asset_benchmarks": 13,
+      "externally_directed_product_coverage": 12,
+      "risk_adjusted_returns": 13,
+      "routine_benchmark_review": 13
+    },
+    "evidence_anchors_per_claim": {
+      "1": 46,
+      "2": 4,
+      "3": 1
+    },
+    "stances": {
+      "conditional": 24,
+      "opposes": 10,
+      "supports": 17
+    }
+  },
+  "human_review_queues": {
+    "multi_anchor_claims": [
+      {
+        "anchor_ids": [
+          "anc-d883fd6c4e6e5113b4ee55fe1fbf7292",
+          "anc-cdc3e0f229615a1c8fc83e2f7d5a19e3"
+        ],
+        "claim_id": "clm-3e7e8c42854d594d93a3ebcd9b122ff4"
+      },
+      {
+        "anchor_ids": [
+          "anc-eac016bae8175d88b96226cf531034a6",
+          "anc-d94aadc978115f97952807f456f85961"
+        ],
+        "claim_id": "clm-782e35b6f48c5a01bb8a35c16673cbae"
+      },
+      {
+        "anchor_ids": [
+          "anc-dcbf51e5a4f553e6ab7d5ce699bef135",
+          "anc-854b8cc252e75438bb6e035415af27db",
+          "anc-c52df82b700159fab66b6dbf711c5081"
+        ],
+        "claim_id": "clm-e7c70b26ddcf5b9b86f7d70717747389"
+      },
+      {
+        "anchor_ids": [
+          "anc-c7fbb6f96de459f4815b2162f88e9a8a",
+          "anc-89aa0d0d23a85ed19feb85932ff34f36"
+        ],
+        "claim_id": "clm-ed4712a590345702a64eff558d85aa0a"
+      },
+      {
+        "anchor_ids": [
+          "anc-9faedc2713c356a1a1a779c070ca15c3",
+          "anc-e548c7f10b895815abf407c8630278f4"
+        ],
+        "claim_id": "clm-f132667f998955c29755d0bddb39e871"
+      }
+    ],
+    "reason_to_anchor_review": [
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-dcefdf09a87e5ac98b48974c821bbce8",
+        "reason_count": 2
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-447d864006065912a3b54cff027f126a",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-7d5670b3dfd15d3f882c56fed6d7cf5b",
+        "reason_count": 2
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-8af9aeccb88a5467a24d26fd885264c4",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 2,
+        "claim_id": "clm-3e7e8c42854d594d93a3ebcd9b122ff4",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-09cde7a38a0b5caba983af12312c3bc6",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-9164bf1edc67596198e28b64d0743f4c",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 2,
+        "claim_id": "clm-ed4712a590345702a64eff558d85aa0a",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-ee8e9e1dc2765bc4bd854cf556d3d3ad",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-446bb03da72b5075b492bf78a66f6e4e",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-eee8716d52025262a65aa2047f17f5c3",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-7e68a315dde15c2aa8475d688b69a967",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-917558b59b6550e7b1a72d213c39e7dc",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-3fd5f7bbf8905991a39146b1f6475534",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-292768cf93b2538b809916de43d14a4a",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 2,
+        "claim_id": "clm-782e35b6f48c5a01bb8a35c16673cbae",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 3,
+        "claim_id": "clm-e7c70b26ddcf5b9b86f7d70717747389",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 2,
+        "claim_id": "clm-f132667f998955c29755d0bddb39e871",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-363c37ad0069536c896241819548d783",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-b21925891ae859918a57d9a169a7e744",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-9e8b4131ae2a5a12933634bf2b7ce797",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-02ecc17d82035005a212158cf8da8be3",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-4ccc71767a305a36a1b1c9caf4c48533",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-6d098813a97e5b868301fed588fdabee",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-d0c8dabeab04546bb95deeaa83d3f1f0",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-1c5cdb4d5b8a5fdf9e4a26862e4dc659",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-47c3ab536c085fb586588b594adba130",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-676977dc899a5437b64a41dab7a15429",
+        "reason_count": 2
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-6e3212e5342e591fb29935ce3024dbcd",
+        "reason_count": 2
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-d8554eef17ea5643bd0ed85e2495d6e0",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-d46087902ef45777899aa7fb858c1576",
+        "reason_count": 2
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-064a0c38775b5a9091bc4055b45e0502",
+        "reason_count": 2
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-ec753f0a943a59b692c8b8b8ef468dcd",
+        "reason_count": 2
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-5160d5b545e9545183564b49cab7c449",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-bd98348daf6f524a8c50f7b3ffc0420f",
+        "reason_count": 2
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-a8d90692df9c5089903c694249753f04",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-07d8a525568459b5b18d9b583ced750b",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-9c690c0fef9052b98b4f3b5fdc85d577",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-d828ad63871c5350b74348fafb375c9c",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-4f9468be5eb858d3bbab82d87cb01956",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-146575d709815fe5a8fd60186d071443",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-9de329c4613e5bc5b3fa74b4535d7027",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-26cebad4851d53e1b6c5d9141961d771",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-cda1f61b00645239b707ce294f50d95b",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-cc7c4675a4035ad399cb279b56b679ae",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-61ee576347cf5bec9e73637d0db1fbd3",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-c7a657915c2d5d9e9d0d2c79bb48226f",
+        "reason_count": 2
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-2dddeb39daa953d48f942afffacd3c46",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-13bb20e6683958c2b95d168e99096d35",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-f8734abd1c2651f0bab6dc6f1c8ea301",
+        "reason_count": 3
+      },
+      {
+        "anchor_count": 1,
+        "claim_id": "clm-2d8d0c6021cb556eb7c8443dfb814317",
+        "reason_count": 3
+      }
+    ],
+    "stance_component_calibration_sample": [
+      {
+        "actor_name": "AustralianSuper",
+        "claim_id": "clm-292768cf93b2538b809916de43d14a4a",
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "evidence_anchor_ids": [
+          "anc-03dd6cac1fd95ae0813b4cdb55cd5729"
+        ],
+        "stance": "conditional"
+      },
+      {
+        "actor_name": "CPA Australia and CA ANZ joint 2026 performance-test position",
+        "claim_id": "clm-d8554eef17ea5643bd0ed85e2495d6e0",
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "evidence_anchor_ids": [
+          "anc-6c5c098958b359f2b0f248f06ab29018"
+        ],
+        "stance": "opposes"
+      },
+      {
+        "actor_name": "Climate Capital Forum",
+        "claim_id": "clm-1c5cdb4d5b8a5fdf9e4a26862e4dc659",
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "evidence_anchor_ids": [
+          "anc-e50e5974a0c85af28900135bf558390e"
+        ],
+        "stance": "supports"
+      },
+      {
+        "actor_name": "The Conexus Institute",
+        "claim_id": "clm-13bb20e6683958c2b95d168e99096d35",
+        "component_key": "risk_adjusted_returns",
+        "evidence_anchor_ids": [
+          "anc-f87a3ca099e050d696e6718f5bbb0124"
+        ],
+        "stance": "conditional"
+      },
+      {
+        "actor_name": "Responsible Investment Association Australasia",
+        "claim_id": "clm-07d8a525568459b5b18d9b583ced750b",
+        "component_key": "risk_adjusted_returns",
+        "evidence_anchor_ids": [
+          "anc-1e2664d7e5d05bbd92f5ffa345aa754e"
+        ],
+        "stance": "opposes"
+      },
+      {
+        "actor_name": "National Seniors Australia",
+        "claim_id": "clm-5160d5b545e9545183564b49cab7c449",
+        "component_key": "routine_benchmark_review",
+        "evidence_anchor_ids": [
+          "anc-c3fef6cc346c5287a2c8156c5186b7b2"
+        ],
+        "stance": "conditional"
+      },
+      {
+        "actor_name": "CPA Australia and CA ANZ joint 2026 performance-test position",
+        "claim_id": "clm-064a0c38775b5a9091bc4055b45e0502",
+        "component_key": "routine_benchmark_review",
+        "evidence_anchor_ids": [
+          "anc-87e9af39c4255c96b9a8a2b106808a51"
+        ],
+        "stance": "opposes"
+      },
+      {
+        "actor_name": "Super Members Council of Australia",
+        "claim_id": "clm-61ee576347cf5bec9e73637d0db1fbd3",
+        "component_key": "routine_benchmark_review",
+        "evidence_anchor_ids": [
+          "anc-fde1e92354085e2ab7c91462281c8005"
+        ],
+        "stance": "supports"
+      },
+      {
+        "actor_name": "The Conexus Institute",
+        "claim_id": "clm-2d8d0c6021cb556eb7c8443dfb814317",
+        "component_key": "externally_directed_product_coverage",
+        "evidence_anchor_ids": [
+          "anc-a062911fc8f25c73a6aa94963a37dd06"
+        ],
+        "stance": "conditional"
+      },
+      {
+        "actor_name": "CFA Society Australia",
+        "claim_id": "clm-02ecc17d82035005a212158cf8da8be3",
+        "component_key": "externally_directed_product_coverage",
+        "evidence_anchor_ids": [
+          "anc-a59a887052fc5851bf174f4e0099de25"
+        ],
+        "stance": "opposes"
+      },
+      {
+        "actor_name": "Retail Employees Superannuation Trust",
+        "claim_id": "clm-26cebad4851d53e1b6c5d9141961d771",
+        "component_key": "externally_directed_product_coverage",
+        "evidence_anchor_ids": [
+          "anc-c6c749dd7d495073a37d082016de6723"
+        ],
+        "stance": "supports"
+      }
+    ]
+  },
+  "human_review_status": "pending",
+  "missing_cells": [
+    {
+      "actor_id": "ent-8d7ee6e8cf095546adbf1747dc0cab06",
+      "actor_name": "Clean Energy Investor Group",
+      "component_key": "externally_directed_product_coverage",
+      "meaning": "no encoded claim; not opposition or neutrality"
+    },
+    {
+      "actor_id": "ent-eb7c045e72215735a1e4e4734ed254be",
+      "actor_name": "Australian Investment Council",
+      "component_key": "routine_benchmark_review",
+      "meaning": "no encoded claim; not opposition or neutrality"
+    },
+    {
+      "actor_id": "ent-eb7c045e72215735a1e4e4734ed254be",
+      "actor_name": "Australian Investment Council",
+      "component_key": "externally_directed_product_coverage",
+      "meaning": "no encoded claim; not opposition or neutrality"
+    },
+    {
+      "actor_id": "ent-f19af54f174256f7927b03c88cfc46bd",
+      "actor_name": "National Seniors Australia",
+      "component_key": "emerging_alternative_asset_benchmarks",
+      "meaning": "no encoded claim; not opposition or neutrality"
+    },
+    {
+      "actor_id": "ent-f19af54f174256f7927b03c88cfc46bd",
+      "actor_name": "National Seniors Australia",
+      "component_key": "risk_adjusted_returns",
+      "meaning": "no encoded claim; not opposition or neutrality"
+    }
+  ],
+  "reform": {
+    "canonical_name": "Strengthening the Annual Superannuation Performance Test — 2026 process",
+    "entity_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+    "review_status": "verified",
+    "status": "proposed"
+  },
+  "report_version": "0.1.0"
+}

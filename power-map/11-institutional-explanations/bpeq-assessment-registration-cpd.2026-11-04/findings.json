@@ -1,0 +1,121 @@
+{
+  "research_only": true,
+  "original_agenda_section": "13",
+  "cross_reference_agenda_sections": [
+    "3"
+  ],
+  "bounded_question": "How do public BPEQ records separate assessment, Board registration and ongoing CPD/audit roles, and what does the published 2026 policy attestation establish?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/phn-o12-specification-comparison.2026-11-04/findings.json",
+    "sha256": "1b2697ae6b426d3518de12e5ac7940081cfdc50634c6876fa09ad4cf92628433"
+  },
+  "rows": [
+    {
+      "id": "BQ1",
+      "finding": "BPEQ describes qualification assessment and its eligibility letter as steps before Board application and final consideration.",
+      "anchor_ids": [
+        "assessment-stage",
+        "membership"
+      ],
+      "qualification": "Assessment or fee payment is not automatic registration. The page says assessment-entity membership is not required for assessment; no particular application, payment or approval observed.",
+      "claim_type": "attributed_institutional_process"
+    },
+    {
+      "id": "BQ2",
+      "finding": "Practising status, non-practising status and state registration are distinct from private professional membership/accreditation.",
+      "anchor_ids": [
+        "status-recognition",
+        "qualified-requirements",
+        "label-discrepancy"
+      ],
+      "qualification": "Retain supervision and other stated exceptions; private accreditation is not treated as automatic mutual recognition. Source labels Australia/Queensland conflict; legal identity and full statutory rules not independently adjudicated.",
+      "claim_type": "analyst_capacity_and_identity_boundary"
+    },
+    {
+      "id": "BQ3",
+      "finding": "Published policy2.02 version2 records approval1April2026 and effect1July2026; the notice is dated11August2026.",
+      "anchor_ids": [
+        "policy-authority",
+        "notice-date"
+      ],
+      "qualification": "Approval, effect and communication are different stages. This is the Board\u2019s public policy attestation, not inspected minutes/signature or independently verified statutory validity. Reported unchanged core requirement not original2020comparison.",
+      "claim_type": "primary_policy_attestation"
+    },
+    {
+      "id": "BQ4",
+      "finding": "The policy provides scheme-participation/compliance and Board-CRR routes, with different audit roles and potential scheme-to-Board notification.",
+      "anchor_ids": [
+        "two-routes",
+        "overview-routing",
+        "policy-authority"
+      ],
+      "qualification": "Initial qualification assessment is not automatically ongoing scheme participation. Policy assigns renewal/restoration assessment to Board but does not independently prove exclusive nondelegable legal authority or actual delegation. No actual notification or decision verified.",
+      "claim_type": "primary_conditional_policy_mechanism"
+    },
+    {
+      "id": "BQ5",
+      "finding": "Board CPD baseline requirements are qualified by category reductions, transitions and conditional interstate/NZ recognition.",
+      "anchor_ids": [
+        "qualified-requirements"
+      ],
+      "qualification": "Not a universal150-hour rule or automatic exemption/registration transfer. Registration, equivalent CPD and declaration conditions are cumulative. Non-practising status does not authorise independent practice; stated supervision exception retained. No individual eligibility or compliance adjudication.",
+      "claim_type": "primary_policy_conditions"
+    },
+    {
+      "id": "BQ6",
+      "finding": "Annual audit-program language and an individual five-year cycle describe different units; policy includes selection, explanation and possible consequences.",
+      "anchor_ids": [
+        "audit-units",
+        "notice-date"
+      ],
+      "qualification": "Not proof each engineer is audited annually, that any audit was completed, or refusal/conditions are automatic. No outcome/safety improvement or independent compliance verification.",
+      "claim_type": "analyst_audit_process_boundary"
+    },
+    {
+      "id": "BQ7",
+      "finding": "Recommendation: represent assessment, Board registration, ongoing scheme participation, audit, notification and renewal/restoration disposition separately.",
+      "anchor_ids": [
+        "assessment-stage",
+        "two-routes",
+        "audit-units",
+        "policy-authority"
+      ],
+      "qualification": "Mode2 assistant research acceptance only. No canonical IDs, licence/delegation edge, policy adoption or hold release. Legal editions/original instruments and actual exercise need separate evidence.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "temporal_scope": {
+    "observed_on": "2026-11-04",
+    "policy_ID": "2.02",
+    "policy_version": "2",
+    "policy_label": "July2026",
+    "reported_Board_approval": "2026-04-01",
+    "reported_effective_date": "2026-07-01",
+    "notice_date": "2026-08-11",
+    "original_resolution_or_signed_instrument_verified": false,
+    "historical_Act_and_delegation_independently_verified": false,
+    "original_October2020_policy_compared": false
+  },
+  "routing_checks": {
+    "assessment_not_registration": true,
+    "fee_payment_not_automatic_approval": true,
+    "membership_not_mandatory_for_assessment_as_reported": true,
+    "initial_assessment_not_assumed_ongoing_scheme_participation": true,
+    "annual_program_not_each_individual_annual_audit": true,
+    "exemption_conditions_cumulative": true,
+    "category_and_supervision_exceptions_retained": true,
+    "actual_individual_route_or_compliance_verified": false,
+    "national_Board_identity_inferred_from_header": false
+  },
+  "stage_boundaries": {
+    "canonical_Board_or_entity_legal_identity_admitted": false,
+    "original_statutory_power_or_entity_approval_delegation_verified": false,
+    "individual_registration_payment_or_scheme_participation_verified": false,
+    "actual_audit_notification_refusal_or_condition_verified": false,
+    "engineering_safety_or_causal_outcome_established": false
+  }
+}

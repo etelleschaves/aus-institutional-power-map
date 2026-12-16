@@ -1,0 +1,152 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "Darwin ship lift open access pricing operator",
+      "domains": [
+        "nt.gov.au"
+      ]
+    },
+    {
+      "q": "Darwin ship lift access regime operator regulation",
+      "domains": [
+        "legislation.nt.gov.au"
+      ]
+    },
+    {
+      "q": "\"Marine Facilities (Access and Pricing)\" \"2026\" assent commencement",
+      "domains": [
+        "legislation.nt.gov.au"
+      ]
+    },
+    {
+      "q": "\"Darwin ship lift\" \"pricing\" \"Paspaley\"",
+      "domains": [
+        "utilicom.nt.gov.au"
+      ]
+    },
+    {
+      "q": "\"Marine Facilities (Access and Pricing)\" \"Status\""
+    },
+    {
+      "q": "\"Darwin ship lift\" \"operator\" \"agreement\"",
+      "domains": [
+        "nt.gov.au"
+      ]
+    },
+    {
+      "q": "\"ship lift\" \"determination\"",
+      "domains": [
+        "utilicom.nt.gov.au"
+      ]
+    },
+    {
+      "q": "\"Marine Facilities (Access and Pricing) Act 2026\" assent"
+    },
+    {
+      "q": "\"Darwin ship lift\" \"Northern Ship Support\" \"access\" site:parliament.nt.gov.au"
+    }
+  ],
+  "query_calls": 4,
+  "unique_opened_primary_targets": 6,
+  "guarded_source_operations": 7,
+  "substantive_source_records_read": 5,
+  "original_contracts_or_issued_price_determinations_read": 0,
+  "failed_source_requests": [
+    {
+      "url": "https://parliament.nt.gov.au/committees/list/public-accounts-committee/Darwin-Ship-Lift-Project/Submission-No.-5-Department-of-Logistics-and-Infrastructure-27-June-2025_Redacted.pdf",
+      "reason": "Reader returned (400) Content length is too large: 11565127; reported document length, not a known numeric tool cutoff.",
+      "failure_type": "technical_content_length",
+      "attempts": 1,
+      "denial": false,
+      "retried": false
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/naif-darwin-shiplift-financing-stages.2026-11-04/next-step.json",
+      "sha256": "bc5ee7cfc61f2fc01704f8e8788fdbad5f1658d31cf6cd5a0c7436de767014b5"
+    },
+    "stops_checked_initially": 80,
+    "stops_checked_after_failure": 81,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open independent official NT project or introduced bill primary text",
+        "url": "https://infrastructure.nt.gov.au/project/northern-marine-complex",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "open independent official NT project or introduced bill primary text",
+        "url": "https://legislation.nt.gov.au/api/sitecore/Bill/BPDF?id=19403",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "open independent official bill status or public redacted Treasury submission",
+        "url": "https://legislation.nt.gov.au/LegislationPortal/Bills/~/link.aspx?_id=1BC412B9C6CE484B8F09EDEDC622B572&amp%3B_z=z",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "open independent official bill status or public redacted Treasury submission",
+        "url": "https://parliament.nt.gov.au/committees/list/public-accounts-committee/Darwin-Ship-Lift-Project/Submission-No.-6-Department-of-Treasury-and-Finance-27-June-2025_Redacted.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "open public redacted DLI submission for operator and access arrangements",
+        "url": "https://parliament.nt.gov.au/committees/list/public-accounts-committee/Darwin-Ship-Lift-Project/Submission-No.-5-Department-of-Logistics-and-Infrastructure-27-June-2025_Redacted.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "read selected clauses28-30 on pricing in already successful bill PDF",
+        "url": "https://legislation.nt.gov.au/api/sitecore/Bill/BPDF?id=19403",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      },
+      {
+        "operation": "open independent Utilities Commission priorities, distinct from a price determination",
+        "url": "https://utilicom.nt.gov.au/publications/reports-and-reviews/documents/2024/Utilities-Commission-2024-25-Priorities.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://parliament.nt.gov.au/committees/list/public-accounts-committee/Darwin-Ship-Lift-Project/Submission-No.-5-Department-of-Logistics-and-Infrastructure-27-June-2025_Redacted.pdf",
+        "reason": "Reader returned (400) Content length is too large: 11565127; reported document length, not a known numeric tool cutoff.",
+        "failure_type": "technical_content_length",
+        "attempts": 1,
+        "denial": false,
+        "retried": false
+      }
+    ]
+  },
+  "coverage": "Nine query strings in four calls: NT project/access/operator, legislative status/assent and Utilities Commission determination leads. Six explicit primary targets; seven operations include a second focused read of the already successful bill. Five records readable. One DLI PDF failed once; no recovery or alternate route attempted.",
+  "not_opened": [
+    "All inherited stops/aliases/ABCB and restricted annexures/private portals remain untouched.",
+    "DLI public responses, Paspaley submission/hearing transcript, Hansard, explanatory statement, old newsroom release and other search leads were not inspected or used as substantive evidence.",
+    "No original deed, executed loan, assented Act, Gazette commencement/queuing notice, actual access policy, price determination, tariff schedule, cash ledger or performance record obtained.",
+    "No visual/PDF signature review, source archive/download/extraction, private records, communication/contact/subscription/upload/publication or excluded RSL artifact/validator access."
+  ],
+  "result": "Nine qualified findings. Bill passage and reported deed/loan dates established only at their attributed primary-record level; operative regime and actual access/prices/cash/performance remain gaps."
+}

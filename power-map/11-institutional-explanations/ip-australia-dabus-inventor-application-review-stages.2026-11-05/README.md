@@ -1,0 +1,11 @@
+# IP Australia: DABUS inventor, application and review stages
+
+The [official Full Court judgment](https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2022/2022fcafc0062), dated 13 April 2022, records the DABUS patent application’s lapse, allows the Commissioner’s appeal and sets aside the 2021 orders. Its disposition describes reinstatement of the Deputy Commissioner’s orders. It construes the named inventor as a natural person, while distinguishing derivative entitlement from inventorship.
+
+The judgment expressly leaves whether this application has a human inventor undecided and rejects the premise that excluding DABUS necessarily bars patenting every AI-devised invention. Proceedings-specific agreed facts are not independent technical proof of autonomous invention, novelty or inventive step. No patent grant, current register status, original administrative notice/service or actual delegation was verified.
+
+The [High Court’s November 2022 bulletin](https://www.hcourt.gov.au/sites/default/files/assets/library/hcabulletin/HighCourtBulletin2022_November.pdf) records special-leave refusal with costs on 11 November, distinct from a merits judgment or actual payment. The Full Court made no costs order; those are different procedural events. The [regulator manual](https://manuals.ipaustralia.gov.au/patent/5.4.3-inventions-produced-by-artificial-intelligence), published 8 January 2025, gives a later retrospective account and guidance, not an archived 2021 practice edition or proof of software/examiner implementation.
+
+[Seven qualified findings](findings.json), [ten locators](anchors.json), [sources](sources.json) and [coverage](search-log.json) preserve these distinctions. One bulletin screenshot returned a reference without an inspectable image; the visual request is stopped, and the table was reviewed in text only. No text-source failure or new primary stop.
+
+[Assistant mode2 dispositions](decisions.json), [process](process.json), [verification](verification.json) and [next step](next-step.json) retain all holds and gates. The judgment identifies Act compilation 49 and Regulations compilation 72, both dated 26 August 2021, as an agreed-version lead, not independently verified legislation. No private portal, archive, external action, canonical/catalogue/schema/queue/hold change or broader outcome inference.

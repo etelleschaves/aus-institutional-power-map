@@ -1,0 +1,298 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "4",
+    "25"
+  ],
+  "bounded_question": "What public TGA aggregate evidence records authorisations and uptake after the 2023 scheduling decision, and how do counts and periods differ from actual individuals, supply and outcomes?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/tga-psychedelic-scheduling-access-stages.2026-11-04/findings.json",
+    "sha256": "be85e5c80c6d12a252ccd0c5e42e615059f55d2febb5bbfb60b770d8efff3d02"
+  },
+  "rows": [
+    {
+      "id": "AG1",
+      "finding": "The public release has distinct release, data-cutoff and reporting-period dates.",
+      "anchor_ids": [
+        "release",
+        "methods"
+      ],
+      "qualification": "The disclosure log lists release on 11 September 2026; Document 1 records information held on 18 August 2026. Patient periods end June 2026; grant flow runs to 18 August. Document 2 has a separate 1 January\u20132 September 2026 request window. None is a historical capture timestamp. Do not combine them into one current snapshot.",
+      "claim_type": "temporal_scope"
+    },
+    {
+      "id": "AG2",
+      "finding": "Approval grants and current active prescribers are different units.",
+      "anchor_ids": [
+        "grants-active"
+      ],
+      "qualification": "The FOI gives product-specific grants by period and 61 active MDMA/61 active psilocybine prescribers at 18 August 2026. A prescriber can hold both approvals; 122 unique psychiatrists is not established. Grants include historical/current approvals. No unique-person accumulation, historical active series, expiry or workload inferred.",
+      "claim_type": "grant_flow_and_active_stock"
+    },
+    {
+      "id": "AG3",
+      "finding": "Self-reported treatment counts support bounded reported uptake, not unique people or doses.",
+      "anchor_ids": [
+        "patients",
+        "methods"
+      ],
+      "qualification": "For January\u2013June 2026, MDMA 104 total/92 newly commenced and psilocybine 47 total/38 newly commenced are separate product-period aggregates. Duplicates cannot be identified or removed, and no patient-level or prescription data is supplied. Do not sum periods/products into unique patients or equate counts to administrations/doses.",
+      "claim_type": "reported_uptake_not_unique_people"
+    },
+    {
+      "id": "AG4",
+      "finding": "Reporting lag and patient movement limit comparisons and uptake rates.",
+      "anchor_ids": [
+        "methods",
+        "denominators"
+      ],
+      "qualification": "Late half-year reports received after 18 August may change the counts; patients can discontinue, complete treatment or cease being reported. A period total need not equal the previous total plus new starts. Reports do not establish sustained treatment, capacity, authorisation utilisation or benefit. No patients-per-prescriber or completion rate computed.",
+      "claim_type": "measurement_limits"
+    },
+    {
+      "id": "AG5",
+      "finding": "The first-year performance and later grant data are not reconciled.",
+      "anchor_ids": [
+        "first-year",
+        "grants-active"
+      ],
+      "qualification": "The 2023\u201324 performance report states 12 applications and nine psychiatrists (three single-product prescribers for each substance, three for both). Later FOI grants for July\u2013December 2023 and January\u2013June 2024 sum to five MDMA plus five psilocybine, or ten product grants. Retain both without correcting, assuming equivalent units, inventing timing/revision/renewal causes or choosing a canonical count.",
+      "claim_type": "unresolved_cross_source_conflict"
+    },
+    {
+      "id": "AG6",
+      "finding": "Sponsor-reported supply is incomplete and uses pack/vial units.",
+      "anchor_ids": [
+        "supply"
+      ],
+      "qualification": "The FOI identified one relevant sponsor report for January\u2013June 2026 and no earlier sponsor reports in its records search. Thirty-eight packs of 25 MDMA 40 mg capsules and one vial of each specified powder are not prescriptions, doses administered, total market supply, all sponsors or proof earlier supply was zero. No patient/sponsor identities accessed.",
+      "claim_type": "limited_supply_evidence"
+    },
+    {
+      "id": "AG7",
+      "finding": "Reported adverse-event counts cannot yield a safety or efficacy result.",
+      "anchor_ids": [
+        "adverse-events",
+        "patients",
+        "denominators"
+      ],
+      "qualification": "Document 2 reports two MDMA events and zero psilocybin events for its 1 January\u20132 September 2026 request window. No matched exposed-person/dose denominator, causality, severity, completeness or separately stated exact extraction date is established. Do not divide by January\u2013June patient counts, infer incidence/no harm from zero or compare drug safety.",
+      "claim_type": "events_not_causal_incidence"
+    },
+    {
+      "id": "AG8",
+      "finding": "The SAS no-record statement is bounded to a specified internal search.",
+      "anchor_ids": [
+        "SAS-search"
+      ],
+      "qualification": "TGA reports no SAS A notifications or SAS B approvals identified from 1 July 2023 to 18 August 2026. This is not proof of no other lawful access, clinical trials, actual supply, private treatment or universal compliance. Existing 2023 trial/AP and jurisdictional gates remain distinct.",
+      "claim_type": "bounded_negative_search"
+    },
+    {
+      "id": "AG9",
+      "finding": "Recommendation: retain reported exercise by unit and stop the aggregate check.",
+      "anchor_ids": [
+        "denominators",
+        "first-year",
+        "methods"
+      ],
+      "qualification": "Assistant mode 2 recommendation: retain source/period-specific grant, active-prescriber, reported-patient, sponsor-supply and event-report assertions without merging denominators. A genuinely new official reconciliation/data-definition record is needed to close the 12-versus-10 first-year difference. Preserve earlier interim-date, original-law/delegation, ARTG/state and private-outcome gaps. No IDs, policy adoption, canonical application, hold release or further research.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "disclosure_release_date": "2026-09-11",
+    "document1_data_as_at": "2026-08-18",
+    "patients": [
+      {
+        "period": "2023-07/2023-12",
+        "product": "MDMA",
+        "total_reported": 1,
+        "newly_commenced_reported": 1
+      },
+      {
+        "period": "2023-07/2023-12",
+        "product": "psilocybine",
+        "total_reported": 0,
+        "newly_commenced_reported": 0
+      },
+      {
+        "period": "2024-01/2024-06",
+        "product": "MDMA",
+        "total_reported": 19,
+        "newly_commenced_reported": 18
+      },
+      {
+        "period": "2024-01/2024-06",
+        "product": "psilocybine",
+        "total_reported": 7,
+        "newly_commenced_reported": 7
+      },
+      {
+        "period": "2024-07/2024-12",
+        "product": "MDMA",
+        "total_reported": 44,
+        "newly_commenced_reported": 34
+      },
+      {
+        "period": "2024-07/2024-12",
+        "product": "psilocybine",
+        "total_reported": 25,
+        "newly_commenced_reported": 23
+      },
+      {
+        "period": "2025-01/2025-06",
+        "product": "MDMA",
+        "total_reported": 43,
+        "newly_commenced_reported": 34
+      },
+      {
+        "period": "2025-01/2025-06",
+        "product": "psilocybine",
+        "total_reported": 31,
+        "newly_commenced_reported": 17
+      },
+      {
+        "period": "2025-07/2025-12",
+        "product": "MDMA",
+        "total_reported": 95,
+        "newly_commenced_reported": 77
+      },
+      {
+        "period": "2025-07/2025-12",
+        "product": "psilocybine",
+        "total_reported": 31,
+        "newly_commenced_reported": 27
+      },
+      {
+        "period": "2026-01/2026-06",
+        "product": "MDMA",
+        "total_reported": 104,
+        "newly_commenced_reported": 92
+      },
+      {
+        "period": "2026-01/2026-06",
+        "product": "psilocybine",
+        "total_reported": 47,
+        "newly_commenced_reported": 38
+      }
+    ],
+    "grants": [
+      {
+        "period": "2023-07/2023-12",
+        "MDMA": 3,
+        "psilocybine": 3
+      },
+      {
+        "period": "2024-01/2024-06",
+        "MDMA": 2,
+        "psilocybine": 2
+      },
+      {
+        "period": "2024-07/2024-12",
+        "MDMA": 7,
+        "psilocybine": 8
+      },
+      {
+        "period": "2025-01/2025-06",
+        "MDMA": 9,
+        "psilocybine": 5
+      },
+      {
+        "period": "2025-07/2025-12",
+        "MDMA": 28,
+        "psilocybine": 22
+      },
+      {
+        "period": "2026-01/2026-06",
+        "MDMA": 20,
+        "psilocybine": 24
+      },
+      {
+        "period": "2026-07-01/2026-08-18",
+        "MDMA": 2,
+        "psilocybine": 5
+      }
+    ],
+    "active_snapshot": {
+      "as_at": "2026-08-18",
+      "MDMA": 61,
+      "psilocybine": 61,
+      "cross_product_unique_people_verified": false
+    },
+    "performance_first_year": {
+      "period": [
+        "2023-07-01",
+        "2024-06-30"
+      ],
+      "applications_authorised": 12,
+      "psychiatrists": 9,
+      "MDMA_only": 3,
+      "psilocybin_only": 3,
+      "both": 3
+    },
+    "later_FOI_first_year_grants_derived": {
+      "MDMA": 5,
+      "psilocybine": 5,
+      "product_grants_total": 10
+    },
+    "first_year_discrepancy_unresolved": true,
+    "sponsor_report": {
+      "period": "2026-01/2026-06",
+      "relevant_reports_identified": 1,
+      "rows": [
+        {
+          "product": "MDMA",
+          "form": "40mg capsules",
+          "pack_size": "25 capsules",
+          "quantity_supplied": 38
+        },
+        {
+          "product": "MDMA",
+          "form": "100% powder for compounding",
+          "pack_size": "1g vial",
+          "quantity_supplied": 1
+        },
+        {
+          "product": "psilocybine",
+          "form": "100% powder for compounding",
+          "pack_size": "10g vial",
+          "quantity_supplied": 1
+        }
+      ],
+      "total_supply_established": false
+    },
+    "SAS_search": {
+      "period": [
+        "2023-07-01",
+        "2026-08-18"
+      ],
+      "Category_A_notifications_identified": 0,
+      "Category_B_approvals_identified": 0
+    },
+    "adverse_event_document2": {
+      "request_window": [
+        "2026-01-01",
+        "2026-09-02"
+      ],
+      "MDMA_events_reported": 2,
+      "psilocybin_events_reported": 0,
+      "exact_extraction_date_separately_stated": false,
+      "causal_incidence_or_safety_established": false
+    }
+  },
+  "stage_boundaries": {
+    "unique_people_doses_or_current_November2026_counts_verified": false,
+    "original_grants_HREC_state_import_compliance_or_delegation_verified": false,
+    "first_year_approval_discrepancy_reconciled": false,
+    "complete_supply_or_complete_treatment_reporting_verified": false,
+    "causal_event_incidence_efficacy_or_health_outcomes_verified": false,
+    "historical_law_current_ARTG_or_prior_interim_date_conflict_resolved": false,
+    "canonical_application_or_hold_release": false
+  }
+}

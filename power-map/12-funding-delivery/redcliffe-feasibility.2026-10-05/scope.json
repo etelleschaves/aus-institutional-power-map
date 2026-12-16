@@ -1,0 +1,214 @@
+{
+  "format_version": "0.1.0",
+  "record_kind": "local_research_scope_and_feasibility",
+  "recorded_on": "2026-10-05",
+  "title": "Redcliffe Medicare Mental Health Centre commissioning and delivery",
+  "status": "feasibility_complete_with_limits",
+  "authorization_basis": "User approved the recommended sequence with 'let’s do it'; this package implements the first Redcliffe scope and feasibility step.",
+  "research_question": "How did public funding become a commissioned Redcliffe service, who could select its provider and conditions, and what evidence establishes delivery?",
+  "feasibility_verdict": "Proceed with a bounded reference-only commissioning study; a complete funding-to-outcomes explanation is not yet supported.",
+  "research_cutoff": "2026-10-05",
+  "proposed_core_window": {
+    "start": "2024-01-01",
+    "end": "2025-12-31",
+    "basis": "Analytical search boundary, not an asserted decision or operating interval. Earlier bilateral instruments are antecedent context; later material is labelled retrospective or current."
+  },
+  "selection": {
+    "unit": "One Redcliffe commissioning episode and service",
+    "geography": "Redcliffe and Kippa-Ring, Queensland",
+    "jurisdictions": "Commonwealth and Queensland roles require source-specific evidence; geography alone does not establish authority.",
+    "active_new_cases": 1,
+    "queued_case": "Victorian civil-engineering registration",
+    "existing_comparator": "Waterloo historical planning case, without extending its approved scope"
+  },
+  "inclusions": [
+    "Funding authority and conditions",
+    "Provider-selection process and published award",
+    "Contracted commitments where public",
+    "Needs assessment and documented participation",
+    "Official opening, reported availability and centre-specific aggregate activity if available",
+    "Accountability and counter-evidence"
+  ],
+  "exclusions": [
+    "Other Medicare Mental Health Centres except explicitly labelled context",
+    "Redcliffe Safe Space and other similarly named services",
+    "Whole-of-PHN or whole-of-Queensland coverage",
+    "Patient records and personal health information",
+    "Unnecessary person profiles and contact details",
+    "Clinical-effectiveness claims without appropriate evidence",
+    "Later expansion or new service pilots",
+    "Automatic identity merges or new canonical predicates"
+  ],
+  "controls": {
+    "canonical_import_allowed": false,
+    "staging_import_allowed": false,
+    "source_archival_allowed": false,
+    "external_contacts_allowed": false,
+    "publication_allowed": false,
+    "mcp_activation_allowed": false,
+    "application_changes_allowed": false,
+    "independent_human_review_completed": false
+  },
+  "date_rules": [
+    "Tender closing date is not award date.",
+    "Official opening is not necessarily first service date.",
+    "A regional rollout from July does not prove Redcliffe opened in July.",
+    "Do not derive publication dates from filenames, search crawl dates or plan labels.",
+    "Do not backdate current provider descriptions or later activity plans."
+  ],
+  "money_rules": [
+    "Keep joint funding announcement, program envelope, centre allocation, contract value and actual payment distinct.",
+    "No centre-specific amount may be inferred from a multi-site plan total.",
+    "A grant or contract does not by itself establish control or provider dependence.",
+    "Retain currency, period, amount type, payer, payee and missing splits explicitly."
+  ],
+  "actor_candidates": [
+    {
+      "id": "a-commonwealth",
+      "label": "Australian Government",
+      "kind": "government",
+      "source_ids": [
+        "s07",
+        "s12"
+      ],
+      "limit": "Exact contracting department, historical name and instrument require resolution."
+    },
+    {
+      "id": "a-queensland",
+      "label": "Queensland Government",
+      "kind": "government",
+      "source_ids": [
+        "s07",
+        "s12",
+        "s13"
+      ],
+      "limit": "Do not infer a direct payment to the PHN or provider."
+    },
+    {
+      "id": "a-phn",
+      "label": "Brisbane North PHN",
+      "kind": "organisation_trading_name_candidate",
+      "source_ids": [
+        "s01",
+        "s07",
+        "s11"
+      ],
+      "limit": "Publisher identifies Partners 4 Health Limited as legal operator; verify registry identity before canonical mapping."
+    },
+    {
+      "id": "a-provider",
+      "label": "Communify Queensland Ltd",
+      "kind": "organisation_candidate",
+      "source_ids": [
+        "s01",
+        "s06",
+        "s07"
+      ],
+      "limit": "Published award and public-facing Communify role; registry review still required."
+    },
+    {
+      "id": "a-service",
+      "label": "Redcliffe Medicare Mental Health Centre",
+      "kind": "service_or_site",
+      "source_ids": [
+        "s07",
+        "s08"
+      ],
+      "limit": "Not automatically a separate legal entity."
+    },
+    {
+      "id": "a-metro-north",
+      "label": "Metro North Health",
+      "kind": "organisation_candidate",
+      "source_ids": [
+        "s04",
+        "s14"
+      ],
+      "limit": "Reported endorsement and planning role do not establish procurement authority."
+    },
+    {
+      "id": "a-community",
+      "label": "Redcliffe community participants",
+      "kind": "source_local_participation_category",
+      "source_ids": [
+        "s06"
+      ],
+      "limit": "Invitation only; no person roster or representation claim."
+    }
+  ],
+  "coverage": {
+    "selection_method": "Purposive feasibility sample; not an exhaustive register census.",
+    "case_count": 1,
+    "source_reference_count": 19,
+    "source_variant_rule": "Three award publications are three references to one Redcliffe award row, not three awards. No byte-equivalence asserted.",
+    "document_dispositions": [
+      "used_for_findings",
+      "context_only",
+      "lead_only"
+    ],
+    "national_or_state_population_denominator": null,
+    "missing_denominators": [
+      "All tender applicants",
+      "All competing offers",
+      "All consultation participants",
+      "Affected population represented",
+      "All Redcliffe funding transactions"
+    ],
+    "completeness_rule": "Account for every selected reference and every required evidence family. No national, state, applicant or participation completeness percentage."
+  },
+  "required_evidence_families": [
+    {
+      "id": "e1",
+      "name": "Funding authority and conditions",
+      "status": "partial",
+      "completion": "Read relevant bilateral clauses and seek centre-specific grant schedule or documented limit."
+    },
+    {
+      "id": "e2",
+      "name": "Needs and participation",
+      "status": "partial",
+      "completion": "Distinguish invitation and retrospective planning narrative from attendance, findings and attributable changes."
+    },
+    {
+      "id": "e3",
+      "name": "Provider selection",
+      "status": "partial",
+      "completion": "Resolve tender identifier, invitation, criteria, decision date and award evidence; preserve unavailable evaluation records."
+    },
+    {
+      "id": "e4",
+      "name": "Contracted commitments",
+      "status": "missing",
+      "completion": "Seek signed agreement or public schedule for term, value, obligations and reporting; no substitution from employment ads."
+    },
+    {
+      "id": "e5",
+      "name": "Delivery and accountability",
+      "status": "partial",
+      "completion": "Find centre-specific commencement or activity evidence and accountability terms; opening announcement alone does not establish outputs or outcomes."
+    },
+    {
+      "id": "e6",
+      "name": "Identity time and reuse",
+      "status": "partial",
+      "completion": "Resolve legal identities, source versions and source-specific archival policy; no archival until permitted."
+    }
+  ],
+  "next_work": [
+    "Continue targeted reference-only research into the original tender and centre-specific funding/contract documents.",
+    "Review the proposed scope and identity/semantic boundaries before a model trial.",
+    "Resolve source-specific permissions or select suitable reusable sources before archival capture.",
+    "Prepare a small varied local model trial only after the scope and source-use route are settled.",
+    "Keep Victorian registration queued and Waterloo unchanged."
+  ],
+  "completion_criteria": [
+    "Every selected reference has a disposition, access state, locator and reuse status.",
+    "Six institutional questions have supported bounded findings or explicit gaps.",
+    "Closing, award, opening, first service, publication and observation dates remain distinct.",
+    "Amounts are labelled by type and do not silently become payments.",
+    "Counter-evidence and source-version issues remain visible.",
+    "Reference-only sources have no retained bytes or snapshot hashes.",
+    "Existing sealed records and applications remain unchanged.",
+    "Local structural checks and a separate assistant review are recorded without claiming independent human signoff."
+  ]
+}

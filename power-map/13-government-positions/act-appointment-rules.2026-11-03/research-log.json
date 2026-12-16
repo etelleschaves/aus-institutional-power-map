@@ -1,0 +1,74 @@
+{
+  "recorded_on": "2026-11-03",
+  "log_kind": "Concise reconstructed activity record, not a verbatim tool transcript",
+  "activities": [
+    {
+      "operation": "Pre-write integrity",
+      "result": "Checked acceptance absence after offline attempt, prior review integrity, then recorded explicit ACT1\u2013ACT3 approval. Checked accepted successor scopes before this packet."
+    },
+    {
+      "operation": "Official public-source reading",
+      "target": "https://www.legislation.act.gov.au/a/2001-14/",
+      "result": "Index and current PDF identify R126 effective 23 February 2026; proposed legislation not treated as enacted."
+    },
+    {
+      "operation": "Temporary retrieval and extraction",
+      "target": "/tmp/maw-act-legislation-r126.pdf",
+      "result": "Public HTTPS curl download succeeded under approved network escalation. pdftotext layout extraction used for section/context reading."
+    },
+    {
+      "operation": "Focused source comparison",
+      "target": "Coroners R51 s11 and dictionary; Magistrates Court R105 ss9 and 9B; Legislation R126 selected sections",
+      "result": "Separated dictionary scope, appointment form, acting and publication gateways; no actual appointment inferred. Final source check confirmed the exclusion is limited to subsection 9(2), and incorporated s9B directions as a further actor qualification."
+    },
+    {
+      "operation": "Focused local text search",
+      "target": "Coroners R51 extracted text",
+      "terms": [
+        "registrar",
+        "notifiable",
+        "appointment",
+        "delegat"
+      ],
+      "result": "No s11 notification declaration identified in this focused reading; not an exhaustive search of other instruments."
+    },
+    {
+      "operation": "Visual review",
+      "target": "/tmp/maw-act-legislation-r126.pdf",
+      "pdf_pages_one_based": [
+        1,
+        20,
+        21,
+        25,
+        26,
+        31,
+        32,
+        140,
+        154,
+        155,
+        174,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        187,
+        188
+      ],
+      "result": "All 22 enumerated pages inspected through rendered images; relevant section text, qualifications and edition footer match extraction. One oversized image response was not counted until those pages were inspected in smaller batches."
+    }
+  ],
+  "exercise_search_restarted": false,
+  "new_public_record_lead": false,
+  "excluded_work": [
+    "Case-law/judicial interpretation search",
+    "Historical Legislation Act editions",
+    "New holder or appointment instrument search",
+    "Canonical/catalogue mutation",
+    "Publication, deployment, outreach or hold release"
+  ]
+}

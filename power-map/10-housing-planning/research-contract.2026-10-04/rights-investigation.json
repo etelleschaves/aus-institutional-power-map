@@ -1,0 +1,148 @@
+{
+  "receipt_version": "0.1.0",
+  "record_type": "bounded_policy_metadata_investigation_not_source_capture",
+  "checked_at": "2026-10-04T11:38:30Z",
+  "case_reference": "PP-2021-3265",
+  "investigator": "assistant subagent; operational risk review, not legal advice or independent human signoff",
+  "status": "findings_for_main_review_no_hold_release",
+  "scope": {
+    "inventory_ids": ["X01", "W75"],
+    "allowed_method": "Read official policy HTML and official-source search-index excerpts; inspect existing local metadata only.",
+    "pdfs_downloaded_or_opened": 0,
+    "held_source_bodies_acquired": 0,
+    "city_of_sydney_requests": 0,
+    "external_contacts": 0,
+    "canonical_writes": 0,
+    "archive_changes": 0,
+    "hold_releases": 0,
+    "source_body_retention": false,
+    "file_write": "Only this new metadata/paraphrase receipt."
+  },
+  "existing_receipt": "../capture-model-trial.2026-10-03/capture-receipt.json",
+  "findings": [
+    {
+      "inventory_id": "X01",
+      "title": "Sydney Local Environmental Plan 2012 Amendment No 83",
+      "approved_source_url": "https://legislation.nsw.gov.au/view/pdf/asmade/epi-2022-679",
+      "source_url_fetched_this_investigation": false,
+      "prior_status": "pending_rights_review",
+      "recommended_disposition": "remain_pending_rights_review",
+      "main_review_required": true,
+      "observations": [
+        "The exact NSW legislation copyright endpoint /copyright returned HTTP 403 in the web tool. Its current policy text was not verified.",
+        "The official M1993-28 HTML page is marked Archived, issued 13 August 1993, and describes its attached notice as a draft. It is evidence of a historical policy proposal, not adequate proof of today's operative conditions.",
+        "Official search-index excerpts identify the published 1993 notice as Gazette No 94, 27 August 1993, instrument 1993 No 446A.",
+        "A later official-source index result identifies 1996 No 490, published in Gazette No 110 of 27 September 1996, page 6611. Its page 1 expressly includes environmental planning instruments in legislative material; page 3 clause 7 says the 1993 authorisation is replaced/subsumed, preserving accrued rights/liabilities.",
+        "Current official North Sydney and Albury copyright HTML pages refer to the 1996 notice as varied by Gazette No 20 of 19 January 2001. Those pages establish that these councils cite a later variation; they do not supply the variation's operative text or independently establish all current conditions for this project."
+      ],
+      "operational_result": "Do not rely on 1993 alone or transfer Planning's CC licence to legislation. There is a more relevant 1996 authority lead expressly mentioning planning instruments, but the full operative conditions, 2001 variation and current exact-site policy remain unverified. No assertion that copying X01 is prohibited or permitted is made here.",
+      "limitations": [
+        "The 1993 and 1996 PDFs were not opened or acquired; observations about them are limited to official-source indexed excerpts.",
+        "The exact current copyright policy could not be read. Third-party descriptions encountered in search were not used as licensing evidence.",
+        "No full variation/revocation search or legal interpretation was performed.",
+        "No conclusion is drawn about X01's historical legal effect, commencement, authenticity or applicability.",
+        "The PCO corporate site's own copyright permission is not silently extended to the separate legislation site."
+      ],
+      "next_bounded_step": "Obtain and review the exact current NSW legislation copyright page and its linked conditions through an accessible official presentation or user-supplied copy; resolve any applicable later variation before a separate source-specific retention decision. Preserve X01 as an unarchived reference until main review records that decision.",
+      "supporting_policy_check_ids": ["R01", "R02", "R03", "R04", "R05", "R06", "R07", "R08"]
+    },
+    {
+      "inventory_id": "W75",
+      "title": "Explanation of provisions - Waterloo Estate (South).",
+      "approved_source_url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Explanation+of+provisions+-+Waterloo+Estate+(South).PDF",
+      "source_url_fetched_this_investigation": false,
+      "prior_status": "pending_rights_review",
+      "recommended_disposition": "remain_pending_rights_review",
+      "main_review_required": true,
+      "observations": [
+        "The official Waterloo portal index lists this title among the documents exhibited in early 2022. That listing confirms a documentary reference, not its author, copyright ownership or document-specific permission.",
+        "The portal copyright page, last updated 2 October 2025, states a general CC BY 4.0 policy for department material and expressly excludes third-party intellectual property, which may be unmarked, and legislation.",
+        "No source-specific ownership or permission metadata for W75 was found in the bounded official HTML/index search. Its title and S3 hosting are not treated as proof that every part is department-owned.",
+        "The portal terms endpoint timed out in this run; the existing packet's CC BY 3.0/4.0 discrepancy was not re-resolved."
+      ],
+      "operational_result": "No rights change supported. Keep W75 unretained; no substitution with a newly discovered document URL, and no new substantive claim extraction.",
+      "limitations": [
+        "The W75 PDF was deliberately not read; lack of HTML ownership metadata does not establish the absence of a notice inside it.",
+        "No external permission request was made."
+      ],
+      "next_bounded_step": "Seek source-specific ownership/permission evidence through official metadata or an explicitly authorized rights-only inspection or permission workflow. A project-owner approval alone does not resolve third-party copyright.",
+      "supporting_policy_check_ids": ["R09", "R10", "R11"]
+    }
+  ],
+  "policy_checks": [
+    {
+      "id": "R01",
+      "url": "https://legislation.nsw.gov.au/copyright",
+      "method": "web_open_html",
+      "result": "HTTP 403; no policy body read"
+    },
+    {
+      "id": "R02",
+      "url": "https://legislation.nsw.gov.au/",
+      "method": "web_open_html",
+      "result": "HTTP 403; no homepage body read"
+    },
+    {
+      "id": "R03",
+      "url": "https://arp.nsw.gov.au/m1993-28-copyright-legislation",
+      "method": "web_open_html",
+      "result": "Read official archived memorandum and draft notice. Locator: Status, Detailed Outline, Definitions, Interim arrangements and AR Details.",
+      "policy_date": "1993-08-13"
+    },
+    {
+      "id": "R04",
+      "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-1993-446A",
+      "method": "official_source_search_index_only_no_pdf_request",
+      "result": "Index excerpt identifies Gazette No 94, 27 August 1993 and notice definitions. No PDF acquired."
+    },
+    {
+      "id": "R05",
+      "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-1996-490",
+      "method": "official_source_search_index_only_no_pdf_request",
+      "result": "Index excerpts identify publication 27 September 1996, page 1 planning-instrument category and page 3 clause 7 replacement/subsumption of 1993. No PDF acquired."
+    },
+    {
+      "id": "R06",
+      "url": "https://www.northsydney.nsw.gov.au/council/copyright",
+      "method": "web_open_html",
+      "result": "Read point 5 reference to 1996 notice and 2001 variation; own-site policy, not a grant covering this project's X01 archive."
+    },
+    {
+      "id": "R07",
+      "url": "https://www.alburycity.nsw.gov.au/index.php/copyright",
+      "method": "web_open_html",
+      "result": "Read point 5 reference to 1996 notice and 2001 variation; own-site policy, not the original variation text."
+    },
+    {
+      "id": "R08",
+      "url": "https://pco.nsw.gov.au/accessing-legislation.html",
+      "method": "web_open_html",
+      "result": "PCO describes its operation of the legislation site and static as-made collection; free public access does not itself decide archival/republication permission."
+    },
+    {
+      "id": "R09",
+      "url": "https://www.planningportal.nsw.gov.au/ppr/finalisation/waterloo-estate-south",
+      "method": "official_source_search_index_only",
+      "result": "W75 title listed under documents exhibited in early 2022; no authorship or document-specific rights field found in the returned listing. No linked document requested."
+    },
+    {
+      "id": "R10",
+      "url": "https://www.planningportal.nsw.gov.au/copyright-and-disclaimer",
+      "method": "web_open_html",
+      "result": "Read departmental CC BY 4.0 statement and exclusions for third-party material and legislation; accompanying notices must be retained.",
+      "page_last_updated": "2025-10-02"
+    },
+    {
+      "id": "R11",
+      "url": "https://www.planningportal.nsw.gov.au/support/terms-and-conditions",
+      "method": "web_open_html",
+      "result": "Tool timeout; not reverified in this investigation."
+    }
+  ],
+  "additional_unavailable_policy_url_checks": [
+    {"url": "https://www.legislation.nsw.gov.au/copyright", "result": "Tool inaccessible"},
+    {"url": "https://legislation.nsw.gov.au/copyright/", "result": "Tool cache miss"},
+    {"url": "https://legislation.nsw.gov.au/information/copyright", "result": "Tool inaccessible; alternative route not established"}
+  ],
+  "method_limit": "Search-index excerpts are discovery evidence with incomplete context and uncertain crawl freshness. No third-party legal corpus licensing claims were adopted. This receipt records operational observations and recommendations only, and is not a source licence, clearance or legal opinion."
+}

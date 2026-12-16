@@ -1,0 +1,109 @@
+{
+  "version": "0.1.0",
+  "recorded_on": "2026-10-07",
+  "origin": "Scope summary of the preceding assistant P-role recommendations in this conversation; not a claim of a separate human P review.",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_reviewer_impersonated": false
+  },
+  "recommendations": [
+    {
+      "id": "P1",
+      "action": "accept_bounded_source_descriptions",
+      "targets": "42 batch17 shadow positions gpo-0588 through gpo-0629",
+      "limits": "Source-described parliamentary roles only; no permanent identity, legal-office, current establishment or executive authority certification."
+    },
+    {
+      "id": "P2",
+      "action": "accept_narrow_template_dispositions",
+      "targets": "36 excluded-category occurrences and three repetition dispositions in the batch17 shadow table",
+      "limits": "Exclusion means outside this template, not nonexistent. Repetitions do not establish extra positions or headcount."
+    },
+    {
+      "id": "P3",
+      "action": "admit_four_exact_table_descriptions",
+      "targets": [
+        {
+          "subdecision": "P3a",
+          "source_observation_id": "b17-st-012",
+          "new_position_id": "gpo-0630",
+          "title": "Shadow Minister for Environment",
+          "rationale": "Article variation does not negate the clear published table description."
+        },
+        {
+          "subdecision": "P3b",
+          "source_observation_id": "b17-st-064",
+          "new_position_id": "gpo-0631",
+          "title": "Shadow Special Minister of State",
+          "rationale": "Table and earlier prose agree; retain the later shortened observation."
+        },
+        {
+          "subdecision": "P3c",
+          "source_observation_id": "b17-st-076",
+          "new_position_id": "gpo-0632",
+          "title": "Shadow Minister for Urban Infrastructure and Cities",
+          "rationale": "Full wording appears in both table and prose."
+        },
+        {
+          "subdecision": "P3d",
+          "source_observation_id": "b17-st-077",
+          "new_position_id": "gpo-0633",
+          "title": "Shadow Minister for Brisbane 2032 Olympic and Paralympic Games",
+          "rationale": "Expanded table wording is sufficient for a source-described role; retain shorthand prose."
+        }
+      ],
+      "limits": "Preserve exact titles and all variants. This scoped relaxation does not approve aliases, cross-time identity, permanent or independent legal offices, October currency, powers, holders or canonical application."
+    },
+    {
+      "id": "P4",
+      "action": "continue_four_holds",
+      "targets": [
+        "b17-st-035",
+        "b17-st-058",
+        "b17-st-059",
+        "b17-st-081"
+      ],
+      "limits": "Assistant Treasurer tier, Defence single-versus-separate role interpretation, and Early Learning/Childhood wording remain unresolved. Approval is of holding, not admission."
+    },
+    {
+      "id": "P5",
+      "action": "accept_historical_geographic_contexts",
+      "targets": "All 150 House electoral-division contexts",
+      "limits": "2025 source labels and AEC reporting groups only. No boundaries, external codes, territorial attachment or currentness inferred."
+    },
+    {
+      "id": "P6",
+      "action": "accept_derived_descriptions_and_non_additive_mapping",
+      "targets": "All 150 House membership descriptions and their one decomposition mapping",
+      "limits": "Analyst-generated wording, House institutional context and historical election scope. Not 150 admitted catalogue offices or permanent seat identities; never add aggregate and components."
+    },
+    {
+      "id": "P7",
+      "action": "accept_retrieval_clarifications",
+      "targets": "itc-001 through itc-009",
+      "limits": "Preserve failed attempt dates and null substantive read dates; no frozen-row rewriting."
+    },
+    {
+      "id": "P8",
+      "action": "accept_six_scoped_temporal_claims",
+      "targets": "itp-001 through itp-006",
+      "limits": "Preserve update/linked-data/schedule/event-only/unknown distinctions and each existing limitation. No office-validity or clock-driven completion propagation."
+    },
+    {
+      "id": "P9",
+      "action": "strengthen_purpose_specific_operative_gate",
+      "targets": "Versioned continuity validation; actual queue remains empty",
+      "limits": "Require explicit operative purpose and matched rule/trigger evidence. Formal determination alone must not establish ordinary-election use; it can support enrolment only with matching evidenced rule. No individual identity cases approved."
+    }
+  ],
+  "boundaries": {
+    "holders": false,
+    "canonical_import": false,
+    "identity_merges": false,
+    "individual_identity_cases_approved": 0,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "existing_snapshots_rewritten": false
+  }
+}

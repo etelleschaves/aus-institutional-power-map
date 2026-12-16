@@ -1,0 +1,142 @@
+{
+  "research_only": true,
+  "original_agenda_section": "66;26.4",
+  "bounded_question": "Can public primary records locate the referenced February BWRO or matched later revocation/certificate,while distinguishing orders and requirements from service,completed work and current status?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/nsw-crown-street-prohibition-order-exercise-boundaries.2026-11-04/findings.json",
+    "sha256": "0e63073acebbcab84429cf73489437854e04765fe2e671051f923139159210f3"
+  },
+  "rows": [
+    {
+      "id": "CF1",
+      "finding": "The referenced February rectification-order publication was located and matched by developer,lot,address and publication date.",
+      "anchor_ids": [
+        "February-publication",
+        "February-body-limit"
+      ],
+      "qualification": "Its PDF exposed no text and its two renders no inspectable image. Full original wording,signature and schedule remain unverified;no reconstruction from the later March order.",
+      "claim_type": "publication_match_not_full_body_verification"
+    },
+    {
+      "id": "CF2",
+      "finding": "A distinct readable order dated20March2024requires PSR to remediate defects at the same lot,with address also naming2ParkinsonStreet.",
+      "anchor_ids": [
+        "March-identity",
+        "March-procedure",
+        "publication-versions"
+      ],
+      "qualification": "Decision-level exercise and reported procedure supported;original delegation,service,statutory edition,submissions and testing not independently checked. Same actors/lot do not establish instrument identity or supersession.",
+      "claim_type": "documented_later_order_not_supersession"
+    },
+    {
+      "id": "CF3",
+      "finding": "The March schedule identifies four defect topics and required remedies.",
+      "anchor_ids": [
+        "March-schedule"
+      ],
+      "qualification": "Balcony waterproofing,balustrade glass markings,bathroom tiling and roof issues are regulator findings/requirements,not independent engineering conclusions,completed work or a quantified affected-resident population.",
+      "claim_type": "attributed_defect_and_requirement_account"
+    },
+    {
+      "id": "CF4",
+      "finding": "The March order separates reports,testing and rectification stages using relative month periods.",
+      "anchor_ids": [
+        "March-stages"
+      ],
+      "qualification": "Report2months/work6months for balcony/bathrooms,roof2/3months,glass3months;atleast10bathrooms testing for report. No service-based due dates,actual submissions,compliance or deadline breach established.",
+      "claim_type": "requirements_not_completed_stages"
+    },
+    {
+      "id": "CF5",
+      "finding": "The March document conditionally addresses any stop-work orders and uses differing revocation/modification wording.",
+      "anchor_ids": [
+        "March-stopwork"
+      ],
+      "qualification": "Cover permits revocation or modification to allow work;clause12refers to revocation. Preserve both without inferring a specific SWOexists,its actual revocation or a legal resolution of the wording.",
+      "claim_type": "conditional_mechanism_and_wording_limit"
+    },
+    {
+      "id": "CF6",
+      "finding": "Duration,appeal and notice passages do not prove current status or completion.",
+      "anchor_ids": [
+        "March-duration-review",
+        "March-service",
+        "search-response-limit"
+      ],
+      "qualification": "Clause13and continuing-effect notes preserved without automatic-lapse/release/violation inference. No actual appeal/stay,receipt,revocation,certificate,repair or occupation verified. Search nominal no-match conflicts with body;no absence inference.",
+      "claim_type": "mechanisms_not_later_events"
+    },
+    {
+      "id": "CF7",
+      "finding": "The bounded later-status search did not establish a matched revocation or occupation certificate.",
+      "anchor_ids": [
+        "later-status-search",
+        "publication-versions",
+        "February-body-limit"
+      ],
+      "qualification": "Sevenqueries/threecalls,not exhaustive registers/courts/certification records. No proof of non-action/non-revocation,current force,unsafe occupation or completed repairs;publication/fileupdate dates are distinct.",
+      "claim_type": "bounded_unresolved_status"
+    },
+    {
+      "id": "CF8",
+      "finding": "Recommendation: retain separate February publication/body status,March issued order,relative requirements and observed completion/status evidence.",
+      "anchor_ids": [
+        "February-publication",
+        "February-body-limit",
+        "March-identity",
+        "March-stages",
+        "March-stopwork",
+        "later-status-search"
+      ],
+      "qualification": "Assistantmode2research only;no schema/policy adoption,ID allocation,canonical application or hold release. Stop render retries and repeated broad searches absent a genuinely new primary lead.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "February_publication_date": "2024-02-12",
+    "March_order_date": "2024-03-20",
+    "both_PDF_metadata_update_date": "2024-06-28",
+    "developer_ACN": "601764578",
+    "lot": "Lot100DP1214547",
+    "March_inspection_reported": "2024-02-29",
+    "March_notice_of_intention_reported": "2024-03-08",
+    "March_representations_reported": "2024-03-15",
+    "March_defect_topics": 4,
+    "relative_months": {
+      "balcony_report": 2,
+      "balcony_works": 6,
+      "glass": 3,
+      "bathroom_report": 2,
+      "bathroom_works": 6,
+      "roof_report": 2,
+      "roof_works": 3
+    },
+    "minimum_bathroom_tests_for_report": 10,
+    "February_PDF_pages": 12,
+    "February_extracted_text_lines": 0,
+    "March_PDF_pages": 12,
+    "March_extracted_text_lines": 435,
+    "visual_pages_requested": 2,
+    "visual_pages_inspected": 0,
+    "February_full_body_verified": false,
+    "supersession_or_revocation_established": false,
+    "matched_later_certificate_established": false,
+    "stopwork_wording_difference_unresolved": true
+  },
+  "stage_boundaries": {
+    "original_historical_Act_and_delegation_independently_verified": false,
+    "actual_service_receipt_verified": false,
+    "actual_reports_tests_or_repairs_completed_verified": false,
+    "actual_deadline_breach_or_lapse_established": false,
+    "actual_SWO_existence_modification_or_revocation_verified": false,
+    "actual_appeal_stay_revocation_certificate_current_force_verified": false,
+    "independent_safe_occupation_or_transaction_verified": false,
+    "private_resident_account_accessed": false,
+    "canonical_application_or_hold_release": false,
+    "policy_or_schema_adopted": false
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "document_type": "act_g1_representation_readiness_research",
+  "recorded_on": "2026-11-03",
+  "status": "prepared_for_scoped_research_disposition",
+  "jurisdiction": "ACT",
+  "scope": "Two accepted capacity pairs only; current saved contracts and accepted source bounds, not fresh law or live database state.",
+  "accepted_inputs": [
+    {
+      "path": "power-map/13-government-positions/act-court-registry-acceptance.2026-11-03/acceptance-ledger.json",
+      "sha256": "36b101c969088b01a1a176a8c77a9c11bc7807f126b8c12ed888cbf63a97250e"
+    },
+    {
+      "path": "power-map/13-government-positions/act-appointment-rules-acceptance.2026-11-03/acceptance-ledger.json",
+      "sha256": "27c405b0210eeb00c94709ee9b63160e715eba2060808c1db8cbbb41df7e4767"
+    }
+  ],
+  "observations": [
+    {
+      "id": "O1",
+      "record_kind": "accepted_research",
+      "statement": "ACT1 and ACT2 accept distinct concurrent-capacity descriptions; they do not accept canonical identity, classification changes, holders or operative intervals.",
+      "source_ids": [
+        "G1-S1"
+      ],
+      "canonical_assertion_type": null
+    },
+    {
+      "id": "O2",
+      "record_kind": "local_file_observation",
+      "statement": "All four catalogue descriptions are provisional and unreviewed, with null canonical IDs, validity and capacity. Chief roles are office-labelled; both registrar descriptions are organisational_job-labelled.",
+      "source_ids": [
+        "G1-S3"
+      ],
+      "canonical_assertion_type": null
+    },
+    {
+      "id": "O3",
+      "record_kind": "local_contract_observation",
+      "statement": "The research protocol includes concurrent_capacity and separates office, job, capacity, appointment and person; names and body context do not establish identity or authority.",
+      "source_ids": [
+        "G1-S4",
+        "G1-S5"
+      ],
+      "canonical_assertion_type": null
+    },
+    {
+      "id": "O4",
+      "record_kind": "local_contract_observation",
+      "statement": "The canonical glossary permits persistent statutory positions as office entities. Capacity is not a top-level entity type or a dedicated relationship predicate in the frozen vocabulary.",
+      "source_ids": [
+        "G1-S6",
+        "G1-S7",
+        "G1-S16"
+      ],
+      "canonical_assertion_type": null
+    },
+    {
+      "id": "O5",
+      "record_kind": "local_contract_observation",
+      "statement": "The catalogue schema requires null capacity and offers only office, organisational_job or aggregate position forms; it has no statutory_capacity form.",
+      "source_ids": [
+        "G1-S10",
+        "G1-S11"
+      ],
+      "canonical_assertion_type": null
+    },
+    {
+      "id": "O6",
+      "record_kind": "local_contract_observation",
+      "statement": "The existing concurrent-capacity hypothesis schema fixes review state to unreviewed and identity outcome to null. It is not an accepted-research ledger contract.",
+      "source_ids": [
+        "G1-S12",
+        "G1-S13"
+      ],
+      "canonical_assertion_type": null
+    },
+    {
+      "id": "O7",
+      "record_kind": "local_contract_observation",
+      "statement": "Canonical entity and relationship schemas allow null validity dates. Technical permissiveness does not prove identity, date scope or a valid predicate.",
+      "source_ids": [
+        "G1-S8",
+        "G1-S9",
+        "G1-S4"
+      ],
+      "canonical_assertion_type": null
+    },
+    {
+      "id": "O8",
+      "record_kind": "local_contract_observation",
+      "statement": "The baseline relationship workflow requires independently resolved canonical endpoints with trustworthy external identifiers. The reviewed-endpoint exception is limited to its named appointments pilot.",
+      "source_ids": [
+        "G1-S5",
+        "G1-S15",
+        "G1-S17"
+      ],
+      "canonical_assertion_type": null
+    },
+    {
+      "id": "O9",
+      "record_kind": "accepted_research",
+      "statement": "ACT3 and ACT-G2 preserve conditional appointment rules without observed exercise. The frozen APPOINTS meaning includes both authority and exercise.",
+      "source_ids": [
+        "G1-S1",
+        "G1-S2",
+        "G1-S7"
+      ],
+      "canonical_assertion_type": null
+    },
+    {
+      "id": "O10",
+      "record_kind": "local_contract_observation",
+      "statement": "Joint-arrangement sidecar approval covers its bounded examples, not automatic admission of ACT court capacities.",
+      "source_ids": [
+        "G1-S14"
+      ],
+      "canonical_assertion_type": null
+    }
+  ],
+  "proposals": [
+    {
+      "id": "ACT-G1-P1",
+      "statement": "Retain Chief Magistrate and Chief Coroner as distinct linked research descriptions under the accepted concurrent-capacity finding; leave their canonical entity identities and representation unresolved, without a merge, alias or succession inference.",
+      "observation_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ],
+      "rationale": "The statutory link explains co-held functions without determining how many canonical office entities or independently staffed posts should exist. Office is conceptually compatible, but compatibility is not an identity adjudication.",
+      "alternatives": [
+        "One canonical office plus a separately described coronial capacity may be considered in a future design; an alias alone would lose the distinct statutory function.",
+        "Two office entities with an explicit rule might preserve both descriptions, but the rule has no faithful frozen predicate and endpoints are not reconciled."
+      ],
+      "gap_ids": [
+        "G1-I",
+        "G1-R",
+        "G1-T"
+      ],
+      "record_kind": "analyst_research_recommendation",
+      "canonical_assertion_type": null,
+      "review_status": "proposed",
+      "accepted": false,
+      "applied": false
+    },
+    {
+      "id": "ACT-G1-P2",
+      "statement": "Treat the Magistrates Court registrar as a statutory-office candidate and the coronial registrar as its distinct statutory capacity for representation review; reassess the two organisational_job labels separately without recoding either catalogue row.",
+      "observation_ids": [
+        "O1",
+        "O2",
+        "O3",
+        "O4"
+      ],
+      "rationale": "Accepted ACT2 cites the s9(1) appointment basis and s11(1) capacity link. This supports a statutory-position reading under the glossary, but does not settle employment structure, independent staffing, canonical identity or the coronial representation.",
+      "alternatives": [
+        "Retain organisational_job as the complete explanation: preserves the old label but omits the accepted statutory basis.",
+        "Classify both automatically as separate canonical offices: conflates source descriptions and automatic capacity with canonical identity and independent posts."
+      ],
+      "gap_ids": [
+        "G1-C",
+        "G1-I",
+        "G1-R",
+        "G1-T"
+      ],
+      "record_kind": "analyst_research_recommendation",
+      "canonical_assertion_type": null,
+      "review_status": "proposed",
+      "accepted": false,
+      "applied": false
+    },
+    {
+      "id": "ACT-G1-P3",
+      "statement": "Keep the accepted capacity links in the existing research ledgers and mark canonical linkage as not ready under the frozen model; consider a separate representation design only if a machine-queryable capacity rule is required.",
+      "observation_ids": [
+        "O3",
+        "O4",
+        "O5",
+        "O6",
+        "O7",
+        "O8",
+        "O9",
+        "O10"
+      ],
+      "rationale": "The ledgers already preserve acceptance without altering catalogue contracts. No reviewed predicate expresses automatic co-holding. Free-text notes, qualifiers and permissive subtype strings do not create governed semantics. No new schema is needed merely to preserve these findings.",
+      "alternatives": [
+        "Reuse APPOINTS, HOLDS_OFFICE or SUCCEEDS: fails meaning, endpoint types or evidence requirements.",
+        "Put accepted research into the frozen unreviewed-hypothesis schema: misstates acceptance status.",
+        "Extend a schema/predicate or reuse the joint-arrangement prototype automatically: those are separate design and release decisions, not an ACT research acceptance."
+      ],
+      "gap_ids": [
+        "G1-R",
+        "G1-I",
+        "G1-T"
+      ],
+      "record_kind": "analyst_research_recommendation",
+      "canonical_assertion_type": null,
+      "review_status": "proposed",
+      "accepted": false,
+      "applied": false
+    }
+  ],
+  "retained_global_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "catalogue_changes": false,
+  "canonical_changes": false,
+  "schema_changes": false,
+  "holds_released": [],
+  "exercise_search_restarted": false,
+  "application_manifest_created": false
+}

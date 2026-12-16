@@ -1,0 +1,395 @@
+{
+  "verified_on": "2026-10-07",
+  "batch_id": "government-positions-batch-14",
+  "status": "passed",
+  "validator_ok": true,
+  "parent_snapshots": {
+    "checks": [
+      {
+        "version": "population-batch-02.2026-10-05",
+        "checkedFiles": 14,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-03.2026-10-05",
+        "checkedFiles": 12,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-04.2026-10-05",
+        "checkedFiles": 12,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-05.2026-10-05",
+        "checkedFiles": 13,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-06.2026-10-05",
+        "checkedFiles": 14,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-07.2026-10-05",
+        "checkedFiles": 15,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-08.2026-10-05",
+        "checkedFiles": 17,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-09.2026-10-05",
+        "checkedFiles": 17,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-10.2026-10-05",
+        "checkedFiles": 18,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-11.2026-10-07",
+        "checkedFiles": 19,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-12.2026-10-07",
+        "checkedFiles": 20,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-13.2026-10-07",
+        "checkedFiles": 21,
+        "all_ok": true
+      },
+      {
+        "version": "spine.v0.1.0",
+        "checkedFiles": 9,
+        "all_ok": true
+      }
+    ],
+    "total_recorded_files": 201,
+    "all_recorded_hashes_unchanged": true
+  },
+  "canonical_hashes_unchanged": true,
+  "canonical_files_checked": 5,
+  "parent_file_hashes_checked": 16,
+  "local_schema_byte_identical": true,
+  "historical_indexes_byte_identical": 9,
+  "historical_index_files": [
+    "body-universe.json",
+    "jurisdiction-sample.json",
+    "integrity-sample.json",
+    "court-sample.json",
+    "specialist-sample.json",
+    "service-sample.json",
+    "local-sample.json",
+    "rural-sample.json",
+    "frontline-sample.json"
+  ],
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "canonical_ontology_changed": false,
+  "outreach_performed": false,
+  "mcp_deployed": false,
+  "counts": {
+    "positions": 498,
+    "identifiable_positions": 441,
+    "position_pools": 57,
+    "role_templates": 213,
+    "institutional_contexts": 264,
+    "jurisdictions": 41,
+    "coverage_cells": 480,
+    "sources": 610,
+    "added_positions": 2,
+    "added_role_templates": 2,
+    "added_bodies": 0,
+    "reused_bodies": 2,
+    "added_sources": 4,
+    "added_jurisdictions": 0,
+    "added_coverage_cells": 0,
+    "updated_coverage_cells": 2,
+    "selected_institution_rows": 2,
+    "title_observation_groups": 2,
+    "distinct_label_observations": 7,
+    "sources_by_access": {
+      "html_read": 491,
+      "discovery_only": 16,
+      "unavailable": 100,
+      "pdf_read": 3
+    }
+  },
+  "coverage_status_counts": {
+    "sampled": 100,
+    "not_surveyed": 372,
+    "route_only": 8
+  },
+  "bounded_research_scope": {
+    "selected_schools": 2,
+    "added_templates": 2,
+    "added_unquantified_pools": 2,
+    "distinct_label_observations": 7,
+    "label_observations_are_seats": false,
+    "historical_deputy_gaps_resolved": false,
+    "is_national_completeness_denominator": false
+  },
+  "review": {
+    "type": "assistant_checks_not_human_approval",
+    "result": "No actionable evidence, integration, document or validator discrepancy remained after independent checks. Three byte-only copy differences were corrected before final validation. All additions remain provisional and unreviewed.",
+    "scope": [
+      "Two label-preserving analytical templates and two unquantified pools were added in existing Perth Modern School and Darwin High School contexts. No context, geographic scope, canonical ontology or schema change was made.",
+      "Four official HTML pages were read freshly by the source researcher and root. The role pages support unqualified Associate Principal at Perth and qualified Assistant Principal wording at Darwin. The public-school context pages remain distinct from role evidence.",
+      "Seven distinct exact label strings are retained as observations: one Perth label and six Darwin qualifiers. Repeated wording is deduplicated as text, not interpreted as people, seats or permanent positions. A bare unqualified Assistant Principal post is not asserted.",
+      "All 496 inherited positions, 606 sources and 211 templates remain exact prefixes; all 264 bodies, 41 jurisdictions, metadata, families, domains and protected canonical-file references remain unchanged.",
+      "Only WA and NT service_delivery coverage reference lists grow. Status, next action and all other fields remain unchanged; the other 478 cells remain exact. The matrix still contains 480 cells, with completeness unknown.",
+      "Independent integration QA checked all four sources, two seed and position projections, two templates and decisions, seven exact label observations, follow-up sample references and coverage reconstruction. The two historical school selections remain partial; all three historical Deputy Principal gaps remain deferred.",
+      "Schema and nine historical indexes are byte-identical to parent thirteen. Independent QA identified a missing final blank line in three copied JSON files; root restored these bytes and all ten copies were rechecked.",
+      "All 201 recorded historical file hashes, five protected canonical hashes and 16 parent dependency hashes match. The actual 211-template parent-thirteen bundle and inherited PDF receipt chain validate before the private 213-template generic-core compatibility check.",
+      "Independent code review found no actionable issue. Eight focused parent/PDF-bridge, public-scope, qualifier, taxonomy, identity and coverage tests passed in 9.873 seconds. Semantic adversarial tests recompute documentary seals so they test independent guards, not digest mismatch alone.",
+      "Independent Markdown QA read all four documents and compared both position detail blocks, two templates and decision rationales, seven exact labels and all four source objects. Root performed structured full-field readback and checked 52 local references across the four documents and area README.",
+      "A separate read-only six-page HTML route assessment informed the next-tranche plan. Its six hospital/emergency candidates are planning only, not new catalogue records or additions to this four-source research ledger. No PDF was inspected or action taken on those candidates.",
+      "All 1,411 earlier tests passed freshly this turn. Root's final batch-fourteen suite passed 127 tests in 86.766 seconds using the frozen code. The code agent separately passed 127 in 87.416 seconds. Duplicate and focused runs are not added to the 1,538 total."
+    ],
+    "caveats": [
+      "This is not P or coworker approval, a full school-leadership census, a legal-currentness audit, a staffing count or a finding of present occupancy.",
+      "Associate Principal, Assistant Principal and Deputy Principal are not declared equivalent, ranked or disjoint. The new templates do not imply that either label exists in every jurisdiction or school.",
+      "Darwin's common title prefix is an analytical grouping of qualified published titles; all six qualifiers are preserved without creating six posts. SIEU remains unexpanded. Portfolio, school and campus boundaries are not resolved.",
+      "Perth's public-school context refers to a 2023 review, not certification of 2026 legal status. Darwin's staff list has no established update date; copyright and news-widget dates are not role-validity dates. The public-school list does not resolve Darwin Middle/High continuity.",
+      "The four source URLs recur from the previous batch. Fresh observations document new claim scope, not independent corroboration. No source-byte archive or new PDF inspection is claimed.",
+      "All inherited Deputy Principal deferrals, SA/NT identity investigations, integrity transitions, specialist-court deferrals, Buloke executive gap and historical Coober Pedy limitations remain open and unchanged.",
+      "Offline tests establish accounting, schema, preservation and semantic constraints, not live-source truth. Document seals detect substitution; they do not prove substantive facts.",
+      "Markdown content was read back and checked against data. Rendered visual layout was not inspected.",
+      "The six planned hospital/emergency selections need separate template-fit and site/provider research before population; this batch does not implement that tranche."
+    ]
+  },
+  "inherited_provenance": {
+    "pdf_sources": 3,
+    "actual_parent_bundle_validated": true,
+    "pdf_receipts_validated": true,
+    "new_pdf_sources": 0,
+    "new_html_read_sources": 4,
+    "new_discovery_only_sources": 0,
+    "new_unavailable_sources": 0,
+    "compatibility_projection_persisted": false
+  },
+  "readable_register_checks": {
+    "new_position_rows": 2,
+    "new_template_decisions": 2,
+    "exact_title_observations": 7,
+    "new_source_rows": 4,
+    "all_references_match": true,
+    "markdown_read_back": true,
+    "rendered_layout_verified": false,
+    "local_links_checked": 52,
+    "all_local_targets_exist": true
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/Position_register.md",
+      "sha256": "d9aa50c12f4191250369e646a803276533e2c2ddc0df35ae997b49a0cc34cbbe"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/README.md",
+      "sha256": "fc8bcb52b3c63c3a31f4940c3e2148160c372f789718c6a84d74a21bc2e93533"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/Sources_and_gaps.md",
+      "sha256": "3b8b149557d783514c8b37d20a0421bf3434268aec1c5ca1265f3ba966799372"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/Taxonomy_review.md",
+      "sha256": "0fb10d7c7042d4afa8cdb0aab33b503c4fb36172683e956ad9407c6cc9545982"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/batch-manifest.json",
+      "sha256": "bf53d5dab10df69622f282191a584cfa71bb7c4281023320ca628347be6f6dd3"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/body-universe.json",
+      "sha256": "17198bce2d3090ee9caa192f0bf60a2a9ce18e8ae726a176103e1b4d160a7392"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/catalog.json",
+      "sha256": "b369161785962fdd0845284f16f5522a217860944272fcca8685e85ba49805aa"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/court-sample.json",
+      "sha256": "ca1fffa6c13f894e3a751bee4775d28fd88c9b2cc278ecf75b98924cfda42a11"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/frontline-sample.json",
+      "sha256": "d9b8705678a4acc3650881a6a85bc77ecbc4ea8a23c0ee87023a03e7cd9bbaed"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/integrity-sample.json",
+      "sha256": "76427afd1ae72b5a2b209bd3a88837cfd88506f369dc8ce6cfd3b3c3f67886a7"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/jurisdiction-sample.json",
+      "sha256": "a5e6fb52457992c3d76d950d2b8fa89c28acf0a54c2e1106029e581b4cc58250"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/local-sample.json",
+      "sha256": "e97b7860340d336091074c21ec150b6d8933f6db4d738681b326bb248d940a69"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/research-schools.json",
+      "sha256": "9915e1af221bd802843efdafbcd8e8d274249e8c4782e5b7b8513d7cf99b01d2"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/rural-sample.json",
+      "sha256": "a6e9b96fbb4b27cf70baf5ba2bbf247d2e8a3a154120f1f50f95202b16f4f49e"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/schema.json",
+      "sha256": "64898b6056d2afa21747e5f67d613bd2547510085191cf46190f4480f38c2ced"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/school-leadership-sample.json",
+      "sha256": "552c88f94fd22e27110d227515fde7171b884c87d1ee2562128df802c20b1a5a"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/service-sample.json",
+      "sha256": "0b1c98eff78279166681eb7698c264b38699cfb337874530176b074b8cef4adc"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/specialist-sample.json",
+      "sha256": "4ae9cda833ed6e7aa9f350d818856af8af1b4b761ccf380be913012b0c6dd902"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/taxonomy-extension.json",
+      "sha256": "4aebeb60a71ef2691d70d314b758650c74a7b43a83d0efdcc682f7b97f67a8ca"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/test_batch.py",
+      "sha256": "401b1b8f4d0d375e57c3d078bc7ddd27cf84a3c004e068862963c7e036d49c28"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-14.2026-10-07/validate_batch.py",
+      "sha256": "6892e855d2bbafd8a97934d3da2b95e8c1ea93b76b3827361a90e55b2d4a2092"
+    }
+  ],
+  "tests": {
+    "original_spine": 27,
+    "batch_two": 20,
+    "batch_three": 62,
+    "batch_four": 73,
+    "batch_five": 103,
+    "batch_six": 164,
+    "batch_seven": 106,
+    "batch_eight": 131,
+    "batch_nine": 121,
+    "batch_ten": 129,
+    "batch_eleven": 153,
+    "batch_twelve": 167,
+    "batch_thirteen": 155,
+    "batch_fourteen": 127,
+    "total": 1538,
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "batch_fourteen_duration_seconds": 86.766,
+    "test_runs": [
+      {
+        "snapshot": "spine.v0.1.0",
+        "tests": 27,
+        "duration_seconds": 1.433,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-02.2026-10-05",
+        "tests": 20,
+        "duration_seconds": 1.628,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-03.2026-10-05",
+        "tests": 62,
+        "duration_seconds": 8.772,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-04.2026-10-05",
+        "tests": 73,
+        "duration_seconds": 12.607,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-05.2026-10-05",
+        "tests": 103,
+        "duration_seconds": 19.388,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-06.2026-10-05",
+        "tests": 164,
+        "duration_seconds": 22.576,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-07.2026-10-05",
+        "tests": 106,
+        "duration_seconds": 18.82,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-08.2026-10-05",
+        "tests": 131,
+        "duration_seconds": 27.941,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-09.2026-10-05",
+        "tests": 121,
+        "duration_seconds": 31.779,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-10.2026-10-05",
+        "tests": 129,
+        "duration_seconds": 37.761,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-11.2026-10-07",
+        "tests": 153,
+        "duration_seconds": 57.149,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-12.2026-10-07",
+        "tests": 167,
+        "duration_seconds": 79.469,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-13.2026-10-07",
+        "tests": 155,
+        "duration_seconds": 95.548,
+        "exit_code": 0
+      },
+      {
+        "snapshot": "population-batch-14.2026-10-07",
+        "tests": 127,
+        "duration_seconds": 86.766,
+        "exit_code": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "record_kind": "decision_case_workbench_P_usability_review",
+  "recorded_on": "2026-10-05",
+  "reviewer_codename": "P",
+  "actual_actor": "assistant",
+  "separate_assistant_code_review": true,
+  "independent_human_signoff": false,
+  "independent_blind_coding_complete": false,
+  "status": "changes_requested",
+  "heuristic_review_complete": true,
+  "fresh_interactive_review_complete": false,
+  "usability_acceptance_granted": false,
+  "report": "P_usability_review.md",
+  "method": {
+    "current": ["source code inspection", "pinned case walkthrough", "68 non-browser automated tests", "read-only deterministic build check", "separate assistant heuristic review"],
+    "prior_artifacts_inspected": ["desktop landing screenshots for both cases", "NDIS 375px inspector screenshot", "browser acceptance report and test code", "print QA summary only"],
+    "browser_constraint": "The browser control tool rejected the local file URL under its URL policy. No alternate browser was used to bypass that restriction.",
+    "fresh_browser_run": false,
+    "fresh_print_run": false,
+    "original_historical_sources_reverified": false,
+    "human_completion_times_measured": false,
+    "screen_reader_tested": false
+  },
+  "fresh_checks": {
+    "core_node_tests": {"passed": 13, "failed": 0},
+    "builder_python_tests": {"passed": 9, "failed": 0},
+    "predecessor_case_format_tests": {"passed": 31, "failed": 0},
+    "predecessor_research_packet_tests": {"passed": 15, "failed": 0},
+    "total_tests_passed": 68,
+    "deterministic_build": "pass_no_output_writes"
+  },
+  "findings": [
+    {"id": "P-UX01", "priority": "P2", "title": "Preserve the reading position across nested inspection", "state": "open", "basis": "code trace and retained browser contract; not fresh interactive reproduction", "source": "power-map/apps/decision-case-workbench/browser.js", "line": 295},
+    {"id": "P-UX02", "priority": "P2", "title": "Use descriptive evidence labels with record kinds", "state": "open", "basis": "renderer inspection, pinned records and prior landing screenshots", "source": "power-map/apps/decision-case-workbench/browser.js", "line": 34},
+    {"id": "P-UX03", "priority": "P2", "title": "Show the request author on comparison cards", "state": "open", "basis": "renderer and pinned actor association inspection", "source": "power-map/apps/decision-case-workbench/browser.js", "line": 186},
+    {"id": "P-UX04", "priority": "P3", "title": "Label printing as the full case and evidence appendix", "state": "open", "basis": "current button and guide; retained 18 and 14 page QA results, not new pagination", "source": "power-map/apps/decision-case-workbench/template.html", "line": 16}
+  ],
+  "protected_inputs": [
+    {"path": "power-map/apps/decision-case-workbench/index.html", "sha256": "6bfd1952fd537a45518e39f1b2e91c4eb54acd570046e74a760a8027fa7191a7"},
+    {"path": "power-map/apps/decision-case-workbench/template.html", "sha256": "df9b2f3e9683c333267101cb1b3774fd66e75de253b51f01b7286d3017a949d0"},
+    {"path": "power-map/apps/decision-case-workbench/style.css", "sha256": "61221d5b2e83b2628ba20abc05dd4fa53e12a95aee491904c0373abf6fdfb175"},
+    {"path": "power-map/apps/decision-case-workbench/core.js", "sha256": "53f6d0688e23b129c6148015f7dd9dc5a993bfc71e595fac729b433f95601bfa"},
+    {"path": "power-map/apps/decision-case-workbench/browser.js", "sha256": "9687b33a4e69876e6057eeb28484526a574f6cad6cf9dec763232ce2dc0e772e"},
+    {"path": "power-map/apps/decision-case-workbench/README.md", "sha256": "609c1bebc94ad4e8495aa95046aa5444042c66bb57e4735eb15cfcd664710272"},
+    {"path": "power-map/apps/decision-case-workbench/build-verification.json", "sha256": "7d6380324a6596e13530d194744d5535eb03ae3aabee5a2a46c876c9cb3c1bcb"},
+    {"path": "power-map/apps/decision-case-workbench/tests/browser.cjs", "sha256": "cc4145a1921cb1610f5eb27c73b10459f6cb8d9bd37c4d688ffd10db68c57415"},
+    {"path": "power-map/apps/decision-case-workbench/verification/browser/browser-acceptance.json", "sha256": "989c59a10173d89fd527fec73db312086330d36603bb37b7119412f10a750b19"},
+    {"path": "power-map/apps/decision-case-workbench/verification/review-results.json", "sha256": "9a65eb0c49a5cfdc580c983dec716c58617463543b344eae3f2c745a7a99ad51"},
+    {"path": "power-map/11-institutional-explanations/case-format.2026-10-05/cases/yfys-2021.case.json", "sha256": "61ad483f288d797e7f7b76981f7421c43bbdc99aa99a8951fa17c033cab862bc"},
+    {"path": "power-map/11-institutional-explanations/case-format.2026-10-05/cases/ndis-therapy-2024.case.json", "sha256": "adbef5ec0ac4a33bc3ab7cfee78ab67fed26ffeb9790138738b5dc9b692d0c8e"},
+    {"path": "power-map/11-institutional-explanations/research-exercise.2026-10-05/packet-lock.json", "sha256": "8497e7c6964fdc7844f9f5ec36215aa9a70a72f9d6d9abcadd96452b2eed6ff9"}
+  ],
+  "boundaries": {
+    "application_modified": false,
+    "case_payloads_modified": false,
+    "canonical_writes": 0,
+    "staging_writes": 0,
+    "database_connections": 0,
+    "external_contacts": 0,
+    "research_source_acquisitions": 0,
+    "new_source_archives": 0,
+    "identity_merges": 0,
+    "source_reuse_clearance_granted": false,
+    "mcp_deployment": false,
+    "hosted_deployment": false,
+    "phase4_exit_passed": false
+  }
+}

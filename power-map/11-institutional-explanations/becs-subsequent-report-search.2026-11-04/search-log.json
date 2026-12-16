@@ -1,0 +1,79 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:accc.gov.au \"AA1000690\" \"Second\" \"Report\"",
+    "site:accc.gov.au \"AA1000690\" \"22 November\" \"2026\"",
+    "site:accc.gov.au \"AusPayNet\" \"Report for period\" \"2026\"",
+    "site:accc.gov.au/public-registers \"AA1000690\"",
+    "\"AA1000690\" \"2026\" \"report\" AusPayNet"
+  ],
+  "query_calls": 2,
+  "unique_opened_primary_targets": 2,
+  "announcement_pages_read": 1,
+  "register_bodies_read": 0,
+  "subsequent_report_bodies_read": 0,
+  "guarded_source_operations": 3,
+  "failed_source_requests": [
+    {
+      "url": "https://www.accc.gov.au/public-registers/authorisations-and-notifications-registers/authorisations-register/australian-payments-network-limited-and-ors",
+      "failure": "Failed to fetch: (403) Forbidden. No register body/documents read.",
+      "attempts": 1,
+      "outcome": "HTTP403_access_denial_stopped_without_retry"
+    }
+  ],
+  "failed_source_request_attempts": 1,
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 1,
+  "HTTP403_denied_requests": 1,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/becs-roundtable-authorisation-reported-exercise.2026-11-04/next-step.json",
+      "sha256": "279b0baf2f5070b1b174fe2d4448b131195f86d0eb77e82761f94da1ee05db45"
+    },
+    "stops_checked": 72,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open official announcement to locate AA1000690 register",
+        "url": "https://www.accc.gov.au/about-us/news/media-updates/auspaynet-authorised-to-collaborate-about-the-future-of-account-to-account-payment-infrastructure",
+        "preflight_passed": true
+      },
+      {
+        "operation": "browser resolve exact authorisation register href from official announcement",
+        "url": "https://www.accc.gov.au/about-us/news/media-updates/auspaynet-authorised-to-collaborate-about-the-future-of-account-to-account-payment-infrastructure",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open exact official AA1000690 public register from visible announcement link",
+        "url": "https://www.accc.gov.au/public-registers/authorisations-and-notifications-registers/authorisations-register/australian-payments-network-limited-and-ors",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": [
+      "https://www.accc.gov.au/public-registers/authorisations-and-notifications-registers/authorisations-register/australian-payments-network-limited-and-ors"
+    ]
+  },
+  "coverage": "Five targeted queries/two calls. Displayed results principally surfaced original firstreport/determination, clarification and unrelated records; no qualifying subsequent report inspected. Read officialannouncement in reader, then successfulbrowsermetadata visit to resolve exactregisterhref. One registerreaderrequest denied403; no denied-source retry/bypass. Temporary tab closed before denied request. Search coverage is limited, not a complete public-record universe.",
+  "not_opened": [
+    "All72inherited stoppedtargets, two equivalent aliases and ABCBdomain; prior restrictions preserved",
+    "Alternative register slugs/queries/hosts, browserretry, mirrors/caches/archives or other recovery of denied register contents",
+    "A subsequent-report PDFtarget guessed from filename/date, standalone applicant summary offered as substitute report, or any private filing",
+    "Search-only firstreport/determination/clarification/CITmerger material and nonprimary readinessguide; its currentstatus/target/legal assertions not accepted",
+    "Private banking/payment records, contacts/subscriptions/outreach/upload/publication, excludedRSLartifact/validator"
+  ],
+  "result": "Four routing/access/search-limit findings. One newHTTP403registerstop makes73. Deferredsummary/later-report questions open; no absence/noncompliance inference or pending action."
+}

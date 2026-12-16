@@ -1,0 +1,932 @@
+{
+  "document_type": "accepted_act_court_registry_research_ledger",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-11-03",
+  "approval_actor": "user",
+  "user_instruction": "Yes approved",
+  "approval_path": "approval.json",
+  "status": "accepted_research_only_not_applied_to_catalogue_or_canonical_data",
+  "rows": [
+    {
+      "decision_id": "ACT1",
+      "study_ref": {
+        "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/reviewed-proposals.json",
+        "sha256": "7eebfa9cb193dd9f1d8306b0621568234e99e3c386c29e487e5cd556984e2241",
+        "pointer": "/proposals/0"
+      },
+      "status": "accepted_bounded_research",
+      "approval_actor": "user",
+      "user_decision": "accepted",
+      "recorded_on": "2026-11-03",
+      "accepted_scope": "Model Chief Coroner as a statutory concurrent capacity attached to occupancy of Chief Magistrate; retain distinct role descriptions without a name-based merge.",
+      "accepted_proposal_snapshot": {
+        "id": "ACT1",
+        "position_ids": [
+          "gpo-0348",
+          "gpo-0382"
+        ],
+        "proposed_disposition": "concurrent_capacity",
+        "review_status": "proposed",
+        "statement": "Model Chief Coroner as a statutory concurrent capacity attached to occupancy of Chief Magistrate; retain distinct role descriptions without a name-based merge.",
+        "alternatives": [
+          "Separate descriptions are useful, but treating the titles as evidence of independently staffed posts is unsupported.",
+          "A single merged catalogue office would discard the court-specific capacity distinction."
+        ],
+        "limitations": [
+          "No holder, oath compliance, acting arrangement or observed judicial act established.",
+          "The three Coroners Act editions support a bounded text comparison, not the entire office lifecycle."
+        ],
+        "gap_ids": [
+          "ACT-G1",
+          "ACT-G4"
+        ],
+        "record_kind": "analyst_research_recommendation",
+        "original_assertion_type": "derived",
+        "canonical_assertion_type": null,
+        "statutory_basis": {
+          "assertion_type": "declared",
+          "statement": "Section 6 supplies the link; no separate coronial appointment is specified for that pairing. The Chief Magistrate appointment originates under Magistrates Court Act s7.",
+          "evidence": [
+            {
+              "source_id": "ACT-S2",
+              "locator": "s6, printed p8"
+            },
+            {
+              "source_id": "ACT-S3",
+              "locator": "s6, printed p8"
+            },
+            {
+              "source_id": "ACT-S4",
+              "locator": "s6, printed p8"
+            },
+            {
+              "source_id": "ACT-S6",
+              "locator": "s7, printed p5"
+            }
+          ],
+          "review_status": "proposed"
+        },
+        "original_pointer": "/findings/0",
+        "source_reference": {
+          "path": "power-map/13-government-positions/act-court-registry.2026-11-03/findings.json",
+          "sha256": "c9a63de6c7fc8ad60f7f8e741ebb85a2d2be844839b5d6d2dfcdda73b691de81"
+        },
+        "accepted": false,
+        "applied": false
+      },
+      "retained_unresolved": [
+        "No holder, oath compliance, acting arrangement or observed judicial act established.",
+        "The three Coroners Act editions support a bounded text comparison, not the entire office lifecycle."
+      ],
+      "source_gaps_snapshot": [
+        {
+          "id": "ACT-G1",
+          "question": "How should the statutory office and concurrent capacity be represented on admission?",
+          "next_action": "Review ACT1 and ACT2 against the existing identity protocol; any classification or schema/application proposal remains separate.",
+          "reopen_trigger": "Reviewer requests a precise canonical mapping."
+        },
+        {
+          "id": "ACT-G4",
+          "question": "Can selected source pages be visually verified and preserved under the source policy?",
+          "next_action": "Use a functioning permitted public PDF download or an official supplied copy.",
+          "reopen_trigger": "Working download/render route.",
+          "limits": "Text-only findings; no source bytes or screenshots inspected locally."
+        }
+      ],
+      "current_gap_dispositions": [
+        {
+          "gap_id": "ACT-G1",
+          "status": "retained_unresolved",
+          "research_acceptance_closes_gap": false
+        },
+        {
+          "gap_id": "ACT-G4",
+          "status": "visual_component_resolved_durable_archive_absent",
+          "research_acceptance_closes_gap": false
+        }
+      ],
+      "retained_source_limits": [
+        {
+          "id": "ACT-S1",
+          "title": "Coroners Act register",
+          "url": "https://www.legislation.act.gov.au/a/1997-57/",
+          "inspected_locators": "Point-in-time table and listed legislative instruments",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S2",
+          "title": "Coroners Act 1997 R51",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/current/PDF/1997-57.PDF",
+          "inspected_locators": "Cover; ss 5-11 printed pp8-10 (PDF pp16-18); dictionary registrar, printed p82 (PDF p90)",
+          "edition_effective_from": "2026-09-05",
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Selected passages only; not a complete legal-currentness audit.",
+            "A current URL is mutable; retain edition label and recheck before later use."
+          ]
+        },
+        {
+          "id": "ACT-S3",
+          "title": "Coroners Act 1997 R50",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/20251103-88511/PDF/1997-57.PDF",
+          "inspected_locators": "ss 5-11 printed pp8-10 (PDF pp16-18)",
+          "edition_effective_from": "2025-11-03",
+          "edition_effective_to": "2026-09-04",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S4",
+          "title": "Coroners Act 1997 R49",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/20220926-79693/PDF/1997-57.PDF",
+          "inspected_locators": "ss 5-11 printed pp8-10 (PDF pp16-18)",
+          "edition_effective_from": "2022-09-26",
+          "edition_effective_to": "2025-11-02",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S5",
+          "title": "Magistrates Court Act register",
+          "url": "https://www.legislation.act.gov.au/a/1930-21/",
+          "inspected_locators": "Current version and instrument list",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S6",
+          "title": "Magistrates Court Act 1930 R105",
+          "url": "https://www.legislation.act.gov.au/a/1930-21/current/pdf/1930-21.pdf",
+          "inspected_locators": "ss 7, 7AA printed p5 (PDF p23); ss 9, 9B printed p10 (PDF p28)",
+          "edition_effective_from": "2026-04-16",
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Selected passages only; not a complete legal-currentness audit.",
+            "A current URL is mutable; retain edition label and recheck before later use."
+          ]
+        },
+        {
+          "id": "ACT-S7",
+          "title": "ACT Coroners Court institutional page",
+          "url": "https://www.courts.act.gov.au/magistrates/about-the-courts/coroners-court",
+          "inspected_locators": "Role paragraph following court location",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S8",
+          "title": "NI2024-323 authorisation",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/ni/2024-323/20240628-84143/PDF/2024-323.PDF",
+          "inspected_locators": "Title, enabling rule, clauses 2-4, and Chief Magistrate signature block, pp1-3",
+          "edition_effective_from": "2024-06-28",
+          "edition_effective_to": "2024-07-11",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S9",
+          "title": "NI2024-323 register",
+          "url": "https://www.legislation.act.gov.au/ni/2024-323/",
+          "inspected_locators": "Notification, commencement and repeal tables",
+          "edition_effective_from": "2024-06-28",
+          "edition_effective_to": "2024-07-11",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S10",
+          "title": "NI2019-766 deputy-coroner appointment",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/ni/2019-766/20191203-72800/PDF/2019-766.PDF",
+          "inspected_locators": "Enabling s8, appointment clause and signature block, p1",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S11",
+          "title": "NI2019-766 register and status qualification",
+          "url": "https://www.legislation.act.gov.au/ni/2019-766/",
+          "inspected_locators": "Notes; effective-date and repeal tables",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "edition_effective_from": "2019-12-03",
+          "edition_effective_to": "2021-04-01",
+          "limits": [
+            "Register records repeal at 08:30 on 1 April 2021.",
+            "Despite the PDF heading, register note says this is not a notifiable instrument and is included for information. Retain this discrepancy; no legal notification-status conclusion."
+          ]
+        }
+      ],
+      "visual_review_ref": {
+        "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/visual-review.json",
+        "sha256": "8601fcb6e5c6c6a1c6965b69c53797e5d320934e8bf1d79ce546ad28cc73ab1f"
+      },
+      "reconsideration_trigger": "New authoritative evidence, corrected source edition, contrary interpretation, or an act-specific appointment instrument that materially changes this exact research scope.",
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "holds_released": []
+    },
+    {
+      "decision_id": "ACT2",
+      "study_ref": {
+        "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/reviewed-proposals.json",
+        "sha256": "7eebfa9cb193dd9f1d8306b0621568234e99e3c386c29e487e5cd556984e2241",
+        "pointer": "/proposals/1"
+      },
+      "status": "accepted_bounded_research",
+      "approval_actor": "user",
+      "user_decision": "accepted",
+      "recorded_on": "2026-11-03",
+      "accepted_scope": "Treat the coronial registrar description as a statutory concurrent capacity of the Magistrates Court registrar; reassess the existing organisational-job classification separately.",
+      "accepted_proposal_snapshot": {
+        "id": "ACT2",
+        "position_ids": [
+          "gpo-0349",
+          "gpo-0383"
+        ],
+        "proposed_disposition": "concurrent_capacity",
+        "review_status": "proposed",
+        "statement": "Treat the coronial registrar description as a statutory concurrent capacity of the Magistrates Court registrar; reassess the existing organisational-job classification separately.",
+        "alternatives": [
+          "Two source labels do not prove two separately staffed registries.",
+          "The existing job label alone misses the statutory appointment basis; this packet does not silently recode it."
+        ],
+        "limitations": [
+          "No canonical classification, capacity field, holder or appointment interval applied.",
+          "Registrar, deputy registrar and deputy coroner remain different capacities."
+        ],
+        "gap_ids": [
+          "ACT-G1",
+          "ACT-G4"
+        ],
+        "record_kind": "analyst_research_recommendation",
+        "original_assertion_type": "derived",
+        "canonical_assertion_type": null,
+        "statutory_basis": {
+          "assertion_type": "declared",
+          "statement": "Coroners Act s11(1) supplies the link. Magistrates Court Act s9(1) provides ministerial appointment of the underlying registrar.",
+          "evidence": [
+            {
+              "source_id": "ACT-S2",
+              "locator": "s11(1), printed p10"
+            },
+            {
+              "source_id": "ACT-S3",
+              "locator": "s11(1), printed p10"
+            },
+            {
+              "source_id": "ACT-S4",
+              "locator": "s11(1), printed p10"
+            },
+            {
+              "source_id": "ACT-S6",
+              "locator": "s9(1), printed p10"
+            }
+          ],
+          "review_status": "proposed"
+        },
+        "original_pointer": "/findings/1",
+        "source_reference": {
+          "path": "power-map/13-government-positions/act-court-registry.2026-11-03/findings.json",
+          "sha256": "c9a63de6c7fc8ad60f7f8e741ebb85a2d2be844839b5d6d2dfcdda73b691de81"
+        },
+        "accepted": false,
+        "applied": false
+      },
+      "retained_unresolved": [
+        "No canonical classification, capacity field, holder or appointment interval applied.",
+        "Registrar, deputy registrar and deputy coroner remain different capacities."
+      ],
+      "source_gaps_snapshot": [
+        {
+          "id": "ACT-G1",
+          "question": "How should the statutory office and concurrent capacity be represented on admission?",
+          "next_action": "Review ACT1 and ACT2 against the existing identity protocol; any classification or schema/application proposal remains separate.",
+          "reopen_trigger": "Reviewer requests a precise canonical mapping."
+        },
+        {
+          "id": "ACT-G4",
+          "question": "Can selected source pages be visually verified and preserved under the source policy?",
+          "next_action": "Use a functioning permitted public PDF download or an official supplied copy.",
+          "reopen_trigger": "Working download/render route.",
+          "limits": "Text-only findings; no source bytes or screenshots inspected locally."
+        }
+      ],
+      "current_gap_dispositions": [
+        {
+          "gap_id": "ACT-G1",
+          "status": "retained_unresolved",
+          "research_acceptance_closes_gap": false
+        },
+        {
+          "gap_id": "ACT-G4",
+          "status": "visual_component_resolved_durable_archive_absent",
+          "research_acceptance_closes_gap": false
+        }
+      ],
+      "retained_source_limits": [
+        {
+          "id": "ACT-S1",
+          "title": "Coroners Act register",
+          "url": "https://www.legislation.act.gov.au/a/1997-57/",
+          "inspected_locators": "Point-in-time table and listed legislative instruments",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S2",
+          "title": "Coroners Act 1997 R51",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/current/PDF/1997-57.PDF",
+          "inspected_locators": "Cover; ss 5-11 printed pp8-10 (PDF pp16-18); dictionary registrar, printed p82 (PDF p90)",
+          "edition_effective_from": "2026-09-05",
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Selected passages only; not a complete legal-currentness audit.",
+            "A current URL is mutable; retain edition label and recheck before later use."
+          ]
+        },
+        {
+          "id": "ACT-S3",
+          "title": "Coroners Act 1997 R50",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/20251103-88511/PDF/1997-57.PDF",
+          "inspected_locators": "ss 5-11 printed pp8-10 (PDF pp16-18)",
+          "edition_effective_from": "2025-11-03",
+          "edition_effective_to": "2026-09-04",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S4",
+          "title": "Coroners Act 1997 R49",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/20220926-79693/PDF/1997-57.PDF",
+          "inspected_locators": "ss 5-11 printed pp8-10 (PDF pp16-18)",
+          "edition_effective_from": "2022-09-26",
+          "edition_effective_to": "2025-11-02",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S5",
+          "title": "Magistrates Court Act register",
+          "url": "https://www.legislation.act.gov.au/a/1930-21/",
+          "inspected_locators": "Current version and instrument list",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S6",
+          "title": "Magistrates Court Act 1930 R105",
+          "url": "https://www.legislation.act.gov.au/a/1930-21/current/pdf/1930-21.pdf",
+          "inspected_locators": "ss 7, 7AA printed p5 (PDF p23); ss 9, 9B printed p10 (PDF p28)",
+          "edition_effective_from": "2026-04-16",
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Selected passages only; not a complete legal-currentness audit.",
+            "A current URL is mutable; retain edition label and recheck before later use."
+          ]
+        },
+        {
+          "id": "ACT-S7",
+          "title": "ACT Coroners Court institutional page",
+          "url": "https://www.courts.act.gov.au/magistrates/about-the-courts/coroners-court",
+          "inspected_locators": "Role paragraph following court location",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S8",
+          "title": "NI2024-323 authorisation",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/ni/2024-323/20240628-84143/PDF/2024-323.PDF",
+          "inspected_locators": "Title, enabling rule, clauses 2-4, and Chief Magistrate signature block, pp1-3",
+          "edition_effective_from": "2024-06-28",
+          "edition_effective_to": "2024-07-11",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S9",
+          "title": "NI2024-323 register",
+          "url": "https://www.legislation.act.gov.au/ni/2024-323/",
+          "inspected_locators": "Notification, commencement and repeal tables",
+          "edition_effective_from": "2024-06-28",
+          "edition_effective_to": "2024-07-11",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S10",
+          "title": "NI2019-766 deputy-coroner appointment",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/ni/2019-766/20191203-72800/PDF/2019-766.PDF",
+          "inspected_locators": "Enabling s8, appointment clause and signature block, p1",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S11",
+          "title": "NI2019-766 register and status qualification",
+          "url": "https://www.legislation.act.gov.au/ni/2019-766/",
+          "inspected_locators": "Notes; effective-date and repeal tables",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "edition_effective_from": "2019-12-03",
+          "edition_effective_to": "2021-04-01",
+          "limits": [
+            "Register records repeal at 08:30 on 1 April 2021.",
+            "Despite the PDF heading, register note says this is not a notifiable instrument and is included for information. Retain this discrepancy; no legal notification-status conclusion."
+          ]
+        }
+      ],
+      "visual_review_ref": {
+        "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/visual-review.json",
+        "sha256": "8601fcb6e5c6c6a1c6965b69c53797e5d320934e8bf1d79ce546ad28cc73ab1f"
+      },
+      "reconsideration_trigger": "New authoritative evidence, corrected source edition, contrary interpretation, or an act-specific appointment instrument that materially changes this exact research scope.",
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "holds_released": []
+    },
+    {
+      "decision_id": "ACT3",
+      "study_ref": {
+        "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/reviewed-proposals.json",
+        "sha256": "7eebfa9cb193dd9f1d8306b0621568234e99e3c386c29e487e5cd556984e2241",
+        "pointer": "/proposals/2"
+      },
+      "status": "accepted_bounded_research",
+      "approval_actor": "user",
+      "user_decision": "accepted",
+      "recorded_on": "2026-11-03",
+      "accepted_scope": "Record a bounded coronial deputy-registrar appointment mechanism; leave actual exercise unresolved.",
+      "accepted_proposal_snapshot": {
+        "id": "ACT3",
+        "position_ids": [
+          "gpo-0349",
+          "gpo-0383"
+        ],
+        "proposed_disposition": "conditional_authority_with_unresolved_exercise",
+        "review_status": "proposed",
+        "statement": "Record a bounded coronial deputy-registrar appointment mechanism; leave actual exercise unresolved.",
+        "alternatives": [
+          "An automatic capacity link under s11(2) does not prove a discretionary s11(3) appointment.",
+          "NI2024-323 is a Chief Magistrate jurisdiction authorisation, not the sought registrar appointment.",
+          "NI2019-766 is an Executive deputy-coroner appointment, not a deputy-registrar appointment."
+        ],
+        "limitations": [
+          "No public s11(3) exercise record found in the documented search; no inference that none exists or that the power was unused.",
+          "The dictionary includes deputies within registrar. Which actors may use s11(3), and applicable general appointment rules, require further construction before asserting an exhaustive actor or form requirement."
+        ],
+        "gap_ids": [
+          "ACT-G2",
+          "ACT-G3",
+          "ACT-G4"
+        ],
+        "record_kind": "analyst_research_recommendation",
+        "original_assertion_type": "declared",
+        "canonical_assertion_type": null,
+        "statutory_basis": {
+          "assertion_type": "declared",
+          "statement": "Section 11(2) automatically links Magistrates Court deputies to coronial deputy capacity. Separately, s11(3) permits coronial deputies considered necessary for the Act.",
+          "evidence": [
+            {
+              "source_id": "ACT-S2",
+              "locator": "s11(2)-(3), printed p10; dictionary registrar, printed p82"
+            },
+            {
+              "source_id": "ACT-S3",
+              "locator": "s11(2)-(3), printed p10"
+            },
+            {
+              "source_id": "ACT-S4",
+              "locator": "s11(2)-(3), printed p10"
+            }
+          ],
+          "review_status": "proposed"
+        },
+        "original_pointer": "/findings/2",
+        "source_reference": {
+          "path": "power-map/13-government-positions/act-court-registry.2026-11-03/findings.json",
+          "sha256": "c9a63de6c7fc8ad60f7f8e741ebb85a2d2be844839b5d6d2dfcdda73b691de81"
+        },
+        "accepted": false,
+        "applied": false
+      },
+      "retained_unresolved": [
+        "No public s11(3) exercise record found in the documented search; no inference that none exists or that the power was unused.",
+        "The dictionary includes deputies within registrar. Which actors may use s11(3), and applicable general appointment rules, require further construction before asserting an exhaustive actor or form requirement."
+      ],
+      "source_gaps_snapshot": [
+        {
+          "id": "ACT-G2",
+          "question": "Which actor and general appointment requirements govern a particular s11(3) act?",
+          "next_action": "Read Legislation Act interpretation and appointment rules against the Coroners Act dictionary and any located instrument.",
+          "reopen_trigger": "A specific public s11(3) instrument or legal construction issue is selected."
+        },
+        {
+          "id": "ACT-G3",
+          "question": "Is there an accessible public record of an s11(3) appointment?",
+          "next_action": "Target a new official instrument or archived institutional publication; do not repeat unchanged broad queries.",
+          "reopen_trigger": "A newly identified public source or user-supplied official instrument."
+        },
+        {
+          "id": "ACT-G4",
+          "question": "Can selected source pages be visually verified and preserved under the source policy?",
+          "next_action": "Use a functioning permitted public PDF download or an official supplied copy.",
+          "reopen_trigger": "Working download/render route.",
+          "limits": "Text-only findings; no source bytes or screenshots inspected locally."
+        }
+      ],
+      "current_gap_dispositions": [
+        {
+          "gap_id": "ACT-G2",
+          "status": "retained_unresolved",
+          "research_acceptance_closes_gap": false
+        },
+        {
+          "gap_id": "ACT-G3",
+          "status": "retained_unresolved",
+          "research_acceptance_closes_gap": false
+        },
+        {
+          "gap_id": "ACT-G4",
+          "status": "visual_component_resolved_durable_archive_absent",
+          "research_acceptance_closes_gap": false
+        }
+      ],
+      "retained_source_limits": [
+        {
+          "id": "ACT-S1",
+          "title": "Coroners Act register",
+          "url": "https://www.legislation.act.gov.au/a/1997-57/",
+          "inspected_locators": "Point-in-time table and listed legislative instruments",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S2",
+          "title": "Coroners Act 1997 R51",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/current/PDF/1997-57.PDF",
+          "inspected_locators": "Cover; ss 5-11 printed pp8-10 (PDF pp16-18); dictionary registrar, printed p82 (PDF p90)",
+          "edition_effective_from": "2026-09-05",
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Selected passages only; not a complete legal-currentness audit.",
+            "A current URL is mutable; retain edition label and recheck before later use."
+          ]
+        },
+        {
+          "id": "ACT-S3",
+          "title": "Coroners Act 1997 R50",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/20251103-88511/PDF/1997-57.PDF",
+          "inspected_locators": "ss 5-11 printed pp8-10 (PDF pp16-18)",
+          "edition_effective_from": "2025-11-03",
+          "edition_effective_to": "2026-09-04",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S4",
+          "title": "Coroners Act 1997 R49",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/20220926-79693/PDF/1997-57.PDF",
+          "inspected_locators": "ss 5-11 printed pp8-10 (PDF pp16-18)",
+          "edition_effective_from": "2022-09-26",
+          "edition_effective_to": "2025-11-02",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S5",
+          "title": "Magistrates Court Act register",
+          "url": "https://www.legislation.act.gov.au/a/1930-21/",
+          "inspected_locators": "Current version and instrument list",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S6",
+          "title": "Magistrates Court Act 1930 R105",
+          "url": "https://www.legislation.act.gov.au/a/1930-21/current/pdf/1930-21.pdf",
+          "inspected_locators": "ss 7, 7AA printed p5 (PDF p23); ss 9, 9B printed p10 (PDF p28)",
+          "edition_effective_from": "2026-04-16",
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Selected passages only; not a complete legal-currentness audit.",
+            "A current URL is mutable; retain edition label and recheck before later use."
+          ]
+        },
+        {
+          "id": "ACT-S7",
+          "title": "ACT Coroners Court institutional page",
+          "url": "https://www.courts.act.gov.au/magistrates/about-the-courts/coroners-court",
+          "inspected_locators": "Role paragraph following court location",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S8",
+          "title": "NI2024-323 authorisation",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/ni/2024-323/20240628-84143/PDF/2024-323.PDF",
+          "inspected_locators": "Title, enabling rule, clauses 2-4, and Chief Magistrate signature block, pp1-3",
+          "edition_effective_from": "2024-06-28",
+          "edition_effective_to": "2024-07-11",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S9",
+          "title": "NI2024-323 register",
+          "url": "https://www.legislation.act.gov.au/ni/2024-323/",
+          "inspected_locators": "Notification, commencement and repeal tables",
+          "edition_effective_from": "2024-06-28",
+          "edition_effective_to": "2024-07-11",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S10",
+          "title": "NI2019-766 deputy-coroner appointment",
+          "url": "https://www.legislation.act.gov.au/DownloadFile/ni/2019-766/20191203-72800/PDF/2019-766.PDF",
+          "inspected_locators": "Enabling s8, appointment clause and signature block, p1",
+          "edition_effective_from": null,
+          "edition_effective_to": null,
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_visually_verified",
+          "limits": [
+            "Reference-only source; no source bytes archived."
+          ]
+        },
+        {
+          "id": "ACT-S11",
+          "title": "NI2019-766 register and status qualification",
+          "url": "https://www.legislation.act.gov.au/ni/2019-766/",
+          "inspected_locators": "Notes; effective-date and repeal tables",
+          "observed_on": "2026-11-03",
+          "acquisition": "web_reader_text",
+          "archive_status": "reference_only",
+          "local_snapshot": null,
+          "sha256": null,
+          "visual_status": "not_applicable",
+          "edition_effective_from": "2019-12-03",
+          "edition_effective_to": "2021-04-01",
+          "limits": [
+            "Register records repeal at 08:30 on 1 April 2021.",
+            "Despite the PDF heading, register note says this is not a notifiable instrument and is included for information. Retain this discrepancy; no legal notification-status conclusion."
+          ]
+        }
+      ],
+      "visual_review_ref": {
+        "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/visual-review.json",
+        "sha256": "8601fcb6e5c6c6a1c6965b69c53797e5d320934e8bf1d79ce546ad28cc73ab1f"
+      },
+      "reconsideration_trigger": "New authoritative evidence, corrected source edition, contrary interpretation, or an act-specific appointment instrument that materially changes this exact research scope.",
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "holds_released": []
+    }
+  ],
+  "retained_global_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "historical_status_note": "Original packet and successor pending flags remain frozen historical fields. This separate ledger records the new decision; it does not recursively change their snapshots.",
+  "visual_status_note": "Source-register text-only status is historical. The separately pinned visual review resolves selected-page inspection only; durable governed source archival remains absent."
+}

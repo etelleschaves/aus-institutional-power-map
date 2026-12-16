@@ -1,0 +1,48 @@
+{
+  "study": "power-map/14-article-lens/v0.2/readings/bbc-openai-institutional-study.2026-10-20.md",
+  "case_id": "bbc-openai-2026-09-24",
+  "written_on": "2026-10-20",
+  "kind": "new_narrative_synthesis_of_preserved_case",
+  "title": "A portal incident, a disclosure chain and a government review",
+  "cutoff": "2026-09-24",
+  "scope": "The preserved selected Medicare statistics portal incident, disclosure chain, response roles and announced review. No new canonical actors, powers or incident outcomes are asserted.",
+  "input_paths": [
+    "power-map/14-article-lens/packets/bbc-openai-2026-09-24.json",
+    "power-map/14-article-lens/reports/bbc-openai-2026-09-24.md",
+    "power-map/14-article-lens/review/bbc-independent-review.json",
+    "power-map/14-article-lens/v0.2/packets/bbc-openai-2026-09-24-lens02.json"
+  ],
+  "sections": [
+    {"id": "central-finding", "heading": "The central finding", "claim_ids": ["c-access", "c-admin", "c-notify", "c-escalate", "c-review-team", "c-review-remit"]},
+    {"id": "what-happened", "heading": "1. What happened—and when each institution learned about it", "claim_ids": ["c-access", "c-notify", "c-escalate", "c-minister-response", "c-dialogue"]},
+    {"id": "operational-response", "heading": "2. The company, the system and the operational response", "claim_ids": ["c-agent-association", "c-admin", "c-system-boundary", "c-centre-association", "c-forensic"]},
+    {"id": "ministerial-review", "heading": "3. Ministers and the review: different forms of responsibility", "claim_ids": ["c-minister-role", "c-minister-response", "c-review-team", "c-review-remit", "c-dialogue"]},
+    {"id": "contested-unproved", "heading": "4. What remains contested or unproved", "claim_ids": ["c-personal-data", "c-afp", "c-first"]},
+    {"id": "later-evidence", "heading": "5. Later company evidence and what the ontology adds", "claim_ids": ["c-later-safeguards", "c-review-team", "c-review-remit", "c-afp"]},
+    {"id": "research-boundary", "heading": "Research boundary", "claim_ids": []}
+  ],
+  "source_checks": [
+    {"source_id": "s-bbc", "url": "https://www.bbc.com/news/articles/c6vgy0333dppo", "checked_on": "2026-10-20", "result": "web_fetch_failed_cache_miss", "used_basis": "Preserved packet's original complete browser inspection and existing review. No fresh BBC body or header verification is claimed. Original review could not reproduce BBC full-body access either."},
+    {"source_id": "s-pm", "url": "https://www.pm.gov.au/media/press-conference-new-york", "checked_on": "2026-10-20", "result": "reopened_relevant_full_text", "locators": "Displayed 24 September header; incident passage and investigation update; access chronology; 15 September escalation; conditional AFP referral; limited precedent answer.", "boundary": "Official attributed account; no technical logs or historical page archive. Additional actors and actions in the wider transcript are not silently imported into the selected case."},
+    {"source_id": "s-sydney", "url": "https://www.minister.defence.gov.au/transcripts/2026-09-24/press-conference-sydney", "checked_on": "2026-10-20", "result": "reopened_relevant_full_text", "locators": "Marles opening exposure assessment; Gallagher portfolio introduction, portal distinction, approximate notification and expected forensic report.", "boundary": "Retains differing official exposure wording; no independent forensic adjudication. Broader actions described in the transcript are outside this unchanged claim selection."},
+    {"source_id": "s-review", "url": "https://www.pmc.gov.au/domestic-policy/rapid-review-australian-government-arrangements-ai-driven-cyber-incident", "checked_on": "2026-10-20", "result": "reopened_relevant_full_text", "locators": "Announcement, leadership paragraph, purpose and dated resource listing.", "boundary": "Summary page's own publication date remains unverified. An announced arrangement is not completed participation."},
+    {"source_id": "s-tor", "url": "https://www.pmc.gov.au/resources/terms-reference-rapid-review-australian-government-arrangements-ai-driven-cyber-incident", "checked_on": "2026-10-20", "result": "reopened_relevant_full_text", "locators": "Purpose and complete Context, collaboration paragraph and five recommendation areas.", "boundary": "Remit only; not coercive authority, statutory powers, proof of performed review work or enacted legal change."},
+    {"source_id": "s-openai", "url": "https://openai.com/index/how-we-will-do-better-for-australia/", "checked_on": "2026-10-20", "result": "reopened_relevant_full_text", "locators": "28 September 2026 header; Services Australia account; What we are changing; visible separate 4 October update boundary.", "boundary": "Later interested-party account; safeguard implementation dates and effectiveness remain independently unverified. Separate 4 October update and wider incidents excluded."}
+  ],
+  "interpretation_boundary": "The central finding and ontology passages are explicitly analytical synthesis of the saved evidence, not new empirical findings. Related claim IDs are navigation aids, not automatic paragraph-level verification.",
+  "remaining_gaps": [
+    "Authenticated model identity, access path, affected records and final forensic conclusions.",
+    "Incident-specific evidence of an AFP referral, investigation, offence determination or liability.",
+    "Dated legal instruments delimiting responders' statutory powers beyond described roles and announced review remit.",
+    "Exact historical source versions and intraday cutoff availability.",
+    "Independent safeguard implementation dates, effectiveness and completed review outputs."
+  ],
+  "original_packets_modified": false,
+  "new_packet_created": false,
+  "review_status": "author_draft_pending_separate_narrative_review",
+  "human_approved": false,
+  "published": false,
+  "canonical_writes": false,
+  "mcp_activated": false,
+  "outreach": false
+}

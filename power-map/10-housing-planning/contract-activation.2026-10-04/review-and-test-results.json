@@ -1,0 +1,18 @@
+{
+  "recorded_on": "2026-10-04",
+  "activation_unit_tests": {"passed": 14, "failed": 0, "network_requests": 0, "command": "power-map/system/.venv/bin/python -B power-map/10-housing-planning/contract-activation.2026-10-04/tools/test_activation.py"},
+  "predecessor_regressions": {"research_contract_tests_passed": 61, "html_helper_checks_passed": 9, "review_packet_validator": "passed", "historical_pending_RC_labels_preserved": true},
+  "delegated_review": {
+    "role": "assistant subagent; not independent human P",
+    "scope": "New capture-helper design; not model-supplement or checkpoint-validator certification",
+    "findings": [
+      "Single-fetch same-buffer capture and separate hash-bound acceptance are appropriate.",
+      "Mixed-host exact document-set check must retain the approved apps.planningportal link and literal plus characters.",
+      "Check existing manifest symlink, type and mode before reading it.",
+      "Reject dangling seal symlinks before attempting a capture."
+    ],
+    "fixes_applied": ["Manifest safety checked before read", "Dangling seal symlink rejects capture"],
+    "acquisition_code_hash_retrospectively_invented": false
+  },
+  "validation_limit": "Bounded technical checks and assistant source review, not production readiness, legal clearance, substantive hold closure or independent human signoff."
+}

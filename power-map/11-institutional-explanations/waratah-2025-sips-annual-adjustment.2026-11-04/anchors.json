@@ -1,0 +1,52 @@
+{
+  "manual_rows": [
+    {
+      "id": "decision-period",
+      "source_id": "decision",
+      "locator": "HTML lines 25\u201330: displayed annual-adjustment period and submission",
+      "source_hash_bound": false
+    },
+    {
+      "id": "decision-exercise",
+      "source_id": "decision",
+      "locator": "HTML lines 32\u201338: regulator assessment, reduction and publication limits",
+      "source_hash_bound": false
+    },
+    {
+      "id": "acceptance-date",
+      "source_id": "overview",
+      "locator": "HTML line 69: explicit submission and acceptance dates, distinct from navigation/start labels",
+      "source_hash_bound": false
+    },
+    {
+      "id": "proposal-identity",
+      "source_id": "proposal",
+      "locator": "PDF physical p1, reader lines 1,9\u201314: dated letter and redacted first-delay date",
+      "source_hash_bound": false
+    },
+    {
+      "id": "parameter-date",
+      "source_id": "proposal",
+      "locator": "PDF physical p2, reader lines62\u201368: proposal-only calculation convention and attributed staff discussion",
+      "source_hash_bound": false
+    },
+    {
+      "id": "proposal-limits",
+      "source_id": "proposal",
+      "locator": "PDF physical p2, reader lines44\u201360,69\u201373: redacted milestone estimates, attachments and contract reference",
+      "source_hash_bound": false
+    },
+    {
+      "id": "inherited-numbering",
+      "source_id": "decision",
+      "locator": "HTML lines 30,33 label Adjustment event 11; compare frozen predecessor original determination section 7.4.1 list item 2 via inherited anchors, not a verified Appendix D crosswalk",
+      "source_hash_bound": false
+    }
+  ],
+  "visual_review": [],
+  "inherited_comparison_ref": {
+    "path": "power-map/11-institutional-explanations/waratah-original-aer-sips-determination.2026-11-04/anchors.json",
+    "sha256": "142fd919f1ddc16c4bc6c9265fe7444a503af1d643d1c3792f72d8856aac7438"
+  },
+  "scope": "Seven manual locators. One-based physical PDF pages; reader @P indices are zero-based. Prior original-determination locator is frozen local research, not a fresh source request. No source hashes or visual checks."
+}

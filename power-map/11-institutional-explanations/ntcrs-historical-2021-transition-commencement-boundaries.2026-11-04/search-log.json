@@ -1,0 +1,228 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:legislation.gov.au \"Recycling and Waste Reduction Act 2020\" \"87\" \"2021\"",
+    "site:legislation.gov.au \"Recycling and Waste Reduction (Consequential and Transitional Provisions) Act 2020\"",
+    "site:legislation.gov.au \"Recycling and Waste Reduction (Product stewardship\u2014televisions and computers) Rules 2021\"",
+    "site:legislation.gov.au \"Recycling and Waste Reduction (Consequential and Transitional Provisions) Act 2020\" \"No.\"",
+    "site:legislation.gov.au \"Product Stewardship (Televisions and Computers) Regulations 2011\" \"2021\""
+  ],
+  "query_calls": 2,
+  "unique_network_tool_calls": 6,
+  "guarded_source_operations": 8,
+  "source_open_or_click_operations": 7,
+  "source_find_operations": 1,
+  "unique_original_targets": 7,
+  "readable_primary_publications": 6,
+  "selected_substantive_text_publications": 2,
+  "metadata_only_publications": 4,
+  "unread_failed_targets": 1,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2020A00119/versions",
+      "failure_type": "tool_inaccessible_no_status",
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "reason": "Act119versions metadata inaccessible; exact index/equivalent recovery stopped. Not verified originaccessdenial or proof of law absence.",
+      "retry_count": 0
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 1,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "new_unavailable_visual_requests": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_portal_or_workpapers_accessed": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/ntcrs-administrator-approval-contract-outcome-boundaries.2026-11-04/next-step.json",
+      "sha256": "01bffb1ab86d860938a5e3f55d48abb7be796e491af7dc8a0ae417e46adba130"
+    },
+    "stops_checked": 119,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://www.legislation.gov.au/C2020A00119/versions",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T18:17:52.061972+00:00",
+        "stops_checked": 119,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect Act119version inventory for April2021edition",
+        "outcome": "Tool reports URL not accessible; no body or authenticated originHTTPstatus. Version-index target stopped; do not retry/recover through equivalent index route. Search-onlySeptember2021compilation not April2021body verification."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/latest/versions",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T18:17:52.062149+00:00",
+        "stops_checked": 119,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect NTCRS2021Rules version metadata",
+        "outcome": "Readable official metadata: asmade24May2021,effective25May2021-22Oct2021;2021/2022/2026compilation intervals. MayRules cannot be retroactively substituted for April2021 cancellation."
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2020A00120/latest",
+        "action": "Publisher identity preflight before original source click",
+        "publisher_page": "https://www.legislation.gov.au/F2021L00624/latest/versions",
+        "link_id": 1,
+        "expected_label": "Recycling and Waste Reduction (Consequential and Transitional Provisions) Act2020",
+        "expected_identity": "Distinct original transitional statute,not Act119versions index recovery",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T18:18:32.152367+00:00",
+        "stops_checked": 119,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "current_task_failed_targets_checked": 1,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Readable transitionalActmetadata/TOC but latestSeptember2021compilation,notAprilbody. Asmadeversion link17identified."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/asmade",
+        "action": "Publisher identity preflight before original source click",
+        "publisher_page": "https://www.legislation.gov.au/F2021L00624/latest/versions",
+        "link_id": 14,
+        "expected_label": "F2021L00624",
+        "expected_identity": "Asmade May2021NTCRSRules,distinct successful rules metadata source,not Act119version-index recovery",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T18:18:32.152471+00:00",
+        "stops_checked": 119,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "current_task_failed_targets_checked": 1,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Readable asmadeRulesmetadata/TOC,25May-22Oct2021,notAprilframeworkorbody;documentlink54identified."
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2020A00120/asmade",
+        "action": "Publisher identity preflight before original source click",
+        "publisher_page": "https://www.legislation.gov.au/C2020A00120/latest",
+        "link_id": 17,
+        "expected_identity": "TransitionalAct asmade original version,distinct from unreadAct119index",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T18:19:05.248742+00:00",
+        "stops_checked": 119,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "current_task_failed_targets_checked": 1,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Readable asmade statute metadata15Dec2020-20Sept2021 coversApril2021version selection;bodylink1notyetread."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/asmade/2021-05-25/text/original/epub/OEBPS/document_1/document_1.html",
+        "action": "Publisher identity preflight before original source click",
+        "publisher_page": "https://www.legislation.gov.au/F2021L00624/asmade",
+        "link_id": 54,
+        "expected_identity": "AsmadeMay2021Rules originaldocumentbody,not April law or failedindex recovery",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T18:19:05.248838+00:00",
+        "stops_checked": 119,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "current_task_failed_targets_checked": 1,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Readable originalRulesbody. Critical:section2commencementtable states1July2021,despite metadata version start25May2021. Definitions outcome year starts1July2021. Do not treat metadata interval as legal commencement or April law."
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2020A00120/asmade/2020-12-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "action": "Publisher identity preflight before original transitionalAct asmade body",
+        "publisher_page": "https://www.legislation.gov.au/C2020A00120/asmade",
+        "link_id": 1,
+        "expected_identity": "Original Act120of2020transitional statute asmade body,not stopped Act119versions index",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T18:19:29.719806+00:00",
+        "stops_checked": 119,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "current_task_failed_targets_checked": 1,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Readable original Act120of2020body: commencement/repeal,Schedule2items5-11and15,Schedule3rulepowers/limits. Versionmetadata coversApril2021. Conditional continuity,not actualMRIdecision/procedure or completeAct119framework."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/asmade/2021-05-25/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T18:20:17.799643+00:00",
+        "stops_checked": 119,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find original Rules27retaining oldrecords with26(3)context",
+        "current_task_failed_targets_checked": 1,
+        "outcome": "Readable selected Rules26(3)/27:5yearsfromrecordmade extends tospecifiedoldreg5.01records. Requirement not actualretention/access/compliance. Returned auditreporttext also read but no actualreport/opinion."
+      }
+    ]
+  },
+  "coverage": "Fiveofficial-domainqueries/twocalls.Eightguardedsourceoperations/seventargets:threeexactURLpreflights,fivepublisher-identitypreflightswithresolvedURLpostchecks. SixreadableURLs,fourmetadata/twooriginaltexts;oneinaccessiblemainActindex. Sevenopen/click,onefindinsixnetworkcallsincludingmixedsearch/openbatch. Noindexretry/Act119bodyrecovery;separatesuccessfulAct120/Rulesresourcesareindependent.",
+  "not_opened": [
+    "FailedAct119versionsindexor equivalentrecovery/bodyroutesnotretried. Search-onlyC2021C00501September2021compilationnotacceptedashistoricalAprilbody.",
+    "OriginalmainAct84-87notice/delegation/reviewtext,fullpre-repeal2011Regulations,originalMRI/EPSAapprovals/cancellation/service/reviewandactualcontracts/paymentsnotread.",
+    "No detailedold-to-newreference-table or productconversiontableaudit,numericapplication,actualreports/auditopinions/records,privateportals,archives/screenshots orotherheldchains."
+  ],
+  "result": "Usefulpartialtransitionframeworkverified;legal1JulyRulescommencementcorrectsmetadata25Mayshorthand.FullAprilapproval/cancellationgrounds/procedureandactualexerciseunverified.Oneindextechnicalstop,noretry/nofallbacktopicstarted."
+}

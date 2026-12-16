@@ -1,0 +1,502 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-12",
+  "status": "pending_user_review",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "base_catalogue": {
+    "path": "../population-batch-22.2026-10-11/catalog.json",
+    "sha256": "ce9c8f5104c61eb3424d9281b9ddfc734fc20df6445ff529ee3650f8431790e7",
+    "descriptions": 672,
+    "contexts": 277
+  },
+  "contexts": [
+    {
+      "id": "ji-context-national-cabinet",
+      "label": "National Cabinet",
+      "kind": "intergovernmental_forum",
+      "context_kind": "institutional_context",
+      "status": "research_only_joint_model_pending",
+      "jurisdiction_id": null,
+      "scope_kind": "multi_government_arrangement",
+      "participant_jurisdictions": [
+        "AU",
+        "NSW",
+        "VIC",
+        "QLD",
+        "WA",
+        "SA",
+        "TAS",
+        "ACT",
+        "NT"
+      ],
+      "participant_scope_basis": "Analyst mapping of paragraph 1's first-minister office classes to their home jurisdictions; not a source-enumerated government list or individual membership edges",
+      "catalogue_admission_proposed": false,
+      "proposed_body_id": null,
+      "canonical_entity_id": null,
+      "holder_retained": false,
+      "identity_status": "provisional",
+      "legal_identity_status": "not_assessed",
+      "employment_status": "not_assessed",
+      "source_ids": [
+        "ji-s01",
+        "ji-s02"
+      ],
+      "depends_on": [
+        "JI1",
+        "JI2"
+      ],
+      "lifecycle_status": "not_assessed",
+      "lifecycle_limits": "No current establishment or legal continuity certified."
+    },
+    {
+      "id": "ji-context-basin-council",
+      "label": "Murray–Darling Basin Ministerial Council",
+      "kind": "intergovernmental_council",
+      "context_kind": "institutional_context",
+      "status": "research_only_joint_model_pending",
+      "jurisdiction_id": null,
+      "scope_kind": "multi_government_arrangement",
+      "participant_jurisdictions": [
+        "AU",
+        "NSW",
+        "VIC",
+        "QLD",
+        "SA",
+        "ACT"
+      ],
+      "participant_scope_basis": "Contracting government list in inspected 2025 compilation; not a current participation finding",
+      "catalogue_admission_proposed": false,
+      "proposed_body_id": null,
+      "canonical_entity_id": null,
+      "holder_retained": false,
+      "identity_status": "provisional",
+      "legal_identity_status": "not_assessed",
+      "employment_status": "not_assessed",
+      "source_ids": [
+        "ji-s03",
+        "ji-s08"
+      ],
+      "depends_on": [
+        "JI3",
+        "JI4"
+      ],
+      "lifecycle_status": "not_assessed",
+      "lifecycle_limits": "No current establishment or legal continuity certified."
+    },
+    {
+      "id": "ji-context-robodebt",
+      "label": "Royal Commission into the Robodebt Scheme",
+      "kind": "commonwealth_royal_commission",
+      "context_kind": "institutional_context",
+      "status": "proposed_unapproved",
+      "jurisdiction_id": "AU",
+      "scope_kind": "commonwealth_inquiry",
+      "participant_jurisdictions": [
+        "AU"
+      ],
+      "participant_scope_basis": "Commonwealth scope; topic and consultation geography do not constitute joint membership",
+      "catalogue_admission_proposed": true,
+      "proposed_body_id": null,
+      "canonical_entity_id": null,
+      "holder_retained": false,
+      "identity_status": "provisional",
+      "legal_identity_status": "not_assessed",
+      "employment_status": "not_assessed",
+      "source_ids": [
+        "ji-s04",
+        "ji-s05"
+      ],
+      "depends_on": [
+        "JI5"
+      ],
+      "lifecycle_status": "source_reports_concluded",
+      "lifecycle_limits": "Undated conclusion statement is not office abolition; report delivery is not valid_to."
+    },
+    {
+      "id": "ji-context-covid",
+      "label": "Commonwealth Government COVID-19 Response Inquiry",
+      "kind": "commonwealth_non_royal_inquiry",
+      "context_kind": "institutional_context",
+      "status": "proposed_unapproved",
+      "jurisdiction_id": "AU",
+      "scope_kind": "commonwealth_inquiry",
+      "participant_jurisdictions": [
+        "AU"
+      ],
+      "participant_scope_basis": "Commonwealth scope; topic and consultation geography do not constitute joint membership",
+      "catalogue_admission_proposed": true,
+      "proposed_body_id": null,
+      "canonical_entity_id": null,
+      "holder_retained": false,
+      "identity_status": "provisional",
+      "legal_identity_status": "not_assessed",
+      "employment_status": "not_assessed",
+      "source_ids": [
+        "ji-s06",
+        "ji-s07"
+      ],
+      "depends_on": [
+        "JI6",
+        "JI7"
+      ],
+      "lifecycle_status": "historical_report_received",
+      "lifecycle_limits": "Planned work completion and extended report delivery/receipt are not legal dissolution or office validity."
+    }
+  ],
+  "proposals": [
+    {
+      "id": "JI1",
+      "title": "Prime Minister (Chair)",
+      "title_basis": "exact_selected_source_fragment",
+      "context_id": "ji-context-national-cabinet",
+      "role_type_id": "intergovernmental_chair",
+      "family_id": "joint_inquiry",
+      "jurisdiction_id": null,
+      "source_id": "ji-s01",
+      "universe_id": "ji-u-national-cabinet",
+      "occurrence_ids": [
+        "ji-o01"
+      ],
+      "locator": "Paragraph 1: Prime Minister (Chair) fragment",
+      "recommendation": "defer_catalogue_admission",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "record_kind": null,
+      "position_form": null,
+      "position_form_basis": "Research-sidecar role/capacity class only; catalogue record form not approved.",
+      "pool_boundary": null,
+      "function_facets": [
+        "unknown"
+      ],
+      "duty_research_status": "not_assessed",
+      "rationale": "Chairing capacity is explicit, but a new catalogue office would risk duplicating the underlying Prime Minister and misassigning a joint forum.",
+      "limits": "Hold catalogue admission. Review a joint-context and role-capacity model first; no office, holder or authority links are created.",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "id": "JI2",
+      "title": "State Premiers and the Territory Chief Ministers",
+      "title_basis": "exact_selected_source_fragment",
+      "context_id": "ji-context-national-cabinet",
+      "role_type_id": "intergovernmental_member",
+      "family_id": "joint_inquiry",
+      "jurisdiction_id": null,
+      "source_id": "ji-s01",
+      "universe_id": "ji-u-national-cabinet",
+      "occurrence_ids": [
+        "ji-o02"
+      ],
+      "locator": "Paragraph 1: state/territory first-minister fragment",
+      "recommendation": "defer_catalogue_admission",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "record_kind": null,
+      "position_form": null,
+      "position_form_basis": "Research-sidecar role/capacity class only; catalogue record form not approved.",
+      "pool_boundary": null,
+      "function_facets": [
+        "unknown"
+      ],
+      "duty_research_status": "not_assessed",
+      "rationale": "This is a plural participation class, not a list of newly constituted individual positions.",
+      "limits": "Hold catalogue admission. This selected state/territory class is not the forum's whole membership; chair, invited representatives, acting substitutes and accompanying officials remain distinct.",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "id": "JI3",
+      "title": "Chair of the Ministerial Council",
+      "title_basis": "exact_selected_source_fragment",
+      "context_id": "ji-context-basin-council",
+      "role_type_id": "intergovernmental_chair",
+      "family_id": "joint_inquiry",
+      "jurisdiction_id": null,
+      "source_id": "ji-s03",
+      "universe_id": "ji-u-basin-council",
+      "occurrence_ids": [
+        "ji-o03"
+      ],
+      "locator": "Schedule 1 clause 13(7): chair fragment",
+      "recommendation": "defer_catalogue_admission",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "record_kind": null,
+      "position_form": null,
+      "position_form_basis": "Research-sidecar role/capacity class only; catalogue record form not approved.",
+      "pool_boundary": null,
+      "function_facets": [
+        "unknown"
+      ],
+      "duty_research_status": "not_assessed",
+      "rationale": "The dated text attaches chairing to the Commonwealth minister appointed under clause 8, within a joint arrangement.",
+      "limits": "Hold admission pending joint-context modelling. Not generic automatic water-portfolio membership, rotating chair, or Authority chair.",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "id": "JI4",
+      "title": "Minister of each of the Contracting Governments",
+      "title_basis": "exact_selected_source_fragment",
+      "context_id": "ji-context-basin-council",
+      "role_type_id": "intergovernmental_member",
+      "family_id": "joint_inquiry",
+      "jurisdiction_id": null,
+      "source_id": "ji-s03",
+      "universe_id": "ji-u-basin-council",
+      "occurrence_ids": [
+        "ji-o04"
+      ],
+      "locator": "Schedule 1 clause 8(1): ministerial class fragment",
+      "recommendation": "defer_catalogue_admission",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "record_kind": null,
+      "position_form": null,
+      "position_form_basis": "Research-sidecar role/capacity class only; catalogue record form not approved.",
+      "pool_boundary": null,
+      "function_facets": [
+        "unknown"
+      ],
+      "duty_research_status": "not_assessed",
+      "rationale": "The selected class requires written governmental appointment in this dated edition; an underlying minister title alone is insufficient.",
+      "limits": "Hold admission pending joint model. Chair can overlap this membership class; no additive post count, fixed seats, current appointment or merger with the Officials Committee.",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "id": "JI5",
+      "title": "Royal Commissioner",
+      "title_basis": "exact_selected_source_fragment",
+      "context_id": "ji-context-robodebt",
+      "role_type_id": "royal_commissioner",
+      "family_id": "joint_inquiry",
+      "jurisdiction_id": "AU",
+      "source_id": "ji-s04",
+      "universe_id": "ji-u-robodebt",
+      "occurrence_ids": [
+        "ji-o05"
+      ],
+      "locator": "First sentence of appointment paragraph: role fragment only",
+      "recommendation": "propose_description",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "position_form_basis": "Analytical published-role description; not a statutory or employment-law certification.",
+      "pool_boundary": null,
+      "function_facets": [
+        "unknown"
+      ],
+      "duty_research_status": "not_assessed",
+      "rationale": "An explicit historically evidenced title fits the existing royal_commissioner template.",
+      "limits": "Admit only the historical public-source description. No statutory powers, individual tenure, current occupancy or office cessation finding.",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "id": "JI6",
+      "title": "Chair",
+      "title_basis": "exact_selected_source_fragment",
+      "context_id": "ji-context-covid",
+      "role_type_id": "inquiry_chair",
+      "family_id": "joint_inquiry",
+      "jurisdiction_id": "AU",
+      "source_id": "ji-s06",
+      "universe_id": "ji-u-covid",
+      "occurrence_ids": [
+        "ji-o06"
+      ],
+      "locator": "Independent panel members table: Role column, first body row",
+      "recommendation": "propose_description",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "record_kind": "identifiable_position",
+      "position_form": "office",
+      "position_form_basis": "Analytical published-role description; not a statutory or employment-law certification.",
+      "pool_boundary": null,
+      "function_facets": [
+        "unknown"
+      ],
+      "duty_research_status": "not_assessed",
+      "rationale": "The table separately labels its chair, supporting a descriptive inquiry-chair record.",
+      "limits": "Analytical office form is not statutory establishment, independent employment or royal-commission status.",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "id": "JI7",
+      "title": "Member",
+      "title_basis": "exact_selected_source_fragment",
+      "context_id": "ji-context-covid",
+      "role_type_id": "inquiry_member",
+      "family_id": "joint_inquiry",
+      "jurisdiction_id": "AU",
+      "source_id": "ji-s06",
+      "universe_id": "ji-u-covid",
+      "occurrence_ids": [
+        "ji-o07",
+        "ji-o08"
+      ],
+      "locator": "Independent panel members table: Role column, second and third body rows",
+      "recommendation": "propose_description",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "record_kind": "position_pool",
+      "position_form": "aggregate",
+      "position_form_basis": "Analytical bounded class pool; repeated labels do not distinguish permanent individual seats.",
+      "pool_boundary": "Only Member-labelled rows in the selected inquiry table, excluding its Chair-labelled row from this analytical transcription pool. Not a legal exclusion of chair membership, current headcount, fixed establishment or capacity.",
+      "function_facets": [
+        "unknown"
+      ],
+      "duty_research_status": "not_assessed",
+      "rationale": "The repeated Member label supports one bounded class pool, not separately identified enduring seats.",
+      "limits": "Excluding the Chair-labelled row from this transcription pool does not assert that the chair lacks panel membership. No numbered seats or capacity.",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    }
+  ],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "model_decision": {
+    "status": "proposed_defer_joint_admissions",
+    "reason": "Single-jurisdiction body/position equality and government-level enum cannot accurately encode a multi-government arrangement. AU is Commonwealth; AUS is country scope only.",
+    "schema_change_applied": false,
+    "jurisdiction_nodes_added": [],
+    "underlying_office_links": [],
+    "authority_edges": [],
+    "current_law_certified": false,
+    "review_requirements": [
+      "Distinguish arrangement scope from participating government and underlying office",
+      "Represent chair/member/acting/observer/secretariat capacities without duplicate home offices or additive counts",
+      "Retain source-edition appointment rules separately from actual appointment evidence",
+      "Review schema, coverage and approval treatment before any joint catalogue admission"
+    ]
+  },
+  "conditional_application": {
+    "condition": "Only if JI5–JI7 are approved and later applied in a separate batch; JI1–JI4 remain deferred",
+    "additional_descriptions": 3,
+    "additional_identifiable": 2,
+    "additional_pools": 1,
+    "additional_contexts": 2,
+    "total_descriptions": 675,
+    "total_identifiable": 617,
+    "total_pools": 58,
+    "total_contexts": 279,
+    "used_templates": 107,
+    "total_templates": 217,
+    "represented_families": 19,
+    "coverage_cell_status_changes": 0,
+    "limits": "AU/boards already sampled. Sources/control projection would be defined by the future application, not this review. Counts are descriptions, not people or independently occupied posts."
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 672,
+    "new_position_ids_allocated": false,
+    "population_applied": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  }
+}

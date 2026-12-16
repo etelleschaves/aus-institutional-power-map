@@ -1,0 +1,180 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:niaa.gov.au \"2024-25\" \"13,144\" contracts methodology",
+    "site:niaa.gov.au \"IPP\" \"multi-year\" \"value\" targets counting",
+    "site:niaa.gov.au \"Indigenous Procurement Policy\" \"December 2020\" pdf",
+    "site:niaa.gov.au \"Indigenous Procurement Policy\" \"2024-25\" \"methodology\"",
+    "site:niaa.gov.au \"13,144\" \"1.6\""
+  ],
+  "query_calls": 2,
+  "unique_primary_targets": 4,
+  "readable_primary_publications": 4,
+  "guarded_source_operations": 9,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "technical_failed_request_attempts": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/supply-nation-verification-ipp-transition-procurement.2026-11-04/next-step.json",
+      "sha256": "ccd89f2005a7bb55f40827e1f57fc6d0acb20531333d3586ad81ae16398994e9"
+    },
+    "stops_checked": 103,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.niaa.gov.au/our-work/employment-and-economic-development/indigenous-procurement-policy-ipp",
+        "action": "Read official dated policy/reporting source; no private procurement/identity record or failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 103,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:09:20.945376+00:00",
+        "outcome": "Readable public primary HTML or original PDF text returned; no source failure/denial."
+      },
+      {
+        "url": "https://www.niaa.gov.au/sites/default/files/documents/publications/ipp-guide_0.pdf",
+        "action": "Read official dated policy/reporting source; no private procurement/identity record or failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 103,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:09:20.945438+00:00",
+        "outcome": "Readable public primary HTML or original PDF text returned; no source failure/denial."
+      },
+      {
+        "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-05/IPP-Guidelines-12-May-2026.pdf",
+        "action": "Read official dated policy/reporting source; no private procurement/identity record or failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 103,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:09:20.945446+00:00",
+        "outcome": "Readable public primary HTML or original PDF text returned; no source failure/denial."
+      },
+      {
+        "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-10/National%20Indigenous%20Australians%20Agency%20Annual%20Report%202025-26.pdf",
+        "action": "Read official dated policy/reporting source; no private procurement/identity record or failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 103,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:09:20.945454+00:00",
+        "outcome": "Readable public primary HTML or original PDF text returned; no source failure/denial."
+      },
+      {
+        "url": "https://www.niaa.gov.au/sites/default/files/documents/publications/ipp-guide_0.pdf",
+        "action": "Read selected target-count/reporting methodology text of readable dated policy",
+        "preflight_passed": true,
+        "stops_at_preflight": 103,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:09:40.603016+00:00",
+        "reader_line_requested": 265,
+        "outcome": "Readable selected policy lines or annual report matches returned; no failure/denial. Find also returned irrelevant financial/employment matches, not accepted as IPP evidence."
+      },
+      {
+        "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-05/IPP-Guidelines-12-May-2026.pdf",
+        "action": "Read selected target-count/reporting methodology text of readable dated policy",
+        "preflight_passed": true,
+        "stops_at_preflight": 103,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:09:40.603087+00:00",
+        "reader_line_requested": 350,
+        "outcome": "Readable selected policy lines or annual report matches returned; no failure/denial. Find also returned irrelevant financial/employment matches, not accepted as IPP evidence."
+      },
+      {
+        "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-10/National%20Indigenous%20Australians%20Agency%20Annual%20Report%202025-26.pdf",
+        "action": "Locate performance-data-period qualification within readable annual report",
+        "preflight_passed": true,
+        "stops_at_preflight": 103,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:09:40.603097+00:00",
+        "find_pattern": "2024\u201325 data",
+        "outcome": "Readable selected policy lines or annual report matches returned; no failure/denial. Find also returned irrelevant financial/employment matches, not accepted as IPP evidence."
+      },
+      {
+        "url": "https://www.niaa.gov.au/sites/default/files/documents/publications/ipp-guide_0.pdf",
+        "action": "Read exact counting/period-qualification body after locating target",
+        "preflight_passed": true,
+        "stops_at_preflight": 103,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:10:11.937822+00:00",
+        "reader_line_requested": 270,
+        "outcome": "Readable exact dated-policy counting rules or annual-report lag/assurance body; no failure/denial. Only selected relevant text accepted, not full-document audit."
+      },
+      {
+        "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-10/National%20Indigenous%20Australians%20Agency%20Annual%20Report%202025-26.pdf",
+        "action": "Read exact counting/period-qualification body after locating target",
+        "preflight_passed": true,
+        "stops_at_preflight": 103,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:10:11.937892+00:00",
+        "reader_line_requested": 1190,
+        "outcome": "Readable exact dated-policy counting rules or annual-report lag/assurance body; no failure/denial. Only selected relevant text accepted, not full-document audit."
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Five queries/two calls;four official primary publications,9guardedoperations:4opens,4selected-textfollowups,1find. December2020/May2026policycounting/reporting sections and2025-26annualreporttarget-bperiod/assurance selected text only. Not full37/34/250page audit.",
+  "search_and_find_noise": "Initial second query returned an unrelated large review;find also returned unrelated financial/employment/survey matches. Those bodies/figures were not independently pursued or accepted forIPPmethods.",
+  "not_opened": [
+    "No rawAusTender/IPPRS/privateportal,manualreturns,contractleveldataset/bankrecords,uniqueABNchartimage,individualownership/ethnicityrecords,FOIrequest/contact,sourcebytes/archive/visualreview or external action.",
+    "No independent historic amendment/CPR/PGPAchain or actual contract award/payment/delivery/causal effect reproduced.2025-26preliminary figures and satisfaction-survey analysis not researched as additional conclusions."
+  ],
+  "result": "Eight qualifiedmethod findings:distinctnew/targetcounts,supplierABNunit,datedcounting/denominators,coverage,prior-yearreporting and statedassurance. No newfailure/stop,retry/recovery or canonical action."
+}

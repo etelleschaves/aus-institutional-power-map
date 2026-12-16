@@ -1,0 +1,187 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-11",
+  "status": "research_reconciliation_not_population",
+  "selection_basis": "Purposive four-context head/deputy pilot, with only an explicit head selected for Los Angeles. No admission quota, whole-page census or implied absence elsewhere.",
+  "universes": [
+    {
+      "id": "dp-u-tokyo",
+      "context_id": "dp-context-tokyo",
+      "source_ids": [
+        "dp-s01"
+      ],
+      "date_observations": [],
+      "extraction_scope": "Title fields of first two leadership profiles only. Other profiles, biographies (except separate anonymous temporal controls), navigation and expanded corroborating labels excluded.",
+      "expected_occurrences": 2,
+      "source_publication_date": null,
+      "kind": "publicly_enumerated_positions",
+      "jurisdiction_id": "AU",
+      "edition": "Selected web-delivered HTML read 2026-10-11; not a binary-archived page edition",
+      "observed_on": "2026-10-11",
+      "counting_unit": "Selected title-field occurrence, not a person, occupied job or enduring office",
+      "inclusion_rule": "Only the title fields named in extraction_scope; head and deputy pilot, not all publicly visible roles.",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    },
+    {
+      "id": "dp-u-wellington",
+      "context_id": "dp-context-wellington",
+      "source_ids": [
+        "dp-s02"
+      ],
+      "date_observations": [
+        {
+          "source_id": "dp-s02",
+          "kind": "source_updated",
+          "value": "2026-03-05",
+          "precision": "day",
+          "subject": "Directory page",
+          "locator": "Last updated",
+          "role_validity_inferred": false
+        }
+      ],
+      "extraction_scope": "Two role headings under Key People only. Names, contact values, country-responsibility fields and associated territorial sections excluded.",
+      "expected_occurrences": 2,
+      "source_publication_date": null,
+      "kind": "publicly_enumerated_positions",
+      "jurisdiction_id": "AU",
+      "edition": "Selected web-delivered HTML read 2026-10-11; not a binary-archived page edition",
+      "observed_on": "2026-10-11",
+      "counting_unit": "Selected title-field occurrence, not a person, occupied job or enduring office",
+      "inclusion_rule": "Only the title fields named in extraction_scope; head and deputy pilot, not all publicly visible roles.",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    },
+    {
+      "id": "dp-u-un",
+      "context_id": "dp-context-un-new-york",
+      "source_ids": [
+        "dp-s03"
+      ],
+      "date_observations": [],
+      "extraction_scope": "Role fragments from the two sentences beneath the head/deputy-head sections, excluding country possessive and personal suffixes. Section labels, multi-agency paragraph and separate profile labels excluded.",
+      "expected_occurrences": 2,
+      "source_publication_date": null,
+      "kind": "publicly_enumerated_positions",
+      "jurisdiction_id": "AU",
+      "edition": "Selected web-delivered HTML read 2026-10-11; not a binary-archived page edition",
+      "observed_on": "2026-10-11",
+      "counting_unit": "Selected title-field occurrence, not a person, occupied job or enduring office",
+      "inclusion_rule": "Only the title fields named in extraction_scope; head and deputy pilot, not all publicly visible roles.",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    },
+    {
+      "id": "dp-u-la",
+      "context_id": "dp-context-los-angeles",
+      "source_ids": [
+        "dp-s04"
+      ],
+      "date_observations": [],
+      "extraction_scope": "Opening role fragment after the personal prefix only. Page-title punctuation, career-history roles and separately sourced expanded heading excluded.",
+      "expected_occurrences": 1,
+      "source_publication_date": null,
+      "kind": "publicly_enumerated_positions",
+      "jurisdiction_id": "AU",
+      "edition": "Selected web-delivered HTML read 2026-10-11; not a binary-archived page edition",
+      "observed_on": "2026-10-11",
+      "counting_unit": "Selected title-field occurrence, not a person, occupied job or enduring office",
+      "inclusion_rule": "Only the title fields named in extraction_scope; head and deputy pilot, not all publicly visible roles.",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    }
+  ],
+  "occurrences": [
+    {
+      "id": "dp-o01",
+      "universe_id": "dp-u-tokyo",
+      "source_id": "dp-s01",
+      "context_id": "dp-context-tokyo",
+      "title": "Ambassador to Japan",
+      "locator": "First profile title field",
+      "disposition": "proposed_addition",
+      "proposal_id": "DP1",
+      "applied": false
+    },
+    {
+      "id": "dp-o02",
+      "universe_id": "dp-u-tokyo",
+      "source_id": "dp-s01",
+      "context_id": "dp-context-tokyo",
+      "title": "Deputy Ambassador",
+      "locator": "Second profile title field",
+      "disposition": "proposed_addition",
+      "proposal_id": "DP2",
+      "applied": false
+    },
+    {
+      "id": "dp-o03",
+      "universe_id": "dp-u-wellington",
+      "source_id": "dp-s02",
+      "context_id": "dp-context-wellington",
+      "title": "High Commissioner",
+      "locator": "First Key People role heading",
+      "disposition": "proposed_addition",
+      "proposal_id": "DP3",
+      "applied": false
+    },
+    {
+      "id": "dp-o04",
+      "universe_id": "dp-u-wellington",
+      "source_id": "dp-s02",
+      "context_id": "dp-context-wellington",
+      "title": "Deputy High Commissioner",
+      "locator": "Second Key People role heading",
+      "disposition": "proposed_addition",
+      "proposal_id": "DP4",
+      "applied": false
+    },
+    {
+      "id": "dp-o05",
+      "universe_id": "dp-u-un",
+      "source_id": "dp-s03",
+      "context_id": "dp-context-un-new-york",
+      "title": "Permanent Representative and Ambassador to the United Nations",
+      "locator": "Role phrase below head section",
+      "disposition": "proposed_addition",
+      "proposal_id": "DP5",
+      "applied": false
+    },
+    {
+      "id": "dp-o06",
+      "universe_id": "dp-u-un",
+      "source_id": "dp-s03",
+      "context_id": "dp-context-un-new-york",
+      "title": "Deputy Permanent Representative and Ambassador to the United Nations",
+      "locator": "Role phrase below deputy-head section",
+      "disposition": "proposed_addition",
+      "proposal_id": "DP6",
+      "applied": false
+    },
+    {
+      "id": "dp-o07",
+      "universe_id": "dp-u-la",
+      "source_id": "dp-s04",
+      "context_id": "dp-context-los-angeles",
+      "title": "Consul-General Los Angeles",
+      "locator": "Opening role phrase after excluded personal prefix",
+      "disposition": "proposed_addition",
+      "proposal_id": "DP7",
+      "applied": false
+    }
+  ],
+  "reconciliation": {
+    "selected_title_occurrences": 7,
+    "proposed_additions": 7,
+    "reuses": 0,
+    "duplicates": 0,
+    "deferred_occurrences": 0,
+    "excluded_occurrences": 0,
+    "unreconciled": 0
+  },
+  "denominator_limits": "These seven fields exhaust only the four declared narrow selections. Auxiliary labels and other Tokyo profiles were not selected; their absence from this count is not a finding of institutional absence or complete national coverage."
+}

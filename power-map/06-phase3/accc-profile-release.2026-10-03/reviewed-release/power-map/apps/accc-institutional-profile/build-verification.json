@@ -1,0 +1,63 @@
+{
+  "artifacts": [
+    {
+      "path": "data/accc-profile.v0.1.0.json",
+      "sha256": "ca93fb8c22a87af12e157e263dcf71f23453d5db891f6dc9f4a68a0d6cf33714"
+    },
+    {
+      "path": "index.html",
+      "sha256": "3712cc54da2fbf935079618e815e5201e0c9264055480aac21fa5c815dcfe4bb"
+    }
+  ],
+  "canonical_database_connected": false,
+  "canonical_writes": 0,
+  "counts": {
+    "excluded_commission_holds": 2,
+    "historical_events": 0,
+    "historical_relationships": 0,
+    "positions_2026": 0,
+    "procurement_notices": 18,
+    "procurement_relationships": 18,
+    "separate_commission_rows": 13
+  },
+  "deployment_performed": false,
+  "implementation": [
+    {
+      "path": "power-map/system/src/power_map/accc_institutional_profile.py",
+      "sha256": "6bf800f5ed32e54b95a66ae7c8ea796b9fc55a8c3fe382feaf5caa0b75b8dd09"
+    },
+    {
+      "path": "power-map/system/src/power_map/institutional_profile.py",
+      "sha256": "c9f0da5551eb11d18c7e1c84c4b7ea1112f024cdb21c2ab786b382f17a5fbd11"
+    },
+    {
+      "path": "power-map/system/src/power_map/source_links.py",
+      "sha256": "298a3f7c4abc80623c1f970151b212dd7d120aa42f0a032e84fc0ebb9dbec3bf"
+    },
+    {
+      "path": "power-map/06-phase3/contracts/accc-institutional-profile.v0.1.0.schema.json",
+      "sha256": "1b81fa64ee62aafed0bccc4c93d82e74bfce8f9a411f5ab3ac5bd2e4d9c0b55a"
+    },
+    {
+      "path": "power-map/06-phase3/accc-profile-approval.2026-10-03.json",
+      "sha256": "b52d1f594d3a0cd66c0d5c648aa263ade2272ee8c029d354df8c349f7104d2a5"
+    },
+    {
+      "path": "power-map/apps/accc-institutional-profile/template.html",
+      "sha256": "fc50556c2243f136231a617f083581e3fabab1ab9e38b0c7b92d67580639d68e"
+    },
+    {
+      "path": "power-map/apps/accc-institutional-profile/browser.js",
+      "sha256": "130d824af52d7d3f3dfda056fee943820315be45f332c0817a4c155200d9dc5f"
+    },
+    {
+      "path": "power-map/apps/institutional-profile/style.css",
+      "sha256": "f9bc1e658acdb77ccd1710a9f890becceca8ac4c757d2a0d7f9ef53492fce39a"
+    },
+    {
+      "path": "power-map/apps/institutional-profile/core.js",
+      "sha256": "bda4f292e5b87018a1401454771f25e40dccbb2e3321aee1716782fd64aafd70"
+    }
+  ],
+  "version": "0.1.0"
+}

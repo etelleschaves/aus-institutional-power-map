@@ -1,0 +1,379 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-08",
+  "status": "partial_research_visual_inspection_blocked",
+  "applied": false,
+  "sources": [
+    {
+      "id": "sa-dpc-landing-20261008",
+      "url": "https://www.dpc.sa.gov.au/about-the-department/strategic-direction",
+      "title": "Strategic direction",
+      "publisher": "Department of the Premier and Cabinet (South Australia)",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "visual_inspected_on": null,
+      "access_state": "html_read",
+      "method": "Web HTML retrieval",
+      "locator": "Organisational structure heading and Download our organisational chart link",
+      "source_date_observations": [
+        {
+          "kind": "page_footer",
+          "literal": "Sept 22, 2026 8:41 am",
+          "date": "2026-09-22",
+          "not_position_validity": true
+        }
+      ],
+      "attempts": [
+        {
+          "method": "web_open",
+          "on": "2026-10-08",
+          "result": "html_read"
+        }
+      ],
+      "limits": "Landing page establishes the official chart route, not title-to-box association or October currentness. No holder values retained."
+    },
+    {
+      "id": "sa-dpc-chart-20261008",
+      "url": "https://www.dpc.sa.gov.au/about-the-department/strategic-direction/DPC-organisational-chart.pdf",
+      "title": "Department of the Premier and Cabinet organisational structure",
+      "publisher": "Department of the Premier and Cabinet (South Australia)",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "visual_inspected_on": null,
+      "access_state": "pdf_text_read",
+      "method": "Web PDF text extraction only; all visual routes unsuccessful",
+      "locator": "Single-page extracted text: printed date; deputy, operating officer and policy-unit text. No visually verified boxes.",
+      "source_date_observations": [
+        {
+          "kind": "printed_chart_date_text_only",
+          "literal": "10 September 2026",
+          "date": "2026-09-10",
+          "not_position_validity": true
+        }
+      ],
+      "attempts": [
+        {
+          "method": "web_click_official_landing_link",
+          "on": "2026-10-08",
+          "result": "pdf_text_read_one_page"
+        },
+        {
+          "method": "web_screenshot_page_1",
+          "on": "2026-10-08",
+          "result": "no_viewable_image_returned"
+        },
+        {
+          "method": "sandbox_curl",
+          "on": "2026-10-08",
+          "result": "dns_resolution_failed"
+        },
+        {
+          "method": "network_authorized_curl",
+          "on": "2026-10-08",
+          "result": "http_403_non_pdf_response"
+        },
+        {
+          "method": "ordinary_in_app_browser_pdf_view",
+          "on": "2026-10-08",
+          "result": "blank_gray_screenshot_empty_accessibility_tree"
+        },
+        {
+          "method": "native_brave_app_selection",
+          "on": "2026-10-08",
+          "result": "ambiguous_bundle_then_exact_app_path_call_hung_and_was_interrupted; no_chart_read"
+        }
+      ],
+      "binary_downloaded": false,
+      "sha256": null,
+      "complete_pages_visually_inspected": [],
+      "limits": "Text extraction supplies leads only. It cannot establish which unit scope belongs to a job box, show all acting qualifiers reliably, prove a new role, or reconcile cross-time office identity. No usable downloaded PDF or visual receipt exists. No security challenge was bypassed."
+    },
+    {
+      "id": "sa-dtf-landing-20261008",
+      "url": "https://www.treasury.sa.gov.au/about/our-branches",
+      "title": "Our branches",
+      "publisher": "Department of Treasury and Finance (South Australia)",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "visual_inspected_on": null,
+      "access_state": "html_read",
+      "method": "Web HTML retrieval",
+      "locator": "View the DTF Organisational Structure link and branch headings",
+      "source_date_observations": [
+        {
+          "kind": "page_footer",
+          "literal": "Oct 6, 2026 9:09 am",
+          "date": "2026-10-06",
+          "not_position_validity": true
+        }
+      ],
+      "attempts": [
+        {
+          "method": "web_open",
+          "on": "2026-10-08",
+          "result": "html_read"
+        }
+      ],
+      "limits": "The link resolves to a 14 September 2026 chart filename, not the 6 July URL in the frozen batch-six investigation. This is a newly observed link target, not proof of when the change occurred. Branch descriptions are organisational context, not inferred jobs or reporting edges."
+    },
+    {
+      "id": "sa-dtf-chart-20261008",
+      "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0005/1157549/DTF-Organisational-Structure-external-14.09.26.pdf",
+      "title": "Department of Treasury and Finance Organisational Structure",
+      "publisher": "Department of Treasury and Finance (South Australia)",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "visual_inspected_on": null,
+      "access_state": "pdf_text_read",
+      "method": "Web PDF text extraction only; all visual routes unsuccessful",
+      "locator": "Single-page extracted text: Updated date; deputy, operating officer, Accounting & Financial Services and Budget & Performance text. No visually verified boxes.",
+      "source_date_observations": [
+        {
+          "kind": "printed_chart_updated_date_text_only",
+          "literal": "Updated 14 September 2026",
+          "date": "2026-09-14",
+          "not_position_validity": true
+        }
+      ],
+      "attempts": [
+        {
+          "method": "web_click_official_landing_link",
+          "on": "2026-10-08",
+          "result": "pdf_text_read_one_page"
+        },
+        {
+          "method": "web_screenshot_page_1",
+          "on": "2026-10-08",
+          "result": "failed_cache_miss"
+        },
+        {
+          "method": "sandbox_curl",
+          "on": "2026-10-08",
+          "result": "dns_resolution_failed"
+        },
+        {
+          "method": "network_authorized_curl",
+          "on": "2026-10-08",
+          "result": "http_403_non_pdf_response"
+        },
+        {
+          "method": "ordinary_in_app_browser_pdf_view",
+          "on": "2026-10-08",
+          "result": "blank_gray_screenshot_empty_accessibility_tree"
+        }
+      ],
+      "binary_downloaded": false,
+      "sha256": null,
+      "complete_pages_visually_inspected": [],
+      "limits": "Text extraction supplies leads only; document order does not establish job-box association, a split, a merger, hierarchy or office continuity. The '(A) = Acting' legend is extracted, but visual application to relevant boxes is unverified. No usable downloaded PDF or visual receipt exists. No holder values retained or security challenge bypassed."
+    }
+  ],
+  "visual_receipts": [],
+  "institution_findings": [
+    {
+      "institution_key": "sa_premier_cabinet",
+      "body_id": "gpb-0122",
+      "source_ids": [
+        "sa-dpc-landing-20261008",
+        "sa-dpc-chart-20261008"
+      ],
+      "status": "chart_visual_hold",
+      "finding": "Official route and dated one-page text are available, but complete-page visual inspection remains unsuccessful. Three inherited descriptions remain historical descriptions supported by the 2024-25 annual report, not October-certified posts.",
+      "next_evidence_needed": "A readable copy of the linked DPC PDF for complete-page visual inspection, including all role labels, unit associations, qualifiers, date and attached-office distinction.",
+      "candidate_count": 0,
+      "review_status": "pending_user_review",
+      "applied": false
+    },
+    {
+      "institution_key": "sa_treasury_finance",
+      "body_id": "gpb-0123",
+      "source_ids": [
+        "sa-dtf-landing-20261008",
+        "sa-dtf-chart-20261008"
+      ],
+      "status": "chart_visual_hold",
+      "finding": "Official landing now links a 14 September filename, while the frozen prior investigation used a 6 July filename. Current text raises a deputy/COO comparison question but does not establish a split or continuity. All three inherited descriptions remain unchanged.",
+      "next_evidence_needed": "A readable copy of the linked 14 September PDF for complete-page visual inspection; retain the old 6 July route as a separate historical investigation rather than silently substituting it.",
+      "candidate_count": 0,
+      "review_status": "pending_user_review",
+      "applied": false
+    }
+  ],
+  "reconciliation_rows": [
+    {
+      "id": "sa-compare-0243",
+      "position_id": "gpo-0243",
+      "institution_key": "sa_premier_cabinet",
+      "inherited_title": "Deputy Chief Executive",
+      "inherited_reference": {
+        "path": "../population-batch-19.2026-10-08/catalog.json",
+        "sha256": "48bf284546143f4479a527ad8ffbb0c7294085750be9ca32d97db3d9ad6ec07d",
+        "pointer": "/positions/242"
+      },
+      "inherited_date": "2025-06-30",
+      "inherited_qualifier": "Deputy Chair describes executive-team capacity, not a second departmental office.",
+      "observed_text_only_labels": [
+        "DEPUTY CHIEF EXECUTIVE",
+        "Economic and Infrastructure",
+        "A/DEPUTY CHIEF EXECUTIVE",
+        "Social and Intergovernmental Relations"
+      ],
+      "evidence_source_ids": [
+        "sa-dpc-chart-20261008"
+      ],
+      "historical_comparison_ref": "historical-comparison.json#hist-sa-dpc-2025",
+      "proposed_outcome": "retain_historical_record_and_hold_chart_reconciliation",
+      "rationale": "The unscoped 2025 description cannot be assigned to either 2026 scoped deputy lead from extraction alone. Preserve A/ as an unresolved qualifier, not an unqualified permanent office. Even visual agreement would not by itself establish cross-time identity.",
+      "identity_status": "undecided",
+      "review_status": "pending_user_review",
+      "applied": false
+    },
+    {
+      "id": "sa-compare-0244",
+      "position_id": "gpo-0244",
+      "institution_key": "sa_premier_cabinet",
+      "inherited_title": "Chief Operating Officer",
+      "inherited_reference": {
+        "path": "../population-batch-19.2026-10-08/catalog.json",
+        "sha256": "48bf284546143f4479a527ad8ffbb0c7294085750be9ca32d97db3d9ad6ec07d",
+        "pointer": "/positions/243"
+      },
+      "inherited_date": "2025-06-30",
+      "inherited_qualifier": "Deputy Chair describes executive-team capacity, not a second departmental office.",
+      "observed_text_only_labels": [
+        "CHIEF OPERATING OFFICER"
+      ],
+      "evidence_source_ids": [
+        "sa-dpc-chart-20261008"
+      ],
+      "historical_comparison_ref": "historical-comparison.json#hist-sa-dpc-2025",
+      "proposed_outcome": "retain_historical_record_and_hold_chart_reconciliation",
+      "rationale": "A matching textual label is a promising lead, not completed chart verification. No organisational box, continuing identity or current appointment is certified. Retain the dated 2025 description unchanged.",
+      "identity_status": "undecided",
+      "review_status": "pending_user_review",
+      "applied": false
+    },
+    {
+      "id": "sa-compare-0245",
+      "position_id": "gpo-0245",
+      "institution_key": "sa_premier_cabinet",
+      "inherited_title": "Executive Director, Economic, Environment and Infrastructure Policy",
+      "inherited_reference": {
+        "path": "../population-batch-19.2026-10-08/catalog.json",
+        "sha256": "48bf284546143f4479a527ad8ffbb0c7294085750be9ca32d97db3d9ad6ec07d",
+        "pointer": "/positions/244"
+      },
+      "inherited_date": "2025-06-30",
+      "inherited_qualifier": null,
+      "observed_text_only_labels": [
+        "Economic, Environment and Infrastructure Policy"
+      ],
+      "evidence_source_ids": [
+        "sa-dpc-chart-20261008"
+      ],
+      "historical_comparison_ref": "historical-comparison.json#hist-sa-dpc-2025",
+      "proposed_outcome": "retain_historical_record_and_hold_chart_reconciliation",
+      "rationale": "Extracted unit text cannot establish the Executive Director job, its removal, a rename, or absorption into another role. Absence of the full title from extracted text is not evidence that the historical position ended.",
+      "identity_status": "undecided",
+      "review_status": "pending_user_review",
+      "applied": false
+    },
+    {
+      "id": "sa-compare-0247",
+      "position_id": "gpo-0247",
+      "institution_key": "sa_treasury_finance",
+      "inherited_title": "Deputy Under Treasurer and Chief Operating Officer",
+      "inherited_reference": {
+        "path": "../population-batch-19.2026-10-08/catalog.json",
+        "sha256": "48bf284546143f4479a527ad8ffbb0c7294085750be9ca32d97db3d9ad6ec07d",
+        "pointer": "/positions/246"
+      },
+      "inherited_date": "2025-06-30",
+      "inherited_qualifier": "Annual-report deputy component is marked ** with ** Acting. The inherited catalogue excluded that annotation historically; this comparison explicitly retains it.",
+      "observed_text_only_labels": [
+        "Deputy Under Treasurer",
+        "Chief Operating Officer",
+        "(A) = Acting"
+      ],
+      "evidence_source_ids": [
+        "sa-dtf-chart-20261008"
+      ],
+      "historical_comparison_ref": "historical-comparison.json#hist-sa-dtf-2025",
+      "proposed_outcome": "retain_historical_record_and_hold_chart_reconciliation",
+      "rationale": "The old combined description with an acting deputy component is not proof of a permanent joint office. Separate extracted labels in September 2026 are a split/combination research question, not authority to split, rename or allocate continuity. No visual box association exists yet.",
+      "identity_status": "undecided",
+      "review_status": "pending_user_review",
+      "applied": false
+    },
+    {
+      "id": "sa-compare-0248",
+      "position_id": "gpo-0248",
+      "institution_key": "sa_treasury_finance",
+      "inherited_title": "Director, Accounting and Financial Services",
+      "inherited_reference": {
+        "path": "../population-batch-19.2026-10-08/catalog.json",
+        "sha256": "48bf284546143f4479a527ad8ffbb0c7294085750be9ca32d97db3d9ad6ec07d",
+        "pointer": "/positions/247"
+      },
+      "inherited_date": "2025-06-30",
+      "inherited_qualifier": null,
+      "observed_text_only_labels": [
+        "Accounting & Financial Services",
+        "Director"
+      ],
+      "evidence_source_ids": [
+        "sa-dtf-chart-20261008"
+      ],
+      "historical_comparison_ref": "historical-comparison.json#hist-sa-dtf-2025",
+      "proposed_outcome": "retain_historical_record_and_hold_chart_reconciliation",
+      "rationale": "Director and branch text remain separate extracted fragments until the chart is visually read. Do not silently normalize the ampersand or certify the same continuing office. No Chief Financial Officer relabelling is proposed.",
+      "identity_status": "undecided",
+      "review_status": "pending_user_review",
+      "applied": false
+    },
+    {
+      "id": "sa-compare-0249",
+      "position_id": "gpo-0249",
+      "institution_key": "sa_treasury_finance",
+      "inherited_title": "Executive Director, Budget and Performance",
+      "inherited_reference": {
+        "path": "../population-batch-19.2026-10-08/catalog.json",
+        "sha256": "48bf284546143f4479a527ad8ffbb0c7294085750be9ca32d97db3d9ad6ec07d",
+        "pointer": "/positions/248"
+      },
+      "inherited_date": "2025-06-30",
+      "inherited_qualifier": null,
+      "observed_text_only_labels": [
+        "Budget & Performance",
+        "Executive Director"
+      ],
+      "evidence_source_ids": [
+        "sa-dtf-chart-20261008"
+      ],
+      "historical_comparison_ref": "historical-comparison.json#hist-sa-dtf-2025",
+      "proposed_outcome": "retain_historical_record_and_hold_chart_reconciliation",
+      "rationale": "Branch and job text are plausible corroboration leads, but visual association has not been established. Preserve the exact historical title and provisional branch-head mapping; do not infer current hierarchy or change the role template from extracted order.",
+      "identity_status": "undecided",
+      "review_status": "pending_user_review",
+      "applied": false
+    }
+  ],
+  "candidates": [],
+  "boundary": {
+    "catalogue_changed": false,
+    "new_position_ids_allocated": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "validity_dates_inferred": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "unchanged_holds": [
+      "R10",
+      "R11"
+    ]
+  }
+}

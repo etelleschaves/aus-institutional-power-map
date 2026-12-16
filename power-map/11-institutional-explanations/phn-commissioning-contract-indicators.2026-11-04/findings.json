@@ -1,0 +1,121 @@
+{
+  "research_only": true,
+  "original_agenda_section": "62",
+  "cross_reference_agenda_sections": [
+    "3"
+  ],
+  "bounded_question": "What do PHNcommissioning O12reporting definitions and2021\u201322aggregates establish about contractual monitoring, compared with achieved health outcomes?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/crown-aml-historical-edition-limits.2026-11-04/findings.json",
+    "sha256": "fb2393d176335e6d051bf03cef07899c71595932f49966fc7c4c898a761ef40c"
+  },
+  "rows": [
+    {
+      "id": "PH1",
+      "finding": "The Department describes PHNs as independent funded commissioners with board oversight and advisory structures.",
+      "anchor_ids": [
+        "roles"
+      ],
+      "qualification": "No individual legal identity, statutory delegation or provider/commissioner merger established;2025description is not a2021executed grant.",
+      "claim_type": "attributed_institutional_role"
+    },
+    {
+      "id": "PH2",
+      "finding": "O12 measures contract inclusion of output and outcome indicators.",
+      "anchor_ids": [
+        "report-definition",
+        "spec-population"
+      ],
+      "qualification": "A measure of reported monitoring arrangements, not proof targets were achieved or that patients benefited. Commissioner, contracted provider, reporting authority and service user remain distinct.",
+      "claim_type": "primary_reporting_specification"
+    },
+    {
+      "id": "PH3",
+      "finding": "The specification\u2019s active-contract definition includes continuing/ceased contracts; its formula denominator says total contracts executed. Its improvement criterion says number, while report discussion says rate.",
+      "anchor_ids": [
+        "spec-population",
+        "spec-formula",
+        "reported-rates"
+      ],
+      "qualification": "Population/timing/count-versus-rate wording requires clarification; no silent harmonisation, invalidity or incorrect-data conclusion. Initial output-only indicators can be appropriate.",
+      "claim_type": "analyst_definition_discrepancy"
+    },
+    {
+      "id": "PH4",
+      "finding": "For2021\u201322the report gives80.6%ofPHNs meeting the rate-improvement measure and90.2%as the average indicator-inclusion rate.",
+      "anchor_ids": [
+        "reported-rates",
+        "aggregate-tables"
+      ],
+      "qualification": "These are different denominators.90.2%is not independently reconstructed as a pooled national proportion; weighting/raw counts absent. Not80.6%ofcontracts, universal compliance or a patient-success rate.",
+      "claim_type": "attributed_aggregate_measurement"
+    },
+    {
+      "id": "PH5",
+      "finding": "The report uses rounded aggregate assessments and PHN-supplied data, does not publish individual results and warns about unadjusted COVIDeffects.",
+      "anchor_ids": [
+        "methods",
+        "report-dates"
+      ],
+      "qualification": "No independent audit/recalculation of returns, named-PHN scoring, causal inference or nationwide current-status finding. Report period/copyright/URLpath/observation dates differ.",
+      "claim_type": "analyst_method_and_temporal_limit"
+    },
+    {
+      "id": "PH6",
+      "finding": "The Department linksFebruary2025specifications explicitly to the2021\u201322report; version history records2024changes includingO12.",
+      "anchor_ids": [
+        "edition-link",
+        "spec-version"
+      ],
+      "qualification": "This verifies a later reporting specification\u2019s stated application, not unchanged requirements in2021\u201322executed contracts. The2018edition and intervening/executed terms were not compared.",
+      "claim_type": "primary_version_qualification"
+    },
+    {
+      "id": "PH7",
+      "finding": "Recommendation: model commissioning, contractual indicator inclusion, reported assessment, actual service performance and health impact separately.",
+      "anchor_ids": [
+        "roles",
+        "spec-formula",
+        "reported-rates",
+        "methods"
+      ],
+      "qualification": "Mode2 assistant research acceptance only. No policy/schema/admission/application or hold release. Stronger claims require edition comparison, raw counts/aggregation method and permitted original contracts/returns/outcome evidence.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "temporal_scope": {
+    "observed_on": "2026-11-04",
+    "report_period": "2021-22",
+    "report_copyright_citation_year": 2024,
+    "role_page_updated": "2025-06-06",
+    "landing_publication_label": "February2023",
+    "spec_cover": "February2025",
+    "spec_version12_effective": "2024-09-01",
+    "spec_version12_stated_application": "2021\u201322annualreport",
+    "original_publication_timestamp_verified": false,
+    "contemporaneous_2021_executed_requirements_verified": false
+  },
+  "metrics": {
+    "year": "2021-22",
+    "PHNs_rate_improvement_percent": 80.6,
+    "previous_year_PHNs_rate_improvement_percent": 90.3,
+    "average_indicator_inclusion_percent": 90.2,
+    "previous_year_average_indicator_inclusion_percent": 86.9,
+    "minimum_individual_PHN_inclusion_percent": 57.7,
+    "national_pooled_contract_rate_reconstructed": false,
+    "weighting_and_raw_counts_verified": false,
+    "count_vs_rate_and_population_wording_reconciled": false
+  },
+  "stage_boundaries": {
+    "canonical_individual_PHN_identity_or_delegation_admitted": false,
+    "original_signed_grant_or_service_contract_verified": false,
+    "individual_provider_award_payment_compliance_verified": false,
+    "independent_underlying_return_audit_or_recalculation_completed": false,
+    "improved_patient_outcome_or_causal_impact_established": false,
+    "current_program_or_all_2021_contract_terms_verified": false
+  }
+}

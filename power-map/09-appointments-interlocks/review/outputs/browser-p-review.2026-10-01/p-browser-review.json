@@ -1,0 +1,55 @@
+{
+  "actual_actor": "assistant",
+  "blocking_findings": 0,
+  "canonical_database_connected": false,
+  "canonical_writes": 0,
+  "completed_at": "2026-10-01T22:49:37.639612+00:00",
+  "deployment_performed": false,
+  "existing_browser_changed": false,
+  "findings": [
+    {
+      "category": "presentation_copy",
+      "id": "P-01",
+      "planned_disposition": "conditional_warning_in_next_approved_local_build",
+      "priority": 3,
+      "status": "open_nonblocking",
+      "summary": "2099-specific warning also appears on ordinary-date conflict holds"
+    }
+  ],
+  "fresh_verification": {
+    "archive_hashes_verified": 7,
+    "browser_row_checks": 42,
+    "browser_scenario_groups": 8,
+    "displayed_row_evidence_cards": 130,
+    "frozen_basis_files_verified": 95,
+    "generated_notes_and_manifest_unchanged": 3194,
+    "javascript_unit_tests": 7,
+    "pure_filter_boundary_checks": 144,
+    "python_browser_model_tests": 11,
+    "reference_only_sources_not_retrieved": 17,
+    "unique_canonical_note_targets": 110,
+    "unique_evidence_anchors": 111
+  },
+  "hold_release": false,
+  "independent_human_signoff": false,
+  "live_source_availability_rechecked": false,
+  "overlap_specification": {
+    "approval": null,
+    "implementation_started": false,
+    "path": "power-map/06-phase3/appointments-overlap-specification.v0.1.0.proposed.json",
+    "prose_path": "power-map/06-phase3/appointments-overlap-specification.v0.1.0.proposed.md",
+    "prose_sha256": "586b00609286bb7e35df5b2f4a321297c38b59422ce7aa8b8a6569fea33af160",
+    "sha256": "b02da851413e28bc720876c910bc3abb24e25f252a2e36924609bbda17511ced",
+    "status": "proposed_pending_explicit_user_approval"
+  },
+  "prior_full_suite": {
+    "record": "power-map/apps/appointments-browser/verification/test-verification.json",
+    "rerun_in_this_review": false,
+    "tests": 200
+  },
+  "recommendation": "accept_bounded_local_browser_with_nonblocking_copy_finding",
+  "review_kind": "agent_assisted_P_browser_acceptance",
+  "reviewer_codename": "P",
+  "source_content_substantively_rereviewed": false,
+  "version": "0.1.0"
+}

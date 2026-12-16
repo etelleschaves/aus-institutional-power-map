@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:12:55Z",
+    "authorization_note": "Coworker reviewer M greenlit the consolidated 2026 submission entity identity review, as confirmed by the project owner on 16 September 2026.",
+    "reviewer": "M"
+  },
+  "batch_id": "rbt-3078da6f5adc530e8d98839f6976d5d6",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Clean Energy Investor Group",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "https://www.ceig.org.au",
+            "system": "official_website",
+            "value": "https://www.ceig.org.au"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "d29e79cbe780df6a6621266477797d5fb15fd0bac76a4c98a7d13125ec93d252",
+      "queue_item_id": "rev-9d6c07e096ae53e9bfd4915929752626",
+      "rationale": "Create a canonical source-backed entity from the official institutional submission candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "organisation:ceig",
+      "source_record_id": "srec-38c32435e3b456fbb3537e15c5c09bf4",
+      "target_entity_id": "ent-8d7ee6e8cf095546adbf1747dc0cab06"
+    }
+  ],
+  "generated_at": "2026-09-16T14:10:00Z",
+  "ingest_run_id": "run-c825a57dbf4a5908b42a2668c605a547",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "ceig-performance-test-submission-2026",
+  "status": "approved"
+}

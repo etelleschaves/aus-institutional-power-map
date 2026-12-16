@@ -1,0 +1,134 @@
+{
+  "research_only": true,
+  "original_agenda_sections": [
+    "61 (authorised retry)",
+    "72 (new independent research)"
+  ],
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "bounded_question": "What does the original July 2025 Defence SA notice establish about defence-industry grants, and what remains distinct from current programme guidance and actual delivery?",
+  "selection_basis": "Section 72 explicitly names Defence SA and defence/SME coordination. No prior Defence SA/DIDG case found in H153 index; independent of failed water law.",
+  "rows": [
+    {
+      "id": "WR1",
+      "finding": "All five explicitly authorised original water-law retries failed again: three timeouts and two tool-inaccessible responses.",
+      "anchor_ids": [
+        "retry-WaterAct-series",
+        "retry-BasinPlan-series",
+        "retry-WaterAct-historical",
+        "retry-BasinPlan-historical",
+        "retry-AmendingAct"
+      ],
+      "qualification": "Technical observation only. No authenticated origin denial/status, applicable historical provisions, complete water-year inventory or amendment commencement. No further retry or alternate recovery.",
+      "claim_type": "observed_process_limit"
+    },
+    {
+      "id": "DG1",
+      "finding": "Defence SA published a 28 July 2025 account of four recipients in two streams of an Australian Government grants round.",
+      "anchor_ids": [
+        "DS-date-total",
+        "DS-capital",
+        "DS-security"
+      ],
+      "qualification": "Official state-agency statement, not the original Commonwealth decision, legal award instrument or evidence that Defence SA made the grant decision. Exact recipient legal entities, ABNs, grant IDs, decision dates and actual delegate remain unverified.",
+      "claim_type": "declared"
+    },
+    {
+      "id": "DG2",
+      "finding": "The four stated amounts add to $1,947,746, consistent with the notice's approximate nearly $2m description.",
+      "anchor_ids": [
+        "DS-capital",
+        "DS-security",
+        "DS-date-total"
+      ],
+      "qualification": "Deterministic addition of published announced amounts only; no claim of cash paid, GST treatment, project co-contributions or actual expenditure. The $17.3m national round is a separate reported denominator.",
+      "claim_type": "derived"
+    },
+    {
+      "id": "DG3",
+      "finding": "The notice associates the two capital-equipment awards and two security awards with specified intended activities.",
+      "anchor_ids": [
+        "DS-purpose",
+        "DS-capital",
+        "DS-security"
+      ],
+      "qualification": "Purpose statements do not establish delivery, commissioning, security accreditation, Defence procurement, operational capability, jobs or causal impact. No control/influence edge follows from funding.",
+      "claim_type": "declared"
+    },
+    {
+      "id": "DG4",
+      "finding": "The live Commonwealth programme page reflects a 2026 extension and revised stream terminology.",
+      "anchor_ids": [
+        "BG-version"
+      ],
+      "qualification": "Current guidance is temporally separate from the July 2025 statement. Security versus Quality & Security is a textual difference, not independently established renaming date or continuity of legal requirements. Current thresholds/deadlines cannot be back-projected onto these awards.",
+      "claim_type": "declared"
+    },
+    {
+      "id": "DG5",
+      "finding": "The current public guidance separates assessment and decision stages and describes a lead applicant agreement role.",
+      "anchor_ids": [
+        "BG-process",
+        "BG-agreement"
+      ],
+      "qualification": "Generic current programme account only; it does not identify the July 2025 decision maker, operative delegation, actual assessment, executed recipient agreement, payment or completed project. No recipient-specific compliance or invalidity inferred.",
+      "claim_type": "declared"
+    }
+  ],
+  "announced_recipients": [
+    {
+      "name_as_published": "Fleet Space Technologies",
+      "amount_AUD": 999457,
+      "stream_as_published": "Sovereign Industrial Priorities",
+      "intended_use": "Capital equipment for satellite manufacture, assembly, testing and inspection",
+      "legal_identity_verified": false
+    },
+    {
+      "name_as_published": "Aerobond Defence",
+      "amount_AUD": 837456,
+      "stream_as_published": "Sovereign Industrial Priorities",
+      "intended_use": "Equipment/tooling for guided munition canisters",
+      "legal_identity_verified": false
+    },
+    {
+      "name_as_published": "Silentium Defence",
+      "amount_AUD": 75332,
+      "stream_as_published": "Security",
+      "intended_use": "Physical security and data access systems",
+      "legal_identity_verified": false
+    },
+    {
+      "name_as_published": "School of Information Operations (SOIO)",
+      "amount_AUD": 35501,
+      "stream_as_published": "Security",
+      "intended_use": "Cybersecurity controls",
+      "legal_identity_verified": false
+    }
+  ],
+  "derivation": {
+    "rule": "Sum the four announced integer AUD amounts without rounding",
+    "inputs": [
+      999457,
+      837456,
+      75332,
+      35501
+    ],
+    "sum_AUD": 1947746,
+    "capital_subtotal_AUD": 1836913,
+    "security_subtotal_AUD": 110833
+  },
+  "stage_boundaries": {
+    "historical_water_provisions_verified": false,
+    "amendment_commencement_verified": false,
+    "2025_guidelines_independently_verified": false,
+    "recipient_canonical_identity_verified": false,
+    "original_award_or_delegate_verified": false,
+    "recipient_agreement_executed_verified": false,
+    "actual_payment_verified": false,
+    "delivered_equipment_security_compliance_or_outcomes_verified": false,
+    "causal_influence_or_control_inferred": false,
+    "canonical_application_or_hold_release": false
+  }
+}

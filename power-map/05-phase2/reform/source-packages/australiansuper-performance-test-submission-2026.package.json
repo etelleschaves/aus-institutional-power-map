@@ -1,0 +1,344 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "australiansuper-performance-test-submission-2026",
+  "title": "AustralianSuper submission to Treasury's consultation on strengthening the superannuation performance test",
+  "catalog_source_id": "src-australiansuper-performance-test-submission-2026",
+  "canonical_url": "https://www.australiansuper.com/-/media/australian-super/files/about-us/policy-submissions/2026/submission-to-treasury---strengthening-the-superannuation-performance-test.pdf",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-19",
+  "expected_sha256": "e4904f6bcf6598d101f82e5c0ef562189b60ed4e6db7f9029491b95c23deab26",
+  "records": [
+    {
+      "source_external_key": "submission:australiansuper:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "AustralianSuper submission to Treasury",
+          "welcomes the opportunity to respond"
+        ],
+        "paraphrase": "AustralianSuper identifies the document as a response to the Treasury consultation."
+      },
+      "payload": {
+        "event_id": "evt-c152748061205c01a6108798ec8618b7",
+        "event_type": "submission_made",
+        "name": "AustralianSuper submission on the 2026 performance-test consultation",
+        "description": "Public institutional submission responding to Treasury's 2026 performance-test options.",
+        "event_date": "2026-06-19",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "consultation",
+        "participant_external_ids": [
+          {
+            "system": "abn",
+            "value": "65714394898",
+            "role": "submitter"
+          },
+          {
+            "system": "apra_rse_registration",
+            "value": "R1001693",
+            "role": "submitter"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {
+          "document_sha256": "e4904f6bcf6598d101f82e5c0ef562189b60ed4e6db7f9029491b95c23deab26"
+        }
+      }
+    },
+    {
+      "source_external_key": "relationship:australiansuper:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "AustralianSuper submission to Treasury",
+          "welcomes the opportunity to respond"
+        ],
+        "paraphrase": "AustralianSuper identifies the document as a response to the Treasury consultation."
+      },
+      "payload": {
+        "subject_external_ids": [
+          {
+            "system": "abn",
+            "value": "65714394898"
+          },
+          {
+            "system": "apra_rse_registration",
+            "value": "R1001693"
+          }
+        ],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": [
+          "CONSULTATIVE"
+        ],
+        "decision_stages": [
+          "consultation"
+        ],
+        "qualifiers": {
+          "document": "public submission"
+        },
+        "basis_event_ids": [
+          "evt-c152748061205c01a6108798ec8618b7"
+        ]
+      }
+    },
+    {
+      "source_external_key": "claim:australiansuper:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "payload": {
+        "claim_id": "clm-292768cf93b2538b809916de43d14a4a",
+        "claimant_external_ids": [
+          {
+            "system": "abn",
+            "value": "65714394898"
+          },
+          {
+            "system": "apra_rse_registration",
+            "value": "R1001693"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-c152748061205c01a6108798ec8618b7",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Support further work on Option 1.1, but not unqualified support until the emerging-assets category is adequately defined.",
+        "reasons": [
+          "A well-designed model could improve system-level outcomes",
+          "The current test is not a key constraint on AustralianSuper's own investment",
+          "Substantial asset-class design work remains"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      },
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, recommendations on Option 1.1",
+        "required_terms": [
+          "Support further work",
+          "before we could offer unqualified support"
+        ],
+        "paraphrase": "AustralianSuper supports further work but makes support conditional on resolving design questions."
+      }
+    },
+    {
+      "source_external_key": "claim:australiansuper:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "payload": {
+        "claim_id": "clm-782e35b6f48c5a01bb8a35c16673cbae",
+        "claimant_external_ids": [
+          {
+            "system": "abn",
+            "value": "65714394898"
+          },
+          {
+            "system": "apra_rse_registration",
+            "value": "R1001693"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-c152748061205c01a6108798ec8618b7",
+        "claim_kind": "position",
+        "stance": "opposes",
+        "statement": "Do not adopt the simple reference portfolio approach.",
+        "reasons": [
+          "Could encourage portfolios to converge on the reference portfolio",
+          "Could discourage unlisted investment",
+          "Creates a systemic simultaneous-failure risk"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      },
+      "source_anchors": [
+        {
+          "pdf_page": 2,
+          "locator": "PDF p. 2, recommendations on Option 2",
+          "required_terms": [
+            "We do not support Option 2",
+            "introduces a systemic risk"
+          ],
+          "paraphrase": "AustralianSuper explicitly opposes the proposed SRP model."
+        },
+        {
+          "pdf_page": 3,
+          "locator": "PDF p. 3, Option 2 systemic-risk analysis",
+          "required_terms": [
+            "A period of listed outperformance could see many products fail",
+            "creates a systemic risk"
+          ],
+          "paraphrase": "AustralianSuper explains how the SRP could cause simultaneous failures during listed-market outperformance."
+        }
+      ]
+    },
+    {
+      "source_external_key": "claim:australiansuper:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "payload": {
+        "claim_id": "clm-e7c70b26ddcf5b9b86f7d70717747389",
+        "claimant_external_ids": [
+          {
+            "system": "abn",
+            "value": "65714394898"
+          },
+          {
+            "system": "apra_rse_registration",
+            "value": "R1001693"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-c152748061205c01a6108798ec8618b7",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support routine benchmark review as a flexible mechanism for keeping the regime fit for purpose.",
+        "reasons": [
+          "Improve the regime's flexibility",
+          "Keep benchmarks representative of investible asset classes",
+          "Enable prospective updates with adequate notice"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      },
+      "source_anchors": [
+        {
+          "pdf_page": 2,
+          "locator": "PDF p. 2, recommendations on Option 3",
+          "required_terms": [
+            "We support Option 3",
+            "sensible improvement"
+          ],
+          "paraphrase": "AustralianSuper explicitly supports routine benchmark review."
+        },
+        {
+          "pdf_page": 4,
+          "locator": "PDF p. 4, Option 3 benchmark-representation rationale",
+          "required_terms": [
+            "routine review of the benchmarks",
+            "best available representation of the investible universe"
+          ],
+          "paraphrase": "AustralianSuper says routine review should keep benchmarks representative of each investible asset class."
+        },
+        {
+          "pdf_page": 5,
+          "locator": "PDF p. 5, Option 3 implementation mechanism",
+          "required_terms": [
+            "apply prospectively with adequate notice periods",
+            "more flexible mechanism may be more appropriate"
+          ],
+          "paraphrase": "AustralianSuper calls for prospective updates, adequate notice and a more flexible benchmark-setting mechanism."
+        }
+      ]
+    },
+    {
+      "source_external_key": "claim:australiansuper:externally-directed-products",
+      "proposed_record_type": "claim",
+      "payload": {
+        "claim_id": "clm-f132667f998955c29755d0bddb39e871",
+        "claimant_external_ids": [
+          {
+            "system": "abn",
+            "value": "65714394898"
+          },
+          {
+            "system": "apra_rse_registration",
+            "value": "R1001693"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-c152748061205c01a6108798ec8618b7",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support extending the test to externally directed products because trustees are accountable for everything they offer.",
+        "reasons": [
+          "Close a growing consumer-protection gap",
+          "Create incentives for competitive platform fees",
+          "Require timely and verifiable performance data"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      },
+      "source_anchors": [
+        {
+          "pdf_page": 5,
+          "locator": "PDF p. 5, recommendations on Option 4",
+          "required_terms": [
+            "We support extending the test to externally directed products",
+            "Trustees are accountable for everything they offer"
+          ],
+          "paraphrase": "AustralianSuper explicitly supports extending the test to EDPs."
+        },
+        {
+          "pdf_page": 6,
+          "locator": "PDF p. 6, Option 4 fee and data governance",
+          "required_terms": [
+            "administration fees are competitive",
+            "timely and verifiable performance data"
+          ],
+          "paraphrase": "AustralianSuper links extension to competitive platform fees and timely, verifiable performance data."
+        }
+      ]
+    }
+  ]
+}

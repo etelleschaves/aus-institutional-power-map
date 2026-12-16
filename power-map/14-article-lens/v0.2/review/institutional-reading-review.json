@@ -1,0 +1,72 @@
+{
+  "review_id": "lens02-institutional-reading-fidelity-2026-10-20",
+  "reviewed_on": "2026-10-20",
+  "reviewer": "Separate assistant institutional_reading_review",
+  "status": "bounded_projection_fidelity_checks_passed",
+  "independence": "Reviewer read the existing institutional study and packet claims, suggested related-claim navigation and alternative claim groupings, but did not author the projection module, reader UI or generated data. Exact-text checks used a separate reference transformation, not the projection module. This is not human P approval or an independent source-truth audit.",
+  "artifacts_at_review": [
+    {
+      "path": "power-map/14-article-lens/reports/grattan-gas-institutional-study.2026-10-20.md",
+      "sha256": "67cdbfc191df4c5013e9857ad2034cee403e4b868309a9aefc83a6d046e90c05"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/tools/institutional_reading.py",
+      "sha256": "15b3aa7cc0bc041d7c14f34a4dc6163e70fa4e9b21d6851f7032b07834f35e7f"
+    },
+    {
+      "path": "power-map/apps/article-lens/data.js",
+      "sha256": "4e3430bc735897c2db964cac47fd1dc4b1405c5b1bdbb96eaccbe21c0de1be2f"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "grattan-gas-2026-05-31",
+      "kind": "preserved_study",
+      "sections": [
+        {"id": "central-finding", "text_blocks_or_list_items": 8, "citations": 2, "related_claims": 8},
+        {"id": "argument-and-contestation", "text_blocks_or_list_items": 7, "citations": 3, "related_claims": 3},
+        {"id": "seven-workstreams", "text_blocks_or_list_items": 37, "citations": 34, "related_claims": 26}
+      ],
+      "modelling_boundary_present": true,
+      "all_seven_workstreams_present_in_order": true,
+      "source_text_and_citation_fidelity": "Exact visible prose, headings, bullet items, citation labels and targets agree with the three selected frozen Markdown sections. Markdown emphasis becomes structured nodes; the one repository-absolute local citation becomes its equivalent repository-relative path. No sentence or qualification in the selected sections was omitted."
+    },
+    {
+      "case_id": "bbc-openai-2026-09-24",
+      "kind": "claim_reading",
+      "saved_report_groups": 4,
+      "exact_claims_and_qualifications": 17,
+      "coverage": "Every original claim appears once in its saved report group, followed by its exact joined limits. No newly researched essay is claimed."
+    },
+    {
+      "case_id": "regis-underground-2024-05-07",
+      "kind": "claim_reading",
+      "saved_report_groups": 5,
+      "exact_claims_and_qualifications": 15,
+      "coverage": "Every original claim appears once in its saved report group, followed by its exact joined limits. No newly researched essay is claimed."
+    }
+  ],
+  "checks": [
+    "Read the selected Grattan source sections in full, including the modelling boundary and all seven workstreams; inspected all original case claim texts used in navigation or claim readings.",
+    "Independently decoded generated data.js and compared all 52 Grattan visible blocks/list items against the frozen Markdown source after removing only Markdown formatting syntax.",
+    "Compared all 39 Grattan citation occurrences in order, preserving label and destination, with only repository-relative normalization of the local recommendation-register link; confirmed the local target exists.",
+    "Verified the three top-level headings, model-boundary subheading and seven numbered workstream headings in order, with section 3 excluded from the selected excerpt.",
+    "Checked all related claim IDs resolve within their own case; the Grattan note states these are navigation rather than sentence-level verification or new approval.",
+    "Compared all 17 BBC and 15 Regis claim texts and joined qualifications, checked each appears exactly once, and retained original report-group ordering.",
+    "Compared every embedded case with its original reviewed packet as parsed JSON; all three are identical.",
+    "Recomputed and matched all 36 file hashes in the existing Lens 0.2 preservation manifest; original packets, reports, receipts and other baseline inputs remain unchanged."
+  ],
+  "findings": [],
+  "limits": [
+    "This is a content-projection fidelity review, not a fresh verification of the institutional study's assertions, linked sources, legal interpretations, dates or numerical claims.",
+    "Remote citation targets were compared as strings; no remote availability or source-content check was performed.",
+    "Related-claim references are navigation aids, not complete sentence-level citation mappings. Unlisted claims remain accessible elsewhere in the reader.",
+    "Browser layout, focus, responsive behaviour and interaction checks are outside this receipt and require separate UI verification.",
+    "The artifact hashes describe the files at this review; later changes require appropriate rechecking. No original research packet or study was modified by this review."
+  ],
+  "preserved_files_checked": 36,
+  "human_approved": false,
+  "canonical_writes": false,
+  "published": false,
+  "mcp_activated": false
+}

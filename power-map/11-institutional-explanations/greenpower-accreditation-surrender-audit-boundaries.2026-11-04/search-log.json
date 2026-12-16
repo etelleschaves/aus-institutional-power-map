@@ -1,0 +1,215 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:greenpower.gov.au 2024 annual audit report sales surrender certificates",
+    "site:greenpower.gov.au accredited renewable electricity GreenPower certificate surrender voluntary programme audit"
+  ],
+  "query_calls": 1,
+  "unique_network_tool_calls": 5,
+  "guarded_source_operations": 9,
+  "source_open_operations": 6,
+  "find_operations": 2,
+  "unique_original_targets": 2,
+  "readable_primary_publications": 2,
+  "selected_text_publications": 2,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "new_technical_failures": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "new_unavailable_visual_requests": [
+    {
+      "url": "https://www.greenpower.gov.au/sites/default/files/2026-10/2025%20Annual%20Compliance%20Audit%20Report.pdf",
+      "physical_pages_requested": [
+        41
+      ],
+      "zero_based_pages_requested": [
+        40
+      ],
+      "request_calls": 1,
+      "observed_result": "String/reference only, no inspectable image returned. Original Genuity entry text readable.",
+      "visual_review_completed": false,
+      "retry_or_alternate_render_used": false,
+      "do_not_repeat": true
+    }
+  ],
+  "visual_request_calls": 1,
+  "visual_pages_requested": 1,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_account_or_confidential_report_accessed": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/didg-commonwealth-search-and-donatelife-consent.2026-11-04/next-step.json",
+      "sha256": "255ad1b0a999e27f4cf1f5d547002a7c39fa8dd97ed93038d4bf64de4a394b34"
+    },
+    "stops_checked": 118,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2026-10/2025%20Annual%20Compliance%20Audit%20Report.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:25:04.511100+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original PDF metadata/selected text",
+        "outcome": "Original PDF readable in text:90audit pages/45rules pages, selected regions only. No source bytes or full-page/visual review."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2025-06/GreenPower%20Renewable%20Electricity%20Program%20Rules%20v11.2.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:25:04.511225+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original PDF metadata/selected text",
+        "outcome": "Original PDF readable in text:90audit pages/45rules pages, selected regions only. No source bytes or full-page/visual review."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2026-10/2025%20Annual%20Compliance%20Audit%20Report.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:25:33.712915+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected text L204 onward",
+        "outcome": "Selected original text readable, including Genuity own-use entry and assurance limits."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2026-10/2025%20Annual%20Compliance%20Audit%20Report.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:25:33.713145+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find no external GreenPower",
+        "outcome": "Selected original text readable, including Genuity own-use entry and assurance limits."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2025-06/GreenPower%20Renewable%20Electricity%20Program%20Rules%20v11.2.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:25:33.713217+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected text L390 onward",
+        "outcome": "Selected original text readable, including Genuity own-use entry and assurance limits."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2025-06/GreenPower%20Renewable%20Electricity%20Program%20Rules%20v11.2.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:25:33.713281+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find first half",
+        "outcome": "Selected readable text; rules find first half returned no match, not evidence of absence or failed source access."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2025-06/GreenPower%20Renewable%20Electricity%20Program%20Rules%20v11.2.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:25:50.098983+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected text L460 onward, transfer/surrender",
+        "outcome": "Selected program-rule text readable. No complete cross-version effective-date or legal/statutory inventory claimed."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2025-06/GreenPower%20Renewable%20Electricity%20Program%20Rules%20v11.2.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:25:50.099088+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected text L830 onward, annual reporting",
+        "outcome": "Selected program-rule text readable. No complete cross-version effective-date or legal/statutory inventory claimed."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2026-10/2025%20Annual%20Compliance%20Audit%20Report.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:26:20.452067+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected PDF screenshot, Genuity entry",
+        "physical_pages_requested": [
+          41
+        ],
+        "zero_based_pages_requested": [
+          40
+        ],
+        "outcome": "String/reference result only; no inspectable image payload. No visual review completed; do not repeat screenshot."
+      }
+    ]
+  },
+  "coverage": "Two public discovery queries/one call,then two exact original PDFs. Six open operations,two text finds and one selected screenshot operation;the open/find batch shares a tool call,so five unique network tool calls total including search and screenshot. Selected programme mechanics,assurance scope and Genuity case only,not all90audit pages/allproviders or all45rule pages.",
+  "find_limit": "The find for first half in11.2returned no matching text. No absence/effective-date inference;not a source-access failure.",
+  "not_opened": [
+    "Other-year audits,draft rules,rule11.1original,corporate-directfactsheet,programme-reviewreport,quarterlydata,currentstatusregister or legislative editions. Search discoveries not substituted for original selected evidence.",
+    "No private registry,certificate serial/customeraccount data,commercial-in-confidence audit,riskassessmentworkpapers,contracts,bank/paymentrecords or providercontact. No denied-source recovery."
+  ],
+  "result": "Seven qualified research findings on governance,accreditation/reporting,certificate stages,reasonable assurance,reported own-use exercise,customer units and temporal scope. No new source stops. One unavailable screenshot retained without retry;no visual review or source archive."
+}

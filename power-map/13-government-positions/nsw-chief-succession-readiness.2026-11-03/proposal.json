@@ -1,0 +1,127 @@
+{
+  "id": "NSW-R1",
+  "recorded_on": "2026-11-03",
+  "kind": "future_catalogue_successor_one_field_reconciliation",
+  "status": "prepared_research_proposal_not_applied",
+  "target_ref": {
+    "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+    "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+    "pointer": "/positions/317"
+  },
+  "target_record_id": "gpo-0318",
+  "body_id": "gpb-0160",
+  "field": "limitations",
+  "precondition_value": "Preserves the source's Chief Judge wording; not relabelled Chief Magistrate. Historical transition/identity continuity has not been adjudicated. Existence and label only; analytical classification and identity are provisional. No holders, currentness, vacancy, legal powers, appointment mechanism or control edges are assessed.",
+  "replacement_value": "Preserves the source’s Chief Judge wording and the original label-only observation. Separate accepted research LCF1 (14 October 2026) distinguishes the abolished NSW Local Court Chief Magistrate office from its related successor Chief Judge across 28 March 2026; that conclusion is bounded by its acceptance ledger and source qualifications. Canonical identity and admission remain unresolved; no identity merge, successor edge or operational validity fields have been applied. Analytical classification and catalogue identity remain provisional. No holders, currentness, vacancy, complete legal powers, individual appointments or control edges are established.",
+  "before": {
+    "id": "gpo-0318",
+    "key": "nsw-local-chief-judge",
+    "title": "Chief Judge",
+    "record_kind": "identifiable_position",
+    "position_form": "office",
+    "body_id": "gpb-0160",
+    "jurisdiction_id": "NSW",
+    "government_level": "state",
+    "role_type_ids": [
+      "chief_judge"
+    ],
+    "function_facets": [
+      "judicial"
+    ],
+    "classification_status": "analyst_proposed",
+    "identity_status": "provisional",
+    "canonical_entity_id": null,
+    "existence_basis": "public_source_description",
+    "current_status": "not_assessed",
+    "vacancy_status": "not_assessed",
+    "observed_on": "2026-10-05",
+    "valid_from": null,
+    "valid_to": null,
+    "capacity": null,
+    "pool_boundary": null,
+    "evidence": [
+      {
+        "source_id": "b8-east-nsw-local-judiciary",
+        "locator": "Opening description and Chief Judge heading",
+        "claim_scope": "existence_and_label_only"
+      }
+    ],
+    "limitations": "Preserves the source's Chief Judge wording; not relabelled Chief Magistrate. Historical transition/identity continuity has not been adjudicated. Existence and label only; analytical classification and identity are provisional. No holders, currentness, vacancy, legal powers, appointment mechanism or control edges are assessed.",
+    "review_status": "unreviewed"
+  },
+  "proposed_after": {
+    "id": "gpo-0318",
+    "key": "nsw-local-chief-judge",
+    "title": "Chief Judge",
+    "record_kind": "identifiable_position",
+    "position_form": "office",
+    "body_id": "gpb-0160",
+    "jurisdiction_id": "NSW",
+    "government_level": "state",
+    "role_type_ids": [
+      "chief_judge"
+    ],
+    "function_facets": [
+      "judicial"
+    ],
+    "classification_status": "analyst_proposed",
+    "identity_status": "provisional",
+    "canonical_entity_id": null,
+    "existence_basis": "public_source_description",
+    "current_status": "not_assessed",
+    "vacancy_status": "not_assessed",
+    "observed_on": "2026-10-05",
+    "valid_from": null,
+    "valid_to": null,
+    "capacity": null,
+    "pool_boundary": null,
+    "evidence": [
+      {
+        "source_id": "b8-east-nsw-local-judiciary",
+        "locator": "Opening description and Chief Judge heading",
+        "claim_scope": "existence_and_label_only"
+      }
+    ],
+    "limitations": "Preserves the source’s Chief Judge wording and the original label-only observation. Separate accepted research LCF1 (14 October 2026) distinguishes the abolished NSW Local Court Chief Magistrate office from its related successor Chief Judge across 28 March 2026; that conclusion is bounded by its acceptance ledger and source qualifications. Canonical identity and admission remain unresolved; no identity merge, successor edge or operational validity fields have been applied. Analytical classification and catalogue identity remain provisional. No holders, currentness, vacancy, complete legal powers, individual appointments or control edges are established.",
+    "review_status": "unreviewed"
+  },
+  "accepted_basis_ref": {
+    "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+    "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+    "pointer": "/rows/0"
+  },
+  "accepted_basis_scope": "For research identity across 28 March 2026, distinguish the abolished Chief Magistrate office from the new Chief Judge office and describe the latter as its related successor. Accept the evidence-backed transition date for this comparison only. Do not merge identities, create or admit records, apply a canonical successor edge or populate operational validity fields.",
+  "study_ref": {
+    "path": "power-map/13-government-positions/court-albury-instruments.2026-10-14/nsw-local-court/findings.json",
+    "sha256": "b3baa709cd5a67dc61fe4aa46c234a6953fcb9cf0ede6460f6e2937060d3ea29",
+    "pointer": "/recommendations/0"
+  },
+  "legal_anchors": [
+    {
+      "source_id": "LCF-S1",
+      "locator": "Section 2; Schedule 1 items 6-8 and 20, inserted clauses 22-30"
+    },
+    {
+      "source_id": "LCF-S2",
+      "locator": "Complete instrument"
+    },
+    {
+      "source_id": "LCF-S3",
+      "locator": "Section 14 and version status"
+    },
+    {
+      "source_id": "LCF-S4",
+      "locator": "Section 14, Schedule 4 Part 12 and version status"
+    },
+    {
+      "source_id": "LCF-S5",
+      "locator": "2025 No 61 commencement entry; section 14 and Schedule 4 history"
+    }
+  ],
+  "unchanged_source_record_id": "b8-east-nsw-local-judiciary",
+  "target_is_frozen": true,
+  "application_destination": "A separately authorized successor catalogue version, never overwrite the frozen batch-23 artifact.",
+  "application_authorized": false,
+  "applied": false,
+  "canonical_entity_ids_assigned": []
+}

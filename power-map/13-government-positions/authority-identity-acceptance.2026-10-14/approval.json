@@ -1,0 +1,103 @@
+{
+  "document_type": "bounded_authority_identity_research_acceptance",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-14",
+  "approval_actor": "user",
+  "user_instruction": "Bounded research dispositions accepted",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "status": "accepted_for_separate_research_ledger",
+  "approved_decision_ids": [
+    "AL1",
+    "AL2",
+    "AL3",
+    "AL4",
+    "LC1",
+    "LC2",
+    "LC3",
+    "LC4",
+    "LC5",
+    "NT1",
+    "NT2",
+    "NT3",
+    "NT4",
+    "NT5",
+    "NT6",
+    "NT7",
+    "PA1",
+    "PA2",
+    "PA3",
+    "PA4"
+  ],
+  "revised_decision_ids": [
+    "AL2",
+    "NT4",
+    "PA3",
+    "PA4"
+  ],
+  "approved_review_index": {
+    "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/review-index.json",
+    "sha256": "40b1f8fd31c0c046ce7cc202e480d9f12da07aed3d3db89e682bf80a57be0a08"
+  },
+  "approved_decision_sheet": {
+    "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/README.md",
+    "sha256": "fd0c992a6b2323b105601a79648775ccc8cbcf23116b34c11dcf6b0259c56252"
+  },
+  "scope": "Accept the twenty latest reviewed bounded research dispositions, including the four revised scopes, with every unresolved question and source limitation retained.",
+  "authorized_recording": "Separate acceptance ledger and current navigation update only; do not rewrite frozen research or apply decisions to catalogue/canonical data.",
+  "prior_holds_ref": {
+    "path": "power-map/13-government-positions/first-minister-reference-application.2026-10-12/approval.json",
+    "sha256": "bac6839da4e233fa03167c1a84feb3c247f3f680ce17a74921add9949735ea4a"
+  },
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "not_authorized": [
+    "Catalogue admission or new office/body/source records",
+    "Canonical identity merges, aliases or identity-queue application",
+    "New authority edges or particular appointments and holders",
+    "Release of catalogue-admission, classification or research identity holds",
+    "Schema, prototype, application UI or database changes",
+    "New research, source archival or currentness certification",
+    "Outreach, emails or MCP deployment"
+  ],
+  "preservation": {
+    "review_receipt_ref": {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/verification.json",
+      "sha256": "94f405d3c78703f02607003dbe0b7c494d4c37c57eb576b60d7d59159787a555"
+    },
+    "baseline_ref": {
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/preservation-baseline.json",
+      "sha256": "c071720c310d5b87c513971d1de0d8fdaced20342d209697509b9fd7a807fbd0"
+    },
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "84751ad7c3631be334abeabc8d2843387545e5c76a95ab0026fb6d104b7f4492"
+    },
+    "navigation_after_sha256": "1f9f410d58adab98149687252b5e7fdec6d804e89c345e71ae41c3e598d2e937"
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_changed": false,
+    "continuity_queue_changed": false,
+    "holds_released": [],
+    "database_writes": false,
+    "holder_records_added": 0,
+    "source_archive_added": false,
+    "outreach": false,
+    "mcp_deployment": false
+  }
+}

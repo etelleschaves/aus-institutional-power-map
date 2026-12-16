@@ -1,0 +1,121 @@
+{
+  "research_only": true,
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "checkpoint_ref": {
+    "path": "power-map/Project_handover_dot_zbr.2026-11-02.md",
+    "sha256": "fc32fb42b5c01bf1b8de0e13878ac38fa1bc0e7cd34ff856987957b72533c692"
+  },
+  "predecessor_findings_ref": {
+    "path": "power-map/11-institutional-explanations/pbo-legal-source-limits-2023-published-output.2026-11-05/findings.json",
+    "sha256": "676840f7447cdecec52cc92b6876d73e6cb67523028209b49179a1f2f129e797"
+  },
+  "rows": [
+    {
+      "id": "PC1",
+      "finding": "Public request C1267 is dated30January2023; the costing repeats that referral date. The index and displayed costing publication date are20March2023.",
+      "anchor_ids": [
+        "I1",
+        "I2",
+        "I3"
+      ],
+      "qualification": "No original receipt or internal delivery log; publication is not implementation. Header layout remains text-only."
+    },
+    {
+      "id": "PC2",
+      "finding": "The request has conflicting timing: its implementation field says1May2022; its assumptions concern2022\u201323 and a May start; the costing proposes1May2023.",
+      "anchor_ids": [
+        "I4",
+        "I6"
+      ],
+      "qualification": "Preserve conflict without correction or a finding that any start occurred."
+    },
+    {
+      "id": "PC3",
+      "finding": "The request\u2019s extracted five-year total is64.167m, with42m in the2026\u201327 column, alongside a7m annual narrative.",
+      "anchor_ids": [
+        "I5"
+      ],
+      "qualification": "Unresolved internal discrepancy; table layout not visually verified. Do not treat the figure as expenditure or force reconciliation."
+    },
+    {
+      "id": "PC4",
+      "finding": "PBO estimates14.617m revenue forgone across2022\u201323 to2025\u201326, with matching negative net operating balance impact.",
+      "anchor_ids": [
+        "I6"
+      ],
+      "qualification": "Four-year estimate, not an expenditure grant, receipt or realised loss; not directly comparable with the request\u2019s different horizon."
+    },
+    {
+      "id": "PC5",
+      "finding": "The costing reports added staff coverage, excludes a Tweed revenue impact, uses3.5percent escalation and warns of COVID/data limitations and unaudited hospital inputs.",
+      "anchor_ids": [
+        "I6",
+        "I7"
+      ],
+      "qualification": "No dated scope-change instruction, independently audited input, causal explanation for the request/PBO difference or observed compliance."
+    },
+    {
+      "id": "PC6",
+      "finding": "The public pair establishes a request and analytical output with stated assumptions.",
+      "anchor_ids": [
+        "I2",
+        "I3",
+        "I6",
+        "I7"
+      ],
+      "qualification": "No verified internal delivery, policy adoption, actual free parking, patient benefit, budget adjustment or fiscal outcome. Three attempted screenshots yielded no inspectable images."
+    }
+  ],
+  "case_fields": {
+    "proposal_id": "C1267",
+    "request_date": "2023-01-30",
+    "referral_date": "2023-01-30",
+    "published_date_reported": "2023-03-20",
+    "request_implementation_field": "2022-05-01",
+    "costing_proposed_start": "2023-05-01",
+    "request_text_years": [
+      "2022-23",
+      "2023-24",
+      "2024-25",
+      "2025-26",
+      "2026-27"
+    ],
+    "request_text_amounts_000": [
+      1167,
+      7000,
+      7000,
+      7000,
+      42000
+    ],
+    "request_text_total_000": 64167,
+    "PBO_years": [
+      "2022-23",
+      "2023-24",
+      "2024-25",
+      "2025-26"
+    ],
+    "PBO_revenue_impacts_000": [
+      -1853,
+      -4109,
+      -4253,
+      -4402
+    ],
+    "PBO_total_revenue_impact_000": -14617,
+    "request_table_visually_verified": false,
+    "actual_internal_delivery_verified": false,
+    "actual_implementation_or_outcomes_verified": false
+  },
+  "stage_boundaries": {
+    "publication_treated_as_internal_delivery": false,
+    "intended_date_treated_as_actual_start": false,
+    "request_PBO_horizons_equated": false,
+    "revenue_loss_treated_as_expenditure": false,
+    "assumptions_treated_as_audited_inputs": false,
+    "differences_silently_corrected_or_causally_explained": false,
+    "text_treated_as_visual_confirmation": false,
+    "canonical_policy_schema_adoption_or_hold_release": false
+  }
+}

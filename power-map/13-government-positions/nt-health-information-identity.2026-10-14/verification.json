@@ -1,0 +1,87 @@
+{
+  "recorded_on": "2026-10-14",
+  "validation": {
+    "status": "pass",
+    "errors": [],
+    "protected_prior_files_verified": 573,
+    "canonical_components_verified": 14,
+    "unique_pointer_bindings_verified": 3,
+    "pending_unapplied_recommendations": 2,
+    "retained_global_holds": 11,
+    "retained_nt4_identity_questions": 2,
+    "navigation_update": "separately hash-bound",
+    "catalogue_or_canonical_applications": 0,
+    "scope": "Structure, references, pending status and preservation only; not legal truth, completeness or universal visual verification."
+  },
+  "tests": {
+    "status": "pass",
+    "count": 12,
+    "command": "python -B -m unittest -v test_studies.py"
+  },
+  "cross_review": {
+    "status": "pass",
+    "reviewer": "separate_assistant_agent_not_independent_human",
+    "scope": "Challenge office identity reasoning, exact editions, alternatives, commencement, explanatory material limits and acceptance/application distinction; not a legal opinion.",
+    "outstanding_actionable_findings": [],
+    "refinements": [
+      "Explicit reconsideration triggers",
+      "Direct commencement evidence",
+      "Research acceptance distinguished from catalogue/canonical application",
+      "Framework evidence and explicit-boundary validation"
+    ],
+    "reviewed_studies": [
+      {
+        "path": "health/study.json",
+        "sha256": "b4c6d86aa89f1a22d64f8e95e748a4ba5930cdd300a8c253291d097e4f64f215"
+      },
+      {
+        "path": "information/study.json",
+        "sha256": "42e20eb753509ea26f1cf7c0582b7a3a8c22c9a78017e3a8bff20e88ef69907a"
+      }
+    ],
+    "independent_evidence_check": "Official explanatory statement printed pages21 and25 visually checked against enacted sections100–102 and130–131. Other source access and selected visual checks are recorded per study."
+  },
+  "artifacts": [
+    {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/README.md",
+      "sha256": "71ee1c663b4549d91f1f9ec635a68829d7febf1f85e39fdff9c0cdca4612e217"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/health/README.md",
+      "sha256": "b08abdc1bf1bba1df94e15d7fb0a58f36d141baabb42febb697d706712676869"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/health/study.json",
+      "sha256": "b4c6d86aa89f1a22d64f8e95e748a4ba5930cdd300a8c253291d097e4f64f215"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/information/README.md",
+      "sha256": "6e03d49a0e6f7067680380264142c3bea4226e7a443bd4af946f9828320a2236"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/information/study.json",
+      "sha256": "42e20eb753509ea26f1cf7c0582b7a3a8c22c9a78017e3a8bff20e88ef69907a"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/legal-framework.json",
+      "sha256": "cf4b129e43c47ff594713605fc82601fbeeb07e9cfc377382a6b5a471902e304"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/preservation-baseline.json",
+      "sha256": "f68f10fec66a7b09fb13e688e2250d7060de28fa9e5e01ccf0ed9b4b06314505"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/recommendations.json",
+      "sha256": "e2f441d73e460313a96730dab870148ded9666fd625f661c0ece55c91628c1be"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/test_studies.py",
+      "sha256": "895898297362be9ba2a74e461f8c740324d37ed83147fd5a840b504f5f3fb52b"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/validate_studies.py",
+      "sha256": "e71be70f9cb910f591517192efed7ee8c81d2548c78334a6c3e5147c55d593f1"
+    }
+  ],
+  "limits": "No universal PDF visual check, source archive, canonical mapping, legal-truth certification or national completeness claim. All recommendations remain pending and unapplied."
+}

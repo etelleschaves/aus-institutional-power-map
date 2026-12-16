@@ -1,0 +1,66 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T02:53:00Z",
+    "authorization_note": "User instructed Codex on 13 September 2026 to proceed with the recommended implementation steps; assertions were checked against the cited official source anchors.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-a6727c785d0a52eb93ebf0f9dc2f50de",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 2
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-performance-test-mysuper-application-2021-07-01",
+      "expected_candidate_sha256": "b1719bb9151d2587c67bbe779ba221a1a157e8d012c14b3ad9b5f346bd078e7f",
+      "participants": [
+        {
+          "entity_id": "ent-dad0fdc1ef2857a283d2f39b671e6b75",
+          "role": "reform_commenced"
+        },
+        {
+          "entity_id": "ent-2e153f69643e5b7fb74d3003ae151f5b",
+          "role": "scheme_commenced"
+        }
+      ],
+      "queue_item_id": "rev-ca5f6f860aab5f7db3026879260d7c84",
+      "rationale": "Create the event stated by the Federal Register of Legislation.",
+      "reform_ids": [
+        "ent-dad0fdc1ef2857a283d2f39b671e6b75"
+      ],
+      "source_external_key": "event:C2021A00046:mysuper-application",
+      "source_record_id": "srec-12e6bf1dbb4452d6a942992acf67a80c"
+    },
+    {
+      "action": "create",
+      "event_id": "evt-yfys-royal-assent-2021-06-22",
+      "expected_candidate_sha256": "840e6f1068ef44bd90777eed8633ad7f59f2d3d3ec1591c99de617d44a907cea",
+      "participants": [
+        {
+          "entity_id": "ent-dad0fdc1ef2857a283d2f39b671e6b75",
+          "role": "reform_authorised"
+        }
+      ],
+      "queue_item_id": "rev-b296987e6aff597c87577185682c8059",
+      "rationale": "Create the event stated by the Federal Register of Legislation.",
+      "reform_ids": [
+        "ent-dad0fdc1ef2857a283d2f39b671e6b75"
+      ],
+      "source_external_key": "event:C2021A00046:royal-assent",
+      "source_record_id": "srec-7c58d36062965dbb9f7296559ede17ab"
+    }
+  ],
+  "generated_at": "2026-09-14T02:53:00Z",
+  "ingest_run_id": "run-4ac28f483c795add9e0aad2fac830930",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 2,
+    "held_decision_count": 0
+  },
+  "scope_id": "yfys-act-2021",
+  "status": "approved"
+}

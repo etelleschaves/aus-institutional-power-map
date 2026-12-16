@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:maw-aus:institutional-profiles:0.1.0",
+  "title": "Bounded APRA/ACCC shared profile envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "result_kind",
+    "canonical_record",
+    "snapshot_date",
+    "approval_sha256",
+    "profiles"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "result_kind": {
+      "const": "bounded_profile_collection"
+    },
+    "canonical_record": {
+      "const": false
+    },
+    "snapshot_date": {
+      "const": "2026-10-01"
+    },
+    "approval_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "profiles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "apra",
+        "accc"
+      ],
+      "properties": {
+        "apra": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "adapter",
+            "source_model",
+            "payload"
+          ],
+          "properties": {
+            "adapter": {
+              "const": {
+                "key": "apra",
+                "label": "APRA",
+                "legacy_path": "../institutional-profile/index.html",
+                "body_context_key": "board_review_context",
+                "body_noun": "Board",
+                "excluded_held_row_ids": [],
+                "role_semantics": "Preserve the reviewed Chair, Deputy Chair and Member roles. No member inherits the organisation's contracts, functions or positions.",
+                "sections": {
+                  "identity": {
+                    "state": "observed_records",
+                    "title": "Identity & evidence",
+                    "inclusion_rule": "The exact APRA organisation ID; not the distinct Executive Board arrangement."
+                  },
+                  "reform": {
+                    "state": "observed_records",
+                    "title": "Reform role, not a policy stance",
+                    "inclusion_rule": "Existing reviewed relationships tagged to the 2021 reform and explicit APRA participation in its linked events. Not a 2026 submission position."
+                  },
+                  "procurement": {
+                    "state": "observed_records",
+                    "title": "Contract notices & evidence",
+                    "inclusion_rule": "APRA is the exact contracting-organisation ID in the frozen FY2025–26 SON3751667 panel-notice population. Displayed dates are contract dates, not the report's selection window."
+                  },
+                  "positions": {
+                    "state": "no_verified_records_in_scope",
+                    "title": "No verified position in this corpus",
+                    "inclusion_rule": "Verified claims for this exact APRA claimant ID in the selected 2026 reform corpus. Historical roles are not a substitute for a recorded position; absence here does not establish that APRA has no view."
+                  },
+                  "body": {
+                    "state": "observed_records",
+                    "title": "Separate Board context",
+                    "inclusion_rule": "The explicitly recorded body reference in the approved review, then four reviewed rows for that separate Board ID. Context is non-canonical; declared terms do not guarantee actual tenure."
+                  }
+                }
+              }
+            },
+            "source_model": {
+              "const": {
+                "key": "apra",
+                "path": "power-map/apps/institutional-profile/data/apra-profile.v0.1.0.json",
+                "sha256": "65c46bac03d783408372f93c2fb203e835eeb6926a6462e51610a1ec5ebdce55"
+              }
+            },
+            "payload": {
+              "$ref": "urn:maw-aus:apra-institutional-profile:0.1.0"
+            }
+          }
+        },
+        "accc": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "adapter",
+            "source_model",
+            "payload"
+          ],
+          "properties": {
+            "adapter": {
+              "const": {
+                "key": "accc",
+                "label": "ACCC",
+                "legacy_path": "../accc-institutional-profile/index.html",
+                "body_context_key": "body_review_context",
+                "body_noun": "Commission",
+                "excluded_held_row_ids": [
+                  "arow-30d0e2337d2d5c15b7ab49e85289a9b8",
+                  "arow-5d3f0663467a5c57a0c04e0536e932ca"
+                ],
+                "role_semantics": "Associate member is a distinct reviewed role, not full commissioner status. No member inherits the organisation's contracts, functions or positions.",
+                "sections": {
+                  "identity": {
+                    "state": "observed_records",
+                    "title": "Identity & evidence",
+                    "inclusion_rule": "The exact ACCC organisation ID; not the distinct Commission decision-making arrangement."
+                  },
+                  "reform": {
+                    "state": "no_verified_records_in_scope",
+                    "title": "No matching record in this corpus",
+                    "inclusion_rule": "Verified reform-tagged relationship endpoints and explicit participation in verified reform-linked events for the exact ACCC organisation ID, across the two audited reforms. This is not a complete account of ACCC's statutory powers or activity."
+                  },
+                  "procurement": {
+                    "state": "observed_records",
+                    "title": "Contract notices & evidence",
+                    "inclusion_rule": "ACCC is the exact contracting-organisation ID in the frozen FY2025–26 SON3751667 panel-notice population. Displayed dates are contract dates, not the report's selection window."
+                  },
+                  "positions": {
+                    "state": "no_verified_records_in_scope",
+                    "title": "No verified position in this corpus",
+                    "inclusion_rule": "Verified claims for this exact ACCC claimant ID in the selected 2026 reform corpus. A mandate is not a substitute for a position; absence here does not establish that ACCC has no view."
+                  },
+                  "body": {
+                    "state": "observed_records",
+                    "title": "Separate Commission context",
+                    "inclusion_rule": "The explicitly recorded body reference in the approved review, then 13 reviewed rows for the separate Commission ID. Associate members are not full commissioners. Two held rows stay excluded; declared terms do not guarantee actual tenure."
+                  }
+                }
+              }
+            },
+            "source_model": {
+              "const": {
+                "key": "accc",
+                "path": "power-map/apps/accc-institutional-profile/data/accc-profile.v0.1.0.json",
+                "sha256": "ca93fb8c22a87af12e157e263dcf71f23453d5db891f6dc9f4a68a0d6cf33714"
+              }
+            },
+            "payload": {
+              "$ref": "urn:maw-aus:accc-institutional-profile:0.1.0"
+            }
+          }
+        }
+      }
+    }
+  }
+}

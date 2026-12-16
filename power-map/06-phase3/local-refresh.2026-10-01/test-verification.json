@@ -1,0 +1,27 @@
+{
+  "version": "0.1.0",
+  "status": "pass",
+  "full_suite": {
+    "command": "POWER_MAP_TEST_DATABASE_URL=postgresql:///maw_aus_phase1_verify .venv/bin/python -m unittest discover -s tests",
+    "working_directory": "power-map/system",
+    "database_scope": "Disposable SQLite databases and isolated PostgreSQL verification schemas",
+    "tests_run": 189,
+    "duration_seconds": 89.519,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "focused_suite": {
+    "command": ".venv/bin/python -m unittest tests.test_source_links tests.test_obsidian_export tests.test_read_models",
+    "tests_run": 12,
+    "duration_seconds": 1.155,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "new_regressions": 5,
+  "fix": "Shared presentation-only PDF page selector: prefer explicit PDF pagination, do not guess from printed-only pagination; preserve ordinary PDF page links and HTML links.",
+  "canonical_application_code_changed": false,
+  "canonical_source_locators_changed": false,
+  "mcp_http_or_site_deployed": false
+}

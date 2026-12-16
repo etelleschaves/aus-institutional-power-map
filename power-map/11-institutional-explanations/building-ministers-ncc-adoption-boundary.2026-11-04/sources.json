@@ -1,0 +1,66 @@
+{
+  "observed_on": "2026-11-04",
+  "sources": [
+    {
+      "id": "nhvr-register-target",
+      "url": "https://www.nhvr.gov.au/law-policies/prosecutions/enforceable-undertakings",
+      "resolved_url": null,
+      "title": "NHVR enforceable undertakings register \u2014 failed feasibility target",
+      "evidence_status": "HTTP_403_Forbidden",
+      "substantive_content_read": false,
+      "temporal_scope": "One open returned HTTP403, no substantive register content. Stopped; no PDF, mirror, subdomain, download, cache or other route used. No undertaking, acceptance or completion finding made.",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "nhvr-release-target",
+      "url": "https://www.nhvr.gov.au/news/2024/07/10/successful-enforceable-undertaking-agreement-delivers-wide-reaching-safety-improvements-for-major",
+      "resolved_url": null,
+      "title": "NHVR 10 July 2024 release \u2014 failed feasibility target",
+      "evidence_status": "HTTP_403_Forbidden",
+      "substantive_content_read": false,
+      "temporal_scope": "One open returned HTTP403, no substantive release. Requested concurrently with the register before their failures were known; no retry after denial. Search snippets are not accepted as evidence of the underlying case.",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "BMM-index",
+      "url": "https://www.industry.gov.au/news/building-ministers-meeting-communique-august-2022",
+      "resolved_url": "https://treasury.gov.au/policy-topics/housing/building-and-construction/building-ministers-meeting",
+      "title": "Building Ministers\u2019 Meeting \u2014 Treasury policy page",
+      "evidence_status": "primary_current_index_with_redirect",
+      "substantive_content_read": true,
+      "temporal_scope": "Requested legacy Industry URL redirected by the public service to Treasury. Page states Industry authored information and policy functions transferred May 2025, identifies BMM policy role and links the October 2025 communiqu\u00e9. The August2022 slug is not the date/content of a retrieved 2022 communiqu\u00e9. Current roster incidental, not used as historical attendance/appointment evidence.",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "BMM-communique",
+      "url": "https://treasury.gov.au/media-release/building-ministers-meeting-communique-october-2025",
+      "resolved_url": "https://treasury.gov.au/media-release/meeting-communique-building-ministers-meeting-october-2025",
+      "title": "Meeting communiqu\u00e9: Building Ministers\u2019 Meeting, October 2025",
+      "evidence_status": "primary_institutional_collective_decision_account_with_redirect",
+      "substantive_content_read": true,
+      "temporal_scope": "Linked Treasury URL redirected to a second Treasury communiqu\u00e9 slug. Dated 22 October 2025, it records agreement, prospective publication/adoption dates and jurisdictional responsibility. This is an independent public ministerial record, not recovered ABCB code content, original board minutes, legal adoption instrument or an implementation audit.",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    }
+  ],
+  "domain_discovery_boundary": {
+    "domain": "abcb.gov.au",
+    "status": "robots_txt_non_retryable",
+    "scope": "One search call containing two query strings returned a domain-level robots restriction; no ABCB page URL opened or content inspected. No per-query completion status for that call. Domain stopped, no retry or alternate-host/content route."
+  },
+  "limits": [
+    "Five query strings submitted across three search calls. First NHVR query pair and final Industry communiqu\u00e9 query yielded discovery results. The intervening two-query call returned only a non-retryable ABCB robots restriction, with per-query execution unconfirmed. Four primary URL targets opened: two HTTP403 failures and two readable targets with service-directed redirects.",
+    "NHVR feasibility was stopped without a substantive undertaking study. The distinct BMM study uses Treasury\u2019s own public collective-decision account reached through an independently searched government index. It does not retrieve NHVR or ABCB content through another route. No denied-target bypass, hidden endpoint, cache/mirror or subdomain used.",
+    "Meeting agreement and planned model-code publication/adoption are not State/Territory legal implementation. No code text, jurisdictional enabling/adoption law, published 2025 edition, Gazette, transitional rule, approved building, enforcement, actual rollout or causal housing/safety/energy result inspected.",
+    "The October 2025 record qualifies the residential pause and describes future work/publication dates. These remain historical statements of agreement/intention, not proof of publication by the announced deadline, a universal freeze, actual AI deployment, mandatory guidance or national adoption on 1 May 2026.",
+    "The communiqu\u00e9 reports Tasmania noted a pause; this is attributed meeting content, not an independently verified Tasmanian instrument/current status or an inference about other jurisdictions. Names and appointments in incidental index/communiqu\u00e9 sections are outside scope. No current-holder or person-level conclusion.",
+    "No source bytes/hash, capture/archive, extraction, PDF, screenshot or visual review. Redirects are observed retrieval behaviour, not historical migration timestamps/source equivalence certification. Current observations date to 4 November 2026. All 49 inherited URL stops remain; two new denied URL stops and a separate domain-level ABCB restriction are preserved."
+  ]
+}

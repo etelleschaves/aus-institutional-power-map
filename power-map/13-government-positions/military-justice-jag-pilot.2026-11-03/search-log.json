@@ -1,0 +1,45 @@
+{
+  "queries": [
+    {
+      "q": "site:defence.gov.au Judge Advocate General annual report 2023 military justice section 154",
+      "limits": "Search returned unsolicited off-domain snippets, not used as evidence."
+    },
+    {
+      "q": "\"Judge Advocate General\" \"2023\" \"report\"",
+      "domains": [
+        "defence.gov.au"
+      ]
+    },
+    {
+      "q": "\"Judge Advocate General\" \"Rules\" \"2023\"",
+      "domains": [
+        "legislation.gov.au"
+      ],
+      "outcome": "No focused rules result used; rulemaking task not pursued."
+    }
+  ],
+  "navigation": "Official Defence report index to 2023 PDF. Register All versions identified C35 and C36; their document links supplied full text. Current Defence governance page used only for discovery.",
+  "technical_failures": [
+    {
+      "target": "https://www.legislation.gov.au/C2004A02711/2024-08-26/text",
+      "outcome": "Guessed point-date URL unavailable through web tool; not retried. Official version selector supplied actual edition URLs."
+    },
+    {
+      "target": "https://www.defence.gov.au/sites/default/files/2024-11/JAG-Annual-Report-2023-Defence-Force-Discipline-Act-1982.pdf",
+      "outcome": "Sandbox curl6 DNS failure; reviewed network download curl92 HTTP/2 internal stream error, zero file. Stopped local download; no alternate download route attempted."
+    },
+    {
+      "target": "https://www.defence.gov.au/sites/default/files/2024-11/JAG-Annual-Report-2023-Defence-Force-Discipline-Act-1982.pdf",
+      "outcome": "Web screenshots requested physical pages3 and8, page3 requested once more to inspect return format. Responses contained references only, no visible image; stopped. Text had already been read successfully."
+    }
+  ],
+  "prior_denied_sources_requested": false,
+  "prior_failed_sources_retried": false,
+  "new_access_denials": [],
+  "pending_or_uncertain_writes": false,
+  "outreach_upload_publication": false,
+  "scope_limits": [
+    "Selected report passages and eleven provisions in two editions. No whole report visual review, case-file, receipt, tabling, appointment or delegation search.",
+    "No intranet access, individual offender data or current-holder collection."
+  ]
+}

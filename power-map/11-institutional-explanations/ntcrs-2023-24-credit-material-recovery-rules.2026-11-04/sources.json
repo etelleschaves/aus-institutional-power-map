@@ -1,0 +1,59 @@
+{
+  "record_created_at_utc": "2026-11-04T20:53:05.547166+00:00",
+  "timestamp_scope": "After observations; operation timestamps are preflight/preparation, not exact retrieval/server/historical capture.",
+  "sources": [
+    {
+      "id": "Rules-inventory",
+      "url": "https://www.legislation.gov.au/F2021L00624/latest/versions",
+      "title": "NTCRS Rules version inventory",
+      "read_scope": "HTML L66-90: C02 F2022C00986 interval15September2022-30June2026 covers2023-24; latestC03 from1July2026 not backprojected.",
+      "read_type": "metadata",
+      "readable_primary_content": true,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "Rules-C02-metadata",
+      "url": "https://www.legislation.gov.au/F2021L00624/2022-09-15",
+      "title": "F2022C00986 C02 metadata",
+      "read_scope": "HTML L3-18,135: applicable version identity/interval and original compiled document link59.",
+      "read_type": "metadata",
+      "readable_primary_content": true,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "Rules-C02-text",
+      "url": "https://www.legislation.gov.au/F2021L00624/2022-09-15/2022-09-15/text/original/epub/OEBPS/document_1/document_1.html",
+      "title": "NTCRS Rules2021,Compilation2",
+      "read_scope": "Original HTML L2-32identity/caveats;4definitions,7outcomes,11target formula,15credits/shortfall,16material target,20-23reports/audits,Schedule2/endnotes. Selected text; no complete law/modification/redline or product conversion-table audit.",
+      "read_type": "substantive_selected_text",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    }
+  ],
+  "publisher_provenance": [
+    {
+      "publisher_source_id": "Rules-inventory",
+      "link_id": 7,
+      "linked_source_id": "Rules-C02-metadata"
+    },
+    {
+      "publisher_source_id": "Rules-C02-metadata",
+      "link_id": 59,
+      "linked_source_id": "Rules-C02-text"
+    }
+  ],
+  "limits": [
+    "Applicable original compiled Rules text verified; not full parent Act or every external modification/administrative instrument/case history. Compilation notes explain modifications may not appear in compiled text.",
+    "No actual prior-excess ledger, credit use, import/share/conversion data, auditor opinion, approved form, delivery receipt, regulator disposition or ANZRP compliance verified.",
+    "Parent Act119 source chain and unknown audit candidate remain held. No reasonable-steps/exception disposition inferred from operator account or selected Rules alone. Reference-only; no source archive/visual/private access."
+  ]
+}

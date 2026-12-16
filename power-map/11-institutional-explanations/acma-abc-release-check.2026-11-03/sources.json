@@ -1,0 +1,30 @@
+{
+  "target": "https://www.acma.gov.au/articles/2022-12/abc-four-corners-breaches-code-practice",
+  "observed_link_ref": {
+    "path": "power-map/11-institutional-explanations/acma-abc-followthrough-search.2026-11-03/anchors.json",
+    "sha256": "887a57c0141d63f76e3a42db274e0b7d1f67e06a6c88ddd87cc34ffafbb79f67"
+  },
+  "prior_stopped_source_ref": {
+    "path": "power-map/11-institutional-explanations/acma-abc-editorial-review.2026-11-03/sources.json",
+    "sha256": "ed8f9a7249ac60041ad96aaf848c1d039ce607a550155aa3f1cf257687529139"
+  },
+  "prior_stopped_targets": [
+    "https://www.acma.gov.au/sites/default/files/2022-12/BI-631%20-%20Investigation%20Report.pdf",
+    "https://www.acma.gov.au/investigations-tv-broadcasters"
+  ],
+  "independence_basis": "Distinct public ACMA article linked by ABC replay page. Previously recorded as unrequested; not a PDF mirror, proxy or alternate access route to the stopped report/index.",
+  "attempt": {
+    "method": "web.open",
+    "requested_url": "https://www.acma.gov.au/articles/2022-12/abc-four-corners-breaches-code-practice",
+    "result": "Failed to fetch: (503) Service Unavailable",
+    "http_status": 503,
+    "recorded_at": "2026-11-03T13:57:27.309478+00:00",
+    "recorded_at_scope": "Time this local account was saved, not an invented original HTTP retrieval timestamp.",
+    "source_body_obtained": false,
+    "original_response_bytes_saved": false,
+    "exact_response_headers_available": false
+  },
+  "disposition": "Stopped after one web request. No direct recapture, alternate route or linked-document fetch.",
+  "source_denial_characterisation": "Service-unavailable failure; no explicit403,robots,authentication or policy denial was reported. Do not infer its cause.",
+  "governed_archive": false
+}

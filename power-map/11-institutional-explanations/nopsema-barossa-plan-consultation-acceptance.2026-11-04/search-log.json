@@ -1,0 +1,94 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "Barossa drilling environment plan accepted December 2023",
+      "domains": [
+        "nopsema.gov.au"
+      ]
+    },
+    {
+      "q": "Barossa drilling 2022 environment plan set aside consultation",
+      "domains": [
+        "nopsema.gov.au"
+      ]
+    }
+  ],
+  "query_calls": 1,
+  "unique_opened_primary_targets": 3,
+  "guarded_source_operations": 6,
+  "substantive_source_records_read": 3,
+  "original_reasons_records_read": 1,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/esafety-historical-act-bose-verification.2026-11-04/next-step.json",
+      "sha256": "df6ad2337e9d981a9fb1af5e7c7018ef2d2d2c71702bcd2ab728de7c6b4b0699"
+    },
+    "stops_checked": 77,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open independently published NOPSEMA activity record, original reasons or dated agency announcement",
+        "url": "https://info.nopsema.gov.au/activities/458/show_public",
+        "preflight_passed": true,
+        "stops_at_preflight": 77
+      },
+      {
+        "operation": "open independently published NOPSEMA activity record, original reasons or dated agency announcement",
+        "url": "https://docs.nopsema.gov.au/A1048236",
+        "preflight_passed": true,
+        "stops_at_preflight": 77
+      },
+      {
+        "operation": "open independently published NOPSEMA activity record, original reasons or dated agency announcement",
+        "url": "https://www.nopsema.gov.au/blogs/nopsema-publishes-statement-reasons-barossa-development-drilling",
+        "preflight_passed": true,
+        "stops_at_preflight": 77
+      },
+      {
+        "operation": "find selected reasons paragraph or legislative-attachment locator: 84.",
+        "url": "https://docs.nopsema.gov.au/A1048236",
+        "preflight_passed": true,
+        "stops_at_preflight": 77
+      },
+      {
+        "operation": "find selected reasons paragraph or legislative-attachment locator: 140.",
+        "url": "https://docs.nopsema.gov.au/A1048236",
+        "preflight_passed": true,
+        "stops_at_preflight": 77
+      },
+      {
+        "operation": "find selected reasons paragraph or legislative-attachment locator: Attachment B:",
+        "url": "https://docs.nopsema.gov.au/A1048236",
+        "preflight_passed": true,
+        "stops_at_preflight": 77
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Two official-domain-filtered query strings in one call. Three primaryrecords opened; three further find operations located selected paragraphs in the successfully opened reasons PDF. No failed request, retry or stop added. Selected text only, not complete63page/visual review.",
+  "not_opened": [
+    "All77 inherited stops, twoaliases, ABCBdomain and restricted eSafetyannexures/privatecasefiles.",
+    "Original2022Courtjudgments, historiclegislation/delegations, originalacceptanceletter, full48.5MBEP,5.9MBOPEP, private/redactedconsultationrecords, allotherapproval/production plans.",
+    "Search-only FOI letters/briefings, OPP525pagePDF, Crux/Scarborough/Otwaycases and guidance not used as inspected evidence.",
+    "No subscriptions, contact/outreach, uploads/publication, sourcebytes/downloads/extraction/visualreview or excludedRSLartifact/validator."
+  ],
+  "result": "Nine qualified decision/consultation/reported-exercise findings. No new source failures/stops; all77 primary stops, twoaliases/domain/holds/gaps retained."
+}

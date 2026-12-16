@@ -1,0 +1,108 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "\"Navigation Act 2012\" \"2023\" \"246\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"Navigation Act 2012\" \"2024\" \"248\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"Navigation Act 2012\" Federal Register legislation C2012A00128"
+    },
+    {
+      "q": "\"Navigation Act 2012\" \"Compilation\" \"2023\""
+    }
+  ],
+  "query_calls": 2,
+  "unique_opened_primary_targets": 2,
+  "guarded_source_operations": 6,
+  "substantive_legislative_records_read": 1,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2012A00128/2023-10-26/text",
+      "attempts": 1,
+      "failure": "URL is not accessible via this tool; no HTTP status, historical metadata or text.",
+      "outcome": "technical_unavailable_stopped_without_retry"
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/amsa-kmax-directions-access-penalty.2026-11-04/next-step.json",
+      "sha256": "3c7be4dfd10a7aaaf8ea28f8f6e30d589fd8762bb2af77a1ee9f4f39310f6997"
+    },
+    "stops_checked": 79,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open proposed as-at historical2023Register selection; applicability must be read, not assumed",
+        "url": "https://www.legislation.gov.au/C2012A00128/2023-10-26/text",
+        "preflight_passed": true,
+        "stops_at_preflight": 79
+      },
+      {
+        "operation": "open separately published original2025historical Act text identified by public search lead",
+        "url": "https://www.legislation.gov.au/C2012A00128/2025-02-15/2025-02-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "stops_at_preflight": 79
+      },
+      {
+        "operation": "find selected statutory power or delegation locator: 246",
+        "url": "https://www.legislation.gov.au/C2012A00128/2025-02-15/2025-02-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "find selected statutory power or delegation locator: 248",
+        "url": "https://www.legislation.gov.au/C2012A00128/2025-02-15/2025-02-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "find selected statutory power or delegation locator: Delegation",
+        "url": "https://www.legislation.gov.au/C2012A00128/2025-02-15/2025-02-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "open selected review provision body and heading in successful2025text",
+        "url": "https://www.legislation.gov.au/C2012A00128/2025-02-15/2025-02-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      }
+    ],
+    "new_failures": [
+      "https://www.legislation.gov.au/C2012A00128/2023-10-26/text"
+    ]
+  },
+  "coverage": "Fourquerystrings/twocalls. Two historicalRegistertargets requestedtogether: proposed2023as-atselection unavailable and independentlypublished2025original readable. Threefindoperations and oneselectedreview-bodyopen in successful2025text; Delegationfindnomatch is not failedsource or absenceofdelegation. All sixoperationspreflighted.",
+  "not_opened": [
+    "All79inherited stops, deniedAMSAaccesslist/Safelinks, deniedACCCregister, Barossacompilation/eSafetyappeal/BOSE, ABCBdomain and restrictedannexures/privatecasefiles.",
+    "Failed2023selection not recovered through alternateURL/format/host/browser/cache/archive/copy;2025text not used as earlieredition.",
+    "Othersearch-only marineorders, OPAX/AustLII/commentary and unrelatedstatutes not used as historicalAct evidence. No companionAMSAAct/delegationinstrument or fullCrimesAct/penaltyunit/corporateconversion audit.",
+    "Originaldirections/service/refusal/judgment/charges/appealstay/payment records, subscriptions/contact/outreach/upload/publication, sourcebytes/download/extraction/visualreview and excludedRSLartifact/validator."
+  ],
+  "result": "Eightqualified selected2025statutoryframework/limit/recommendation findings. Earlierconduct-lawchain unresolved;one newtechnicalstop makes80. No deniedsource retried/bypassed."
+}

@@ -1,0 +1,834 @@
+{
+  "document_type": "accepted_albury_operational_research_ledger",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-14",
+  "approval_actor": "user",
+  "user_instruction": "All four approved",
+  "approval_path": "approval.json",
+  "status": "accepted_research_only_not_applied_to_catalogue_or_canonical_data",
+  "rows": [
+    {
+      "decision_id": "AS1",
+      "study_ref": {
+        "path": "power-map/13-government-positions/albury-operational-followup.2026-10-14/staff/findings.json",
+        "sha256": "584ce2ddb6a928b3f9a49343f25e2803b992f557d527238e46d1528d02391439",
+        "pointer": "/recommendations/0"
+      },
+      "status": "accepted_bounded_research",
+      "user_decision": "accepted",
+      "approval_actor": "user",
+      "recorded_on": "2026-10-14",
+      "accepted_scope": "Accept the source-scoped descriptions of contingent staff spending controls, supplier purchase-order workflow and tender communication capacity. Retain the unresolved operative staff subdelegation, financial ceiling, manual edition and coordinator appointment questions. Do not infer a permanent job, holder, spending amount or award/signature power from these process descriptions.",
+      "research_status": "accepted_process_descriptions_staff_authority_unresolved",
+      "source_unresolved_snapshot": [
+        "Dated role-specific staff subdelegation with grantor, recipient, function, restrictions and effect period",
+        "Financial delegation schedule and applicable GST basis, budget and approval conditions",
+        "Operative Procurement Manual and its amendments or replacement history",
+        "Appointment or designation connecting a particular tender's Coordinator capacity to a staff role",
+        "Applicable historical editions and actual exercise evidence for any transaction"
+      ],
+      "retained_unresolved": [
+        "Dated role-specific staff subdelegation with grantor, recipient, function, restrictions and effect period",
+        "Financial delegation schedule and applicable GST basis, budget and approval conditions",
+        "Operative Procurement Manual and its amendments or replacement history",
+        "Appointment or designation connecting a particular tender's Coordinator capacity to a staff role",
+        "Applicable historical editions and actual exercise evidence for any transaction"
+      ],
+      "reconsideration_trigger": "A readable public instrument or user-supplied document establishes the missing role-specific grant, financial schedule, operative manual or capacity designation; test its date, authority and conditions against the selected transaction before changing the research disposition.",
+      "source_gaps_snapshot": [
+        {
+          "id": "AS-G1",
+          "prior_gap": "alf-gap-2",
+          "question": "Which staff roles actually hold procurement subdelegations and under which financial and temporal limits?",
+          "status": "retained_unresolved_after_bounded_public_search",
+          "next_evidence": "Dated CEO staff instrument and matching financial schedule",
+          "substantive_gap_closed": false
+        },
+        {
+          "id": "AS-G2",
+          "prior_gap": "alf-gap-5",
+          "question": "Which manual edition governs the operational pathway?",
+          "status": "manual_reference_verified_body_and_edition_unresolved",
+          "next_evidence": "Operative manual with version control and relevant procedure sections; coordinate separately with policy-version study",
+          "substantive_gap_closed": false
+        },
+        {
+          "id": "AS-G3",
+          "prior_gap": "alf-gap-2",
+          "question": "How is the Tender/Quote Coordinator appointed and connected to an underlying position for a particular procurement?",
+          "status": "published_capacity_description_only",
+          "next_evidence": "Dated capacity designation and relevant tender conditions; no holder collection required",
+          "substantive_gap_closed": false
+        },
+        {
+          "id": "AS-G4",
+          "question": "What qualifies as an approved low-value no-purchase-order exception?",
+          "status": "amount_and_approval_basis_unresolved",
+          "next_evidence": "Applicable operational rule and authorisation schedule",
+          "substantive_gap_closed": false
+        }
+      ],
+      "gap_dispositions": [
+        {
+          "gap_id": "AS-G1",
+          "current_status": "retained_unresolved_after_bounded_public_search",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "AS-G2",
+          "current_status": "manual_reference_verified_body_and_edition_unresolved",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "AS-G3",
+          "current_status": "published_capacity_description_only",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "AS-G4",
+          "current_status": "amount_and_approval_basis_unresolved",
+          "substantive_gap_closed": false
+        }
+      ],
+      "retained_source_limits": [
+        {
+          "source_id": "AS-S1",
+          "edition": {
+            "publication_date": null,
+            "effective_date": null,
+            "executed_contract": false
+          },
+          "access_status": "official_public_html_read",
+          "visual_status": "not_required_html_text_source",
+          "limits": [
+            "General published conditions, not a signed contract or proof of application to every employee.",
+            "No role-specific delegation, spending amount, grant date or operative interval is supplied by the selected clauses."
+          ]
+        },
+        {
+          "source_id": "AS-S2",
+          "edition": {
+            "publication_date": null,
+            "effective_date": null
+          },
+          "access_status": "official_public_html_read",
+          "visual_status": "not_required_html_text_source",
+          "limits": [
+            "Supplier-facing invoice workflow, not a financial delegation or evidence of an actual purchase, payment or contract execution.",
+            "Approved low-value exception is described without a numerical ceiling.",
+            "Contact details and submission instructions were not used to send any communication."
+          ]
+        },
+        {
+          "source_id": "AS-S3",
+          "edition": {
+            "publication_date": null,
+            "effective_date": null
+          },
+          "access_status": "official_public_html_read",
+          "visual_status": "not_required_html_text_source",
+          "limits": [
+            "Description of published conduct and communication procedure, not the manual body or an appointment instrument.",
+            "No actual lobbying, exclusion or other exercise is alleged.",
+            "Underlying coordinator job, specific appointment and contract-award authority remain unestablished."
+          ]
+        },
+        {
+          "source_id": "AS-S4",
+          "edition": {
+            "publication_date": null,
+            "effective_date": null
+          },
+          "access_status": "official_public_html_read",
+          "visual_status": "not_required_html_text_source",
+          "limits": [
+            "General supplier guidance, not the conditions of a selected tender.",
+            "Tenderlink supplier registration was not performed; no authenticated tender documents inspected.",
+            "Communication-channel wording does not identify an operative delegate or coordinator appointment."
+          ]
+        },
+        {
+          "source_id": "AS-S5",
+          "edition": {
+            "index_observation_date": "2026-10-14",
+            "underlying_document_effect_dates_verified": false
+          },
+          "access_status": "official_public_html_index_searched_and_selected_entries_read",
+          "visual_status": "not_required_html_text_source",
+          "limits": [
+            "Selected index entries, not an exhaustive audit of all Council records or documents.",
+            "CEO subdelegation description is not the operative staff instrument.",
+            "The newer policy title and 461.42 KB download label were passed to the separate policy-reconciliation study; policy body not assessed here.",
+            "No-match finding is limited to retrieved index text and does not establish non-publication or nonexistence of a manual."
+          ]
+        },
+        {
+          "source_id": "AS-S6",
+          "edition": {
+            "publication_date": null,
+            "information_guide_link_label": "Information Guide 2026"
+          },
+          "access_status": "official_public_html_route_read",
+          "visual_status": "not_required_html_text_source",
+          "limits": [
+            "The guide PDF itself was not inspected in this bounded staff search.",
+            "No formal or informal access application, email, login or other outreach was made or proposed.",
+            "Lack of a retrieved staff-instrument link here is not proof of absence or refusal."
+          ]
+        }
+      ],
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "continuity_queue_applied": false,
+      "global_holds_released": []
+    },
+    {
+      "decision_id": "AT1",
+      "study_ref": {
+        "path": "power-map/13-government-positions/albury-operational-followup.2026-10-14/transaction/findings.json",
+        "sha256": "e7ec147ad5d0b1e61a8d79d9c8f27c186fffee9b2cf5a99105e6e2d2b57faf78",
+        "pointer": "/recommendations/0"
+      },
+      "status": "accepted_bounded_research",
+      "user_decision": "accepted",
+      "approval_actor": "user",
+      "recorded_on": "2026-10-14",
+      "accepted_scope": "Accept a bounded 27 November 2023 research description with two distinct findings: CM13.11's historical CEO tender delegation including its carried prior-notification condition, and CM13.4's separate Council acceptance of the Melrose Park Sports Pavilion tender for AUD 2,692,599.62 including GST with the report-level assessment. Narrow only those parts of alf-gap-4. Retain final-instrument and confirmed-minute reconciliation, staff authority, source discrepancies, executed-contract, payment and compliance questions; do not classify Melrose as CEO exercise, treat AUD 1 million as current or populate operative authority fields.",
+      "research_status": "accepted_historical_decisions_and_assessment_execution_unresolved",
+      "source_unresolved_snapshot": [
+        "AT-G1: full confirmed/corrected minutes and amended 2023 formal delegation text; complete historical interval and statutory applicability",
+        "AT-G2: executed contract, signature authority, contract-register entry, payments, final account and transaction compliance",
+        "AT-G3: closing-date, grant-amount and contractor-wording discrepancies; underlying submissions and scoring worksheets not independently audited",
+        "AT-G4: actual staff subdelegations and capacity appointments remain distinct from reported assessment participation",
+        "Later delegation changes require the separate temporal review; the accepted 2024 historical record remains frozen"
+      ],
+      "retained_unresolved": [
+        "AT-G1: full confirmed/corrected minutes and amended 2023 formal delegation text; complete historical interval and statutory applicability",
+        "AT-G2: executed contract, signature authority, contract-register entry, payments, final account and transaction compliance",
+        "AT-G3: closing-date, grant-amount and contractor-wording discrepancies; underlying submissions and scoring worksheets not independently audited",
+        "AT-G4: actual staff subdelegations and capacity appointments remain distinct from reported assessment participation",
+        "Later delegation changes require the separate temporal review; the accepted 2024 historical record remains frozen"
+      ],
+      "reconsideration_trigger": "A corrected official resolution, confirmed minute, operative instrument, executed contract or authoritative reconciliation materially changes the scoped historical grant, condition, Council decision, amount, party wording or assessment description. Reopen only the affected conclusion; absence of execution evidence alone does not erase the readable Council decision.",
+      "source_gaps_snapshot": [
+        {
+          "id": "AT-G1",
+          "prior_gap": "alf-gap-4",
+          "status": "narrowed_pending_user_review",
+          "question": "How do the published carried decisions reconcile with full confirmed or corrected minutes and the amended 2023 formal instrument?",
+          "new_evidence": "CM13.11 and CM13.4 carried decisions read from the official register; exact report PDFs read.",
+          "next_evidence": "Full minutes DocID4007854, any confirmation/correction, amended formal instrument after CM13.11 and intervening changes.",
+          "trigger": "Specific public or user-supplied records become readable; no repeated blocked route probing or outreach."
+        },
+        {
+          "id": "AT-G2",
+          "prior_gap": "alf-gap-4",
+          "status": "retained_unresolved",
+          "question": "What contract was executed, by whom under which authority, and what was paid or certified?",
+          "next_evidence": "Readable Contract 23/01041 entry from DocID3300458 or a dated historical register, executed contract and amendments, signing authority, acceptance and completion records, final account where publicly available.",
+          "trigger": "Actual transaction records, not acceptance resolution or a project progress report alone.",
+          "access_limit": "DocID3300458 web403; one public curl download timed out at40 seconds with0bytes."
+        },
+        {
+          "id": "AT-G3",
+          "status": "retained_source_discrepancies",
+          "question": "Which closing date, grant contribution and corporate party wording are authoritative for the transaction?",
+          "next_evidence": "Tender notice and any closing extension, grant agreement or correction, executed contract party details. Underlying assessment worksheets would be required for an independent scoring audit.",
+          "trigger": "A claim requires exact chronology, funding reconciliation, legal corporate identity or independent assessment validation."
+        },
+        {
+          "id": "AT-G4",
+          "prior_gap": "alf-gap-2",
+          "status": "retained_outside_transaction_description",
+          "question": "What authority or appointment did the reported assessment participants actually hold?",
+          "next_evidence": "Dated staff subdelegation and appointment-to-capacity records, addressed by the sibling staff-authority review.",
+          "trigger": "Operative role-specific records, not report authorship or participation alone."
+        }
+      ],
+      "gap_dispositions": [
+        {
+          "gap_id": "AT-G1",
+          "current_status": "narrowed_by_accepted_decisions_and_reports_final_reconciliation_unresolved",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "AT-G2",
+          "current_status": "retained_unresolved",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "AT-G3",
+          "current_status": "retained_source_discrepancies",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "AT-G4",
+          "current_status": "retained_outside_transaction_description",
+          "substantive_gap_closed": false
+        }
+      ],
+      "retained_source_limits": [
+        {
+          "source_id": "AT-S1",
+          "edition": "Public register records for Council Meeting Agenda 27 November 2023; date filter 27/11/2023 to 27/11/2023",
+          "access_status": "official_public_browser_register_read",
+          "visual_status": "Complete selected resolution text read; CM13.4 decision visually checked in browser",
+          "limits": "Published resolution register, not the full confirmed or signed minutes PDF. No independent proof of corrections, confirmation, contract execution or legal compliance. Personal names in source not retained."
+        },
+        {
+          "source_id": "AT-S2",
+          "edition": "Report dated 17 November 2023, meeting 27 November 2023, FIL23/01041-02, 10 PDF pages",
+          "access_status": "public_link_downloaded_to_temporary_reading_folder_and_text_read",
+          "visual_status": "Complete PDF pages 1, 2, 3, 8, 9 and 10 rendered and visually checked; all 10 pages text-read",
+          "limits": "Officer assessment and recommendation, not the decision or executed contract. Tender submissions, underlying scoring worksheets and attachments were not independently audited. Body varies Construction/Constructions; percentage comparisons differ between pages 8 and 10. No derived aggregate score or corrected percentage is adopted."
+        },
+        {
+          "source_id": "AT-S3",
+          "edition": "Report dated 14 November 2023, meeting 27 November 2023, FIL23/00411, 16 PDF pages",
+          "access_status": "public_link_downloaded_to_temporary_reading_folder_and_selected_text_read",
+          "visual_status": "Complete PDF pages 1, 7, 12 and 16 rendered and visually checked",
+          "limits": "Recommendation and historical narrative, not an operative staff grant, confirmed minute or independent statement of statutory currentness. Page 16 lacks the carried resolution's added paragraph d. The policy attachment DOC22/190642 is identified but not included in this 16-page report."
+        },
+        {
+          "source_id": "AT-S4",
+          "edition": "Live official page with dated 2023-2024 project updates",
+          "access_status": "official_web_html_read",
+          "visual_status": "HTML text read; no PDF layout claim",
+          "limits": "Project reporting, not the original resolution, executed contract, final account or completion certificate. Closing date, grant amount and contractor spelling differ from the assessment or resolution."
+        },
+        {
+          "source_id": "AT-S5",
+          "edition": "Live landing page observed 14 October 2026",
+          "access_status": "official_web_html_read",
+          "visual_status": "HTML text read",
+          "limits": "Exposes a contract register download; its listing is not evidence of the contents or coverage of that document."
+        },
+        {
+          "source_id": "AT-S6",
+          "edition": "Unknown; advertised as DOCX on AT-S5",
+          "access_status": "unread_web_403_and_bounded_public_download_timeout_40_seconds_zero_bytes",
+          "visual_status": "not_available",
+          "limits": "No conclusion about whether the register contains Contract 23/01041, its dates or execution. Access failure is not absence."
+        },
+        {
+          "source_id": "AT-S7",
+          "edition": "Official historical meeting landing page",
+          "access_status": "official_web_html_read",
+          "visual_status": "HTML text read",
+          "limits": "Lists agenda and minutes; full minutes DocID4007854 remain unread. Large 195.55 MB agenda not downloaded because individual reports were recovered."
+        },
+        {
+          "source_id": "AT-S8",
+          "edition": "Live archive controls observed 14 October 2026",
+          "access_status": "public_browser_archive_controls_read",
+          "visual_status": "Visible UI text read",
+          "limits": "Year menu exposed only 2026, 2025 and 2024; All Years archive included isolated older agenda titles but did not expose the target 27 November 2023 meeting. This limited UI result is not evidence that the historical record does not exist elsewhere."
+        }
+      ],
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "continuity_queue_applied": false,
+      "global_holds_released": []
+    },
+    {
+      "decision_id": "AE1",
+      "study_ref": {
+        "path": "power-map/13-government-positions/albury-operational-followup.2026-10-14/legal-editions/findings.json",
+        "sha256": "e3fe29014d5bd4a14a3c2ea402df39a1fc7a71583442e872805b109fb6c667b0",
+        "pointer": "/recommendations/0"
+      },
+      "status": "accepted_bounded_research",
+      "user_decision": "accepted",
+      "approval_actor": "user",
+      "recorded_on": "2026-10-14",
+      "accepted_scope": "Accept the aligned 2023 Act selected sections and regulation Part 7 as historical research for 27 November 2023, and add the conditional section 170A $500,000 natural-disaster amount in the 2023 and date-covering 2024 texts. Narrow LGL1's remaining edition gap accordingly while retaining 2024 Act/current-regulation metadata reconciliation, relevant amendment/commencement and repeal-postponement checks. Do not certify Albury compliance, current law, legal identity, staff authority or transaction eligibility.",
+      "research_status": "accepted_selected_historical_editions_residual_legal_checks_retained",
+      "source_unresolved_snapshot": [
+        "2024 Act November/December edition conflict and relevant selected-provision amendment history, including334.",
+        "Current regulation September/October conflict, changed waste-service amendment commencement and operative repeal/postponement instruments.",
+        "2024 regulation start-date September/October mismatch, although both dates precede the9December meeting.",
+        "Other prescribed amounts/special exceptions are not exhaustively audited; no transaction-specific section170A conditions established.",
+        "Local final-copy/operative-interval, staff subdelegation/designation and actual contract/expenditure evidence remain independent questions."
+      ],
+      "retained_unresolved": [
+        "2024 Act November/December edition conflict and relevant selected-provision amendment history, including334.",
+        "Current regulation September/October conflict, changed waste-service amendment commencement and operative repeal/postponement instruments.",
+        "2024 regulation start-date September/October mismatch, although both dates precede the9December meeting.",
+        "Other prescribed amounts/special exceptions are not exhaustively audited; no transaction-specific section170A conditions established.",
+        "Local final-copy/operative-interval, staff subdelegation/designation and actual contract/expenditure evidence remain independent questions."
+      ],
+      "reconsideration_trigger": "An authoritative aligned edition, enacted amendment or commencement/repeal instrument resolves or changes the selected temporal comparison; transaction evidence establishes conditions necessary for applying a provision.",
+      "source_gaps_snapshot": [
+        {
+          "id": "AE-G1",
+          "prior_gap": "LGL-G1",
+          "status": "partly_narrowed_pending_user_decision",
+          "resolved_evidence": "2023 Act and regulation intervals aligned; selected provisions and conditional170A amount directly read.",
+          "remaining": "2024 Act/current-regulation metadata; selected amendment and repeal/postponement instruments;2024 regulation start-label discrepancy."
+        },
+        {
+          "id": "AE-G2",
+          "status": "retained_local_authority_and_exercise_questions",
+          "remaining": "Statutory permission is not a staff subdelegation, designation, contract execution, payment or proof of transaction eligibility."
+        }
+      ],
+      "gap_dispositions": [
+        {
+          "gap_id": "AE-G1",
+          "current_status": "partly_narrowed_by_accepted_2023_editions_residual_checks_unresolved",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "AE-G2",
+          "current_status": "retained_local_authority_and_exercise_questions",
+          "substantive_gap_closed": false
+        }
+      ],
+      "retained_source_limits": [
+        {
+          "source_id": "AE-S1",
+          "edition": {
+            "linked_date": "2023-10-30",
+            "displayed_currency": "Historical version for 30 October 2023 to 11 December 2023",
+            "target_date": "2023-11-27",
+            "target_within_displayed_range": true,
+            "displayed_last_modified": "22 December 2023"
+          },
+          "access_status": "read_official_browser_html_via_table_of_versions_and_whole_act_link",
+          "visual_status": "html_text_read_no_pdf_visual_claim",
+          "limits": [
+            "Selected historical provisions, not whole-Act or transaction compliance certification.",
+            "Compilation's displayed last-modified date is recorded separately from effective interval; no same-day publication assumption.",
+            "No individual holder, appointment, local delegation or statutory identity interval established."
+          ]
+        },
+        {
+          "source_id": "AE-S2",
+          "edition": {
+            "linked_date": "2023-10-30",
+            "displayed_currency": "Historical version for 30 October 2023 to 14 December 2023",
+            "target_date": "2023-11-27",
+            "target_within_displayed_range": true,
+            "displayed_last_modified": "1 December 2023",
+            "proposed_repeal_note": "1 September 2025"
+          },
+          "access_status": "read_official_browser_html_via_table_of_versions_and_whole_instrument_link",
+          "visual_status": "html_text_read_no_pdf_visual_claim",
+          "limits": [
+            "The historical proposed-repeal note is not evidence of actual later repeal.",
+            "No claim that a particular Albury contract satisfies section170A conditions.",
+            "Whole-text keyword checks surfaced ss217 and393B; those were not developed into additional findings or an exhaustive legal audit."
+          ]
+        },
+        {
+          "source_id": "AE-S3",
+          "edition": {
+            "linked_date": "2024-11-21",
+            "displayed_currency": "Historical version for 21 December 2024 to 31 December 2024",
+            "target_date": "2024-12-09",
+            "target_within_displayed_range": false,
+            "edition_alignment_verified": false,
+            "displayed_last_modified": "13 December 2024",
+            "editorial_update_note": "Updated 21 January 2026; section340(1)(b) and(c) consolidation correction concerning the 2024 employment-arrangements amendment"
+          },
+          "access_status": "selected_text_read_but_table_link_and_displayed_currency_conflict",
+          "visual_status": "html_text_read_no_pdf_visual_claim",
+          "limits": [
+            "The November/December mismatch persists on the explicit table-of-versions link, not only a requested meeting-date URL.",
+            "Do not silently correct the status label or certify this as 9 December law.",
+            "Editorial correction to section340 is recorded as publisher context, not established as the cause of the month mismatch."
+          ]
+        },
+        {
+          "source_id": "AE-S4",
+          "edition": {
+            "requested_date": "2024-12-09",
+            "displayed_currency": "Historical version for 2 October 2024 to 8 May 2025",
+            "target_within_displayed_range": true,
+            "displayed_last_modified": "4 May 2025"
+          },
+          "access_status": "selected_section_and_status_read_in_official_browser_html_after_navigation_timeout",
+          "visual_status": "html_text_read_no_pdf_visual_claim",
+          "limits": [
+            "A navigation timeout was followed by readable loaded-page text; no failed-access or absence inference is made.",
+            "The displayed interval covers the meeting, while the table of versions labels the earlier entry 2 September 2024. This remaining start-date discrepancy is retained and does not change that both candidate starts precede 9 December.",
+            "No independent resolution of all compilation metadata, amendments or local applicability."
+          ]
+        },
+        {
+          "source_id": "AE-S5",
+          "edition": {
+            "linked_date": "2026-09-22",
+            "displayed_currency": "Current version for 22 October 2026 to date",
+            "target_date": "2026-10-14",
+            "target_within_displayed_range": false,
+            "edition_alignment_verified": false,
+            "displayed_last_modified": "22 October 2026",
+            "staged_repeal_note": "1 September 2027",
+            "section415": "Repealed"
+          },
+          "access_status": "selected_text_and_history_notes_read_but_displayed_current_start_is_after_access_date",
+          "visual_status": "html_text_read_no_pdf_visual_claim",
+          "limits": [
+            "Not certified as the law at 14 October 2026.",
+            "Table-of-versions latest link says September, while status says October; neither is silently substituted for the other.",
+            "History notes identify 2023(677) for waste-service changes, 2022(279) for170A, and2025(454) for repeal of415, but their enacted texts and commencement are not independently verified here.",
+            "No claim that every provision in current Part7 was reread or that no other operative instruments exist."
+          ]
+        },
+        {
+          "source_id": "AE-S6",
+          "edition": "All-title history table accessed from a historical compilation; table includes later versions",
+          "access_status": "read_expanded_official_browser_table",
+          "visual_status": "html_text_read_no_pdf_visual_claim",
+          "limits": [
+            "The history table is not restricted to the date in its URL.",
+            "Table entries guide edition selection; conflicting compilation status remains a separate unresolved observation."
+          ]
+        },
+        {
+          "source_id": "AE-S7",
+          "edition": "All-title history table accessed from a historical compilation; table includes later versions",
+          "access_status": "read_expanded_official_browser_table",
+          "visual_status": "html_text_read_no_pdf_visual_claim",
+          "limits": [
+            "Table's latest entry cites2026(SI302); this does not itself establish which provisions it changes.",
+            "The historical and current interval discrepancies are preserved rather than repaired by inference."
+          ]
+        },
+        {
+          "source_id": "AE-S8",
+          "edition": {
+            "search_title": "Local Government Act",
+            "search_in": "Title",
+            "input_and_display_query_date": "27/11/2023",
+            "visible_result_query_point_in_time": "20231227000000",
+            "returned_edition": "2023-12-12"
+          },
+          "access_status": "official_ui_input_and_result_link_read",
+          "visual_status": "html_text_read_no_pdf_visual_claim",
+          "limits": [
+            "Observed mismatch is not a finding about its technical cause.",
+            "This search result was not used as proof of law on27November2023; AE-S1 andAE-S2 use explicit history links and aligned status ranges instead."
+          ]
+        }
+      ],
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "continuity_queue_applied": false,
+      "global_holds_released": []
+    },
+    {
+      "decision_id": "AR1",
+      "study_ref": {
+        "path": "power-map/13-government-positions/albury-operational-followup.2026-10-14/document-reconciliation/findings.json",
+        "sha256": "0c56a5a3af0d15bd4b8a3e09e0b7dbe9cb2f2be48bc1a91a620ed758bb3994b0",
+        "pointer": "/recommendations/0"
+      },
+      "status": "accepted_bounded_research",
+      "user_decision": "accepted",
+      "approval_actor": "user",
+      "recorded_on": "2026-10-14",
+      "accepted_scope": "Accept the source-scoped September–October 2026 delegation decision sequence, especially the carried 12 October AUD 750,000 GST-inclusive tender-acceptance motion and lost AUD 1 million alternative. Preserve the accepted December 2024 amount as historical, correct the policy download route, and retain final-instrument, policy-body, full-amendment and currentness gaps. Do not apply authority intervals, holder records or operational powers.",
+      "research_status": "accepted_dated_decisions_and_route_current_authority_unverified",
+      "source_unresolved_snapshot": [
+        "Consolidated final delegation and exact legal effect/continuing conditions",
+        "Later confirmation/corrections and complete amendment history",
+        "Current policy body, adoption and manual/register",
+        "Individual holder, staff subdelegation and actual exercise"
+      ],
+      "retained_unresolved": [
+        "Consolidated final delegation and exact legal effect/continuing conditions",
+        "Later confirmation/corrections and complete amendment history",
+        "Current policy body, adoption and manual/register",
+        "Individual holder, staff subdelegation and actual exercise"
+      ],
+      "reconsideration_trigger": "Revisit if a corrected minute, final consolidated instrument, current policy/register or later amendment is obtained. Match dates and scope rather than overwriting the accepted historical record.",
+      "source_gaps_snapshot": [
+        {
+          "id": "AR-G1",
+          "status": "open_narrowed",
+          "description": "Final delegation body and complete amendment/revocation sequence remain missing; the September and October decisions are now directly documented."
+        },
+        {
+          "id": "AR-G2",
+          "status": "open",
+          "description": "Current linked procurement policy body/adoption, operative manual and staff register remain unread. Corrected link is a route, not substantive policy evidence."
+        },
+        {
+          "id": "AR-G3",
+          "status": "open",
+          "description": "October minute confirmation/corrections and operative grant interpretation remain unverified; no current authority certification."
+        }
+      ],
+      "gap_dispositions": [
+        {
+          "gap_id": "AR-G1",
+          "current_status": "open_narrowed",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "AR-G2",
+          "current_status": "open",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "AR-G3",
+          "current_status": "open",
+          "substantive_gap_closed": false
+        }
+      ],
+      "retained_source_limits": [
+        {
+          "source_id": "AR-S1",
+          "edition": {
+            "meeting_date": "2026-10-12",
+            "item": "CM13.5",
+            "subsequent_confirmation_verified": false
+          },
+          "access_status": "official_published_minutes_html_and_embedded_item_pdf_read",
+          "visual_status": "complete_one_page_item_pdf_visually_inspected_in_browser",
+          "limits": [
+            "Published minutes observed two days after meeting; later confirmation, corrections and consolidated instrument not verified.",
+            "The adopted reporting range does not separately repeat a GST basis.",
+            "No source bytes or councillor/CEO holder names retained."
+          ]
+        },
+        {
+          "source_id": "AR-S2",
+          "edition": {
+            "meeting_date": "2026-09-14",
+            "item": "CM13.7",
+            "attachment_edition_verified": false
+          },
+          "access_status": "official_published_minutes_html_read",
+          "visual_status": "not_required_html_text_source",
+          "limits": [
+            "The motion names a newly appointed CEO; name deliberately not retained and no holder/appointment verification undertaken.",
+            "Referenced instrument and September agenda attachment not inspected in this round.",
+            "Interim reporting requirement is described as source wording; no email or other outreach sent."
+          ]
+        },
+        {
+          "source_id": "AR-S3",
+          "edition": {
+            "index_observation_date": "2026-10-14",
+            "document_effect_dates_verified": false
+          },
+          "access_status": "official_html_index_and_selected_links_read",
+          "visual_status": "not_required_html_text_source",
+          "limits": [
+            "Publisher description calls delegations current, but does not establish incorporation of September/October 2026 decisions.",
+            "An index title, download size and numeric identifier are not proof of the contents, adoption, currency or byte identity of a document."
+          ]
+        },
+        {
+          "source_id": "AR-S4",
+          "edition": {
+            "publication_date": null,
+            "effective_date": null
+          },
+          "access_status": "official_html_landing_read_download_body_unrecovered",
+          "visual_status": "not_required_html_text_source",
+          "limits": [
+            "Actual linked RecordURI route failed in web retrieval and browser navigation timed out.",
+            "The earlier DocumentViewer.aspx?DocID=3315025 route is not assumed byte-identical merely because the number matches.",
+            "Old procurement-policy landing now returns Page not found; that is not evidence of repeal or replacement adoption."
+          ]
+        },
+        {
+          "source_id": "AR-S5",
+          "edition": {
+            "label": "June 2022",
+            "document_id": "DOC22/125025",
+            "draft_public_exhibition": true,
+            "adoption_verified": false
+          },
+          "access_status": "pdf_text_read_selected_clauses_only",
+          "visual_status": "text_only_no_reliable_page_pixels_returned",
+          "limits": [
+            "Filename marks this as draft/public exhibition although its internal control table uses adopted wording; no independent adoption conclusion.",
+            "References to the Procurement Manual and delegation register are leads, not those documents or operative grants.",
+            "References to the 2005 Regulation are preserved as draft text, not a current legal conclusion.",
+            "Not a substitute for the unread linked policy or a source of current amounts."
+          ]
+        },
+        {
+          "source_id": "AR-S6",
+          "edition": {
+            "index_label_adopted": "2024-12-09",
+            "final_copy_edition_verified": false
+          },
+          "access_status": "link_reobserved_body_not_retried_after_prior_failed_routes",
+          "visual_status": "unavailable_not_visually_verified",
+          "limits": [
+            "Earlier failed retrievals preserved in AR-PRIOR; not reclassified as a fresh successful read.",
+            "Full final instrument, signatures, updates and byte comparison with DOC24/266857 remain unresolved."
+          ]
+        }
+      ],
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "continuity_queue_applied": false,
+      "global_holds_released": []
+    }
+  ],
+  "prior_research_updates": [
+    {
+      "prior_decision_id": "ALF1",
+      "prior_acceptance_ref": {
+        "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+        "pointer": "/rows/1"
+      },
+      "prior_scope_snapshot": "Accept a clause-limited historical research description linking the published 9 December 2024 CM13.11 adoption to DOC24/266857, including the CEO role's explicit section 334 correspondence, qualified grant, AUD 1,000,000 GST-inclusive tender acceptance ceiling, notification condition and effective-from-resolution wording. Do not apply a canonical identity merge, current authority interval or unrestricted expenditure/signature power.",
+      "accepted_followup_ids": [
+        "AR1"
+      ],
+      "current_research_status": "historical_2024_scope_retained_later_decisions_accepted_currentness_unresolved",
+      "current_treatment": "Retain ALF1's accepted December 2024 adoption and selected AUD 1 million GST-inclusive terms as historical. AR1 supplements it with the September–October 2026 published decision sequence, including the carried AUD 750,000 motion and lost AUD 1 million alternative. It does not certify a consolidated current grant, the full operative interval or survival/revocation of every earlier condition.",
+      "canonical_applied": false
+    },
+    {
+      "prior_decision_id": "ALF2",
+      "prior_acceptance_ref": {
+        "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+        "pointer": "/rows/2"
+      },
+      "prior_scope_snapshot": "Retain the remaining Albury gaps while marking only the published 2024 adoption decision and attached selected CEO clauses as newly evidenced. Keep the 2023 Melrose Park award at reported-exercise status and retain policy, subdelegation, final-copy, temporal and identity-history gaps.",
+      "accepted_followup_ids": [
+        "AS1",
+        "AT1",
+        "AE1",
+        "AR1"
+      ],
+      "current_research_status": "earlier_gaps_narrowed_selected_decisions_verified_operational_chain_unresolved",
+      "current_treatment": "Supersede only the earlier research treatment of the 2023 delegation and Melrose decision as unread or project-reported: AT1 now accepts published Council decisions and report-level assessment. Retain Council decision versus CEO exercise, contract execution, staff grants, final instruments, policy body, source discrepancies, payment and compliance distinctions. AS1 accepts process descriptions only; AE1 narrows selected legal-edition checks; AR1 adds later decisions and corrects the policy route. Earlier source observations remain frozen.",
+      "canonical_applied": false
+    },
+    {
+      "prior_decision_id": "LGL1",
+      "prior_acceptance_ref": {
+        "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+        "pointer": "/rows/3"
+      },
+      "prior_scope_snapshot": "Accept the source-scoped statutory distinction between tender requirements, council delegation, general-manager subdelegation, procedural capacities and actual execution. Narrow al-gap-3 to the remaining historical Act edition alignment, 2023/current regulation and amendment/threshold checks; do not certify historical or current Albury compliance, authority exercise or legal identity.",
+      "accepted_followup_ids": [
+        "AE1"
+      ],
+      "current_research_status": "selected_2023_editions_and_conditional_amount_accepted_residual_checks_retained",
+      "current_treatment": "Retain LGL1's statutory, delegation, procedure and execution distinctions. AE1 narrows the selected 2023 Act/regulation alignment gap and accepts the conditional section 170A amount as read in the 2023 and date-covering 2024 texts. Retain 2024 Act, latest regulation and 2024 regulation start-label discrepancies, relevant amendment/commencement/repeal-postponement checks, exception completeness and transaction eligibility. No current-law or compliance certificate follows.",
+      "canonical_applied": false
+    }
+  ],
+  "prior_gap_updates": [
+    {
+      "prior_gap_id": "alf-gap-1",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+        "pointer": "/rows/2/source_gaps_snapshot/0"
+      },
+      "accepted_followup_ids": [
+        "AR1"
+      ],
+      "current_status": "supplemented_by_accepted_later_decisions_final_copy_interval_unresolved",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "alf-gap-2",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+        "pointer": "/rows/2/source_gaps_snapshot/1"
+      },
+      "accepted_followup_ids": [
+        "AS1",
+        "AT1"
+      ],
+      "current_status": "process_evidence_accepted_staff_grants_and_designations_unresolved",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "alf-gap-3",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+        "pointer": "/rows/2/source_gaps_snapshot/2"
+      },
+      "accepted_followup_ids": [
+        "AE1"
+      ],
+      "current_status": "narrowed_selected_2023_editions_residual_legal_checks_unresolved",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "alf-gap-4",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+        "pointer": "/rows/2/source_gaps_snapshot/3"
+      },
+      "accepted_followup_ids": [
+        "AT1"
+      ],
+      "current_status": "published_decisions_and_assessment_accepted_execution_unresolved",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "alf-gap-5",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+        "pointer": "/rows/2/source_gaps_snapshot/4"
+      },
+      "accepted_followup_ids": [
+        "AS1",
+        "AR1"
+      ],
+      "current_status": "route_corrected_and_manual_referenced_policy_body_edition_unresolved",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "alf-gap-6",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+        "pointer": "/rows/2/source_gaps_snapshot/5"
+      },
+      "accepted_followup_ids": [],
+      "current_status": "unchanged_title_identity_history_unresolved",
+      "substantive_gap_closed": false
+    }
+  ],
+  "retained_global_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "remaining_pending_decisions_in_this_package": [],
+  "operational_authority_chain_complete": false,
+  "current_authority_certified": false,
+  "catalogue_description_count": 675,
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_identity_changed": false,
+    "continuity_queue_changed": false,
+    "database_writes": false,
+    "holder_records_added": 0,
+    "source_archive_added": false,
+    "outreach": false,
+    "mcp_deployed": false,
+    "global_holds_released": []
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "format_version": "0.1.0",
+  "record_kind": "reference_only_successor_research",
+  "recorded_on": "2026-10-05",
+  "predecessor": "../redcliffe-feasibility.2026-10-05",
+  "scope_inherited": true,
+  "completion": "bounded_public_search_complete_with_access_and_evidence_limits",
+  "controls": {
+    "canonical_import_allowed": false,
+    "staging_import_allowed": false,
+    "source_archiving_allowed": false,
+    "external_contact_allowed": false,
+    "account_creation_allowed": false,
+    "application_changes_allowed": false,
+    "mcp_deployment_allowed": false
+  },
+  "counts": {
+    "selected_source_references": 10,
+    "same_url_reinspections": 4,
+    "new_source_urls": 6,
+    "findings": 8,
+    "gap_updates": 10,
+    "new_award_events": 0,
+    "source_bytes_persisted": 0,
+    "canonical_records_created": 0,
+    "staging_records_created": 0
+  },
+  "inspection": {
+    "source_bytes_downloaded_into_memory": true,
+    "source_bytes_persisted": 0,
+    "full_text_copies_retained": false,
+    "docx_reading": "Official linked DOCX companions fetched with urllib into BytesIO, then selected OOXML body paragraphs inspected. Paragraph locators are zero-based over descendant w:p elements in word/document.xml, including table cells. No files created; text/date blocks inspected without rendering.",
+    "visual_verification_completed": false,
+    "pdf_docx_equivalence_verified": false,
+    "all_documents_read_in_full": false,
+    "source_reuse_cleared": false
+  },
+  "sources": [
+    {
+      "publication_date": null,
+      "accessed_on": "2026-10-05",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false,
+      "snapshot_sha256": null,
+      "id": "r01",
+      "title": "Official agreement index",
+      "url": "https://federalfinancialrelations.gov.au/agreements/mental-health-suicide-prevention-agreement",
+      "predecessor_source_id": null,
+      "disposition": "used_for_findings",
+      "access_state": "html_read",
+      "inspection_extent": "Queensland rows in current and superseded sections; PDF and DOCX targets.",
+      "limits": "Live index observation, not a historical publication record."
+    },
+    {
+      "publication_date": null,
+      "accessed_on": "2026-10-05",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false,
+      "snapshot_sha256": null,
+      "id": "r02",
+      "title": "Queensland bilateral schedule listed as superseded",
+      "url": "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2022-04/nmh_sp_bilateral_agreement_qld.docx",
+      "predecessor_source_id": null,
+      "disposition": "used_for_findings",
+      "access_state": "docx_selected_text_read_in_memory",
+      "inspection_extent": "In-memory OOXML body paragraphs: 0–46, 87–138 and 750–774 read; other keyword-selected passages. Locators use headings, not rendered page or automatic clause numbers.",
+      "limits": "Selected text only. Signature images, annex tables and PDF equivalence not verified. URL directory is not an execution date.",
+      "companion_predecessor_source_id": "s12",
+      "companion_pdf_url": "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2022-04/nmh_sp_bilateral_agreement_qld.pdf",
+      "total_body_paragraphs": 775
+    },
+    {
+      "publication_date": null,
+      "accessed_on": "2026-10-05",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false,
+      "snapshot_sha256": null,
+      "id": "r03",
+      "title": "Queensland bilateral schedule listed as current",
+      "url": "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2026-04/nmh_sp_bilateral_agreement_qld.docx",
+      "predecessor_source_id": null,
+      "disposition": "used_for_findings",
+      "access_state": "docx_selected_text_read_in_memory",
+      "inspection_extent": "In-memory OOXML body paragraphs: 0–10, 87–136 and 820–840 read; other keyword-selected passages. Term and adult-network headings.",
+      "limits": "No execution date verified; extracted signature dates are placeholders. No retrospective application or PDF equivalence established.",
+      "companion_pdf_url": "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2026-04/nmh_sp_bilateral_agreement_qld.pdf",
+      "total_body_paragraphs": 841
+    },
+    {
+      "publication_date": null,
+      "accessed_on": "2026-10-05",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false,
+      "snapshot_sha256": null,
+      "id": "r04",
+      "title": "PHN tenders page",
+      "url": "https://brisbanenorthphn.org.au/about/tenders",
+      "predecessor_source_id": "s09",
+      "disposition": "used_for_findings",
+      "access_state": "html_read",
+      "inspection_extent": "TenderLink link followed to registered-provider login.",
+      "limits": "General route, not original tender attachments."
+    },
+    {
+      "publication_date": null,
+      "accessed_on": "2026-10-05",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false,
+      "snapshot_sha256": null,
+      "id": "r05",
+      "title": "PHN TenderLink login",
+      "url": "https://portal.tenderlink.com/brisbanenorthphn/login?ReturnUrl=%2Fbrisbanenorthphn%2F",
+      "predecessor_source_id": null,
+      "disposition": "used_for_findings",
+      "access_state": "html_read",
+      "inspection_extent": "Registration and login instructions; no login or submission.",
+      "limits": "Observed access gate on this route; not proof that all public copies are unavailable."
+    },
+    {
+      "publication_date": "2024-10-18",
+      "accessed_on": "2026-10-05",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false,
+      "snapshot_sha256": null,
+      "id": "r06",
+      "title": "Redcliffe tender secondary listing",
+      "url": "https://www.australiantenders.com.au/tenders/570242/redcliffe-medicare-mental-health-centre-tender",
+      "predecessor_source_id": "s16",
+      "disposition": "used_for_findings",
+      "access_state": "html_read",
+      "inspection_extent": "Displayed publication, closing date and intended service commencement in listing body.",
+      "limits": "Secondary copy only. Original invitation and attachments not obtained; listing dates are not contractual dates.",
+      "publication_date_status": "displayed_by_secondary_listing"
+    },
+    {
+      "publication_date": null,
+      "accessed_on": "2026-10-05",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false,
+      "snapshot_sha256": null,
+      "id": "r07",
+      "title": "PHN bilateral program activity summary",
+      "url": "https://brisbanenorthphn.org.au/uploads/downloads/Reports-and-Plans/NAB-ASV_FINAL.pdf",
+      "predecessor_source_id": "s19",
+      "disposition": "used_for_findings",
+      "access_state": "pdf_selected_text_read_visual_unavailable",
+      "inspection_extent": "Extracted text of activity NAB-H2H–3200, printed pages 1–8; oversight p3, funding p4, consultation pp5–6, dates p6, procurement p7, status p8.",
+      "limits": "Publication/revision date unknown. Submitted regional plan, not executed Redcliffe terms. No inspectable screenshot returned."
+    },
+    {
+      "publication_date": null,
+      "accessed_on": "2026-10-05",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false,
+      "snapshot_sha256": null,
+      "id": "r08",
+      "title": "Communify impact report 2024–25",
+      "url": "https://communify.org.au/wp-content/uploads/2025/12/C-Impact-Report-2024_25_WEB.pdf",
+      "predecessor_source_id": null,
+      "disposition": "used_for_findings",
+      "access_state": "pdf_selected_text_read_visual_unavailable",
+      "inspection_extent": "Printed pp7–8 and 11–12 award references; pp41–42 organisation-level reporting context.",
+      "limits": "Reporting period is not publication date. Other programs' counts excluded; no Redcliffe contract or payment schedule established."
+    },
+    {
+      "publication_date": null,
+      "accessed_on": "2026-10-05",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false,
+      "snapshot_sha256": null,
+      "id": "r09",
+      "title": "Communify ACNC 2025 statement lead",
+      "url": "https://www.acnc.gov.au/charity/charities/0c558a6a-38af-e811-a960-000d3ad24282/documents/045850d1-b2fc-f011-8406-7ced8d33f418",
+      "predecessor_source_id": null,
+      "disposition": "lead_only",
+      "access_state": "html_shell_only",
+      "inspection_extent": "Page title reached; statement fields unavailable in retrieved HTML.",
+      "limits": "No substantive financial or identity finding drawn."
+    },
+    {
+      "publication_date": null,
+      "accessed_on": "2026-10-05",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false,
+      "snapshot_sha256": null,
+      "id": "r10",
+      "title": "TenderLink social services category lead",
+      "url": "https://illion.tenderlink.com/tenders/social-services/?subcategory=social-services-%3E-consultancy---social-services",
+      "predecessor_source_id": "s15",
+      "disposition": "lead_only",
+      "access_state": "html_shell_with_search_only_tender_row",
+      "inspection_extent": "Search excerpt showed candidate identifier BNPHN-1110769; opened HTML did not expose the row.",
+      "limits": "Identifier remains unverified discovery lead, not original tender proof."
+    }
+  ],
+  "findings": [
+    {
+      "id": "a01",
+      "claim": "The official index separately lists current and superseded Queensland schedules.",
+      "source_ids": [
+        "r01"
+      ],
+      "locator": "Queensland current and superseded rows.",
+      "limit": "Status observed on research date; old instrument remains relevant to historical research.",
+      "review_state": "local_research_not_canonical",
+      "causal_influence_established": false,
+      "date": "2026-10-05",
+      "date_role": "index_observed_on"
+    },
+    {
+      "id": "a02",
+      "claim": "The older text commits both governments to contributing directly to PHNs for adult-centre commissioning, with shared governance arrangements. Commonwealth establishment funding is distinct from 50:50 operating commitments for specified centres and satellites. Data and evaluation provisions set program-level expectations.",
+      "source_ids": [
+        "r02"
+      ],
+      "locator": "r02: Adult Mental Health Centre and Satellite Network, zero-based OOXML extraction indices 112–138; Data and Evaluation 98–103; Governance 87–93. Extraction indices are not clause or page numbers.",
+      "limit": "No Redcliffe allocation, actual payment or provider remedy established. The 50:50 program rule cannot split the centre's announced amount.",
+      "review_state": "local_research_not_canonical",
+      "causal_influence_established": false,
+      "evidence_level": "program_commitment",
+      "centre_government_split": null,
+      "actual_payments": null
+    },
+    {
+      "id": "a03",
+      "claim": "The current text says the prior version took effect on 31 March 2022 and that this version supersedes it. Current commencement remains unverified. It expects expiry on 30 June 2027 and retains direct-to-PHN funding for 12 co-funded centres; the older text expected expiry on 30 June 2026.",
+      "source_ids": [
+        "r02",
+        "r03"
+      ],
+      "locator": "Term of the Agreement: r02 and r03 zero-based OOXML extraction index 6; r03 adult-network section indices 111–136. Extraction indices are not clause or page numbers.",
+      "limit": "Current execution and effective dates remain unverified. Neither extracted body names Redcliffe; this does not exclude images or external schedules. Do not backdate current terms.",
+      "review_state": "local_research_not_canonical",
+      "causal_influence_established": false,
+      "previous_version_effective_date": "2022-03-31",
+      "current_expected_expiry": "2027-06-30",
+      "old_expected_expiry": "2026-06-30",
+      "current_execution_date": null,
+      "current_effective_date": null,
+      "retroactive_application_established": false
+    },
+    {
+      "id": "a04",
+      "claim": "Following the official PHN tender link reached a registered-provider login.",
+      "source_ids": [
+        "r04",
+        "r05"
+      ],
+      "locator": "TenderLink link and destination login instructions.",
+      "limit": "No account created or login attempted. This is an access limitation of the observed route only.",
+      "review_state": "local_research_not_canonical",
+      "causal_influence_established": false,
+      "access_boundary": "registered_provider_portal"
+    },
+    {
+      "id": "a05",
+      "claim": "The secondary listing displays publication on 18 October 2024, closure on 22 November 2024, and intended service delivery from 1 July 2025.",
+      "source_ids": [
+        "r06"
+      ],
+      "locator": "Listing date fields and description.",
+      "limit": "Only closure is also supported by the predecessor's official register. Intended commencement is neither a binding deadline nor first service; no contractual delay can be calculated.",
+      "review_state": "local_research_not_canonical",
+      "causal_influence_established": false,
+      "secondary_publication_date": "2024-10-18",
+      "secondary_closing_date": "2024-11-22",
+      "secondary_intended_delivery_date": "2025-07-01",
+      "contractual_start_date": null,
+      "actual_first_service_date": null,
+      "contractual_delay_established": false
+    },
+    {
+      "id": "a06",
+      "claim": "The regional plan describes PHN oversight, performance improvement and data reporting. Activity dates are 15 December 2024 to 29 June 2026; service-delivery dates are blank.",
+      "source_ids": [
+        "r07"
+      ],
+      "locator": "NAB-H2H–3200, printed pp3, 6–8.",
+      "limit": "Submitted plan, not contracted obligations or provider term. Its combined procurement checkbox must be reconciled with the separate Redcliffe tender; regional expenditure is not centre spending.",
+      "review_state": "local_research_not_canonical",
+      "causal_influence_established": false,
+      "evidence_level": "regional_plan",
+      "contractual_obligations_verified": false
+    },
+    {
+      "id": "a07",
+      "claim": "PHN reports Redcliffe co-design workshops and stakeholder interviews led by Meld Studios.",
+      "source_ids": [
+        "r07"
+      ],
+      "locator": "NAB-H2H–3200, Consultation, printed pp5–6.",
+      "limit": "Reported participation, not independently verified attendance, representativeness or demonstrated influence. Relationship to September's invitation is unresolved.",
+      "review_state": "local_research_not_canonical",
+      "causal_influence_established": false,
+      "evidence_level": "commissioner_reported_activity",
+      "participant_denominator": null
+    },
+    {
+      "id": "a08",
+      "claim": "Communify's report also identifies its Redcliffe service award.",
+      "source_ids": [
+        "r08"
+      ],
+      "locator": "Printed pp7–8 and 11–12.",
+      "limit": "Provider corroboration of the existing award, not a new award, exact decision date, contract value or delivery evidence.",
+      "review_state": "local_research_not_canonical",
+      "causal_influence_established": false
+    }
+  ],
+  "gap_updates": [
+    {
+      "predecessor_gap_id": "g01",
+      "status": "open",
+      "update": "No centre-specific grant schedule or actual transfer record found."
+    },
+    {
+      "predecessor_gap_id": "g02",
+      "status": "open_access_limited",
+      "update": "Secondary listing inspected; original attachments, approval date and delegate still missing."
+    },
+    {
+      "predecessor_gap_id": "g03",
+      "status": "open",
+      "update": "No executed provider agreement or public contract schedule found."
+    },
+    {
+      "predecessor_gap_id": "g04",
+      "status": "open",
+      "update": "No precise first-service or centre-specific activity record established."
+    },
+    {
+      "predecessor_gap_id": "g05",
+      "status": "narrowed_not_closed",
+      "update": "Commissioner reports co-design; participant records and decision response remain missing."
+    },
+    {
+      "predecessor_gap_id": "g06",
+      "status": "open",
+      "update": "No archival clearance granted or inferred."
+    },
+    {
+      "predecessor_gap_id": "g07",
+      "status": "open",
+      "update": "DOCX text improves substantive access; source visual checks remain incomplete."
+    },
+    {
+      "predecessor_gap_id": "g08",
+      "status": "open",
+      "update": "Source-local identities only; registry fields not substantively retrieved."
+    },
+    {
+      "predecessor_gap_id": "g09",
+      "status": "narrowed_not_closed",
+      "update": "Program route read; applicable version and Redcliffe attachment still unverified."
+    },
+    {
+      "predecessor_gap_id": "g10",
+      "status": "open",
+      "update": "No evaluation or measured causal effect established."
+    }
+  ],
+  "question_updates": [
+    {
+      "id": "q1",
+      "status": "partial",
+      "finding_ids": [
+        "a02",
+        "a03",
+        "a04"
+      ],
+      "gap_ids": [
+        "g01",
+        "g02",
+        "g09"
+      ],
+      "answer": "Program commitments now readable; the Redcliffe approval and delegation instruments remain missing."
+    },
+    {
+      "id": "q2",
+      "status": "partial",
+      "finding_ids": [
+        "a02",
+        "a06"
+      ],
+      "gap_ids": [
+        "g01",
+        "g03"
+      ],
+      "answer": "Intended funding route better supported; centre-specific transfers and contractual leverage remain unknown."
+    },
+    {
+      "id": "q3",
+      "status": "partial",
+      "finding_ids": [
+        "a07"
+      ],
+      "gap_ids": [
+        "g05"
+      ],
+      "answer": "Commissioner reports a participation process; attendance, coverage and influence remain unverified."
+    },
+    {
+      "id": "q4",
+      "status": "partial",
+      "finding_ids": [
+        "a05",
+        "a08"
+      ],
+      "gap_ids": [
+        "g02",
+        "g04"
+      ],
+      "answer": "Additional chronology and provider corroboration, without a new award event or delay claim."
+    },
+    {
+      "id": "q5",
+      "status": "partial",
+      "finding_ids": [
+        "a02",
+        "a06"
+      ],
+      "gap_ids": [
+        "g03",
+        "g09",
+        "g10"
+      ],
+      "answer": "Funding and commissioning remain the candidate mechanisms; no causal effect or dependence established."
+    },
+    {
+      "id": "q6",
+      "status": "partial",
+      "finding_ids": [
+        "a01",
+        "a03",
+        "a04"
+      ],
+      "gap_ids": [
+        "g06",
+        "g07",
+        "g08"
+      ],
+      "answer": "Version and access limits documented; exact historical application, visual inspection and identities remain open."
+    }
+  ],
+  "search_log": [
+    {
+      "family": "original_tender",
+      "outcome": "Official link followed to login; secondary listing read. Category-row identifier remains discovery-only.",
+      "source_ids": [
+        "r04",
+        "r05",
+        "r06",
+        "r10"
+      ]
+    },
+    {
+      "family": "bilateral_terms",
+      "outcome": "PDF text unavailable and DOCX unsupported by web reader. Initial in-memory fetch hit sandbox DNS restriction; approved public-network retry succeeded for both DOCX versions. No files saved.",
+      "source_ids": [
+        "r01",
+        "r02",
+        "r03"
+      ]
+    },
+    {
+      "family": "provider_contract",
+      "outcome": "Focused official-site and provider searches plus plan, impact report and ACNC inspection did not locate executed Redcliffe terms. Search is bounded, not proof of non-publication.",
+      "source_ids": [
+        "r07",
+        "r08",
+        "r09"
+      ]
+    },
+    {
+      "family": "excluded_control",
+      "url": "https://brisbanenorthphn.org.au/web/uploads/downloads/Reports-and-Plans/Final-PMHC-AWP-24_25-27_28.pdf",
+      "outcome": "Targeted text search only. Navigation and Safe Space material not treated as Redcliffe centre contract evidence; not selected as a finding source."
+    }
+  ],
+  "acquisition_priorities": [
+    {
+      "id": "d1",
+      "documents": "Original Redcliffe invitation, service specification and addenda; award/approval record.",
+      "needed_for": [
+        "g02"
+      ],
+      "route": "User-assisted retrieval through an existing authorized portal account, or a separately authorized enquiry."
+    },
+    {
+      "id": "d2",
+      "documents": "Centre-specific government-to-PHN funding schedules, amendments and public transaction records.",
+      "needed_for": [
+        "g01",
+        "g09"
+      ],
+      "route": "Seek from identified funders/commissioner only after enquiry approval. Establish execution and historical application."
+    },
+    {
+      "id": "d3",
+      "documents": "Executed PHN-to-Communify agreement or publishable schedule, including term, value, outputs, reporting, variations and remedies.",
+      "needed_for": [
+        "g03"
+      ],
+      "route": "Separately authorized request to PHN/provider; accept redacted or public summaries with limits."
+    },
+    {
+      "id": "d4",
+      "documents": "Co-design report and decision response, plus aggregated centre-specific commencement/activity reporting.",
+      "needed_for": [
+        "g04",
+        "g05",
+        "g10"
+      ],
+      "route": "Separately authorized request; no patient records or unnecessary participant identifiers."
+    }
+  ],
+  "stopping_rule": "Do not repeat the same public searches without a new lead. Continue modelling only as a labelled local trial, or seek user-assisted documents / approval for a targeted enquiry. Do not imply unavailable documents do not exist.",
+  "review": {
+    "independent_human_review": false,
+    "blind_double_coding": false,
+    "p_signoff": false,
+    "phase_4_exit": false
+  }
+}

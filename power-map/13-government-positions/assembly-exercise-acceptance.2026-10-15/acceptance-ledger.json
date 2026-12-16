@@ -1,0 +1,567 @@
+{
+  "document_type": "accepted_assembly_exercise_research_ledger",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-15",
+  "approval_actor": "user",
+  "user_instruction": "approved",
+  "approval_path": "approval.json",
+  "status": "accepted_research_only_not_applied_to_catalogue_or_canonical_data",
+  "rows": [
+    {
+      "decision_id": "PE1",
+      "study_ref": {
+        "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/tabling/findings.json",
+        "sha256": "f950a45831283598277768117e5d6a608ede4f27c461e551ca4f203b2b0dfd56",
+        "pointer": "/recommendations/0"
+      },
+      "status": "accepted_bounded_research",
+      "user_decision": "accepted",
+      "approval_actor": "user",
+      "recorded_on": "2026-10-15",
+      "accepted_scope": "Accept a source-bounded House-record observation that the committee Chair tabled report 4/58 concerning Ku-ring-gai Council on 6 August 2026 and that the listed reports were ordered to be printed, as recorded in Votes and Proceedings No. 173, proof edition, item 7(2). Narrow the prior independent-tabling-record gap, while retaining the proof-edition qualification and all other unverified stages of the no-further-action case.",
+      "research_status": "accepted_proof_house_record_other_stages_unresolved",
+      "source_unresolved_snapshot": [
+        "No corrected or final replacement edition has been established; preserve the visible PROOF qualification.",
+        "The original submission, referral letter and deliberative meeting minutes have not been independently examined.",
+        "This no-further-action case does not establish an agreed reply's publication or a truth finding."
+      ],
+      "retained_unresolved": [
+        "No corrected or final replacement edition has been established; preserve the visible PROOF qualification.",
+        "The original submission, referral letter and deliberative meeting minutes have not been independently examined.",
+        "This no-further-action case does not establish an agreed reply's publication or a truth finding."
+      ],
+      "reconsideration_trigger": "An authoritative corrected or replacement House record, or a newly readable matching public stage record that materially changes the event match; a separate matched authorisation and Hansard entry would be required to establish a publication branch.",
+      "source_gaps_snapshot": [
+        {
+          "id": "PE1-G1",
+          "question": "Does an authoritative corrected or replacement edition alter item 7?",
+          "status": "not_established",
+          "next_evidence": "Official final or correction record linked to Votes and Proceedings No. 173, 6 August 2026.",
+          "limits": "The absence of a final edition from this bounded retrieval is not proof that none exists."
+        },
+        {
+          "id": "PE1-G2",
+          "question": "Can remaining stages be independently matched without obtaining private material?",
+          "status": "retained_from_PA4_except_tabling_narrowed",
+          "next_evidence": "Public referral or deliberative record for inquiry 3209; publication requires a separate appropriately matched case and House/Hansard evidence.",
+          "limits": "No private submission, outreach, holder collection or disputed-allegation research authorised."
+        }
+      ],
+      "gap_dispositions": [
+        {
+          "gap_id": "PE1-G1",
+          "current_status": "not_established",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "PE1-G2",
+          "current_status": "retained_from_PA4_except_tabling_narrowed",
+          "substantive_gap_closed": false
+        }
+      ],
+      "retained_source_limits": [
+        {
+          "source_id": "pe1-s01",
+          "edition": "Mutable official index, year 2026 filter",
+          "access_status": "read",
+          "visual_status": "not_required_html",
+          "limits": "Index identifies the document and visible retrieval route; the substantive tabling finding rests on the PDF item, not this metadata. No comprehensive later corrections search."
+        },
+        {
+          "source_id": "pe1-s02",
+          "edition": "Thursday 6 August 2026, first session of the fifty-eighth Parliament; cover visibly marked PROOF",
+          "access_status": "read_public_pdf_after_web_reader_failure",
+          "visual_status": "complete_relevant_pages_rendered_and_inspected",
+          "limits": "The source is a proof edition, not a certified final or correction-free record. Item 7 records tabling and an order to print; it does not establish adoption of report reasoning, truth of disputed statements, or an agreed reply's publication in Hansard. Names on the source page are not retained as research holders."
+        },
+        {
+          "source_id": "pe1-s03",
+          "edition": "Official inquiry page as returned by web reader; page includes a September 2026 cached calendar",
+          "access_status": "read",
+          "visual_status": "not_required_html",
+          "limits": "Historical inquiry metadata; the page's incidental calendar is not the observation date or evidence of present status. Tabling metadata is corroborated separately by the House proof record."
+        },
+        {
+          "source_id": "pe1-s04",
+          "edition": "Report 4/58, August 2026",
+          "access_status": "read_identity_page_and_hash_compared",
+          "visual_status": "complete_cover_rendered_and_inspected",
+          "limits": "This turn inspected the report identity page, not a fresh audit of its substantive account. The accepted no-further-action description remains bound to pe1-prior-review. No original submission, referral letter, allegations or holder assignments added."
+        }
+      ],
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "continuity_queue_applied": false,
+      "global_holds_released": []
+    },
+    {
+      "decision_id": "PE2",
+      "study_ref": {
+        "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/publication/findings.json",
+        "sha256": "bf993f7f162e848e420514ef4ce4c73db79bf703b1de6ca8a535581c594d1deb",
+        "pointer": "/recommendations/0"
+      },
+      "status": "accepted_bounded_research",
+      "user_decision": "accepted",
+      "approval_actor": "user",
+      "recorded_on": "2026-10-15",
+      "accepted_scope": "Accept the Assembly's historical account of publication of the Champion Homes reply within report 5/56, together with the directly matched Newcastle no-further-action report and House printing order as a counterexample; retain the independently matched publication chain, a 58th Parliament publication case and Speaker-to-Hansard incorporation as gaps.",
+      "research_status": "accepted_historical_publication_account_direct_chain_unresolved",
+      "source_unresolved_snapshot": [
+        "Complete Champion Homes report 5/56 and appendix not inspected",
+        "Votes and Proceedings 13 September 2016 page 846 not independently inspected",
+        "No distinct House adoption of agreed reply terms or Speaker-to-Hansard output verified",
+        "No publication case under the 58th Parliament's 2023 resolution established",
+        "Later rule amendments not exhaustively surveyed"
+      ],
+      "retained_unresolved": [
+        "Complete Champion Homes report 5/56 and appendix not inspected",
+        "Votes and Proceedings 13 September 2016 page 846 not independently inspected",
+        "No distinct House adoption of agreed reply terms or Speaker-to-Hansard output verified",
+        "No publication case under the 58th Parliament's 2023 resolution established",
+        "Later rule amendments not exhaustively surveyed"
+      ],
+      "reconsideration_trigger": "Readable public full report and appendix matched by title, number and date to the actual House publication/printing record; or a separately matched report and Speaker Hansard incorporation, with its governing edition identified.",
+      "source_gaps_snapshot": [
+        {
+          "id": "PEP-G1",
+          "status": "retained_unresolved",
+          "question": "Can the historical publication account be raised to a directly matched report-to-House-order chain?",
+          "next_evidence": "Full report 5/56, including Appendix One, and Votes and Proceedings 13 September 2016 page 846; retain the distinction between printing and specific reply adoption."
+        },
+        {
+          "id": "PEP-G2",
+          "status": "retained_unresolved",
+          "question": "Can the 58th Parliament publication or Speaker-to-Hansard branch be observed?",
+          "next_evidence": "A public institutional case whose actual outcome exercises that branch, matched to a report and publication or Hansard record; Newcastle is not such a case."
+        },
+        {
+          "id": "PEP-G3",
+          "status": "retained_unresolved",
+          "question": "Does the Newcastle index's referral date match the event described in its report?",
+          "next_evidence": "Public dated referral record or publisher clarification: index says referred 7 August 2023, while report paragraph 1.2 recounts a 20 June notification that the submission had been referred. No silent reconciliation."
+        }
+      ],
+      "gap_dispositions": [
+        {
+          "gap_id": "PEP-G1",
+          "current_status": "retained_unresolved",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "PEP-G2",
+          "current_status": "retained_unresolved",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "PEP-G3",
+          "current_status": "retained_unresolved",
+          "substantive_gap_closed": false
+        }
+      ],
+      "retained_source_limits": [
+        {
+          "source_id": "pep-s01",
+          "edition": "Mutable official index for 2023 inquiry",
+          "access_status": "read",
+          "visual_status": "not_required_html",
+          "limits": "Index records referral 7 August 2023 and report tabling 10 October 2023; referral metadata is not silently substituted for the report's account of a 20 June 2023 referral notification."
+        },
+        {
+          "source_id": "pep-s02",
+          "edition": "Report 1/58, October 2023",
+          "access_status": "read_via_ordinary_public_browser_download",
+          "visual_status": "complete_relevant_page_rendered_and_inspected",
+          "limits": "Report account of proceedings, not underlying submission, referral correspondence or committee minutes. Names, allegations and response details excluded. No source bytes copied into the project."
+        },
+        {
+          "source_id": "pep-s03",
+          "edition": "Corrected file; 10 October 2023, first session of the 58th Parliament",
+          "access_status": "read_web_extracted_pdf_text",
+          "visual_status": "text_only_screenshot_cache_miss",
+          "limits": "Confirms matching report tabling and order to print, not adoption of a reply or Speaker incorporation into Hansard."
+        },
+        {
+          "source_id": "pep-s04",
+          "edition": "56th Parliament, first session; 13-22 September 2016",
+          "access_status": "read_web_extracted_pdf_text",
+          "visual_status": "text_only_screenshot_cache_miss",
+          "limits": "Institutional procedural account, not the full committee report or the independently inspected Votes and Proceedings of 13 September 2016. Its cited procedure was adopted 15 September 2015; no rule continuity to 2023 or 2026 inferred."
+        },
+        {
+          "source_id": "pep-lead01",
+          "edition": "Report 5/56, September 2016",
+          "access_status": "full_file_unread_web_inaccessible_and_public_download_403",
+          "visual_status": "not_verified",
+          "limits": "Lead only, not used to settle a finding. Appendix One and complete report not read; no repeated access attempts after 403."
+        },
+        {
+          "source_id": "pep-lead02",
+          "edition": "Historical date lookup attempt",
+          "access_status": "inaccessible_via_web_reader",
+          "visual_status": "not_verified",
+          "limits": "No 2016 House order read from this route. Digest citation to Votes and Proceedings page 846 remains a retrieval target."
+        }
+      ],
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "continuity_queue_applied": false,
+      "global_holds_released": []
+    },
+    {
+      "decision_id": "PO1",
+      "study_ref": {
+        "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/officer-rules/findings.json",
+        "sha256": "1472aae35f17f10a32378e8466e4932db017b78d44d59f58aa77c1b6156e71bb",
+        "pointer": "/recommendations/0"
+      },
+      "status": "accepted_bounded_research",
+      "user_decision": "accepted",
+      "approval_actor": "user",
+      "recorded_on": "2026-10-15",
+      "accepted_scope": "Accept the selected Clerk record/publication rule descriptions and the seniority, committee-capacity and output-route distinctions as text-only, edition-bound research; retain the August rule-state and visual gaps. No event-level Clerk act, staff admission or holder assignment.",
+      "research_status": "accepted_edition_bound_rule_descriptions_actual_exercise_unresolved",
+      "source_unresolved_snapshot": [
+        "Complete applicable rule state on 6 August 2026.",
+        "Visual checking of selected PDF pages.",
+        "Dated seniority/establishment and any actual functional-substitution evidence.",
+        "Specific Clerk handling, signature or publication event evidence; not supplied by the general duty."
+      ],
+      "retained_unresolved": [
+        "Complete applicable rule state on 6 August 2026.",
+        "Visual checking of selected PDF pages.",
+        "Dated seniority/establishment and any actual functional-substitution evidence.",
+        "Specific Clerk handling, signature or publication event evidence; not supplied by the general duty."
+      ],
+      "reconsideration_trigger": "Readable contemporaneous rules and intervening orders, a safely supplied PDF for visual review, or a dated role-level/act-specific primary record; review each proposition separately.",
+      "source_gaps_snapshot": [
+        {
+          "id": "PO-G1",
+          "question": "What complete rule state applied on 6 August 2026?",
+          "next_evidence": "Contemporaneous consolidated text plus relevant subsequent or event-specific House orders; March search result is only a lead."
+        },
+        {
+          "id": "PO-G2",
+          "question": "Can the selected rule pages be visually verified?",
+          "next_evidence": "User-supplied official PDF or separately authorised access; no bypass of the denied retrieval route."
+        },
+        {
+          "id": "PO-G3",
+          "question": "Which officer would satisfy SO22 in a particular interval?",
+          "next_evidence": "Dated seniority evidence together with the triggering absence/vacancy and any actual act; no inference from Deputy title alone."
+        },
+        {
+          "id": "PO-G4",
+          "question": "Who carried out the selected record/publication act?",
+          "next_evidence": "Act-specific official evidence; a rule and a public output alone do not assign the act to an individual or subordinate office."
+        }
+      ],
+      "gap_dispositions": [
+        {
+          "gap_id": "PO-G1",
+          "current_status": "retained_unresolved",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "PO-G2",
+          "current_status": "retained_unresolved",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "PO-G3",
+          "current_status": "retained_unresolved",
+          "substantive_gap_closed": false
+        },
+        {
+          "gap_id": "PO-G4",
+          "current_status": "retained_unresolved",
+          "substantive_gap_closed": false
+        }
+      ],
+      "retained_source_limits": [
+        {
+          "source_id": "po-s01",
+          "edition": "Footers dated 16 September 2026",
+          "access_status": "selected_text_read_visual_download_not_completed",
+          "visual_status": "text_only_not_visually_verified",
+          "limits": [
+            "Text extraction can omit or distort page elements; no visual certification.",
+            "Later compilation is not evidence of the entire rule state on 6 August 2026.",
+            "No exhaustive intervening or later resolution audit."
+          ]
+        },
+        {
+          "source_id": "po-s02",
+          "edition": "20 February 2023 permanent orders; current Rules page links this edition separately from sessional orders",
+          "access_status": "selected_text_read",
+          "visual_status": "text_only_not_visually_verified",
+          "limits": [
+            "Permanent rules omit sessional modifications and later resolutions.",
+            "Comparison supports selected textual agreement only, not continuous applicability throughout 2023–2026.",
+            "No visual inspection or download of this edition was completed."
+          ]
+        },
+        {
+          "source_id": "po-s03",
+          "edition": "Mutable official HTML",
+          "access_status": "read",
+          "visual_status": "not_required_html",
+          "limits": [
+            "Navigation and publication descriptions, not an historical rule-state certificate."
+          ]
+        },
+        {
+          "source_id": "po-s04",
+          "edition": "Mutable official explanation",
+          "access_status": "read",
+          "visual_status": "not_required_html",
+          "limits": [
+            "Role-label and collective-function description, not individual seniority or a post-level establishment."
+          ]
+        },
+        {
+          "source_id": "po-s05",
+          "edition": "Search-index description refers to 25 March 2026; body not recovered",
+          "access_status": "search_lead_only_direct_open_404",
+          "visual_status": "not_available",
+          "limits": [
+            "No rule claim relies on the snippet; failure does not establish that the historical edition is unavailable everywhere."
+          ]
+        }
+      ],
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "continuity_queue_applied": false,
+      "global_holds_released": []
+    }
+  ],
+  "prior_research_updates": [
+    {
+      "prior_decision_id": "PA1",
+      "prior_acceptance_ref": {
+        "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "9ae8f360bd415ec18c38f0613404bace336cbee21557e9a8bbd17bd2fe72afc4",
+        "pointer": "/rows/16"
+      },
+      "prior_scope_snapshot": "Retain the edition-bound rule map and explicit discrepancy between formal conditions and explanatory referral wording.",
+      "accepted_followup_ids": [
+        "PO1"
+      ],
+      "current_research_status": "edition_bound_rule_map_supplemented_applicability_unresolved",
+      "current_treatment": "Retain PA1's edition-bound rule map and formal-condition versus explanatory-wording discrepancy. PO1 adds selected Clerk duties and seniority, committee-capacity and output-route distinctions as text-only descriptions. It does not establish the complete rule state on 6 August 2026, exhaust later amendments or resolve the visual gap.",
+      "canonical_applied": false
+    },
+    {
+      "prior_decision_id": "PA2",
+      "prior_acceptance_ref": {
+        "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "9ae8f360bd415ec18c38f0613404bace336cbee21557e9a8bbd17bd2fe72afc4",
+        "pointer": "/rows/17"
+      },
+      "prior_scope_snapshot": "Retain four officer-label candidates: Clerk, Deputy Clerk, plural Clerk-Assistants pool, and Serjeant-at-Arms. No staffing count or admissions.",
+      "accepted_followup_ids": [
+        "PO1"
+      ],
+      "current_research_status": "officer_candidates_retained_selected_functions_described_no_admission",
+      "current_treatment": "Retain PA2's four officer-label candidates, including the plural Clerk-Assistants pool. PO1 supplies selected Clerk functions and conditional substitution by the next officer in seniority, not automatic inheritance by every Deputy or assistant label. Establishment, distinct posts, actual seniority, appointments and broader administrative coverage remain unresolved; no admission or staffing count follows.",
+      "canonical_applied": false
+    },
+    {
+      "prior_decision_id": "PA3",
+      "prior_acceptance_ref": {
+        "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "9ae8f360bd415ec18c38f0613404bace336cbee21557e9a8bbd17bd2fe72afc4",
+        "pointer": "/rows/18"
+      },
+      "prior_scope_snapshot": "Retain separate Speaker office, committee body and membership capacity; add a dated chair-capacity research observation from the 22 June 2023 establishing resolution, without a holder assignment or currentness claim.",
+      "accepted_followup_ids": [
+        "PE1",
+        "PO1"
+      ],
+      "current_research_status": "capacity_distinctions_retained_no_continuous_chair_or_holder_inference",
+      "current_treatment": "Retain PA3's separate Speaker office, committee body, membership and dated 22 June 2023 chair-capacity observation, including its source-number discrepancy. PE1 records a committee Chair's tabling capacity without assigning a named holder or proving a continuous chair interval. PO1 preserves that committee membership does not alone establish chair capacity. No later appointment or uninterrupted interval is inferred.",
+      "canonical_applied": false
+    },
+    {
+      "prior_decision_id": "PA4",
+      "prior_acceptance_ref": {
+        "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/acceptance-ledger.json",
+        "sha256": "9ae8f360bd415ec18c38f0613404bace336cbee21557e9a8bbd17bd2fe72afc4",
+        "pointer": "/rows/19"
+      },
+      "prior_scope_snapshot": "Replace the blanket actual-exercise gap with one source-bounded, no-further-action case observation for Ku-ring-gai Council; retain all unverified branches, staffing and currentness gaps.",
+      "accepted_followup_ids": [
+        "PE1",
+        "PE2"
+      ],
+      "current_research_status": "proof_tabling_gap_narrowed_publication_account_added_full_chain_unresolved",
+      "current_treatment": "Narrow only PA4's unread House-tabling-item gap: PE1 accepts the matched No. 173 proof-edition tabling and report-printing observation. The underlying submission, referral and deliberation stages remain unexamined. PE2 adds a digest-reported historical reply-publication account and a Newcastle report-printing counterexample, not a reply publication for Ku-ring-gai or a directly matched 58th Parliament publication/Hansard chain. Do not infer merits, reasons for no further action or the truth of disputed statements.",
+      "canonical_applied": false
+    }
+  ],
+  "prior_gap_updates": [
+    {
+      "prior_gap_id": "PA-RG1",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nsw-assembly/review.json",
+        "sha256": "6edeea0342ae178b1980480d304c111ae723c4449b4a3d91fe274d5ec32fffc3",
+        "pointer": "/gaps/0"
+      },
+      "prior_gap_snapshot": {
+        "id": "PA-RG1",
+        "question": "Which further current and historical authority details remain unverified?",
+        "next_evidence": "Later House resolutions and dated institutional instruments; each claim and interval separately bounded.",
+        "reopening_trigger": "Readable official texts for the exact proposition, not a general webpage currentness label."
+      },
+      "accepted_followup_ids": [
+        "PO1"
+      ],
+      "current_status": "selected_rules_supplemented_complete_applicability_and_history_unresolved",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "PA-RG2",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nsw-assembly/review.json",
+        "sha256": "6edeea0342ae178b1980480d304c111ae723c4449b4a3d91fe274d5ec32fffc3",
+        "pointer": "/gaps/1"
+      },
+      "prior_gap_snapshot": {
+        "id": "PA-RG2",
+        "question": "Can more stages or the publication branch be documented?",
+        "next_evidence": "For this case, public referral/minutes/tabling record; for publication, a separate matched report and authorised publication/Hansard entry.",
+        "reopening_trigger": "Matched primary records, without requesting private submissions or judging merits."
+      },
+      "accepted_followup_ids": [
+        "PE1",
+        "PE2"
+      ],
+      "current_status": "proof_tabling_and_historical_account_accepted_direct_publication_chain_unresolved",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "PA-RG3",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nsw-assembly/review.json",
+        "sha256": "6edeea0342ae178b1980480d304c111ae723c4449b4a3d91fe274d5ec32fffc3",
+        "pointer": "/gaps/2"
+      },
+      "prior_gap_snapshot": {
+        "id": "PA-RG3",
+        "question": "Can officer labels become admitted position descriptions?",
+        "next_evidence": "Bounded establishment and deduplication review, including the plural pool distinction.",
+        "reopening_trigger": "Separate admission proposal and explicit approval; no automatic admission from this review."
+      },
+      "accepted_followup_ids": [
+        "PO1"
+      ],
+      "current_status": "officer_labels_remain_candidates_separate_admission_review_required",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "PA-G1",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nsw-assembly/findings.json",
+        "sha256": "1cb7dc2ad4be7a7af6fa66956f00c4c9e7c321fba33a7b872897e3f49c20e628",
+        "pointer": "/gaps/0"
+      },
+      "prior_gap_snapshot": {
+        "id": "PA-G1",
+        "question": "What actually happened in one right-of-reply matter?",
+        "next_evidence": "Public Assembly committee report, matching tabling/Votes and Proceedings and any Hansard incorporation; use anonymous procedural event metadata only.",
+        "reopening_trigger": "A matched public event bundle is readable."
+      },
+      "accepted_followup_ids": [
+        "PE1",
+        "PE2"
+      ],
+      "current_status": "bounded_case_and_proof_tabling_accepted_remaining_stages_and_publication_unresolved",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "PA-G2",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nsw-assembly/findings.json",
+        "sha256": "1cb7dc2ad4be7a7af6fa66956f00c4c9e7c321fba33a7b872897e3f49c20e628",
+        "pointer": "/gaps/1"
+      },
+      "prior_gap_snapshot": {
+        "id": "PA-G2",
+        "question": "Are selected titles combined in particular appointments and how many assistants are established?",
+        "next_evidence": "Dated official establishment/organisation description, with holder names omitted.",
+        "reopening_trigger": "A dated role-level source distinguishes positions from capacities."
+      },
+      "accepted_followup_ids": [
+        "PO1"
+      ],
+      "current_status": "conditional_substitution_described_actual_establishment_and_seniority_unresolved",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "PA-G3",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nsw-assembly/findings.json",
+        "sha256": "1cb7dc2ad4be7a7af6fa66956f00c4c9e7c321fba33a7b872897e3f49c20e628",
+        "pointer": "/gaps/2"
+      },
+      "prior_gap_snapshot": {
+        "id": "PA-G3",
+        "question": "Does the September compilation remain the complete rule state at a later inquiry date?",
+        "next_evidence": "Dated compilation plus subsequent Votes and Proceedings/resolutions for the relevant period.",
+        "reopening_trigger": "Any time-specific authority query or a new compilation."
+      },
+      "accepted_followup_ids": [
+        "PO1"
+      ],
+      "current_status": "selected_edition_comparison_accepted_complete_date_specific_rule_state_unresolved",
+      "substantive_gap_closed": false
+    },
+    {
+      "prior_gap_id": "PA-G4",
+      "prior_gap_ref": {
+        "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nsw-assembly/findings.json",
+        "sha256": "1cb7dc2ad4be7a7af6fa66956f00c4c9e7c321fba33a7b872897e3f49c20e628",
+        "pointer": "/gaps/3"
+      },
+      "prior_gap_snapshot": {
+        "id": "PA-G4",
+        "question": "Can PDF wording/layout be visually checked?",
+        "next_evidence": "Readable official PDF pages103-104,84,10; no screenshot pass has been claimed.",
+        "reopening_trigger": "PDF rendering becomes available."
+      },
+      "accepted_followup_ids": [
+        "PO1"
+      ],
+      "current_status": "rule_pdf_visual_check_unresolved_text_only_acceptance",
+      "substantive_gap_closed": false
+    }
+  ],
+  "retained_global_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "remaining_pending_decisions_in_this_package": [],
+  "operational_authority_chain_complete": false,
+  "current_authority_certified": false,
+  "catalogue_description_count": 675,
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_identity_changed": false,
+    "continuity_queue_changed": false,
+    "database_writes": false,
+    "holder_records_added": 0,
+    "source_archive_added": false,
+    "outreach": false,
+    "mcp_deployed": false,
+    "global_holds_released": []
+  }
+}

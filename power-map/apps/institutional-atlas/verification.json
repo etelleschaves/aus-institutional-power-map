@@ -1,0 +1,72 @@
+{
+  "application": "institutional-atlas",
+  "version": "0.1.0",
+  "reviewed_on": "2026-10-20",
+  "review_type": "assistant_implementation_checks_not_independent_human_acceptance",
+  "index_sha256": "3316e958133c4a83fbd9aafdb73c4e4820373b81477607fa23e20ffc8d5c1541",
+  "data_sha256": "f89f99dbc2f8f5525101465056558a6f6a29f4cfbb535a3c4e8cfb0c27a57da2",
+  "automated_checks": {
+    "python_data_tests": 21,
+    "python_build_security_tests": 21,
+    "javascript_core_tests": 30,
+    "status": "passed",
+    "checks_include": [
+      "Pinned inputs and deterministic regeneration",
+      "Nine exact entity types and 34 original predicates",
+      "Exact APRA nodes, relationships, source anchors and raw payload preservation",
+      "Research summaries not canonical imports",
+      "Separate Board review context without invented parent edges",
+      "Source review status distinct from assertion review status",
+      "Unknown and reported dates retain their meaning",
+      "Each of ten notice IDs finds only its own relationship",
+      "Predicate endpoint validation and dangling/duplicate identity rejection",
+      "Safe HTTPS links and hostile JSON escaping",
+      "Inline CSP hashes and disabled external assets/connections",
+      "No automatic network or browser storage APIs",
+      "Default build checks are read-only and reject output drift",
+      "Symlink and unexpected write target rejection"
+    ]
+  },
+  "browser_checks": {
+    "method": "CUA browser interaction with temporary 127.0.0.1-only static preview",
+    "status": "passed_for_listed_scenarios",
+    "scenarios": [
+      "All nine ontology type selections render the matching inspector",
+      "All twelve APRA relationship cards render the exact ID and their source anchors",
+      "CN4193553 search returns one relationship and preserves value, contract dates and unknown publication date",
+      "Assertion verified and source proposed states remain visibly separate",
+      "Five guided scenes select the intended layer and records",
+      "Tour finish and Escape restore focus to the tour trigger",
+      "Keyboard activation of Board context restores focus to its new heading",
+      "No-match APRA search clears the selected relationship and displays a bounded overview",
+      "No-match model search renders zero schema paths",
+      "Desktop 1280-pixel APRA layout has no overlapping nodes or page overflow",
+      "320-pixel APRA layout has no overlapping or clipped map nodes and no page overflow",
+      "320-pixel model, research and tour layouts have no page overflow",
+      "Light and dark appearance and presentation mode render",
+      "Browser error and warning log was empty at the final checked state"
+    ],
+    "viewport_override_restored": true,
+    "external_source_links_followed": false,
+    "direct_file_protocol_boot_tested": false,
+    "network_packet_capture_performed": false,
+    "note": "Scenarios were exercised across implementation passes; final node-spacing and layout checks bind to the index hash above. Offline assurances additionally rely on the self-contained bundle, CSP and static security tests, not a packet capture."
+  },
+  "preservation": {
+    "original_inputs_hash_verified": true,
+    "canonical_changes": 0,
+    "research_admissions": 0,
+    "hold_releases": 0,
+    "new_evidence": 0,
+    "existing_app_changes": 0,
+    "mcp_activation": false,
+    "hosted_registration": false,
+    "publication": false
+  },
+  "remaining": [
+    "Independent uncoached friend or coworker usability trial",
+    "General canonical graph population and other institutional neighbourhoods",
+    "Row-level government-spine and accepted-finding integration",
+    "Saved viewpoints, historical replay and comparison features"
+  ]
+}

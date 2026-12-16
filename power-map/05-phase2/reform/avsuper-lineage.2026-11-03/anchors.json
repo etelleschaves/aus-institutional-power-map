@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "id": "AV-A1",
+      "source_id": "AV-S1",
+      "locator": "MySuper Products worksheet row7",
+      "row_sha256": "adb659162a6afecdeb7c41acec5becb61e6187b31645529f6d2201d3dac57cb9"
+    },
+    {
+      "id": "AV-A2",
+      "source_id": "AV-S2",
+      "physical_page": 78,
+      "printed_page": 78,
+      "locator": "Note7, AvSuper row and AVSuper column",
+      "page_text_sha256": "658752fc6490b89dd67966cce38593fb21505bd4d804ea44b06e00c0f2ac10ba",
+      "quote": "AvSuper Plan (AVSuper)",
+      "recorded_date": "2024-05-01",
+      "amount": 2343,
+      "unit": "AUD million",
+      "basis": "Amount table; note says transferred assets valued under fund accounting policies."
+    },
+    {
+      "id": "AV-A3",
+      "source_id": "AV-S2",
+      "physical_page": 3,
+      "printed_page": 3,
+      "locator": "Directors report opening paragraph",
+      "page_text_sha256": "5e74fa16cf563be7177e029709330e2e4ebbef7f9d33b0827f7484df512b20be",
+      "fund_abn": "60905115063",
+      "trustee_abn": "88010720840",
+      "limit": "Fund and trustee identifiers, neither a receiving MySuper PUI."
+    },
+    {
+      "id": "AV-A4",
+      "source_id": "AV-S3",
+      "locator": "Date heading and first two body paragraphs",
+      "published_date_label": "2024-05-07",
+      "amount": 2.43,
+      "unit": "AUD billion FUM",
+      "members_qualifier": "more than",
+      "members": 4800,
+      "limit": "Issuer-reported aggregate completion account; no exact historical PUI or member allocation."
+    }
+  ],
+  "visual_reviews": [
+    {
+      "source_id": "AV-S2",
+      "physical_page": 78,
+      "path": "/tmp/maw-avsuper-20261103/note7-page78.png",
+      "sha256": "ac84d60d99f24939847e6dde8b5a3f6868d6137527e386cd11b3e6ec4240d0ce",
+      "reviewed": true,
+      "scope": "Verified table headings, units, AvSuper row, date and amount; not other SFT cases."
+    },
+    {
+      "source_id": "AV-S2",
+      "physical_page": 3,
+      "path": "/tmp/maw-avsuper-20261103/directors-page3.png",
+      "sha256": "c0bb74f0bcd9e3dd14b71059ffa59c2e543635f9b5d855ea04944bc548a61b45",
+      "reviewed": true,
+      "scope": "Verified opening fund/trustee attribution and ABNs; no licence compliance conclusion."
+    }
+  ],
+  "normalized_pui_occurrences_in_financial_report": 0,
+  "absence_scope": "String screen of this extracted PDF only; not evidence of absence from all disclosures."
+}

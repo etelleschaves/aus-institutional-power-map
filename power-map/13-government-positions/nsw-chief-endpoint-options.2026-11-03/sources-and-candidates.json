@@ -1,0 +1,125 @@
+{
+  "recorded_on": "2026-11-03",
+  "sources": [
+    {
+      "id": "NSW-ID-S1",
+      "url": "https://abr.business.gov.au/ABN/View/68199215208",
+      "access": "web_reader_text_read",
+      "locator": "Entity name/type; ABN status; footer extraction/update dates",
+      "displayed_extract_date": "2026-11-03",
+      "displayed_update_date": "2009-05-20",
+      "scope": "Registered entity LOCAL COURT OF NSW; not either office",
+      "observed_on": "2026-11-03",
+      "retrieved_at": null,
+      "archived": false
+    },
+    {
+      "id": "NSW-ID-S2",
+      "url": "https://abr.business.gov.au/AbnHistory/View?id=68199215208",
+      "access": "web_reader_text_read",
+      "locator": "Historical entity-name and trading-name tables; footer",
+      "displayed_extract_date": "2025-07-16",
+      "displayed_update_date": "2009-05-20",
+      "scope": "Older displayed historical response; not independently current 2026 evidence",
+      "observed_on": "2026-11-03",
+      "retrieved_at": null,
+      "archived": false
+    },
+    {
+      "id": "NSW-ID-S3",
+      "url": "https://search.records.nsw.gov.au/fulldisplay?context=L&docid=INDEX3100211&lang=en_US&vid=61SRA",
+      "access": "web_tool_inaccessible",
+      "http_status": null,
+      "scope": "Search-discovered URL token only; record referent unread",
+      "observed_on": "2026-11-03",
+      "retrieved_at": null,
+      "archived": false
+    },
+    {
+      "id": "NSW-ID-S4",
+      "url": "https://localcourt.nsw.gov.au/about-us/the-judiciary.html",
+      "access": "web_tool_inaccessible",
+      "http_status": null,
+      "scope": "No fresh content verified; prior catalogue observation remains historical",
+      "observed_on": "2026-11-03",
+      "retrieved_at": null,
+      "archived": false
+    },
+    {
+      "id": "NSW-ID-S5",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2026-03-28/act-2007-093",
+      "access": "http_403_forbidden",
+      "http_status": 403,
+      "scope": "No fresh response content relied on; no retry or alternate route",
+      "observed_on": "2026-11-03",
+      "retrieved_at": null,
+      "archived": false
+    }
+  ],
+  "trust_criteria": [
+    "Authoritative issuer and defined identifier namespace",
+    "Office-level referent distinct from court, person, document or administrative unit",
+    "Time-qualified mapping of predecessor and successor with no silent reuse",
+    "Persistence/reassignment evidence and collision checks",
+    "Independent endpoint resolution under governing policy"
+  ],
+  "candidates": [
+    {
+      "id": "NSW-ID-C1",
+      "value": "68199215208",
+      "system": "abn",
+      "source_ids": [
+        "NSW-ID-S1",
+        "NSW-ID-S2"
+      ],
+      "status": "reject_for_office_endpoints",
+      "reason": "Authority identifies court entity; assigning to either office would conflate referents.",
+      "accepted_for_endpoint": false
+    },
+    {
+      "id": "NSW-ID-C2",
+      "value": "INDEX3100211",
+      "system": "nsw_archives_record_url_token_unverified",
+      "source_ids": [
+        "NSW-ID-S3"
+      ],
+      "status": "unresolved_not_usable",
+      "reason": "Referent, namespace meaning, persistence and time scope unread.",
+      "accepted_for_endpoint": false
+    },
+    {
+      "id": "NSW-ID-C3",
+      "value": "act-2007-093 / section 14 / dated version URL",
+      "system": "legal_document_locator",
+      "source_ids": [
+        "NSW-ID-S5"
+      ],
+      "status": "reject_as_unproven_office_identifier",
+      "reason": "Inherited legal citations anchor sources; no issuer office-ID namespace established. Fresh request denied.",
+      "accepted_for_endpoint": false
+    },
+    {
+      "id": "NSW-ID-C4",
+      "value": "gpo-0318",
+      "system": "maw_aus_local_catalogue",
+      "source_ids": [],
+      "status": "internal_only",
+      "reason": "Provisional project description ID, not independent external office identifier.",
+      "accepted_for_endpoint": false
+    },
+    {
+      "id": "NSW-ID-C5",
+      "value": "Judiciary page URL or office title",
+      "system": "source_locator_or_name",
+      "source_ids": [
+        "NSW-ID-S4"
+      ],
+      "status": "reject_as_automatic_key",
+      "reason": "No persistent office-ID guarantee; name and page are discovery/evidence references.",
+      "accepted_for_endpoint": false
+    }
+  ],
+  "usable_office_identifier_count": 0,
+  "bounded_result": "No trustworthy office identifier established, not proof of nonexistence.",
+  "raw_bytes_archived": false
+}

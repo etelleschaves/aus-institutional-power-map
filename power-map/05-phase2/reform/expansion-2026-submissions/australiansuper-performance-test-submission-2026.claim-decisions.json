@@ -1,0 +1,78 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-17T13:10:29Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission claim review on 17 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-52d16b84348a5bf2a9e39f4aca094037",
+  "batch_type": "claim_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 4
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "claim_id": "clm-292768cf93b2538b809916de43d14a4a",
+      "claimant_id": "ent-3987d1702e27584bb62699e870eb1202",
+      "component_id": "cmp-3af608d9df725bbcbc90a36d7fb837ed",
+      "expected_candidate_sha256": "3ea975ba83cec094eed701a18c95047de1be72335fecd62983db3a78c39515b9",
+      "queue_item_id": "rev-ae77206650885484aa1bb9e2128b7ed9",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:australiansuper:emerging-alternative-assets",
+      "source_record_id": "srec-6673d42f6a005437ab4cf5c414f37769",
+      "submission_event_id": "evt-c152748061205c01a6108798ec8618b7"
+    },
+    {
+      "action": "create",
+      "claim_id": "clm-f132667f998955c29755d0bddb39e871",
+      "claimant_id": "ent-3987d1702e27584bb62699e870eb1202",
+      "component_id": "cmp-0371ace80ec0562aae06d364167d9d3a",
+      "expected_candidate_sha256": "e62010290d000b0409bd8389d65a74e055ef6f88aad6d618e661db4619caf7e4",
+      "queue_item_id": "rev-6165d3b1b8605757afee019d42905f9a",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:australiansuper:externally-directed-products",
+      "source_record_id": "srec-90fadbec82a556a89fc75f1cb0086cb9",
+      "submission_event_id": "evt-c152748061205c01a6108798ec8618b7"
+    },
+    {
+      "action": "create",
+      "claim_id": "clm-782e35b6f48c5a01bb8a35c16673cbae",
+      "claimant_id": "ent-3987d1702e27584bb62699e870eb1202",
+      "component_id": "cmp-4c4cafb9968e5af997cc3e80edc18db0",
+      "expected_candidate_sha256": "6209c55dd4843f8fd7043117896275d2b9546bed739f259dec93e62325b14b98",
+      "queue_item_id": "rev-d88e5427e0605d7e9de8d7db1fcf9f72",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:australiansuper:risk-adjusted-returns",
+      "source_record_id": "srec-53d2222b6679556faed3e4f0643b8a00",
+      "submission_event_id": "evt-c152748061205c01a6108798ec8618b7"
+    },
+    {
+      "action": "create",
+      "claim_id": "clm-e7c70b26ddcf5b9b86f7d70717747389",
+      "claimant_id": "ent-3987d1702e27584bb62699e870eb1202",
+      "component_id": "cmp-3026236fe63d5ec4bcd2e1c9b14c7618",
+      "expected_candidate_sha256": "216360d20e71312e86941680b57ee804316ea62e54c9cb948d161082c1adef4d",
+      "queue_item_id": "rev-49a5ec801f9056ed98dfb93ae148a0b8",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:australiansuper:routine-benchmark-review",
+      "source_record_id": "srec-4bd4736f1d60568abae42eca542f3c6a",
+      "submission_event_id": "evt-c152748061205c01a6108798ec8618b7"
+    }
+  ],
+  "generated_at": "2026-09-16T18:36:00Z",
+  "ingest_run_id": "run-fee95702727c51349fc9c65fe818ebdf",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_claims": [],
+    "expected_open_item_count": 4,
+    "held_decision_count": 0
+  },
+  "scope_id": "australiansuper-performance-test-submission-2026",
+  "status": "approved"
+}

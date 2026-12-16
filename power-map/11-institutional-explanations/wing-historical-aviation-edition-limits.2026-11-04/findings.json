@@ -1,0 +1,110 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "4",
+    "11",
+    "25"
+  ],
+  "bounded_question": "What historical Act/regulation framework and temporal boundaries can be independently verified for the Wing/ACT2018-2019 records without accessing the stopped exemption?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/casa-wing-act-permissions-response.2026-11-04/findings.json",
+    "sha256": "755dba8c906d85ece221d5cef385ecd8a99005f662739e35a49bf08f4899f527"
+  },
+  "rows": [
+    {
+      "id": "AL1",
+      "finding": "The Register identifies the Act compilation interval covering the earlier Wing events.",
+      "anchor_ids": [
+        "act-C61"
+      ],
+      "qualification": "C61/C2016C01097 is listed for17November2016-6November2019. This verifies compilation metadata, not the body of sections9/9A, exact exemption authority or legal compliance of the2018/2019 permissions.",
+      "claim_type": "historical_compilation_metadata"
+    },
+    {
+      "id": "AL2",
+      "finding": "The Act history records a transition on7November2019.",
+      "anchor_ids": [
+        "act-C62"
+      ],
+      "qualification": "C62/C2019C00320 is listed for7November2019-17December2020, with Civil Aviation Amendment Act2019 No99, Schedule1 item1. Neither the amendment wording nor its commencement table was read; no exact change to9A or other provision is inferred from search snippets.",
+      "claim_type": "version_transition_not_amendment_body"
+    },
+    {
+      "id": "AL3",
+      "finding": "The regulations series is linked to the Civil Aviation Act, but its relevant historical edition was not established.",
+      "anchor_ids": [
+        "casr-series-limit"
+      ],
+      "qualification": "The returned first page lists recent versions. A target-date request for5April2019 was unavailable. Latest/recent text, a2019 compilation mentioned by unofficial search results, or another operator exemption cannot substitute for the correct primary historical body.",
+      "claim_type": "regulatory_hierarchy_and_edition_gap"
+    },
+    {
+      "id": "AL4",
+      "finding": "Reported event dates and the response month require different temporal treatment.",
+      "anchor_ids": [
+        "act-C61",
+        "act-C62",
+        "temporal-application-limit"
+      ],
+      "qualification": "The predecessor February/March/April2019 dates and July2019 report month fit the listed C61 interval. The Government response is verified only as November2019, so it spans the6/7November transition; no exact-day or C62 assignment is derived from the filename. This mapping does not decide applicable transitional rules or validity of an earlier continuing permission.",
+      "claim_type": "bounded_temporal_mapping"
+    },
+    {
+      "id": "AL5",
+      "finding": "Exact historical powers and requirements remain unverified after three unavailable body requests.",
+      "anchor_ids": [
+        "act-C61",
+        "act-C62",
+        "casr-series-limit"
+      ],
+      "qualification": "One request each to the C61 body, CASR target-date body and separate2019 amending Act returned reader unavailability without substantive text or explicit HTTP/authentication status. All are stopped; no recovery or repeat. Functions, environmental considerations, exemption/condition/delegation rules and actual exercise remain open.",
+      "claim_type": "historical_text_access_limit"
+    },
+    {
+      "id": "AL6",
+      "finding": "Recommendation: retain the verified version boundary separately from unverified provisions and actual Wing exercise.",
+      "anchor_ids": [
+        "act-C61",
+        "act-C62",
+        "casr-series-limit",
+        "temporal-application-limit"
+      ],
+      "qualification": "Assistant recommendation under mode2 only. Preserve the earlier exemption stop and three new stops. No inferred original2019 terms, current permission, actual delegation, compliance, absence of harm or outcomes. Retain the gap pending a genuinely new permissible independent official historical record; otherwise choose a distinct priority in a later authorised task. No policy adoption or canonical application.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "Act_early_compilation_id": "C2016C01097",
+    "Act_early_compilation_number": 61,
+    "Act_early_interval": [
+      "2016-11-17",
+      "2019-11-06"
+    ],
+    "Act_later_compilation_id": "C2019C00320",
+    "Act_later_compilation_number": 62,
+    "Act_later_interval": [
+      "2019-11-07",
+      "2020-12-17"
+    ],
+    "amending_Act_id_in_metadata": "C2019A00099",
+    "amending_item_in_metadata": "Schedule1 item1",
+    "historical_Act_body_read": false,
+    "historical_CASR_edition_or_body_verified": false,
+    "amending_Act_body_read": false,
+    "exact_s9A_change_verified": false,
+    "Government_response_exact_day_or_compilation_assignment_verified": false,
+    "stopped_original_exemption_requested": false
+  },
+  "stage_boundaries": {
+    "full_historical_aviation_framework_verified": false,
+    "exact_functions_environment_exemption_condition_or_delegation_provisions_verified": false,
+    "original_2019_instrument_or_current_permission_verified": false,
+    "actual_compliance_no_harm_or_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

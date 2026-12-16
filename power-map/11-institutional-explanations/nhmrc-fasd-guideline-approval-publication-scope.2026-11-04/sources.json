@@ -1,0 +1,91 @@
+{
+  "record_created_at_utc": "2026-11-04T21:49:57.988081+00:00",
+  "timestamp_scope": "After observations. Preflight times are preparation times, not exact retrieval/server/historical capture. Two reused-target find entries were reconciled after requests; no invented separate pre-request timestamps.",
+  "sources": [
+    {
+      "id": "approval-list",
+      "url": "https://www.nhmrc.gov.au/guidelinesforguidelines/nhmrc-approval/nhmrc-approved-guidelines",
+      "title": "NHMRC approved guidelines, 2015\u20132026",
+      "read_scope": "HTML L14\u201323 programme identity; L61\u201363 FASD guideline, University of Queensland developer,24March2025 listed approval. Other guidelines not researched.",
+      "read_type": "selected_approver_metadata",
+      "readable_primary_content": true,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "current-procedures",
+      "url": "https://www.nhmrc.gov.au/about-us/publications/procedures-and-requirements-meeting-nhmrc-standards-clinical-practice-guidelines",
+      "title": "Procedures and requirements for NHMRC clinical practice guideline standards",
+      "read_scope": "HTML L23\u201335 identifies2025/current; selectedL44\u201381 distinguishes external development, recommendations versus supporting text and current eligibility. No exact first-operative date verified; not retrospectively applied toMarch2025case. Two no-match finds give no substantive date/term evidence.",
+      "read_type": "selected_current_programme_guidance",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "developer-page",
+      "url": "https://child-health-research.centre.uq.edu.au/fasd-guidelines",
+      "title": "UQ FASD guidelines developer page",
+      "read_scope": "HTML L56\u201370 approval/date/term, author-government views and Department funding accounts; links28/29 identify full/brief publications. Redirect from long descriptive URL to/fasd-guidelines. Team/member names and clinical criteria not used.",
+      "read_type": "selected_developer_account",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "brief-original",
+      "url": "https://child-health-research.centre.uq.edu.au/files/11772/Main-guidelines_brief-version.pdf",
+      "title": "Australian FASD guidelines, abridged version",
+      "read_scope": "16pagePDF, physical2/printed2 L1\u201345: author,publication13May2025,funding account,approval statement. L86\u201397 identifies practical abridgement used with full version. Clinical recommendations and individual records not assessed.",
+      "read_type": "selected_original_publication_frontmatter",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "full-volume-unread",
+      "url": "https://child-health-research.centre.uq.edu.au/files/11771/Main-guidelines_full-version.pdf",
+      "title": "Main guidelines, full version",
+      "read_scope": "Original developer link28 failed at tool content-length limit10485761+. No body or authenticated origin status; exact/equivalent recovery stopped.",
+      "read_type": "failed_full_volume_request",
+      "readable_primary_content": false,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    }
+  ],
+  "publisher_provenance": [
+    {
+      "from": "approval-list",
+      "link_id": 14,
+      "to": "developer-page",
+      "requested_resolved_url": "https://child-health-research.centre.uq.edu.au/australian-guidelines-assessment-and-diagnosis-fetal-alcohol-spectrum-disorder",
+      "final_url": "https://child-health-research.centre.uq.edu.au/fasd-guidelines"
+    },
+    {
+      "from": "developer-page",
+      "link_id": 29,
+      "to": "brief-original"
+    },
+    {
+      "from": "developer-page",
+      "link_id": 28,
+      "to": "full-volume-unread"
+    }
+  ],
+  "limits": [
+    "Concordant official listing and developer publication approval accounts, not original signed CEO decision, approval letter, exact approved full text, delegation or compliance audit. Section14A is a source-attributed basis; historical Act/Regulations not independently verified here.",
+    "Abridgement has16physical pages but its approval statement refers to pages25\u201337. Preserve scope inconsistency; do not silently transfer the approval to every abridged statement, full volume, resource or later version.",
+    "Full original volume failed tool size limit; no repeated or equivalent recovery. Screenshot returned citation handle only, no inspectable image; no visual verification. Reference-only selected text, no archive/source hashes.",
+    "Funding is a publisher account, not original grant decision, agreement, actual payment or outcomes. Current2025procedures not automatically applicable atMarch2025approval. No clinical advice, private patient records or individual medical conclusions."
+  ]
+}

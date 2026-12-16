@@ -1,0 +1,671 @@
+{
+  "verified_on": "2026-10-12",
+  "status": "design_review_verified_pending_user_decisions",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "applied": false,
+  "authorization_scope": "User requested the recommended separate joint-arrangement design review; no implementation, catalogue migration or hold release authorized.",
+  "pending_decisions": [
+    "JM1",
+    "JM2",
+    "JM3",
+    "JM4",
+    "JM5",
+    "JM6",
+    "JM7",
+    "JM8"
+  ],
+  "approved_design_decisions": [],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "gate": {
+    "ok": true,
+    "errors": [],
+    "checks": {
+      "preservation": {
+        "ok": true,
+        "errors": [],
+        "counts": {
+          "prior_package_files": 497,
+          "receipts": 34,
+          "canonical_files": 5,
+          "receipt_file_references": 463
+        }
+      },
+      "parent_batch23": {
+        "ok": true,
+        "errors": [],
+        "checks": {
+          "preservation": {
+            "ok": true,
+            "errors": [],
+            "counts": {
+              "prior_package_files": 485,
+              "receipts": 33,
+              "canonical_files": 5
+            }
+          },
+          "parent_batch22": {
+            "ok": true,
+            "errors": [],
+            "checks": {
+              "preservation": {
+                "ok": true,
+                "errors": [],
+                "counts": {
+                  "prior_package_files": 463,
+                  "receipts": 31,
+                  "canonical_files": 5
+                }
+              },
+              "parent_batch21": {
+                "ok": true,
+                "errors": [],
+                "checks": {
+                  "preservation": {
+                    "ok": true,
+                    "errors": [],
+                    "counts": {
+                      "prior_package_files": 441,
+                      "receipts": 29,
+                      "canonical_files": 5
+                    }
+                  },
+                  "parent_batch20": {
+                    "ok": true,
+                    "errors": [],
+                    "checks": {
+                      "preservation": {
+                        "ok": true,
+                        "errors": [],
+                        "counts": {
+                          "receipts": 27,
+                          "package_files": 392,
+                          "canonical_files": 5
+                        }
+                      },
+                      "parent_batch19": {
+                        "ok": true,
+                        "errors": [],
+                        "checks": {
+                          "preservation": {
+                            "ok": true,
+                            "errors": [],
+                            "counts": {
+                              "receipts": 24,
+                              "package_files": 353,
+                              "canonical_files": 5
+                            }
+                          },
+                          "parent_batch18": {
+                            "ok": true,
+                            "errors": [],
+                            "checks": {
+                              "preservation": {
+                                "ok": true,
+                                "errors": [],
+                                "counts": {
+                                  "receipts": 21,
+                                  "package_files": 329,
+                                  "canonical_files": 5
+                                }
+                              },
+                              "reviews": {
+                                "status": "passed",
+                                "valid": true,
+                                "target_count": 405,
+                                "by_decision": {
+                                  "P1": 42,
+                                  "P2": 39,
+                                  "P3": 4,
+                                  "P4": 4,
+                                  "P5": 150,
+                                  "P6": 151,
+                                  "P7": 9,
+                                  "P8": 6
+                                },
+                                "frozen_inputs_verified": 5,
+                                "pending_labels": 4,
+                                "individual_identity_cases_adjudicated": 0
+                              },
+                              "continuity": {
+                                "status": "passed",
+                                "mode": "recorded_release",
+                                "continuity_proposals": 0,
+                                "evidence_files_checked": 1,
+                                "individual_identity_decisions": 0,
+                                "canonical_writes": 0,
+                                "schema_version": "0.2.0",
+                                "inherited_files_checked": 6,
+                                "inherited_temporal_pilot": {
+                                  "status": "passed",
+                                  "evidence_files_checked": 3,
+                                  "retrieval_clarifications": 9,
+                                  "substantive_observations": 3,
+                                  "temporal_claims": 6,
+                                  "continuity_proposals": 0,
+                                  "concurrent_capacity_hypotheses": 0,
+                                  "individual_identity_decisions": 0,
+                                  "canonical_writes": 0,
+                                  "position_validity_changes": 0
+                                },
+                                "actual_proposal_queue_empty": true,
+                                "authority_changes": 0
+                              }
+                            },
+                            "summary": {
+                              "descriptions": 633,
+                              "identifiable_descriptions": 576,
+                              "pools": 57,
+                              "role_templates": 215,
+                              "contexts": 269,
+                              "sources": 652,
+                              "sources_by_access": {
+                                "html_read": 521,
+                                "discovery_only": 16,
+                                "unavailable": 112,
+                                "pdf_read": 3
+                              },
+                              "new_descriptions": 4,
+                              "new_templates": 0,
+                              "new_contexts": 0,
+                              "new_sources": 0,
+                              "coverage": {
+                                "sampled": 100,
+                                "not_surveyed": 372,
+                                "route_only": 8
+                              },
+                              "accepted_shadow_source_descriptions": 46,
+                              "accepted_house_geographic_contexts": 150,
+                              "accepted_derived_house_descriptions": 150,
+                              "house_catalogue_additions": 0,
+                              "continuing_shadow_label_holds": 4,
+                              "individual_identity_cases_approved": 0,
+                              "canonical_import": false
+                            }
+                          },
+                          "frozen_research": {
+                            "ok": true,
+                            "errors": [],
+                            "counts": {
+                              "research_questions": 11,
+                              "proposed_descriptions": 9,
+                              "continuing_holds": 2,
+                              "proposed_templates": 2,
+                              "proposed_contexts": 1,
+                              "source_observations": 26,
+                              "source_access_states": {
+                                "html_read": 17,
+                                "pdf_text_read": 1,
+                                "metadata_read": 1,
+                                "unavailable": 7
+                              },
+                              "catalogue_descriptions": 633,
+                              "conditional_descriptions_if_approved": 642,
+                              "applied_descriptions": 0,
+                              "identity_cases_decided": 0,
+                              "direct_dependencies": 35,
+                              "preservation_checked": true,
+                              "preservation": {
+                                "receipts": 23,
+                                "package_files": 347,
+                                "canonical_files": 5
+                              }
+                            }
+                          }
+                        },
+                        "summary": {
+                          "descriptions": 642,
+                          "identifiable_descriptions": 585,
+                          "pools": 57,
+                          "role_templates": 217,
+                          "used_role_templates": 94,
+                          "contexts": 270,
+                          "sources": 663,
+                          "sources_by_access": {
+                            "html_read": 532,
+                            "discovery_only": 16,
+                            "unavailable": 112,
+                            "pdf_read": 3
+                          },
+                          "new_descriptions": 9,
+                          "new_templates": 2,
+                          "new_contexts": 1,
+                          "adopted_html_source_observations": 11,
+                          "new_source_reads": 0,
+                          "coverage": {
+                            "sampled": 100,
+                            "not_surveyed": 372,
+                            "route_only": 8
+                          },
+                          "accepted_shadow_source_descriptions": 49,
+                          "continuing_holds": [
+                            "R10",
+                            "R11"
+                          ],
+                          "individual_identity_cases_approved": 0,
+                          "aliases_approved": 0,
+                          "canonical_import": false
+                        }
+                      },
+                      "frozen_supplement": {
+                        "ok": true,
+                        "errors": [],
+                        "counts": {
+                          "preservation_checked": true,
+                          "applied_descriptions": 0,
+                          "preservation": {
+                            "receipts": 26,
+                            "package_files": 373,
+                            "canonical_files": 5
+                          },
+                          "catalogue_descriptions": 642,
+                          "supplied_pdfs": 5,
+                          "complete_page_renders": 6,
+                          "institutions": 4,
+                          "sa_comparisons": 6,
+                          "nt_historical_comparisons": 8,
+                          "recommendations": 10,
+                          "proposal_rows": 22,
+                          "additional_description_proposals": 19,
+                          "corroborating_source_observations": 3,
+                          "dated_additional_description_proposals": 13,
+                          "undated_additional_description_proposals": 6
+                        }
+                      }
+                    },
+                    "summary": {
+                      "descriptions": 661,
+                      "identifiable_descriptions": 604,
+                      "pools": 57,
+                      "role_templates": 217,
+                      "used_role_templates": 96,
+                      "contexts": 270,
+                      "sources": 667,
+                      "sources_by_access": {
+                        "html_read": 532,
+                        "discovery_only": 16,
+                        "unavailable": 112,
+                        "pdf_read": 7
+                      },
+                      "new_descriptions": 19,
+                      "corroborating_observations": 3,
+                      "new_templates": 0,
+                      "new_contexts": 0,
+                      "adopted_pdf_source_observations": 4,
+                      "historical_comparison_only_pdfs": 1,
+                      "new_source_reads": 0,
+                      "new_descriptions_with_classification_pending": 4,
+                      "coverage": {
+                        "sampled": 100,
+                        "not_surveyed": 372,
+                        "route_only": 8
+                      },
+                      "continuing_holds": [
+                        "R10",
+                        "R11"
+                      ],
+                      "individual_identity_cases_approved": 0,
+                      "aliases_approved": 0,
+                      "canonical_import": false
+                    }
+                  },
+                  "frozen_political_staff_review": {
+                    "ok": true,
+                    "errors": [],
+                    "checks": {
+                      "prior_package_files": 431,
+                      "canonical_files": 5,
+                      "receipts": 28,
+                      "receipt_file_references": 403
+                    }
+                  }
+                },
+                "summary": {
+                  "descriptions": 665,
+                  "identifiable_descriptions": 608,
+                  "pools": 57,
+                  "role_templates": 217,
+                  "used_role_templates": 99,
+                  "mechanically_represented_families": 17,
+                  "contexts": 273,
+                  "sources": 671,
+                  "sources_by_access": {
+                    "html_read": 536,
+                    "discovery_only": 16,
+                    "unavailable": 112,
+                    "pdf_read": 7
+                  },
+                  "new_descriptions": 4,
+                  "new_templates": 0,
+                  "new_contexts": 3,
+                  "adopted_html_source_observations": 4,
+                  "generic_controls_not_projected": 6,
+                  "new_source_reads": 0,
+                  "coverage": {
+                    "sampled": 100,
+                    "not_surveyed": 372,
+                    "route_only": 8
+                  },
+                  "continuing_holds": [
+                    "C3",
+                    "R10",
+                    "R11",
+                    "gpo-0648",
+                    "gpo-0650",
+                    "gpo-0651",
+                    "gpo-0652"
+                  ],
+                  "individual_identity_cases_approved": 0,
+                  "aliases_approved": 0,
+                  "canonical_import": false
+                }
+              },
+              "frozen_diplomacy_review": {
+                "ok": true,
+                "errors": [],
+                "checks": {
+                  "prior_package_files": 453,
+                  "canonical_files": 5,
+                  "receipts": 30,
+                  "receipt_file_references": 423
+                }
+              }
+            },
+            "summary": {
+              "descriptions": 672,
+              "identifiable_descriptions": 615,
+              "pools": 57,
+              "role_templates": 217,
+              "used_role_templates": 104,
+              "mechanically_represented_families": 18,
+              "contexts": 277,
+              "sources": 682,
+              "sources_by_access": {
+                "html_read": 547,
+                "discovery_only": 16,
+                "unavailable": 112,
+                "pdf_read": 7
+              },
+              "new_descriptions": 7,
+              "new_templates": 0,
+              "new_contexts": 4,
+              "adopted_html_source_observations": 11,
+              "primary_title_sources": 4,
+              "context_control_sources": 7,
+              "corroborating_controls_not_projected": 5,
+              "new_source_reads": 0,
+              "coverage": {
+                "sampled": 101,
+                "not_surveyed": 371,
+                "route_only": 8
+              },
+              "continuing_holds": [
+                "C3",
+                "R10",
+                "R11",
+                "gpo-0648",
+                "gpo-0650",
+                "gpo-0651",
+                "gpo-0652"
+              ],
+              "individual_identity_cases_approved": 0,
+              "aliases_approved": 0,
+              "canonical_import": false
+            }
+          },
+          "frozen_joint_inquiry_review": {
+            "ok": true,
+            "errors": [],
+            "checks": {
+              "prior_package_files": 475,
+              "canonical_files": 5,
+              "receipts": 32,
+              "receipt_file_references": 443
+            }
+          }
+        },
+        "summary": {
+          "descriptions": 675,
+          "identifiable_descriptions": 617,
+          "pools": 58,
+          "role_templates": 217,
+          "used_role_templates": 107,
+          "mechanically_represented_families": 19,
+          "contexts": 279,
+          "sources": 686,
+          "sources_by_access": {
+            "html_read": 551,
+            "discovery_only": 16,
+            "unavailable": 112,
+            "pdf_read": 7
+          },
+          "new_descriptions": 3,
+          "new_templates": 0,
+          "new_contexts": 2,
+          "adopted_html_source_observations": 4,
+          "primary_title_sources": 2,
+          "lifecycle_control_sources": 2,
+          "joint_source_observations_not_projected": 4,
+          "approved_joint_admission_holds": [
+            "JI1",
+            "JI2",
+            "JI3",
+            "JI4"
+          ],
+          "new_source_reads": 0,
+          "coverage": {
+            "sampled": 101,
+            "not_surveyed": 371,
+            "route_only": 8
+          },
+          "continuing_holds": [
+            "C3",
+            "R10",
+            "R11",
+            "gpo-0648",
+            "gpo-0650",
+            "gpo-0651",
+            "gpo-0652",
+            "JI1",
+            "JI2",
+            "JI3",
+            "JI4"
+          ],
+          "individual_identity_cases_approved": 0,
+          "aliases_approved": 0,
+          "canonical_import": false
+        }
+      }
+    },
+    "summary": {
+      "design_choices": 8,
+      "conceptual_layers": 4,
+      "illustrative_arrangements": 2,
+      "held_role_class_examples": 4,
+      "retained_holds": 11,
+      "unclosed_gaps": 7,
+      "query_acceptance_requirements": 6,
+      "negative_acceptance_requirements": 16,
+      "catalogue_descriptions": 675,
+      "catalogue_contexts": 279,
+      "catalogue_sources": 686,
+      "coverage_cells_unchanged": 480,
+      "new_catalogue_records": 0,
+      "new_source_reads": 0,
+      "accepted_office_links": 0,
+      "actual_assignments": 0,
+      "design_approved": false,
+      "typed_sidecar_implemented": false,
+      "catalogue_migration": false
+    }
+  },
+  "gate_elapsed_seconds": 23.964,
+  "tests": {
+    "command": "power-map/system/.venv/bin/python -m unittest discover -s power-map/13-government-positions/joint-arrangement-design.2026-10-12 -p 'test_*.py'",
+    "test_count": 37,
+    "reported_seconds": 26.514,
+    "exit_code": 0,
+    "final_output": "............................\n----------------------------------------------------------------------\nRan 37 tests in 26.514s\n\nOK\n",
+    "earlier_progress_chunks_omitted": true
+  },
+  "independent_reviews": {
+    "actor": "assistant_subagents",
+    "human_review_claimed": false,
+    "result": "passed_no_unresolved_blocking_findings",
+    "conceptual_review": {
+      "four_layers_reviewed": true,
+      "rule_assignment_distinction_preserved": true,
+      "non_additive_counts_preserved": true,
+      "holds_and_approval_boundaries_preserved": true,
+      "origin_references_checked": 54,
+      "clarification_applied": "Null illustrative design approval does not supersede user-approved admission holds."
+    },
+    "compatibility_and_evidence_review": {
+      "origin_references_checked": 54,
+      "unique_frozen_reference_files": 8,
+      "counts_not_additive": true,
+      "exact_scope_assertions_checked": 2,
+      "exact_role_fragment_mappings_checked": 4,
+      "source_projection_rows_checked": 4,
+      "existing_schema_negative_checks_rejected": 5,
+      "read_only_consumer_scan": "Bounded direct-reference scan of apps and system found no government-spine references; indirect consumers not ruled out.",
+      "prose_clarification_applied": "No independent chair post inferred, rather than a finding that no distinct office can exist.",
+      "local_links_checked": 83
+    },
+    "independent_sealed_test_run": {
+      "tests": 37,
+      "reported_seconds": 26.837,
+      "exit_code": 0,
+      "counts_not_additive": true
+    },
+    "limits": "The independent and root sealed runs repeat the same suite. Query examples and negative acceptance cases are future prototype requirements, not an implemented query system. Input hashes were sealed after independent data/conceptual audit."
+  },
+  "counts": {
+    "design_choices": 8,
+    "conceptual_layers": 4,
+    "illustrative_arrangements": 2,
+    "held_role_class_examples": 4,
+    "retained_holds": 11,
+    "unclosed_gaps": 7,
+    "query_acceptance_requirements": 6,
+    "negative_acceptance_requirements": 16,
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "coverage_cells_unchanged": 480,
+    "new_catalogue_records": 0,
+    "new_source_reads": 0,
+    "accepted_office_links": 0,
+    "actual_assignments": 0,
+    "design_approved": false,
+    "typed_sidecar_implemented": false,
+    "catalogue_migration": false
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "schema_changed": false,
+    "canonical_changed": false,
+    "coverage_cells_changed": 0,
+    "new_position_ids_allocated": false,
+    "new_context_ids_allocated": false,
+    "new_jurisdiction_nodes": 0,
+    "holders_included": false,
+    "accepted_underlying_office_links": 0,
+    "actual_appointments_asserted": 0,
+    "authority_edges_added": 0,
+    "identity_cases_decided": 0,
+    "aliases_approved": 0,
+    "current_law_certified": false,
+    "new_source_reads_claimed": 0,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "holds_released": []
+  },
+  "preservation": {
+    "prior_package_files": 497,
+    "receipts": 34,
+    "recorded_receipt_file_references": 463,
+    "canonical_files": 5,
+    "all_prior_packages_unchanged": true,
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "44902acd63107db41676629812fc570dcef87aa25b2457da5c1cc1edd014a455",
+      "bytes": 17237
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "5e9eb8be98c37309abceeac774f928868c287feac1950e0ac36252c10a6fe43d",
+      "bytes": 18194
+    }
+  },
+  "navigation_after": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "5e9eb8be98c37309abceeac774f928868c287feac1950e0ac36252c10a6fe43d",
+    "bytes": 18194
+  },
+  "final_artifact_and_link_check": {
+    "status": "passed",
+    "artifact_files": 6,
+    "local_links": 83,
+    "receipt_excluded_from_own_hashes": true
+  },
+  "limitations": [
+    "JM1–JM8 are pending design choices, not user-approved architecture, implemented typed sidecar, catalogue admissions or a migration.",
+    "JI1–JI4 and seven prior holds remain in force. Example null approval fields concern design treatment only.",
+    "Two arrangements, two scope assertions and four held role-class examples are heterogeneous non-additive units, not new positions, occupied posts or current membership.",
+    "Frozen local research is reused without new source-reading, legal-currentness or remote-archive claims; source discrepancies and all seven gaps remain open.",
+    "No accepted office links, actual assignments, government membership or authority edges, holders, canonical/database writes, outreach or MCP deployment."
+  ],
+  "files": [
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/README.md",
+      "sha256": "a4bcd8bffb0c5555e3d0f4bfda6be90416c1d4834bfd585a10de5a2ecf4f8bca",
+      "bytes": 13227
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/model-proposal.json",
+      "sha256": "78f2d1144c36c01a52a0f54e0f738dd503a5aeaf067f9c41f2be74fd6ffb062c",
+      "bytes": 22433
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/preservation-baseline.json",
+      "sha256": "faf56f5b856af0ff66da5147fbd32621a996ac935d51b9507d1dc70604cea797",
+      "bytes": 105923
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/test_design.py",
+      "sha256": "9c1d890629ae9505337bcc3a133cefd0a301319e1772c0fafb22da4d0d103e76",
+      "bytes": 14345
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/validate_design.py",
+      "sha256": "bb20d1bb4b754ff2bfa7a1c0be5e984919fb95663cd8b943568f9def17fa2e80",
+      "bytes": 26007
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/worked-examples.json",
+      "sha256": "c233ce79f8316511d6b862dd30302e8d6253b902ce2b147dfe160d662b193341",
+      "bytes": 29761
+    }
+  ]
+}

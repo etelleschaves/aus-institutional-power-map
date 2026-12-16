@@ -1,0 +1,54 @@
+{
+  "manual_rows": [
+    {
+      "id": "issuer-list",
+      "source_id": "TGA-issuer",
+      "locator": "HTML187\u2013216,239\u2013243:recognisedissuersGS1/HIBCC/ICCBBA;manufacturerselectionversussponsorliaison;updated/original24February2026. Originalappointment/legalbodynotread.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "DI-PI",
+      "source_id": "TGA-identifiers",
+      "locator": "HTML189\u2013219,251\u2013278:modelUDI-DI versusproductionUDI-PI;PIcreatedbyproductioninformation/notstoredinAusUDID. Textillustrationsnotactualbatch/patientevidence.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "accepted-keys",
+      "source_id": "TGA-identifiers",
+      "locator": "HTML236\u2013243:acceptedGTIN,HIBC-UPN,ICCBBA-PPIC;eachmodelrequiresUDI-DI,differentmodelsunderoneARTGlinktothesameinclusion. No one-to-one inference.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "organisation-roles",
+      "source_id": "TGA-database",
+      "locator": "HTML233\u2013266:manufacturer/sponsordataentryseparate;legalresponsibilitywithsponsor,ARTGlinkingsponsoronly;publishedbutnotpublicuntilARTGlinked. Actualroles/recordstateunverified.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "test-live",
+      "source_id": "TGA-database",
+      "locator": "HTML187\u2013215:productionversuspre-production,testdata nottransferred/compliant;livepublisheddatarequired. No inferenceallpublicationstatesmeancompletedcompliance.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "NPC-service",
+      "source_id": "GS1-NPC",
+      "locator": "HTML23\u201342,54\u201363:operatoradvertisesNPCdatachannelandproduction/pre-productionguidelinks;guidesnotopened,transaction/accuracy/benefitnotverified.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "same-issuer-qualifications",
+      "source_id": "TGA-issuer",
+      "locator": "HTML187\u2013206:sameissuerforprimary/direct-marking/unit/packageDIs;secondary/previousDIsmaydiffer,PIproductionbased. Not blanketone-issuerforallhistoricalidentifiers.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "stage-limit",
+      "source_id": "TGA-database",
+      "locator": "HTML187\u2013188,200\u2013215,237\u2013266:UDIrecord/ARTGlink/dataenvironment/organisationresponsibilitydistinct. No individualARTGapproval,lawfulsupplyorclinicalbenefitprovedfromgenericidentifier/serviceaccount.",
+      "source_hash_bound": false
+    }
+  ],
+  "visual_review": [],
+  "scope": "Eight publicHTMLtext locators;not originallegal/privatecase/source-hash/visualaudit or live-database test."
+}

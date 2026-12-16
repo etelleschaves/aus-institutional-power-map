@@ -1,0 +1,129 @@
+{
+  "research_only": true,
+  "original_agenda_section": "73",
+  "bounded_question": "What does EWON primary evidence establish about binding-decision authority,actual historical exercise and recent reported resolution performance?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/eca-aemc-smart-meter-safeguards-decision-boundaries.2026-11-04/findings.json",
+    "sha256": "d143bcc4a3d0f1ac74b8f24f5b440c1f035ded83645d4247d432d1294ae205dc"
+  },
+  "rows": [
+    {
+      "id": "EW1",
+      "finding": "EWON describes itself as an industry-based independent dispute-resolution scheme,not a consumer or industry advocate.",
+      "anchor_ids": [
+        "scheme-role",
+        "membership"
+      ],
+      "qualification": "Membership webpage cites compulsory-membership provisions,but original historical Acts,approval and governing instruments not checked. Do not equate EWON with ECA advocacy or state statutory ombudsman powers.",
+      "claim_type": "attributed_role_and_membership"
+    },
+    {
+      "id": "EW2",
+      "finding": "Published determination60 records an actual21May2007decision by the named Ombudsman directing$599 under citedConstitutionclause6.",
+      "anchor_ids": [
+        "D60-identity",
+        "D60-order",
+        "index-condition"
+      ],
+      "qualification": "Original public decision text supports decision-level exercise;printed name/date do not authenticate signature,current powers or original Constitution. Provider/customer identities remain redacted;no inferred canonical match.",
+      "claim_type": "documented_historical_decision"
+    },
+    {
+      "id": "EW3",
+      "finding": "The decision leaves21days for the customer to accept and sets release/alternative-forum consequences.",
+      "anchor_ids": [
+        "D60-order",
+        "D60-reasoning"
+      ],
+      "qualification": "Prior willingness to settle is not proved acceptance of the issued decision. Service,actual election,provider payment,enforcement and later proceedings remain unverified.",
+      "claim_type": "conditional_binding_effect_not_payment"
+    },
+    {
+      "id": "EW4",
+      "finding": "The reasoned resolution does not conclusively establish technical causation or general precedent.",
+      "anchor_ids": [
+        "D60-reasoning",
+        "D60-identity"
+      ],
+      "qualification": "Keep merit/evidence limits. The source itself corrects claim-form$1215to$1213components;neither is the$599direction. No provider liability/causal-outcome upgrade.",
+      "claim_type": "reasoning_and_amount_boundaries"
+    },
+    {
+      "id": "EW5",
+      "finding": "FY25report expressly states no binding decisions,while reporting other resolution pathways.",
+      "anchor_ids": [
+        "FY25-modes",
+        "FY25-data"
+      ],
+      "qualification": "This is positive source reporting scoped toFY25,status10July2025,not inference from missing search hits or proof of no scheme power/no resolution/no ever-exercise. HistoricalD60doesnotconflict.",
+      "claim_type": "reported_zero_scoped_to_period"
+    },
+    {
+      "id": "EW6",
+      "finding": "FY25resolution counts include referrals,advice,conciliation,negotiation and no-further-investigation.",
+      "anchor_ids": [
+        "FY25-counts",
+        "FY25-modes"
+      ],
+      "qualification": "27823closed versus27588received reflect different flows/backlog;not a same-cohort success rate or binding-order count. Keep3232aggregate distinct from2973reviewdenominator;retain within/greater-than90day wording discrepancy without resolving it.",
+      "claim_type": "units_and_method_limits"
+    },
+    {
+      "id": "EW7",
+      "finding": "Reported$1.48mfinancialoutcomes include adjustments,goodwill and offers.",
+      "anchor_ids": [
+        "FY25-financial"
+      ],
+      "qualification": "No independent settlement ledger or cash/payment verification. Mixed measures cannot be treated as all cash recovered,all directions complied with or causal social/economic benefit.",
+      "claim_type": "mixed_financial_outcome_not_cash"
+    },
+    {
+      "id": "EW8",
+      "finding": "Recommendation:separate scheme membership/governing conditions,issued decision,customer acceptance,binding effect,performance and aggregate reporting.",
+      "anchor_ids": [
+        "membership",
+        "D60-order",
+        "FY25-modes",
+        "FY25-counts",
+        "FY25-financial"
+      ],
+      "qualification": "Assistantmode2research recommendation only;no policy/schema adoption,canonical ID/application,hold release or private-case search. A future historical-framework task needs permissible original editions.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "determination": 60,
+    "determination_date": "2007-05-21",
+    "directed_amount_AUD": 599,
+    "claim_form_amount_AUD": 1215,
+    "corrected_components_AUD": 1213,
+    "customer_election_days": 21,
+    "governing_clause_cited": 6,
+    "FY25_reported_binding_decisions": 0,
+    "FY25_data_status_date": "2025-07-10",
+    "FY25_received": 27588,
+    "FY25_resolved": 27823,
+    "FY25_investigated_resolutions": 3232,
+    "FY25_noninvestigated_resolutions": 24591,
+    "FY25_facilitated_resolutions": 2625,
+    "FY25_negotiated_resolutions": 375,
+    "FY25_no_further_investigation": 232,
+    "FY25_review_completed_investigations_denominator": 2973,
+    "FY25_reported_financial_outcomes_AUD": 1480000,
+    "FY25_90day_text_graph_discrepancy_unresolved": true
+  },
+  "stage_boundaries": {
+    "historical_governing_instruments_independently_verified": false,
+    "D60_service_customer_acceptance_payment_or_enforcement_verified": false,
+    "technical_causation_or_general_precedent_established": false,
+    "FY25_financial_outcomes_verified_cash_payments": false,
+    "scheme_population_causal_effectiveness_established": false,
+    "private_customer_data_accessed": false,
+    "canonical_application_or_hold_release": false,
+    "policy_or_schema_adopted": false
+  }
+}

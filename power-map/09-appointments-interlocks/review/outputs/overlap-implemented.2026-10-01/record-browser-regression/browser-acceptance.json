@@ -1,0 +1,994 @@
+{
+  "version": "0.1.0",
+  "status": "pass",
+  "completed_at": "2026-10-01T23:16:04.584Z",
+  "reviewer_codename": "P",
+  "actual_actor": "assistant",
+  "review_kind": "agent_assisted_acceptance_of_frozen_local_browser",
+  "independent_human_signoff": false,
+  "fresh_source_research": false,
+  "source_availability_rechecked": false,
+  "canonical_database_connected": false,
+  "canonical_writes": 0,
+  "application_files_changed": false,
+  "deployment_performed": false,
+  "browser": "154.0.8037.92",
+  "input_hashes": {
+    "index.html": "b14aa66a86c3db2db71aa7a88c49d9550fa235861772f4ff37b685076ce9696f",
+    "data/appointments.v0.1.0.json": "2924127e92ecef08ddcc388d271a945a5988631af610f71f6d8b365734d40d38",
+    "build-verification.json": "d06eca73eb123801932a7d5668efb76b23cc622958084e8026da742575473653",
+    "core.js": "8abb6b3e533b54236fe64764cf114da36abea0bb1bceed5974e6235f53412340",
+    "browser.js": "bd8762c24dc9027df94f829894c3c7f66fca29c605dbed2b6dd5f4406fa9d408",
+    "style.css": "da1aab8ac0dc3c4211114b203cf2bd594274c4f70ecfa77ca31dc79b19b89e00",
+    "template.html": "b7edbd9d5832cc32df0b982aa0b9ff822748885ed4932a15113d566d744f0925"
+  },
+  "snapshot_sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483",
+  "counts": {
+    "reviewed_rows": 36,
+    "held_rows": 6,
+    "row_checks": 42,
+    "term_boundary_checks": 144,
+    "inspected_row_evidence_cards": 130,
+    "unique_canonical_note_targets": 110
+  },
+  "scenarios": [
+    "All 42 occupied rows inspected in rendered browser; original values and review attribution preserved",
+    "Every row evidence card checked for exact anchor, source, locator, status, hash and URL; all local note targets exist",
+    "All 36 reviewed rows independently reconciled with frozen entity/event/membership records; 144 pure-filter endpoint checks pass",
+    "All five body filters and corrected/source-spelling search work",
+    "Acting-chair start/end boundaries, ordinary-member continuation, empty-date error and held-view date exclusion work",
+    "Both Jenny Wilkinson rows remain held and unusable for date/identity overlap computation",
+    "Keyboard activation and exact-canonical-person cross-body navigation work without inferring an overlap",
+    "Kate Symons conflict and explicit PDF page 165 are preserved; 375px/320px layouts have no horizontal overflow"
+  ],
+  "rows": [
+    {
+      "row_id": "arow-3b4217ab8e495d4baf7897d7337ade2a",
+      "name": "Gina Cass-Gottlieb",
+      "page_id": "accc-board",
+      "role": "Chair",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-05c9a96316ce5ae9a4e7cdb74c6c0bca",
+        "anc-ab51f2d8625a5f1c922b8abf79fe0c44",
+        "anc-d6f21c41671d51f2a430206686c29370",
+        "anc-f57db1703d6c53b6bbc2a1f1903a3f89"
+      ],
+      "canonical_targets": [
+        "ent-55fd6440755459e3b9eaf68165680ff8",
+        "evt-a7f697f914545aa08e9f526f6d8293cd",
+        "rel-2f45485d6a925aba91b506eaf18f8048"
+      ],
+      "related_reviewed_rows": 1,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-983d8b3e59785ef39541297eff613157",
+      "name": "Mick Keogh",
+      "page_id": "accc-board",
+      "role": "Deputy Chair",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-0a9079a609205ce0a0051bc6e0b51197",
+        "anc-995782319e77584ab42d97a511cafe15",
+        "anc-a4c7a084b85959efb18a7e617991afb3"
+      ],
+      "canonical_targets": [
+        "ent-5d972958beed531f94ce9272c3e4d8ea",
+        "evt-4112e325e9ec503e880131253f39a8d7",
+        "rel-a52990a5b59e5399a643067721db013d"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-94b96102932d5e77bf133ffb0c2c39f8",
+      "name": "Catriona Lowe",
+      "page_id": "accc-board",
+      "role": "Deputy Chair",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-0f9183fb16b05916976268df8589e6cb",
+        "anc-84c9d773167654af86110f190a9fc7ea",
+        "anc-8f4404a11c565eafb2cbd1757dabed32"
+      ],
+      "canonical_targets": [
+        "ent-249fc2cba0455d30835985b50fdeefa2",
+        "evt-011228cecc6b5dc19907754ff760dcc7",
+        "rel-7e367d11628b5d34920934c742ab9a15"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-5a9641d6b1995b21a707f9de8f57ab47",
+      "name": "Jarrod Ball",
+      "page_id": "accc-board",
+      "role": "Associate member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-020db29855585850bdbea359e3a6d90a",
+        "anc-ff61adbd26fc5182b549de718a588174"
+      ],
+      "canonical_targets": [
+        "ent-357933b5f8975fcc869f21b803dd0941",
+        "evt-f850a3879f6953d5bbd1286da253685f",
+        "rel-fb94128565565ababbb1082bb80b616b"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-aed14dadbfff57ff9b169821139bf7a6",
+      "name": "Clare Savage",
+      "page_id": "accc-board",
+      "role": "Associate member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-1325fa8fdf065894b3b9716f14af632f",
+        "anc-82fe55d99eaa5687b3cf8b2ad327a8e6"
+      ],
+      "canonical_targets": [
+        "ent-b42588c51bc45f80913ac35d5ad2e3aa",
+        "evt-ec38f50ab8455143ac9695b135c54222",
+        "rel-16ff8214bfb15e62b5c01c53caddf608"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-f558617384595406a8c9f76c3ffcada4",
+      "name": "Justin Oliver",
+      "page_id": "accc-board",
+      "role": "Associate member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-057ca7e527d05424a4e886547a100c0c",
+        "anc-7db9debef99d5852998ed34f9707734b"
+      ],
+      "canonical_targets": [
+        "ent-253a7bc9a8225455b5f559a313fd9fa6",
+        "evt-069c7f2b4dbb52b19e91b96c1bfbb542",
+        "rel-0c4c3828224d56498cee1c9b239bf42c"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-aa2eda507e955ca9adabf12c1f6c2db3",
+      "name": "Nerida O'Loughlin",
+      "page_id": "accc-board",
+      "role": "Associate member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-0db66992437a59ca9f360b1da7312e33",
+        "anc-21a19a96607852fb8c3e28cbe7c1ad0e",
+        "anc-eb414c02c26c55f6bf4d6721d2fc8deb"
+      ],
+      "canonical_targets": [
+        "ent-b2c0dbb996f854faace458bc5c36a5d6",
+        "evt-b34f141908be54718ebd37316b734bd0",
+        "rel-d3d5d00c9b575f1f8786a2969a5aa8b4"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-cfcaf8b789e056dd9b2c145069e938ec",
+      "name": "Stephen Ridgeway",
+      "page_id": "accc-board",
+      "role": "Associate member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-21a19a96607852fb8c3e28cbe7c1ad0e",
+        "anc-d5d0281096285cbeb30a1e633b0c4b94",
+        "anc-d84fbcd0a4215cc2a401aa7a2ebaa2a9"
+      ],
+      "canonical_targets": [
+        "ent-f011257457905414a9e82a0711b352f5",
+        "evt-63fecf6e14bb54ffa6de5727e4cc8b59",
+        "rel-f33c4c81aafc58e8b6d110970be28b81"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-a6a7bd90543253bc88f55a80fda4cf8f",
+      "name": "Adam Suckling",
+      "page_id": "accc-board",
+      "role": "Associate member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-21a19a96607852fb8c3e28cbe7c1ad0e",
+        "anc-2f5d1c7d4b11505c8449e70071b52afa",
+        "anc-320237f694985e7fb98c1cb4465baa32"
+      ],
+      "canonical_targets": [
+        "ent-19035efaabf652ac8a6cd61bdfa2eaee",
+        "evt-d93dbb4b74de57f6944ee938b03ae761",
+        "rel-65ba39f4d6075c0893cea0ac1d289b1d"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-7f6efe1970c652259d101c1ae76db688",
+      "name": "Luke Woodward",
+      "page_id": "accc-board",
+      "role": "Commissioner",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-81f667c58a875ebca75e2cb02810417d",
+        "anc-d577cf126dbc5454ae14b4b75db08322"
+      ],
+      "canonical_targets": [
+        "ent-4096a42d69dd52e0adcb34be4667b943",
+        "evt-a855193f000a5633b299c5ab965c1ebb",
+        "rel-ee42bba2f39a59979791c4349eff43fd"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-f8db2561003450a68f3307adf5822330",
+      "name": "Ian Oppermann",
+      "page_id": "accc-board",
+      "role": "Commissioner",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-554574db737555288fb91175f17e9c9c",
+        "anc-f6ed14e047b45443b525497fbe0c9b51"
+      ],
+      "canonical_targets": [
+        "ent-7b163b4177e25b30af6ce4a26fcfbe62",
+        "evt-32f479ebd8595b548fee241e1993fd21",
+        "rel-a5d4a2c93f385f1aa22cfc779cbc8830"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-45bd4e5ad77e583bb7bbdc754c188303",
+      "name": "Anna Brakey",
+      "page_id": "accc-board",
+      "role": "Commissioner",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-0d05cec355cf53e7b0e2a7563ebfefe5",
+        "anc-cf338e2d7b7155c7ab80aae533ceba5a"
+      ],
+      "canonical_targets": [
+        "ent-b8345badd23256fd92424a907563ed7f",
+        "evt-f08154f674b457cb9e577f4b87092504",
+        "rel-592305696dfd52e79f8dc723a12c605a"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-a99ef4bdad4a57b4bd57adfabd88c83f",
+      "name": "Philip Williams",
+      "page_id": "accc-board",
+      "role": "Commissioner",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-2bd572854e6d51bda9b85cc72f71f387",
+        "anc-c178d2e272c35ddf9b5596eb84389842",
+        "anc-c7f9e0ada89a5f96ad713c232eee20e8"
+      ],
+      "canonical_targets": [
+        "ent-93f9bb7a7a2259e3acddf680e2ae701e",
+        "evt-5d68ceeff9ae54438fff4a864d42bda2",
+        "rel-80aacea421f45b6b81e7521ed349bb44"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-a51bb646d2e851d7b472abf087108a1e",
+      "name": "John Lonsdale",
+      "page_id": "apra-board",
+      "role": "Chair",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-0597f5f6da4559068dd30157766a24b5",
+        "anc-0af846227ee9534fb4d132c56f0a5146",
+        "anc-194492b3000d5f38a9c7649026ac8ad6",
+        "anc-21eaf4a5c06e5c3ab4073a48cd0a5e11",
+        "anc-a9bd4a4544125839b8560581cb68ceae",
+        "anc-b6867e3e16f552849b3bb0219c034d2b"
+      ],
+      "canonical_targets": [
+        "ent-46605cb82ee25bb986b0e0ca1ab8eb41",
+        "evt-5abf969a887a5461b0a5b61ee25bf796",
+        "rel-3fd7bba09c055b9b8ed17a16241ff838"
+      ],
+      "related_reviewed_rows": 1,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-bbdd1bf040735352a63c54e05ea9ad11",
+      "name": "Therese McCarthy Hockey",
+      "page_id": "apra-board",
+      "role": "Deputy Chair",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-194492b3000d5f38a9c7649026ac8ad6",
+        "anc-2d68a542616b5ccc8483d6c26d09e5a6",
+        "anc-3fde5fa7ea725349a25c52573758e5f3"
+      ],
+      "canonical_targets": [
+        "ent-85c8bff4b12e57b0904cfcefcdedbd3f",
+        "evt-78368de6c64b5e209df553245626cd41",
+        "rel-e0e67e5bc1ea5fd087c9d4d28d43e2ab"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-9b4f75d5dede549da9b81fe9526f79b4",
+      "name": "David Bradbury",
+      "page_id": "apra-board",
+      "role": "Deputy Chair",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-194492b3000d5f38a9c7649026ac8ad6",
+        "anc-2d68a542616b5ccc8483d6c26d09e5a6",
+        "anc-fde86f57a0ca502c8956713c09f79da2"
+      ],
+      "canonical_targets": [
+        "ent-453b98a3a20a5673acb9a4e7a0c8fec1",
+        "evt-be3d91bddbd953eca83d340fa89c75b4",
+        "rel-c88b3b34b7f35039b754d90c74822c50"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-a10b9e90e177507dac63d7e3b0953633",
+      "name": "Suzanne Smith",
+      "page_id": "apra-board",
+      "role": "Member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-04ec63ff9a5758f19d20a109abe62eec",
+        "anc-194492b3000d5f38a9c7649026ac8ad6",
+        "anc-2b8cca0f657b5e0caa73264445665d60"
+      ],
+      "canonical_targets": [
+        "ent-3b7543741efc5318a63a9b0e7b0e3bb6",
+        "evt-1af93c37c31852b898e2f1af77c783b6",
+        "rel-7bf1c6f626405631a6608259c28996db"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-06228f79b3535f9f864007e0a5daf5a3",
+      "name": "Andrea Laing",
+      "page_id": "board-of-taxation",
+      "role": "Acting Chair",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-2f70f4184cdc59f6acd46924eda6909a",
+        "anc-34ce58a59bf45c92a5f3ca8a0c196408",
+        "anc-89731775bee556fab7162ed26071cb41",
+        "anc-b6abc07e65745f3faab53803dbca3dcc",
+        "anc-e120ce8c9ce354fdb0ecdfc2b10022a0",
+        "anc-f195fbcafd9b509b92167f2a765d636f"
+      ],
+      "canonical_targets": [
+        "ent-f29f9f2e88aa5cb7bf9f338034ade201",
+        "evt-e839ca63fdc15bcba042295d0bf478f8",
+        "rel-b11046f6e55c569da7bff9b6a90df704"
+      ],
+      "related_reviewed_rows": 1,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-2df766e989025145960e7126f57f0cca",
+      "name": "Rob Heferen",
+      "page_id": "board-of-taxation",
+      "role": "Ex officio member — Commissioner of Taxation",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-9e4ca7fa83985d34b4e972d3024a65b5",
+        "anc-ce33599b1a435918a2dad9e6ca407e4b",
+        "anc-f97e49483d3e5f64b09031411e323ab4"
+      ],
+      "canonical_targets": [
+        "ent-f1b703773ca85656b285ca0c81476669",
+        "evt-7d8ffc2118445d71bff1a0b4fcad660c",
+        "rel-81c217843bf05a4e8fc822ca4e73e725"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-a4310378bc785b7e88bc77532f3308be",
+      "name": "Andrew Mills",
+      "page_id": "board-of-taxation",
+      "role": "Member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-0b3e0e1281685f32a2244a90b2bada76",
+        "anc-1431e433024354c596e4d69b59408224",
+        "anc-ce33599b1a435918a2dad9e6ca407e4b"
+      ],
+      "canonical_targets": [
+        "ent-c97d11a6c9215d92a472dba4df2e4ff6",
+        "evt-a3127804020054dc92ee172adbcb5208",
+        "rel-0982bcbd21115fb1aca04718a325d1ad"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-b48dee6953815f68800c717aa1d086a4",
+      "name": "Andrea Laing",
+      "page_id": "board-of-taxation",
+      "role": "Member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-2f70f4184cdc59f6acd46924eda6909a",
+        "anc-34ce58a59bf45c92a5f3ca8a0c196408",
+        "anc-89731775bee556fab7162ed26071cb41",
+        "anc-b6abc07e65745f3faab53803dbca3dcc",
+        "anc-e120ce8c9ce354fdb0ecdfc2b10022a0",
+        "anc-f195fbcafd9b509b92167f2a765d636f"
+      ],
+      "canonical_targets": [
+        "ent-f29f9f2e88aa5cb7bf9f338034ade201",
+        "evt-b2c9d1514f8a50d896a51baa7e967f7a",
+        "rel-0733495cd55657be8d7dc30c17a95760"
+      ],
+      "related_reviewed_rows": 1,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-ec14ea48be3853c2bdf7dd47a1b93778",
+      "name": "Ian Kellock",
+      "page_id": "board-of-taxation",
+      "role": "Member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-34ce58a59bf45c92a5f3ca8a0c196408",
+        "anc-8d11bcce7da35648a160110c7af6fe6c",
+        "anc-b068b0a6e3d8590cb324b238b791d969",
+        "anc-cd02d0969d0153c58fabd55e42ddb129"
+      ],
+      "canonical_targets": [
+        "ent-904d949c82c5528d9dc0c922e5da6436",
+        "evt-099be1cf35245b73983654cbb3e354fe",
+        "rel-2dc427041e815209bb176efcda8c02d7"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-855de930f1d45a7db1a9998c315d7593",
+      "name": "Judy O'Connell",
+      "page_id": "board-of-taxation",
+      "role": "Member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-4ac86d0d178b568b9f2ba3e854fe69d2",
+        "anc-ce33599b1a435918a2dad9e6ca407e4b",
+        "anc-d8b1e806d38d5d51811fd0b1551a4ed4"
+      ],
+      "canonical_targets": [
+        "ent-f2af6d226e6c54ca81eae954b6915edd",
+        "evt-85bee4cfe0b954b1a3eaa451a7a3cca6",
+        "rel-cd83cebde53c572ca73f8a38e1e89f06"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-911e28d4a6055abbadec1fc456d11dd0",
+      "name": "Bruce Preston",
+      "page_id": "rba-monetary-policy-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-42f6bb99f1d7581aa2664d98ebb62568",
+        "anc-a2c490e14dc2517ba4e0e004eff2facd"
+      ],
+      "canonical_targets": [
+        "ent-29808de3ba285989be3534d1ee441583",
+        "evt-ce7f410107c95e8eb2610c0869824b09",
+        "rel-b757cb58cfbe5ae6a1e954bc8b9e4ff2"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-247ea42fe1275cc4878643047d7aa019",
+      "name": "Iain Ross",
+      "page_id": "rba-monetary-policy-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-0e5c0f76a17e5ab49eacfe7b48227f90",
+        "anc-32df6dad5f0e5c1ab31a467c85bc3c94"
+      ],
+      "canonical_targets": [
+        "ent-3352dfee3a595b1f84a5e8d75a36207e",
+        "evt-aabd12b872d753f7bdd69ac11e1e6bd8",
+        "rel-641e3d6d2afa5b0190774e008be9cd02"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-ea3721e506935b2a9ef1ee6f742bffba",
+      "name": "Renée Fry-McKibbin",
+      "page_id": "rba-monetary-policy-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-1e1622d5a1d7506a94f908c9d3a2b386",
+        "anc-439e33ed80fe56c3a1150b9b8a54189d",
+        "anc-780b6c380f9b52f6ad99c0d523ac3896"
+      ],
+      "canonical_targets": [
+        "ent-f3f4fd77eaec5bcaac4e0260ab4d2f16",
+        "evt-a92ff3b6a250595887eab1b044db7ec8",
+        "rel-6fef15d236d3586e849904ec42a5d05b"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-ff780ea2845857d7bcf8654dd3b9be0a",
+      "name": "Marnie Baker",
+      "page_id": "rba-monetary-policy-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-7529e31c3d445fb99003bf7e1eb59d9d",
+        "anc-8ec52af670de528bb194bc329cf53b31"
+      ],
+      "canonical_targets": [
+        "ent-83666a327a6d539f9a88297bd16bb7b0",
+        "evt-09382bebfd75575388c04e00001e8dda",
+        "rel-ffe4a54b82e457cfbb2e70e4256ff7cf"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-f3303b5910625ab8bb78f42e4eb12041",
+      "name": "Carolyn Hewson",
+      "page_id": "rba-monetary-policy-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-37a2e370f31150abb61d1420139e1a56",
+        "anc-a7cbb758a86f50379849dbeb6eaeed6a"
+      ],
+      "canonical_targets": [
+        "ent-0a57a87cc5f65caba0e78e7fcb2f56aa",
+        "evt-39470a2fcc5851e8b2a6584876ad737c",
+        "rel-711f904a5ca159c6b22ff0ff84ca60fe"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-c31560d2e0435740a4878b3b1b5e2cc2",
+      "name": "Melinda Cilento",
+      "page_id": "rba-monetary-policy-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-21b04d4485eb5085944d8a8df21f1eee",
+        "anc-f39d3d75fce750ef80805b4796351463"
+      ],
+      "canonical_targets": [
+        "ent-3b01ef57748f53baa062ed4d7a60c105",
+        "evt-43772546aa9054679df0404e7b188ede",
+        "rel-b74a9d9143ad5a4999ce18fff4320751"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-4474a8ae49b75528ac4e6dce16fb54cc",
+      "name": "Michele Bullock",
+      "page_id": "rba-payments-system-board",
+      "role": "Chair",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-72d57718366450ecb65f9f6474929b1b",
+        "anc-7ab079895b585b1dbb46c388cd5f2ce4"
+      ],
+      "canonical_targets": [
+        "ent-5742877b45a35b4b92f21a952c9f3374",
+        "evt-5db61ad1b07d5632ba869e9bc34e12fc",
+        "rel-79ca2166b7635e10a3f8ceeab26992cb"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-c5d96ff4c46e57a3a8a66400b66f0b7a",
+      "name": "Ross Buckley",
+      "page_id": "rba-payments-system-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-888f7bc5094e568e9bb43fc74d9fc7bd",
+        "anc-cec7714e95345d3f8fc82f805a6f9e97"
+      ],
+      "canonical_targets": [
+        "ent-436a59759d555612a5e4dc756df28965",
+        "evt-5f30274ced9a51faa2d6295fbd1c806a",
+        "rel-1b532d600e21512e8679078ba1847c06"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-c81b01e8a52b5dc789160a151185ed09",
+      "name": "Deborah Ralston",
+      "page_id": "rba-payments-system-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-4beb818752d1582fa4f758547a5b99a0",
+        "anc-943ef7adceff5b99ba2e62ed6e4e3fb1"
+      ],
+      "canonical_targets": [
+        "ent-942d44f1f0ae5549aebe4a695964e61d",
+        "evt-3d5966b2426958559fa4c4c1860baf93",
+        "rel-5eebe179c3105f3b830a8583750cac1f"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-6e2215893f6750edb4d47f16daff5187",
+      "name": "Gina Cass-Gottlieb",
+      "page_id": "rba-payments-system-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-05c9a96316ce5ae9a4e7cdb74c6c0bca",
+        "anc-ab51f2d8625a5f1c922b8abf79fe0c44",
+        "anc-d6f21c41671d51f2a430206686c29370",
+        "anc-f57db1703d6c53b6bbc2a1f1903a3f89"
+      ],
+      "canonical_targets": [
+        "ent-55fd6440755459e3b9eaf68165680ff8",
+        "evt-b88a1c97cd7b5fcd8d9f9c72f3df5ad7",
+        "rel-16aa693736075135a74a6b7351c5f60b"
+      ],
+      "related_reviewed_rows": 1,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-117dfd96a18d5cc29d1d44bea90e6648",
+      "name": "Michelle Deaker",
+      "page_id": "rba-payments-system-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-0a83fc7d44465aaa95d45c2cb4761d3e",
+        "anc-49e55ff1b8f35470897bb19052adbe06"
+      ],
+      "canonical_targets": [
+        "ent-733c2d43942451e8963b45b83547ab13",
+        "evt-e78ab91e54b852fa866b46cc98d766ee",
+        "rel-e99827847fd15c94b80c5b5b9abbe91a"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-3214b627cfb75a7fa5d0a7dba3ece132",
+      "name": "John Lonsdale",
+      "page_id": "rba-payments-system-board",
+      "role": "APRA representative / non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-0597f5f6da4559068dd30157766a24b5",
+        "anc-0af846227ee9534fb4d132c56f0a5146",
+        "anc-194492b3000d5f38a9c7649026ac8ad6",
+        "anc-21eaf4a5c06e5c3ab4073a48cd0a5e11",
+        "anc-a9bd4a4544125839b8560581cb68ceae",
+        "anc-b6867e3e16f552849b3bb0219c034d2b"
+      ],
+      "canonical_targets": [
+        "ent-46605cb82ee25bb986b0e0ca1ab8eb41",
+        "evt-d4410cbbe48a50dbb251ab6ee584b9d3",
+        "rel-7c96c86596ea570ba0c3143f90f5778d"
+      ],
+      "related_reviewed_rows": 1,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-7a4b982d9ab057c6ba61a9d4d8534df1",
+      "name": "Scott Farrell",
+      "page_id": "rba-payments-system-board",
+      "role": "Non-executive member",
+      "held": false,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-5f51fdd584285405819c3f7a503430f2",
+        "anc-a784df7e87d65eb3b3a4f4f06020e8f9"
+      ],
+      "canonical_targets": [
+        "ent-f8acf4bb963d537b8c0211afebf21430",
+        "evt-c242dd916d1256ae8000200bd528ea90",
+        "rel-5a86d494b6105ed6ac1ae0be728b2a25"
+      ],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 4,
+      "date_calculation": "four_endpoint_checks_pass"
+    },
+    {
+      "row_id": "arow-30d0e2337d2d5c15b7ab49e85289a9b8",
+      "name": "Kate Symons",
+      "page_id": "accc-board",
+      "role": "Associate member",
+      "held": true,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-43799cf831955bae86d921bf14fca922",
+        "anc-6288940b4331501ea37120b3c35019c9"
+      ],
+      "canonical_targets": [],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 1,
+      "date_calculation": "excluded"
+    },
+    {
+      "row_id": "arow-5d3f0663467a5c57a0c04e0536e932ca",
+      "name": "Lynne Gallagher",
+      "page_id": "accc-board",
+      "role": "Associate member",
+      "held": true,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-074a16468aa55646b2dd7139b14e5f3a",
+        "anc-c218a038386d58fba4f7be6711208803"
+      ],
+      "canonical_targets": [],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 1,
+      "date_calculation": "excluded"
+    },
+    {
+      "row_id": "arow-4f4cc98414175b869a289d90925fd7c7",
+      "name": "Jenny Wilkinson",
+      "page_id": "board-of-taxation",
+      "role": "Ex officio member — Treasury Secretary",
+      "held": true,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-20fc59059e5153eaacd35609b0096e2a",
+        "anc-22c609d794ae57d98b20399c048989e7",
+        "anc-640d4e354ee9572c9882f7678e973735",
+        "anc-9da99b01cc5e55f1b3a70f12ac41c1d4",
+        "anc-ce6651c8c1445665a5823672b5695ec5",
+        "anc-d8a1b9529e855997a7c431e47c403b5c",
+        "anc-f0df1f6ba9265c739017fcad5b03066a"
+      ],
+      "canonical_targets": [],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 1,
+      "date_calculation": "excluded"
+    },
+    {
+      "row_id": "arow-1d70c86a25bd5415be2557fe239a2cb1",
+      "name": "Meredith Leigh",
+      "page_id": "board-of-taxation",
+      "role": "Ex officio member — First Parliamentary Counsel",
+      "held": true,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-095fba9bdff65401942f67a3150d76cb",
+        "anc-31a4b382356a5569ad43821833ec9142",
+        "anc-4d5b2f9ec4a35c13816bb34ee28e7308"
+      ],
+      "canonical_targets": [],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 1,
+      "date_calculation": "excluded"
+    },
+    {
+      "row_id": "arow-7b1c08cf3fff51eb9ffc2ad4a478d427",
+      "name": "Jenny Wilkinson",
+      "page_id": "rba-monetary-policy-board",
+      "role": "Ex officio member — Treasury Secretary",
+      "held": true,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-20fc59059e5153eaacd35609b0096e2a",
+        "anc-22c609d794ae57d98b20399c048989e7",
+        "anc-640d4e354ee9572c9882f7678e973735",
+        "anc-9da99b01cc5e55f1b3a70f12ac41c1d4",
+        "anc-ce6651c8c1445665a5823672b5695ec5",
+        "anc-d8a1b9529e855997a7c431e47c403b5c",
+        "anc-f0df1f6ba9265c739017fcad5b03066a"
+      ],
+      "canonical_targets": [],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 1,
+      "date_calculation": "excluded"
+    },
+    {
+      "row_id": "arow-c982da423c175c9fb4adf5a0d1cf3e99",
+      "name": "Brad Jones",
+      "page_id": "rba-payments-system-board",
+      "role": "Deputy Chair",
+      "held": true,
+      "browser_inspection": "pass",
+      "frozen_record_reconciliation": "pass",
+      "original_row_and_review": "pass",
+      "evidence_anchor_ids": [
+        "anc-114b29e0a2215607b9dabf260225efe2",
+        "anc-787931c1859b5af9913140f135e65e13"
+      ],
+      "canonical_targets": [],
+      "related_reviewed_rows": 0,
+      "canonical_note_links": 1,
+      "date_calculation": "excluded"
+    }
+  ],
+  "javascript_errors": [],
+  "http_requests": []
+}

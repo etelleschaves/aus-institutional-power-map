@@ -1,0 +1,15 @@
+# VMA adoption: bounded official-record search
+
+Both earlier VMA packets are integrated into [handover revision 65](../../Project_handover_overnight_v65.2026-11-03.md). This distinct successor records six qualified [findings](findings.json), including one assistant recommendation, accepted under mode 2. No individual user or independent review is claimed.
+
+Nine queries sought an official response, adopted governance or implementation arrangements following the October 2025 evaluation. The [DSS volunteering page](https://www.dss.gov.au/volunteering-initiatives), last modified 14 January 2026 as currently read, lists six priority groups, describes original funding and links to a funded-organisations directory. These observations do not establish adoption of the evaluation’s proposed governance, funding or reporting reforms. The directory was not opened and no individual award, agreement, written consent or payment was inspected.
+
+A newly discovered [GrantConnect lead](https://www.grants.gov.au/Go/Show?GoUuid=9974ed3a-cfe8-432a-ae42-c390544d508b), distinct from inherited stopped grant URLs, returned HTTP 403 on one ordinary public read. Its body remains unread. It was stopped without login, alternate copy, mirror or bypass. Search snippets were not used to establish grant terms, dates or adoption; incidental resurfacing in the final broad results is recorded. The DNS-failed DSS evaluation landing page was not requested.
+
+No permissible record establishing specific adoption was found within this coverage. This is not proof of non-adoption, non-action or absence of an official response. Coverage is not exhaustive: ministerial archives, annual reports, FOI files, complete registers and historical page versions were not inspected. Earlier mixed-method and causal limitations, unresolved funding/model/awareness figures, peak-hosted report provenance and reference-only evidence remain unchanged. Recommendations, response, adoption, signed agreements, payments and outcomes remain separate stages.
+
+[Sources](sources.json), [anchors](anchors.json), [search log](search-log.json) and [process](process.json) record two unique targets, one readable official HTML page, one HTTP denial, nine queries and seven locators. No source bytes, capture, hash, extraction, screenshots or visual review. No action is pending or uncertain.
+
+[Decisions](decisions.json), [baseline](preservation-baseline.json) and [verification](verification.json) preserve 2,661 scoped files and recheck 417 handover links. All 11 holds and seven unsatisfied NSW gates remain. No canonical/catalogue/schema/queue/hold changes, outreach or publication. Scoped integrity checks do not certify whole-workspace/live-database integrity or actual legal compliance, adoption or payments.
+
+[Next step](next-step.json): stop this unchanged search pending a specific permitted primary response or adoption record. No crucial user decision is needed to record the unresolved outcome. Any separate recipient-directory task must distinguish listed funding status from individual instruments and settlement.

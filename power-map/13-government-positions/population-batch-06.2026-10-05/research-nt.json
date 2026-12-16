@@ -1,0 +1,161 @@
+{
+  "sources": [
+    {
+      "id": "b6-nt-cmc-about",
+      "url": "https://cmc.nt.gov.au/about-us",
+      "title": "About us — Department of the Chief Minister and Cabinet",
+      "publisher": "Northern Territory Government",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Our management; Organisational structure PDF link.",
+      "scope": "Chief Executive Officer label and official chart route.",
+      "limits": "Role label only; names and personal information excluded. Functions, shared services and chart links are not authority edges or additional office evidence. This re-reads the same URL cited by the parent; it is a same-route label recheck, not independent-source corroboration."
+    },
+    {
+      "id": "b6-nt-cmc-chart",
+      "url": "https://cmc.nt.gov.au/media/docs/about-us/cmc-org-structure.pdf",
+      "title": "Chief Minister and Cabinet organisational structure",
+      "publisher": "Northern Territory Government",
+      "accessed_on": "2026-10-05",
+      "access_state": "discovery_only",
+      "locator": "Linked one-page chart; extracted text only, no completed visual inspection.",
+      "scope": "Route for later chart verification; no new office adopted.",
+      "limits": "Local download returned HTTP 403 twice, including standard browser user-agent; web screenshot unavailable. Text extraction exposed roles but layout was not visually verified. No source hash, chart date or full-read status asserted."
+    },
+    {
+      "id": "b6-nt-dtf-about",
+      "url": "https://treasury.nt.gov.au/about-us",
+      "title": "About us — Department of Treasury and Finance",
+      "publisher": "Northern Territory Government",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "About us main text and department organisation chart link.",
+      "scope": "Official route to the organisation chart.",
+      "limits": "Page still cites a 1 July 2019 administrative arrangement and links a 2022 chart. Live page availability does not certify current structure. No powers adopted."
+    },
+    {
+      "id": "b6-nt-dtf-chart-2022",
+      "url": "https://treasury.nt.gov.au/pms/corporate/1-January-2022-Org-Chart.pdf",
+      "title": "Department of Treasury and Finance organisation chart — January 2022 route",
+      "publisher": "Northern Territory Government",
+      "accessed_on": "2026-10-05",
+      "access_state": "discovery_only",
+      "locator": "Linked one-page PDF; extracted text and filename indicate 1 January 2022.",
+      "scope": "Historic chart route only; no new positions adopted.",
+      "limits": "Local download returned HTTP 403 and web screenshot was unavailable. No visual receipt or source hash. Extracted date is not a verified current-office date; do not use the live landing page as proof of freshness."
+    },
+    {
+      "id": "b6-nt-dtf-annuals",
+      "url": "https://treasury.nt.gov.au/publications/annual-reports",
+      "title": "Annual reports — Department of Treasury and Finance",
+      "publisher": "Northern Territory Government",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Department of Treasury and Finance heading and 2024-25 report link.",
+      "scope": "Official route to a newer reporting-period source than the 2022 chart.",
+      "limits": "The latest DTF report link displayed on this inspected page was 2024-25. This is not proof that no newer report exists elsewhere; linked report pages were not visually inspected."
+    },
+    {
+      "id": "b6-nt-dtf-report-2025",
+      "url": "https://treasury.nt.gov.au/__data/assets/pdf_file/0004/1566274/2024-25-dtff-annual-report.pdf",
+      "title": "Department of Treasury and Finance Annual Report 2024-25",
+      "publisher": "Northern Territory Government",
+      "accessed_on": "2026-10-05",
+      "access_state": "unavailable",
+      "locator": "Official annual-report download link.",
+      "scope": "Unresolved route to a newer chart; no role claims imported.",
+      "limits": "Web retrieval exceeded its content-length limit and local download returned HTTP 403. No PDF pages, chart date, source hash or role boxes visually verified."
+    },
+    {
+      "id": "b6-nt-dtf-nttc-label",
+      "url": "https://treasury.nt.gov.au/dtf/nttc/about-nttc",
+      "title": "About NTTC",
+      "publisher": "Northern Territory Government",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Corporate governance paragraph explicitly naming the Under Treasurer of the Department of Treasury and Finance.",
+      "scope": "Corroboration of departmental Under Treasurer label only.",
+      "limits": "The same incidental official source route used by the parent was re-read. This is not independent-source corroboration or a current establishment list. Statutory functions, board membership and corporation-sole claims not adopted."
+    },
+    {
+      "id": "b6-nt-dtf-people-route",
+      "url": "https://treasury.nt.gov.au/about-us/our-people",
+      "title": "Attempted Department of Treasury and Finance people route",
+      "publisher": "Northern Territory Government",
+      "accessed_on": "2026-10-05",
+      "access_state": "unavailable",
+      "locator": "Attempted alternative leadership route; tool returned inaccessible.",
+      "scope": "Access-gap record only.",
+      "limits": "No readable page returned; no role or absence claim based on this route."
+    }
+  ],
+  "position_seeds": [],
+  "institution_dispositions": [
+    {
+      "institution_key": "nt_cmc",
+      "label": "Department of the Chief Minister and Cabinet",
+      "jurisdiction": "NT",
+      "status": "deferred",
+      "source_ids": [
+        "b6-nt-cmc-about",
+        "b6-nt-cmc-chart"
+      ],
+      "seed_keys": [],
+      "gaps": [
+        "Chief Executive Officer label corroborated in official HTML; chart-based additions remain deferred after local download and screenshot failures.",
+        "Extracted chart text includes administrative executive labels, unit labels and other offices. No new job, reporting edge, title association or chart date is accepted without visual verification.",
+        "A failed chart retrieval does not imply office absence, vacancy or abolition."
+      ],
+      "selection_basis": "Chart-based deepening and prior-label reconciliation"
+    },
+    {
+      "institution_key": "nt_dtf",
+      "label": "Department of Treasury and Finance",
+      "jurisdiction": "NT",
+      "status": "deferred",
+      "source_ids": [
+        "b6-nt-dtf-about",
+        "b6-nt-dtf-chart-2022",
+        "b6-nt-dtf-annuals",
+        "b6-nt-dtf-report-2025",
+        "b6-nt-dtf-nttc-label",
+        "b6-nt-dtf-people-route"
+      ],
+      "seed_keys": [],
+      "gaps": [
+        "Under Treasurer label corroborated by re-reading the official NTTC governance page; no new departmental chart evidence for the inherited role.",
+        "The live about page links a January 2022 chart. The 2024-25 annual-report route is newer but neither PDF could be downloaded for visual verification.",
+        "Deputy, director and lower administrative roles remain unenumerated; extracted older titles are not treated as current roles.",
+        "No date of abolition, vacancy, continuity or valid-from is inferred."
+      ],
+      "selection_basis": "Chart-based deepening and prior-label reconciliation"
+    }
+  ],
+  "observations": [
+    {
+      "key": "b6_nt_cmc_head",
+      "position_id": "gpo-0258",
+      "source_ids": [
+        "b6-nt-cmc-about"
+      ],
+      "locator": "Our management section: Chief Executive Officer role label.",
+      "observed_title": "Chief Executive Officer",
+      "outcome": "corroborated_label",
+      "notes": "Published management label corroborated on official HTML. No new chart verification, holder or October establishment certification; parent record preserved. This re-reads the same URL cited by the parent; it is a same-route label recheck, not independent-source corroboration.",
+      "source_pages": {}
+    },
+    {
+      "key": "b6_nt_dtf_head",
+      "position_id": "gpo-0259",
+      "source_ids": [
+        "b6-nt-dtf-nttc-label"
+      ],
+      "locator": "Corporate governance: explicit Under Treasurer of the Department of Treasury and Finance wording.",
+      "observed_title": "Under Treasurer",
+      "outcome": "corroborated_label",
+      "notes": "Existing incidental official route re-read; not an independent source. Label only, not chart confirmation, legal power, office holder, reporting line or current occupancy. Parent record preserved.",
+      "source_pages": {}
+    }
+  ],
+  "document_inspections": []
+}

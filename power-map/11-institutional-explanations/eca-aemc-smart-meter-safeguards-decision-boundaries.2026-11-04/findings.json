@@ -1,0 +1,116 @@
+{
+  "research_only": true,
+  "original_agenda_section": "26;63",
+  "bounded_question": "What do accessible primary sources establish about ECA consumer representation and the AEMC smart-meter safeguard decision, without upgrading attribution into influence or implementation?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/asic-2026-audit-matched-followthrough-comparison.2026-11-04/findings.json",
+    "sha256": "2dc16572254c6cf307dffd7a4acf717eddfd17c89b5dfab2fe272ab3da2f676a"
+  },
+  "rows": [
+    {
+      "id": "SM1",
+      "finding": "The 28 November 2024 determination is a documented AEMC rollout decision; its named proponents differ from ECA.",
+      "anchor_ids": [
+        "identity",
+        "separate-process"
+      ],
+      "qualification": "Retain consultation role and separate ECA real-time-data proposal; do not merge those proceedings or infer enabling authority/delegation from the decision alone.",
+      "claim_type": "decision_and_actor_boundaries"
+    },
+    {
+      "id": "SM2",
+      "finding": "ECA published support for acceleration alongside objections to automatic pricing transition and requests for useful information.",
+      "anchor_ids": [
+        "summary-position",
+        "summary-version"
+      ],
+      "qualification": "Own webpage summary only; updated date and attachment label do not establish exact original submitted PDF content/date. Original PDF denied.",
+      "claim_type": "attributed_published_position"
+    },
+    {
+      "id": "SM3",
+      "finding": "AEMC describes a two-year consent safeguard for retail tariff changes after smart-meter deployment, with comparative bill and usage information.",
+      "anchor_ids": [
+        "consent"
+      ],
+      "qualification": "Decision account of final rules, not original rule-text verification or current legal advice. Retail consent does not freeze network tariff assignment; after two years different notice/information requirements apply.",
+      "claim_type": "qualified_decision_content"
+    },
+    {
+      "id": "SM4",
+      "finding": "The reported safeguard has scope exceptions and a specified rollout window.",
+      "anchor_ids": [
+        "exceptions",
+        "timing"
+      ],
+      "qualification": "Account says1December2025 to31May2031 upgrades; last-day upgrade can carry protection to31May2033. Distinguish per-customer duration from program expiry; no actual implementation/compliance verified.",
+      "claim_type": "temporal_and_scope_conditions"
+    },
+    {
+      "id": "SM5",
+      "finding": "The determination records varied stakeholder duration preferences and adopts two years rather than the proposed three.",
+      "anchor_ids": [
+        "duration-reasons"
+      ],
+      "qualification": "Its footnote attributes enduring-right preference to ECA and others. This is AEMC attribution, not original submission verification or causal proof that ECA secured or failed to secure a change.",
+      "claim_type": "attribution_not_causation"
+    },
+    {
+      "id": "SM6",
+      "finding": "Flat standing-offer availability described by AEMC depends on jurisdictional implementation and designated retailer scope.",
+      "anchor_ids": [
+        "flat-offers"
+      ],
+      "qualification": "No local implementing instrument, current entitlement, actual offer or consumer take-up inspected. Do not universalise a conditional rule mechanism.",
+      "claim_type": "conditional_implementation"
+    },
+    {
+      "id": "SM7",
+      "finding": "Universal NEM uptake by2030 and stated benefits are targets and expected effects.",
+      "anchor_ids": [
+        "target-benefits"
+      ],
+      "qualification": "No installations, actual bills, savings, emissions, compliance or causal effects measured by this bounded comparison. Source denials do not prove absence of public evidence.",
+      "claim_type": "target_not_outcome"
+    },
+    {
+      "id": "SM8",
+      "finding": "Recommendation: retain separate states for proposal, published position, attributed consideration, decision, implementing instrument and observed performance.",
+      "anchor_ids": [
+        "identity",
+        "summary-position",
+        "duration-reasons",
+        "timing",
+        "flat-offers"
+      ],
+      "qualification": "Assistant mode2 research recommendation only; no adopted schema/policy, actor ID, catalogue application or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "decision_date": "2024-11-28",
+    "reference": "ERC0378",
+    "per_customer_consent_years": 2,
+    "proposed_duration_years": 3,
+    "reported_safeguard_start": "2025-12-01",
+    "reported_program_end": "2031-05-31",
+    "last_day_customer_protection_example_end": "2033-05-31",
+    "target_uptake_year": 2030,
+    "ECA_webpage_updated": "2025-03-28",
+    "original_ECA_submission_verified": false,
+    "jurisdictional_flat_offer_implementation_verified": false
+  },
+  "stage_boundaries": {
+    "original_amending_rules_or_current_law_verified": false,
+    "original_ECA_full_submission_verified": false,
+    "ECA_causal_influence_established": false,
+    "actual_rollout_compliance_bills_savings_outcomes_verified": false,
+    "private_customer_data_accessed": false,
+    "canonical_application_or_hold_release": false,
+    "policy_or_schema_adopted": false
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "document_type": "act_court_registry_bounded_research_acceptance",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-11-03",
+  "approval_actor": "user",
+  "user_instruction": "Yes approved",
+  "approval_context": "The user approved the three immediately preceding research-only conclusions: Chief Coroner concurrent capacity, coronial registrar concurrent capacity with separate classification review, and conditional deputy-registrar appointment mechanism without observed exercise. The prompt expressly excluded catalogue/canonical changes and left appointment requirements and actual exercise open.",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "human_review_claimed": false
+  },
+  "approved_decision_ids": [
+    "ACT1",
+    "ACT2",
+    "ACT3"
+  ],
+  "approved_review_successor": {
+    "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/reviewed-proposals.json",
+    "sha256": "7eebfa9cb193dd9f1d8306b0621568234e99e3c386c29e487e5cd556984e2241"
+  },
+  "approved_decision_sheet": {
+    "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/REVIEW.md",
+    "sha256": "2686cb610eeb213c24136c16062fa122be407a572714c1faef747045d419150c"
+  },
+  "review_assessment": {
+    "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/acceptance-review.json",
+    "sha256": "d4d3736398ee2a104d11b173838ab6a4cc2cf4db993773bdf8d61baa3b843c7d"
+  },
+  "retained_global_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "scope": "Accept only the three corrected successor research recommendations with their exact evidence scopes, alternatives and remaining limitations.",
+  "not_authorized_by_this_acceptance": [
+    "Catalogue recoding or admission; canonical creates, merges, aliases, predicates or database writes",
+    "Holder, vacancy, tenure or operational-authority intervals",
+    "Hold release, deployment, MCP activation, scheduling or outreach",
+    "Acceptance of future ACT-G2 findings or proof of actual exercise"
+  ],
+  "separate_next_research_authorization": "The parent delegation separately instructs bounded ACT-G2 research. Research acceptance itself is not approval of the future findings.",
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "holds_released": [],
+    "holder_records_added": 0,
+    "outreach": false,
+    "mcp_deployed": false
+  }
+}

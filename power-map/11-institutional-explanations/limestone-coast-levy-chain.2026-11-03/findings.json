@@ -1,0 +1,104 @@
+{
+  "research_only": true,
+  "original_agenda_section": "65",
+  "bounded_question": "What primary records establish the Limestone Coast2024\u201325 levy decision/declaration/collection chain, and what financial/evidence limits remain?",
+  "rows": [
+    {
+      "id": "LC1",
+      "finding": "Confirmed Board minutes record approval of a5.9% CPI application to2024\u201325 landscape and water levies on7December2023.",
+      "anchor_ids": [
+        "resolution"
+      ],
+      "qualification": "Board resolution is distinct from Ministerial water-levy declaration, statutory validity and actual collection.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LC2",
+      "finding": "The officially linked2024\u201325 plan describes land-use fixed charges, councils collecting and contributing quarterly, and DEW collecting water levies for the Minister.",
+      "anchor_ids": [
+        "index-link",
+        "plan-landscape",
+        "plan-water"
+      ],
+      "qualification": "Plan and indicative council figures do not prove actual bills or payment. Historical enabling law and original landscape-contribution notice formalities remain unverified.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LC3",
+      "finding": "The20June2024 Gazette publishes Susan Close\u2019s11June s76 water-levy notice for the four named prescribed wells areas, effective for the financial year commencing1July2024.",
+      "anchor_ids": [
+        "gazette-notice",
+        "plan-water"
+      ],
+      "qualification": "Fixed239.81 dollars/licence plus category rates/exemptions. Public supply1.940 cents/kL equals19.40 dollars/ML; general0.306 equals3.06. Exact allocation categories matter; no payer-specific liability or payment finding.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LC4",
+      "finding": "The report records9.819m dollars of levy income and aggregate cash receipts; note3.1 splits5.490m council levies and4.329m water levies.",
+      "anchor_ids": [
+        "recognition",
+        "receipts"
+      ],
+      "qualification": "Council income is recognised on invoicing; water on funds received from DEW. These accounting statements do not verify each payer or bank settlement.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LC5",
+      "finding": "The embedded audit gives an unmodified financial opinion while reporting that some contracts lacked authorisation by an appropriate delegate, alongside account-coding weaknesses.",
+      "anchor_ids": [
+        "audit"
+      ],
+      "qualification": "No finding identifies these as levy transactions or proves invalidity, cure or all-transaction compliance. The auditor\u2019s review is not independent review of this packet.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LC6",
+      "finding": "Reader text shows unreconciled report-summary/audited-result and plan/report-budget differences.",
+      "anchor_ids": [
+        "differences",
+        "plan-budget"
+      ],
+      "qualification": "Unaudited net/comprehensive(211) differs from audited net(181)/comprehensive45 thousand dollars. Plan levy budgets5,489,539/4,596,339 differ from report summary5.312m/4.772m. No common budget revision or cause established; visual verification required.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LC7",
+      "finding": "Research recommendation: retain Board, Minister, councils and DEW as distinct actors across decision, declaration, billing, fund administration and reported receipt.",
+      "anchor_ids": [
+        "identity",
+        "resolution",
+        "gazette-notice",
+        "recognition"
+      ],
+      "qualification": "Analyst interpretation for research only, not adopted ontology or canonical links. Historical powers, delegation and actual ecological impact remain separate questions.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "arithmetic_checks": {
+    "council_income_thousand": 5490,
+    "water_income_thousand": 4329,
+    "total_income_thousand": 9819,
+    "audited_income_thousand": 16044,
+    "audited_expense_thousand": 16225,
+    "audited_net_thousand": -181,
+    "revaluation_thousand": 226,
+    "audited_comprehensive_thousand": 45,
+    "summary_net_thousand": -211,
+    "cents_per_kL_to_dollars_per_ML_factor": 10,
+    "rate_pairs": [
+      [
+        1.94,
+        19.4
+      ],
+      [
+        0.306,
+        3.06
+      ],
+      [
+        0.031,
+        0.31
+      ]
+    ]
+  }
+}

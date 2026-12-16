@@ -1,0 +1,494 @@
+{
+  "sources": [
+    {
+      "id": "boards2-rba-charter",
+      "url": "https://www.rba.gov.au/about-rba/our-policies/governance-board-charter.html",
+      "title": "Governance Board Charter — March 2025",
+      "publisher": "Reserve Bank of Australia",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Section 3 Membership; section 5 Governor as chief executive",
+      "scope": "Role labels and existence of Governance Board chair, deputy chair, non-executive membership and Governor",
+      "limits": "Charter text read; no current occupancy, capacity, powers or appointment-authority claims imported. Governance Board is distinct from the monetary-policy and payments boards."
+    },
+    {
+      "id": "boards2-csiro-board",
+      "url": "https://www.csiro.au/en/about/people/board-members",
+      "title": "Board members",
+      "publisher": "CSIRO",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "About the Board, composition paragraph; Chair and members of the Board role labels",
+      "scope": "Board Chair, Chief Executive and other non-executive member roles",
+      "limits": "Only role existence and labels retained; current biographies, personal affiliations, counts and dates of appointments excluded."
+    },
+    {
+      "id": "boards2-abc-board",
+      "url": "https://www.abc.net.au/about/abc-board",
+      "title": "The ABC Board",
+      "publisher": "Australian Broadcasting Corporation",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening Board description; Meet the ABC Board",
+      "scope": "Chair, Deputy Chair, Managing Director, Staff Elected Director and other published director roles",
+      "limits": "A public role list, not a complete legal establishment. Ordinary-pool boundary is an analytical partition of listed roles, not a statutory class. No holder names retained."
+    },
+    {
+      "id": "boards2-arena-board",
+      "url": "https://arena.gov.au/about/board-arena-renewable-energy/",
+      "title": "ARENA Board",
+      "publisher": "Australian Renewable Energy Agency",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "About our Board; Members, Chair and Deputy Chair headings and remaining member profiles",
+      "scope": "Board Chair, Deputy Chair and other published membership roles",
+      "limits": "No appointment mechanism, capacity or funding-authority claims retained. Linked PDF charters not opened."
+    },
+    {
+      "id": "boards2-arena-executive",
+      "url": "https://arena.gov.au/about/executive-team/",
+      "title": "Executive team",
+      "publisher": "Australian Renewable Energy Agency",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Members, Chief Executive Officer heading",
+      "scope": "Chief Executive Officer role label",
+      "limits": "Other executive roles visible but not enumerated in this bounded batch; no holder, tenure or powers claim retained."
+    },
+    {
+      "id": "boards2-aec-structure",
+      "url": "https://www.aec.gov.au/about_aec/structure.htm",
+      "title": "AEC organisational structure",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Leadership; Statutory appointments table; The Australian Electoral Commission",
+      "scope": "Electoral Commissioner, Commission Chairperson and Non-judicial member; distinction between Commission and statutory agency",
+      "limits": "Existence and labels only. Regional positions and the office network remain unenumerated here. No appointment authority, occupancy or capacity claim retained."
+    },
+    {
+      "id": "boards2-nhmrc-council",
+      "url": "https://www.nhmrc.gov.au/about-us/leadership-and-governance/council",
+      "title": "Council",
+      "publisher": "National Health and Medical Research Council",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening description; Composition of the Council of NHMRC",
+      "scope": "Council Chair and other Council membership roles, explicitly in advisory context",
+      "limits": "Council must not be represented as a corporate governing board from its name alone. Named expertise categories and overlapping committee roles are not expanded into individual seats."
+    },
+    {
+      "id": "boards2-nhmrc-executive",
+      "url": "https://www.nhmrc.gov.au/about-us/leadership-and-governance/senior-executive-and-leadership-team",
+      "title": "Senior executive and leadership team",
+      "publisher": "National Health and Medical Research Council",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening CEO-led structure description; Acting Chief Executive Officer heading",
+      "scope": "Chief Executive Officer role existence",
+      "limits": "The acting label describes an occupancy arrangement, not a separate enduring office. No acting or substantive holder is recorded. Linked organisation-chart PDF not opened."
+    },
+    {
+      "id": "boards2-rba-board-route",
+      "url": "https://www.rba.gov.au/about-rba/boards/governance-board/",
+      "title": "Governance Board",
+      "publisher": "Reserve Bank of Australia",
+      "accessed_on": "2026-10-05",
+      "access_state": "unavailable",
+      "locator": "Direct open and official navigation link returned redirect-only page without substantive text",
+      "scope": "Discovery route only",
+      "limits": "Search preview was substantive but full-page retrieval was not. No seed relies on this source; readable official charter used instead."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "au_rba_governor",
+      "title": "Governor",
+      "body": "Reserve Bank of Australia",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-rba-charter"
+      ],
+      "locator": "Section 5: Governor as chief executive",
+      "limit": "Agency-head mapping, not vice-regal governor. Other board chair roles are separate; no holder implied."
+    },
+    {
+      "key": "au_rba_governance_board_chair",
+      "title": "Chair",
+      "body": "Reserve Bank of Australia — Governance Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-rba-charter"
+      ],
+      "locator": "Section 3: Membership",
+      "limit": "Chair role distinct from Governor; overlapping occupancy is not modelled or counted."
+    },
+    {
+      "key": "au_rba_governance_board_deputy_chair",
+      "title": "Deputy Chair",
+      "body": "Reserve Bank of Australia — Governance Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_deputy_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-rba-charter"
+      ],
+      "locator": "Section 3: Membership",
+      "limit": "Additional board function; do not add to member-pool capacity."
+    },
+    {
+      "key": "au_rba_governance_board_nonexecutive_pool",
+      "title": "Non-executive member places",
+      "body": "Reserve Bank of Australia — Governance Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "boards2-rba-charter"
+      ],
+      "locator": "Section 3: Membership",
+      "limit": "Pool excludes executive membership categories but can overlap chair/deputy roles. No capacity or invented seat identifiers."
+    },
+    {
+      "key": "au_csiro_board_chair",
+      "title": "Board Chair",
+      "body": "CSIRO — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-csiro-board"
+      ],
+      "locator": "About the Board composition; CSIRO Board Chair label",
+      "limit": "Office label only; no holder or tenure claim."
+    },
+    {
+      "key": "au_csiro_chief_executive",
+      "title": "Chief Executive",
+      "body": "CSIRO",
+      "jurisdiction": "AU",
+      "family_key": "public_institutions",
+      "role_type_ids": [
+        "public_research_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-csiro-board"
+      ],
+      "locator": "About the Board composition; CSIRO Chief Executive label",
+      "limit": "Chief executive role recorded once, not duplicated as an additional person through Board membership."
+    },
+    {
+      "key": "au_csiro_other_nonexecutive_board_pool",
+      "title": "Other non-executive Board member places",
+      "body": "CSIRO — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "boards2-csiro-board"
+      ],
+      "locator": "About the Board composition paragraph",
+      "limit": "Excludes Chair and Chief Executive. No capacity, vacancy arithmetic or individual numbered seats."
+    },
+    {
+      "key": "au_abc_board_chair",
+      "title": "Chair",
+      "body": "Australian Broadcasting Corporation — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-abc-board"
+      ],
+      "locator": "Meet the ABC Board: Chair label",
+      "limit": "Role label only; no holder or appointment-term claim."
+    },
+    {
+      "key": "au_abc_board_deputy_chair",
+      "title": "Deputy Chair",
+      "body": "Australian Broadcasting Corporation — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_deputy_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-abc-board"
+      ],
+      "locator": "Meet the ABC Board: Deputy Chair label",
+      "limit": "Deputy-chair function, not an additional employee count."
+    },
+    {
+      "key": "au_abc_managing_director",
+      "title": "Managing Director",
+      "body": "Australian Broadcasting Corporation",
+      "jurisdiction": "AU",
+      "family_key": "public_institutions",
+      "role_type_ids": [
+        "public_broadcasting_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-abc-board"
+      ],
+      "locator": "Opening description; Meet the ABC Board: ABC Managing Director label",
+      "limit": "Recorded once across executive and board contexts; no governing powers imported."
+    },
+    {
+      "key": "au_abc_staff_elected_director",
+      "title": "Staff Elected Director",
+      "body": "Australian Broadcasting Corporation — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-abc-board"
+      ],
+      "locator": "Meet the ABC Board: Staff Elected Director label",
+      "limit": "Distinct published role label retained; election procedures and legal seat conditions not assessed."
+    },
+    {
+      "key": "au_abc_other_published_directors_pool",
+      "title": "Other published Board director places",
+      "body": "Australian Broadcasting Corporation — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "boards2-abc-board"
+      ],
+      "locator": "Meet the ABC Board: other listed directors",
+      "limit": "Analytical pool excludes Chair, Deputy Chair, Managing Director and Staff Elected Director. Not a statutory seat class or capacity claim."
+    },
+    {
+      "key": "au_arena_board_chair",
+      "title": "Chair",
+      "body": "Australian Renewable Energy Agency — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-arena-board"
+      ],
+      "locator": "Members: Chair heading",
+      "limit": "Role label only; no holder or powers claim."
+    },
+    {
+      "key": "au_arena_board_deputy_chair",
+      "title": "Deputy Chair",
+      "body": "Australian Renewable Energy Agency — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_deputy_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-arena-board"
+      ],
+      "locator": "Members: Deputy Chair heading",
+      "limit": "Role label only; no holder or committee-membership inference."
+    },
+    {
+      "key": "au_arena_other_published_board_members_pool",
+      "title": "Other published Board member places",
+      "body": "Australian Renewable Energy Agency — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "boards2-arena-board"
+      ],
+      "locator": "Members: profiles following Chair and Deputy Chair",
+      "limit": "Excludes published Chair and Deputy Chair roles. No capacity or claim that the webpage exhausts the legal establishment."
+    },
+    {
+      "key": "au_arena_chief_executive",
+      "title": "Chief Executive Officer",
+      "body": "Australian Renewable Energy Agency",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-arena-executive"
+      ],
+      "locator": "Members: Chief Executive Officer heading",
+      "limit": "Role existence only; no holder, funding delegation or tenure imported."
+    },
+    {
+      "key": "au_aec_commission_chairperson",
+      "title": "Chairperson",
+      "body": "Australian Electoral Commission — Commission",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-aec-structure"
+      ],
+      "locator": "Statutory appointments table; The Australian Electoral Commission",
+      "limit": "Commission chair, not statutory-agency chief executive. Generic governance-chair type is analytical; title remains Chairperson."
+    },
+    {
+      "key": "au_aec_nonjudicial_member",
+      "title": "Non-judicial member",
+      "body": "Australian Electoral Commission — Commission",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-aec-structure"
+      ],
+      "locator": "Statutory appointments table; Commission composition paragraph",
+      "limit": "Explicit individual office category, not an ordinary-member pool. No occupant or qualification assessment."
+    },
+    {
+      "key": "au_aec_electoral_commissioner",
+      "title": "Electoral Commissioner",
+      "body": "Australian Electoral Commission — statutory agency",
+      "jurisdiction": "AU",
+      "family_key": "integrity",
+      "role_type_ids": [
+        "electoral_commissioner"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-aec-structure"
+      ],
+      "locator": "Leadership; Statutory appointments table",
+      "limit": "Commission and statutory agency are distinct contexts. Commissioner recorded once; no separate extra incumbent inferred from Commission membership."
+    },
+    {
+      "key": "au_nhmrc_council_chair",
+      "title": "Council Chair",
+      "body": "National Health and Medical Research Council — Council",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "advisory_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-nhmrc-council"
+      ],
+      "locator": "Composition of the Council: the Chair",
+      "limit": "Advisory-chair type; do not treat Council as an agency-governing board from its name."
+    },
+    {
+      "key": "au_nhmrc_other_council_members_pool",
+      "title": "Other Council member places",
+      "body": "National Health and Medical Research Council — Council",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "advisory_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "boards2-nhmrc-council"
+      ],
+      "locator": "Composition of the Council and Principal Committee chair note",
+      "limit": "Excludes Council Chair; combines published membership categories provisionally. No capacity, numbered seats or extra people inferred from overlapping offices."
+    },
+    {
+      "key": "au_nhmrc_chief_executive",
+      "title": "Chief Executive Officer",
+      "body": "National Health and Medical Research Council",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "boards2-nhmrc-executive"
+      ],
+      "locator": "Opening CEO-led structure paragraph; Acting Chief Executive Officer heading",
+      "limit": "Substantive role only. Acting is not a separate permanent office or an asserted vacancy; occupancy remains unassessed."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "boards2-gap-scope",
+      "scope": "Six institutional samples",
+      "detail": "This batch does not enumerate all Commonwealth bodies, all their boards, committees, executives, statutory appointment categories or organisational posts. National Library and ACCC were not added; no negative existence claim follows."
+    },
+    {
+      "id": "boards2-gap-rba-route",
+      "scope": "RBA Governance Board public profile route",
+      "detail": "Direct and linked retrieval returned redirect-only content. The inspected official March 2025 charter supplies seed evidence; the unread profile supplies none. Monetary Policy Board and Payments System Board positions remain unenumerated."
+    },
+    {
+      "id": "boards2-gap-overlap",
+      "scope": "Board and executive membership overlap",
+      "detail": "Position entries are not additive person counts. RBA non-executive pool can overlap chair/deputy roles; CSIRO, ABC and AEC leadership can also carry board or Commission membership. Those relationships and occupancies are not asserted here."
+    },
+    {
+      "id": "boards2-gap-legal-establishment",
+      "scope": "Capacities and legal office definitions",
+      "detail": "Descriptions and titles are retained without statutory-capacity, appointment-authority, tenure, power, vacancy or current-occupancy claims. Relevant instruments and complete establishment need separate review."
+    },
+    {
+      "id": "boards2-gap-nhmrc-facet",
+      "scope": "NHMRC Council classification",
+      "detail": "Use advisory function facets, despite advisory role templates sharing the existing governing_boards family. Council advice to the CEO must not become a governing or reports-to relationship."
+    },
+    {
+      "id": "boards2-gap-types",
+      "scope": "Existing role-template mapping",
+      "detail": "No required missing type prevents this batch. RBA Governor uses agency_head rather than vice-regal governor. AEC Commission Chairperson and Non-judicial member use broad governance templates with original titles preserved; these mappings are analytical and unreviewed."
+    },
+    {
+      "id": "boards2-gap-public-source-rights",
+      "scope": "Source use",
+      "detail": "References only; no source bytes, images or biographies archived. Public readability is not a finding of archival or redistribution permission. No outreach undertaken."
+    }
+  ]
+}

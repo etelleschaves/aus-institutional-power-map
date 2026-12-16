@@ -1,0 +1,95 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "Sydney Metro City Southwest accreditation August 2024",
+      "domains": [
+        "onrsr.com.au"
+      ]
+    },
+    {
+      "q": "Sydney Metro MTS accredited August 2024 passenger approval",
+      "domains": [
+        "onrsr.com.au"
+      ]
+    },
+    {
+      "q": "Sydney Metro City 19 August 2024 passenger services opened accreditation",
+      "domains": [
+        "nsw.gov.au",
+        "sydneymetro.info"
+      ]
+    },
+    {
+      "q": "\"Metro\" \"19 August 2024\" \"opens\" site:nsw.gov.au/media-releases"
+    },
+    {
+      "q": "\"Metro\" \"19 August 2024\" \"opened\" site:sydneymetro.info/article"
+    }
+  ],
+  "query_calls": 3,
+  "unique_opened_primary_targets": 3,
+  "guarded_source_operations": 4,
+  "substantive_source_records_read": 3,
+  "original_accreditation_instruments_read": 0,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/amsa-navigation-historical-framework.2026-11-04/next-step.json",
+      "sha256": "fd0fc8bd2bad88106b45cb533885abc88cb7f210c157fd4cd7d84e9ce0afbb4c"
+    },
+    "stops_checked": 80,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open independently published ONRSR contemporaneous statement or selected annual-report text",
+        "url": "https://www.onrsr.com.au/publications/media/sydney-metro",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "open independently published ONRSR contemporaneous statement or selected annual-report text",
+        "url": "https://www.onrsr.com.au/documents/Publication/2024-2025-ONRSR-Annual-Report.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "find selected SydneyMetroCity retrospective accreditation passage in successfulreport",
+        "url": "https://www.onrsr.com.au/documents/Publication/2024-2025-ONRSR-Annual-Report.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      },
+      {
+        "operation": "open independent NSW16August2024announcement of reportedapproval and intendedopening",
+        "url": "https://www.nsw.gov.au/media-releases/sydney-metro-city-to-open-on-monday-19-august",
+        "preflight_passed": true,
+        "stops_at_preflight": 80
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Fivequerystrings/threecalls. Threeprimarytargetsopened and onefindselectedSydneyMetropassagewithin successfulannualreport. Allfouroperationspreflighted; no failure/retry/newstop. Selectedreportspreads only.",
+  "not_opened": [
+    "All80inherited stops, twoaliases, ABCBdomain, deniedAMSA/ACCCsources, restrictedannexures and privatecasefiles.",
+    "ONRSRprivatePortal/NLXP, originalaccreditation/variation/certificateconditions, safetycase, historicallegislation/delegation, contracts/payments and independentlyauditedtrainlogs notinspected.",
+    "Othersearch-onlyannualreports/corporateplans,19Augustopeningrelease and2025anniversarymetrics notopened orused as inspectedperformanceevidence.",
+    "No contact/subscription/ratings/login/MyServiceNSWaction, outreach, upload/publication, sourcebytes/download/extraction/visualreview or excludedRSLartifact/validator."
+  ],
+  "result": "Eightqualifiedroles/stage/accreditation/reportedopening findings. All80stops/aliases/domain/holds/gaps unchanged; no originalinstrument or independentperformance conclusion."
+}

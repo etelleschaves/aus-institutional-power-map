@@ -1,0 +1,15 @@
+# CER–CEC: historical product-listing requirements
+
+3 November 2026. This successor qualifies the [reported nomination study](../cer-product-listing-nomination.2026-11-03/README.md); the original remains frozen.
+
+The [Register version grid](https://www.legislation.gov.au/F2001B00053/latest/versions) places the reported **31 October 2024** nomination in **compilation 85, F2024C01001**, effective 14 October–13 December 2024. Compilation 84, F2024C00360, covers the 15 July proposal. [October text](https://www.legislation.gov.au/F2001B00053/2024-10-14/2024-10-14/text/original/epub/OEBPS/document_1/document_1.html) and [April text](https://www.legislation.gov.au/F2001B00053/2024-04-11/2024-04-11/text/original/epub/OEBPS/document_1/document_1.html) contain identical text in the five selected blocks; no whole-instrument equivalence is claimed.
+
+[Requirements](requirements.json) cover all seven subregulations of 20AE: the nominated publisher or CEC fallback; written nomination; the separate pre-2023 general consultation; mandatory considerations; publication of the particular proposal and consideration of submissions; the affected-person submission window; and publication of the nominee’s contact details. Considering the required matters is distinct from proving compliance or delivery. Contact publication is not an express requirement in this clause to publish the whole nomination instrument.
+
+**The timing remains unresolved.** Regulation 20AE(6) allows submissions within 28 days after publication day. Using the reported 15 July date gives **12 August 2024**, while CER announced **11 August at 5 pm AEST**. The [calculation](timing-check.json) preserves assumptions and the original cutoff. This is a potential mismatch, not a finding that the nomination was invalid, submissions were excluded or the CER breached the law.
+
+[Five findings](findings.json) also distinguish product eligibility, serial-number recipients, model-ineligibility declarations and installer accreditation. Listing alone does not establish certificate entitlement; particular products, instruments, compliance and measured improvements remain unverified. [Decisions](decisions.json) record bounded assistant acceptance under delegated authority, retaining the timing hypothesis as unresolved.
+
+[Sources](sources.json) record three successful official HTML captures and two inherited CER sources rechecked locally, with truthful times and hashes. [Anchors/comparisons](anchors.json) cover ten provision blocks. No PDF/visual review or governed archive is claimed. [Coverage](search-log.json) records one unsuccessful report-date URL; the official version grid supplied the valid compilation routes. No restricted source was bypassed.
+
+[Validation](verification.json) checks protected state, source hashes, fresh extraction, temporal mapping, provision comparisons and date arithmetic. All holds and canonical/catalogue/schema records remain unchanged. [Next evidence](next-step.json) must address the actual instrument or timing; no compliance or implementation conclusion is inferred.

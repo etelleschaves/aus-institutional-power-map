@@ -1,0 +1,287 @@
+{
+  "sources": [
+    {
+      "id": "batch2-cw-index",
+      "url": "https://www.directory.gov.au/commonwealth-entities-and-companies",
+      "title": "Commonwealth entities and companies",
+      "publisher": "Australian Government Directory",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Title table: 197 body-name rows, AAF Company through WSA Co Limited",
+      "scope": "One inspected Commonwealth entity/company directory index",
+      "limits": "Index transcription only. Not AGOR-wide coverage, body legal-status adjudication, a source of office authority, or a census of all public positions. Individual detail links not enumerated."
+    },
+    {
+      "id": "batch2-secretaries",
+      "url": "https://www.pmc.gov.au/government/administration/secretary-appointments",
+      "title": "Secretary appointments to departments of state",
+      "publisher": "Department of the Prime Minister and Cabinet",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Current appointments of secretaries of departments of state: Department of state column and Secretary heading; 16 rows",
+      "scope": "Department-scoped secretary office descriptions",
+      "limits": "Only department and office descriptors retained. Names, terms and appointment instruments not harvested. Acting status is not a new substantive office. Source-list accounting does not certify current occupancy or all government leadership coverage."
+    },
+    {
+      "id": "batch2-directory-license",
+      "url": "https://www.directory.gov.au/copyright",
+      "title": "Copyright",
+      "publisher": "Australian Government Directory",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening licence and attribution paragraphs",
+      "scope": "Reuse notice for factual Directory extraction",
+      "limits": "Attribution retained; source bytes and excluded images/Coat of Arms not stored."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "au_pmc_department_secretary",
+      "title": "Secretary",
+      "body": "Department of the Prime Minister and Cabinet",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of the Prime Minister and Cabinet row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_agriculture_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Agriculture, Fisheries and Forestry",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Agriculture, Fisheries and Forestry row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_attorney_general_department_secretary",
+      "title": "Secretary",
+      "body": "Attorney-General's Department",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Attorney-General's Department row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_climate_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Climate Change, Energy, the Environment and Water",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Climate Change, Energy, the Environment and Water row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_education_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Education",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Education row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_employment_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Employment and Workplace Relations",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Employment and Workplace Relations row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_finance_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Finance",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Finance row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_foreign_affairs_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Foreign Affairs and Trade",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Foreign Affairs and Trade row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_health_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Health, Disability and Ageing",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Health, Disability and Ageing row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_home_affairs_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Home Affairs",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Home Affairs row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_industry_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Industry, Science and Resources",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Industry, Science and Resources row / Secretary column",
+      "limit": "Substantive secretary office only; the acting label concerns occupancy and does not establish an extra office or vacancy."
+    },
+    {
+      "key": "au_infrastructure_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_social_services_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Social Services",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Social Services row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_treasury_department_secretary",
+      "title": "Secretary",
+      "body": "Department of the Treasury",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of the Treasury row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    },
+    {
+      "key": "au_veterans_department_secretary",
+      "title": "Secretary",
+      "body": "Department of Veterans' Affairs",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "department_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "batch2-secretaries"
+      ],
+      "locator": "Current appointments table / Department of Veterans' Affairs row / Secretary column",
+      "limit": "Department-scoped secretary description only; holders, term dates, instruments, powers and rename continuity not assessed."
+    }
+  ],
+  "gaps": [
+    {
+      "key": "other_commonwealth_positions",
+      "scope": "Commonwealth agencies and their internal establishments",
+      "status": "open",
+      "detail": "The directory body index is transcribed, but most bodies' office-level records remain unexamined. AGOR and PGPA reconciliation is not completed."
+    }
+  ]
+}

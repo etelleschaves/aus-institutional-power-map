@@ -1,0 +1,836 @@
+{
+  "sources": [
+    {
+      "id": "b11-east-sydney-elected",
+      "url": "https://www.cityofsydney.nsw.gov.au/lord-mayor-and-councillors",
+      "title": "Lord Mayor and councillors",
+      "publisher": "City of Sydney",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Page heading and introduction; Role of the Lord Mayor; Role of councillors.",
+      "scope": "Lord Mayor and councillor-role labels within the City of Sydney council scope.",
+      "limits": "No page-update date established. Published councillor totals, election cycles, lack of wards, delegated functions, fees, names and contacts are not imported. The page explicitly associates mayoral and councillor roles; the pool remains unquantified and unresolved for overlap."
+    },
+    {
+      "id": "b11-east-sydney-ceo",
+      "url": "https://www.cityofsydney.nsw.gov.au/report-issue/report-suspicions-of-fraudulent-or-corrupt-conduct",
+      "title": "Report suspicions of fraudulent or corrupt conduct",
+      "publisher": "City of Sydney",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Message from the CEO, closing Chief Executive Officer / City of Sydney sign-off.",
+      "scope": "Direct administrative-head title only.",
+      "limits": "No page-update date established. Instructions and reporting forms on this page are not requests to take action. No disclosure authority, complaint, submission, contact detail, named holder or reporting relationship is adopted."
+    },
+    {
+      "id": "b11-east-newcastle-councillors",
+      "url": "https://newcastle.nsw.gov.au/council/councillors",
+      "title": "Councillors",
+      "publisher": "City of Newcastle",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Councillors heading; Lord Mayor section; councillor labels beneath ward sections.",
+      "scope": "Council-scoped Lord Mayor and grouped councillor-role evidence.",
+      "limits": "No page-update date established. Election-effective wording concerns a named holder and is not a role-validity date. Ward names, seat counts, parties, holders and contacts are excluded; overlap with mayoral/deputy capacities remains unresolved."
+    },
+    {
+      "id": "b11-east-newcastle-lord-mayor",
+      "url": "https://newcastle.nsw.gov.au/council/councillors/lord-mayor",
+      "title": "Lord Mayor",
+      "publisher": "City of Newcastle",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Lord Mayor page heading and introduction.",
+      "scope": "Direct elected-head title within City of Newcastle.",
+      "limits": "No page-update date established. May 2026 election wording is not an office-validity finding. Biography, mayoral functions, diaries, invitation/reporting forms, holders and contacts are not imported."
+    },
+    {
+      "id": "b11-east-newcastle-about",
+      "url": "https://newcastle.nsw.gov.au/council/about-council",
+      "title": "About Council",
+      "publisher": "City of Newcastle",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "About Council navigation and councillor/Lord Mayor links.",
+      "scope": "Council navigation context only.",
+      "limits": "No independent role-existence claim is based on navigation. No page-update date established; linked content is separately identified when used."
+    },
+    {
+      "id": "b11-east-newcastle-leadership",
+      "url": "https://newcastle.nsw.gov.au/about-us/our-organisation/executive-leadership-team-and-organisation-structure",
+      "title": "Executive Leadership Team and Organisation Structure",
+      "publisher": "City of Newcastle",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Chief Executive Officer heading and first paragraph naming City of Newcastle.",
+      "scope": "Direct council administrative-head title.",
+      "limits": "Opening organisation-structure dates concern 2022 and are not adopted as office-validity or present-establishment certification. HTML head text was read; linked organisation-chart PDF was not inspected. Biography, directors, holders, appointments and reporting edges are excluded."
+    },
+    {
+      "id": "b11-east-newcastle-organisation",
+      "url": "https://newcastle.nsw.gov.au/about-us/our-organisation",
+      "title": "Our Organisation",
+      "publisher": "City of Newcastle",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Our organisation structure; The administration; The elected Council; Newcastle LGA and NSW context.",
+      "scope": "Local council context and distinction between administrative and elected role categories.",
+      "limits": "No page-update date established. Population, workforce, ward and councillor totals, term lengths, statutory functions, reporting statements and planning relationships are not imported. Greater Newcastle regional context is not equated with this council scope."
+    },
+    {
+      "id": "b11-east-melbourne-home-attempt",
+      "url": "https://www.melbourne.vic.gov.au/",
+      "title": "City of Melbourne homepage (attempted)",
+      "publisher": "City of Melbourne",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Bounded retrieval attempt on 7 October 2026.",
+      "scope": "Access limitation only; no office or scope evidence.",
+      "limits": "Homepage retrieval returned HTTP 403. No content, role absence, abolition or vacancy is inferred."
+    },
+    {
+      "id": "b11-east-melbourne-directory",
+      "url": "https://www.vic.gov.au/know-your-council-melbourne-city-council",
+      "title": "Know Your Council – Melbourne City Council",
+      "publisher": "Victorian Government",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Profile; Melbourne City Council context; Lord Mayor and CEO headings; Councillors section.",
+      "scope": "Official municipal context plus Lord Mayor and literal CEO labels.",
+      "limits": "Page updated 6 May 2026; this is not a validity or current-occupancy date. The published CEO abbreviation is retained without inventing a longer title. Linked council councillor navigation failed in the tool and supplied no additional evidence. Maps, contacts, people and linked reports were not adopted. City of Melbourne selection and Melbourne City Council wording are provisional scope labels, not a resolved canonical legal name."
+    },
+    {
+      "id": "b11-east-melbourne-electoral",
+      "url": "https://vec.vic.gov.au/electoral-boundaries/local-councils/melbourne-city-council",
+      "title": "Melbourne City Council",
+      "publisher": "Victorian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Council heading; opening role-category sentence; Leadership Team and Councillors headings.",
+      "scope": "Direct local council and elected-role category evidence.",
+      "limits": "No page-update date established. Published counts, election history, individual names and representation-review PDFs are not imported. Separate leadership-team and councillor lists do not resolve legal overlap or establish a pool capacity."
+    },
+    {
+      "id": "b11-east-geelong-home",
+      "url": "https://www.geelongaustralia.com.au/",
+      "title": "City of Greater Geelong",
+      "publisher": "City of Greater Geelong",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Redirected official homepage and council branding.",
+      "scope": "Navigation and selected council context.",
+      "limits": "Observed redirect to https://www.geelongcity.vic.gov.au/. Homepage states last updated 22 September 2026; dynamic news has later dates. Neither the redirect nor page dates establish legal succession, boundaries or office validity. No role is inferred from the homepage alone."
+    },
+    {
+      "id": "b11-east-geelong-elected",
+      "url": "https://www.geelongcity.vic.gov.au/council/mayor-and-councillors",
+      "title": "Mayor and councillors",
+      "publisher": "City of Greater Geelong",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Opening elected-representative description; Your councillors; Mayor label within a councillor profile heading.",
+      "scope": "Mayor and grouped councillor-role labels in the municipal context.",
+      "limits": "Page last updated 27 April 2026, alongside later news links. Names, contact details, election/term dates, councillor totals and ward identities are excluded. Mayor and Deputy Mayor appear within councillor-labelled entries; legal overlap remains unresolved and no pool capacity is inferred."
+    },
+    {
+      "id": "b11-east-geelong-structure",
+      "url": "https://app.geelongcity.vic.gov.au/council/organisation-structure.aspx",
+      "title": "Organisational structure of the City of Greater Geelong",
+      "publisher": "City of Greater Geelong",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Page heading and Chief Executive Officer HTML heading.",
+      "scope": "Direct administrative-head label within the named city organisation.",
+      "limits": "No page-update date established. Textual HTML heading was read; no chart-image relationships or PDF content were interpreted. All lower roles, vacancies, people, service functions and reporting lines remain outside scope."
+    },
+    {
+      "id": "b11-east-brisbane-home",
+      "url": "https://www.brisbane.qld.gov.au/",
+      "title": "Home",
+      "publisher": "Brisbane City Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "About Council navigation and Brisbane City Council branding.",
+      "scope": "Official council navigation context only.",
+      "limits": "No page-update date established. No role label, legal boundary or city-wide completeness is inferred from homepage navigation."
+    },
+    {
+      "id": "b11-east-brisbane-about",
+      "url": "https://www.brisbane.qld.gov.au/about-council",
+      "title": "About Council",
+      "publisher": "Brisbane City Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Governance and strategy navigation description.",
+      "scope": "Council-scope navigation to elected and administrative leadership material.",
+      "limits": "No page-update date established. Navigation text alone is not used as substantive role evidence or a complete institution register."
+    },
+    {
+      "id": "b11-east-brisbane-governance",
+      "url": "https://www.brisbane.qld.gov.au/about-council/governance-and-strategy",
+      "title": "Governance and strategy",
+      "publisher": "Brisbane City Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Councillors and wards and Council organisation and management links.",
+      "scope": "Navigation distinguishing elected and organisational leadership pages.",
+      "limits": "No page-update date established. Statutory, strategy and committee links are not legal-power or reporting-line evidence; subordinate pages are separately recorded."
+    },
+    {
+      "id": "b11-east-brisbane-elected",
+      "url": "https://www.brisbane.qld.gov.au/about-council/governance-and-strategy/councillors-and-wards",
+      "title": "Councillors and wards",
+      "publisher": "Brisbane City Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Brisbane's Lord Mayor section; Brisbane wards and councillors paragraph; elected-role wording.",
+      "scope": "Lord Mayor and councillor-role labels scoped to Brisbane City Council.",
+      "limits": "No page-update date established. Published ward/councillor counts and election periods are not pool capacity or permanent seats. Names, contacts, biographies, political claims, committees and subsidiary roles excluded. Linked councillor-summary PDF not opened; mayoral/deputy overlap remains unresolved."
+    },
+    {
+      "id": "b11-east-brisbane-management",
+      "url": "https://www.brisbane.qld.gov.au/about-council/governance-and-strategy/council-organisation-and-management",
+      "title": "Council organisation and management",
+      "publisher": "Brisbane City Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Executive Management Group; Chief Executive Officer heading and council-naming paragraph.",
+      "scope": "Direct administrative-head title.",
+      "limits": "No page-update date established. Reporting-to-Mayor wording, group executives, biographies, prior employers, people and public-service claims are not imported. Only the Chief Executive Officer label is sampled."
+    },
+    {
+      "id": "b11-east-toowoomba-home-attempt",
+      "url": "https://www.tr.qld.gov.au/",
+      "title": "Toowoomba Regional Council homepage (attempted)",
+      "publisher": "Toowoomba Regional Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Bounded retrieval attempt on 7 October 2026.",
+      "scope": "Access limitation only; no office or scope evidence.",
+      "limits": "Homepage retrieval returned HTTP 403. No content, role absence, abolition or vacancy is inferred."
+    },
+    {
+      "id": "b11-east-toowoomba-governance",
+      "url": "https://www.tr.qld.gov.au/Council/Council-governance",
+      "title": "Council governance",
+      "publisher": "Toowoomba Regional Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "CEO and general managers navigation item.",
+      "scope": "Council-scoped navigation to the executive page.",
+      "limits": "No page-update date established. Budgets, delegations and planning links are context only and are not imported authority or financial facts."
+    },
+    {
+      "id": "b11-east-toowoomba-ceo",
+      "url": "https://www.tr.qld.gov.au/Council/Council-governance/CEO-and-general-managers",
+      "title": "CEO and general managers",
+      "publisher": "Toowoomba Regional Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Opening Chief Executive Officer role-labelled listing.",
+      "scope": "Direct council administrative-head title.",
+      "limits": "No page-update date established. The council CEO listing is used, not the later biographical reference to a former regulatory-agency CEO role. All general-manager roles, interim wording, names, biography and contacts are excluded."
+    },
+    {
+      "id": "b11-east-toowoomba-council-attempt",
+      "url": "https://www.tr.qld.gov.au/Council",
+      "title": "Council (attempted)",
+      "publisher": "Toowoomba Regional Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Bounded retrieval attempt on 7 October 2026.",
+      "scope": "Access limitation only; no office or scope evidence.",
+      "limits": "Council navigation retrieval and bounded exact-URL check returned HTTP 403. No content, role absence, abolition or vacancy is inferred."
+    },
+    {
+      "id": "b11-east-toowoomba-elected-attempt",
+      "url": "https://www.tr.qld.gov.au/Elected-officials",
+      "title": "Elected officials (attempted)",
+      "publisher": "Toowoomba Regional Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Bounded retrieval attempt on 7 October 2026.",
+      "scope": "Access limitation only; no office or scope evidence.",
+      "limits": "Opening the search-discovered official elected-officials page returned HTTP 403; search text is not adopted as read evidence. No content, role absence, abolition or vacancy is inferred."
+    },
+    {
+      "id": "b11-east-toowoomba-introducing-attempt",
+      "url": "https://www.tr.qld.gov.au/Council/Councillors-and-meetings/Introducing-Councillors",
+      "title": "Introducing Councillors (attempted)",
+      "publisher": "Toowoomba Regional Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Bounded retrieval attempt on 7 October 2026.",
+      "scope": "Access limitation only; no office or scope evidence.",
+      "limits": "Retrieval returned HTTP 403. No content, role absence, abolition or vacancy is inferred."
+    },
+    {
+      "id": "b11-east-toowoomba-rti",
+      "url": "https://www.tr.qld.gov.au/Council/Council-governance/Right-to-information/Right-to-information",
+      "title": "Right to information",
+      "publisher": "Toowoomba Regional Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "About Council links; Chief Executive Officer, Toowoomba Regional Council wording in the information-access section.",
+      "scope": "Council and regional institutional context plus navigation; not a source of legal powers.",
+      "limits": "No page-update date established; an older September event notice remains visible. Information-access directions and forms are source text, not instructions to act. No application, contact, fee, legal duty, authority or effective-date claim is imported."
+    },
+    {
+      "id": "b11-east-toowoomba-meeting-attempt",
+      "url": "https://www.tr.qld.gov.au/Council/Councillors-and-meetings/Meeting-agendas-and-minutes/Council-meeting-structure-and-meeting-schedule",
+      "title": "Council meeting structure and meeting schedule (attempted)",
+      "publisher": "Toowoomba Regional Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Bounded retrieval attempt on 7 October 2026.",
+      "scope": "Access limitation only; no office or scope evidence.",
+      "limits": "Opening the search-discovered meeting page returned HTTP 403; its search excerpt is not role evidence. No content, role absence, abolition or vacancy is inferred."
+    },
+    {
+      "id": "b11-east-toowoomba-councillors-attempt",
+      "url": "https://www.tr.qld.gov.au/Council/Councillors-and-meetings",
+      "title": "Councillors and meetings (attempted)",
+      "publisher": "Toowoomba Regional Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Bounded retrieval attempt on 7 October 2026.",
+      "scope": "Access limitation only; no office or scope evidence.",
+      "limits": "Retrieval returned HTTP 403. No content, role absence, abolition or vacancy is inferred."
+    },
+    {
+      "id": "b11-east-toowoomba-zones",
+      "url": "https://www.tr.qld.gov.au/Council/Councillors-and-meetings/Introducing-Councillors/Councillor-engagement-zones",
+      "title": "Councillor engagement zones",
+      "publisher": "Toowoomba Regional Council",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Opening Councillor/elected-representative paragraph; Current zones; Mayor and Deputy Mayor sentence.",
+      "scope": "Direct Mayor and grouped councillor-role evidence within the Toowoomba regional council scope.",
+      "limits": "No page-update date established. Rotating engagement zones are not adopted as electoral wards, permanent seats or boundaries. Names, mapped towns, numbers, durations and duties are excluded; mayoral/deputy overlap remains unresolved. Linked meeting minutes and maps were not used."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "nsw_sydney_elected_head",
+      "title": "Lord Mayor",
+      "body": "City of Sydney",
+      "jurisdiction": "NSW-SYDNEY",
+      "family_key": "local",
+      "role_type_ids": [
+        "lord_mayor"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b11-east-sydney-elected"
+      ],
+      "locator": "Lord Mayor and councillors introduction and Role of the Lord Mayor heading.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Only the elected-head label is sampled; mayoral/councillor overlap does not create a disjoint-person count.",
+      "role_kind": "elected_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "nsw_sydney_councillor_pool",
+      "title": "Councillors",
+      "body": "City of Sydney",
+      "jurisdiction": "NSW-SYDNEY",
+      "family_key": "local",
+      "role_type_ids": [
+        "councillor"
+      ],
+      "cardinality_kind": "pool",
+      "position_form": "aggregate",
+      "source_ids": [
+        "b11-east-sydney-elected"
+      ],
+      "locator": "Role of councillors heading and opening councillor-role description.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred. Published totals and election periods are not adopted.",
+      "role_kind": "councillor_pool",
+      "pool_boundary": "Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred."
+    },
+    {
+      "key": "nsw_sydney_administrative_head",
+      "title": "Chief Executive Officer",
+      "body": "City of Sydney",
+      "jurisdiction": "NSW-SYDNEY",
+      "family_key": "local",
+      "role_type_ids": [
+        "local_ceo"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b11-east-sydney-ceo"
+      ],
+      "locator": "Message from the CEO closing Chief Executive Officer / City of Sydney sign-off.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Sign-off supports the council administrative-head label only; no disclosure authority or action is adopted.",
+      "role_kind": "administrative_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "nsw_newcastle_elected_head",
+      "title": "Lord Mayor",
+      "body": "City of Newcastle",
+      "jurisdiction": "NSW-NEWCASTLE",
+      "family_key": "local",
+      "role_type_ids": [
+        "lord_mayor"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b11-east-newcastle-lord-mayor"
+      ],
+      "locator": "Lord Mayor page heading and introduction.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Election-effective wording about a holder is not adopted as a role-validity date.",
+      "role_kind": "elected_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "nsw_newcastle_councillor_pool",
+      "title": "Councillors",
+      "body": "City of Newcastle",
+      "jurisdiction": "NSW-NEWCASTLE",
+      "family_key": "local",
+      "role_type_ids": [
+        "councillor"
+      ],
+      "cardinality_kind": "pool",
+      "position_form": "aggregate",
+      "source_ids": [
+        "b11-east-newcastle-councillors"
+      ],
+      "locator": "Councillors heading and councillor-role labels in the ward sections.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred. The ward grouping is source context, not a model of electoral seats.",
+      "role_kind": "councillor_pool",
+      "pool_boundary": "Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred."
+    },
+    {
+      "key": "nsw_newcastle_administrative_head",
+      "title": "Chief Executive Officer",
+      "body": "City of Newcastle",
+      "jurisdiction": "NSW-NEWCASTLE",
+      "family_key": "local",
+      "role_type_ids": [
+        "local_ceo"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b11-east-newcastle-leadership"
+      ],
+      "locator": "Chief Executive Officer heading and first paragraph naming City of Newcastle.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Head label comes from HTML; lower executives, biographies, prior employers, chart relationships and 2022 structure dates are not adopted.",
+      "role_kind": "administrative_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "vic_melbourne_elected_head",
+      "title": "Lord Mayor",
+      "body": "City of Melbourne",
+      "jurisdiction": "VIC-MELBOURNE",
+      "family_key": "local",
+      "role_type_ids": [
+        "lord_mayor"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b11-east-melbourne-directory"
+      ],
+      "locator": "Lord Mayor heading within the Melbourne City Council directory entry.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Official directory title only, dated 6 May 2026; no occupancy or term is established.",
+      "role_kind": "elected_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "vic_melbourne_councillor_pool",
+      "title": "Councillors",
+      "body": "City of Melbourne",
+      "jurisdiction": "VIC-MELBOURNE",
+      "family_key": "local",
+      "role_type_ids": [
+        "councillor"
+      ],
+      "cardinality_kind": "pool",
+      "position_form": "aggregate",
+      "source_ids": [
+        "b11-east-melbourne-electoral"
+      ],
+      "locator": "Melbourne City Council introductory role-category sentence and Councillors heading.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred. Displayed leadership-team and councillor lists do not establish a disjoint pool boundary.",
+      "role_kind": "councillor_pool",
+      "pool_boundary": "Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred."
+    },
+    {
+      "key": "vic_melbourne_administrative_head",
+      "title": "CEO",
+      "body": "City of Melbourne",
+      "jurisdiction": "VIC-MELBOURNE",
+      "family_key": "local",
+      "role_type_ids": [
+        "local_ceo"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b11-east-melbourne-directory"
+      ],
+      "locator": "CEO heading within the Melbourne City Council directory entry.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Exact published abbreviation retained; the local_ceo mapping does not invent a fully expanded title or establish a current appointment.",
+      "role_kind": "administrative_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "vic_geelong_elected_head",
+      "title": "Mayor",
+      "body": "City of Greater Geelong",
+      "jurisdiction": "VIC-GEELONG",
+      "family_key": "local",
+      "role_type_ids": [
+        "mayor"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b11-east-geelong-elected"
+      ],
+      "locator": "Mayor label in the Your councillors profile headings.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Only the Mayor role label is adopted, not the councillor's name, ward or election dates.",
+      "role_kind": "elected_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "vic_geelong_councillor_pool",
+      "title": "Councillors",
+      "body": "City of Greater Geelong",
+      "jurisdiction": "VIC-GEELONG",
+      "family_key": "local",
+      "role_type_ids": [
+        "councillor"
+      ],
+      "cardinality_kind": "pool",
+      "position_form": "aggregate",
+      "source_ids": [
+        "b11-east-geelong-elected"
+      ],
+      "locator": "Opening locally elected representatives paragraph and Your councillors heading.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred. Mayor and deputy-labelled entries remain within an unresolved overlapping source grouping.",
+      "role_kind": "councillor_pool",
+      "pool_boundary": "Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred."
+    },
+    {
+      "key": "vic_geelong_administrative_head",
+      "title": "Chief Executive Officer",
+      "body": "City of Greater Geelong",
+      "jurisdiction": "VIC-GEELONG",
+      "family_key": "local",
+      "role_type_ids": [
+        "local_ceo"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b11-east-geelong-structure"
+      ],
+      "locator": "Organisational structure page, Chief Executive Officer HTML heading.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. HTML role heading only; no chart-image reporting lines, lower-role vacancies or current staffing inferred.",
+      "role_kind": "administrative_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "qld_brisbane_elected_head",
+      "title": "Lord Mayor",
+      "body": "Brisbane City Council",
+      "jurisdiction": "QLD-BRISBANE",
+      "family_key": "local",
+      "role_type_ids": [
+        "lord_mayor"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b11-east-brisbane-elected"
+      ],
+      "locator": "Brisbane's Lord Mayor section and opening Lord Mayor of Brisbane wording.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Council-scoped elected-head label only; profile narrative and policy claims excluded.",
+      "role_kind": "elected_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "qld_brisbane_councillor_pool",
+      "title": "Councillors",
+      "body": "Brisbane City Council",
+      "jurisdiction": "QLD-BRISBANE",
+      "family_key": "local",
+      "role_type_ids": [
+        "councillor"
+      ],
+      "cardinality_kind": "pool",
+      "position_form": "aggregate",
+      "source_ids": [
+        "b11-east-brisbane-elected"
+      ],
+      "locator": "Brisbane wards and councillors heading and opening elected-role paragraphs.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred. Displayed totals and ward biographies are not adopted.",
+      "role_kind": "councillor_pool",
+      "pool_boundary": "Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred."
+    },
+    {
+      "key": "qld_brisbane_administrative_head",
+      "title": "Chief Executive Officer",
+      "body": "Brisbane City Council",
+      "jurisdiction": "QLD-BRISBANE",
+      "family_key": "local",
+      "role_type_ids": [
+        "local_ceo"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b11-east-brisbane-management"
+      ],
+      "locator": "Executive Management Group / Chief Executive Officer heading and council-naming paragraph.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. No reporting-to-Mayor, biography, appointment or additional executive role is imported.",
+      "role_kind": "administrative_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "qld_toowoomba_elected_head",
+      "title": "Mayor",
+      "body": "Toowoomba Regional Council",
+      "jurisdiction": "QLD-TOOWOOMBA",
+      "family_key": "local",
+      "role_type_ids": [
+        "mayor"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b11-east-toowoomba-zones"
+      ],
+      "locator": "Current zones, sentence naming Mayor and Deputy Mayor roles for the region.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Only the Mayor label is adopted. Deputy title, engagement duties, names and geographic arrangements are not separate roles or authority findings.",
+      "role_kind": "elected_head",
+      "pool_boundary": null
+    },
+    {
+      "key": "qld_toowoomba_councillor_pool",
+      "title": "Councillors",
+      "body": "Toowoomba Regional Council",
+      "jurisdiction": "QLD-TOOWOOMBA",
+      "family_key": "local",
+      "role_type_ids": [
+        "councillor"
+      ],
+      "cardinality_kind": "pool",
+      "position_form": "aggregate",
+      "source_ids": [
+        "b11-east-toowoomba-zones"
+      ],
+      "locator": "Opening councillor/elected-representative paragraphs before Current zones.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred. Engagement zones are not interpreted as electoral wards, seat capacities or permanent offices.",
+      "role_kind": "councillor_pool",
+      "pool_boundary": "Unquantified council-scoped councillor-role aggregate only. Possible overlap with mayoral and deputy-mayoral capacities remains unresolved; this is not a count of people or permanent seats. No ward allocation, seat numbering or capacity is inferred."
+    },
+    {
+      "key": "qld_toowoomba_administrative_head",
+      "title": "Chief Executive Officer",
+      "body": "Toowoomba Regional Council",
+      "jurisdiction": "QLD-TOOWOOMBA",
+      "family_key": "local",
+      "role_type_ids": [
+        "local_ceo"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b11-east-toowoomba-ceo"
+      ],
+      "locator": "Opening Chief Executive Officer role-labelled listing in CEO and general managers.",
+      "limit": "Published role description only. Local-family template and position form are analytical and provisional, not legal identity, appointment, powers, reporting authority or establishment certification. No holders, occupancy, vacancy, capacity or validity dates are established. Head listing is scoped to the council; former-employer biography and lower general managers are excluded.",
+      "role_kind": "administrative_head",
+      "pool_boundary": null
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "institution_key": "nsw_sydney",
+      "label": "City of Sydney",
+      "parent_jurisdiction": "NSW",
+      "scope_id": "NSW-SYDNEY",
+      "selection_class": "capital_city",
+      "status": "full_sample",
+      "source_ids": [
+        "b11-east-sydney-elected",
+        "b11-east-sydney-ceo"
+      ],
+      "scope_source_ids": [
+        "b11-east-sydney-elected"
+      ],
+      "seed_keys": [
+        "nsw_sydney_elected_head",
+        "nsw_sydney_councillor_pool",
+        "nsw_sydney_administrative_head"
+      ],
+      "gaps": [
+        "The selected City of Sydney municipal scope is not the wider metropolitan Sydney area. Capital-city selection is analytical, not an ABS classification, authority edge or geographic boundary.",
+        "Published mayoral/councillor overlap is retained as unresolved scope, not distinct-person or seat arithmetic. No deputy, committee, ward or ordinary staff roles are added.",
+        "No page-effective dates, current establishment or canonical legal name are certified."
+      ],
+      "selection_basis": "Bounded local-government leadership sampling"
+    },
+    {
+      "institution_key": "nsw_newcastle",
+      "label": "City of Newcastle",
+      "parent_jurisdiction": "NSW",
+      "scope_id": "NSW-NEWCASTLE",
+      "selection_class": "regional_city",
+      "status": "full_sample",
+      "source_ids": [
+        "b11-east-newcastle-councillors",
+        "b11-east-newcastle-lord-mayor",
+        "b11-east-newcastle-about",
+        "b11-east-newcastle-leadership",
+        "b11-east-newcastle-organisation"
+      ],
+      "scope_source_ids": [
+        "b11-east-newcastle-organisation"
+      ],
+      "seed_keys": [
+        "nsw_newcastle_elected_head",
+        "nsw_newcastle_councillor_pool",
+        "nsw_newcastle_administrative_head"
+      ],
+      "gaps": [
+        "Newcastle LGA and City of Newcastle council scope are selected; Greater Newcastle metropolitan and Hunter regional contexts are not merged into it. Regional-city selection is analytical, not an ABS classification.",
+        "Ward lists, displayed councillor counts and election-effective wording are not adopted as permanent seats, capacity or valid-from dates. Mayoral/deputy overlap remains unresolved.",
+        "CEO and elected head are distinct role descriptions, not imported reporting or appointment edges. Deputies, committee roles, directors and linked organisation-chart PDF remain outside this pass."
+      ],
+      "selection_basis": "Bounded local-government leadership sampling"
+    },
+    {
+      "institution_key": "vic_melbourne",
+      "label": "City of Melbourne",
+      "parent_jurisdiction": "VIC",
+      "scope_id": "VIC-MELBOURNE",
+      "selection_class": "capital_city",
+      "status": "full_sample",
+      "source_ids": [
+        "b11-east-melbourne-home-attempt",
+        "b11-east-melbourne-directory",
+        "b11-east-melbourne-electoral"
+      ],
+      "scope_source_ids": [
+        "b11-east-melbourne-directory",
+        "b11-east-melbourne-electoral"
+      ],
+      "seed_keys": [
+        "vic_melbourne_elected_head",
+        "vic_melbourne_councillor_pool",
+        "vic_melbourne_administrative_head"
+      ],
+      "gaps": [
+        "Own council homepage returned HTTP 403. Readable official Victorian Government directory and Electoral Commission HTML supply bounded role labels; blocked material and PDFs are not evidence.",
+        "City of Melbourne is the selected municipal context; the sources use Melbourne City Council. These labels are not canonical legal-identity resolution and do not encompass Greater Melbourne. Capital-city selection is analytical.",
+        "The directory publishes CEO as an abbreviation, which is retained. Its 6 May 2026 update is not a current-occupancy certificate. Councillor counts, leadership-team composition, deputies and mayoral/pool overlap remain unmodelled."
+      ],
+      "selection_basis": "Bounded local-government leadership sampling"
+    },
+    {
+      "institution_key": "vic_geelong",
+      "label": "City of Greater Geelong",
+      "parent_jurisdiction": "VIC",
+      "scope_id": "VIC-GEELONG",
+      "selection_class": "regional_city",
+      "status": "full_sample",
+      "source_ids": [
+        "b11-east-geelong-home",
+        "b11-east-geelong-elected",
+        "b11-east-geelong-structure"
+      ],
+      "scope_source_ids": [
+        "b11-east-geelong-elected",
+        "b11-east-geelong-structure"
+      ],
+      "seed_keys": [
+        "vic_geelong_elected_head",
+        "vic_geelong_councillor_pool",
+        "vic_geelong_administrative_head"
+      ],
+      "gaps": [
+        "Selected council context is City of Greater Geelong, not an invented council for central Geelong alone. Regional-city class is a research selection, not an ABS or legal boundary classification.",
+        "The old council website redirects to the new council domain; no legal succession or name change is inferred from the URL. Elected-role page update is 27 April 2026, not office-validity evidence.",
+        "Mayor and deputy appear within councillor-labelled entries; the aggregate does not resolve overlap or use election counts as capacity. Wards, deputy, lower executives, statutory status and complete establishment remain future research."
+      ],
+      "selection_basis": "Bounded local-government leadership sampling"
+    },
+    {
+      "institution_key": "qld_brisbane",
+      "label": "Brisbane City Council",
+      "parent_jurisdiction": "QLD",
+      "scope_id": "QLD-BRISBANE",
+      "selection_class": "capital_city",
+      "status": "full_sample",
+      "source_ids": [
+        "b11-east-brisbane-home",
+        "b11-east-brisbane-about",
+        "b11-east-brisbane-governance",
+        "b11-east-brisbane-elected",
+        "b11-east-brisbane-management"
+      ],
+      "scope_source_ids": [
+        "b11-east-brisbane-elected",
+        "b11-east-brisbane-management"
+      ],
+      "seed_keys": [
+        "qld_brisbane_elected_head",
+        "qld_brisbane_councillor_pool",
+        "qld_brisbane_administrative_head"
+      ],
+      "gaps": [
+        "Brisbane City Council is the selected local scope, not all metropolitan Brisbane or South East Queensland. Capital-city selection is analytical, not an ABS boundary, legal type or authority relationship.",
+        "Published ward and councillor totals are excluded; no ward seats, permanent numbering, capacity or disjoint mayor/councillor count is inferred. Deputy, committee and cabinet roles remain outside scope.",
+        "The administrative page's reporting statement is not an authority edge. Group executives, service operators, powers, appointments, current occupancy and linked PDF content remain unmodelled."
+      ],
+      "selection_basis": "Bounded local-government leadership sampling"
+    },
+    {
+      "institution_key": "qld_toowoomba",
+      "label": "Toowoomba Regional Council",
+      "parent_jurisdiction": "QLD",
+      "scope_id": "QLD-TOOWOOMBA",
+      "selection_class": "regional_city",
+      "status": "full_sample",
+      "source_ids": [
+        "b11-east-toowoomba-home-attempt",
+        "b11-east-toowoomba-governance",
+        "b11-east-toowoomba-ceo",
+        "b11-east-toowoomba-council-attempt",
+        "b11-east-toowoomba-elected-attempt",
+        "b11-east-toowoomba-introducing-attempt",
+        "b11-east-toowoomba-rti",
+        "b11-east-toowoomba-meeting-attempt",
+        "b11-east-toowoomba-councillors-attempt",
+        "b11-east-toowoomba-zones"
+      ],
+      "scope_source_ids": [
+        "b11-east-toowoomba-rti",
+        "b11-east-toowoomba-ceo",
+        "b11-east-toowoomba-zones"
+      ],
+      "seed_keys": [
+        "qld_toowoomba_elected_head",
+        "qld_toowoomba_councillor_pool",
+        "qld_toowoomba_administrative_head"
+      ],
+      "gaps": [
+        "Several official homepage, elected-directory and meeting routes returned HTTP 403; readable CEO and councillor-engagement HTML provide adopted role labels. Search excerpts and blocked pages do not supply evidence.",
+        "Toowoomba Regional Council is the selected local scope, not the historical Toowoomba City Council or an inferred collection of successor councils. Regional-city class is analytical, not an ABS classification.",
+        "Rotating engagement zones are not electoral wards or permanent seats. Mayoral/deputy overlap, pool capacity, electoral geography, deputies and lower general managers remain unresolved or outside the bounded pass.",
+        "No page-update dates established. No appointments, holder records, legal powers, reporting edges or current establishment certified; information-request forms and directions were not acted on."
+      ],
+      "selection_basis": "Bounded local-government leadership sampling"
+    }
+  ]
+}

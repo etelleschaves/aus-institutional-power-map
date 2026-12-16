@@ -1,0 +1,125 @@
+{
+  "research_only": true,
+  "original_agenda_section": "34",
+  "bounded_question": "What can RQ\u2019s 2025\u201326 annual report establish about reported betting-tax funding, income recognition and cash receipts, with independent statutory inspection unavailable?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/najp-state-provider-funding.2026-11-04/findings.json",
+    "sha256": "6099432af2f7dadbc1209e897f718a54a4a333ba327971c5b19bf0efa4f3d9eb"
+  },
+  "rows": [
+    {
+      "id": "RQ1",
+      "finding": "The financial report identifies Racing Queensland Board, ABN 80 730 390 733, for the year ended 30 June 2026.",
+      "anchor_ids": [
+        "entity-period",
+        "audit-opinion"
+      ],
+      "qualification": "Published reporting-entity label, not canonical identity admission, original establishment/appointment instrument, actual holder mapping or full entity-resolution review. The 2025 column is a comparative in this report, not a separately inspected prior-year source.",
+      "claim_type": "attributed_financial_report_scope"
+    },
+    {
+      "id": "RQ2",
+      "finding": "Note 3 attributes an 80% betting-tax revenue contribution to Part 6A, recognised on an enforceable right to receive; non-recurrent compliance revenue may be included.",
+      "anchor_ids": [
+        "tax-policy",
+        "act-reading-limit"
+      ],
+      "qualification": "Attribution to the report, not independent statutory verification. Do not infer a uniform recurring baseline, betting-operator tax rate, raw turnover share, net-tax calculation, actual assessment, instalment, appropriation or actual bank settlement.",
+      "claim_type": "attributed_mechanism_and_accounting_policy"
+    },
+    {
+      "id": "RQ3",
+      "finding": "Reported betting-tax contribution income is AUD262.412 million for 2026 and AUD243.725 million comparative 2025.",
+      "anchor_ids": [
+        "income",
+        "tax-policy"
+      ],
+      "qualification": "Converted from the table\u2019s AUD thousands. These are recognised income, not independently verified individual cash payments, statutory reconciliations, new grants or actual distributions to clubs. No causal explanation for the change is inferred.",
+      "claim_type": "attributed_recognised_income"
+    },
+    {
+      "id": "RQ4",
+      "finding": "The aggregate grants/contributions cash-flow inflow is AUD255.909 million. Note 28(c) separately describes received betting-tax contributions using the income figure.",
+      "anchor_ids": [
+        "cash",
+        "related-party",
+        "tax-policy"
+      ],
+      "qualification": "Preserve the received wording and accrual recognition policy together. Different aggregation/basis prevents treating this cash line as the exact betting-tax instalments or a contradiction/proof of underpayment. No detailed reconciliation or bank settlement was established.",
+      "claim_type": "qualified_income_receipt_cash_distinction"
+    },
+    {
+      "id": "RQ5",
+      "finding": "Wagering revenue (AUD122.944 million) and grants/other contributions (AUD1.664 million) are separate income lines.",
+      "anchor_ids": [
+        "income",
+        "wagering",
+        "related-party"
+      ],
+      "qualification": "Race-field fees/rebates, statutory-tax-attributed contributions and infrastructure grant funding are not interchangeable. No individual contract, grant deed, exact tax base, actual project expenditure or political-donation flow inspected.",
+      "claim_type": "qualified_funding_channel_distinction"
+    },
+    {
+      "id": "RQ6",
+      "finding": "The embedded audit report dated 28 August 2026 expresses a true-and-fair opinion on the financial report.",
+      "anchor_ids": [
+        "audit-opinion",
+        "entity-period"
+      ],
+      "qualification": "An attributed financial-report opinion, with reasonable-assurance limits. No independent audit by the assistant, signature authentication, original delegate instrument, guarantee of each payment, complete legal compliance or racing/welfare/political outcome verification.",
+      "claim_type": "attributed_financial_audit_opinion"
+    },
+    {
+      "id": "RQ7",
+      "finding": "The requested year-end Act target could not be inspected through the web tool; the underlying statutory text remains unverified.",
+      "anchor_ids": [
+        "act-reading-limit",
+        "tax-policy"
+      ],
+      "qualification": "The tool gave no HTTP status and no substantive Act text. This is not an established access denial, verified version date, absent law or finding of invalid funding. One failed request, stopped without retry or alternate source route; no pending action.",
+      "claim_type": "analyst_inspection_limit"
+    },
+    {
+      "id": "RQ8",
+      "finding": "Research recommendation: retain reported legal entitlement, recognised income, narrative receipt, aggregate cash and downstream disbursement/outcomes as separate layers.",
+      "anchor_ids": [
+        "tax-policy",
+        "income",
+        "cash",
+        "related-party",
+        "audit-opinion"
+      ],
+      "qualification": "Assistant mode 2 research acceptance only. Original law, authority, treasury instalment/reconciliation and settlement records are needed for stronger claims. No admission of fiscal/control/donation edges, policy adoption, schema change or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "reported_amounts_AUD_thousands": {
+    "betting_tax_income_2026": 262412,
+    "betting_tax_income_2025_comparative": 243725,
+    "aggregate_grants_contributions_cash_2026": 255909,
+    "wagering_income_2026": 122944,
+    "grants_other_contributions_income_2026": 1664
+  },
+  "temporal_scope": {
+    "observed_on": "2026-11-04",
+    "reporting_year_end": "2026-06-30",
+    "statements_authorised_label": "2026-08-26",
+    "audit_report_date_label": "2026-08-28",
+    "requested_Act_date_not_verified": "2026-06-30",
+    "full_historical_or_latest_rule_chain_verified": false
+  },
+  "stage_boundaries": {
+    "original_Act_text_and_full_year_applicability_verified": false,
+    "canonical_reporting_entity_identity_admitted": false,
+    "original_appropriation_delegation_or_instalment_verified": false,
+    "individual_bank_settlement_verified": false,
+    "income_cash_scope_reconciliation_verified": false,
+    "complete_statutory_compliance_verified": false,
+    "downstream_grant_club_distribution_or_political_flow_verified": false,
+    "racing_welfare_or_causal_outcome_verified": false
+  }
+}

@@ -1,0 +1,15 @@
+# auDA: historical statutory intervention framework
+
+This original-agenda §64 follow-up preserves the [endorsement packet](../auda-terms-endorsement.2026-11-03/README.md). Seven qualified [findings](findings.json) were accepted by the assistant under mode2, including an expressly labelled research recommendation. No individual user or independent review is claimed.
+
+The [Telecommunications Register history](https://www.legislation.gov.au/Series/C2004A05145) identifies compilation112 through4March2025; its [Volume2 text](https://www.legislation.gov.au/C2004A05145/2024-10-25/2024-10-25/text/original/epub/OEBPS/document_2/document_2.html) contains ss474–477. Declaration, regulatory directions and their conditions remain distinct from government endorsement. Compilation113 begins5March; its metadata request timed out and substantive text remains unverified.
+
+The [ACMA version history](https://www.legislation.gov.au/C2005A00044/latest/versions) and [compilation38 text](https://www.legislation.gov.au/C2005A00044/2025-02-21/2025-02-21/text/original/epub/OEBPS/document_1/document_1.html) establish the relevant edition for both4/5March. Sections11/12/17 supply a conditional instruction-based framework, while ss14–15 and50–53 separately regulate directions and delegations. No actual auDA-specific instruction, declaration, delegation, intervention or compliance is established. Contractual enforceability and ICANN arrangements require their own evidence.
+
+Inherited4March publication and5March Chair-letter dates are retained without proving sending or receipt. The [Minister-letter publication page](https://www.infrastructure.gov.au/department/media/publications/minister-rowland-signed-letter-chair-auda) says11March. Its linked one-page PDF returned zero text; two screenshot requests supplied no inspectable image. Its contents/date/signature remain unverified. No failed URL was retried; alternative ACMA metadata routes resolved the correct historical compilation, without accessing a denied target. No APRA request occurred.
+
+[Sources](sources.json), [anchors](anchors.json), [search log](search-log.json) and [process](process.json) record13 distinct opened primary targets (including discovery-only editions and the unread PDF),12 manual HTML anchors,9 queries,4 technical failures and no access denials. No captures, source bytes, fresh extraction or completed visual review. These are current reference observations, not historical captures.
+
+[Decisions](decisions.json), [baseline](preservation-baseline.json) and [verification](verification.json) protect2,383 scoped files,349 handover links,11 holds and7 unsatisfied NSW gates. No canonical/catalogue/schema/queue/hold changes, outreach or publication. Scope excludes whole workspace/live database and offline source-text revalidation.
+
+[Next step](next-step.json): integrate both packets. The s67 register is an independent bounded public-record lead if investigating actual exercise; incomplete register coverage must not be treated as non-exercise.

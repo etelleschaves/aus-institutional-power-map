@@ -1,0 +1,13 @@
+# ANAO stockpile case: historical audit framework
+
+3 November 2026. This successor adds selected legislation to the [recommendation/follow-up study](../anao-stockpile-recommendation-followup.2026-11-03/README.md). Its ANAO report evidence remains text-only and reference-only; no failed report download was retried.
+
+The [official version history](https://www.legislation.gov.au/C2004A05248/latest/versions) places 26 June 2014 in **C2012C00697, compilation12** (4 October 2012–30 June 2014) and 27 May 2021 in **C2018C00036, compilation17** (21 February 2018–16 October 2023). These are the inherited report publication dates, not independently verified tabling dates or the whole audit period.
+
+[2014 text](https://www.legislation.gov.au/C2004A05248/2012-10-04/2012-10-04/text/original/epub/OEBPS/document_1/document_1.html) uses **s15** for Agency performance audits. [2021 text](https://www.legislation.gov.au/C2004A05248/2018-02-21/2018-02-21/text/original/epub/OEBPS/document_1/document_1.html) uses **s17** for Commonwealth-entity performance audits; its s15 concerns annual performance statements. Both include a broader s18 route. This verifies the framework, not the exact provision invoked for either stockpile report or the full imported entity-classification chain.
+
+[Six qualified findings](findings.json) distinguish the statutory office from its assisting organisation, audit capability, comment/reporting duties, information directions and disclosure limits. Section19’s ordinary28-day comment period runs from receipt; its14-day exception concerns s18A. The statutory duties do not prove actual service, timely response, tabling or implementation. Section32 information-gathering directions must not be conflated with operational recommendations. The C17 s37(6) text still refers to19(4), while its comment-receipt provision is19(7); the packet preserves this wording without silently repairing or resolving it.
+
+[Anchors and comparisons](anchors.json) cover27 selected blocks and10 comparisons. [Sources](sources.json) record three successful current HTML downloads, exact completion times, hashes and reproducible normalized text. These are temporary research inputs, not governed archives. No PDF or visual review is claimed, and nothing upgrades the earlier ANAO sources’ limits.
+
+[Delegated decisions](decisions.json) accept bounded research only. [Validation](verification.json) checks protected state, source bytes, fresh text extraction, date containment, anchors, comparisons and links. All holds and canonical/catalogue/schema records remain unchanged. [Remaining work](next-step.json) requires separate case-specific evidence; the framework does not establish delivered recommendations or effective drills.

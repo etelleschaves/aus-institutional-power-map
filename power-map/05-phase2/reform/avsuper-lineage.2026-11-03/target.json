@@ -1,0 +1,78 @@
+{
+  "register_ref": {
+    "path": "power-map/05-phase2/reform/apra-2021-historical-product-lineage-research.2026-09-21.json",
+    "sha256": "486cae934d42095ae26b172749f3b0448f0185771c21e7a9490f3dd5fad0bf93"
+  },
+  "identity_decision_ref": {
+    "path": "power-map/05-phase2/reform/apra-2021-historical-product-entity-decisions.2026-09-20.json",
+    "sha256": "1d521df3d508ed8ca45300f8d771c5aea0c2f639ce7377bd49914070f2d43dca"
+  },
+  "continuity_ref": {
+    "path": "power-map/05-phase2/reform/apra-2021-identifier-continuity.json",
+    "sha256": "d1cf582978cf8c93792adcb58d3d4766e8242deae4512fd9e31d1065d5ff71a0"
+  },
+  "existing_item": {
+    "absence_observation": {
+      "basis": "The approved 2021 PUI is represented by a historical-status canonical product rather than a current-status product.",
+      "classification": "not_present_in_current_snapshot",
+      "snapshot_date": "2026-09-20"
+    },
+    "candidate_hypotheses": [],
+    "canonical_product_name": "AvSuper Growth (MySuper)",
+    "historical_product_name": "AvSuper Growth (MySuper)",
+    "historical_rse": "AvSuper Fund",
+    "lineage_events": [],
+    "performance_test_event_id": "evt-8d78c33edc035984a8389e34b8fee1b7",
+    "product_id": "ent-9526c7778e605bc8958ec2014812df2a",
+    "product_unique_identifier": "84421446069940",
+    "research_notes": null,
+    "research_status": "pending",
+    "result_2021": "fail"
+  },
+  "existing_identity_decision": {
+    "action": "create",
+    "candidate": {
+      "canonical_name": "AvSuper Growth (MySuper)",
+      "entity_type": "product",
+      "external_identifiers": [
+        {
+          "normalized_value": "84421446069940",
+          "system": "apra_product_unique_identifier",
+          "value": "84421446069940"
+        }
+      ]
+    },
+    "expected_candidate_sha256": "d7281eb0e6f961670beb17dbf5f2a61bbc62cd058e0aecac02836bc7f1c8a1f7",
+    "queue_item_id": "rev-1717fd224d945014b4707bde2e7bdf1c",
+    "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+    "source_external_key": "tested-product:84421446069940",
+    "source_record_id": "srec-25bcb0b166be5965a8f4b932ce0d0b1b",
+    "target_entity_id": "ent-9526c7778e605bc8958ec2014812df2a"
+  },
+  "historical_register_row": {
+    "source_id": "AV-S1",
+    "worksheet": "MySuper Products",
+    "row": 7,
+    "values": {
+      "Trustee Name": "AvSuper Pty Ltd",
+      "Trustee ABN": "46050431797",
+      "Fund Name": "AvSuper Fund",
+      "Fund ABN": "84421446069",
+      "Registration Number": "R1000153",
+      "Fund Type": "Public offer fund",
+      "Current MySuper Product Name": "AvSuper Growth (MySuper)",
+      "Product Unique Identifier": "84421446069940",
+      "MySuper Product Type": "Generic",
+      "Employer Name": null,
+      "Employer ABN": null
+    }
+  },
+  "identity_scope": "Existing historical identity only; no receiving-product match, new canonical ID or reinterpretation of absence.",
+  "register_counts_preserved": {
+    "candidates": 39,
+    "evidence_backed": 0,
+    "pending": 39
+  },
+  "product_lineage_events_proposed": [],
+  "research_status_in_original_register": "pending"
+}

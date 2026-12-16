@@ -1,0 +1,259 @@
+{
+  "document_type": "first_minister_descriptive_reference_application_verification",
+  "schema_version": "0.1.0",
+  "verified_on": "2026-10-12",
+  "status": "passed_nine_descriptive_references_recorded",
+  "approval_actor": "user",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "descriptive_references_applied": [
+    "FM1",
+    "FM2",
+    "FM3",
+    "FM4",
+    "FM5",
+    "FM6",
+    "FM7",
+    "FM8",
+    "FM9"
+  ],
+  "catalogue_admissions_applied": [],
+  "holds_released": [],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "root_checks": {
+    "status": "passed",
+    "exact_user_instruction_checked": true,
+    "case_checks": 9,
+    "exact_scope_projections": 9,
+    "hashed_reference_resolutions": 190,
+    "hash_check_unit": "Successful reference resolution occurrences, including repeated case joins; not unique source files.",
+    "evidence_bindings_checked": 31,
+    "ACT_discrepancy": "retained_and_quarantined",
+    "frozen_pending_statuses_preserved": true,
+    "candidate_global_statuses_unchanged": true,
+    "date_and_holder_boundaries": "passed",
+    "prototype_data_gate": "passed",
+    "query_checks": [
+      {
+        "question": "Q1",
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 1,
+          "office_eligibility_descriptions": 1,
+          "selected_selection_rules": 1,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      },
+      {
+        "question": "Q2",
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 1,
+          "office_eligibility_descriptions": 1,
+          "selected_selection_rules": 1,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      },
+      {
+        "question": "Q3",
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 1,
+          "office_eligibility_descriptions": 1,
+          "selected_selection_rules": 1,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      },
+      {
+        "question": "Q4",
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 2,
+          "office_eligibility_descriptions": 2,
+          "selected_selection_rules": 2,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      },
+      {
+        "question": "Q5",
+        "counts": {
+          "arrangement_descriptions": 2,
+          "participant_scope_assertions": 2,
+          "selected_role_capacity_descriptions": 2,
+          "office_eligibility_descriptions": 2,
+          "selected_selection_rules": 2,
+          "additional_dependency_rules": 1,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      },
+      {
+        "question": "Q6",
+        "counts": {
+          "arrangement_descriptions": 2,
+          "participant_scope_assertions": 2,
+          "selected_role_capacity_descriptions": 4,
+          "office_eligibility_descriptions": 4,
+          "selected_selection_rules": 4,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      }
+    ],
+    "errors": []
+  },
+  "full_prototype_gate": {
+    "actor": "assistant_audit_subagent",
+    "command": "power-map/system/.venv/bin/python -B power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/validate_sidecar.py",
+    "exit_code": 0,
+    "ok": true,
+    "errors": [],
+    "scope": "Full release gate including frozen parent chain.",
+    "full_82_test_suite_rerun": false
+  },
+  "independent_review": {
+    "actor": "assistant_audit_subagent",
+    "human_review_claimed": false,
+    "status": "passed_no_issues",
+    "exact_scope_projections": 9,
+    "evidence_bindings_checked": 31,
+    "ACT_discrepancy_bindings_checked": 1,
+    "recursive_reference_and_case_join_checks": 181,
+    "hash_check_unit": "Resolution occurrences, including repeated checks; independent traversal differs from root checks.",
+    "reviewed": [
+      "Exact approval quotation and user attribution",
+      "Nine exact descriptive scope projections and target joins",
+      "Source-specific cautions and ACT discrepancy",
+      "Temporal limits, candidate global statuses and empty identity/assignment outputs",
+      "Eleven holds and frozen prototype null/empty fields",
+      "Exact preservation-baseline extension",
+      "README/navigation distinction between approval and explorer integration"
+    ]
+  },
+  "preservation": {
+    "prior_package_files": 531,
+    "receipts": 39,
+    "immutable_receipt_references": 492,
+    "canonical_files": 5,
+    "historical_mutable_navigation_exclusions": 1
+  },
+  "navigation_before": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "bf0ad8b403cc23c893a2c80275bddb9948a2d7017963188b7d79438289be6797",
+    "bytes": 20273
+  },
+  "navigation_after": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "341e75e5d0ce005d7c196bc572b685c237bd3d49a021f4b0ccee975f93bdc6fc",
+    "bytes": 20735
+  },
+  "artifact_checks": {
+    "files_hashed": 4,
+    "local_links_checked": 91,
+    "receipt_excluded_from_own_hashes": true,
+    "status": "passed"
+  },
+  "counts": {
+    "accepted_descriptive_references": 9,
+    "ji1_references": 1,
+    "ji2_references": 8,
+    "existing_target_positions": 9,
+    "new_offices": 0,
+    "new_source_occurrences_in_frozen_universe": 0,
+    "accepted_canonical_identity_links": 0,
+    "accepted_underlying_office_links_in_prototype": 0,
+    "actual_assignments": 0
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "coverage_cells": 480,
+    "coverage_changed": false,
+    "canonical_changed": false,
+    "prototype_changed": false,
+    "prior_acceptance_ledger_changed": false,
+    "catalogue_schema_changed": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": [],
+    "role_dates_changed": false,
+    "holders_included": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "holds_released": [],
+    "query_interface_modified": false,
+    "browser_integration": false,
+    "fresh_source_reads": 0,
+    "canonical_import": false,
+    "new_catalogue_position_ids": [],
+    "new_catalogue_body_ids": []
+  },
+  "limitations": [
+    "Approval concerns nine descriptive correspondences only; target catalogue statuses remain unchanged.",
+    "JI1–JI4 descriptive acceptance does not release their catalogue-admission holds.",
+    "FM8's source-date discrepancy remains quarantined; no office-validity or continuity finding is created.",
+    "The frozen prototype and existing explorer do not consume either acceptance ledger.",
+    "Source bindings point to curated frozen observations, not archival captures or new currentness checks.",
+    "Reference identifiers are local research-ledger identifiers, not canonical office identities.",
+    "Full prototype gate and six query questions rerun; the 82-test unit suite was not rerun for this data-only approval application.",
+    "Only the area navigation note changes outside the five-file approval package."
+  ],
+  "files": [
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-application.2026-10-12/README.md",
+      "sha256": "d2743bb13add8c05d0c53fea6645c18717927798dfbdd6f9a8c70e6d988bccf3",
+      "bytes": 5402
+    },
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-application.2026-10-12/approval.json",
+      "sha256": "bac6839da4e233fa03167c1a84feb3c247f3f680ce17a74921add9949735ea4a",
+      "bytes": 4917
+    },
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-application.2026-10-12/preservation-baseline.json",
+      "sha256": "908995566a0e67eed079cf7a980804fcea2fe2b988b944b1b2e2191b57876dc2",
+      "bytes": 114169
+    },
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-application.2026-10-12/reference-ledger.json",
+      "sha256": "618ccd5d86e2cff39af6857790b9aa8aee4b6688b806eff9b4a7c2915feaeac8",
+      "bytes": 60845
+    }
+  ]
+}

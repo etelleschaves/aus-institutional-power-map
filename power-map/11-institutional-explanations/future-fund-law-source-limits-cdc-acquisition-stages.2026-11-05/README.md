@@ -1,0 +1,9 @@
+# Future Fund source limits and CDC acquisition stages
+
+This bounded capital-governance check follows the original agenda’s institutional investment strand. [Register metadata](https://www.legislation.gov.au/F2024L01477/asmade/details) was readable, but the original mandate text and selected independent Act routes were inaccessible. The Fund transaction announcement returned403. Those targets are held; no format/copy recovery or legal finding is adopted.
+
+Distinct original issuer records were accessible: [agreement disclosure](https://infratil.com/news/infratil-increases-its-investment-in-cdc/infratil-increases-its-investment-in-cdc/), [April conditional update](https://www.nzx.com/announcements/449583), [completion HTML](https://infratil.com/news-and-insights/infratil-completes-increase-of-investment-in-cdc/) and its [dated original PDF](https://infratil.com/news-and-insights/infratil-completes-increase-of-investment-in-cdc/infratil-completes-increase-of-investment-in-cdc/). These are Infratil-authored records, not copies recovered from the denied Fund source or independent verification of its statements. Completion formats are one publication.
+
+[Six findings](findings.json) and [eleven locators](anchors.json) distinguish agreement, conditions, expected holdings/rights, valuation and issuer-reported completion. [Sources](sources.json) and [search coverage](search-log.json) preserve legal-access and evidentiary limits. No current control, actual Fund payment, mandate causation or operational benefit is inferred.
+
+[Assistant mode2 dispositions](decisions.json), [process](process.json), [verification](verification.json) and [next step](next-step.json) retain all holds/gates. No individual user or independent review, source-byte archive, visual/private access, external action or canonical/catalogue/schema/queue modification.

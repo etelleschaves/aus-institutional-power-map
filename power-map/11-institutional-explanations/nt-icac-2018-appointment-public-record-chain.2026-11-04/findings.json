@@ -1,0 +1,101 @@
+{
+  "research_only": true,
+  "original_checkpoint_ref": {
+    "path": "power-map/Project_handover_dot_zbr.2026-11-02.md",
+    "sha256": "fc32fb42b5c01bf1b8de0e13878ac38fa1bc0e7cd34ff856987957b72533c692"
+  },
+  "accepted_NT2_ledger_ref": {
+    "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/acceptance-ledger.json",
+    "sha256": "9ae8f360bd415ec18c38f0613404bace336cbee21557e9a8bbd17bd2fe72afc4"
+  },
+  "accepted_NT2_review_ref": {
+    "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nt-integrity/review.json",
+    "sha256": "fed0a5345ba269f62d9ac79a8c67b4bbcced6109f58c0a265a4455e3affb8801"
+  },
+  "bounded_question": "Can an original public record advance the first NT ICAC appointment/exercise gap without conflating the office, individual, appointment, statutory commencement or outcomes?",
+  "selection_basis": "Originalhandoveroperational/NTintegritygap:one historicalICACappointmentinstrument,office-first,notcurrentholdercollection/allegations. No samecase inH164index;exactsourcepreflightbeforeaccess.",
+  "accepted_NT2_review_pointer": "/rows/1",
+  "rows": [
+    {
+      "id": "NA1",
+      "finding": "The official Assembly index identifies paper755 as an ICAC appointment document and records three distinct dates.",
+      "anchor_ids": [
+        "NA-index-row"
+      ],
+      "qualification": "The description gives document date31May2018, appointment from1July2018 and deemed tabling21June2018. These are index metadata; none substitutes for the instrument body or a legal validity finding.",
+      "claim_type": "indexed_document_and_dates"
+    },
+    {
+      "id": "NA2",
+      "finding": "The 12June2019 official Estimates transcript records Fleming introduced as Commissioner and addressing the Committee.",
+      "anchor_ids": [
+        "NA-hearing-id",
+        "NA-appearance"
+      ],
+      "qualification": "This is a documented historical public professional appearance, beyond mere enabling authority. It does not establish every condition of lawful appointment, the full tenure or current status. No allegations or current-holder profile investigated.",
+      "claim_type": "observed_public_professional_act"
+    },
+    {
+      "id": "NA3",
+      "finding": "The index from1July2018 and the witness statement of beginning on2July2018 must remain separately attributed.",
+      "anchor_ids": [
+        "NA-index-row",
+        "NA-start"
+      ],
+      "qualification": "A legal effective date and practical start might differ, but that explanation is unproved. Do not silently correct either date, call the appointment invalid, or infer an amended instrument.",
+      "claim_type": "unresolved_date_difference"
+    },
+    {
+      "id": "NA4",
+      "finding": "The transcript attributes a30November2018 Act commencement account to Fleming, separate from his July appointment account.",
+      "anchor_ids": [
+        "NA-act-report",
+        "NA-start"
+      ],
+      "qualification": "The actual historical commencement provisions/proclamation and any anticipatory appointment power were not examined. Testimony alone does not establish legal commencement of every provision or explain the appointment timing.",
+      "claim_type": "reported_legal_timing_not_verified_law"
+    },
+    {
+      "id": "NA5",
+      "finding": "The individual appointment chain remains narrower and less complete than the accepted NT2 office-continuity finding.",
+      "anchor_ids": [
+        "NA-index-row",
+        "NA-hearing-id"
+      ],
+      "qualification": "NT2 accepts statutory office continuity across1June2026 only; it does not establish this individual appointment, agency/staff continuity, delegations or exercise. No ID allocation, canonical merge, present holder, or individual tenure through2026 inferred.",
+      "claim_type": "office_person_and_research_scope"
+    },
+    {
+      "id": "NA6",
+      "finding": "The bounded search did not retrieve signed paper755; this is an evidence gap, not a finding that no appointment instrument exists.",
+      "anchor_ids": [
+        "NA-index-guide",
+        "NA-index-row"
+      ],
+      "qualification": "Ten queries in five calls, one query batch uninspected after truncation, index guidance/public archive shell and selected transcript do not constitute exhaustive archive/Gazette coverage. The nomination-record technical failure is recorded and stopped; no equivalent recovery, bypass or negative legal conclusion.",
+      "claim_type": "bounded_search_and_access_limit"
+    }
+  ],
+  "date_fields": {
+    "index_document_date": "2018-05-31",
+    "index_appointment_from": "2018-07-01",
+    "index_deemed_tabled": "2018-06-21",
+    "hearing_date": "2019-06-12",
+    "witness_reported_appointment_start": "2018-07-02",
+    "witness_reported_Act_commencement": "2018-11-30",
+    "difference_explanation_verified": false,
+    "original_signed_appointment_retrieved": false,
+    "historical_commencement_law_verified": false
+  },
+  "stage_boundaries": {
+    "index_treated_as_signed_instrument": false,
+    "appearance_equated_to_all_appointment_requirements_met": false,
+    "July_dates_silently_reconciled": false,
+    "reported_Act_commencement_treated_as_verified_historical_law": false,
+    "appointment_invalidity_or_no_instrument_inferred": false,
+    "NT2_office_continuity_equated_to_individual_tenure_or_agency": false,
+    "delegation_current_holder_investigation_or_private_record_access": false,
+    "actual_case_disposition_compliance_or_outcomes_verified": false,
+    "canonical_policy_schema_adoption_or_hold_release": false
+  }
+}

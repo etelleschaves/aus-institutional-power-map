@@ -1,0 +1,44 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    "site.legislation.nsw.gov.au \"Electricity Network Assets (Authorised Transactions) Act 2015\" \"2016\"",
+    "site:legislation.nsw.gov.au/view \"Electricity Network Assets\" \"8 July 2016\"",
+    "site:legislation.nsw.gov.au/view \"Electricity Retained Interest Corporations\" \"2016-11-05\"",
+    "site:legislation.nsw.gov.au \"Electricity Retained Interest Corporations\" \"2016\" \"Historical version\""
+  ],
+  "access_observations": [
+    {
+      "url": "https://legislation.nsw.gov.au/link?doc.id=act-2015-005&type=act",
+      "action": "web-reader open official version index",
+      "reason": "HTTP403 Forbidden",
+      "outcome": "denied; stopped; no retry or alternate rendering of this index"
+    },
+    {
+      "url": "https://legislation.nsw.gov.au/view/whole/html/act-2015-006",
+      "action": "web-reader open official retained-interest Act page",
+      "reason": "URL not accessible via this tool; no HTTP status supplied",
+      "outcome": "technical access failure; no browser or download retry of this target"
+    },
+    {
+      "url": "https://legislation.nsw.gov.au/view/whole/xml/inforce/2016-11-05/act-2015-006",
+      "action": "web-reader open separately indexed historical retained-interest XML landing page",
+      "reason": "URL not accessible via this tool; no HTTP status supplied",
+      "outcome": "technical access failure; no further route attempted"
+    },
+    {
+      "url": "https://legislation.nsw.gov.au/view/html/inforce/2024-05-31/act-2015-005",
+      "action": "web-reader open separately indexed transaction-Act page, then ordinary public browser inspection after unspecified tool failure",
+      "reason": "Web tool supplied no HTTP status; browser displayed Cloudflare Performing security verification and remained there after one passive state check",
+      "outcome": "blocked at security verification; no CAPTCHA solving, interaction, refresh, alternate-format retrieval or bypass; substantive page not read"
+    }
+  ],
+  "coverage": "Four search queries, four official targets. Independent indexed records were used for discovery after the general index denial; the denied index was not retried. One browser navigation followed an unspecified web-tool failure on a distinct target, then stopped at security verification. No search snippets adopted as operative law; nonofficial FAO/union results not opened or relied on.",
+  "local_download_attempts": 0,
+  "successful_substantive_source_reads": 0,
+  "denied_sources_retried": false,
+  "security_challenge_solved": false,
+  "bypass_attempted": false,
+  "prior_report_targets_requested": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

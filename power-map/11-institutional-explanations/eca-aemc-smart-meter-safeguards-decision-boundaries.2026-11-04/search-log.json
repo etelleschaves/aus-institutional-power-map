@@ -1,0 +1,263 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:aemc.gov.au accelerating smart meter deployment final determination 2024 Energy Consumers Australia",
+    "site:energyconsumersaustralia.com.au smart meter rule change 2024 AEMC submission final",
+    "site:aemc.gov.au/sites/default/files/2024-06 \"Energy Consumers Australia\" \"smart\" \"2024\"",
+    "site:energyconsumersaustralia.com.au \"Accelerating Smart Meter Deployment\" \"September\" \"2024\""
+  ],
+  "query_calls": 2,
+  "unique_primary_targets": 5,
+  "readable_primary_publications": 2,
+  "selected_substantive_text_publications": 2,
+  "guarded_source_operations": 8,
+  "failed_source_requests": [
+    {
+      "url": "https://www.aemc.gov.au/rule-changes/accelerating-smart-meter-deployment",
+      "status": "HTTP403_forbidden",
+      "observed_HTTP_status": 403,
+      "attempts": 1,
+      "substantive_content_read": false,
+      "retry_or_alternate_route_used": false,
+      "tool_response": "Failed to fetch: (403) Forbidden",
+      "outcome": "Stopped exact resource after one denied request; no alternate representation/host/copy recovery or source-body inference."
+    },
+    {
+      "url": "https://www.aemc.gov.au/news-centre/media-releases/aemc-finalises-landmark-reform-accelerate-smart-meter-rollout",
+      "status": "HTTP403_forbidden",
+      "observed_HTTP_status": 403,
+      "attempts": 1,
+      "substantive_content_read": false,
+      "retry_or_alternate_route_used": false,
+      "tool_response": "Failed to fetch: (403) Forbidden",
+      "outcome": "Stopped exact resource after one denied request; no alternate representation/host/copy recovery or source-body inference."
+    },
+    {
+      "url": "https://www.aemc.gov.au/sites/default/files/2024-06/energy_consumers_australia.pdf",
+      "status": "HTTP403_forbidden",
+      "observed_HTTP_status": 403,
+      "attempts": 1,
+      "substantive_content_read": false,
+      "retry_or_alternate_route_used": false,
+      "tool_response": "Failed to fetch: (403) Forbidden",
+      "outcome": "Stopped exact resource after one denied request; no alternate representation/host/copy recovery or source-body inference."
+    }
+  ],
+  "new_access_denials": 3,
+  "technical_failed_request_attempts": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/asic-2026-audit-matched-followthrough-comparison.2026-11-04/next-step.json",
+      "sha256": "08432de52a10f8b430e7a47baaca5d3105318fb427fe1519a71c0721bfb2ef9c"
+    },
+    "stops_checked": 106,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      },
+      {
+        "url": "https://www.psc.gov.au/sites/default/files/2025-08/The%20CPA%20Australia%20Professional%20Standards%20Scheme%20%282025-2030%29.pdf",
+        "pdf_zero_based_pages_requested": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "physical_pages_requested": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshots or claim visual review. Scheme PDF text was readable; this is a rendering/inspection limit, not an unread PDF or observed HTTP denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.aemc.gov.au/rule-changes/accelerating-smart-meter-deployment",
+        "action": "Read public AEMC rule-decision or ECA submission position; no customer meter/account/private records or failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:26:56.148677+00:00",
+        "outcome": "HTTP403Forbidden; no body read; stopped,not retried/recovered.",
+        "inherited_stops_at_preflight": 106,
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.aemc.gov.au/sites/default/files/2024-11/Final%20rule%C2%A0determination%C2%A0%20271124%20%28For%20publication%29.pdf",
+        "action": "Read public AEMC rule-decision or ECA submission position; no customer meter/account/private records or failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:26:56.148791+00:00",
+        "outcome": "Readable independent primary determination or ECAwebsummary; not a recovery of denied resource or full original submission.",
+        "inherited_stops_at_preflight": 106,
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://energyconsumersaustralia.com.au/our-work/submissions/submission-aemc-smart-meter-draft-determination",
+        "action": "Read public AEMC rule-decision or ECA submission position; no customer meter/account/private records or failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:26:56.148835+00:00",
+        "outcome": "Readable independent primary determination or ECAwebsummary; not a recovery of denied resource or full original submission.",
+        "inherited_stops_at_preflight": 106,
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.aemc.gov.au/news-centre/media-releases/aemc-finalises-landmark-reform-accelerate-smart-meter-rollout",
+        "action": "Read public AEMC rule-decision or ECA submission position; no customer meter/account/private records or failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:26:56.148880+00:00",
+        "outcome": "HTTP403Forbidden; no body read; stopped,not retried/recovered.",
+        "inherited_stops_at_preflight": 106,
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.aemc.gov.au/sites/default/files/2024-06/energy_consumers_australia.pdf",
+        "action": "Read public AEMC rule-decision or ECA submission position; no customer meter/account/private records or failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:27:13.657222+00:00",
+        "outcome": "HTTP403Forbidden; no body read; stopped,not retried/recovered.",
+        "inherited_stops_at_preflight": 106,
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.aemc.gov.au/sites/default/files/2024-11/Final%20rule%C2%A0determination%C2%A0%20271124%20%28For%20publication%29.pdf",
+        "action": "Find in independently readable final determination: explicit informed consent",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:27:42.150424+00:00",
+        "outcome": "Selected extracted-text search performed; no original submission recovery. Safeguard findings anchored to readable determination passages.",
+        "inherited_stops_at_preflight": 106,
+        "new_failure_targets_also_checked": 3
+      },
+      {
+        "url": "https://www.aemc.gov.au/sites/default/files/2024-11/Final%20rule%C2%A0determination%C2%A0%20271124%20%28For%20publication%29.pdf",
+        "action": "Find in independently readable final determination: Energy Consumers Australia",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:27:42.150524+00:00",
+        "outcome": "Selected extracted-text search performed; no original submission recovery. Safeguard findings anchored to readable determination passages.",
+        "inherited_stops_at_preflight": 106,
+        "new_failure_targets_also_checked": 3
+      },
+      {
+        "url": "https://www.aemc.gov.au/sites/default/files/2024-11/Final%20rule%C2%A0determination%C2%A0%20271124%20%28For%20publication%29.pdf",
+        "action": "Find in independently readable final determination: three years",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:27:42.150562+00:00",
+        "outcome": "Selected extracted-text search performed; no original submission recovery. Safeguard findings anchored to readable determination passages.",
+        "inherited_stops_at_preflight": 106,
+        "new_failure_targets_also_checked": 3
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://www.aemc.gov.au/rule-changes/accelerating-smart-meter-deployment",
+        "status": "HTTP403_forbidden",
+        "observed_HTTP_status": 403,
+        "attempts": 1,
+        "substantive_content_read": false,
+        "retry_or_alternate_route_used": false,
+        "tool_response": "Failed to fetch: (403) Forbidden",
+        "outcome": "Stopped exact resource after one denied request; no alternate representation/host/copy recovery or source-body inference."
+      },
+      {
+        "url": "https://www.aemc.gov.au/news-centre/media-releases/aemc-finalises-landmark-reform-accelerate-smart-meter-rollout",
+        "status": "HTTP403_forbidden",
+        "observed_HTTP_status": 403,
+        "attempts": 1,
+        "substantive_content_read": false,
+        "retry_or_alternate_route_used": false,
+        "tool_response": "Failed to fetch: (403) Forbidden",
+        "outcome": "Stopped exact resource after one denied request; no alternate representation/host/copy recovery or source-body inference."
+      },
+      {
+        "url": "https://www.aemc.gov.au/sites/default/files/2024-06/energy_consumers_australia.pdf",
+        "status": "HTTP403_forbidden",
+        "observed_HTTP_status": 403,
+        "attempts": 1,
+        "substantive_content_read": false,
+        "retry_or_alternate_route_used": false,
+        "tool_response": "Failed to fetch: (403) Forbidden",
+        "outcome": "Stopped exact resource after one denied request; no alternate representation/host/copy recovery or source-body inference."
+      }
+    ]
+  },
+  "coverage": "Four queries in two calls; five initial exact resources checked before batch requests, then three selected-text finds against readable determination after the failures were added to forbidden set. The guard stored inherited106 as its static field; operation records distinguish current109 checked for follow-ups. No failed target repeated/recovered.",
+  "not_opened": [
+    "ECA attachment, original submitted PDF alternate copies, directions-paper submissions, separate real-time-data proceeding and original amending/local instruments not read. Search-only leads not accepted as full-source evidence.",
+    "No private customer record, source-byte capture/archive, visual audit, contact, upload/publication or external action."
+  ],
+  "result": "Partial qualified comparison completed; original submission, project and announcement bodies unavailable. No non-action, compliance or causal outcome inferred."
+}

@@ -1,0 +1,71 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:aer.gov.au \"Waratah\" \"annual adjustment\" \"2025\""
+  ],
+  "query_calls": 1,
+  "unique_primary_targets": 3,
+  "readable_primary_publications": 3,
+  "guarded_source_operations": 3,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/waratah-original-aer-sips-determination.2026-11-04/next-step.json",
+      "sha256": "704eea5552c4cd1433edc774eb328865d3d50c8f05fc560663aa1626514e1d9d"
+    },
+    "stops_checked": 94,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.aer.gov.au/industry/registers/determinations/waratah-super-battery-sips-battery-service/2025-annual-adjustment",
+        "operation": "open_separate_AER_2025_annual_adjustment_decision",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_AER_2025_decision_HTML"
+      },
+      {
+        "url": "https://www.aer.gov.au/industry/registers/determinations/waratah-super-battery-sips-battery-service",
+        "operation": "open_AER_overview_for_explicit_2025_acceptance_date",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_AER_overview_explicit_12May2025_acceptance"
+      },
+      {
+        "url": "https://www.aer.gov.au/system/files/2025-04/Transgrid%20WSB%202025%20Annual%20Revenue%20Adjustment%20Proposal%20-%20PUBLIC_Redacted.pdf",
+        "operation": "open_original_public_Transgrid_2025_proposal_for_parameter_boundary",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_public_Transgrid_proposal_selected_pages1and2_of5"
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "One scoped search query; three distinct preflighted source requests. Original 2025 AER SIPS adjustment HTML and overview were read, plus selected pages 1\u20132 of the separately published public applicant proposal. No source failure or recovery, repeated request, browser/API/download or access to any Gazette encoding.",
+  "not_opened": [
+    "Search-only 2026 SIPS adjustment/remaking, non-contestable network/control updates, paired-generation records and aggregate-publication leads were not read or accepted. Different project components remain separate.",
+    "Original Gazette and all equivalent URLs/copies were not requested. Unread proposal attachments A\u2013I, original contract, confidential schedule/calculations, separate signed decision, actual delegation and historical legal editions remain uninspected.",
+    "No private accounts, market/dispatch/patient/student records, images, source bytes/hash/archive, visual audit, browser/private API, contact or upload. Excluded RSL artifact and validator untouched."
+  ],
+  "result": "Seven qualified research conclusions; no new failure, denial, stop, alias or domain restriction. Decision chronology, applicant calculation-date limitation, numbering context and unproved cash/performance links preserved."
+}

@@ -1,0 +1,108 @@
+{
+  "research_only": true,
+  "original_agenda_section": "56",
+  "bounded_question": "What can public primary records establish about PALM/PLMSP, reported Palladium delivery, retained LMU decisions and proposed design oversight, given the released contract inspection limit?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/journalism-assistance-template-review.2026-11-03/findings.json",
+    "sha256": "1fd62f2b70fb798fcc06cb2d3de56d43b306719ff514ffffbb70855cfc3415a2"
+  },
+  "rows": [
+    {
+      "id": "PLM1",
+      "finding": "PALM is described as an employer access scheme for eligible Pacific/Timor-Leste workers; the PLMSP contractor account describes support to DFAT and sending-country governments.",
+      "anchor_ids": [
+        "scheme-scope",
+        "about-scope",
+        "notice-identity"
+      ],
+      "qualification": "The scheme, support programme, government bodies, employer, worker and contractor are distinct. Public aims are not verified benefits. No participant, visa or employer decision is inspected.",
+      "claim_type": "qualified_programme_distinction"
+    },
+    {
+      "id": "PLM2",
+      "finding": "DFAT\u2019s LEX12490 entry identifies a requested DFAT\u2013Palladium International Pty Ltd contract, ABN 23 010 020201, Project 111361, with access date 19 September 2025 and a released PDF link.",
+      "anchor_ids": [
+        "log-entry",
+        "pdf-limit"
+      ],
+      "qualification": "Public disclosure provenance and request description only; no readable parties clause, signed instrument, operative date, delegation or payment. The displayed access date is not our retrieval timestamp. No canonical identity allocation or legal validity conclusion.",
+      "claim_type": "qualified_disclosure_metadata"
+    },
+    {
+      "id": "PLM3",
+      "finding": "The contractor\u2019s 10 December 2024 opportunity states Palladium delivers PLMSP for DFAT, describes PLMSP as PLF\u2019s successor, and gives 1 January 2025 commencement.",
+      "anchor_ids": [
+        "notice-identity"
+      ],
+      "qualification": "Attributed dated contractor account hosted by DFAT, not independently proved actual commencement, legal succession, novation, staffing appointment, procurement award or current unamended contract. The agenda\u2019s proposed contracting edge is not applied.",
+      "claim_type": "attributed_contractor_account"
+    },
+    {
+      "id": "PLM4",
+      "finding": "It describes SISS operational support while LMU retains policy, recruitment-plan approvals, registration and shortlisting decisions; an extension through September 2025 is reported.",
+      "anchor_ids": [
+        "local-operations"
+      ],
+      "qualification": "A functional distinction in the notice, not a formal statutory delegation or inspected subcontract. Operational work does not establish the transfer or exercise of public decision authority. No current continuation or completed service is inferred.",
+      "claim_type": "attributed_operational_distinction"
+    },
+    {
+      "id": "PLM5",
+      "finding": "Proposed design oversight involves PLMSP and DFAT counterparts, a DFAT/PLMSP/SIG-LMU working group, and senior DFAT/SIG steering endorsement.",
+      "anchor_ids": [
+        "design-oversight"
+      ],
+      "qualification": "Advertised design governance, not actual meetings, appointments, adopted model, signed successor contract or delivered procurement/design outputs. Scope is the Solomon Islands support design, not all PALM decisions or a new permanent organisation.",
+      "claim_type": "attributed_proposed_governance"
+    },
+    {
+      "id": "PLM6",
+      "finding": "The notice\u2019s three-year label spans 2025\u201326 to 2028\u201329; its 9 December 2025 issue statement conflicts with the displayed 2024 posting and January 2025 deadline.",
+      "anchor_ids": [
+        "notice-inconsistencies",
+        "notice-identity"
+      ],
+      "qualification": "Preserve both inconsistencies without silent date correction or choosing an operative term. Proposed milestones do not prove their occurrence, deadline breach or actual contract duration.",
+      "claim_type": "unresolved_source_inconsistency"
+    },
+    {
+      "id": "PLM7",
+      "finding": "The released PDF was reachable in the reader, but readable contract terms and signatures were not established through the available text, screenshot or local-download attempts.",
+      "anchor_ids": [
+        "pdf-limit",
+        "log-entry"
+      ],
+      "qualification": "Reader text returned blanks/watermarks, screenshots no inspectable images, local curl exit 6 DNS failure with zero bytes. No access denial or substantive contract inspection is claimed. Do not infer redaction, absent terms or lack of a contract.",
+      "claim_type": "analyst_inspection_limit"
+    },
+    {
+      "id": "PLM8",
+      "finding": "Research recommendation: preserve separate disclosure metadata, contractor statements, proposed design governance, actual contracts, retained decisions, payments and observed worker outcomes.",
+      "anchor_ids": [
+        "scheme-scope",
+        "notice-identity",
+        "local-operations",
+        "design-oversight",
+        "log-entry",
+        "pdf-limit"
+      ],
+      "qualification": "Assistant mode 2 research acceptance only. Further contract claims need readable authorised primary text and exact provenance; actual exercise requires its own records. Stop this bounded check rather than retry the failed download or infer a full chain.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "stage_boundaries": {
+    "canonical_contractor_identity_resolved": false,
+    "readable_original_contract_terms_verified": false,
+    "actual_signature_execution_verified": false,
+    "formal_delegation_or_holder_verified": false,
+    "actual_subcontract_or_design_award_verified": false,
+    "current_contract_status_verified": false,
+    "actual_payment_verified": false,
+    "individual_recruitment_employment_or_visa_decision_verified": false,
+    "delivered_services_or_causal_worker_outcomes_verified": false
+  }
+}

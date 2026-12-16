@@ -1,0 +1,81 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "yfys-explanatory-memorandum-2021",
+  "title": "Explanatory memorandum — Treasury Laws Amendment (Your Future, Your Super) Bill 2021",
+  "catalog_source_id": "src-yfys-bill-em-2021",
+  "canonical_url": "https://www.legislation.gov.au/bills/C2021B00008EM_1.pdf",
+  "source_type": "explanatory_material",
+  "published_at": "2021-02-17",
+  "expected_sha256": "6cbd6f99c8b69382b404ce8f8b36a56e26678e14612c2cb554c4ba611dfaecd0",
+  "records": [
+    {
+      "source_external_key": "organisation:apra",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 5,
+        "locator": "PDF p. 5 (EM p. 1), glossary",
+        "required_terms": ["APRA", "Australian Prudential Regulation Authority"],
+        "paraphrase": "The explanatory memorandum identifies APRA as the Australian Prudential Regulation Authority."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": ["regulator"],
+        "canonical_name": "Australian Prudential Regulation Authority",
+        "aliases": [{"name": "APRA", "alias_type": "abbreviation", "valid_from": null, "valid_to": null}],
+        "external_ids": [{"system": "official_website", "value": "https://www.apra.gov.au", "valid_from": null, "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["REG", "VETO", "INFO"],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "scheme:C2021A00046:Part6A",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 23,
+        "locator": "PDF p. 23 (EM p. 19), paragraphs 2.20–2.25",
+        "required_terms": ["Annual performance test conducted by APRA", "APRA must publish the test results"],
+        "paraphrase": "The memorandum explains APRA's recurring responsibility to determine, notify and publish annual test results."
+      },
+      "payload": {
+        "entity_type": "scheme",
+        "entity_subtypes": [],
+        "canonical_name": "Annual Superannuation Performance Test",
+        "aliases": [{"name": "Annual performance test", "alias_type": "common_name", "valid_from": "2021-07-01", "valid_to": null}],
+        "external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Part6A", "valid_from": "2021-07-01", "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["REG", "VETO", "INFO"],
+        "status": "current",
+        "valid_from": "2021-07-01",
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "relationship:apra:administers:performance-test",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 23,
+        "locator": "PDF p. 23 (EM p. 19), paragraphs 2.20–2.25",
+        "required_terms": ["Annual performance test conducted by APRA", "APRA must determine", "APRA must publish"],
+        "paraphrase": "The memorandum assigns APRA the recurring operational functions of conducting the test and publishing results."
+      },
+      "payload": {
+        "subject_external_ids": [{"system": "official_website", "value": "https://www.apra.gov.au"}],
+        "predicate": "ADMINISTERS",
+        "object_external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Part6A"}],
+        "valid_from": "2021-07-01",
+        "valid_to": null,
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "reform_external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Schedule2"}],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": ["REGULATORY"],
+        "decision_stages": ["implementation", "enforcement"],
+        "qualifiers": {"function": "conduct annual tests and publish results"},
+        "basis_event_ids": []
+      }
+    }
+  ]
+}

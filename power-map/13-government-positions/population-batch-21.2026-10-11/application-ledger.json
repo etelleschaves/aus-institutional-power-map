@@ -1,0 +1,557 @@
+{
+  "recorded_on": "2026-10-11",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": "user",
+  "approval_ref": "approval.json",
+  "decisions": [
+    {
+      "decision_id": "PS1",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0662",
+      "catalogue_record_created": true,
+      "title": "Media and Digital Adviser - Adviser 3",
+      "title_treatment": "Role-and-classification excerpt from Position Title; trailing employing-person name omitted. Hyphen follows that field, not heading en dash.",
+      "description_kind": "advertised_description",
+      "classification_qualifier": "Adviser 3",
+      "body_id": "gpb-0271",
+      "role_type_id": "political_media_adviser",
+      "position_form": "organisational_job",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/proposals/0"
+      },
+      "context_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/contexts/0"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "One description; media grouping is analytical and retains Digital. Classification suffix does not create another position.",
+      "remaining_limits": "Closing 2026-07-26; actual vacancy, occupancy and continuity unknown. Office expressly described by vacancy with July 2026 closing date; portfolio and cross-time identity not inferred. Detailed duties remain unresearched; unknown function facet is conservative bookkeeping, not a finding that the job has no functions.",
+      "evidence": [
+        {
+          "source_id": "ps-s01",
+          "catalogue_source_id": "b21-ps-s01",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../political-staff-review.2026-10-11/sources.json",
+            "sha256": "5b51ca2fb8e49f73c1585fa94cbb174ec59f85231c3247e0c540921cfa3070e5",
+            "pointer": "/observations/0"
+          },
+          "locator": "Position Title; Employment Type; Applications Closing; opening Job Description paragraph.",
+          "limits": "Role and context from HTML only; linked PDF not read. Person suffix and contacts excluded. Publication/as-at unknown."
+        }
+      ],
+      "date_observations": [
+        {
+          "kind": "advertisement_closing",
+          "value": "2026-07-26",
+          "locator": "Applications Closing"
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "decision_id": "PS2",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0663",
+      "catalogue_record_created": true,
+      "title": "Chief of Staff and Principal Adviser",
+      "title_treatment": "Exact compound role phrase, restricted to express historical Opposition Leader context.",
+      "description_kind": "historical_retrospective_description",
+      "classification_qualifier": null,
+      "body_id": "gpb-0272",
+      "role_type_id": "political_chief_of_staff",
+      "position_form": "organisational_job",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/proposals/1"
+      },
+      "context_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/contexts/1"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "Chief-of-staff grouping; retain Principal Adviser within one description. Do not split or transfer to PM context.",
+      "remaining_limits": "Publication 2008-10-10 dates the statement only. Opposition service dates and formal employment instrument unknown. Earlier opposition-office setting recalled in the 2008 release; not the later PM office or present Coalition Shadow Ministry. Detailed duties remain unresearched; unknown function facet is conservative bookkeeping, not a finding that the job has no functions.",
+      "evidence": [
+        {
+          "source_id": "ps-s02",
+          "catalogue_source_id": "b21-ps-s02",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../political-staff-review.2026-10-11/sources.json",
+            "sha256": "5b51ca2fb8e49f73c1585fa94cbb174ec59f85231c3247e0c540921cfa3070e5",
+            "pointer": "/observations/1"
+          },
+          "locator": "Release Date; first substantive paragraph under Chief of Staff.",
+          "limits": "Not a 2008 opposition establishment or 2026 inventory. Earlier opposition service dates unknown. PM appointments and party history excluded."
+        },
+        {
+          "source_id": "ps-s10",
+          "catalogue_source_id": null,
+          "role": "classification_context_only",
+          "origin_ref": {
+            "file": "../political-staff-review.2026-10-11/sources.json",
+            "sha256": "5b51ca2fb8e49f73c1585fa94cbb174ec59f85231c3247e0c540921cfa3070e5",
+            "pointer": "/observations/9"
+          },
+          "locator": "Opening staffing paragraphs; Chief of Staff paragraph.",
+          "limits": "Conflicting count not adopted or resolved. Generic examples cannot instantiate selected offices."
+        }
+      ],
+      "date_observations": [
+        {
+          "kind": "publication_date",
+          "value": "2008-10-10",
+          "locator": "Release Date"
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "decision_id": "PS3",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0664",
+      "catalogue_record_created": true,
+      "title": "Electorate Officer - Policy and Engagement Support",
+      "title_treatment": "Exact Position Title; EOA retained separately from page heading.",
+      "description_kind": "advertised_description",
+      "classification_qualifier": "EOA",
+      "body_id": "gpb-0273",
+      "role_type_id": "electorate_officer",
+      "position_form": "organisational_job",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/proposals/2"
+      },
+      "context_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/contexts/2"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "Title and electorate-office setting support existing template. No separate policy adviser inferred.",
+      "remaining_limits": "Closing 2026-10-04; current vacancy and recruitment result unknown. Same office explicitly identified by both advertisements; location is not electoral-division or permanent seat identity. Detailed duties remain unresearched; unknown function facet is conservative bookkeeping, not a finding that the job has no functions.",
+      "evidence": [
+        {
+          "source_id": "ps-s03",
+          "catalogue_source_id": "b21-ps-s03",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../political-staff-review.2026-10-11/sources.json",
+            "sha256": "5b51ca2fb8e49f73c1585fa94cbb174ec59f85231c3247e0c540921cfa3070e5",
+            "pointer": "/observations/2"
+          },
+          "locator": "Position Title; Employment Type; Applications Closing; first body paragraph; EOA in page heading.",
+          "limits": "Publication/as-at unknown. Linked DOCX not read; no detailed duties or recruitment outcome asserted."
+        },
+        {
+          "source_id": "ps-s07",
+          "catalogue_source_id": null,
+          "role": "classification_context_only",
+          "origin_ref": {
+            "file": "../political-staff-review.2026-10-11/sources.json",
+            "sha256": "5b51ca2fb8e49f73c1585fa94cbb174ec59f85231c3247e0c540921cfa3070e5",
+            "pointer": "/observations/6"
+          },
+          "locator": "Electorate Officer positions, classification labels.",
+          "limits": "Grades support mapping only; allocation combinations do not enumerate this office's jobs."
+        }
+      ],
+      "date_observations": [
+        {
+          "kind": "advertisement_closing",
+          "value": "2026-10-04",
+          "locator": "Applications Closing"
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "decision_id": "PS4",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-11",
+      "new_position_id": "gpo-0665",
+      "catalogue_record_created": true,
+      "title": "Executive Assistant",
+      "title_treatment": "Exact Position Title; EOB retained separately from page heading.",
+      "description_kind": "advertised_description",
+      "classification_qualifier": "EOB",
+      "body_id": "gpb-0273",
+      "role_type_id": "electorate_officer",
+      "position_form": "organisational_job",
+      "function_facets": [
+        "unknown"
+      ],
+      "recommendation_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/proposals/3"
+      },
+      "context_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/contexts/2"
+      },
+      "accepted_scope": "published_description_and_bounded_analytical_mapping_not_current_establishment",
+      "justification": "Explicit electorate-office setting and EOB support electorate_officer without renaming the title or treating it as an APS/private-secretary post.",
+      "remaining_limits": "Closing 2026-10-22 is prospective on observation; no later recruitment event asserted. Same office explicitly identified by both advertisements; location is not electoral-division or permanent seat identity. Detailed duties remain unresearched; unknown function facet is conservative bookkeeping, not a finding that the job has no functions.",
+      "evidence": [
+        {
+          "source_id": "ps-s04",
+          "catalogue_source_id": "b21-ps-s04",
+          "role": "primary_description_evidence",
+          "origin_ref": {
+            "file": "../political-staff-review.2026-10-11/sources.json",
+            "sha256": "5b51ca2fb8e49f73c1585fa94cbb174ec59f85231c3247e0c540921cfa3070e5",
+            "pointer": "/observations/3"
+          },
+          "locator": "Position Title; Employment Type; Applications Closing; first body paragraph; EOB in page heading.",
+          "limits": "Future advertised deadline, not a completed event or verified present vacancy. Linked DOCX not read."
+        },
+        {
+          "source_id": "ps-s07",
+          "catalogue_source_id": null,
+          "role": "classification_context_only",
+          "origin_ref": {
+            "file": "../political-staff-review.2026-10-11/sources.json",
+            "sha256": "5b51ca2fb8e49f73c1585fa94cbb174ec59f85231c3247e0c540921cfa3070e5",
+            "pointer": "/observations/6"
+          },
+          "locator": "Electorate Officer positions, classification labels.",
+          "limits": "Grades support mapping only; allocation combinations do not enumerate this office's jobs."
+        }
+      ],
+      "date_observations": [
+        {
+          "kind": "advertisement_closing",
+          "value": "2026-10-22",
+          "locator": "Applications Closing"
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    }
+  ],
+  "contexts": [
+    {
+      "research_context_id": "ps-context-ministerial",
+      "new_body_id": "gpb-0271",
+      "label": "Melbourne ministerial office — PWSS node 539",
+      "origin_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/contexts/0"
+      },
+      "approved_by": "user",
+      "approved_via": [
+        "PS1"
+      ],
+      "applied": true,
+      "accepted_scope": "Office expressly described by vacancy with July 2026 closing date; portfolio and cross-time identity not inferred.",
+      "canonical_entity_id": null,
+      "identity_status": "provisional"
+    },
+    {
+      "research_context_id": "ps-context-opposition",
+      "new_body_id": "gpb-0272",
+      "label": "Leader of the Opposition office — historical description in transcript 16175",
+      "origin_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/contexts/1"
+      },
+      "approved_by": "user",
+      "approved_via": [
+        "PS2"
+      ],
+      "applied": true,
+      "accepted_scope": "Earlier opposition-office setting recalled in the 2008 release; not the later PM office or present Coalition Shadow Ministry.",
+      "canonical_entity_id": null,
+      "identity_status": "provisional"
+    },
+    {
+      "research_context_id": "ps-context-electorate",
+      "new_body_id": "gpb-0273",
+      "label": "Senator's electorate office in Paddington — PWSS nodes 577 and 594",
+      "origin_ref": {
+        "file": "../political-staff-review.2026-10-11/recommendations.json",
+        "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+        "pointer": "/contexts/2"
+      },
+      "approved_by": "user",
+      "approved_via": [
+        "PS3",
+        "PS4"
+      ],
+      "applied": true,
+      "accepted_scope": "Same office explicitly identified by both advertisements; location is not electoral-division or permanent seat identity.",
+      "canonical_entity_id": null,
+      "identity_status": "provisional"
+    }
+  ],
+  "source_universe_reconciliation": {
+    "origin_ref": {
+      "file": "../political-staff-review.2026-10-11/source-universes.json",
+      "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+      "pointer": ""
+    },
+    "universes": [
+      {
+        "universe_id": "ps-u-min",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/universes/0"
+        },
+        "body_id": "gpb-0271",
+        "source_ids": [
+          "ps-s01"
+        ],
+        "expected_occurrences": 2,
+        "scope": "Preserve bounded source-specific denominator; not a whole-office or simultaneous staffing count."
+      },
+      {
+        "universe_id": "ps-u-opp",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/universes/1"
+        },
+        "body_id": "gpb-0272",
+        "source_ids": [
+          "ps-s02"
+        ],
+        "expected_occurrences": 1,
+        "scope": "Preserve bounded source-specific denominator; not a whole-office or simultaneous staffing count."
+      },
+      {
+        "universe_id": "ps-u-elect-policy",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/universes/2"
+        },
+        "body_id": "gpb-0273",
+        "source_ids": [
+          "ps-s03"
+        ],
+        "expected_occurrences": 2,
+        "scope": "Preserve bounded source-specific denominator; not a whole-office or simultaneous staffing count."
+      },
+      {
+        "universe_id": "ps-u-elect-assistant",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/universes/3"
+        },
+        "body_id": "gpb-0273",
+        "source_ids": [
+          "ps-s04"
+        ],
+        "expected_occurrences": 2,
+        "scope": "Preserve bounded source-specific denominator; not a whole-office or simultaneous staffing count."
+      }
+    ],
+    "occurrences": [
+      {
+        "occurrence_id": "ps-occ-01",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/occurrences/0"
+        },
+        "proposal_id": "PS1",
+        "position_id": "gpo-0662",
+        "application": "admitted_once",
+        "duplicate_of": null
+      },
+      {
+        "occurrence_id": "ps-occ-02",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/occurrences/1"
+        },
+        "proposal_id": "PS1",
+        "position_id": "gpo-0662",
+        "application": "reconciled_repeat_no_additional_record",
+        "duplicate_of": "ps-occ-01"
+      },
+      {
+        "occurrence_id": "ps-occ-03",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/occurrences/2"
+        },
+        "proposal_id": "PS2",
+        "position_id": "gpo-0663",
+        "application": "admitted_once",
+        "duplicate_of": null
+      },
+      {
+        "occurrence_id": "ps-occ-04",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/occurrences/3"
+        },
+        "proposal_id": "PS3",
+        "position_id": "gpo-0664",
+        "application": "admitted_once",
+        "duplicate_of": null
+      },
+      {
+        "occurrence_id": "ps-occ-05",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/occurrences/4"
+        },
+        "proposal_id": "PS3",
+        "position_id": "gpo-0664",
+        "application": "reconciled_repeat_no_additional_record",
+        "duplicate_of": "ps-occ-04"
+      },
+      {
+        "occurrence_id": "ps-occ-06",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/occurrences/5"
+        },
+        "proposal_id": "PS4",
+        "position_id": "gpo-0665",
+        "application": "admitted_once",
+        "duplicate_of": null
+      },
+      {
+        "occurrence_id": "ps-occ-07",
+        "origin_ref": {
+          "file": "../political-staff-review.2026-10-11/source-universes.json",
+          "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+          "pointer": "/occurrences/6"
+        },
+        "proposal_id": "PS4",
+        "position_id": "gpo-0665",
+        "application": "reconciled_repeat_no_additional_record",
+        "duplicate_of": "ps-occ-06"
+      }
+    ],
+    "counts": {
+      "universes": 4,
+      "source_scoped_contexts": 3,
+      "selected_title_occurrences": 7,
+      "admitted_descriptions": 4,
+      "repeated_mentions": 3,
+      "qualifier_observations_non_additive": 3
+    }
+  },
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "continuing_gaps_ref": {
+    "file": "../political-staff-review.2026-10-11/gaps.json",
+    "sha256": "5452daac74dc38d9e20aa8c992254d7d5ff0c0a5a2123b26235460127132422f",
+    "pointer": "/items"
+  },
+  "coverage_note": "Inherited political_staff family maps to the political_executive coverage bucket. Including opposition/electorate descriptions there is mechanical taxonomy indexing, not an executive-power or executive-employment finding. No applicability, completeness or coverage-status verdict changes.",
+  "boundaries": {
+    "new_role_templates": 0,
+    "new_institutional_contexts": 3,
+    "holders_included": false,
+    "aliases_approved": [],
+    "identity_cases_decided": 0,
+    "authority_edges_added": 0,
+    "canonical_import": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "new_source_reads_claimed": 0,
+    "prior_packages_unchanged": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "NSW-EP-B",
+  "version": "research-draft-1",
+  "recorded_on": "2026-11-03",
+  "status": "research_only_proposed_not_adopted",
+  "prepared_by": "assistant_acting_under_delegated_authority",
+  "authority_for_preparation": {
+    "path": "power-map/00-governance/delegated-research-auto-approval.2026-11-03.json",
+    "sha256": "8cbddf319b47788b9d2c8956fea2ee32a94a5c8a817fbb6c7aa15ed542972ec4"
+  },
+  "baseline_rule_ref": {
+    "path": "power-map/00-governance/Identity_and_review_workflow.md",
+    "sha256": "cc34bc05519db50539749b8bd95a7528025b5ba7b3ad9c2f93011e18194780a6"
+  },
+  "accepted_comparison_ref": {
+    "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+    "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+    "pointer": "/rows/0"
+  },
+  "scope": {
+    "maximum_office_endpoints": 2,
+    "endpoint_types": [
+      "office"
+    ],
+    "jurisdiction": "AU-NSW",
+    "institutional_context": "Local Court of New South Wales only",
+    "endpoints": [
+      {
+        "research_key": "predecessor",
+        "label": "Chief Magistrate",
+        "catalogue_id": null,
+        "canonical_id": null
+      },
+      {
+        "research_key": "successor",
+        "label": "Chief Judge",
+        "catalogue_id": "gpo-0318",
+        "canonical_id": null
+      }
+    ],
+    "maximum_relationships": 1,
+    "predicate": "SUCCEEDS",
+    "direction": "successor_to_predecessor",
+    "transition_date_basis": "2026-03-28 under LCF1; not automatic lifecycle/relationship valid_from or valid_to",
+    "exclude": [
+      "Other courts",
+      "Deputy or acting classes",
+      "Persons and holders",
+      "Appointment events",
+      "Court-body creation or merger",
+      "Catalogue application",
+      "Transfer of all powers",
+      "Other batches or global endpoint policy"
+    ]
+  },
+  "proposed_rule": "Only after separate adoption, allow each of these two endpoints to be resolved through an exact documented reviewer decision to an immutable canonical office ID rather than requiring a trustworthy external identifier for that endpoint. Preserve the ordinary rule elsewhere.",
+  "safeguards": [
+    {
+      "id": "EP-S1",
+      "requirement": "Adoption must name this exact draft hash and scope; no authorization inherited from the appointments exception."
+    },
+    {
+      "id": "EP-S2",
+      "requirement": "Each endpoint decision binds source record, ingest run, open queue item, candidate fingerprint, type, jurisdiction, office-specific legal anchors, exact temporal claim, intended create/match action, target immutable ID, reviewer, timestamp, rationale and authorization reference."
+    },
+    {
+      "id": "EP-S3",
+      "requirement": "Resolve both offices separately. Reject name-only matching and office/person/body confusion; search live candidates and identifier conflicts. No same-entity or predecessor-as-alias mapping."
+    },
+    {
+      "id": "EP-S4",
+      "requirement": "Allocate proposed internal opaque IDs deterministically from an immutable governed internal identity-decision key under a documented allocation rule. This key is not an external identifier. Freeze successful IDs; evidence refresh or label change must not remint them. Allocation design and collision tests required before implementation."
+    },
+    {
+      "id": "EP-S5",
+      "requirement": "If matching existing records, require explicit endpoint adjudication, compatible office type/scope, target state fingerprint and evidence; missing, multiple or conflicting matches fail closed. A create cannot silently become a match."
+    },
+    {
+      "id": "EP-S6",
+      "requirement": "Review predicate, direction, evidence-source records/anchors, assertion type, review state and time semantics separately. Acceptance of LCF1 or policy adoption never automatically fills canonical dates or verified status."
+    },
+    {
+      "id": "EP-S7",
+      "requirement": "Exact manifest approval and separate action-time application confirmation remain mandatory; recheck live queue, source hashes, target state, all exclusions and holds immediately before application. Drift requires a revised manifest and authorization."
+    },
+    {
+      "id": "EP-S8",
+      "requirement": "Future application must be atomic, roll back on failure, preserve original source records, keep queue accounting complete, emit an immutable receipt, and be idempotent on retry. Do not execute this draft."
+    },
+    {
+      "id": "EP-S9",
+      "requirement": "Attribute assistant review truthfully; do not claim independent human review. Preserve any applicable human-review requirements for consequential person claims, which are outside scope."
+    },
+    {
+      "id": "EP-S10",
+      "requirement": "Policy adoption alone authorizes neither code/schema changes nor source acquisition, endpoint creation, catalogue updates or application. Each necessary subsequent action must have clear scoped authorization."
+    }
+  ],
+  "implementation_status": "not_implemented_or_tested_for_this_pair",
+  "adopted": false,
+  "application_authorized": false,
+  "canonical_ids_allocated": [],
+  "alternatives": [
+    {
+      "id": "NSW-EP-A",
+      "choice": "Retain baseline external-ID requirement; keep accepted research outside canonical edge pending a new trustworthy identifier lead.",
+      "tradeoff": "No policy change; graph encoding remains deferred."
+    },
+    {
+      "id": "NSW-EP-B",
+      "choice": "Evaluate the scoped reviewed-endpoint draft and adopt or revise separately if authorized.",
+      "tradeoff": "Needs exact identity decisions, internal ID allocation design, implementation validation and separate application controls."
+    }
+  ],
+  "analyst_recommendation": "Evaluate NSW-EP-B; no adoption or endpoint resolution is implied."
+}

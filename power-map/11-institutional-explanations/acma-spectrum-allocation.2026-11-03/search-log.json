@@ -1,0 +1,60 @@
+{
+  "recorded_on": "2026-11-03",
+  "selection_basis": [
+    "Original agenda Infrastructure, communications, transport, culture and delivery lists ACMA and NBN Co.",
+    "Original agenda Telecommunications, digital and cloud lists Telstra, Optus and NBN Co.",
+    "Original checkpoint prioritizes institutional authority versus observed exercise and wider mechanisms. Spectrum allocation is distinct from prior ACMA editorial investigation."
+  ],
+  "queries": [
+    {
+      "query": "site.acma.gov.au 2023 3.4 3.7 GHz spectrum auction results licences 721 million",
+      "role": "Discovery only; primary pages subsequently opened."
+    }
+  ],
+  "reader_actions": [
+    "Opened summary; followed its media release and results PDF links. All three returned text before captures."
+  ],
+  "capture_attempts": [
+    {
+      "id": "summary",
+      "url": "https://www.acma.gov.au/allocation-summary-3437-ghz-bands-2023",
+      "started_at": "2026-11-03T16:13:45.753003+00:00",
+      "status": "failed; no retry",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T16:14:26.906977+00:00"
+    },
+    {
+      "id": "release",
+      "url": "https://www.acma.gov.au/articles/2023-11/outcome-3437-ghz-bands-spectrum-allocation-process",
+      "started_at": "2026-11-03T16:13:45.753240+00:00",
+      "status": "failed; no retry",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T16:14:26.912063+00:00"
+    },
+    {
+      "id": "results",
+      "url": "https://www.acma.gov.au/sites/default/files/2023-11/Auction%20results%20-%203.4_3.7%20GHz%20bands%20(2023).pdf",
+      "started_at": "2026-11-03T16:13:45.753386+00:00",
+      "status": "failed; no retry",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T16:14:26.905701+00:00"
+    }
+  ],
+  "capture_failures": 3,
+  "stopped_targets": [
+    "https://www.acma.gov.au/allocation-summary-3437-ghz-bands-2023",
+    "https://www.acma.gov.au/articles/2023-11/outcome-3437-ghz-bands-spectrum-allocation-process",
+    "https://www.acma.gov.au/sites/default/files/2023-11/Auction%20results%20-%203.4_3.7%20GHz%20bands%20(2023).pdf"
+  ],
+  "new_HTTP_denials": 0,
+  "stopped_source_retries": 0,
+  "excluded_RSL_report_opened_hashed_or_used": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "coverage_limits": [
+    "No broad licence-register or payment search.",
+    "No claims from secondary discovery snippets.",
+    "PDF table observations are text-only; no visual verification."
+  ]
+}

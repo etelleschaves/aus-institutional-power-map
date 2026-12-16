@@ -1,0 +1,7 @@
+# Official Round One signed-agreement row: Kensington, 3 March 2025
+
+Housing Australia’s [March release](https://www.housingaustralia.gov.au/media/statement-release-housing-australia-future-fund-facility-and-national-housing-accord-facility) links an [official dated project update](https://www.housingaustralia.gov.au/sites/default/files/2025-03/Funding%20Round%20One%20Website%20Update%20-%2003%20March%202025.pdf). Attachment A lists a signed Funding Agreement entry for **SHP X HCA HA Ltd (Assemble), 272 homes, Kensington VIC**. [Six findings](findings.json) and [ten locators](anchors.json) retain the distinction between this entry and the actual agreement.
+
+The row is a candidate match to Swift Walk by location, count and Assemble association; it does not name Swift Walk, an address or project ID. The [provider navigation page](https://bridgehousing.org.au/hafff-round-1-announcement/) led to this separately published March list, not the stopped January announcement pointer.
+
+[Sources](sources.json), [coverage](search-log.json), [assistant mode2 decisions](decisions.json), [process](process.json), [verification](verification.json) and [next step](next-step.json) record the dated status and pipeline explanation. Text only: a page-2 screenshot returned no inspectable image and is stopped without retry. Original terms, formal identity, financial close, payments and Swift-specific occupancy remain open. No canonical changes or hold release.

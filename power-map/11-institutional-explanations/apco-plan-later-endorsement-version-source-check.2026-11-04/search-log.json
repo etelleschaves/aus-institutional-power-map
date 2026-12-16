@@ -1,0 +1,177 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site.apco.org.au \"2030\" \"endorsed\"",
+    "site.dcceew.gov.au \"APCO\" \"Strategic Plan\" endorsement",
+    "site.packagingcovenant.org.au \"Strategic Plan\" \"Version 2\"",
+    "site.dcceew.gov.au \"APCO\" \"2030\" \"ministers\""
+  ],
+  "query_calls": 2,
+  "unique_primary_targets": 6,
+  "readable_primary_publications": 5,
+  "guarded_source_operations": 7,
+  "failed_source_requests": [
+    {
+      "url": "https://s3.ap-southeast-2.amazonaws.com/documents.packagingcovenant.org.au/other-public-documents/APCO%2BFY2627%2BStatement%2Bof%2BIntent.pdf",
+      "kind": "HTTP403_Forbidden",
+      "HTTP_status": 403,
+      "body_read": false,
+      "attempts": 1
+    }
+  ],
+  "new_access_denials": 1,
+  "technical_failed_request_attempts": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/apco-covenant-government-oversight-plan-status.2026-11-04/next-step.json",
+      "sha256": "12c2187dec7b617d5db2ab8b183618595553f2f7b964fbdf81963d8a96f716ff"
+    },
+    "stops_checked": 98,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://apco.org.au/national-packaging-targets",
+        "action": "Read public operator record or separately published FY2627Statement; no failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 98,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T07:54:41.082905+00:00",
+        "outcome": "Readable current targets HTML; endorsed targets are not a2030plan endorsement."
+      },
+      {
+        "url": "https://s3.ap-southeast-2.amazonaws.com/documents.packagingcovenant.org.au/other-public-documents/APCO%2BFY2627%2BStatement%2Bof%2BIntent.pdf",
+        "action": "Read public operator record or separately published FY2627Statement; no failed-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 98,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T07:54:41.082964+00:00",
+        "outcome": "Single source open returned403Forbidden; body unread, no retry or alternate route."
+      },
+      {
+        "url": "https://apco.org.au/2030-strategic-plan",
+        "resource_identity": "visible link13,2030StrategicPlan APCO page; distinct from failed FY2627Statement",
+        "action": "Follow public operator plan landing-page link; no statement recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 99,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T07:54:59.610073+00:00",
+        "originating_page": "https://apco.org.au/national-packaging-targets",
+        "outcome": "Plan landing-page returned; source identity distinct from failed FY2627Statement."
+      },
+      {
+        "url": "https://apco.org.au/2030-strategic-plan",
+        "action": "Read landing-page text already returned by link",
+        "preflight_passed": true,
+        "stops_at_preflight": 99,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T07:55:21.626583+00:00",
+        "outcome": "Readable public HTML returned; no explicit plan endorsement or successor edition established."
+      },
+      {
+        "url": "https://www.dcceew.gov.au/environment/protection/waste/packaging/reforming-packaging-regulation",
+        "action": "Read distinct current government reform/status account",
+        "preflight_passed": true,
+        "stops_at_preflight": 99,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T07:55:21.626641+00:00",
+        "outcome": "Readable public HTML returned; no explicit plan endorsement or successor edition established."
+      },
+      {
+        "url": "https://www.dcceew.gov.au/about/news/stay-informed/communiques",
+        "resource_identity": "visible official communiques link5; public ministerial-record index, not failed Statement",
+        "action": "Follow official environment-minister communique index",
+        "preflight_passed": true,
+        "stops_at_preflight": 99,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T07:55:44.563222+00:00",
+        "originating_page": "https://www.dcceew.gov.au/environment/protection/waste/packaging/reforming-packaging-regulation",
+        "outcome": "Readable index,updated2October2026;latest listed EMM18September2026 with23September correction notice. Not all listed records read."
+      },
+      {
+        "url": "https://www.dcceew.gov.au/sites/default/files/documents/emm-communique-18-september-2026.pdf",
+        "resource_identity": "link5:Meeting9agreedcommunique18September2026PDF,current corrected edition; distinct from failed FY2627Statement",
+        "action": "Read one latest listed official EMM record for explicit plan endorsement",
+        "preflight_passed": true,
+        "stops_at_preflight": 99,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T07:55:55.928658+00:00",
+        "originating_page": "https://www.dcceew.gov.au/about/news/stay-informed/communiques",
+        "outcome": "Readable two-page latest listed EMM9record; packaging work tasked for next meeting, not explicit APCO2030plan endorsement."
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://s3.ap-southeast-2.amazonaws.com/documents.packagingcovenant.org.au/other-public-documents/APCO%2BFY2627%2BStatement%2Bof%2BIntent.pdf",
+        "kind": "HTTP403_Forbidden",
+        "HTTP_status": 403,
+        "body_read": false,
+        "attempts": 1
+      }
+    ]
+  },
+  "coverage": "Four exact queries in two calls; operator targets and plan HTML, current government reform page, ministerial index, one latest listed2pageEMMbody and one blockedFY2627Statement. Seven operations include plan-page link/open. Not every2024\u20132026meeting body/out-of-session approval, allsiteversion or originalplan download reviewed.",
+  "not_opened": [
+    "FY2627Statement equivalent/alternate host/path/encoding/copy/browser/cache/archive routes; failure not retried.",
+    "Search-only FAQVersion2,old2017\u20132022planVersion2,consultation paper,data report,CEOtransition,applicantresponse,news/social/third-partycopies not substantive evidence.",
+    "Intervening March/June/July2026,October2025,October/December2024meeting bodies and out-of-session/minutes/approval instruments not read; no exhaustive decision search.",
+    "No original new plan PDF,private memberexclusive records/webinars,actual fee/procurement/payment/member audit,recycling-data audit,source bytes/archive,visual review,contact/report submission/upload or external action."
+  ],
+  "result": "Later endorsement/successor remains unresolved within explicit coverage. Different endorsement objects/launch/reference/intent do not fill the gap; failedStatement body excluded. One new exact403stop, no retry/recovery; inherited gaps retained."
+}

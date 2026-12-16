@@ -1,0 +1,96 @@
+{
+  "recorded_on": "2026-11-03",
+  "accepted_decision": "LCF1",
+  "candidate": {
+    "subject": "NSW Local Court Chief Judge office",
+    "predicate": "SUCCEEDS",
+    "object": "former NSW Local Court Chief Magistrate office",
+    "subject_catalogue_id": "gpo-0318",
+    "object_catalogue_id": null,
+    "subject_canonical_id": null,
+    "object_canonical_id": null,
+    "scope": "Bounded accepted Chief-office succession only; not every function, other judicial classes or person tenure.",
+    "status": "semantic_design_candidate_not_canonical_record",
+    "assertion_type": null,
+    "review_status": null,
+    "valid_from": null,
+    "valid_to": null,
+    "date_claim": {
+      "transition_date": "2026-03-28",
+      "source": "accepted LCF1",
+      "populate_operational_validity": false
+    }
+  },
+  "predicate_contract": {
+    "name": "SUCCEEDS",
+    "description": "The subject formally succeeds to some or all functions of the object without being treated as the same entity.",
+    "subject_types": [
+      "organisation",
+      "office",
+      "arrangement",
+      "scheme"
+    ],
+    "object_types": [
+      "organisation",
+      "office",
+      "arrangement",
+      "scheme"
+    ]
+  },
+  "endpoint_screen": {
+    "snapshot_ref": {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/canonical-snapshot.json",
+      "sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483",
+      "locator": "/tables/entities; /tables/entity_aliases; /tables/external_identifiers"
+    },
+    "snapshot_date": "2026-10-01",
+    "tables_checked": {
+      "entities": 535,
+      "entity_aliases": 834,
+      "external_identifiers": 570
+    },
+    "method": "Case-insensitive substring search over JSON serialization of every row; discovery only, never identity resolution.",
+    "terms": [
+      "chief magistrate",
+      "chief judge",
+      "local court"
+    ],
+    "matches": [],
+    "live_database_checked": false
+  },
+  "catalogue_screen": {
+    "nsw_chief_magistrate_title_matches": [],
+    "other_nsw_chief_judge_candidates": [
+      {
+        "id": "gpo-0358",
+        "body_id": "gpb-0176"
+      },
+      {
+        "id": "gpo-0362",
+        "body_id": "gpb-0179"
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "id": "NSW-G1",
+      "question": "How will both office endpoints be resolved under the governing identifier policy?",
+      "status": "unresolved",
+      "completion": "Trustworthy identifiers and reviewed endpoint mapping, or separately proposed and authorized scoped policy alternative."
+    },
+    {
+      "id": "NSW-G2",
+      "question": "What exact temporal and assertion semantics would a proposed canonical record carry?",
+      "status": "unresolved",
+      "completion": "Distinguish historical transition from lifecycle and relationship interval; decide evidence-supported assertion type/review status without automatic promotion."
+    },
+    {
+      "id": "NSW-G3",
+      "question": "What source evidence records, anchors and precise manifest would support application?",
+      "status": "unresolved",
+      "completion": "Source/provenance preparation, endpoint resolution, exact manifest and action-time controls; current packet is not that manifest."
+    }
+  ],
+  "full_canonical_application_ready": false,
+  "new_predicate_required_for_this_semantic_candidate": false
+}

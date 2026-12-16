@@ -1,0 +1,129 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "National Reconstruction Fund Corporation Act 2023 November 2024 authorised version",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "National Reconstruction Fund Corporation Investment Mandate Direction 2023 2024 equity indirect investments",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"National Reconstruction Fund Corporation Act 2023\" \"legislation.gov.au\""
+    },
+    {
+      "q": "\"National Reconstruction Fund Corporation (Investment Mandate)\" \"2023\""
+    },
+    {
+      "q": "\"National Reconstruction\" \"Investment Mandate\" \"F2023\""
+    },
+    {
+      "q": "\"National Reconstruction Fund Corporation Act\" \"C2023A00012\""
+    }
+  ],
+  "query_calls": 3,
+  "unique_opened_primary_targets": 4,
+  "guarded_source_operations": 4,
+  "substantive_source_records_read": 2,
+  "historical_legal_bodies_read": 0,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2023A00012/versions",
+      "reason": "Reader: URL is not accessible via this tool; no substantive version history or explicit HTTP/authentication status returned.",
+      "failure_type": "reader_unavailable",
+      "attempts": 1,
+      "denial": false,
+      "retried": false
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2023L01564/versions",
+      "reason": "Reader: URL is not accessible via this tool; no substantive version history or explicit HTTP/authentication status returned.",
+      "failure_type": "reader_unavailable",
+      "attempts": 1,
+      "denial": false,
+      "retried": false
+    }
+  ],
+  "technical_failed_request_attempts": 2,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nrfc-rme-equity-ownership-stages.2026-11-04/next-step.json",
+      "sha256": "f157eb6633fbb201007ff66b086239d4043b3a7d0bcbca888994200c5091580e"
+    },
+    "stops_checked_initially": 81,
+    "stops_after_failures": 83,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open official NRFC legislative source locator, not a substitute for historical text",
+        "url": "https://www.nrf.gov.au/what-we-do/investment-guidance/more-about-our-minimum-investment-requirements",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      },
+      {
+        "operation": "open official NRFC legislative source locator, not a substitute for historical text",
+        "url": "https://www.nrf.gov.au/news-and-media-releases/national-reconstruction-fund-corporation-investment-mandate-published",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      },
+      {
+        "operation": "open Register version history to identify November2024 historical edition; candidate identifiers require primary verification",
+        "url": "https://www.legislation.gov.au/C2023A00012/versions",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      },
+      {
+        "operation": "open Register version history to identify November2024 historical edition; candidate identifiers require primary verification",
+        "url": "https://www.legislation.gov.au/F2023L01564/versions",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://www.legislation.gov.au/C2023A00012/versions",
+        "reason": "Reader: URL is not accessible via this tool; no substantive version history or explicit HTTP/authentication status returned.",
+        "failure_type": "reader_unavailable",
+        "attempts": 1,
+        "denial": false,
+        "retried": false
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2023L01564/versions",
+        "reason": "Reader: URL is not accessible via this tool; no substantive version history or explicit HTTP/authentication status returned.",
+        "failure_type": "reader_unavailable",
+        "attempts": 1,
+        "denial": false,
+        "retried": false
+      }
+    ]
+  },
+  "coverage": "Six query strings in three calls. Broad queries yielded irrelevant results; exact-title/identifier queries identified candidate locators. Two official NRFC pages were opened, then one request each to two candidate Register histories. Both histories were unavailable; no follow-up request to their series/text/format/host/browser/cache/archive/copies.",
+  "not_opened": [
+    "All81 inherited targets/two aliases/ABCB and restricted annexures remain untouched.",
+    "Search-only ANAO audit, Finance description, unofficial encyclopaedia/legal commentary/AustLII, PBO and transparency sources were not inspected or used as substantive legal evidence. Search leads identified possible URIs only.",
+    "No current2026 Mandate/Declaration legislative text was substituted; ministerial link, original Act/Mandate text, priority-area historical declaration and explanatory statement were not opened.",
+    "No original RME approval/contract, corporate register, private investment data, byte archive/download/visual review, contact/subscription/upload/publication or excluded RSL artifact/validator access."
+  ],
+  "result": "Bounded access/temporal assessment completed; historical law verification not established. Six qualified limitation/attribution/recommendation findings; two technical stops, no retry or bypass."
+}

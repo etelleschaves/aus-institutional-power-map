@@ -1,0 +1,415 @@
+{
+  "canonical_write_performed": false,
+  "checks": [
+    {
+      "details": {
+        "backend": "postgresql",
+        "read_only_required": true,
+        "transaction_read_only": "on"
+      },
+      "name": "database_transaction_read_only",
+      "status": "pass"
+    },
+    {
+      "details": "Manifest schema valid.",
+      "name": "manifest_schema",
+      "status": "pass"
+    },
+    {
+      "details": "All canonical payloads are schema valid.",
+      "name": "canonical_record_schemas",
+      "status": "pass"
+    },
+    {
+      "details": "All subtypes, tags and typed relationship endpoints conform to vocabulary 0.2.0.",
+      "name": "controlled_vocabulary_and_predicate_types",
+      "status": "pass"
+    },
+    {
+      "details": "Every proposed canonical payload matches its embedded SHA-256 lock.",
+      "name": "record_payload_hash_locks",
+      "status": "pass"
+    },
+    {
+      "details": "Every locked input and exclusion file exists and matches its SHA-256.",
+      "name": "input_file_hash_locks",
+      "status": "pass"
+    },
+    {
+      "details": "All archived ABR evidence files exist and match their content hashes.",
+      "name": "archived_evidence_integrity",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "actual": {
+          "event_create": 1023,
+          "evidence_anchor_create_total": 1345,
+          "evidence_source_create": 220,
+          "excluded_events": 5,
+          "excluded_identities": 1,
+          "excluded_relationships": 5,
+          "existing_evidence_anchor_create": 1125,
+          "identity_actions": 320,
+          "identity_create": 319,
+          "identity_match": 1,
+          "identity_resolution_create": 320,
+          "ingest_run_create": 1,
+          "open_review_item_create": 11,
+          "record_evidence_link_create": 4414,
+          "relationship_consolidations": 4,
+          "relationship_create": 1019,
+          "relationship_source_proposals": 1023,
+          "source_record_create": 2377
+        },
+        "expected": {
+          "event_create": 1023,
+          "evidence_anchor_create_total": 1345,
+          "evidence_source_create": 220,
+          "excluded_events": 5,
+          "excluded_identities": 1,
+          "excluded_relationships": 5,
+          "existing_evidence_anchor_create": 1125,
+          "identity_actions": 320,
+          "identity_create": 319,
+          "identity_match": 1,
+          "identity_resolution_create": 320,
+          "ingest_run_create": 1,
+          "open_review_item_create": 11,
+          "record_evidence_link_create": 4414,
+          "relationship_consolidations": 4,
+          "relationship_create": 1019,
+          "relationship_source_proposals": 1023,
+          "source_record_create": 2377
+        }
+      },
+      "name": "expected_population_counts",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "events": 1023,
+        "evidence_anchors": 1345,
+        "evidence_sources": 220,
+        "identities": 320,
+        "identity_resolutions": 320,
+        "open_review_items": 11,
+        "record_evidence_links": 4414,
+        "relationships": 1019,
+        "source_records": 2377
+      },
+      "name": "unique_manifest_ids",
+      "status": "pass"
+    },
+    {
+      "details": "All create-entity, contract-event and relationship IDs recompute deterministically.",
+      "name": "deterministic_canonical_ids",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "by_record_type": {
+          "entity": 321,
+          "event": 1028,
+          "relationship": 1028
+        },
+        "by_resolution_status": {
+          "created": 2361,
+          "matched": 5,
+          "unmatched": 11
+        },
+        "identity_resolutions": 320,
+        "open_review_items": 11,
+        "source_records": 2377
+      },
+      "name": "ingest_audit_completeness",
+      "status": "pass"
+    },
+    {
+      "details": "All event participants, relationship endpoints and basis events resolve.",
+      "name": "referential_integrity",
+      "status": "pass"
+    },
+    {
+      "details": "Every evidence reference and supported record resolves within canonical state or the manifest.",
+      "name": "evidence_reference_integrity",
+      "status": "pass"
+    },
+    {
+      "details": "All bounded aliases, events and relationships have valid date ordering.",
+      "name": "temporal_validity",
+      "status": "pass"
+    },
+    {
+      "details": "Each relationship preserves the exact CNs, values, endpoints, intervals and basis events it consolidates.",
+      "name": "event_relationship_semantic_mapping",
+      "status": "pass"
+    },
+    {
+      "details": "319 identifiers are unique within the manifest and conflict-free in canonical state.",
+      "name": "external_identifier_uniqueness",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "entities": [],
+        "events": [],
+        "evidence_anchors": [],
+        "evidence_sources": [],
+        "identity_resolutions": [],
+        "ingest_runs": [],
+        "relationships": [],
+        "review_queue": [],
+        "source_records": []
+      },
+      "name": "expected_absence_in_canonical_state",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "found": [
+          "src-snapshot-5f26acd7d287def1a0e7c118a27d0611",
+          "src-snapshot-94f3aa7a57d42b4c8780a3ac04569c25"
+        ]
+      },
+      "name": "required_existing_sources",
+      "status": "pass"
+    },
+    {
+      "details": "APRA target fingerprint matches current canonical state.",
+      "name": "matched_entity_drift_lock",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "supplier:abn:65119369827": "ent-193d64e4be02591da600d93f09153947",
+        "supplier:abn:86693296632": "ent-cec914b11d535e15838b2941120ed78e"
+      },
+      "name": "synergy_abns_remain_separate",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "canonical_name": "SYNERGY GROUP AUSTRALIA QUEENSLAND PTY LTD",
+        "former_names": [
+          {
+            "alias_type": "former_name",
+            "name": "ThinkPlace Australia Pty Ltd",
+            "source_ids": [
+              "src-snapshot-94f3aa7a57d42b4c8780a3ac04569c25",
+              "src-f2d0fe97dedc528db1e07f2b814c5e50"
+            ],
+            "valid_from": "2024-05-18",
+            "valid_to": "2026-08-21"
+          }
+        ]
+      },
+      "name": "thinkplace_temporal_name",
+      "status": "pass"
+    },
+    {
+      "details": [
+        {
+          "CN_IDs": [
+            "CN4230040",
+            "CN4232341"
+          ],
+          "basis_event_ids": [
+            "evt-72abfbecbb3051d4bb62e7e79602f71e",
+            "evt-889b8cf0b21d5bceaaad382b7060d277"
+          ],
+          "relationship_id": "rel-1dbfe3723e8c5845bf2e21c6b8551e9b"
+        },
+        {
+          "CN_IDs": [
+            "CN4226872",
+            "CN4226878"
+          ],
+          "basis_event_ids": [
+            "evt-269755eb6a10595f903f754f153966a7",
+            "evt-ac93b3dcfe6c5c668d62b72cbe655ebd"
+          ],
+          "relationship_id": "rel-25523324421d55a3b1bfae15217a82fc"
+        },
+        {
+          "CN_IDs": [
+            "CN4211915",
+            "CN4211917"
+          ],
+          "basis_event_ids": [
+            "evt-637deb0526ff583690acfd6f03593f61",
+            "evt-ea47b467c4a058849ccce9fbf92363e9"
+          ],
+          "relationship_id": "rel-508da9ebc636515284c43ddf41e0d10e"
+        },
+        {
+          "CN_IDs": [
+            "CN4251526",
+            "CN4251527"
+          ],
+          "basis_event_ids": [
+            "evt-556eda2b15855d11bc989582919ad16c",
+            "evt-cf797d7cd9175ae5b4b44bfead7cc067"
+          ],
+          "relationship_id": "rel-6ff0b68f37a15587a0b7fb597b07641c"
+        }
+      ],
+      "name": "relationship_interval_consolidation",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "events": {
+          "eligible": 1023,
+          "excluded": 5,
+          "total": 1028
+        },
+        "identities": {
+          "eligible": 320,
+          "excluded": 1,
+          "total": 321
+        },
+        "relationships": {
+          "eligible": 1023,
+          "excluded": 5,
+          "total": 1028
+        }
+      },
+      "name": "complete_source_accounting",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "canonical_record_sha256": "82aaab5e31ccb2efec2a18a903e1136b77f2b9cf5b2a824e194d233224dabdb6",
+        "file_sha256": "2036d36773a2a575c5e0d21174d5d70d6e45bcf9bcc689439fe3047728905db9"
+      },
+      "name": "deterministic_manifest_serialization",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "path": "power-map/08-procurement-consulting/review/outputs/austender-approved-manifest/austender-procurement-exclusions.2026-09-25.json",
+        "sha256": "04bdca5e8c1d29cdb7f71c72dad00226f164962a17b87acb67c26e0f53e82d78"
+      },
+      "name": "exclusion_ledger_lock",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "duplicate_insertions_possible": false,
+        "first_application": "all create IDs must be absent and the APRA fingerprint must match",
+        "second_application": "the same manifest must fail the expected-absence precondition before any write",
+        "simulated_second_run_conflicts": 6635
+      },
+      "name": "idempotency_and_replay_guard",
+      "status": "pass"
+    },
+    {
+      "details": {
+        "after": {
+          "entities": 178,
+          "entity_aliases": 15,
+          "event_participants": 107,
+          "event_reforms": 103,
+          "events": 103,
+          "evidence_anchors": 437,
+          "evidence_sources": 27,
+          "external_identifiers": 251,
+          "identity_resolutions": 229,
+          "ingest_runs": 29,
+          "record_evidence": 447,
+          "relationship_events": 17,
+          "relationships": 105,
+          "review_queue": 451,
+          "source_records": 505,
+          "source_snapshots": 27
+        },
+        "before": {
+          "entities": 178,
+          "entity_aliases": 15,
+          "event_participants": 107,
+          "event_reforms": 103,
+          "events": 103,
+          "evidence_anchors": 437,
+          "evidence_sources": 27,
+          "external_identifiers": 251,
+          "identity_resolutions": 229,
+          "ingest_runs": 29,
+          "record_evidence": 447,
+          "relationship_events": 17,
+          "relationships": 105,
+          "review_queue": 451,
+          "source_records": 505,
+          "source_snapshots": 27
+        }
+      },
+      "name": "canonical_database_unchanged",
+      "status": "pass"
+    }
+  ],
+  "counts": {
+    "event_create": 1023,
+    "evidence_anchor_create_total": 1345,
+    "evidence_source_create": 220,
+    "excluded_events": 5,
+    "excluded_identities": 1,
+    "excluded_relationships": 5,
+    "existing_evidence_anchor_create": 1125,
+    "identity_actions": 320,
+    "identity_create": 319,
+    "identity_match": 1,
+    "identity_resolution_create": 320,
+    "ingest_run_create": 1,
+    "open_review_item_create": 11,
+    "record_evidence_link_create": 4414,
+    "relationship_consolidations": 4,
+    "relationship_create": 1019,
+    "relationship_source_proposals": 1023,
+    "source_record_create": 2377
+  },
+  "database_state_after": {
+    "entities": 178,
+    "entity_aliases": 15,
+    "event_participants": 107,
+    "event_reforms": 103,
+    "events": 103,
+    "evidence_anchors": 437,
+    "evidence_sources": 27,
+    "external_identifiers": 251,
+    "identity_resolutions": 229,
+    "ingest_runs": 29,
+    "record_evidence": 447,
+    "relationship_events": 17,
+    "relationships": 105,
+    "review_queue": 451,
+    "source_records": 505,
+    "source_snapshots": 27
+  },
+  "database_state_before": {
+    "entities": 178,
+    "entity_aliases": 15,
+    "event_participants": 107,
+    "event_reforms": 103,
+    "events": 103,
+    "evidence_anchors": 437,
+    "evidence_sources": 27,
+    "external_identifiers": 251,
+    "identity_resolutions": 229,
+    "ingest_runs": 29,
+    "record_evidence": 447,
+    "relationship_events": 17,
+    "relationships": 105,
+    "review_queue": 451,
+    "source_records": 505,
+    "source_snapshots": 27
+  },
+  "exclusion_ledger_path": "power-map/08-procurement-consulting/review/outputs/austender-approved-manifest/austender-procurement-exclusions.2026-09-25.json",
+  "exclusion_ledger_sha256": "04bdca5e8c1d29cdb7f71c72dad00226f164962a17b87acb67c26e0f53e82d78",
+  "failures": [],
+  "generated_at": "2026-09-24T18:00:00Z",
+  "manifest_path": "power-map/08-procurement-consulting/review/outputs/austender-approved-manifest/austender-procurement-manifest.review-ready.2026-09-25.json",
+  "manifest_sha256": "2036d36773a2a575c5e0d21174d5d70d6e45bcf9bcc689439fe3047728905db9",
+  "status": "pass",
+  "validation_type": "austender_procurement_manifest_dry_run",
+  "validation_version": "0.1.0"
+}

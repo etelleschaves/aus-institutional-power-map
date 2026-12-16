@@ -1,0 +1,82 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:accan.org.au \"consumer body to scrutinise nbn expenditure\"",
+    "site:infrastructure.gov.au ACCAN NBN expenditure consumer funding 2024 2025",
+    "site:accc.gov.au ACCAN NBN expenditure consumer advocacy designated"
+  ],
+  "query_calls": 1,
+  "unique_opened_primary_targets": 3,
+  "substantive_source_records_read": 3,
+  "HTML_sources_read": 2,
+  "PDF_sources_selected_text_read": 1,
+  "PDF_report_page_count": 162,
+  "guarded_source_operations": 6,
+  "reader_requests": 6,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/state-trustees-historical-authority-transition.2026-11-04/next-step.json",
+      "sha256": "fcd269a7233377bbb9f110ca07d9aa520135fa2f769d24152e586b253698e21a"
+    },
+    "stops_checked": 70,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open primary ACCAN funding/participation record",
+        "url": "https://www.accan.org.au/accan-s-media-releases/consumer-body-to-scrutinise-nbn-expenditure",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open primary ACCAN funding/participation record",
+        "url": "https://www.accc.gov.au/by-industry/telecommunications-and-internet/national-broadband-network-nbn-access-regulation/nbn-co-sau-replacement-module-regulatory-cycle-commencing-2026/consultation-on-replacement-module-and-weighted-average-cost-of-capital-methodology",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open primary ACCAN funding/participation record",
+        "url": "https://www.accc.gov.au/system/files/accan-submission-nbn-rma_0.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "find selected published-submission and requested-governance anchors",
+        "url": "https://www.accc.gov.au/by-industry/telecommunications-and-internet/national-broadband-network-nbn-access-regulation/nbn-co-sau-replacement-module-regulatory-cycle-commencing-2026/consultation-on-replacement-module-and-weighted-average-cost-of-capital-methodology",
+        "preflight_passed": true
+      },
+      {
+        "operation": "find selected published-submission and requested-governance anchors",
+        "url": "https://www.accc.gov.au/system/files/accan-submission-nbn-rma_0.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "read selected proposed work-program table and access qualifications",
+        "url": "https://www.accc.gov.au/system/files/accan-submission-nbn-rma_0.pdf",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Three queries/one call. Three primary targets opened, two source-specificfind operations and one selectedPDFreaderopen, all preflighted. Independent ACCCconsultation/submission targets were not any earlier denied ACCCcase or restricted domain. No new failure, retry or browser/download action. Only selected introduction/executive-summary/work-program/forum passages in162pagePDF read.",
+  "not_opened": [
+    "All70inherited stops, equivalent Hortalias and ABCBdomain; earlier source restrictions retained",
+    "Search-only Departmentconsumergrants annualreport/determinations and other submissions; no comparison of their aggregate funding with the2.56mprogrammegrant",
+    "Underlying grant approval/agreement/payment/acquittal, historical s593law/SAUinstrument and original forum roster/minutes/report",
+    "FTI/Credattachments, complete recommendation list, raw engagement/survey data, consultancy agreements/fees, NBN17December2025reply or final determination",
+    "New2026submission/community-report search results, private portals, contacts/newsletters/grantapplication, excludedRSLartifact/validator"
+  ],
+  "result": "Eight qualified funding/participation/proposal findings; no new source stops, no final influence/payment/implementation conclusion. Counterparty response remains an independently published, unopened lead."
+}

@@ -1,0 +1,77 @@
+{
+  "version": "0.1.0",
+  "status": "awaiting_coworker_review",
+  "generated_at": "2026-09-27T23:43:53Z",
+  "scope_id": "treasury-portfolio-current-appointments-2026-09-27",
+  "recommended_candidate_id": "treasury_portfolio_current_appointments",
+  "recommended_candidate_score": 85.0,
+  "expected_population": {
+    "source_pages": 5,
+    "occupied_rows": 42,
+    "vacancy_rows": 2,
+    "distinct_normalized_name_strings": 37,
+    "cross_body_repeated_name_candidates": 4
+  },
+  "files": [
+    {
+      "path": "power-map/09-appointments-interlocks/README.md",
+      "role": "domain_status_and_boundary",
+      "sha256": "113d23755d943f1747b6a247b8c3fa8f6e13af12227e329c613843da27326247"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/domain-3-source-audit.2026-09-27.md",
+      "role": "official_source_audit_and_recommendation",
+      "sha256": "3907903e5d3006bee4f79acc7720b07fe9dc12e9e0785b6fed5dfe58f66df0ae"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/domain-3-selection-scorecard.2026-09-27.json",
+      "role": "reproducible_candidate_scorecard",
+      "sha256": "7677e84f204753056ab6d7f6a12f2eceaf7bb72fe7daa3f4115ddfc3d3b2a5e8"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/commonwealth-appointments-pilot-scope.v0.1.0.json",
+      "role": "proposed_population_and_semantic_contract",
+      "sha256": "4723332e9130fe476ca4343024c9f8098386a6a614351e378a06c6121ed6c2eb"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/Commonwealth_appointments_domain_selection_acceptance.2026-09-27.md",
+      "role": "coworker_acceptance_sheet",
+      "sha256": "f373146d4c1ad543d00a3123e2b7fe9774b032a1ff39b8d4ce8fe5c2a382cd21"
+    },
+    {
+      "path": "power-map/01-ontology/schemas/commonwealth_appointments_pilot_scope.schema.v0.1.0.json",
+      "role": "scope_validation_schema",
+      "sha256": "650375acdba25177d611eb3864ce4dd4befc47a71de7402f0d5facfae257ba29"
+    },
+    {
+      "path": "power-map/system/tests/test_appointments_scope.py",
+      "role": "deterministic_scope_and_release_gate_tests",
+      "sha256": "aa452dd37cc50f8045583ed925279c8f88e45d86f82732ec3a6bc290671c01a4"
+    }
+  ],
+  "approval_authorizes": [
+    "Archive the five named Directory/OAR source pages content-addressably.",
+    "Reconcile the captured occupied and vacancy rows against the feasibility counts.",
+    "Prepare a 25-50 occupied-row identity and appointment review package."
+  ],
+  "approval_does_not_authorize": [
+    "Canonical database application.",
+    "Automatic person identity merges.",
+    "Creation of generic SHARES_DIRECTOR_WITH relationships.",
+    "Addition of Domain 3 to the application domain registry.",
+    "Site deployment.",
+    "MCP deployment or registration."
+  ],
+  "validation": {
+    "scope_schema": "pass",
+    "score_recalculation": "pass",
+    "population_reconciliation": "pass",
+    "controlled_predicate_check": "pass",
+    "release_gate_check": "pass",
+    "tests_run": 4,
+    "tests_failed": 0,
+    "full_system_tests_run": 112,
+    "full_system_tests_skipped": 3,
+    "full_system_tests_failed": 0
+  }
+}

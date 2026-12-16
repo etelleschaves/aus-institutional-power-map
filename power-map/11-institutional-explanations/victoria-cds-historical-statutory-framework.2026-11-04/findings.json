@@ -1,0 +1,110 @@
+{
+  "research_only": true,
+  "original_agenda_section": "64",
+  "cross_reference_agenda_sections": [
+    "11"
+  ],
+  "bounded_question": "Which historical statutory editions correspond to the April2023announcement and November2023launch, and what statutory framework can actually be verified from accessible original text?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/victoria-cds-roles-reported-returns.2026-11-04/findings.json",
+    "sha256": "38aadfe7275085286188ee74dfb747bd4dde07e6c6e794976f113dee5ab6b8c5"
+  },
+  "rows": [
+    {
+      "id": "CDL1",
+      "finding": "The register identifies Act005 and CDSRegulations002 for the14April2023announcement date.",
+      "anchor_ids": [
+        "act-history",
+        "reg-history",
+        "act005-metadata",
+        "reg002-metadata"
+      ],
+      "qualification": "Both effective1March2023; next listed Actversion1June and Regversion8August. This is metadata-supported selection, not a verified provision-by-provision or transitional applicability opinion.",
+      "claim_type": "official_version_metadata"
+    },
+    {
+      "id": "CDL2",
+      "finding": "The register identifies Act008 and CDSRegulations005 effective1November2023 for the reported launch.",
+      "anchor_ids": [
+        "act-history",
+        "reg-history",
+        "act008-metadata",
+        "reg005-metadata"
+      ],
+      "qualification": "Later Act00929November and0101December must not be backdated from effective labels alone. November29 changes, commencement/savings and any retrospective effect have not been read or decided.",
+      "claim_type": "official_version_metadata"
+    },
+    {
+      "id": "CDL3",
+      "finding": "No selected original historical statutory PDF was inspectable.",
+      "anchor_ids": [
+        "act005-failure",
+        "reg002-failure",
+        "act008-failure",
+        "reg005-failure"
+      ],
+      "qualification": "Four unique unavailable requests, once each, no body or HTTPstatus. Exact section powers, refund/supply/approval obligations, role/oversight agreements, delegation and commencement machinery remain unverified.",
+      "claim_type": "analyst_coverage_limit"
+    },
+    {
+      "id": "CDL4",
+      "finding": "The legal framework and actual exercise remain separate open evidence stages.",
+      "anchor_ids": [
+        "act-history",
+        "reg-history"
+      ],
+      "qualification": "Edition metadata establishes neither statutory duties nor original coordinator/operator appointments, executed agreements, fund flows, compliance, refund settlement, geographic access or recycling/causal effects. Prior government announcements remain attributed claims; current2026EPAaccount is not backdated.",
+      "claim_type": "analyst_evidence_boundary"
+    },
+    {
+      "id": "CDL5",
+      "finding": "Recommendation: retain the edition inventory as a research locator, hold substantive legal conclusions open and stop this chain pending a new permitted basis.",
+      "anchor_ids": [
+        "act005-failure",
+        "reg002-failure",
+        "act008-failure",
+        "reg005-failure"
+      ],
+      "qualification": "Assistant mode2 acceptance covers metadata/limits only. No alternate format, mirror, archive/cache or repeated failed request; no technical hold release, new predicate/identity or canonical application. Another distinct original-agenda priority can proceed independently.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "date_to_edition_selection": [
+    {
+      "case_date": "2023-04-14",
+      "kind": "Act",
+      "version": "005",
+      "effective": "2023-03-01",
+      "next_version_effective": "2023-06-01"
+    },
+    {
+      "case_date": "2023-11-01",
+      "kind": "Act",
+      "version": "008",
+      "effective": "2023-11-01",
+      "next_version_effective": "2023-11-29"
+    },
+    {
+      "case_date": "2023-04-14",
+      "kind": "Regulations",
+      "version": "002",
+      "effective": "2023-03-01",
+      "next_version_effective": "2023-08-08"
+    },
+    {
+      "case_date": "2023-11-01",
+      "kind": "Regulations",
+      "version": "005",
+      "effective": "2023-11-01",
+      "next_version_effective": "2024-07-01"
+    }
+  ],
+  "statutory_text_verification_completed": false,
+  "legal_powers_and_obligations_verified": false,
+  "transitional_retrospective_or_commencement_effects_verified": false,
+  "original_appointments_agreements_payments_compliance_or_outcomes_verified": false
+}

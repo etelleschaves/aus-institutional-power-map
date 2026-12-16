@@ -1,0 +1,126 @@
+{
+  "research_only": true,
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "checkpoint_ref": {
+    "path": "power-map/Project_handover_dot_zbr.2026-11-02.md",
+    "sha256": "fc32fb42b5c01bf1b8de0e13878ac38fa1bc0e7cd34ff856987957b72533c692"
+  },
+  "predecessor_findings_ref": {
+    "path": "power-map/11-institutional-explanations/auasb-assa5010-original-assurance-phasing.2026-11-05/findings.json",
+    "sha256": "f1af19afb1f5a4faddfa291e6ef690b477935e7f6a87120426b52f62f5a30e54"
+  },
+  "rows": [
+    {
+      "id": "AM1",
+      "finding": "The posted amendment is dated17December2025; its registration fields remain placeholders. The Basis reports Board approval subject to minor editorial changes.",
+      "anchor_ids": [
+        "M1",
+        "M6"
+      ],
+      "qualification": "A posted copy and approval account are distinct from independently verified registered original text. The Basis is not part of the standard or direct minutes."
+    },
+    {
+      "id": "AM2",
+      "finding": "The compilation lists amendment F2025L01654 as registered23December2025 and commencing24December, while the amendment specifies FY-start periods from1January2025 to30June2030.",
+      "anchor_ids": [
+        "M2",
+        "M4",
+        "M8"
+      ],
+      "qualification": "Dates are compiler-reported; direct Register details was inaccessible. Making, commencement, reporting-period coverage and compilation preparation are not interchangeable. No retrospective-validity conclusion."
+    },
+    {
+      "id": "AM3",
+      "finding": "The replacement definitions align first statutory opt-in years with Group1,2 or3 based on specified commencement windows.",
+      "anchor_ids": [
+        "M2",
+        "M3",
+        "M5",
+        "M7"
+      ],
+      "qualification": "This concerns reporting under Act1707DA, not every voluntary climate publication or universally optional assurance. Eligibility and the underlying historical Act are unverified."
+    },
+    {
+      "id": "AM4",
+      "finding": "Mandatory category references remain, subject to earlier-group exclusions, and specified interrupted opt-in/re-entry patterns receive Group2/3 treatment.",
+      "anchor_ids": [
+        "M3",
+        "M5"
+      ],
+      "qualification": "Preserve exact cutoff dates and precedence; not a reset after any gap, entity classification or general power to restart assurance at will."
+    },
+    {
+      "id": "AM5",
+      "finding": "The amended clean text retains para10 assurance levels and para11 qualifications; the posted patch replaces group definitions and the appendix.",
+      "anchor_ids": [
+        "M3",
+        "M5"
+      ],
+      "qualification": "Group assignment affects which reporting-year phase applies. This is not proof of actual engagements, compliance, assurance quality, or all requirements currently in force."
+    },
+    {
+      "id": "AM6",
+      "finding": "The Basis says this amendment addresses voluntary reporting; the separate directors-declaration exposure proposal was deferred.",
+      "anchor_ids": [
+        "M6",
+        "M7"
+      ],
+      "qualification": "No later Board disposition verified. Deferral is not a finding that declaration assurance is never required. Reported consultation/rationale does not establish stakeholder causation or actual audit outcomes."
+    }
+  ],
+  "case_fields": {
+    "amendment": "ASSA2025-10",
+    "authority_statement_date": "2025-12-17",
+    "posted_registration_fields_placeholders": true,
+    "compiler_reported_amendment_ID": "F2025L01654",
+    "compiler_reported_registration": "2025-12-23",
+    "compiler_reported_commencement": "2025-12-24",
+    "operative_FY_start_window": [
+      "2025-01-01",
+      "2030-06-30"
+    ],
+    "compilation_ID": "F2026C00028",
+    "compilation_date": "2025-12-24",
+    "compilation_prepared": "2026-01-05",
+    "compilation_footer_registration": "2026-01-15",
+    "first_statutory_opt_in_windows": {
+      "Group1": [
+        "2025-01-01",
+        "2026-06-30"
+      ],
+      "Group2": [
+        "2026-07-01",
+        "2027-06-30"
+      ],
+      "Group3": [
+        "2027-07-01",
+        "2027-12-31"
+      ]
+    },
+    "Group2_mandatory_excludes_Group1": true,
+    "Group3_mandatory_excludes_Groups1_2": true,
+    "Group2_interruption_following_FY_start_before": "2027-07-01",
+    "Group3_recommenced_FY_start_before": "2028-01-01",
+    "Group3_reentry_excludes_Group2": true,
+    "paragraphs10_11_retained_in_studied_compilation": true,
+    "directors_declaration_proposal_deferred_in_Basis": true,
+    "direct_Register_verification": false,
+    "historical_Act_eligibility_verified": false,
+    "later_current_requirements_or_actual_audits_verified": false
+  },
+  "stage_boundaries": {
+    "placeholder_copy_equated_to_registered_original": false,
+    "compiler_history_equated_to_successful_Register_read": false,
+    "making_date_equated_to_commencement_or_reporting_period": false,
+    "compilation_equated_to_separately_made_standard": false,
+    "all_voluntary_publications_equated_to_statutory_opt_in": false,
+    "any_gap_equated_to_unconditional_reset": false,
+    "mandatory_group_precedence_ignored": false,
+    "deferred_proposal_equated_to_adopted_or_never_required": false,
+    "prescribed_assurance_equated_to_actual_audit_or_outcome": false,
+    "canonical_policy_schema_adoption_or_hold_release": false
+  }
+}

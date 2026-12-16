@@ -1,0 +1,20 @@
+[project]
+name = "maw-aus-power-map"
+version = "0.1.0"
+description = "Evidence-backed temporal data layer for the Australian institutional power map"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+postgres = ["psycopg[binary]>=3.2,<4"]
+apra = ["openpyxl>=3.1,<4"]
+policy = ["pypdf>=6,<7"]
+mcp = ["mcp>=1.20,<2"]
+validation = ["jsonschema>=4.23,<5"]
+
+[project.scripts]
+power-map = "power_map.cli:main"
+power-map-mcp = "power_map.mcp_server:main"
+
+[tool.unittest]
+start-directory = "tests"

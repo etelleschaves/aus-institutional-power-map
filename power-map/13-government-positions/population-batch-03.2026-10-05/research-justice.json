@@ -1,0 +1,458 @@
+{
+  "sources": [
+    {
+      "id": "b3-justice-cdpp-chart",
+      "url": "https://www.cdpp.gov.au/about-us/organisation-chart",
+      "title": "Organisation Chart",
+      "publisher": "Commonwealth Director of Public Prosecutions",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "HTML leadership hierarchy, last updated 21 July 2026",
+      "scope": "Published Director, Commonwealth Solicitor, Chief Operating Officer and National Practice Leader titles",
+      "limits": "HTML text read; linked PDF not used. Names, reporting edges, occupancy, dates of tenure and capacity excluded."
+    },
+    {
+      "id": "b3-justice-cdpp-practice",
+      "url": "https://www.cdpp.gov.au/our-national-practice",
+      "title": "Our National Practice",
+      "publisher": "Commonwealth Director of Public Prosecutions",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Practice-group list and following leadership paragraphs",
+      "scope": "Named practice groups and the National Practice Leader and Chief Operating Officer role labels",
+      "limits": "Used only for position descriptions. Division-head taxonomy mapping is analytical; no formal APS division status or powers imported."
+    },
+    {
+      "id": "b3-justice-opc-people",
+      "url": "https://www.opc.gov.au/about-opc/our-people",
+      "title": "Our people",
+      "publisher": "Office of Parliamentary Counsel",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening statutory-officer list",
+      "scope": "First Parliamentary Counsel and Second Parliamentary Counsel role labels",
+      "limits": "Published descriptions retained without names, terms, appointment authority, occupancy or numbered seats. Linked legislation and organisation chart not used."
+    },
+    {
+      "id": "b3-justice-art-structure",
+      "url": "https://www.art.gov.au/about-us/structure",
+      "title": "Structure",
+      "publisher": "Administrative Review Tribunal",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Who we are; President; Chief Executive Officer and Principal Registrar headings",
+      "scope": "President and combined Chief Executive Officer and Principal Registrar roles in tribunal context",
+      "limits": "Substantive HTML read despite JavaScript banner. No biographies, appointment edges, powers or court-office equivalence imported. Linked appointment PDF/XLS not opened."
+    },
+    {
+      "id": "b3-justice-art-members",
+      "url": "https://www.legislation.gov.au/C2024A00040/2026-05-18/2026-05-18/text/original/epub/OEBPS/document_1/document_1.html",
+      "title": "Administrative Review Tribunal Act 2024 — Compilation No. 5, 18 May 2026",
+      "publisher": "Federal Register of Legislation",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Sections 7 and 10; sections 194(1) and 194(2); section 195",
+      "scope": "Existence and labels of tribunal membership categories, distinguishing judicial and non-judicial deputy presidents",
+      "limits": "Relevant substantive HTML sections read in dated compilation linked from latest register entry C2026C00202. No legal powers, appointment mechanics, current occupancy or capacity imported."
+    },
+    {
+      "id": "b3-justice-alrc-about",
+      "url": "https://www.alrc.gov.au/about/",
+      "title": "About",
+      "publisher": "Australian Law Reform Commission",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening advisory-body description and Who we are",
+      "scope": "Advisory institutional context and President role",
+      "limits": "Not a court, regulator or corporate governing-board classification. Source names, current occupancy and terms excluded."
+    },
+    {
+      "id": "b3-justice-alrc-leadership",
+      "url": "https://www.alrc.gov.au/about/our-leadership/",
+      "title": "Our Leadership",
+      "publisher": "Australian Law Reform Commission",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "President and Commissioners headings",
+      "scope": "President and Commissioner labels, retained separately from staff executive titles",
+      "limits": "Commissioner pool excludes President and does not encode inquiry assignments, membership capacity or judicial offices held by individuals. Staff leadership remains unenumerated."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "au_cdpp_director",
+      "title": "Director of Public Prosecutions (Cth)",
+      "body": "Office of the Director of Public Prosecutions",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "director_public_prosecutions"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-cdpp-chart"
+      ],
+      "locator": "Organisation Chart / Director of Public Prosecutions (Cth)",
+      "limit": "Office description only; no prosecution powers, holder or current occupancy asserted."
+    },
+    {
+      "key": "au_cdpp_commonwealth_solicitor",
+      "title": "Commonwealth Solicitor for Public Prosecutions",
+      "body": "Office of the Director of Public Prosecutions",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "government_solicitor"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-cdpp-chart"
+      ],
+      "locator": "Organisation Chart / Commonwealth Solicitor for Public Prosecutions",
+      "limit": "Government-solicitor mapping is provisional and does not equate this role with the Australian Government Solicitor or Solicitor-General."
+    },
+    {
+      "key": "au_cdpp_coo",
+      "title": "Chief Operating Officer, Enabling Services Group",
+      "body": "Office of the Director of Public Prosecutions",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_operating_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-cdpp-chart",
+        "b3-justice-cdpp-practice"
+      ],
+      "locator": "Organisation Chart / Chief Operating Officer, Enabling Services Group; Our National Practice / support paragraph",
+      "limit": "Published leadership role; no reporting edge or employment classification asserted."
+    },
+    {
+      "key": "au_cdpp_npl_fraud_specialist_agencies",
+      "title": "National Practice Leader, Fraud and Specialist Agencies",
+      "body": "Office of the Director of Public Prosecutions",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-cdpp-chart",
+        "b3-justice-cdpp-practice"
+      ],
+      "locator": "Organisation Chart / National Practice Leader, Fraud and Specialist Agencies; Our National Practice / named group",
+      "limit": "Provisional division-head mapping for an explicitly named practice-group leadership role; not a claim of formal APS division status, powers or occupancy."
+    },
+    {
+      "key": "au_cdpp_npl_human_exploitation_border_protection",
+      "title": "National Practice Leader, Human Exploitation and Border Protection",
+      "body": "Office of the Director of Public Prosecutions",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-cdpp-chart",
+        "b3-justice-cdpp-practice"
+      ],
+      "locator": "Organisation Chart / National Practice Leader, Human Exploitation and Border Protection; Our National Practice / named group",
+      "limit": "Provisional division-head mapping for an explicitly named practice-group leadership role; not a claim of formal APS division status, powers or occupancy."
+    },
+    {
+      "key": "au_cdpp_npl_organised_crime_national_security",
+      "title": "National Practice Leader, Organised Crime and National Security",
+      "body": "Office of the Director of Public Prosecutions",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-cdpp-chart",
+        "b3-justice-cdpp-practice"
+      ],
+      "locator": "Organisation Chart / National Practice Leader, Organised Crime and National Security; Our National Practice / named group",
+      "limit": "Provisional division-head mapping for an explicitly named practice-group leadership role; not a claim of formal APS division status, powers or occupancy."
+    },
+    {
+      "key": "au_cdpp_npl_serious_financial_corporate_crime",
+      "title": "National Practice Leader, Serious Financial and Corporate Crime",
+      "body": "Office of the Director of Public Prosecutions",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-cdpp-chart",
+        "b3-justice-cdpp-practice"
+      ],
+      "locator": "Organisation Chart / National Practice Leader, Serious Financial and Corporate Crime; Our National Practice / named group",
+      "limit": "Provisional division-head mapping for an explicitly named practice-group leadership role; not a claim of formal APS division status, powers or occupancy."
+    },
+    {
+      "key": "au_cdpp_npl_legal_capability_performance",
+      "title": "National Practice Leader, Legal Capability and Performance",
+      "body": "Office of the Director of Public Prosecutions",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-cdpp-chart",
+        "b3-justice-cdpp-practice"
+      ],
+      "locator": "Organisation Chart / National Practice Leader, Legal Capability and Performance; Our National Practice / named group",
+      "limit": "Provisional division-head mapping for an explicitly named practice-group leadership role; not a claim of formal APS division status, powers or occupancy."
+    },
+    {
+      "key": "au_opc_first_parliamentary_counsel",
+      "title": "First Parliamentary Counsel",
+      "body": "Office of Parliamentary Counsel",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "parliamentary_counsel"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-opc-people"
+      ],
+      "locator": "Our people / statutory-officer list / First Parliamentary Counsel",
+      "limit": "Role label only. An acting arrangement, if separately published, is not a second enduring office."
+    },
+    {
+      "key": "au_opc_second_parliamentary_counsel_pool",
+      "title": "Second Parliamentary Counsel places",
+      "body": "Office of Parliamentary Counsel",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "parliamentary_counsel"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b3-justice-opc-people"
+      ],
+      "locator": "Our people / statutory-officer list / Second Parliamentary Counsel entries",
+      "limit": "Pool excludes First Parliamentary Counsel; no numbered seats, capacity, holder count or occupancy asserted."
+    },
+    {
+      "key": "au_art_president",
+      "title": "President",
+      "body": "Administrative Review Tribunal",
+      "jurisdiction": "AU",
+      "family_key": "tribunal",
+      "role_type_ids": [
+        "tribunal_president"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-art-structure"
+      ],
+      "locator": "Structure / Who we are and President",
+      "limit": "Tribunal office distinct from any court judgeship. No existing ART President record found in batch 02; no holder or cross-office occupancy link imported."
+    },
+    {
+      "key": "au_art_judicial_deputy_president_pool",
+      "title": "Judicial Deputy President places",
+      "body": "Administrative Review Tribunal",
+      "jurisdiction": "AU",
+      "family_key": "tribunal",
+      "role_type_ids": [
+        "tribunal_deputy_president"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b3-justice-art-members"
+      ],
+      "locator": "Sections 7 and 10(2); section 194(1)",
+      "limit": "Pool restricted to this named tribunal membership category, excluding other membership categories; no seat numbering, capacity or current occupancy. Tribunal classification does not create a court office."
+    },
+    {
+      "key": "au_art_nonjudicial_deputy_president_pool",
+      "title": "Non-Judicial Deputy President places",
+      "body": "Administrative Review Tribunal",
+      "jurisdiction": "AU",
+      "family_key": "tribunal",
+      "role_type_ids": [
+        "tribunal_deputy_president"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b3-justice-art-members"
+      ],
+      "locator": "Sections 7 and 10(1)(b); section 194(2)",
+      "limit": "Pool restricted to this named tribunal membership category, excluding other membership categories; no seat numbering, capacity or current occupancy. Tribunal classification does not create a court office."
+    },
+    {
+      "key": "au_art_senior_member_pool",
+      "title": "Senior member places",
+      "body": "Administrative Review Tribunal",
+      "jurisdiction": "AU",
+      "family_key": "tribunal",
+      "role_type_ids": [
+        "tribunal_senior_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b3-justice-art-members"
+      ],
+      "locator": "Section 10(1)(c); section 195(1)",
+      "limit": "Pool restricted to this named tribunal membership category, excluding other membership categories; no seat numbering, capacity or current occupancy. Tribunal classification does not create a court office."
+    },
+    {
+      "key": "au_art_general_member_pool",
+      "title": "General member places",
+      "body": "Administrative Review Tribunal",
+      "jurisdiction": "AU",
+      "family_key": "tribunal",
+      "role_type_ids": [
+        "tribunal_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b3-justice-art-members"
+      ],
+      "locator": "Section 10(1)(d); section 195(2)",
+      "limit": "Pool restricted to this named tribunal membership category, excluding other membership categories; no seat numbering, capacity or current occupancy. Tribunal classification does not create a court office."
+    },
+    {
+      "key": "au_art_ceo_principal_registrar",
+      "title": "Chief Executive Officer and Principal Registrar",
+      "body": "Administrative Review Tribunal",
+      "jurisdiction": "AU",
+      "family_key": "tribunal",
+      "role_type_ids": [
+        "tribunal_ceo",
+        "tribunal_registrar"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-art-structure"
+      ],
+      "locator": "Structure / Chief Executive Officer and Principal Registrar",
+      "limit": "One published combined position with two analytical role types, not two seats. Distinct from Federal Court position gpo-0013."
+    },
+    {
+      "key": "au_alrc_president",
+      "title": "President",
+      "body": "Australian Law Reform Commission",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-justice-alrc-about",
+        "b3-justice-alrc-leadership"
+      ],
+      "locator": "About / Who we are; Our Leadership / President",
+      "limit": "Head of advisory law-reform body; not a court president, regulatory commissioner or governing-board chair. Agency-head taxonomy mapping is provisional; no holder or powers asserted."
+    },
+    {
+      "key": "au_alrc_commissioner_pool",
+      "title": "Commissioner places",
+      "body": "Australian Law Reform Commission",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "advisory_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b3-justice-alrc-about",
+        "b3-justice-alrc-leadership"
+      ],
+      "locator": "About / advisory-body description; Our Leadership / Commissioners",
+      "limit": "Advisory commission membership pool, excluding President and staff roles. Not regulatory commissioners or corporate directors; no capacity, inquiry-specific seat or current occupancy."
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "directory_label": "Office of the Director of Public Prosecutions",
+      "status": "sampled",
+      "source_ids": [
+        "b3-justice-cdpp-chart",
+        "b3-justice-cdpp-practice"
+      ],
+      "seed_keys": [
+        "au_cdpp_director",
+        "au_cdpp_commonwealth_solicitor",
+        "au_cdpp_coo",
+        "au_cdpp_npl_fraud_specialist_agencies",
+        "au_cdpp_npl_human_exploitation_border_protection",
+        "au_cdpp_npl_organised_crime_national_security",
+        "au_cdpp_npl_serious_financial_corporate_crime",
+        "au_cdpp_npl_legal_capability_performance"
+      ],
+      "gaps": [
+        "Federal Counsel, other prosecution staff and local offices remain unenumerated.",
+        "No current Deputy Director office added from historical sources; current chart uses National Practice Leader titles.",
+        "No powers, reporting, appointment or person edges researched."
+      ]
+    },
+    {
+      "directory_label": "Office of Parliamentary Counsel",
+      "status": "sampled",
+      "source_ids": [
+        "b3-justice-opc-people"
+      ],
+      "seed_keys": [
+        "au_opc_first_parliamentary_counsel",
+        "au_opc_second_parliamentary_counsel_pool"
+      ],
+      "gaps": [
+        "Publishing, corporate-services and drafting staff roles remain unenumerated.",
+        "Second Parliamentary Counsel offices retained as an unnumbered pool; no full statutory establishment reconciliation."
+      ]
+    },
+    {
+      "directory_label": "Administrative Review Tribunal",
+      "status": "sampled",
+      "source_ids": [
+        "b3-justice-art-structure",
+        "b3-justice-art-members"
+      ],
+      "seed_keys": [
+        "au_art_president",
+        "au_art_judicial_deputy_president_pool",
+        "au_art_nonjudicial_deputy_president_pool",
+        "au_art_senior_member_pool",
+        "au_art_general_member_pool",
+        "au_art_ceo_principal_registrar"
+      ],
+      "gaps": [
+        "No ART position existed in parent catalogue; gpo-0013 is the separate Federal Court CEO/Principal Registrar and was not reused.",
+        "Jurisdictional-area leaders, list leaders, other registrars, senior executives and advisory committee roles remain unenumerated.",
+        "Membership category descriptions do not enumerate individual seats, occupied positions or staffing totals."
+      ]
+    },
+    {
+      "directory_label": "Australian Law Reform Commission",
+      "status": "sampled",
+      "source_ids": [
+        "b3-justice-alrc-about",
+        "b3-justice-alrc-leadership"
+      ],
+      "seed_keys": [
+        "au_alrc_president",
+        "au_alrc_commissioner_pool"
+      ],
+      "gaps": [
+        "Executive Director, assistant commissioner and other staff role mappings remain pending.",
+        "No corporate governing-board or regulator classification inferred from commission terminology.",
+        "Commissioner pool is not a list of inquiry appointments, people or numbered statutory seats."
+      ]
+    }
+  ]
+}

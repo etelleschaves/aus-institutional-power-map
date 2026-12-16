@@ -1,0 +1,67 @@
+{
+  "recorded_on": "2026-10-14",
+  "validation": {
+    "status": "pass",
+    "errors": [],
+    "accepted_research_dispositions": 4,
+    "prior_research_updates_verified": 3,
+    "prior_gap_updates_verified": 6,
+    "retained_global_holds": 11,
+    "protected_prior_files_verified": 622,
+    "canonical_components_verified": 14,
+    "catalogue_description_count": 675,
+    "operational_authority_chain_complete": false,
+    "current_authority_certified": false,
+    "navigation_update": "separately hash-bound",
+    "catalogue_or_canonical_applications": 0,
+    "scope": "Exact research acceptance, source qualifications, narrowly updated prior dispositions, retained gaps and preservation; not new evidence or legal-truth verification."
+  },
+  "tests": {
+    "status": "pass",
+    "acceptance_tests": 56,
+    "frozen_followup_tests": 37,
+    "total": 93,
+    "commands": [
+      {
+        "cwd": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14",
+        "command": "python -B -m unittest -v test_acceptance.py",
+        "count": 56
+      },
+      {
+        "cwd": "power-map/13-government-positions/albury-operational-followup.2026-10-14",
+        "command": "python -B -m unittest -v test_followup.py",
+        "count": 37
+      }
+    ],
+    "independently_rerun_by_root": true
+  },
+  "cross_review": {
+    "status": "pass",
+    "reviewer": "separate_assistant_agent_not_independent_human",
+    "scope": "Exact approved scopes, narrowly updated prior dispositions, six retained gap mappings, source limitations and preservation boundaries; no primary evidence rereading.",
+    "outstanding_actionable_findings": []
+  },
+  "artifacts": [
+    {
+      "path": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14/README.md",
+      "sha256": "94e4d8947f1942016ee5191aee85b9f5ce0cc3a4abf21b9d3a643fac25b16f08"
+    },
+    {
+      "path": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "4d84a62bc717d85d974148d08c178e330be5cdd37818d192450a3a3e4c52a126"
+    },
+    {
+      "path": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14/approval.json",
+      "sha256": "440f869e00ee2cbfa01536231ac33dc3e30c256c82fe4e8cf5d6ccd91e57e97b"
+    },
+    {
+      "path": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14/test_acceptance.py",
+      "sha256": "1a265f7ab46dd94b62040c006914156e86db13bfaa03527fbc9b09e009339ece"
+    },
+    {
+      "path": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14/validate_acceptance.py",
+      "sha256": "78b7d359c64778512300291a752926f38b1fc8aa872f27954c69ca05b314619f"
+    }
+  ],
+  "limits": "Approval recording and integrity only. Original studies remain frozen with historical pending fields. Accepted research does not complete the Albury authority chain, certify current law or authority, establish holders, execute contracts, apply catalogue/canonical changes or release holds. Earlier navigation hashes remain historical; this acceptance binds the latest navigation."
+}

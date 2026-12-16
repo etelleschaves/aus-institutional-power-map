@@ -1,0 +1,38 @@
+{
+  "manual_rows": [
+    {
+      "id": "listed-reply",
+      "source_id": "listing",
+      "locator": "Browser AXnodes58-61 on official stakeholder page",
+      "observation": "Exact response label, visiblePDFlink and17December2025listing date. Listing date not original document or receipt date.",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "exact-link",
+      "source_id": "listing",
+      "locator": "DOM-backed href of exact visible NBNCo response link",
+      "observation": "Relative/system/files/...pdf?ref=0&download=yresolved against officialwww.accc.gov.au origin before preflight/request; no link guessing or duplicate link download.",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "failure",
+      "source_id": "reply-target",
+      "locator": "Webreader error turn1233view0",
+      "observation": "One tool-unavailable request. Error reports same path with query order download=y&ref=0; no HTTPstatus/body, no second request or observed server redirect.",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "comparison-limit",
+      "source_id": "reply-target",
+      "locator": "Original body unavailable; compare only against frozen predecessor scope",
+      "observation": "No substantive response/adoption/cause/payment/outcome conclusion; original replydate, detailed positions and differences remain unknown.",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    }
+  ],
+  "visual_review": [],
+  "scope": "Four listing/error/coverage locators. No PDF text or visual inspection."
+}

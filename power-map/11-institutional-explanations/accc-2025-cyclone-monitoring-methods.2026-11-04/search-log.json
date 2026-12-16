@@ -1,0 +1,150 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [],
+  "query_calls": 0,
+  "unique_primary_targets": 2,
+  "readable_primary_publications": 2,
+  "guarded_source_operations": 7,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "technical_failed_request_attempts": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/arpc-cyclone-participation-backing-outcome-boundaries.2026-11-04/next-step.json",
+      "sha256": "07a116c7ac653acc783ab0c6c21517b01b254bd5da7398101230136bbbe11a49"
+    },
+    "stops_checked": 100,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.accc.gov.au/about-us/publications/serial-publications/insurance-monitoring-reports/accc-insurance-monitoring-report-2025",
+        "action": "Follow previously read public fourth2025monitoring-report link116;not a stopped register/instrument or2026report",
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "originating_page": "https://www.accc.gov.au/media-release/cyclone-reinsurance-pool-lowering-premiums-in-high-risk-areas-but-affordability-concerns-remain",
+        "outcome": "Readable official2025publication page,22July2025fourthreport,link116PDF7.05MB. Distinct from2026and earlier stopped sources."
+      },
+      {
+        "url": "https://www.accc.gov.au/system/files/accc-insurance-monitoring-report-july-2025.pdf",
+        "resource_identity": "visible Download publication link116,7.05MBPDF,Insurance monitoring report2025",
+        "action": "Read exact original2025report PDF through official publication link",
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "originating_page": "https://www.accc.gov.au/about-us/publications/serial-publications/insurance-monitoring-reports/accc-insurance-monitoring-report-2025",
+        "outcome": "Readable132page July2025fourthreport originalPDF;selected executive text returned. No source failure."
+      },
+      {
+        "url": "https://www.accc.gov.au/system/files/accc-insurance-monitoring-report-july-2025.pdf",
+        "action": "Locate/read AppendixAcollection and classification methods",
+        "reader_line_requested": 4400,
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "outcome": "Returned endchapter10andAppendixAprinted118\u2013119,including21insurers,Sep2022/2023/2024snapshots,hypotheticalquotes andApril2023break."
+      },
+      {
+        "url": "https://www.accc.gov.au/system/files/accc-insurance-monitoring-report-july-2025.pdf",
+        "action": "Locate/read Chapter5premium-impact comparison methods",
+        "reader_line_requested": 2050,
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "outcome": "Locator returned mitigation context and beginningchapter5,not targeted5.2methods;no failure. No mitigation case/discount findings accepted from incidental context."
+      },
+      {
+        "url": "https://www.accc.gov.au/system/files/accc-insurance-monitoring-report-july-2025.pdf",
+        "action": "Read remaining AppendixAclassification,QA,limitations and premium denominator",
+        "reader_line_requested": 4514,
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "outcome": "Readable AppendixAprinted119\u2013122:quote limits,QA,pre/postdates,seasonality,unmatched new/renewing policies,coverage estimates,building unit and risk-proxy classifications."
+      },
+      {
+        "url": "https://www.accc.gov.au/system/files/accc-insurance-monitoring-report-july-2025.pdf",
+        "action": "Read located Chapter5.2pre/postcomparison,dates and caveats",
+        "reader_line_requested": 2310,
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "outcome": "Readable chapter5printed50\u201355text:paid-premium inclusions/exclusions,crossregion caveats,nominalvsnormalised,and5.2new/renewing/staggered-entry method. No chart/map visual or numeric-table audit."
+      },
+      {
+        "url": "https://www.accc.gov.au/system/files/accc-insurance-monitoring-report-july-2025.pdf",
+        "action": "Read final AppendixAaggregation/denominator/classification caveats",
+        "reader_line_requested": 4660,
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "outcome": "Readable AppendixAthroughprinted123:geography/riskproxy,premium-breakdown limits,CPIbase andnormalised-measure caveat. IncidentalAppendixBtables not audited/accepted."
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Official2025publication link then original132pagePDF and five selected-text locators,seven operations. AppendixAprinted118\u2013123andChapter5printed50\u201354plus executive prose inspected;all132pages not reviewed. Two locating requests returned surrounding material before methods were located;no failure/retry.",
+  "not_opened": [
+    "2026report,supplementary spreadsheet,raw/private insurer or policy/quote data,individual claims/bank records,original collection notices/directions or statutory editions.",
+    "Incidental mitigation case details,chapter10policy committees,AppendixBtables,charts/maps/figureA.1graphic were not independently audited/accepted as new case/outcome findings.",
+    "No stopped-source recovery,private portal,source bytes/hash/archive,visual request,contact/request/submission/payment/upload or external action."
+  ],
+  "result": "Eight bounded original-methods conclusions. Definitions/date/unit/cohort/risk/identity caveats advanced;no raw replication,individual saving/retail outcome or broader causal/comparability finding. No source failure/new stop;all inherited gaps preserved."
+}

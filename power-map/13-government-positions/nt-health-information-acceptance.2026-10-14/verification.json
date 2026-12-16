@@ -1,0 +1,60 @@
+{
+  "recorded_on": "2026-10-14",
+  "validation": {
+    "status": "pass",
+    "errors": [],
+    "accepted_research_dispositions": 2,
+    "resolved_bounded_research_comparisons": 2,
+    "retained_global_holds": 11,
+    "protected_prior_files_verified": 584,
+    "canonical_components_verified": 14,
+    "navigation_update": "separately hash-bound",
+    "catalogue_or_canonical_applications": 0,
+    "scope": "Exact acceptance, approval-only resolutions, retained qualifications and preservation; not new evidence or legal-truth verification."
+  },
+  "tests": {
+    "status": "pass",
+    "count": 23,
+    "suites": [
+      {
+        "count": 11,
+        "directory": "nt-health-information-acceptance.2026-10-14",
+        "command": "python -B -m unittest -v test_acceptance.py"
+      },
+      {
+        "count": 12,
+        "directory": "nt-health-information-identity.2026-10-14",
+        "command": "python -B -m unittest -v test_studies.py"
+      }
+    ]
+  },
+  "cross_review": {
+    "status": "pass",
+    "reviewer": "separate_assistant_agent_not_independent_human",
+    "outstanding_actionable_findings": [],
+    "scope": "Exact accepted scopes, resolved approval-only items, retained gaps/limits/triggers, additive NT4 bindings and preservation. Validator and 11 acceptance tests independently rerun. No fresh legal research."
+  },
+  "artifacts": [
+    {
+      "path": "power-map/13-government-positions/nt-health-information-acceptance.2026-10-14/README.md",
+      "sha256": "19738eb2b95d2accabb4526e8c16707b04d2c235a2442385dd1f74c3dd5d1ffa"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "4fc37e3834d78d39731667e7c8e470b7b670d0767b6e43b09381f958e5df7e37"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-acceptance.2026-10-14/approval.json",
+      "sha256": "755b26d1df49fcbd6b999f559ca01f98b04901451291833ff72974e2fe4a5e6b"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-acceptance.2026-10-14/test_acceptance.py",
+      "sha256": "a7ed32d88b5fd7667cdb8be10eb8c1baaaf13549657159e0adb4fb3d3d58a769"
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-acceptance.2026-10-14/validate_acceptance.py",
+      "sha256": "1c4fcf8219810e37f4ebb84c87372ccab97cf0bbe2993dc14896d96ddcc0b2b7"
+    }
+  ],
+  "limits": "Acceptance recording only. Historical pending fields and navigation receipts remain frozen; the new ledger supplies current research status without catalogue/canonical application."
+}

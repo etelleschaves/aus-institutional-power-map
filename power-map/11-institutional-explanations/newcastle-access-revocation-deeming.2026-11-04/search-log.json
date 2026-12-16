@@ -1,0 +1,47 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:esafety.gov.au \"X Corp\" \"2023\" \"2024\" \"penalty\" transparency notice",
+    "site:ncc.gov.au \"Port of Newcastle\" \"2019\" declaration revocation Treasurer"
+  ],
+  "coverage": "Two feasibility queries(eSafety unselected,NCC selected). Six unique primary targets: initial NCC body, navigation-only outcome route, detailed NCC outcome account, denied Treasury statement,183page recommendation and43page request. Four substantive sources, one navigation-only, one403. Selected text/sections only; no full PDFs or later-history review.",
+  "opened_primary_sources": 6,
+  "substantive_primary_sources_read": 4,
+  "navigation_only_targets": 1,
+  "reader_technical_errors": [],
+  "failed_source_requests": [
+    {
+      "url": "https://ministers.treasury.gov.au/ministers/josh-frydenberg-2018/media-releases/port-newcastle",
+      "route": "one click of Ministerial statement linked from detailed NCC page",
+      "failure": "Failed to fetch(403)Forbidden. No statement body.",
+      "outcome": "denied_stopped_no_retry"
+    }
+  ],
+  "new_access_denials": 1,
+  "HTTP403_denied_requests": 1,
+  "denied_source_retries": 0,
+  "previously_stopped_direct_requests": 0,
+  "previously_stopped_domains_requested": 0,
+  "capture_attempts": 0,
+  "successful_captures": 0,
+  "failed_captures": 0,
+  "screenshot_attempts": 0,
+  "visual_pages": 0,
+  "source_bytes_saved": 0,
+  "technical_failed_request_attempts": 0,
+  "accidental_duplicate_technical_requests": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "outreach_upload_publication": false,
+  "bypass_attempted": false,
+  "pending_or_uncertain_actions": false,
+  "applicant_only_documents_accessed": false,
+  "not_opened": [
+    "All55 inherited primary URL stops, equivalent Hort declaration alias and ABCB domain; NHVR/ARC/Queensland/PLMSP routes untouched",
+    "Unselected eSafety results/PDFs, any imagery or media",
+    "Treasury alternate statement URL/host/archive/cache or retry after403",
+    "Historical CCA editions/transitional rules, original Ministerial receipt/publication/instruments, signed Tribunal/court orders or subsequent application/review/current status",
+    "Original opposing submissions/NERA report/confidential material, current holders, actual tariffs/traffic/access/ownership/market outcome data",
+    "Download/OCR/screenshots or source archiving; no credentials/forms/subscriptions/contact fields retained"
+  ],
+  "result": "Eight bounded request/advice/reported-deeming findings. Statutory and deadline/source dates remain qualified; original Ministerial statement denied/stopped, no intent/current-status/economic outcome inference. No pending action."
+}

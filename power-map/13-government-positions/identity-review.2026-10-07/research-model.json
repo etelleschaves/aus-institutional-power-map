@@ -1,0 +1,214 @@
+{
+  "version": "0.1.0",
+  "reviewed_on": "2026-10-07",
+  "status": "assistant_model_review_recommendations_not_approval",
+  "scope": "Read-only local design review of b16-ip-05 and compatibility across b16-ip-01 through b16-ip-04. No fresh external factual verification is claimed by this review.",
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "applied_schema_changes": [],
+  "applied_identity_decisions": [],
+  "inherited_files_modified": [],
+  "outreach": "prohibited",
+  "inputs": [
+    {
+      "id": "model-input-01",
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/schema.json",
+      "sha256": "64898b6056d2afa21747e5f67d613bd2547510085191cf46190f4480f38c2ced",
+      "locators": ["/properties/sources/items", "/properties/positions/items/properties/observed_on", "/properties/positions/items/properties/valid_from", "/properties/positions/items/properties/valid_to", "/properties/positions/items/properties/evidence/items"]
+    },
+    {
+      "id": "model-input-02",
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/protocol.json",
+      "sha256": "f58adca728d2372bd38af35d0ec5781b04e810166197a1bc47d00ae22fb3a9d2",
+      "locators": ["/identity_rules/6", "/identity_rules/7", "/identity_rules/10", "/source_time_fields", "/source_time_rule", "/continuity_decision_fields", "/continuity_relations", "/release_gates"]
+    },
+    {
+      "id": "model-input-03",
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/identity-review.json",
+      "sha256": "085ae55638c02fe283405d0099ad13f06e64f7641da3a7a424c9e67081762427",
+      "locators": ["/proposals/0", "/proposals/1", "/proposals/2", "/proposals/3", "/proposals/4", "/continuity_decisions_applied"]
+    },
+    {
+      "id": "model-input-04",
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/source-temporality.json",
+      "sha256": "ffc319450ed1296b18692b0ef2648b7d1d7a7c00f75bcfbb17fcb606bc1ca42d",
+      "locators": ["/rows", "/rows/1", "/rows/4", "/rows/8", "/rows/11", "/rows/22", "/rows/24", "/rows/25", "/position_validity_assessed"]
+    },
+    {
+      "id": "model-input-05",
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/research-identity.json",
+      "sha256": "00b5fd854142685aa0ba34e29927fb080736f17fbf063a3c03acaef7e9c63e46",
+      "locators": ["/sources/4/locator", "/sources/6/locator", "/sources/7/locator", "/source_time_observations/5", "/foundation_design_review/continuity_review_criteria"]
+    },
+    {
+      "id": "model-input-06",
+      "path": "power-map/00-governance/Identity_and_review_workflow.md",
+      "sha256": "cc34bc05519db50539749b8bd95a7528025b5ba7b3ad9c2f93011e18194780a6",
+      "locators": ["Identity rules", "Automated resolution boundary", "Review states", "Batch adjudication", "Conflict handling"]
+    },
+    {
+      "id": "model-input-07",
+      "path": "power-map/00-governance/Assertion_and_evidence_policy.md",
+      "sha256": "99cd6e98bced98a8d7addb6c19fbbcef7781483727ca49456a695e8058d69311",
+      "locators": ["Assertion types", "Review states", "Minimum evidence rules", "Conflicts and corrections", "Agent behavior"]
+    },
+    {
+      "id": "model-input-08",
+      "path": "power-map/13-government-positions/spine.v0.1.0/Review_and_acceptance.md",
+      "sha256": "c13cbda66b8687645bf162e66c4aea02f52aeb2641e78b4846b79186d6fcfa6a",
+      "locators": ["Acceptance safeguards / Retrieval is not legal validity", "Acceptance safeguards / Rename is not automatic continuity", "Test scope and limits"]
+    },
+    {
+      "id": "model-input-09",
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/validate_batch.py",
+      "sha256": "b5a0dac2994222df99c105c20fd760bdea6f91d679ba64b391cd1e8384e99eb1",
+      "locators": ["lines 426-444: frozen source-temporality projection checks", "lines 446-450: pending identity proposals and no applied continuity"]
+    },
+    {
+      "id": "model-input-10",
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/catalog.json",
+      "sha256": "5a4b9e996cff9f5833af049c5c96df26604d870b4c4add55b46ec41fb3bd37cd",
+      "locators": ["/sources: b16-prefixed IDs and access_state", "/positions: gpo-0505 through gpo-0587, evidence and validity fields"]
+    }
+  ],
+  "findings": [
+    {
+      "id": "model-f01",
+      "classification": "sound_boundary_to_preserve",
+      "input_refs": ["model-input-01", "model-input-03", "model-input-08"],
+      "finding": "The local catalogue intentionally records source-backed existence-and-label descriptions. Position evidence claim_scope is fixed to existence_and_label_only; the catalogue does not have a claim-specific temporal assertion structure. Adding date meaning, event state or electoral geography fields directly to this narrow schema would be a versioned extension, not ordinary population.",
+      "recommendation": "Use a new, versioned claim-time sidecar for the next approved pilot and leave the catalogue schema, all inherited valid_from/valid_to values and frozen batch16 source-temporality unchanged. Schema validity alone is not evidence of legal currency."
+    },
+    {
+      "id": "model-f02",
+      "classification": "future_contract_refinement",
+      "input_refs": ["model-input-02", "model-input-04", "model-input-05", "model-input-09"],
+      "finding": "Batch16 source-temporality is a useful source-level summary, but each row groups several different claims. Date values do not individually carry a subject, purpose, evidence locator or review state; source_pointer addresses a research-file section rather than the exact asserted date. Locators remain recoverable through research source records, so this is a precision limit of the reusable model, not evidence that batch16's dates are false.",
+      "recommendation": "Represent one temporal meaning per future row. Link it to one bounded claim or source edition, preserve the raw date/event wording, and require an exact locator for each asserted source date or event. General FAQ rules belong to rule claims; a selected redistribution's application belongs to its own context-version claim. Do not make the FAQ update date that redistribution's effective date."
+    },
+    {
+      "id": "model-f03",
+      "classification": "observation_semantics_refinement",
+      "input_refs": ["model-input-01", "model-input-02", "model-input-04", "model-input-10"],
+      "finding": "The foundation defines observed_on as the date evidence was read, while batch16 creates a temporal row for every new source observation, including nine unavailable access attempts. The catalogue's source access_state retains those failures, and those rows assert no substantive source dates. A reusable contract should not call a failed access attempt a read.",
+      "affected_rows": [
+        {"source_id": "b16-committee-attempt-house-alias", "temporal_locator": "/rows/11"},
+        {"source_id": "b16-committee-attempt-senate-membership", "temporal_locator": "/rows/12"},
+        {"source_id": "b16-committee-attempt-jcpaa-home", "temporal_locator": "/rows/13"},
+        {"source_id": "b16-committee-attempt-house-home", "temporal_locator": "/rows/14"},
+        {"source_id": "b16-committee-attempt-house-membership", "temporal_locator": "/rows/15"},
+        {"source_id": "b16-committee-attempt-jcpaa-membership", "temporal_locator": "/rows/16"},
+        {"source_id": "b16-committee-attempt-senate-alias", "temporal_locator": "/rows/17"},
+        {"source_id": "b16-identity-aph-infosheet-attempt", "temporal_locator": "/rows/19"},
+        {"source_id": "b16-identity-aph-practice-attempt", "temporal_locator": "/rows/20"}
+      ],
+      "impact_assessment": {
+        "new_position_count_checked": 83,
+        "new_position_ids": "gpo-0505 through gpo-0587 inclusive",
+        "new_position_evidence_using_unavailable_sources": 0,
+        "new_positions_with_non_null_validity_dates": 0,
+        "batch_temporal_dates_adopted_as_position_validity": false,
+        "new_position_evidence_source_ids": ["b16-committee-house-home", "b16-committee-house-membership", "b16-committee-jcpaa-home", "b16-committee-jcpaa-membership", "b16-committee-senate-membership", "b16-ministry-s02"],
+        "conclusion": "No new position evidence relies on these unavailable observations and no date was adopted as position validity. Nevertheless the read-versus-attempt wording is ambiguous and should remain a visible model finding, not be silently repaired or represented as substantive reading."
+      },
+      "recommendation": "In a future sidecar, use recorded_on or assessed_on for the research action and distinguish observation_kind substantive_read from access_attempt. Preserve the source's access_state and accessed_on. A failed access can evidence the attempt, not a substantive date or office fact.",
+      "append_only_correction_interpretation": "A future review annotation should link the original batch16 file hash, row pointer, source ID, original observed_on value and catalogue access_state. It should explicitly say that 2026-10-07 records an access-attempt date for that row, not a date its source content was read. Preserve the inherited field unchanged and identify the annotation as a clarification; do not relabel the source html_read, remove the failed attempt or backfill a substantive temporal claim. This research finding proposes that interpretation but applies no data migration."
+    },
+    {
+      "id": "model-f04",
+      "classification": "future_contract_refinement",
+      "input_refs": ["model-input-02", "model-input-04", "model-input-05"],
+      "finding": "Current nulls correctly avoid invented dates but can mean different things: unknown publication date, unassessed office validity, no selected election date, or completion not evidenced. A planned date, a calendar date's passage and evidence that an event occurred are also different claims.",
+      "recommendation": "Keep null values and add a required value_state for the next contract: known, unknown, not_assessed or not_applicable. The last requires a scoped rationale. Preserve event text when that is all the evidence supports. Separate event_status planned, reported_completed or not_assessed from reviewer status; only a new completed-event source claim may support reported_completed, and neither a system clock nor absence of cancellation may do so."
+    },
+    {
+      "id": "model-f05",
+      "classification": "cross_proposal_vocabulary_refinement",
+      "input_refs": ["model-input-02", "model-input-03", "model-input-06"],
+      "finding": "Foundation continuity_relations mixes change descriptions (split, merged), identity-bearing labels (same_office_renamed), an atemporal relationship (concurrent_capacity) and an uncertainty result (unresolved). Proposal b16-ip-04 instead gives identity outcomes continue, distinct, related-successor and unresolved. These answer different questions and cannot be substituted or automatically mapped.",
+      "recommendation": "For a new proposal record, store change_kind separately from recommended_identity_outcome and reviewer_identity_outcome. Preserve the legacy proposed_relation verbatim as input provenance. A rename can be a candidate continue outcome, not an approved identity conclusion. Concurrent capacity remains a separate relation hypothesis, not an identity merge or succession event. Leave reviewer_identity_outcome null until an explicit scoped decision is recorded."
+    },
+    {
+      "id": "model-f06",
+      "classification": "governance_compatibility",
+      "input_refs": ["model-input-03", "model-input-06", "model-input-07"],
+      "finding": "The five proposals are compatible if classifying a role, versioning a geographic context, deciding continuity and determining a date's meaning remain separate operations. A broad approval of a design does not adjudicate each future source row, settle disputed office continuity or authorize canonical application. The adopted governance also permits automatic canonical matching for trustworthy identifiers; that mechanism must not be assumed applicable to unreviewed electoral codes.",
+      "recommendation": "Record assistant recommendation, user/reviewer decision, technical validation and application authorization separately. Before future use of an electoral external identifier, review its system, version and scope; name, geographic overlap or code reuse alone must not reach the trustworthy-identifier path. No temporal claim should create executive powers, government employment, office rank, holders or authority edges."
+    }
+  ],
+  "recommended_decision": {
+    "proposal_id": "b16-ip-05",
+    "recommendation": "Accept the claim-scoped-time design direction with the refinements in model-f02 through model-f04, then implement a small append-only sidecar pilot in a new version after the specific decision is recorded. Do not migrate the catalogue or apply role-validity dates in this review.",
+    "status": "recommended_not_approved",
+    "scope": "Date semantics and provenance only; not an adjudication that any particular event occurred or that any office is continuous or current.",
+    "bounded_next_implementation": [
+      "A schema, validator and adversarial tests for a claim-time sidecar, leaving existing catalogue contracts untouched.",
+      "A few source-anchored pilot rows covering a dated source edition, page update, planned determination and text-only electoral-use event; each remains a separately scoped observation.",
+      "A compatibility record separating continuity change kind and recommended/reviewer outcome, without populating a seat universe or deciding a continuity case."
+    ]
+  },
+  "proposed_minimum_claim_time_contract": {
+    "status": "design_sketch_not_applied_schema",
+    "unit": "One date or event meaning for one identified claim or source edition, not one undifferentiated row per website.",
+    "required_concepts": [
+      {"name": "local_id", "meaning": "Immutable local assertion identifier; never derived from mutable title wording."},
+      {"name": "subject_ref", "meaning": "Exact source edition, context version or proposed claim this date concerns, including a resolvable local file and record locator."},
+      {"name": "claim_scope", "meaning": "Plain-language assertion supported by the evidence, bounded to its subject; no implicit promotion to position validity."},
+      {"name": "temporal_kind", "meaning": "Observation, publication, page update, document as-at, announcement, determination, purpose-specific effective start or end. These are not interchangeable."},
+      {"name": "purpose", "meaning": "Required when effect is asserted: for example enrolment, ordinary federal-election use, by-election use, source description or a separately reviewed office-validity claim."},
+      {"name": "value", "meaning": "Exact date, partial-date string or event text with explicit precision; no invented day, month or election date."},
+      {"name": "precision", "meaning": "day, month, year, event_only or unknown; a future implementation may start with only day, event_only and unknown until partial dates are needed."},
+      {"name": "value_state", "meaning": "known, unknown, not_assessed or not_applicable, with a reason for non-known values. Null is not infinite validity, absence or completion."},
+      {"name": "event_status", "meaning": "planned, reported_completed or not_assessed for an occurrence claim; null when the row is not an event claim. This is distinct from the analyst's or reviewer's approval."},
+      {"name": "evidence", "meaning": "Source ID, source version or hashed local input, access state, claim-specific locator and preserved date/event wording. Failed access can support only a research-attempt claim."},
+      {"name": "recorded_on_and_observation_kind", "meaning": "Research action date plus substantive_read or access_attempt; neither is legal effectiveness."},
+      {"name": "review", "meaning": "Recommendation and review state kept distinct. Reviewer identity, date, rationale and explicit scope are required for an actual decision, not prefilled as P approval."}
+    ],
+    "validation_rules": [
+      "Every non-null source date or event resolves to read evidence and a claim-specific locator, except explicit access-attempt facts which resolve to their retrieval log.",
+      "An exact calendar date must match its raw wording and declared precision; event_only values must not contain a synthesized calendar date.",
+      "A reported_completed event cannot be dated after its evidence observation date and requires an occurrence claim; a future effective rule may be evidenced before its effective date without asserting completed implementation.",
+      "Passing a scheduled date must not mutate the event's status; a later source observation creates a new or superseding claim while preserving the planned observation.",
+      "Start/end comparisons apply only within the same subject, purpose, date meaning and compatible precision. Publication and effective dates need not be ordered as a universal rule.",
+      "Conflicting dates from separate sources remain separate claims pending review; never last-write-wins.",
+      "No date propagates to positions.valid_from, positions.valid_to, capacity, current_status or holder tenure without the separately authorized schema and substantive review."
+    ],
+    "avoid_for_now": ["Generic event-sourcing platform", "Automatic geographic-identity resolution", "National electoral division population", "Migration of every historical source date", "Canonical temporal assertions or database writes"]
+  },
+  "continuity_compatibility": {
+    "status": "proposed_compatibility_rule_not_applied",
+    "original_vocabulary_source": "model-input-02 /continuity_relations",
+    "new_outcome_vocabulary_source": "model-input-03 /proposals/3",
+    "candidate_change_kinds": ["rename", "scope_change", "transfer", "split", "merge", "abolition", "creation", "recreation", "unclassified"],
+    "candidate_identity_outcomes": ["continue", "distinct", "related-successor", "unresolved"],
+    "separation": "change_kind describes the claimed event; recommended_identity_outcome is the analyst's conclusion; reviewer_identity_outcome is a separate explicit decision. No kind fixes an outcome.",
+    "legacy_handling": [
+      "Preserve same_office_renamed literally in legacy input. If later normalized, proposed rename plus recommended continue still needs before/after evidence and a substantive decision; it is never an automatic approved mapping.",
+      "Treat scope_changed, split, merged, abolished and new_office as leads about the claimed change, not settled identity outcomes.",
+      "Keep concurrent_capacity as a distinct relation proposal; multiple capacities do not imply the same office, same person or holder continuity.",
+      "Do not recast legacy unresolved as a historical event. A future proposal may have change_kind unclassified and recommended_identity_outcome unresolved, preserving the original uncertainty."
+    ],
+    "required_evidence": "Exact before/after description or context-version references, source editions, claim locators, jurisdiction/chamber scope, effective-purpose date claims or explicit unknowns, alternatives and substantive rationale.",
+    "application_boundary": "Even a reviewed continue recommendation does not recycle local IDs, erase source descriptions, merge geographic context with parliamentary membership, or authorize a canonical write."
+  },
+  "acceptance_test_scenarios": [
+    {"id": "model-t01", "case": "Copy 2026-10-07 accessed_on into an executive description's valid_from.", "expected": "Reject propagation; the dated ministry source describes 2025-07-01 and neither date is established as role commencement."},
+    {"id": "model-t02", "case": "Use the ministry's 2025-07-01 document_as_at date as its website publication date.", "expected": "Reject unsupported date-meaning substitution; retain publication as unknown unless separate evidence supports it."},
+    {"id": "model-t03", "case": "Use a House committee appointment-narrative date as chair, deputy or secretary commencement.", "expected": "Reject subject/scope mismatch; a committee narrative is not a role-specific appointment claim."},
+    {"id": "model-t04", "case": "Set ACT determination reported_completed on 2026-10-08 from the announcement inspected 2026-10-07.", "expected": "Reject; preserve planned status and no completion assertion."},
+    {"id": "model-t05", "case": "Rerun on a date after 2026-10-08 without a new source observation.", "expected": "Do not auto-complete the planned event, silently merge divisions or change validity."},
+    {"id": "model-t06", "case": "Source supports next federal election but not a calendar date.", "expected": "Accept event-only text with purpose ordinary federal-election use; exact date remains null and is not invented."},
+    {"id": "model-t07", "case": "A later completed-determination source is read.", "expected": "Permit a new pending occurrence claim linked to its source; preserve the original planned observation and leave electoral use separately scoped."},
+    {"id": "model-t08", "case": "Set future publication or completion from an unavailable page or search-only lead.", "expected": "Reject substantive claim admission; an access-attempt fact may be retained with its own observation kind."},
+    {"id": "model-t09", "case": "Null valid_to is interpreted as perpetual office existence.", "expected": "Reject; explicit unknown or not_assessed state remains visible and current status stays unassessed."},
+    {"id": "model-t10", "case": "A year-only date is normalized to 1 January.", "expected": "Reject fabricated precision; retain the source's year precision or defer until the schema supports it."},
+    {"id": "model-t11", "case": "A page-update claim lacks a locator to the update label and points only to the home page.", "expected": "Reject incomplete claim-level evidence even if its source is read and the date format is valid."},
+    {"id": "model-t12", "case": "A GIS boundary edition is assigned identical enrolment, election and by-election effective dates from a generic FAQ.", "expected": "Reject unsupported purpose/date projection; keep a general rule distinct from a selected event or dataset claim."},
+    {"id": "model-t13", "case": "Rename, same label, overlap or reused external code is mapped directly to reviewer outcome continue.", "expected": "Reject automatic outcome or identifier trust; retain before/after records and a pending recommendation."},
+    {"id": "model-t14", "case": "Legacy concurrent_capacity becomes an identity merge, or unresolved becomes an event type.", "expected": "Reject category conflation and preserve the legacy input for explicit compatibility review."},
+    {"id": "model-t15", "case": "Two sources give conflicting effective dates for the same bounded claim.", "expected": "Retain both evidence-backed proposals and mark the conflict for review; no silent overwrite or automatic latest-date choice."},
+    {"id": "model-t16", "case": "Technical validation passes or the design receives generic approval.", "expected": "No row-level reviewer decision, canonical application, inherited migration, holder layer or MCP deployment is implied."}
+  ],
+  "test_status": "Acceptance scenarios are design requirements, not a claim that a new schema or executable test suite was implemented in this research file.",
+  "limits": "This file evaluates local model compatibility and provenance requirements only. Root or a separate research reviewer must verify current official facts. All five original proposals remain pending until an explicit scoped decision is recorded; recommendations here are not P approval."
+}

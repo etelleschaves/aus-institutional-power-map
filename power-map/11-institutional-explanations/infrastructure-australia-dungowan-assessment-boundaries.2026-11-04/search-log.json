@@ -1,0 +1,118 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:infrastructureaustralia.gov.au \"Wyangala\" evaluation",
+    "site:infrastructureaustralia.gov.au \"business case evaluation\" \"not\" \"2024\"",
+    "site:infrastructureaustralia.gov.au \"Dungowan\" evaluation"
+  ],
+  "query_calls": 2,
+  "unique_primary_targets": 3,
+  "readable_primary_publications": 3,
+  "guarded_source_operations": 4,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 2,
+  "visual_pages": 0,
+  "uninspectable_visual_response_calls": 1,
+  "visual_request_limit": {
+    "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+    "pdf_zero_based_pages_requested": [
+      0,
+      4
+    ],
+    "physical_pages_requested": [
+      1,
+      5
+    ],
+    "calls": 1,
+    "inspectable_images_returned": false,
+    "visual_review_completed": false,
+    "repeated": false,
+    "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+  },
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/swimming-original-cddp-access-resolution-search.2026-11-04/next-step.json",
+      "sha256": "7d91b03c5306d78f28a6557612d6b9fec7a24f890cd50378fcfb0f90cf2193aa"
+    },
+    "stops_checked": 95,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/evaluations/dungowan-dam-and-pipeline",
+        "operation": "open_IA_Dungowan_evaluation_record",
+        "stops_at_preflight": 95,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_primary_record"
+      },
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/listing/media-release/business-case-evaluation-new-dungowan-dam-and-pipeline",
+        "operation": "open_dated_IA_evaluation_release",
+        "stops_at_preflight": 95,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_primary_record"
+      },
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "operation": "open_original_IA_Dungowan_evaluation_summary",
+        "stops_at_preflight": 95,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_primary_record"
+      },
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "operation": "visual_review_original_PDF_pages1_and5_cost_and_appraisal_context",
+        "stops_at_preflight": 95,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "screenshot_references_only_no_inspectable_images_returned"
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Three queries in two calls. An initial Wyangala feasibility query returned programme-list and market-report leads only; a subsequent scoped IA evaluation/Dungowan search identified the selected original assessment. Three primary records were read. One screenshot command for physical pages 1/5 yielded references without inspectable images; no repeated request or visual review. No primary text-access failure.",
+  "not_opened": [
+    "Search-only Wyangala/programme-list, market report, other evaluation, FOI/disclosure and filing-list records were not accepted as evaluated projects or additional evidence.",
+    "Proponent full business case/model, complete Statement of Expectations/Assessment Framework, historical legal editions, government funding/planning/cancellation/contract/execution records and later project-status sources not inspected.",
+    "No inherited stopped target, unrequested Swimming policy-copy recovery, original-policy browser load, private record, form/survey submission, browser/private API, source download/bytes/archive, contact or upload."
+  ],
+  "result": "Eight qualified research conclusions for a distinct infrastructure-assessment mechanism. No new primary-source failure, denial, stop or alias. Rendering/inspection limitation recorded separately; no downstream funding, delivery or causal inference."
+}

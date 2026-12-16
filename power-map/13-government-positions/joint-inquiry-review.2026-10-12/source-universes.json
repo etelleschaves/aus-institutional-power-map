@@ -1,0 +1,188 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-12",
+  "status": "research_reconciliation_not_population",
+  "selection_basis": "Purposive contrast of two intergovernmental arrangements and two historical Commonwealth inquiries. Up to three role classes per setting, no admission quota. Only selected explicit class/title occurrences, not whole bodies, staffing establishments or a national census.",
+  "universes": [
+    {
+      "id": "ji-u-national-cabinet",
+      "context_id": "ji-context-national-cabinet",
+      "source_ids": [
+        "ji-s01"
+      ],
+      "jurisdiction_id": null,
+      "scope_kind": "multi_government_arrangement",
+      "kind": "office_or_membership_classes",
+      "edition": "Selected web-delivered HTML read 2026-10-12; no binary archive or known source edition date",
+      "observed_on": "2026-10-12",
+      "source_publication_date": null,
+      "source_updated_date": null,
+      "extraction_scope": "Only paragraph 1's two selected role/class fragments: Prime Minister (Chair) and State Premiers and the Territory Chief Ministers. Other mentions/roles and remaining text are controls or outside extraction, not a whole-page census.",
+      "expected_occurrences": 2,
+      "counting_unit": "Selected source role/class-fragment occurrence, not a person, occupied job, permanent seat or national denominator",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    },
+    {
+      "id": "ji-u-basin-council",
+      "context_id": "ji-context-basin-council",
+      "source_ids": [
+        "ji-s03"
+      ],
+      "jurisdiction_id": null,
+      "scope_kind": "multi_government_arrangement",
+      "kind": "office_or_membership_classes",
+      "edition": "Water Act 2007, compilation 34, volume 2, compilation date 2025-07-01, HTML read 2026-10-12",
+      "observed_on": "2026-10-12",
+      "source_publication_date": null,
+      "source_updated_date": null,
+      "extraction_scope": "Only Chair of the Ministerial Council in Schedule 1 clause 13(7), and Minister of each of the Contracting Governments in clause 8(1). Headings, repeated legal terms, acting clauses, other bodies, functions and signatures are excluded.",
+      "expected_occurrences": 2,
+      "counting_unit": "Selected source role/class-fragment occurrence, not a person, occupied job, permanent seat or national denominator",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    },
+    {
+      "id": "ji-u-robodebt",
+      "context_id": "ji-context-robodebt",
+      "source_ids": [
+        "ji-s04"
+      ],
+      "jurisdiction_id": "AU",
+      "scope_kind": "commonwealth_inquiry",
+      "kind": "publicly_enumerated_positions",
+      "edition": "Selected web-delivered HTML read 2026-10-12; no binary archive or known source edition date",
+      "observed_on": "2026-10-12",
+      "source_publication_date": null,
+      "source_updated_date": null,
+      "extraction_scope": "Only Royal Commissioner in the first sentence of the appointment paragraph. Second-sentence repetition, navigation, names and linked documents excluded.",
+      "expected_occurrences": 1,
+      "counting_unit": "Selected source role/class-fragment occurrence, not a person, occupied job, permanent seat or national denominator",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    },
+    {
+      "id": "ji-u-covid",
+      "context_id": "ji-context-covid",
+      "source_ids": [
+        "ji-s06"
+      ],
+      "jurisdiction_id": "AU",
+      "scope_kind": "commonwealth_inquiry",
+      "kind": "office_or_membership_classes",
+      "edition": "Selected web-delivered HTML read 2026-10-12; no binary archive or known source edition date",
+      "observed_on": "2026-10-12",
+      "source_publication_date": null,
+      "source_updated_date": null,
+      "extraction_scope": "Role column of all three body rows under Independent panel members: Chair, Member, Member. Header, names, biographies, taskforce sentence and news cards excluded.",
+      "expected_occurrences": 3,
+      "counting_unit": "Selected source role/class-fragment occurrence, not a person, occupied job, permanent seat or national denominator",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    }
+  ],
+  "occurrences": [
+    {
+      "id": "ji-o01",
+      "universe_id": "ji-u-national-cabinet",
+      "source_id": "ji-s01",
+      "context_id": "ji-context-national-cabinet",
+      "title": "Prime Minister (Chair)",
+      "locator": "Paragraph 1: Prime Minister (Chair) fragment",
+      "disposition": "defer",
+      "proposal_id": "JI1",
+      "applied": false
+    },
+    {
+      "id": "ji-o02",
+      "universe_id": "ji-u-national-cabinet",
+      "source_id": "ji-s01",
+      "context_id": "ji-context-national-cabinet",
+      "title": "State Premiers and the Territory Chief Ministers",
+      "locator": "Paragraph 1: state/territory first-minister fragment",
+      "disposition": "defer",
+      "proposal_id": "JI2",
+      "applied": false
+    },
+    {
+      "id": "ji-o03",
+      "universe_id": "ji-u-basin-council",
+      "source_id": "ji-s03",
+      "context_id": "ji-context-basin-council",
+      "title": "Chair of the Ministerial Council",
+      "locator": "Schedule 1 clause 13(7): chair fragment",
+      "disposition": "defer",
+      "proposal_id": "JI3",
+      "applied": false
+    },
+    {
+      "id": "ji-o04",
+      "universe_id": "ji-u-basin-council",
+      "source_id": "ji-s03",
+      "context_id": "ji-context-basin-council",
+      "title": "Minister of each of the Contracting Governments",
+      "locator": "Schedule 1 clause 8(1): ministerial class fragment",
+      "disposition": "defer",
+      "proposal_id": "JI4",
+      "applied": false
+    },
+    {
+      "id": "ji-o05",
+      "universe_id": "ji-u-robodebt",
+      "source_id": "ji-s04",
+      "context_id": "ji-context-robodebt",
+      "title": "Royal Commissioner",
+      "locator": "First sentence of appointment paragraph: role fragment only",
+      "disposition": "proposed_addition",
+      "proposal_id": "JI5",
+      "applied": false
+    },
+    {
+      "id": "ji-o06",
+      "universe_id": "ji-u-covid",
+      "source_id": "ji-s06",
+      "context_id": "ji-context-covid",
+      "title": "Chair",
+      "locator": "Independent panel members table: Role column, first body row",
+      "disposition": "proposed_addition",
+      "proposal_id": "JI6",
+      "applied": false
+    },
+    {
+      "id": "ji-o07",
+      "universe_id": "ji-u-covid",
+      "source_id": "ji-s06",
+      "context_id": "ji-context-covid",
+      "title": "Member",
+      "locator": "Independent panel members table: Role column, second body row",
+      "disposition": "proposed_addition",
+      "proposal_id": "JI7",
+      "applied": false
+    },
+    {
+      "id": "ji-o08",
+      "universe_id": "ji-u-covid",
+      "source_id": "ji-s06",
+      "context_id": "ji-context-covid",
+      "title": "Member",
+      "locator": "Independent panel members table: Role column, third body row",
+      "disposition": "duplicate",
+      "proposal_id": "JI7",
+      "applied": false,
+      "duplicate_kind": "repeated_member_class"
+    }
+  ],
+  "reconciliation": {
+    "selected_occurrences": 8,
+    "proposed_addition": 3,
+    "defer": 4,
+    "distinct_proposed_descriptions": 3,
+    "national_denominator": false,
+    "duplicate": 1
+  },
+  "limits": "Four deliberately narrow source universes; reconciliation is complete only for the specified fragments. No whole-body or legal-establishment completeness."
+}

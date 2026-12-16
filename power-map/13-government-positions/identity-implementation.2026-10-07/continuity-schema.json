@@ -1,0 +1,465 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "recorded_on",
+    "status",
+    "canonical_import_authorized",
+    "holders_included",
+    "position_validity_changed",
+    "document_type",
+    "proposals",
+    "concurrent_capacity_hypotheses",
+    "limits"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "recorded_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "const": "local_sidecar_pilot_unreviewed"
+    },
+    "canonical_import_authorized": {
+      "const": false
+    },
+    "holders_included": {
+      "const": false
+    },
+    "position_validity_changed": {
+      "const": false
+    },
+    "document_type": {
+      "const": "continuity_proposal_sidecar"
+    },
+    "proposals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "target_layer",
+          "change_kind",
+          "before",
+          "after",
+          "jurisdiction_scope",
+          "chamber_scope",
+          "event_stage",
+          "event_stage_evidence",
+          "event_stage_claim_id",
+          "observed_name_change",
+          "observed_boundary_change",
+          "official_creation_abolition_statement",
+          "effective_claim_ids",
+          "effective_time_unknown_reason",
+          "recommended_identity_outcome",
+          "recommendation_rationale",
+          "alternatives",
+          "reviewer_identity_outcome",
+          "review",
+          "legacy_input",
+          "identity_resolution_method",
+          "boundary_editions_kept_distinct",
+          "local_ids_recycled",
+          "apply_authorization",
+          "applied"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_layer": {
+            "enum": [
+              "membership_description",
+              "boundary_edition",
+              "office_description"
+            ]
+          },
+          "change_kind": {
+            "enum": [
+              "rename",
+              "scope_change",
+              "transfer",
+              "split",
+              "merge",
+              "abolition",
+              "creation",
+              "recreation",
+              "unclassified"
+            ]
+          },
+          "before": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "local_record_id",
+                "layer",
+                "record_ref",
+                "source_edition_ref",
+                "evidence_locators"
+              ],
+              "properties": {
+                "local_record_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "layer": {
+                  "enum": [
+                    "membership_description",
+                    "boundary_edition",
+                    "office_description"
+                  ]
+                },
+                "record_ref": {
+                  "$ref": "#/$defs/reference"
+                },
+                "source_edition_ref": {
+                  "$ref": "#/$defs/reference"
+                },
+                "evidence_locators": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                }
+              }
+            },
+            "minItems": 0
+          },
+          "after": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "local_record_id",
+                "layer",
+                "record_ref",
+                "source_edition_ref",
+                "evidence_locators"
+              ],
+              "properties": {
+                "local_record_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "layer": {
+                  "enum": [
+                    "membership_description",
+                    "boundary_edition",
+                    "office_description"
+                  ]
+                },
+                "record_ref": {
+                  "$ref": "#/$defs/reference"
+                },
+                "source_edition_ref": {
+                  "$ref": "#/$defs/reference"
+                },
+                "evidence_locators": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                }
+              }
+            },
+            "minItems": 0
+          },
+          "jurisdiction_scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "chamber_scope": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "event_stage": {
+            "enum": [
+              "proposed",
+              "announced",
+              "determined",
+              "operative",
+              "not_assessed"
+            ]
+          },
+          "event_stage_evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/reference"
+            },
+            "minItems": 1
+          },
+          "event_stage_claim_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "observed_name_change": {
+            "enum": [
+              "reported",
+              "not_reported",
+              "not_assessed"
+            ]
+          },
+          "observed_boundary_change": {
+            "enum": [
+              "reported",
+              "not_reported",
+              "not_assessed"
+            ]
+          },
+          "official_creation_abolition_statement": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "effective_claim_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0
+          },
+          "effective_time_unknown_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "recommended_identity_outcome": {
+            "enum": [
+              "continue",
+              "distinct",
+              "related-successor",
+              "unresolved"
+            ]
+          },
+          "recommendation_rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "outcome",
+                "rationale"
+              ],
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "continue",
+                    "distinct",
+                    "related-successor",
+                    "unresolved"
+                  ]
+                },
+                "rationale": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "minItems": 1
+          },
+          "reviewer_identity_outcome": {
+            "type": "null"
+          },
+          "review": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "state",
+              "reviewer",
+              "reviewed_on",
+              "rationale"
+            ],
+            "properties": {
+              "state": {
+                "const": "unreviewed"
+              },
+              "reviewer": {
+                "type": "null"
+              },
+              "reviewed_on": {
+                "type": "null"
+              },
+              "rationale": {
+                "type": "null"
+              }
+            }
+          },
+          "legacy_input": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "proposed_relation",
+                  "source_ref"
+                ],
+                "properties": {
+                  "proposed_relation": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "source_ref": {
+                    "$ref": "#/$defs/reference"
+                  }
+                }
+              }
+            ]
+          },
+          "identity_resolution_method": {
+            "const": "explicit_evidence_review_only"
+          },
+          "boundary_editions_kept_distinct": {
+            "const": true
+          },
+          "local_ids_recycled": {
+            "const": false
+          },
+          "apply_authorization": {
+            "type": "null"
+          },
+          "applied": {
+            "const": false
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "concurrent_capacity_hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "relation_kind",
+          "record_refs",
+          "source_ref",
+          "legacy_proposed_relation",
+          "rationale",
+          "review",
+          "identity_outcome",
+          "applied"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relation_kind": {
+            "const": "concurrent_capacity"
+          },
+          "record_refs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/reference"
+            },
+            "minItems": 2
+          },
+          "source_ref": {
+            "$ref": "#/$defs/reference"
+          },
+          "legacy_proposed_relation": {
+            "const": "concurrent_capacity"
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1
+          },
+          "review": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "state",
+              "reviewer",
+              "reviewed_on",
+              "rationale"
+            ],
+            "properties": {
+              "state": {
+                "const": "unreviewed"
+              },
+              "reviewer": {
+                "type": "null"
+              },
+              "reviewed_on": {
+                "type": "null"
+              },
+              "rationale": {
+                "type": "null"
+              }
+            }
+          },
+          "identity_outcome": {
+            "type": "null"
+          },
+          "applied": {
+            "const": false
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file",
+        "sha256",
+        "pointer"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "pointer": {
+          "type": "string",
+          "pattern": "^/"
+        }
+      }
+    }
+  }
+}

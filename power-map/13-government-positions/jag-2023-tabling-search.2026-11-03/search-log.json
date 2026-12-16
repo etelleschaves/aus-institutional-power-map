@@ -1,0 +1,62 @@
+{
+  "recorded_on": "2026-11-03",
+  "network_calls": 1,
+  "queries_requested": [
+    {
+      "q": "\"Judge Advocate General\" \"2023\" \"2024\" \"tabled\"",
+      "domains": [
+        "aph.gov.au"
+      ]
+    },
+    {
+      "q": "\"Judge Advocate General\" \"2023\" \"26 August\"",
+      "domains": [
+        "aph.gov.au"
+      ]
+    }
+  ],
+  "response": "Blocked by robots.txt\nThe following domains cannot be accessed (non-retryable error): aph.gov.au",
+  "status": "access_blocked_stopped",
+  "specific_record_url_returned": null,
+  "official_records_opened": 0,
+  "reliable_tabling_records_found": 0,
+  "coverage": "One batched search request containing two APH-domain queries; no usable results returned. No House or Senate tabled-paper register, Votes and Proceedings, Journals or Hansard inspected.",
+  "retry_count_after_block": 0,
+  "browser_curl_subdomain_or_mirror_bypass_attempted": false,
+  "failed_defence_download_retried": false,
+  "other_preexisting_denied_targets_requested": false,
+  "pending_or_uncertain_actions": false,
+  "outreach_upload_publication": false,
+  "local_search": {
+    "initial_screen": "rg across power-map MD/JSON/TXT/CSV for JAG title/report filename or 196A; 196A also matched hashes and output was truncated. This screen was not used to claim completeness.",
+    "followup_roots": [
+      "power-map/11-institutional-explanations",
+      "power-map/13-government-positions"
+    ],
+    "followup_terms": [
+      "judge advocate general",
+      "JAG-Annual-Report-2023"
+    ],
+    "extensions": [
+      "md",
+      "json",
+      "txt",
+      "csv"
+    ],
+    "excluded_names": [
+      "preservation-baseline.json",
+      "verification.json",
+      "catalog.json",
+      "coverage-audit.json"
+    ],
+    "matching_files": [
+      "power-map/13-government-positions/spine.v0.1.0/Role_taxonomy.md",
+      "power-map/13-government-positions/coverage-checkpoint.2026-10-07/Coverage_tables.md",
+      "power-map/13-government-positions/military-justice-jag-pilot.2026-11-03/search-log.json",
+      "power-map/13-government-positions/military-justice-jag-pilot.2026-11-03/README.md",
+      "power-map/13-government-positions/military-justice-jag-pilot.2026-11-03/provisions.json",
+      "power-map/13-government-positions/military-justice-jag-pilot.2026-11-03/sources.json"
+    ],
+    "outcome": "Matches were taxonomy, coverage or the existing pilot. No independent exact-report tabling record identified in this bounded text search. PDFs, hidden/ignored files and excluded records not comprehensively searched."
+  }
+}

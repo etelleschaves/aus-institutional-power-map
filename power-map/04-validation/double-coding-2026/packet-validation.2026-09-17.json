@@ -1,0 +1,46 @@
+{
+  "controls": {
+    "blindness": "The packet contains source documents and coding rules, but no canonical claim IDs, canonical stance labels, or canonical evidence-anchor IDs.",
+    "scope": "This check verifies packet integrity and blinding, not the substantive quality of a later human coding submission."
+  },
+  "counts": {
+    "components": 4,
+    "documents": 4,
+    "expected_response_cells": 16,
+    "failures": 0,
+    "verified_sources": 4
+  },
+  "failures": [],
+  "packet_id": "performance-test-position-double-coding-2026-01",
+  "source_results": [
+    {
+      "actual_sha256": "b5f124ae101a486320e92cb6e9e0cc2c756390e51481a2f860e8effd644b3910",
+      "assignment_id": "DC01",
+      "exists": true,
+      "hash_matches": true,
+      "source_file": "../../system/data/raw/src-actuaries-performance-test-submission-2026/2026/09/b5/b5f124ae101a486320e92cb6e9e0cc2c756390e51481a2f860e8effd644b3910.pdf"
+    },
+    {
+      "actual_sha256": "771c0f5c08d12effb77a1af75d8ed8b1395b0ab080381fbc757e85777ac0a0a1",
+      "assignment_id": "DC02",
+      "exists": true,
+      "hash_matches": true,
+      "source_file": "../../system/data/raw/src-asfa-performance-test-submission-2026/2026/09/77/771c0f5c08d12effb77a1af75d8ed8b1395b0ab080381fbc757e85777ac0a0a1.pdf"
+    },
+    {
+      "actual_sha256": "e4904f6bcf6598d101f82e5c0ef562189b60ed4e6db7f9029491b95c23deab26",
+      "assignment_id": "DC03",
+      "exists": true,
+      "hash_matches": true,
+      "source_file": "../../system/data/raw/src-australiansuper-performance-test-submission-2026/2026/09/e4/e4904f6bcf6598d101f82e5c0ef562189b60ed4e6db7f9029491b95c23deab26.pdf"
+    },
+    {
+      "actual_sha256": "df7f1b00e6568050300a8ebb2c33b822e1eb749e00a7d98ea7d6e338722bc6dd",
+      "assignment_id": "DC04",
+      "exists": true,
+      "hash_matches": true,
+      "source_file": "../../system/data/raw/src-nsa-performance-test-submission-2026/2026/09/df/df7f1b00e6568050300a8ebb2c33b822e1eb749e00a7d98ea7d6e338722bc6dd.pdf"
+    }
+  ],
+  "status": "pass"
+}

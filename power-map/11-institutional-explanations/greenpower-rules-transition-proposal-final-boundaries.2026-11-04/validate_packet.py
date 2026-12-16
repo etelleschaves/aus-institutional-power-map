@@ -1,0 +1,64 @@
+from pathlib import Path
+from urllib.parse import unquote,urlparse
+import json,hashlib,importlib.util,re,sys
+R=Path(__file__).resolve().parents[3];D=Path(__file__).resolve().parent;P=D.parent/'greenpower-accreditation-surrender-audit-boundaries.2026-11-04'
+def read(p):return json.loads(p.read_text())
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def pin(p):return {'path':str(p.relative_to(R)),'sha256':sha(p)}
+def check():
+ errors=[]
+ def need(b,s):
+  if not b:errors.append(s)
+ def verify(x):
+  p=R/x['path'];need(p.is_file() and sha(p)==x['sha256'],'Drift '+x['path'])
+ base=read(D/'preservation-baseline.json')['files'];need(len(base)==len({x['path'] for x in base})==3982,'3982 scoped protected files')
+ for x in base:verify(x)
+ spec=importlib.util.spec_from_file_location('safe_greenpower_prior',P/'validate_packet.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);prior=m.check();need(prior['ok'] and prior==read(P/'verification.json'),'Safe predecessor receipt reproduced')
+ hv=read(R/'power-map/handover-overnight-v156.2026-11-04/verification.json');need(hv['ok'] and hv['protected_files_checked']==3979 and hv['local_links_checked']==1139,'H156 receipt')
+ for x in hv['output_files']+[hv['safe_predecessor_packet_ref']]:verify(x)
+ for x in hv['local_link_targets']:need((R/x).is_file(),'H156 link '+x)
+ ss=read(D/'sources.json')['sources'];urls={x['url'] for x in ss};need(len(ss)==len(urls)==7 and [x['id'] for x in ss]==['News11.1','Current-index','Archive11.1','Rules11.2','Rules11.1','News11.3','Draft12'],'Seven exact source identities')
+ need(all(x['readable_primary_content'] and not x['source_bytes_saved'] and x['source_sha256'] is None and not x['governed_archive'] for x in ss),'Readable reference-only sources')
+ need(sum(x['substantive_content_read'] for x in ss)==6 and ss[2]['read_type']=='metadata_only' and not ss[2]['substantive_content_read'],'Six substantive observations,one metadata-only resource')
+ need([ss[i]['physical_pages_total'] for i in [3,4,6]]==[45,42,51] and ss[0]['date_as_stated']=='2024-04-29' and ss[5]['date_as_stated']=='2026-04-15','Final/draft source identity and publication dates')
+ aa=read(D/'anchors.json');aids={x['id'] for x in aa['manual_rows']};need(len(aids)==len(aa['manual_rows'])==12 and aa['visual_review']==[],'Twelve selected text locators,no visual review')
+ for x in aa['manual_rows']:need(x['source_id'] in {s['id'] for s in ss} and x['locator'] and not x['source_hash_bound'],'Reference locator integrity')
+ f=read(D/'findings.json');ids=['RT'+str(i) for i in range(1,8)];need(f['research_only'] and [x['id'] for x in f['rows']]==ids and all(x['qualification'] and set(x['anchor_ids'])<=aids for x in f['rows']),'Seven qualified anchored findings')
+ for k in ['agenda_ref','predecessor_findings_ref','predecessor_audit_anchors_ref']:verify(f[k])
+ need(all(v is False for v in f['stage_boundaries'].values()),'No draft adoption,CMS backdate,universal interval,provider/impact/application upgrade')
+ t=f['version_evidence'];need(t=={'v11.1_cover_month':'2024-04','v11.1_publication_notice_date':'2024-04-29','v11.1_archive_Published_field':'2019-01-01','v11.1_archive_Last_updated_field':'2024-04-29','v11.2_cover_month':'2025-06','draft_v12_cover_month':'2024-10','draft_prior_version_interval':['2025-01-01','2025-06-30'],'draft_new_version_interval':['2025-07-01','2025-12-31'],'draft_new_version_label':'12, draft for public consultation','final_v11.2_exact_general_start_date':None,'final_v11.2_half_year_split_verified':False,'own_use_clause_mapping':{'11.1':'3.10','11.2':'3.12'},'v11.3_publisher_notice_date':'2026-04-15','v11.2_planned_ACT_restriction_date_as_reported':'2026-07-01','v11.3_original_body_read':False},'Exact version/date/proposal boundaries')
+ need(f['resolved_and_unresolved']=={'original_v11.1_document_identity_gap_closed':True,'draft_timetable_identity_and_status_verified':True,'selected_own_use_requirement_correspondence_verified':True,'exact_final_transition_and_provider_notifications_verified':False,'complete_historical_rule_inventory_verified':False,'prior_Genuity_registry_and_impact_gaps_unchanged':True},'Bounded gaps closed,others preserved')
+ oldf=read(P/'findings.json');need(not oldf['reported_case']['independent_registry_verification'] and oldf['reported_case']['reported_external_GreenPower_customers']==0 and not oldf['source_scope']['exact_version_transition_independently_verified'],'Prior audit/registry/impact limits not upgraded')
+ dec=read(D/'decisions.json');od=read(P/'decisions.json');verify(dec['authority_ref'])
+ for k in ['approval_actor','authority_ref','individual_user_review','independent_review','retained_holds','holds_released','canonical_ids_allocated','canonical_catalogue_schema_queue_changes','policy_adopted']:need(dec[k]==od[k],'Authority/hold boundary '+k)
+ need(len(dec['retained_holds'])==11 and not dec['individual_user_review'] and not dec['independent_review'],'All11holds,honest attribution')
+ need([x['finding_id'] for x in dec['rows']]==ids and all(x['status']=='accepted_bounded_research' and x['scope'] and x['reason'] for x in dec['rows']),'Explicit assistant dispositions')
+ gates=read(R/'power-map/13-government-positions/nsw-chief-endpoint-policy-v2.2026-11-03/policy-draft.json')['release_gates'];need(len(gates)==7 and all(x['status']=='not_satisfied_by_this_draft' for x in gates),'Seven unsatisfied NSW gates')
+ pr=read(D/'process.json')
+ for k,v in pr.items():need(v is (False if k in ['source_bytes_saved','visual_review_completed','private_registry_or_workpapers_accessed','external_action','canonical_application'] else True),'Process boundary '+k)
+ sl=read(D/'search-log.json');need(len(sl['queries'])==6 and sl['query_calls']==3 and sl['unique_network_tool_calls']==7 and sl['guarded_source_operations']==14 and sl['source_open_or_click_operations']==10 and sl['find_operations']==4,'Bounded discovery/operation counts')
+ need(sl['unique_original_targets']==sl['readable_primary_publications']==7 and sl['selected_substantive_text_publications']==6 and sl['metadata_only_publications']==1 and sl['exact_destination_preflighted_operations']==11 and sl['publisher_identity_link_preflighted_operations']==3,'Exact source/read/preflight counts')
+ need(sl['failed_source_requests']==sl['new_unavailable_visual_requests']==[] and all(sl[k]==0 for k in ['new_access_denials','new_technical_failures','failed_requests_repeated','inherited_stopped_targets_requested','visual_pages_requested','visual_pages_inspected','source_bytes_saved']),'No source failure,retry or visual request')
+ for k in ['excluded_RSL_artifact_accessed','private_registry_or_workpapers_accessed','external_action','pending_current_task_actions']:need(sl[k] is False,'No prohibited action '+k)
+ need(sl['inherited_BEEC_download_outcome_uncertain'],'Prior transfer uncertainty')
+ n=read(D/'next-step.json');on=read(P/'next-step.json');pf=sl['preflight'];verify(pf['inherited_next_step_ref']);need(pf['stops_checked']==118 and pf['aliases_checked']==on['stopped_url_aliases'] and pf['domains_checked']==on['do_not_access_domains'] and pf['extra_restrictions_checked']==on['additional_current_task_restrictions'] and pf['related_copy_restriction']==on['related_unrequested_policy_copy_route'],'Inherited preflight inventory')
+ forbidden={unquote(x) for x in on['do_not_blindly_retry']+[x['equivalent_resolved_url'] for x in on['stopped_url_aliases']]+[x['url'] for x in on['additional_current_task_restrictions']]+[on['related_unrequested_policy_copy_route']['url']]};ops=pf['source_operations'];need(len(ops)==14 and {x['url'] for x in ops}==urls,'All source operations accounted for')
+ ident=[x for x in ops if x.get('preflight_type')=='publisher_identity_before_click_exact_resolved_URL_checked_after'];need(len(ident)==3 and all(x['resolved_URL_postcheck_passed'] and x['publisher_page'] and x['expected_label'] and x['expected_identity'] for x in ident),'Three publisher identities preflighted,all exact resolved targets postchecked')
+ for x in ops:
+  host=urlparse(x['url']).hostname;need(unquote(x['url']) not in forbidden and not any(host==z or host.endswith('.'+z) for z in pf['domains_checked']) and x['preflight_passed'] and x['stops_checked']==118 and x['aliases_checked']==4 and x['additional_restrictions_checked']==2 and x['domain_copy_restrictions_checked'] and not x['outcome_pending'] and x['outcome'],'Guard before each source operation')
+ for k in ['do_not_blindly_retry','stopped_url_aliases','do_not_access_domains','additional_current_task_restrictions','related_unrequested_policy_copy_route','unavailable_visual_requests','certificate_download_outcome_uncertain']:need(n[k]==on[k],'Inherited restriction '+k)
+ need(len(n['do_not_blindly_retry'])==118 and len(n['stopped_url_aliases'])==4 and len(n['unavailable_visual_requests'])==6 and n['new_stopped_sources']==n['new_stop_details']==n['new_stopped_aliases']==n['new_domain_stops']==n['new_unavailable_visual_requests']==[],'No new stop/render or removed restriction')
+ for k,v in n.items():
+  if k.startswith('preserved_') and k.endswith('_ref'):verify(v)
+ need(n['bounded_check_complete'] and n['holds_unchanged'] and not n['application_authorized'] and not n['major_roadblock'] and not n['crucial_user_decision_required_now'] and n['water_legal_verification_roadblock_remains'],'Bounded completion,preserved held chains')
+ links=[]
+ for u in re.findall(r'\[[^\]]+\]\(([^)]+)\)',(D/'README.md').read_text()):
+  if '://' in u:need(u in urls,'Source citation '+u)
+  else:
+   p=(D/u).resolve();need(p.is_file() or p==D/'verification.json','Packet link '+u);links.append(str(p.relative_to(R)))
+ need(len(links)==8,'Eight packet links');out=[pin(p) for p in sorted(D.iterdir()) if p.is_file() and p.name!='verification.json'];need(len(out)==10,'Eleven-file packet')
+ if (D/'verification.json').exists():need(read(D/'verification.json')['packet_files']==out,'Frozen packet outputs')
+ for x in base:verify(x)
+ return {'ok':not errors,'recorded_on':'2026-11-04','errors':errors,'protected_files_checked':len(base),'safe_predecessor_receipt_reproduced':prior==read(P/'verification.json'),'handover_links_rechecked':1139,'local_links_checked':len(links),'source_identities':7,'readable_primary_publications':7,'selected_substantive_text_publications':6,'metadata_only_publications':1,'source_operations_preflight_checked':14,'source_open_or_click_operations':10,'find_operations':4,'exact_destination_preflighted_operations':11,'publisher_identity_link_preflighted_operations':3,'queries':6,'query_calls':3,'unique_network_tool_calls':7,'new_access_denials':0,'new_technical_failures':0,'failed_requests_repeated':0,'new_stopped_primary_targets':0,'total_stopped_primary_targets':118,'equivalent_aliases':4,'new_unavailable_visual_records':0,'total_unavailable_visual_records':6,'visual_pages_requested':0,'visual_pages_inspected':0,'manual_locators':12,'accepted_bounded_findings':7,'original_v11.1_identity_verified':True,'own_use_clause_mapping_verified':True,'draft_half_year_timetable_verified_as_proposal_only':True,'final_v11.2_exact_transition_verified':False,'complete_historical_rule_inventory_verified':False,'original_v11.3_body_or_actual_implementation_verified':False,'prior_Genuity_registry_and_impact_gaps_unchanged':True,'retained_holds':dec['retained_holds'],'unsatisfied_NSW_gates':7,'canonical_catalogue_schema_queue_hold_changes':False,'excluded_RSL_artifact_accessed':False,'inherited_BEEC_download_outcome_uncertain':True,'water_specific_roadblock_remains':True,'pending_current_task_actions':False,'limits':['Scoped files/links and safe predecessor reproduction,not whole workspace/live database or independent legal/registry assurance.','Original11.1PDF and dated publication account verified;CMSPublished2019field is not commencement.11.2coverJune2025 is not a precise general start. Exact final transition,provider notifications and full historical inventory remain unverified.','Draftv12half-year timetable is a proposal,not final11.2law. SpecificRPPproposal not adopted per publisher;not wholesale draft rejection/renaming or stakeholder-causation proof. Own-use clauses correspond but no full redline/provider compliance finding.','15Apr2026v11.3publisher account reports removal of plannedACTrestriction;original11.3body and actual implementation not read. FrozenGenuity audit remains attributed exercise,not direct registry/impact verification.','Seven reference-only original resources,six substantive/one metadata-only;no source archive,screenshot,private access or access failure. Seven assistantmode2dispositions,not individual user/independent review. All inherited holds,gates,stops,gaps and uncertainty retained.'],'packet_files':out}
+if __name__=='__main__':
+ v=check();print(json.dumps(v,indent=2));sys.exit(0 if v['ok'] else 1)

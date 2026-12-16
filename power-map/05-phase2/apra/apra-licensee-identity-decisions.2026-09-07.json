@@ -1,0 +1,901 @@
+{
+  "adapter_name": "apra_rse_governance",
+  "approval": {
+    "approved_at": "2026-09-12T16:45:47Z",
+    "authorization_note": "The workspace user authorized implementation of the APRA licensee and trustee-governance layer on 12 September 2026; each licensee create decision is contingent on the recorded licence-number and ABN conflict checks.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-0eb4428762e45a0aac27b3e4007a1038",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 35
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Retail Employees Superannuation Pty. Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000055",
+            "system": "apra_rse_licensee",
+            "value": "L0000055"
+          },
+          {
+            "normalized_value": "39001987739",
+            "system": "abn",
+            "value": "39001987739"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "857cb6bac3fac53f8ff92e206abbd974f87e867af037842cdc64b9c7c83c19cf",
+      "queue_item_id": "rev-7c53d8619591570d837f0344a101c400",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000055",
+      "source_record_id": "srec-a08fd5e3bd66557c80e56d053267a497",
+      "target_entity_id": "ent-674388a36cc754cb8390ed93e5ae9085"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Host-Plus Pty. Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000093",
+            "system": "apra_rse_licensee",
+            "value": "L0000093"
+          },
+          {
+            "normalized_value": "79008634704",
+            "system": "abn",
+            "value": "79008634704"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "f656e070f99c0fc7753210a4a9e49303d4a65c36c40137d7e222ff72d9270eaf",
+      "queue_item_id": "rev-c785aeafdd955fbc98f8fdd47c8a0c78",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000093",
+      "source_record_id": "srec-e5516dd093455efc940465040c548bc6",
+      "target_entity_id": "ent-1fc2c0cc9908543f9e789d5d967970c3"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "H.E.S.T. Australia Ltd.",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000109",
+            "system": "apra_rse_licensee",
+            "value": "L0000109"
+          },
+          {
+            "normalized_value": "66006818695",
+            "system": "abn",
+            "value": "66006818695"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "01e0dfa0efd84fa362782d0dc8113ccabad14be828557e2123d059b721e3c70e",
+      "queue_item_id": "rev-450d2aabb0d35d278f11f8acab228fe6",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000109",
+      "source_record_id": "srec-04a137e738bd5d9c93f5e46ad12fc48d",
+      "target_entity_id": "ent-f5decf483aca5f3bbb17c172cbff3fb6"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Togethr Trustees Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000123",
+            "system": "apra_rse_licensee",
+            "value": "L0000123"
+          },
+          {
+            "normalized_value": "64006964049",
+            "system": "abn",
+            "value": "64006964049"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "092a8439cac2e37f1f1663f77c1497809ad8e75ac605bba5d0d98819117400b7",
+      "queue_item_id": "rev-4cc208e60ee05df7ade71f263548ca40",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000123",
+      "source_record_id": "srec-4feefc823f31582a88e0c16f4cf54732",
+      "target_entity_id": "ent-adf3f93446b5566d9487eda528d2b5c0"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "NESS Super Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000161",
+            "system": "apra_rse_licensee",
+            "value": "L0000161"
+          },
+          {
+            "normalized_value": "28003156812",
+            "system": "abn",
+            "value": "28003156812"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "f5d6c5d2f0e6bd044361ff8031ce2f093f42bf4145018f196f4b3f419c2e6e8e",
+      "queue_item_id": "rev-bb49476c248d5d98bc406f8fe74b1ed8",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000161",
+      "source_record_id": "srec-90c7f51091c8588abcd55b1ba9d2628c",
+      "target_entity_id": "ent-06060d2f32f45345b031bcb5d6098992"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Brighter Super Trustee",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000178",
+            "system": "apra_rse_licensee",
+            "value": "L0000178"
+          },
+          {
+            "normalized_value": "94085088484",
+            "system": "abn",
+            "value": "94085088484"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "febeddd292259b6fdb344c4ea1fb91a24ad2ef71cc7ffb3aa1544244cad31f47",
+      "queue_item_id": "rev-8061e6d7b4775c9cba69c985f951d976",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000178",
+      "source_record_id": "srec-6a5b643419445072a3e57d9102c17df0",
+      "target_entity_id": "ent-263af968e23553b58fb6a209a77eff64"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Vision Super Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000239",
+            "system": "apra_rse_licensee",
+            "value": "L0000239"
+          },
+          {
+            "normalized_value": "50082924561",
+            "system": "abn",
+            "value": "50082924561"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "90b7e6d3bf833e60f8a0f6055bb2d166ee07f7efa528852d268d9051c8204554",
+      "queue_item_id": "rev-44d43ce1f0b55bac9f0c53a3e7916566",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000239",
+      "source_record_id": "srec-ac989b23188e5bd98ff75db8a2eedcdc",
+      "target_entity_id": "ent-519881d7069956948adebbe264050804"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Total Risk Management Pty Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000260",
+            "system": "apra_rse_licensee",
+            "value": "L0000260"
+          },
+          {
+            "normalized_value": "62008644353",
+            "system": "abn",
+            "value": "62008644353"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "23f0647deeadd796b66eea30515a0d664f23113e437c4d53b9a1656f85909338",
+      "queue_item_id": "rev-06c9d9b10c295a569da032efb6234433",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000260",
+      "source_record_id": "srec-5077785f66465897bcf35b3f762084ca",
+      "target_entity_id": "ent-92880a8c94e357b583708933ba799a79"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Prime Super Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000277",
+            "system": "apra_rse_licensee",
+            "value": "L0000277"
+          },
+          {
+            "normalized_value": "81067241016",
+            "system": "abn",
+            "value": "81067241016"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "36de60f1928dc7bb528e86a631a191a8d0bb3e9dfbfe30bcafffc2d0b039e5e8",
+      "queue_item_id": "rev-73db794f28495835a925b2b0ebeaf66f",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000277",
+      "source_record_id": "srec-e224b196677153afa6d61eecd597c397",
+      "target_entity_id": "ent-1ef6df62c6765c7d9065275058f0493b"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Retirement Trust Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000291",
+            "system": "apra_rse_licensee",
+            "value": "L0000291"
+          },
+          {
+            "normalized_value": "88010720840",
+            "system": "abn",
+            "value": "88010720840"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "d914becb61f647ab3b43ad45902023025707918d74a69bbc21ac2fb1e40ece4f",
+      "queue_item_id": "rev-9fd685ef8d3f5864b0bed7e049c4ef03",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000291",
+      "source_record_id": "srec-7ab7b2cc31315cd48600a7108c1aa231",
+      "target_entity_id": "ent-85189a4fe7405549aa5ef9bd630d9650"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Rei Superannuation Fund Pty Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000314",
+            "system": "apra_rse_licensee",
+            "value": "L0000314"
+          },
+          {
+            "normalized_value": "68056044770",
+            "system": "abn",
+            "value": "68056044770"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "ab39258dbeac99d4ad548fc869b0f901cf21d20657e11f648e67213f833228c6",
+      "queue_item_id": "rev-b899962f801f57f293fe5487abe5ee78",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000314",
+      "source_record_id": "srec-30356fb89a8759d5a9c74c7c2724633b",
+      "target_entity_id": "ent-d30cc5fd716153f9aeab263e7a07673f"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "I.O.O.F. Investment Management Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000406",
+            "system": "apra_rse_licensee",
+            "value": "L0000406"
+          },
+          {
+            "normalized_value": "53006695021",
+            "system": "abn",
+            "value": "53006695021"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "0654fc134f0593bf36bf42ebd3501cc171397354a5603dcc62e95216315869f2",
+      "queue_item_id": "rev-f9bd3e0c9d225ff09c16078f2900d1f7",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000406",
+      "source_record_id": "srec-8d2615677e7159739d54b4bde302b951",
+      "target_entity_id": "ent-917edc5144f456b8ad9b2bb808e48fd0"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "ANZ Staff Superannuation (Australia) Pty. Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000543",
+            "system": "apra_rse_licensee",
+            "value": "L0000543"
+          },
+          {
+            "normalized_value": "92006680664",
+            "system": "abn",
+            "value": "92006680664"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "24241cf1c52a78c0bfd2ab8dac34f968e4b81044d2d5dd191e984efb6febeff8",
+      "queue_item_id": "rev-f5cd82e0c68b5d3cbd5523d804c94bd9",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000543",
+      "source_record_id": "srec-920f9d9d4d295eaca3a6ec0ebed0d8b9",
+      "target_entity_id": "ent-453a491049ee584abb85fbe762d667be"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "NGS Super Pty Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000567",
+            "system": "apra_rse_licensee",
+            "value": "L0000567"
+          },
+          {
+            "normalized_value": "46003491487",
+            "system": "abn",
+            "value": "46003491487"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c0a97d04cf0b0b2d28bd513c616afdc4f1843b10fffa66fab72c88d4938d8060",
+      "queue_item_id": "rev-24f3854093445002a7f4ae4789aba873",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000567",
+      "source_record_id": "srec-a75d25bec82b5dbaab05a46532d94ffd",
+      "target_entity_id": "ent-cd8c0ea227605f4bb311f31115aec5ed"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "United Super Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000604",
+            "system": "apra_rse_licensee",
+            "value": "L0000604"
+          },
+          {
+            "normalized_value": "46006261623",
+            "system": "abn",
+            "value": "46006261623"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "45df682732582500230b7be1faf98f2b837cc0ba64e649565e1d2c6b0e290cc4",
+      "queue_item_id": "rev-466ba83d02985c769ad8b13da9945ddd",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000604",
+      "source_record_id": "srec-b486e2d063a9521e93418ef7e5af65a4",
+      "target_entity_id": "ent-d48d686d7bb45e0398c3c76bbba96495"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Diversa Trustees Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000635",
+            "system": "apra_rse_licensee",
+            "value": "L0000635"
+          },
+          {
+            "normalized_value": "49006421638",
+            "system": "abn",
+            "value": "49006421638"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "309615c8f4967a19ac38d8d729f4c925a6801b4e545ec8a5ed04f07127c5605b",
+      "queue_item_id": "rev-535a70a4fa3351e5a7e3150de0acef19",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000635",
+      "source_record_id": "srec-3ea07d64033450bbb9eba839a29948ae",
+      "target_entity_id": "ent-204b4eae1f595a018da0fc32463397f2"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "OnePath Custodians Pty Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000673",
+            "system": "apra_rse_licensee",
+            "value": "L0000673"
+          },
+          {
+            "normalized_value": "12008508496",
+            "system": "abn",
+            "value": "12008508496"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "41a6d8e6447591a896774eeb3842ad8750ecf8fbdba4344f925f823b39ed270e",
+      "queue_item_id": "rev-2ceb5a35e1285d2ba0f56c481a7c4860",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000673",
+      "source_record_id": "srec-c676edf962e55ab88751946c8163839b",
+      "target_entity_id": "ent-bcd907d38a4c517f96718c22d5aeb617"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Nulis Nominees (Australia) Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000741",
+            "system": "apra_rse_licensee",
+            "value": "L0000741"
+          },
+          {
+            "normalized_value": "80008515633",
+            "system": "abn",
+            "value": "80008515633"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "ff29edab893a7d2205d125f2506011c16bef078c05943b5789cb8db9d8b01d0e",
+      "queue_item_id": "rev-e7c3457469055c21a81cf58dcc0897ee",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000741",
+      "source_record_id": "srec-78a6c258206757aeaaf832b642b81f50",
+      "target_entity_id": "ent-02bc9c4c0b275045b532d67ee69e6566"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "AustralianSuper Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000796",
+            "system": "apra_rse_licensee",
+            "value": "L0000796"
+          },
+          {
+            "normalized_value": "94006457987",
+            "system": "abn",
+            "value": "94006457987"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "71a9f3fb801d36c62dd16378a7aeacbc33dbb3d89c482426c5d390d4a6111513",
+      "queue_item_id": "rev-52671bdbb40d51e88a2b4a37a5b8ec74",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000796",
+      "source_record_id": "srec-b2729554f7fe559aa3fb03540dd8f206",
+      "target_entity_id": "ent-846e081ee48a5b34bff8dd4ffcd1f547"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Mercer Superannuation (Australia) Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000819",
+            "system": "apra_rse_licensee",
+            "value": "L0000819"
+          },
+          {
+            "normalized_value": "79004717533",
+            "system": "abn",
+            "value": "79004717533"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "e2932eb4d9be06c6be14223bc1dc6f8c683f04dd4e8c5e125a6d409065d40165",
+      "queue_item_id": "rev-d5822b5b68e059cdb187a9a07eab84ce",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000819",
+      "source_record_id": "srec-dba66f35ec595ab3b50d4fadde547c31",
+      "target_entity_id": "ent-0d5164ff86295a1286c2b9ca53eec971"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Meat Industry Superannuation Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000895",
+            "system": "apra_rse_licensee",
+            "value": "L0000895"
+          },
+          {
+            "normalized_value": "25002981919",
+            "system": "abn",
+            "value": "25002981919"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "24cc4813e4c7bb7667eb76f83e07be9e928c8fa1fdcbfcb39eb1c275b6a48f82",
+      "queue_item_id": "rev-4e26c3e9e2aa56dd9192a38e28e63d3e",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000895",
+      "source_record_id": "srec-d198d428344c5888889df3a8a5e73925",
+      "target_entity_id": "ent-8b94d5b48d4253ea91df62aea77c25c5"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Unisuper Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0000925",
+            "system": "apra_rse_licensee",
+            "value": "L0000925"
+          },
+          {
+            "normalized_value": "54006027121",
+            "system": "abn",
+            "value": "54006027121"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "ec761f711468dd6e308c7cea77807aa2687f39b88f010238c919509ff81afd5f",
+      "queue_item_id": "rev-3f08a1946bac5ed9adc9850a5218d9e9",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0000925",
+      "source_record_id": "srec-8b77012bb3475641a8f3bd92b4451796",
+      "target_entity_id": "ent-3d358aff429354d4abeb1e1c7956572b"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "CareSuper Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0001069",
+            "system": "apra_rse_licensee",
+            "value": "L0001069"
+          },
+          {
+            "normalized_value": "14008650628",
+            "system": "abn",
+            "value": "14008650628"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "9d12819a90f1c6d0a649fed0abdf009d13ce15ffb9810522ebe0a32480d38c9b",
+      "queue_item_id": "rev-56b123757a27514c9faedc27966c6123",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0001069",
+      "source_record_id": "srec-9d37021ec6b35e428fd70a5064277565",
+      "target_entity_id": "ent-6b72be2292af50f99fecb4d50480843c"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Commonwealth Superannuation Corporation",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0001397",
+            "system": "apra_rse_licensee",
+            "value": "L0001397"
+          },
+          {
+            "normalized_value": "48882817243",
+            "system": "abn",
+            "value": "48882817243"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "8350368c06440cc5880402100f25ad3793f2632bb6be508f22cc07e8fd044597",
+      "queue_item_id": "rev-862f159de74255788fa7340500e4814f",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0001397",
+      "source_record_id": "srec-296ed5fbd75c5e88a30e20af708c46ca",
+      "target_entity_id": "ent-47a85048c30955ba95bb8d7e89ffd058"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Ethical Superannuation Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0001441",
+            "system": "apra_rse_licensee",
+            "value": "L0001441"
+          },
+          {
+            "normalized_value": "43079259733",
+            "system": "abn",
+            "value": "43079259733"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "f647c2deaaa9a05890d74f334e71e72485b93b42821764bd0cbe5c3244650dea",
+      "queue_item_id": "rev-e3f0661761c657388aab35fe29136b1a",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0001441",
+      "source_record_id": "srec-c0c6acb9f50e54748eacfda9f6d45e64",
+      "target_entity_id": "ent-cf1739383f5f53e6ad0ed47f526eb088"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Equity Trustees Superannuation Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0001458",
+            "system": "apra_rse_licensee",
+            "value": "L0001458"
+          },
+          {
+            "normalized_value": "50055641757",
+            "system": "abn",
+            "value": "50055641757"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "358acdc8bb2db1a41e425ee1468d02e1f86f458a775a5a0724b38170a4445250",
+      "queue_item_id": "rev-3ff5e9f8b5255058a46cc2d3611e89ac",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0001458",
+      "source_record_id": "srec-eddc66cbb6b355ccae290163c09097e8",
+      "target_entity_id": "ent-b5bdae9162b65daf89a1f058fc556484"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Aware Super Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0002127",
+            "system": "apra_rse_licensee",
+            "value": "L0002127"
+          },
+          {
+            "normalized_value": "11118202672",
+            "system": "abn",
+            "value": "11118202672"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "16d4c323273efac9b6f9926b13cc9ce77df47fa1dc2bf8c507f518667cf00fe1",
+      "queue_item_id": "rev-0ec76847bd565b8987c8ded91616d3fc",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0002127",
+      "source_record_id": "srec-b3482b0b4376555ead9be4adbdfe61ab",
+      "target_entity_id": "ent-ac35122566d654c4a583bec733afb82a"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "BUSS (Queensland) Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0002158",
+            "system": "apra_rse_licensee",
+            "value": "L0002158"
+          },
+          {
+            "normalized_value": "15065081281",
+            "system": "abn",
+            "value": "15065081281"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "e8dc5f24a47ae8bce54f8a6d2ea2c2da81bf4d7d7034366d5243bd82c1b48d60",
+      "queue_item_id": "rev-da1f9ae4e9d45e2c9eddbc68dbb517d7",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0002158",
+      "source_record_id": "srec-c62b4626515c5565b908568e42211644",
+      "target_entity_id": "ent-7589569240bb55bb8c8d94469a015e00"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "N. M. Superannuation Proprietary Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0002523",
+            "system": "apra_rse_licensee",
+            "value": "L0002523"
+          },
+          {
+            "normalized_value": "31008428322",
+            "system": "abn",
+            "value": "31008428322"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "10d509a0970efe398393aa77a32943b0797079972920720b68e11cb3afaf0d9d",
+      "queue_item_id": "rev-afd544f7e2d1582991f1cdbe92c3288d",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0002523",
+      "source_record_id": "srec-8fd33b65c19652c7847c7e14a2803ed1",
+      "target_entity_id": "ent-5f5f06b0934c5ef78dc2494c031fe6e1"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Legal Super Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0002585",
+            "system": "apra_rse_licensee",
+            "value": "L0002585"
+          },
+          {
+            "normalized_value": "37004455789",
+            "system": "abn",
+            "value": "37004455789"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c8f6d178f4d512457cf49ba6ea44e5ecba673cf7fcbfb85c50e549f274d0abc1",
+      "queue_item_id": "rev-5a4335b07e96524cbf775549777ebde3",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0002585",
+      "source_record_id": "srec-40f8080f2f3a5bd1afabbe978dddd8fe",
+      "target_entity_id": "ent-be694c47fb0e5aea9d011a39d9946c99"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Avanteos Investments Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0002691",
+            "system": "apra_rse_licensee",
+            "value": "L0002691"
+          },
+          {
+            "normalized_value": "20096259979",
+            "system": "abn",
+            "value": "20096259979"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "9dcb28b0edc0ce0b937a14311a7a7b2bc44a9d535fb324daf55a0d27229a1b58",
+      "queue_item_id": "rev-38ec303d3e5f550fa7d00d8177b7be30",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0002691",
+      "source_record_id": "srec-f7b2a1d38819509aafd66f8b47b08465",
+      "target_entity_id": "ent-291b23ea2f235e8eab2ee8e2ae9926a4"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Team Super Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0002783",
+            "system": "apra_rse_licensee",
+            "value": "L0002783"
+          },
+          {
+            "normalized_value": "70003566989",
+            "system": "abn",
+            "value": "70003566989"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "9fe18f056afbf0e0d391254c85a291fc7fb56baaaad37d39fb9875d38d3c041f",
+      "queue_item_id": "rev-1ebbc2c47f6b5898998a90e875f94ad6",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0002783",
+      "source_record_id": "srec-76e3af1ebb365c24b63c3159c0b0a995",
+      "target_entity_id": "ent-c7ff882f13bf5127af82455414c7e64d"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "First Super Pty Limited",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0003049",
+            "system": "apra_rse_licensee",
+            "value": "L0003049"
+          },
+          {
+            "normalized_value": "42053498472",
+            "system": "abn",
+            "value": "42053498472"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "8e004a1699bd482bf4c8998ca6ab4907627bc14dc7c9f3923963c4a639bd9d45",
+      "queue_item_id": "rev-ccedc107f09a595594bd83c551d53bad",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0003049",
+      "source_record_id": "srec-7718c1a9db4c5dea8b27f03fbd4dd7c7",
+      "target_entity_id": "ent-3d4b56f019475fcca8d80d8525785948"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Vanguard Super Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0003490",
+            "system": "apra_rse_licensee",
+            "value": "L0003490"
+          },
+          {
+            "normalized_value": "73643614386",
+            "system": "abn",
+            "value": "73643614386"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "af89de301ff258429c7c0760f2ae447bed01f60127a85d7d01442f2f6cf6e3b7",
+      "queue_item_id": "rev-9275d1c306525eaba48ccf6b5bd81f62",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0003490",
+      "source_record_id": "srec-01551f3e01bc5747ad1e861d9d32ec9e",
+      "target_entity_id": "ent-fc97cb02d479589c9b7c6d0549dbfb81"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Bendigo Superannuation Pty Ltd",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "L0003505",
+            "system": "apra_rse_licensee",
+            "value": "L0003505"
+          },
+          {
+            "normalized_value": "23644620128",
+            "system": "abn",
+            "value": "23644620128"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "903d1d903e315e052cfc7b6174ba6da6909781675dea34f63da15c3187799657",
+      "queue_item_id": "rev-1a11ae639ba8503d95da9e198780fb86",
+      "rationale": "Create a canonical RSE licensee/trustee entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "licensee:L0003505",
+      "source_record_id": "srec-07eae69b4dbe5c01a51fed85dd56040a",
+      "target_entity_id": "ent-ea97f73d229d5584984858bce1155a53"
+    }
+  ],
+  "generated_at": "2026-09-12T16:45:47Z",
+  "ingest_run_id": "run-87f6c15cc263581689b3686fbda8b74b",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 35,
+    "held_decision_count": 0
+  },
+  "scope_id": "apra-mysuper-rses-2026-09-07",
+  "status": "approved"
+}

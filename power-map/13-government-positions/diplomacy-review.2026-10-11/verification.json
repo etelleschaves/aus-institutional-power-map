@@ -1,0 +1,165 @@
+{
+  "verified_on": "2026-10-11",
+  "status": "research_verified_pending_user_approval",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "applied": false,
+  "gate": {
+    "ok": true,
+    "errors": [],
+    "checks": {
+      "prior_package_files": 453,
+      "canonical_files": 5,
+      "receipts": 30,
+      "receipt_file_references": 423
+    }
+  },
+  "tests": {
+    "exit_code": 0,
+    "output": "........................................................................................\n----------------------------------------------------------------------\nRan 88 tests in 2.256s\n\nOK\n",
+    "test_count": 88,
+    "wall_seconds": 2.236122791
+  },
+  "parent_catalogue_gate": {
+    "command": "power-map/system/.venv/bin/python power-map/13-government-positions/population-batch-21.2026-10-11/validate_batch.py",
+    "exit_code": 0,
+    "ok": true,
+    "errors": [],
+    "historical_and_frozen_review_checks": "passed",
+    "summary": {
+      "descriptions": 665,
+      "contexts": 273,
+      "source_observations": 671,
+      "templates": 217,
+      "used_templates": 99
+    }
+  },
+  "independent_review": {
+    "actor": "assistant_subagent",
+    "human_review_claimed": false,
+    "result": "All sixteen official source pages read; seven exact title mappings, typed dates, four contexts, compounds, geographic distinctions, counts and preservation passed. Prose review found no blocking issues.",
+    "scope_exception_clarified": true,
+    "validator_review": "Parent role_type_ids list handling verified. Frozen historical inventory uses pinned prior package roots so later sibling batches remain possible; mutation tests cover both future siblings and changes inside old roots.",
+    "independent_test_run": {
+      "test_count": 88,
+      "reported_seconds": 2.226,
+      "counts_not_additive": true
+    }
+  },
+  "counts": {
+    "catalogue_descriptions_unchanged": 665,
+    "catalogue_contexts_unchanged": 273,
+    "catalogue_sources_unchanged": 671,
+    "proposals": 7,
+    "source_scoped_contexts": 4,
+    "source_universes": 4,
+    "selected_title_occurrences": 7,
+    "selected_html_sources": 16,
+    "primary_title_sources": 4,
+    "context_wording_date_controls": 12,
+    "new_templates": 0
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 665,
+    "new_position_ids_allocated": false,
+    "population_applied": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  },
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "files": [
+    {
+      "path": "power-map/13-government-positions/diplomacy-review.2026-10-11/README.md",
+      "sha256": "e5569941831805ff5689070bbf9e20e89bbff5c1bf5ee530ba072090aab8fdd9",
+      "bytes": 9880
+    },
+    {
+      "path": "power-map/13-government-positions/diplomacy-review.2026-10-11/gaps.json",
+      "sha256": "875f35bef127d113c2b4cfc0380115cca78de7e71e10774e8142634439bbd827",
+      "bytes": 4345
+    },
+    {
+      "path": "power-map/13-government-positions/diplomacy-review.2026-10-11/preservation-baseline.json",
+      "sha256": "849d705d35eb999532711d395719a333edc7634d2aa08e180983f897f9863fba",
+      "bytes": 96766
+    },
+    {
+      "path": "power-map/13-government-positions/diplomacy-review.2026-10-11/recommendations.json",
+      "sha256": "f0a5788cf49f66f82de3d7df5cb24713f62c73619d9b2f7c2514569183404a2b",
+      "bytes": 18096
+    },
+    {
+      "path": "power-map/13-government-positions/diplomacy-review.2026-10-11/scope.json",
+      "sha256": "00ed930a58b3aabcdf772f0c4a808e63522a492010d32fdd1139b5ffd64c5602",
+      "bytes": 3534
+    },
+    {
+      "path": "power-map/13-government-positions/diplomacy-review.2026-10-11/source-universes.json",
+      "sha256": "e2f33409444e6f8c058329d924d9dd05b715790af5fad7c4c22815ee27215139",
+      "bytes": 7525
+    },
+    {
+      "path": "power-map/13-government-positions/diplomacy-review.2026-10-11/sources.json",
+      "sha256": "2c78e3e46b6f31dba02d94ca79f4ae117a4a633059672df6fdb7bb488d9b682f",
+      "bytes": 19112
+    },
+    {
+      "path": "power-map/13-government-positions/diplomacy-review.2026-10-11/test_research.py",
+      "sha256": "b74c6dc2794c0ce7d64735f64bfe9b80591838d657203b65c85c6fb1e625b264",
+      "bytes": 15790
+    },
+    {
+      "path": "power-map/13-government-positions/diplomacy-review.2026-10-11/validate_research.py",
+      "sha256": "347b7943ff129991e1d82be9be15376432c6f3ac85df4ddb3db30fe76ad4ed0b",
+      "bytes": 25023
+    }
+  ],
+  "preservation": {
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "dc3e6b35c5c780beab6e460d52ad1b37770924d69612e6e1ffc1bf2444974ea6"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "faefaeba78f34b0d54b9482f1b52ec6f9904db76f728d15c43a4c820d7ee05eb",
+      "bytes": 14751
+    },
+    "prior_package_files": 453,
+    "receipts": 30,
+    "recorded_receipt_file_references": 423,
+    "canonical_files": 5,
+    "earlier_packages_unchanged": true
+  },
+  "final_artifact_and_link_check": {
+    "status": "passed",
+    "artifact_files": 9,
+    "local_links": 68,
+    "receipt_excluded_from_own_hashes": true
+  },
+  "limitations": [
+    "No source binaries archived: hashes bind curated observations, not remote HTML editions.",
+    "Approval and application are separate; no population IDs allocated.",
+    "Head/deputy selections are not full mission or national staffing inventories.",
+    "Tests do not verify live external content, current occupancy, legal establishment or formal accreditation.",
+    "No canonical/database writes, holders, aliases, authority edges, outreach or MCP deployment."
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "editions": [
+    {
+      "id": "C2013C00347",
+      "name": "Legislative Instruments Act 2003",
+      "from": "2013-07-01",
+      "through": "2014-06-30",
+      "source_id": "CT-S1",
+      "selected_dates": [
+        "2014-02-06",
+        "2014-02-20",
+        "2014-02-21"
+      ]
+    },
+    {
+      "id": "C2019C00084",
+      "name": "Legislation Act 2003",
+      "from": "2019-02-24",
+      "through": null,
+      "source_id": "CT-S3",
+      "selected_dates": [
+        "2024-02-21",
+        "2024-04-01"
+      ],
+      "selection_limit": "Register shows C39 remains latest at observation; selected for 2024, not applied retrospectively to 2014."
+    },
+    {
+      "id": "C2023C00492",
+      "name": "EPBC Act 1999",
+      "from": "2023-12-15",
+      "through": "2024-10-13",
+      "source_id": "CT-S5",
+      "selected_dates": [
+        "2024-02-21",
+        "2024-04-01"
+      ]
+    }
+  ],
+  "facts_from_predecessor": {
+    "approval_printed": "2014-02-06",
+    "registration": "2014-02-20",
+    "metadata_effective_from": "2014-02-20",
+    "metadata_effective_through": "2024-03-31",
+    "metadata_repeal": "2024-04-01",
+    "metadata_repeal_basis": "s50 Legislation Act 2003"
+  },
+  "calculations": [
+    {
+      "id": "CT-C1",
+      "operation": "registration date + 1 day",
+      "inputs": [
+        "2014-02-20"
+      ],
+      "result": "2014-02-21",
+      "status": "conditional_plan_commencement_candidate",
+      "assumptions": [
+        "No later ministerially specified date under clause2.2",
+        "No contrary operative provision or other relevant legal event"
+      ],
+      "source_ids": [
+        "CL-S1",
+        "CL-S3",
+        "CL-S4",
+        "CT-S2"
+      ]
+    },
+    {
+      "id": "CT-C2",
+      "operation": "candidate commencement + 10 calendar years",
+      "inputs": [
+        "2014-02-21"
+      ],
+      "result": "2024-02-21",
+      "status": "conditional_ten_year_anniversary_not_adjudicated_expiry",
+      "assumptions": [
+        "CT-C1 holds",
+        "No earlier revocation/replacement or other legally relevant change"
+      ],
+      "source_ids": [
+        "CL-S3",
+        "CL-S6",
+        "CT-S6"
+      ]
+    },
+    {
+      "id": "CT-C3",
+      "operation": "first 1 April or 1 October on or after registration + 10 calendar years",
+      "inputs": [
+        "2014-02-20"
+      ],
+      "result": "2024-04-01",
+      "status": "generic_s50_formula_matches_register_repeal",
+      "assumptions": [
+        "No applicable exception, deferral, alignment, parliamentary continuation or earlier repeal"
+      ],
+      "source_ids": [
+        "CL-S1",
+        "CT-S4"
+      ]
+    }
+  ],
+  "reconciliation": {
+    "resolved": "The April2024 metadata is arithmetically consistent with registration-based s50 sunsetting. Historical s6(d) and s12 clarify the section46A bridge and next-day commencement mechanism.",
+    "unresolved": "Plan clause2.2 and EPBC s373 point conditionally to February2024 cessation, while department/metadata use end-March/April. No source reviewed establishes a later ministerial commencement date or otherwise resolves that difference.",
+    "no_extension_inference": "A later generic sunset date does not by itself prove the plan remained operative until then.",
+    "no_metadata_error_finding": true,
+    "definitive_plan_commencement_accepted": false,
+    "definitive_plan_expiry_accepted": false,
+    "whole_period_validity_accepted": false
+  },
+  "scope_limit": "This is legal-source research with explicit hypotheses, not a legal determination or implementation finding."
+}

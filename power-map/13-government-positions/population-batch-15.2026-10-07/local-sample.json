@@ -1,0 +1,472 @@
+{
+  "sample_id": "local-government-leadership-batch-11",
+  "observed_on": "2026-10-07",
+  "universe_status": "bounded_council_selection_not_exhaustive",
+  "selection_rule": "One analytical capital-city and regional-city council pair in each state and the Northern Territory, plus ACT combined-function context only. Up to three evidence-backed descriptions per council: elected head, unquantified councillor pool and administrative head. Not a council census, ABS classification, ward map or current-establishment count.",
+  "parent_jurisdiction_ids": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "NT",
+    "ACT"
+  ],
+  "national_completion_percentage": null,
+  "jurisdiction_completeness": "unknown",
+  "rows": [
+    {
+      "row_id": "lgs-0001",
+      "institution_key": "nsw_sydney",
+      "label": "City of Sydney",
+      "parent_jurisdiction_id": "NSW",
+      "scope_id": "NSW-SYDNEY",
+      "selection_class": "capital_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-east-sydney-elected",
+        "b11-east-sydney-ceo"
+      ],
+      "context_ids": [
+        "gpb-0229"
+      ],
+      "position_ids": [
+        "gpo-0417",
+        "gpo-0418",
+        "gpo-0419"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "The selected City of Sydney municipal scope is not the wider metropolitan Sydney area. Capital-city selection is analytical, not an ABS classification, authority edge or geographic boundary.",
+        "Published mayoral/councillor overlap is retained as unresolved scope, not distinct-person or seat arithmetic. No deputy, committee, ward or ordinary staff roles are added.",
+        "No page-effective dates, current establishment or canonical legal name are certified."
+      ]
+    },
+    {
+      "row_id": "lgs-0002",
+      "institution_key": "nsw_newcastle",
+      "label": "City of Newcastle",
+      "parent_jurisdiction_id": "NSW",
+      "scope_id": "NSW-NEWCASTLE",
+      "selection_class": "regional_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-east-newcastle-councillors",
+        "b11-east-newcastle-lord-mayor",
+        "b11-east-newcastle-about",
+        "b11-east-newcastle-leadership",
+        "b11-east-newcastle-organisation"
+      ],
+      "context_ids": [
+        "gpb-0230"
+      ],
+      "position_ids": [
+        "gpo-0420",
+        "gpo-0421",
+        "gpo-0422"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Newcastle LGA and City of Newcastle council scope are selected; Greater Newcastle metropolitan and Hunter regional contexts are not merged into it. Regional-city selection is analytical, not an ABS classification.",
+        "Ward lists, displayed councillor counts and election-effective wording are not adopted as permanent seats, capacity or valid-from dates. Mayoral/deputy overlap remains unresolved.",
+        "CEO and elected head are distinct role descriptions, not imported reporting or appointment edges. Deputies, committee roles, directors and linked organisation-chart PDF remain outside this pass."
+      ]
+    },
+    {
+      "row_id": "lgs-0003",
+      "institution_key": "vic_melbourne",
+      "label": "City of Melbourne",
+      "parent_jurisdiction_id": "VIC",
+      "scope_id": "VIC-MELBOURNE",
+      "selection_class": "capital_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-east-melbourne-home-attempt",
+        "b11-east-melbourne-directory",
+        "b11-east-melbourne-electoral"
+      ],
+      "context_ids": [
+        "gpb-0231"
+      ],
+      "position_ids": [
+        "gpo-0423",
+        "gpo-0424",
+        "gpo-0425"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Own council homepage returned HTTP 403. Readable official Victorian Government directory and Electoral Commission HTML supply bounded role labels; blocked material and PDFs are not evidence.",
+        "City of Melbourne is the selected municipal context; the sources use Melbourne City Council. These labels are not canonical legal-identity resolution and do not encompass Greater Melbourne. Capital-city selection is analytical.",
+        "The directory publishes CEO as an abbreviation, which is retained. Its 6 May 2026 update is not a current-occupancy certificate. Councillor counts, leadership-team composition, deputies and mayoral/pool overlap remain unmodelled."
+      ]
+    },
+    {
+      "row_id": "lgs-0004",
+      "institution_key": "vic_geelong",
+      "label": "City of Greater Geelong",
+      "parent_jurisdiction_id": "VIC",
+      "scope_id": "VIC-GEELONG",
+      "selection_class": "regional_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-east-geelong-home",
+        "b11-east-geelong-elected",
+        "b11-east-geelong-structure"
+      ],
+      "context_ids": [
+        "gpb-0232"
+      ],
+      "position_ids": [
+        "gpo-0426",
+        "gpo-0427",
+        "gpo-0428"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Selected council context is City of Greater Geelong, not an invented council for central Geelong alone. Regional-city class is a research selection, not an ABS or legal boundary classification.",
+        "The old council website redirects to the new council domain; no legal succession or name change is inferred from the URL. Elected-role page update is 27 April 2026, not office-validity evidence.",
+        "Mayor and deputy appear within councillor-labelled entries; the aggregate does not resolve overlap or use election counts as capacity. Wards, deputy, lower executives, statutory status and complete establishment remain future research."
+      ]
+    },
+    {
+      "row_id": "lgs-0005",
+      "institution_key": "qld_brisbane",
+      "label": "Brisbane City Council",
+      "parent_jurisdiction_id": "QLD",
+      "scope_id": "QLD-BRISBANE",
+      "selection_class": "capital_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-east-brisbane-home",
+        "b11-east-brisbane-about",
+        "b11-east-brisbane-governance",
+        "b11-east-brisbane-elected",
+        "b11-east-brisbane-management"
+      ],
+      "context_ids": [
+        "gpb-0233"
+      ],
+      "position_ids": [
+        "gpo-0429",
+        "gpo-0430",
+        "gpo-0431"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Brisbane City Council is the selected local scope, not all metropolitan Brisbane or South East Queensland. Capital-city selection is analytical, not an ABS boundary, legal type or authority relationship.",
+        "Published ward and councillor totals are excluded; no ward seats, permanent numbering, capacity or disjoint mayor/councillor count is inferred. Deputy, committee and cabinet roles remain outside scope.",
+        "The administrative page's reporting statement is not an authority edge. Group executives, service operators, powers, appointments, current occupancy and linked PDF content remain unmodelled."
+      ]
+    },
+    {
+      "row_id": "lgs-0006",
+      "institution_key": "qld_toowoomba",
+      "label": "Toowoomba Regional Council",
+      "parent_jurisdiction_id": "QLD",
+      "scope_id": "QLD-TOOWOOMBA",
+      "selection_class": "regional_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-east-toowoomba-home-attempt",
+        "b11-east-toowoomba-governance",
+        "b11-east-toowoomba-ceo",
+        "b11-east-toowoomba-council-attempt",
+        "b11-east-toowoomba-elected-attempt",
+        "b11-east-toowoomba-introducing-attempt",
+        "b11-east-toowoomba-rti",
+        "b11-east-toowoomba-meeting-attempt",
+        "b11-east-toowoomba-councillors-attempt",
+        "b11-east-toowoomba-zones"
+      ],
+      "context_ids": [
+        "gpb-0234"
+      ],
+      "position_ids": [
+        "gpo-0432",
+        "gpo-0433",
+        "gpo-0434"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Several official homepage, elected-directory and meeting routes returned HTTP 403; readable CEO and councillor-engagement HTML provide adopted role labels. Search excerpts and blocked pages do not supply evidence.",
+        "Toowoomba Regional Council is the selected local scope, not the historical Toowoomba City Council or an inferred collection of successor councils. Regional-city class is analytical, not an ABS classification.",
+        "Rotating engagement zones are not electoral wards or permanent seats. Mayoral/deputy overlap, pool capacity, electoral geography, deputies and lower general managers remain unresolved or outside the bounded pass.",
+        "No page-update dates established. No appointments, holder records, legal powers, reporting edges or current establishment certified; information-request forms and directions were not acted on."
+      ]
+    },
+    {
+      "row_id": "lgs-0007",
+      "institution_key": "wa_perth",
+      "label": "City of Perth",
+      "parent_jurisdiction_id": "WA",
+      "scope_id": "WA-PERTH",
+      "selection_class": "capital_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-south-perth-elected",
+        "b11-south-perth-executive"
+      ],
+      "context_ids": [
+        "gpb-0235"
+      ],
+      "position_ids": [
+        "gpo-0435",
+        "gpo-0436",
+        "gpo-0437"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Bounded analytical capital-city selection, not an ABS classification or council census. Geographic scope containment is not an authority relationship.",
+        "Deputies, ward/seat identity, lower administration and legal establishment remain unpopulated; source pages do not certify current occupancy."
+      ]
+    },
+    {
+      "row_id": "lgs-0008",
+      "institution_key": "wa_geraldton",
+      "label": "City of Greater Geraldton",
+      "parent_jurisdiction_id": "WA",
+      "scope_id": "WA-GERALDTON",
+      "selection_class": "regional_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-south-geraldton-elected-attempt",
+        "b11-south-geraldton-elected",
+        "b11-south-geraldton-returns"
+      ],
+      "context_ids": [
+        "gpb-0236"
+      ],
+      "position_ids": [
+        "gpo-0438",
+        "gpo-0439",
+        "gpo-0440"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Analytical regional-city selection, not an ABS/geospatial boundary or complete local-government universe.",
+        "Non-www role route failed; www role page and dated 2025/26 position register were readable. Deputies, wards and establishment capacity remain unresolved."
+      ]
+    },
+    {
+      "row_id": "lgs-0009",
+      "institution_key": "sa_adelaide",
+      "label": "City of Adelaide",
+      "parent_jurisdiction_id": "SA",
+      "scope_id": "SA-ADELAIDE",
+      "selection_class": "capital_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-south-adelaide-elected-attempt",
+        "b11-south-adelaide-panel-minutes",
+        "b11-south-adelaide-panel-roles",
+        "b11-south-sa-council-list",
+        "b11-south-adelaide-lga-profile-attempt"
+      ],
+      "context_ids": [
+        "gpb-0237"
+      ],
+      "position_ids": [
+        "gpo-0441",
+        "gpo-0442",
+        "gpo-0443"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Main elected-members page was blocked and LGA individual profile unavailable. Official committee HTML confirms role labels only, not a full council register.",
+        "Administrative evidence is dated 2025-09-01. Ward/area variants, deputies, council-body legal identity and current establishment remain unverified; committee capacities are not extra jobs.",
+        "Capital-city selection is analytical, not an ABS classification or hierarchy of governmental authority."
+      ]
+    },
+    {
+      "row_id": "lgs-0010",
+      "institution_key": "sa_mount_gambier",
+      "label": "City of Mount Gambier",
+      "parent_jurisdiction_id": "SA",
+      "scope_id": "SA-MOUNT-GAMBIER",
+      "selection_class": "regional_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-south-sa-council-list",
+        "b11-south-mount-gambier-home-attempt",
+        "b11-south-mount-gambier-news-attempt",
+        "b11-south-mount-gambier-lga-profile-attempt",
+        "b11-south-mount-gambier-lclga-attempt",
+        "b11-south-mount-gambier-election-index",
+        "b11-south-mount-gambier-election-2018",
+        "b11-south-mount-gambier-recount-2023",
+        "b11-south-mount-gambier-governor-program"
+      ],
+      "context_ids": [
+        "gpb-0238"
+      ],
+      "position_ids": [
+        "gpo-0444",
+        "gpo-0445",
+        "gpo-0446"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Council pages returned verification interstitials, LGA profile was unavailable and regional-association route failed. Readable Governor's public program supplies Mayor and Chief Executive Officer labels, not council personnel certification.",
+        "Mayor and administrative head evidence is explicitly dated 2025-04-07; Area Councillor description comes from a 2023 recount. Neither establishes current existence, continuity or present establishment. The 2018 election page is historical context only; no historical vacancy, seat count, attendance or holder relationship adopted.",
+        "Regional-city selection is analytical. Council scope is not equated with the parliamentary electorate, District Council of Grant or other nearby councils; legal/geospatial identity remains provisional."
+      ]
+    },
+    {
+      "row_id": "lgs-0011",
+      "institution_key": "tas_hobart",
+      "label": "City of Hobart",
+      "parent_jurisdiction_id": "TAS",
+      "scope_id": "TAS-HOBART",
+      "selection_class": "capital_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-south-hobart-current-members-attempt",
+        "b11-south-hobart-elected-attempt",
+        "b11-south-hobart-committees-attempt",
+        "b11-south-hobart-lord-mayor-role-attempt",
+        "b11-south-hobart-structure",
+        "b11-south-hobart-elections",
+        "b11-south-hobart-lord-mayor-message"
+      ],
+      "context_ids": [
+        "gpb-0239"
+      ],
+      "position_ids": [
+        "gpo-0447",
+        "gpo-0448",
+        "gpo-0449"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Elected-member and committee routes were inaccessible; no unseen Alderman or other alternate title was adopted. July 2026 message and readable election/structure HTML support only the selected role descriptions.",
+        "The election page discusses October 2026 reform and future election arrangements; no before/after seat number or current membership is inferred. Deputies and legal General Manager/CEO equivalence remain outside scope.",
+        "Capital-city classification and state containment are analytical scope labels, not authority or exact geospatial findings."
+      ]
+    },
+    {
+      "row_id": "lgs-0012",
+      "institution_key": "tas_launceston",
+      "label": "City of Launceston",
+      "parent_jurisdiction_id": "TAS",
+      "scope_id": "TAS-LAUNCESTON",
+      "selection_class": "regional_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-south-launceston-about",
+        "b11-south-launceston-structure-attempt",
+        "b11-south-launceston-executive",
+        "b11-south-launceston-members"
+      ],
+      "context_ids": [
+        "gpb-0240"
+      ],
+      "position_ids": [
+        "gpo-0450",
+        "gpo-0451",
+        "gpo-0452"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Organisational-structure route failed but direct Executive Leadership Team HTML was readable. No chart or PDF inspected.",
+        "Mayor and councillor descriptions overlap explicitly; they are not additive people or seats. Deputies, general-manager legal equivalence, individual seats and lower administration remain unpopulated.",
+        "Regional-city selection is analytical, not an ABS category or a complete state/local-government universe."
+      ]
+    },
+    {
+      "row_id": "lgs-0013",
+      "institution_key": "nt_darwin",
+      "label": "City of Darwin",
+      "parent_jurisdiction_id": "NT",
+      "scope_id": "NT-DARWIN",
+      "selection_class": "capital_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-territories-nt-councils",
+        "b11-territories-darwin-elected",
+        "b11-territories-darwin-structure"
+      ],
+      "context_ids": [
+        "gpb-0241"
+      ],
+      "position_ids": [
+        "gpo-0453",
+        "gpo-0454",
+        "gpo-0455"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Capital-city sample is an analyst's selection, not an official statistical classification or a proxy for all Darwin metropolitan councils.",
+        "Ward descriptions and elected-member counts remain source context, not permanent numbered seats, aggregate capacity or occupancy. Deputy Lord Mayor and geographically scoped roles need separate reconciliation.",
+        "Committee leadership, hub managers, ordinary staff, powers and canonical council identity remain unpopulated."
+      ]
+    },
+    {
+      "row_id": "lgs-0014",
+      "institution_key": "nt_alice_springs",
+      "label": "Alice Springs Town Council",
+      "parent_jurisdiction_id": "NT",
+      "scope_id": "NT-ALICE-SPRINGS",
+      "selection_class": "regional_city",
+      "disposition": "full_sample",
+      "source_ids": [
+        "b11-territories-nt-councils",
+        "b11-territories-alice-old-ceo-attempt",
+        "b11-territories-alice-elected",
+        "b11-territories-alice-acting-context",
+        "b11-territories-alice-ceo-release",
+        "b11-territories-alice-about"
+      ],
+      "context_ids": [
+        "gpb-0242"
+      ],
+      "position_ids": [
+        "gpo-0456",
+        "gpo-0457",
+        "gpo-0458"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Source-linked analytical selection; provisional council context and separate geographic research scope. No legal identity or authority edge certified.",
+      "gaps": [
+        "Regional-city is an analytical sampling label. NT Government lists Alice Springs among municipal/shire council routes; the sample does not relabel it as an NT regional-council legal category.",
+        "Management HTML publishes Acting Chief Executive Officer; the unqualified underlying label comes from a separate 13 March 2026 release. No incumbent, completed transition, filled status or separate acting job is inferred.",
+        "Old CEO route failed. Profile counts, deputy overlap, complete council-seat establishment, committee roles and ordinary staff remain unresolved."
+      ]
+    },
+    {
+      "row_id": "lgs-0015",
+      "institution_key": "act_combined",
+      "label": "ACT combined territory and local-government arrangements",
+      "parent_jurisdiction_id": "ACT",
+      "scope_id": null,
+      "selection_class": "combined_territory_route",
+      "disposition": "context_only",
+      "source_ids": [
+        "b11-territories-act-levels-factsheet",
+        "b11-territories-act-levels-explainer"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Combined-function context only; no local council, mayor, councillor pool, administrative head or local scope minted.",
+      "gaps": [
+        "Official Assembly educational HTML describes combined territory/local functions rather than a parallel local council. This row is context_only, not a failed council search or an absent-position claim inferred from silence.",
+        "No ACT local scope, council body, mayor, councillor pool or council CEO is created. Existing ACT territory positions and coverage remain unchanged.",
+        "Mapping specific municipal functions to existing ACT institutions requires later evidence-backed work; this row is not a complete account of service delivery or legal powers."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    "site.aofm.gov.au Australian Office Financial Management2024 2035 syndicated bond issue results",
+    "site.anao.gov.au Inland Rail2024 procurement contract delivery ARTC audit",
+    "\"green\" \"4 June2024\" \"7 June\" syndication [aofm.gov.au]",
+    "\"Green Bond\" \"Allocation\" \"2025\" [aofm.gov.au]",
+    "\"4.25\" \"2034\" \"syndication\" \"June2024\" [aofm.gov.au]",
+    "\"June2034\" \"syndication\" \"results\" [aofm.gov.au]",
+    "\"green bond\" \"2025\" \"allocation\" \"5.4\" [ministers.treasury.gov.au,treasury.gov.au]",
+    "\"green bond\" \"6,968.9\" [aofm.gov.au]"
+  ],
+  "coverage": "Two initial candidate searches followed by six targeted searches; official AOFM issuer/program and Treasury announcement read. ANAO alternative not selected; unrelated snippets not used. Detailed PDF/Word framework and allocation documents remain unread, and no numerical claim from search snippets is accepted.",
+  "web_technical_failures": [
+    {
+      "url": "https://www.aofm.gov.au/securities/green-treasury-bonds",
+      "result": "Web tool not accessible; no HTTP denial status; official linked program URL used instead."
+    },
+    {
+      "url": "https://www.aofm.gov.au/sites/default/files/2024-03-18/Green%20Bond%20Framework_WEB_2024_0.pdf",
+      "result": "Web reader400 content length too large15294128; later find repeated same size failure; no document body read."
+    },
+    {
+      "url": "https://www.aofm.gov.au/media/1256",
+      "result": "Web reader400 content length too large24037785."
+    },
+    {
+      "url": "https://www.aofm.gov.au/sites/default/files/2025-05-02/2025%20Australian%20Government%20Green%20Treasury%20Bond%20Allocation%20and%20Impact%20Report_0.pdf",
+      "result": "Indexed official PDF find also failed400 size limit; no full-text verification."
+    },
+    {
+      "url": "https://www.aofm.gov.au/sites/default/files/2024-03-18/Green%20Bond%20Framework_WEB_Rev.docx",
+      "result": "Web reader400 unsupported DOCX type; ordinary linked-format download then timed out."
+    },
+    {
+      "url": "https://www.aofm.gov.au/media/1257",
+      "result": "Web reader400 OK (format handling failure); ordinary linked-format download then timed out."
+    },
+    {
+      "url": "https://www.aofm.gov.au/sites/default/files/2025-05-02/ISS%20Corporate%20Solutions%202025%20Impact%20Report%20Review.pdf",
+      "result": "Web reader400 timeout; no direct download or retry."
+    }
+  ],
+  "download_attempts": [
+    {
+      "url": "https://www.aofm.gov.au/sites/default/files/2024-03-18/Green%20Bond%20Framework_WEB_2024_0.pdf",
+      "started_at": "2026-11-03T09:50:54.572229+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T09:51:35.285281+00:00"
+    },
+    {
+      "url": "https://www.aofm.gov.au/media/1256",
+      "started_at": "2026-11-03T09:51:35.286477+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T09:52:15.793632+00:00"
+    },
+    {
+      "url": "https://www.aofm.gov.au/investors/wholesale-investors/investor-insights/inaugural-green-treasury-bond-syndication",
+      "started_at": "2026-11-03T09:52:15.793983+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T09:52:56.605334+00:00"
+    },
+    {
+      "url": "https://www.aofm.gov.au/securities/green-bond-program",
+      "started_at": "2026-11-03T09:52:56.606540+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T09:53:37.016408+00:00"
+    },
+    {
+      "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/australia-issues-inaugural-7-billion-green-bond",
+      "started_at": "2026-11-03T09:53:37.017690+00:00",
+      "status": 200,
+      "final_url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/australia-issues-inaugural-7-billion-green-bond",
+      "content_type": "text/html; charset=UTF-8",
+      "path": "/tmp/maw-green-bond-20261103/announcement.html",
+      "bytes": 18230,
+      "sha256": "85d19dbe368a5544e04d1a181c70daeae925b59544052b1a8632f2ca2f9d7ae1",
+      "completed_at": "2026-11-03T09:53:38.082933+00:00"
+    },
+    {
+      "url": "https://www.aofm.gov.au/sites/default/files/2024-03-18/Green%20Bond%20Framework_WEB_Rev.docx",
+      "started_at": "2026-11-03T09:52:41.184487+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T09:53:22.204400+00:00"
+    },
+    {
+      "url": "https://www.aofm.gov.au/media/1257",
+      "started_at": "2026-11-03T09:53:22.206997+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T09:54:02.699623+00:00"
+    }
+  ],
+  "successful_downloads": 1,
+  "failed_downloads": 6,
+  "new_access_denials": [],
+  "denied_sources_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "stop": "No further retries of failed AOFM document/byte routes without a concrete new legitimate basis; all processes completed, no partial source captures claimed."
+}

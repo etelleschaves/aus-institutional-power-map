@@ -1,0 +1,116 @@
+{
+  "record_type": "Assistant transcription of selected rendered observations; hashes of this record do not authenticate server responses.",
+  "observations": [
+    {
+      "id": "register-detail",
+      "url": "https://planning-schemes.app.planning.vic.gov.au/All%20schemes/amendments/C376melb?schemeCode=melb",
+      "observed_at": "2026-11-03T08:48:44.870Z",
+      "method": "Rendered browser body text and accessibility tree; selected fields transcribed below. No raw HTML or full-page screenshot archived.",
+      "fields": {
+        "amendment": "C376melb",
+        "scheme": "Melbourne",
+        "status": "Approval Under Consideration",
+        "last_updated": "Friday 15 August 2025",
+        "outcome": "Pending",
+        "gazettal": "Heading present, no date or notice displayed",
+        "planning_authority": "Melbourne City Council",
+        "decision": "Adopted",
+        "decision_date": "Monday 28 July 2025",
+        "exhibition_start": "Tuesday 28 February 2023",
+        "submissions_due": "Sunday 16 April 2023",
+        "exhibition_end": "Sunday 16 April 2023",
+        "panel_requested": "Wednesday 29 May 2024",
+        "panel_appointed": "Tuesday 04 June 2024"
+      },
+      "limitation": "Observed display, not underlying timestamp interpretation, complete register export or confirmation of actual legal events. Description explicitly concerns a proposed amendment."
+    },
+    {
+      "id": "gazette-exact-search",
+      "url": "https://www.gazette.vic.gov.au/gazette_bin/search_gateway.cfm?bct=home%7Crecentgazettes%7Csearchgazettes",
+      "observed_at": "2026-11-03T08:49:52.940Z",
+      "method": "Public basic search UI, no date/type filters set; rendered result text and query field checked.",
+      "query": "C376melb",
+      "result_count": 1,
+      "displayed_range": [
+        1,
+        1
+      ],
+      "page": 1,
+      "pages": 1,
+      "results": [
+        {
+          "gazette": "G9",
+          "date": "2023-03-02",
+          "pdf_page": 12,
+          "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023G009.pdf#page=12"
+        }
+      ],
+      "limitation": "Index result coverage does not prove that every notice or variant is indexed."
+    },
+    {
+      "id": "gazette-broad-search",
+      "url": "https://www.gazette.vic.gov.au/gazette_bin/search_gateway.cfm?bct=home%7Crecentgazettes%7Csearchgazettes",
+      "observed_at": "2026-11-03T08:50:27.659Z",
+      "method": "Public basic search UI, no date/type filters set; first result-page accessibility inventory and first six table rows read.",
+      "query": "C376",
+      "result_count": 74,
+      "displayed_range": [
+        1,
+        50
+      ],
+      "page": 1,
+      "pages": 2,
+      "second_page_read": false,
+      "first_six_results": [
+        {
+          "gazette": "S548",
+          "date": "2025-10-08",
+          "pdf_page": 1,
+          "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2025/GG2025S548.pdf#page=1"
+        },
+        {
+          "gazette": "S514",
+          "date": "2023-09-28",
+          "pdf_page": 1,
+          "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023S514.pdf#page=1"
+        },
+        {
+          "gazette": "G22",
+          "date": "2023-06-01",
+          "pdf_page": 18,
+          "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023G022.pdf#page=18"
+        },
+        {
+          "gazette": "G22",
+          "date": "2023-06-01",
+          "pdf_page": 21,
+          "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023G022.pdf#page=21"
+        },
+        {
+          "gazette": "G9",
+          "date": "2023-03-02",
+          "pdf_page": 12,
+          "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023G009.pdf#page=12"
+        },
+        {
+          "gazette": "G9",
+          "date": "2023-03-02",
+          "pdf_page": 13,
+          "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023G009.pdf#page=13"
+        }
+      ],
+      "limitation": "Remaining first-page entries were dated 2021 or earlier; their PDFs were not read. Page two was not read. No assertion of exhaustive corpus coverage or proven absence."
+    }
+  ],
+  "register_search": {
+    "query": "C376melb",
+    "url": "https://planning-schemes.app.planning.vic.gov.au/All%20schemes/amendments?sortKey=lastUpdated&sortOrder=desc&q=C376melb",
+    "results_reported": 75,
+    "range_read": [
+      1,
+      20
+    ],
+    "exact_match_opened": "https://planning-schemes.app.planning.vic.gov.au/All%20schemes/amendments/C376melb?schemeCode=melb",
+    "limit": "Search is broader than an exact identifier match; only C376melb detail assessed."
+  }
+}

@@ -1,0 +1,1654 @@
+{
+  "schema_version": "0.1.0",
+  "kind": "local_decision_case",
+  "canonical_record": false,
+  "case_id": "local:case:yfys-2021",
+  "title": "2021 superannuation performance test",
+  "recorded_on": "2026-10-05",
+  "scope": {
+    "jurisdiction": "AU-COMMONWEALTH",
+    "subject": "Selected requests, enacted design and regulator-reported implementation",
+    "decision_window": {
+      "start": "2021-04-28",
+      "end": "2021-08-31"
+    },
+    "included": [
+      "Four submissions and five component requests",
+      "2021 enacted instruments",
+      "September 2021 notice follow-up reported in June 2022"
+    ],
+    "excluded": [
+      "2026 reform positions",
+      "Complete consultation coverage",
+      "Private access and causal influence",
+      "Current law, recipient census and welfare effects"
+    ]
+  },
+  "controls": {
+    "canonical_promotion_allowed": false,
+    "staging_import_allowed": false,
+    "mcp_deployment": false,
+    "independent_human_signoff": false,
+    "phase4_exit_passed": false
+  },
+  "inputs": [
+    {
+      "id": "yfys_ledger",
+      "path": "power-map/11-institutional-explanations/evidence-sprint.2026-10-05/yfys-findings.json",
+      "sha256": "e6ef27619085e98ade8e97bd832f3d34719deccb809f198fbe71a06da636a0b2",
+      "purpose": "Frozen research input; not source-byte retention or new canonical approval"
+    },
+    {
+      "id": "yfys_brief",
+      "path": "power-map/11-institutional-explanations/evidence-sprint.2026-10-05/YFYS_research_brief.md",
+      "sha256": "005f2a53ede17e2c98fdc7c7ffb6e8585d703cfcb0fc28abaeedd64f0a83c862",
+      "purpose": "Frozen research input; not source-byte retention or new canonical approval"
+    },
+    {
+      "id": "bindings",
+      "path": "power-map/11-institutional-explanations/research-exercise.2026-10-05/evidence-bindings.json",
+      "sha256": "84e8acfb488b0f09245227b3633d1ebf84297f791dfde72afd97d9b8217163c2",
+      "purpose": "Frozen research input; not source-byte retention or new canonical approval"
+    }
+  ],
+  "canonical_references": [
+    {
+      "id": "ent-2e153f69643e5b7fb74d3003ae151f5b",
+      "kind": "entity",
+      "input_id": "bindings",
+      "pointer": "/canonical_records/entities/0",
+      "usage": "reference_only"
+    },
+    {
+      "id": "ent-2fce6be6cb3557e0b5e94ebe91d9c61c",
+      "kind": "entity",
+      "input_id": "bindings",
+      "pointer": "/canonical_records/entities/1",
+      "usage": "reference_only"
+    },
+    {
+      "id": "ent-dad0fdc1ef2857a283d2f39b671e6b75",
+      "kind": "entity",
+      "input_id": "bindings",
+      "pointer": "/canonical_records/entities/2",
+      "usage": "reference_only"
+    }
+  ],
+  "sources": [
+    {
+      "id": "SCA",
+      "title": "Super Consumers Australia submission",
+      "role": "primary_evidence",
+      "temporal_use": "decision_period",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/sources/0"
+      },
+      "metadata": {
+        "id": "SCA",
+        "url": "https://treasury.gov.au/sites/default/files/2021-08/c2021-162375_super_consumers_australia.pdf",
+        "document_date": "2021-05",
+        "date_precision": "month",
+        "pdf_pages": 18,
+        "selected_pages": [
+          9,
+          10,
+          11
+        ],
+        "mode": "reference_only",
+        "text_inspected": true,
+        "visual_check_completed": false,
+        "accessed_on": "2026-10-05"
+      },
+      "asset_path": null,
+      "dates": [
+        {
+          "value": "2021-05",
+          "precision": "month",
+          "role": "document_date",
+          "source_id": "SCA",
+          "basis": "Source ledger document_date; not a submission receipt date"
+        }
+      ],
+      "availability_at_decision_end": "not_established"
+    },
+    {
+      "id": "ASFA",
+      "title": "ASFA submission",
+      "role": "primary_evidence",
+      "temporal_use": "decision_period",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/sources/1"
+      },
+      "metadata": {
+        "id": "ASFA",
+        "url": "https://treasury.gov.au/sites/default/files/2021-08/c2021-162375_asfa.pdf",
+        "document_date": "2021-05-25",
+        "date_precision": "day",
+        "pdf_pages": 14,
+        "selected_pages": [
+          5
+        ],
+        "printed_pages": [
+          2
+        ],
+        "mode": "reference_only",
+        "text_inspected": true,
+        "visual_check_completed": false,
+        "accessed_on": "2026-10-05"
+      },
+      "asset_path": null,
+      "dates": [
+        {
+          "value": "2021-05-25",
+          "precision": "day",
+          "role": "document_date",
+          "source_id": "ASFA",
+          "basis": "Source ledger document_date; not a submission receipt date"
+        }
+      ],
+      "availability_at_decision_end": "not_established"
+    },
+    {
+      "id": "ACTU",
+      "title": "ACTU submission",
+      "role": "primary_evidence",
+      "temporal_use": "decision_period",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/sources/2"
+      },
+      "metadata": {
+        "id": "ACTU",
+        "url": "https://treasury.gov.au/sites/default/files/2021-08/c2021-162375_actu.pdf",
+        "document_date": "2021-05-25",
+        "date_precision": "day",
+        "pdf_pages": 3,
+        "selected_pages": [
+          2
+        ],
+        "mode": "reference_only",
+        "text_inspected": true,
+        "visual_check_completed": false,
+        "accessed_on": "2026-10-05"
+      },
+      "asset_path": null,
+      "dates": [
+        {
+          "value": "2021-05-25",
+          "precision": "day",
+          "role": "document_date",
+          "source_id": "ACTU",
+          "basis": "Source ledger document_date; not a submission receipt date"
+        }
+      ],
+      "availability_at_decision_end": "not_established"
+    },
+    {
+      "id": "CONEXUS",
+      "title": "Conexus Institute submission",
+      "role": "primary_evidence",
+      "temporal_use": "decision_period",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/sources/3"
+      },
+      "metadata": {
+        "id": "CONEXUS",
+        "url": "https://treasury.gov.au/sites/default/files/2021-08/c2021-162375_the_conexus_institute.pdf",
+        "document_date": "2021-05-25",
+        "date_precision": "day",
+        "pdf_pages": 23,
+        "selected_pages": [
+          11
+        ],
+        "mode": "reference_only",
+        "text_inspected": true,
+        "visual_check_completed": false,
+        "accessed_on": "2026-10-05"
+      },
+      "asset_path": null,
+      "dates": [
+        {
+          "value": "2021-05-25",
+          "precision": "day",
+          "role": "document_date",
+          "source_id": "CONEXUS",
+          "basis": "Source ledger document_date; not a submission receipt date"
+        }
+      ],
+      "availability_at_decision_end": "not_established"
+    },
+    {
+      "id": "ACT",
+      "title": "2021 YFYS Act",
+      "role": "primary_evidence",
+      "temporal_use": "decision_period",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/sources/4"
+      },
+      "metadata": {
+        "id": "ACT",
+        "path": "../../system/data/raw/src-yfys-act-2021/2026/09/f6/f6ecfd6fc236243c5ab11a1ae717292e7dfba5d9f45bc21562508f0eb075dde5.pdf",
+        "sha256": "f6ecfd6fc236243c5ab11a1ae717292e7dfba5d9f45bc21562508f0eb075dde5",
+        "mode": "existing_unchanged_archive",
+        "text_inspected": true,
+        "pages_visually_checked": [
+          21,
+          24,
+          26,
+          32
+        ],
+        "inspection_date": "2026-10-05"
+      },
+      "asset_path": "power-map/system/data/raw/src-yfys-act-2021/2026/09/f6/f6ecfd6fc236243c5ab11a1ae717292e7dfba5d9f45bc21562508f0eb075dde5.pdf",
+      "dates": [],
+      "availability_at_decision_end": "not_established"
+    },
+    {
+      "id": "REG",
+      "title": "2021 made underperformance regulations",
+      "role": "primary_evidence",
+      "temporal_use": "decision_period",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/sources/5"
+      },
+      "metadata": {
+        "id": "REG",
+        "path": "../../system/data/raw/src-yfys-underperformance-regulations-2021/2026/09/76/761e6e4af54d858ed0677316687a19c37cd05dc0f23d11b21a1cd3002595b552.pdf",
+        "sha256": "761e6e4af54d858ed0677316687a19c37cd05dc0f23d11b21a1cd3002595b552",
+        "mode": "existing_unchanged_archive",
+        "text_inspected": true,
+        "pages_visually_checked": [
+          9,
+          15,
+          16
+        ],
+        "inspection_date": "2026-10-05"
+      },
+      "asset_path": "power-map/system/data/raw/src-yfys-underperformance-regulations-2021/2026/09/76/761e6e4af54d858ed0677316687a19c37cd05dc0f23d11b21a1cd3002595b552.pdf",
+      "dates": [],
+      "availability_at_decision_end": "not_established"
+    },
+    {
+      "id": "ASIC729",
+      "title": "ASIC Report 729",
+      "role": "primary_evidence",
+      "temporal_use": "retrospective",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/sources/6"
+      },
+      "metadata": {
+        "id": "ASIC729",
+        "url": "https://download.asic.gov.au/media/k1chrsc4/rep729-published-24-june-2022.pdf",
+        "publication_date": "2022-06-24",
+        "publication_date_source": "https://www.asic.gov.au/regulatory-resources/find-a-document/reports/rep-729-review-of-trustee-communications-about-the-mysuper-performance-test/",
+        "pdf_pages": 22,
+        "selected_pages": [
+          2,
+          6,
+          13,
+          14,
+          15,
+          20
+        ],
+        "mode": "reference_only",
+        "text_inspected": true,
+        "visual_check_completed": false,
+        "accessed_on": "2026-10-05"
+      },
+      "asset_path": null,
+      "dates": [
+        {
+          "value": "2022-06-24",
+          "precision": "day",
+          "role": "publication_date",
+          "source_id": "ASIC729",
+          "basis": "Source ledger publication_date; not a submission receipt date"
+        }
+      ],
+      "availability_at_decision_end": "published_after_cutoff"
+    }
+  ],
+  "actors": [
+    {
+      "id": "sca",
+      "label": "Super Consumers Australia",
+      "kind": "organisation",
+      "role": "Selected submission author",
+      "canonical_ref": null,
+      "evidence": [
+        {
+          "source_id": "SCA",
+          "locators": [
+            "Author attribution and request passages listed in the records"
+          ],
+          "role": "support"
+        }
+      ],
+      "limit": "Source label only; no new canonical identity or whole-organisation policy label."
+    },
+    {
+      "id": "asfa",
+      "label": "ASFA",
+      "kind": "organisation",
+      "role": "Selected submission author",
+      "canonical_ref": null,
+      "evidence": [
+        {
+          "source_id": "ASFA",
+          "locators": [
+            "Author attribution and request passages listed in the records"
+          ],
+          "role": "support"
+        }
+      ],
+      "limit": "Source label only; no new canonical identity or whole-organisation policy label."
+    },
+    {
+      "id": "actu",
+      "label": "ACTU",
+      "kind": "organisation",
+      "role": "Selected submission author",
+      "canonical_ref": null,
+      "evidence": [
+        {
+          "source_id": "ACTU",
+          "locators": [
+            "Author attribution and request passages listed in the records"
+          ],
+          "role": "support"
+        }
+      ],
+      "limit": "Source label only; no new canonical identity or whole-organisation policy label."
+    },
+    {
+      "id": "conexus",
+      "label": "Conexus Institute",
+      "kind": "organisation",
+      "role": "Selected submission author",
+      "canonical_ref": null,
+      "evidence": [
+        {
+          "source_id": "CONEXUS",
+          "locators": [
+            "Author attribution and request passages listed in the records"
+          ],
+          "role": "support"
+        }
+      ],
+      "limit": "Source label only; no new canonical identity or whole-organisation policy label."
+    },
+    {
+      "id": "apra",
+      "label": "Australian Prudential Regulation Authority",
+      "kind": "organisation",
+      "role": "Statutory performance assessment",
+      "canonical_ref": "ent-2fce6be6cb3557e0b5e94ebe91d9c61c",
+      "evidence": [
+        {
+          "source_id": "ACT",
+          "locators": [
+            "s60C, PDF p21"
+          ],
+          "role": "support"
+        }
+      ],
+      "limit": "Duties do not establish internal delegations or influence."
+    },
+    {
+      "id": "asic",
+      "label": "ASIC",
+      "kind": "organisation",
+      "role": "Notice-timing role and retrospective communications review",
+      "canonical_ref": null,
+      "evidence": [
+        {
+          "source_id": "ACT",
+          "locators": [
+            "s60E, PDF pp24–25"
+          ],
+          "role": "support"
+        },
+        {
+          "source_id": "ASIC729",
+          "locators": [
+            "PDF pp6, 13–15 and 20"
+          ],
+          "role": "support"
+        }
+      ],
+      "limit": "Source-labelled role; no new canonical assignment."
+    },
+    {
+      "id": "statutory_trustees",
+      "label": "Trustees subject to statutory failure consequences",
+      "kind": "collective",
+      "role": "Conditional notice and consecutive-failure duties under Part 6A",
+      "canonical_ref": null,
+      "evidence": [
+        {
+          "source_id": "ACT",
+          "locators": [
+            "s60E, PDF pp24–25",
+            "s60F, PDF p26"
+          ],
+          "role": "support"
+        }
+      ],
+      "limit": "Legal obligor category, not ASIC's later review sample or evidence that any specific trustee breached a duty."
+    },
+    {
+      "id": "trustees",
+      "label": "Trustees in ASIC's review",
+      "kind": "collective",
+      "role": "Aggregated reported notice and website actions",
+      "canonical_ref": null,
+      "evidence": [
+        {
+          "source_id": "ASIC729",
+          "locators": [
+            "PDF pp6, 13–15 and 20"
+          ],
+          "role": "support"
+        }
+      ],
+      "limit": "Aggregate sample, not a list of identified organisations or individual trustees."
+    }
+  ],
+  "mechanisms": [
+    {
+      "id": "consultation",
+      "label": "Public submission",
+      "record_ids": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Y4",
+        "Y5"
+      ],
+      "limit": "Documented participation is not privileged access or influence."
+    },
+    {
+      "id": "assessment",
+      "label": "Statutory assessment and defined scope",
+      "record_ids": [
+        "authority",
+        "Y1-rule",
+        "Y3-rule",
+        "Y4-rule",
+        "Y5-rule"
+      ],
+      "limit": "Rules and outputs are not welfare effects."
+    },
+    {
+      "id": "disclosure",
+      "label": "Failure notification and disclosure",
+      "record_ids": [
+        "authority",
+        "Y2-rule",
+        "Y6",
+        "Y7"
+      ],
+      "limit": "Duties and regulator-reported actions remain distinct."
+    },
+    {
+      "id": "restriction",
+      "label": "Consecutive-failure restriction",
+      "record_ids": [
+        "Y2-rule"
+      ],
+      "limit": "A first failure alone does not establish the restriction was triggered."
+    },
+    {
+      "id": "followup",
+      "label": "Regulatory communications follow-up",
+      "record_ids": [
+        "Y6",
+        "Y7"
+      ],
+      "limit": "Reported action does not prove universal receipt or benefit."
+    }
+  ],
+  "records": [
+    {
+      "id": "authority",
+      "kind": "authority_framework",
+      "statement": "The Act supplies APRA assessment duties and a notice-timing role for ASIC; regulations supply operational rules.",
+      "actor_ids": [
+        "apra",
+        "asic"
+      ],
+      "mechanism_ids": [
+        "assessment",
+        "disclosure"
+      ],
+      "dates": [],
+      "evidence": [
+        {
+          "source_id": "ACT",
+          "locators": [
+            "s60C, PDF p21",
+            "s60E, PDF pp24–25"
+          ],
+          "role": "support"
+        },
+        {
+          "source_id": "REG",
+          "locators": [
+            "9AB.10, PDF pp15–16"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [
+        "delegations"
+      ],
+      "limits": [
+        "Formal duties do not prove internal delegation, private bargaining or actual delivery."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/questions/0"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y1",
+      "kind": "request",
+      "statement": "No delay to MySuper testing from 1 July 2021.",
+      "actor_ids": [
+        "sca"
+      ],
+      "mechanism_ids": [
+        "consultation"
+      ],
+      "dates": [
+        {
+          "value": "2021-05",
+          "precision": "month",
+          "role": "document_date",
+          "source_id": "SCA",
+          "basis": "Document date only; receipt and first publication not established"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "SCA",
+          "locators": [
+            "PDF p9, Underperformance test"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [],
+      "limits": [
+        "Application is not publication or influence.",
+        "Selected component request, not a whole-reform stance."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/0"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y1-rule",
+      "kind": "enacted_rule",
+      "statement": "Act Schedule 2 item 10 applies the relevant amendments to MySuper from 1 July 2021, subject to its item-specific qualification.",
+      "actor_ids": [
+        "apra"
+      ],
+      "mechanism_ids": [
+        "assessment"
+      ],
+      "dates": [
+        {
+          "value": "2021-07-01",
+          "precision": "day",
+          "role": "legal_application_date",
+          "source_id": "ACT",
+          "basis": "Schedule 2 item 10, as recorded in the pinned brief"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "ACT",
+          "locators": [
+            "Schedule 2 item 10, PDF p32"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [],
+      "limits": [
+        "Application is not publication or influence.",
+        "Historical enacted text, not a finding about today's law or compliance."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/0"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y1-comparison",
+      "kind": "analyst_comparison",
+      "statement": "consistent on application date",
+      "actor_ids": [],
+      "mechanism_ids": [],
+      "dates": [],
+      "evidence": [
+        {
+          "source_id": "SCA",
+          "locators": [
+            "PDF p9, Underperformance test"
+          ],
+          "role": "support"
+        },
+        {
+          "source_id": "ACT",
+          "locators": [
+            "Schedule 2 item 10, PDF p32"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [
+        "official_response",
+        "causation"
+      ],
+      "limits": [
+        "Application is not publication or influence.",
+        "Analyst comparison, not an individual government response or proof of influence."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/0"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y2",
+      "kind": "request",
+      "statement": "Two-year test trial without failure consequences.",
+      "actor_ids": [
+        "asfa"
+      ],
+      "mechanism_ids": [
+        "consultation"
+      ],
+      "dates": [
+        {
+          "value": "2021-05-25",
+          "precision": "day",
+          "role": "document_date",
+          "source_id": "ASFA",
+          "basis": "Document date only; receipt and first publication not established"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "ASFA",
+          "locators": [
+            "PDF p5 / printed p2, section 6 and recommendation 2"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [],
+      "limits": [
+        "Consecutive-failure restriction is not a consequence-free trial.",
+        "Selected component request, not a whole-reform stance."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/1"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y2-rule",
+      "kind": "enacted_rule",
+      "statement": "Section 60E requires notice after failure; section 60F restricts new beneficiaries after two consecutive failures.",
+      "actor_ids": [
+        "statutory_trustees",
+        "asic"
+      ],
+      "mechanism_ids": [
+        "disclosure",
+        "restriction"
+      ],
+      "dates": [],
+      "evidence": [
+        {
+          "source_id": "ACT",
+          "locators": [
+            "s60E, PDF pp24–25",
+            "s60F, PDF p26",
+            "Schedule 2 item 10, PDF p32"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [],
+      "limits": [
+        "Consecutive-failure restriction is not a consequence-free trial.",
+        "Historical enacted text, not a finding about today's law or compliance."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/1"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y2-comparison",
+      "kind": "analyst_comparison",
+      "statement": "not reflected in selected provisions",
+      "actor_ids": [],
+      "mechanism_ids": [],
+      "dates": [],
+      "evidence": [
+        {
+          "source_id": "ASFA",
+          "locators": [
+            "PDF p5 / printed p2, section 6 and recommendation 2"
+          ],
+          "role": "support"
+        },
+        {
+          "source_id": "ACT",
+          "locators": [
+            "s60E, PDF pp24–25",
+            "s60F, PDF p26",
+            "Schedule 2 item 10, PDF p32"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [
+        "official_response",
+        "causation"
+      ],
+      "limits": [
+        "Consecutive-failure restriction is not a consequence-free trial.",
+        "Analyst comparison, not an individual government response or proof of influence."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/1"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y3",
+      "kind": "request",
+      "statement": "Benchmark all superannuation funds.",
+      "actor_ids": [
+        "actu"
+      ],
+      "mechanism_ids": [
+        "consultation"
+      ],
+      "dates": [
+        {
+          "value": "2021-05-25",
+          "precision": "day",
+          "role": "document_date",
+          "source_id": "ACTU",
+          "basis": "Document date only; receipt and first publication not established"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "ACTU",
+          "locators": [
+            "PDF p2, paragraph beginning No worker should"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [],
+      "limits": [
+        "Fund-level language is not a complete product-category position.",
+        "Selected component request, not a whole-reform stance."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/2"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y3-rule",
+      "kind": "enacted_rule",
+      "statement": "Initial application is MySuper; other Part 6A products depend on regulation-defined classes, and s60C excludes funds with fewer than five members.",
+      "actor_ids": [
+        "apra"
+      ],
+      "mechanism_ids": [
+        "assessment"
+      ],
+      "dates": [
+        {
+          "value": "2021-07-01",
+          "precision": "day",
+          "role": "legal_application_date",
+          "source_id": "ACT",
+          "basis": "Schedule 2 item 10, as recorded in the pinned brief"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "ACT",
+          "locators": [
+            "s60B–s60C, PDF p21",
+            "Schedule 2 item 10, PDF p32"
+          ],
+          "role": "support"
+        },
+        {
+          "source_id": "REG",
+          "locators": [
+            "9AB.2, PDF pp9–10"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [],
+      "limits": [
+        "Fund-level language is not a complete product-category position.",
+        "Historical enacted text, not a finding about today's law or compliance."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/2"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y3-comparison",
+      "kind": "analyst_comparison",
+      "statement": "enacted scope narrower than broad request",
+      "actor_ids": [],
+      "mechanism_ids": [],
+      "dates": [],
+      "evidence": [
+        {
+          "source_id": "ACTU",
+          "locators": [
+            "PDF p2, paragraph beginning No worker should"
+          ],
+          "role": "support"
+        },
+        {
+          "source_id": "ACT",
+          "locators": [
+            "s60B–s60C, PDF p21",
+            "Schedule 2 item 10, PDF p32"
+          ],
+          "role": "support"
+        },
+        {
+          "source_id": "REG",
+          "locators": [
+            "9AB.2, PDF pp9–10"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [
+        "official_response",
+        "causation"
+      ],
+      "limits": [
+        "Fund-level language is not a complete product-category position.",
+        "Analyst comparison, not an individual government response or proof of influence."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/2"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y4",
+      "kind": "request",
+      "statement": "Add a historical risk-adjusted-return metric.",
+      "actor_ids": [
+        "conexus"
+      ],
+      "mechanism_ids": [
+        "consultation"
+      ],
+      "dates": [
+        {
+          "value": "2021-05-25",
+          "precision": "day",
+          "role": "document_date",
+          "source_id": "CONEXUS",
+          "basis": "Document date only; receipt and first publication not established"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "CONEXUS",
+          "locators": [
+            "PDF p11, section 4.2.2"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [],
+      "limits": [
+        "No finding about every APRA supervisory tool or decision motive.",
+        "Selected component request, not a whole-reform stance."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/3"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y4-rule",
+      "kind": "enacted_rule",
+      "statement": "Regulation 9AB.10 combines actual-minus-benchmark returns with a benchmark-minus-actual administration-fee adjustment.",
+      "actor_ids": [
+        "apra"
+      ],
+      "mechanism_ids": [
+        "assessment"
+      ],
+      "dates": [],
+      "evidence": [
+        {
+          "source_id": "REG",
+          "locators": [
+            "9AB.10, PDF pp15–16"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [],
+      "limits": [
+        "No finding about every APRA supervisory tool or decision motive.",
+        "Historical enacted text, not a finding about today's law or compliance."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/3"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y4-comparison",
+      "kind": "analyst_comparison",
+      "statement": "separate metric not in selected final measure",
+      "actor_ids": [],
+      "mechanism_ids": [],
+      "dates": [],
+      "evidence": [
+        {
+          "source_id": "CONEXUS",
+          "locators": [
+            "PDF p11, section 4.2.2"
+          ],
+          "role": "support"
+        },
+        {
+          "source_id": "REG",
+          "locators": [
+            "9AB.10, PDF pp15–16"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [
+        "official_response",
+        "causation"
+      ],
+      "limits": [
+        "No finding about every APRA supervisory tool or decision motive.",
+        "Analyst comparison, not an individual government response or proof of influence."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/3"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y5",
+      "kind": "request",
+      "statement": "Test single-sector and retirement account-based-pension options, or use a like test; nuanced treatment for emerging CIPRs.",
+      "actor_ids": [
+        "sca"
+      ],
+      "mechanism_ids": [
+        "consultation"
+      ],
+      "dates": [
+        {
+          "value": "2021-05",
+          "precision": "month",
+          "role": "document_date",
+          "source_id": "SCA",
+          "basis": "Document date only; receipt and first publication not established"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "SCA",
+          "locators": [
+            "PDF pp10-11, Single-sector options and Retirement products"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [],
+      "limits": [
+        "Alternative like-test coverage is unassessed.",
+        "Selected component request, not a whole-reform stance."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/4"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y5-rule",
+      "kind": "enacted_rule",
+      "statement": "Regulation 9AB.2 excludes retirement-phase interests and requires allocation to more than one covered asset class, with further conditions.",
+      "actor_ids": [
+        "apra"
+      ],
+      "mechanism_ids": [
+        "assessment"
+      ],
+      "dates": [],
+      "evidence": [
+        {
+          "source_id": "REG",
+          "locators": [
+            "9AB.2(2)(a)–(b), PDF p9"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [],
+      "limits": [
+        "Alternative like-test coverage is unassessed.",
+        "Historical enacted text, not a finding about today's law or compliance."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/4"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y5-comparison",
+      "kind": "analyst_comparison",
+      "statement": "categories not in 9AB2 definition",
+      "actor_ids": [],
+      "mechanism_ids": [],
+      "dates": [],
+      "evidence": [
+        {
+          "source_id": "SCA",
+          "locators": [
+            "PDF pp10-11, Single-sector options and Retirement products"
+          ],
+          "role": "support"
+        },
+        {
+          "source_id": "REG",
+          "locators": [
+            "9AB.2(2)(a)–(b), PDF p9"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [
+        "official_response",
+        "causation",
+        "alternative_test"
+      ],
+      "limits": [
+        "Alternative like-test coverage is unassessed.",
+        "Analyst comparison, not an individual government response or proof of influence."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/4"
+      },
+      "metrics": null
+    },
+    {
+      "id": "Y6",
+      "kind": "reported_action",
+      "statement": "ASIC reports notices sent by 11 trustees for 12 products after one trustee received relief; 11 notices were received by 27 September 2021 and one was sent by that date.",
+      "actor_ids": [
+        "asic",
+        "trustees"
+      ],
+      "mechanism_ids": [
+        "disclosure",
+        "followup"
+      ],
+      "dates": [
+        {
+          "value": null,
+          "precision": "unknown",
+          "role": "action_date",
+          "source_id": "ASIC729",
+          "basis": "Exact individual action dates are not established in this ledger"
+        },
+        {
+          "value": "2022-06-24",
+          "precision": "day",
+          "role": "publication_date",
+          "source_id": "ASIC729",
+          "basis": "Publication of the retrospective report, not date of trustee action"
+        },
+        {
+          "value": "2021-09-27",
+          "precision": "day",
+          "role": "deadline",
+          "source_id": "ASIC729",
+          "basis": "Notice deadline; not a census of actual receipt dates"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "ASIC729",
+          "locators": [
+            "PDF p6",
+            "PDF pp13-14",
+            "PDF p20"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [
+        "underlying_actions",
+        "causation"
+      ],
+      "limits": [
+        "Incorrect contact details affected some members; notices are not a recipient census.",
+        "Regulator-reported action, not direct inspection or evidence available at the decision cutoff."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/implementation_observations/0"
+      },
+      "metrics": {
+        "review_sample_trustees": 30,
+        "failed_product_trustees": 12,
+        "failed_products": 13,
+        "trustees_sending_notices": 11,
+        "products_in_notice_account": 12,
+        "relief_trustees": 1,
+        "notices_received_by_deadline": 11,
+        "notices_sent_by_deadline_only": 1,
+        "universal_member_receipt_verified": false,
+        "underlying_notices_inspected": false
+      }
+    },
+    {
+      "id": "Y7",
+      "kind": "reported_action",
+      "statement": "ASIC reports obtaining corrective website disclosure from six trustees; exact action dates are not recorded here.",
+      "actor_ids": [
+        "asic",
+        "trustees"
+      ],
+      "mechanism_ids": [
+        "disclosure",
+        "followup"
+      ],
+      "dates": [
+        {
+          "value": null,
+          "precision": "unknown",
+          "role": "action_date",
+          "source_id": "ASIC729",
+          "basis": "Exact individual action dates are not established in this ledger"
+        },
+        {
+          "value": "2022-06-24",
+          "precision": "day",
+          "role": "publication_date",
+          "source_id": "ASIC729",
+          "basis": "Publication of the retrospective report, not date of trustee action"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "ASIC729",
+          "locators": [
+            "PDF p15"
+          ],
+          "role": "support"
+        }
+      ],
+      "gap_ids": [
+        "underlying_actions",
+        "causation"
+      ],
+      "limits": [
+        "Underlying websites were not inspected; no identities or welfare effects inferred.",
+        "Regulator-reported action, not direct inspection or evidence available at the decision cutoff."
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/implementation_observations/1"
+      },
+      "metrics": {
+        "trustees_with_corrective_website_disclosure": 6,
+        "exact_action_dates": null,
+        "individual_identities_inferred": false,
+        "underlying_websites_inspected": false,
+        "welfare_effect_established": false
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "Who possesses formal authority to decide?",
+      "scope": "Bounded evidence described in the answer; not national coverage",
+      "answer": "APRA's assessment duties and ASIC's notice-timing role are supported; internal delegations remain unexamined.",
+      "status": "partial",
+      "original_status": "supported_with_delegation_gaps",
+      "record_ids": [
+        "authority"
+      ],
+      "source_ids": [
+        "ACT",
+        "REG"
+      ],
+      "gap_ids": [
+        "delegations"
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/questions/0"
+      }
+    },
+    {
+      "id": "Q2",
+      "question": "Who controls money, appointments, standards, information or delivery capacity?",
+      "scope": "Bounded evidence described in the answer; not national coverage",
+      "answer": "Rules and information duties are supported, with later reports of notice delivery and corrective action. Case-specific money and appointment control are unassessed.",
+      "status": "partial",
+      "original_status": "information_and_reported_delivery_supported_money_and_appointments_unassessed",
+      "record_ids": [
+        "authority",
+        "Y6",
+        "Y7"
+      ],
+      "source_ids": [],
+      "gap_ids": [
+        "resources",
+        "underlying_actions"
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/questions/1"
+      }
+    },
+    {
+      "id": "Q3",
+      "question": "Who has documented access to the decision process?",
+      "scope": "Bounded evidence described in the answer; not national coverage",
+      "answer": "Four original submissions document use of a public consultation channel. Private and comparative access remain unknown.",
+      "status": "supported",
+      "original_status": "four_public_submissions_supported_private_and_comparative_access_unknown",
+      "record_ids": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Y4",
+        "Y5"
+      ],
+      "source_ids": [],
+      "gap_ids": [
+        "private_access"
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/questions/2"
+      }
+    },
+    {
+      "id": "Q4",
+      "question": "Who supported, opposed, modified or implemented the decision?",
+      "scope": "Bounded evidence described in the answer; not national coverage",
+      "answer": "Five component requests are compared with enacted provisions; two regulator-reported implementation observations remain separate from those comparisons.",
+      "status": "partial",
+      "original_status": "selected_component_requests_and_implementation_supported",
+      "record_ids": [
+        "Y1",
+        "Y1-rule",
+        "Y1-comparison",
+        "Y2",
+        "Y2-rule",
+        "Y2-comparison",
+        "Y3",
+        "Y3-rule",
+        "Y3-comparison",
+        "Y4",
+        "Y4-rule",
+        "Y4-comparison",
+        "Y5",
+        "Y5-rule",
+        "Y5-comparison",
+        "Y6",
+        "Y7"
+      ],
+      "source_ids": [],
+      "gap_ids": [
+        "official_response",
+        "underlying_actions"
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/questions/3"
+      }
+    },
+    {
+      "id": "Q5",
+      "question": "Through which institutional mechanism could actors affect the outcome?",
+      "scope": "Bounded evidence described in the answer; not national coverage",
+      "answer": "Consultation, assessment, notification, consecutive-failure restrictions and regulatory follow-up are distinct mechanisms. Advocacy causation and welfare effects are unestablished.",
+      "status": "partial",
+      "original_status": "mechanisms_and_reported_actions_supported_causation_unestablished",
+      "record_ids": [
+        "authority",
+        "Y2-rule",
+        "Y6",
+        "Y7"
+      ],
+      "source_ids": [],
+      "gap_ids": [
+        "causation",
+        "alternative_test"
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/questions/4"
+      }
+    },
+    {
+      "id": "Q6",
+      "question": "What evidence supports this and how current is it?",
+      "scope": "Bounded evidence described in the answer; not national coverage",
+      "answer": "Source locators, original inspection limits and precision are retained. The 2022 report is retrospective, and remote PDF visual checks and full knowledge-time replay remain incomplete.",
+      "status": "partial",
+      "original_status": "locators_recorded_remote_visual_checks_incomplete",
+      "record_ids": [],
+      "source_ids": [
+        "SCA",
+        "ASFA",
+        "ACTU",
+        "CONEXUS",
+        "ACT",
+        "REG",
+        "ASIC729"
+      ],
+      "gap_ids": [
+        "visual_checks",
+        "knowledge_replay",
+        "blind_coding",
+        "canonical_review"
+      ],
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/questions/5"
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "compare-Y1",
+      "comparison_record_id": "Y1-comparison",
+      "request_record_ids": [
+        "Y1"
+      ],
+      "recommendation_record_ids": [],
+      "documented_response": {
+        "state": "not_established",
+        "record_ids": [],
+        "gap_ids": [
+          "official_response"
+        ]
+      },
+      "outcome_record_ids": [
+        "Y1-rule"
+      ],
+      "causal_influence_established": false
+    },
+    {
+      "id": "compare-Y2",
+      "comparison_record_id": "Y2-comparison",
+      "request_record_ids": [
+        "Y2"
+      ],
+      "recommendation_record_ids": [],
+      "documented_response": {
+        "state": "not_established",
+        "record_ids": [],
+        "gap_ids": [
+          "official_response"
+        ]
+      },
+      "outcome_record_ids": [
+        "Y2-rule"
+      ],
+      "causal_influence_established": false
+    },
+    {
+      "id": "compare-Y3",
+      "comparison_record_id": "Y3-comparison",
+      "request_record_ids": [
+        "Y3"
+      ],
+      "recommendation_record_ids": [],
+      "documented_response": {
+        "state": "not_established",
+        "record_ids": [],
+        "gap_ids": [
+          "official_response"
+        ]
+      },
+      "outcome_record_ids": [
+        "Y3-rule"
+      ],
+      "causal_influence_established": false
+    },
+    {
+      "id": "compare-Y4",
+      "comparison_record_id": "Y4-comparison",
+      "request_record_ids": [
+        "Y4"
+      ],
+      "recommendation_record_ids": [],
+      "documented_response": {
+        "state": "not_established",
+        "record_ids": [],
+        "gap_ids": [
+          "official_response"
+        ]
+      },
+      "outcome_record_ids": [
+        "Y4-rule"
+      ],
+      "causal_influence_established": false
+    },
+    {
+      "id": "compare-Y5",
+      "comparison_record_id": "Y5-comparison",
+      "request_record_ids": [
+        "Y5"
+      ],
+      "recommendation_record_ids": [],
+      "documented_response": {
+        "state": "not_established",
+        "record_ids": [],
+        "gap_ids": [
+          "official_response"
+        ]
+      },
+      "outcome_record_ids": [
+        "Y5-rule"
+      ],
+      "causal_influence_established": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "official_response",
+      "status": "unassessed",
+      "description": "Individual official response and decision reasoning",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Not closed by conversion into the shared format.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/remaining_gaps/0"
+      }
+    },
+    {
+      "id": "private_access",
+      "status": "unassessed",
+      "description": "Private and comparative access",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Not closed by conversion into the shared format.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/remaining_gaps/1"
+      }
+    },
+    {
+      "id": "underlying_actions",
+      "status": "unassessed",
+      "description": "Underlying delivery records and measured effects",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Not closed by conversion into the shared format.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/remaining_gaps/2"
+      }
+    },
+    {
+      "id": "canonical_review",
+      "status": "unassessed",
+      "description": "Canonical identity and claim review",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Not closed by conversion into the shared format.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/remaining_gaps/3"
+      }
+    },
+    {
+      "id": "blind_coding",
+      "status": "unassessed",
+      "description": "Independent blind coding",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Not closed by conversion into the shared format.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/remaining_gaps/4"
+      }
+    },
+    {
+      "id": "knowledge_replay",
+      "status": "unassessed",
+      "description": "Full knowledge-time replay",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Not closed by conversion into the shared format.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/remaining_gaps/5"
+      }
+    },
+    {
+      "id": "delegations",
+      "status": "unassessed",
+      "description": "Internal administrative delegations remain unexamined.",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Absence of evidence here is not evidence of absence.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/questions/0"
+      }
+    },
+    {
+      "id": "resources",
+      "status": "unassessed",
+      "description": "Case-specific spending and appointment control remain unassessed.",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Absence of evidence here is not evidence of absence.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/questions/1"
+      }
+    },
+    {
+      "id": "causation",
+      "status": "unassessed",
+      "description": "Advocacy causation and measured member benefits are not established.",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Absence of evidence here is not evidence of absence.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/comparison_semantics"
+      }
+    },
+    {
+      "id": "visual_checks",
+      "status": "unassessed",
+      "description": "New remote PDFs were text-read but visual checks failed.",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Absence of evidence here is not evidence of absence.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/access_limits"
+      }
+    },
+    {
+      "id": "alternative_test",
+      "status": "unassessed",
+      "description": "Whether another like test covered the requested categories is unassessed.",
+      "lead_source_ids": [],
+      "next_evidence": null,
+      "boundary": "Absence of evidence here is not evidence of absence.",
+      "origin": {
+        "input_id": "yfys_ledger",
+        "pointer": "/requests/4"
+      }
+    }
+  ],
+  "counter_evidence": {
+    "status": "not_systematically_assessed",
+    "note": "Selected contrasting requests and outcomes are not a systematic counter-evidence search. No contradiction or causation finding is implied."
+  }
+}

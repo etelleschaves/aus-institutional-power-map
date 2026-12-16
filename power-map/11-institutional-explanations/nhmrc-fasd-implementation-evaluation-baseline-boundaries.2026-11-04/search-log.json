@@ -1,0 +1,129 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [],
+  "query_calls": 0,
+  "unique_network_tool_calls": 3,
+  "guarded_source_operations": 3,
+  "source_open_or_click_operations": 3,
+  "source_click_operations": 1,
+  "source_open_operations": 2,
+  "source_find_operations": 0,
+  "unique_original_targets": 1,
+  "readable_primary_publications": 1,
+  "selected_substantive_text_publications": 1,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "new_technical_failures": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "new_unavailable_visual_requests": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_portal_or_workpapers_accessed": false,
+  "clinical_advice_or_patient_data": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nhmrc-fasd-guideline-approval-publication-scope.2026-11-04/next-step.json",
+      "sha256": "6b9116288be55ebd75d434fa6e935fe7648768232f408a9cb76f1c505a40c1f1"
+    },
+    "stops_checked": 123,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://child-health-research.centre.uq.edu.au/files/11775/Dissemination-implementation-and-evaluation-report.pdf",
+        "publisher_identity": "UQ /fasd-guidelines link38:Dissemination,Implementation,andEvaluation Report PDF909KB,distinct from full guideline11771 and abridged visual11772.",
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:54:34.283278+00:00",
+        "stops_checked": 123,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "reason": "Direct separately published report identified in H166 and developer page;not an equivalent copy/recovery of failed full volume or uninspectable abridged screenshot. No private patient records/clinical advice.",
+        "resolved_URL_postcheck_passed": true,
+        "action": "Inspect separate original29pageimplementation/evaluation report",
+        "outcome": "Readable29pagePDF/1282lines. Selectedinitialtext exposes prospective dissemination and reported implementability work;not proof serviceuptake or outcomes. Fullguideline11771 notrequested/recovered."
+      },
+      {
+        "url": "https://child-health-research.centre.uq.edu.au/files/11775/Dissemination-implementation-and-evaluation-report.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:54:53.977561+00:00",
+        "stops_checked": 123,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Read monitoring,baseline methods and sample tables",
+        "outcome": "Selectedphysical14\u201320 text:capacity/dissemination proposals;reportedClinicalDatabaseWorkingGroup;baseline survey of existingGuide,recruitmentnetworks,descriptive/contentanalysis,333sessions/232consent/136complete/11partial and143Likert,planned24monthfollowup. Provisionaleditingwording anddifferentdenominators preserved;not2025post-rolloutoutcomes."
+      },
+      {
+        "url": "https://child-health-research.centre.uq.edu.au/files/11775/Dissemination-implementation-and-evaluation-report.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T21:55:16.352703+00:00",
+        "stops_checked": 123,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Read barrier-response strategies,conditional funding,updating and questionnaire appendix",
+        "outcome": "Selectedphysical19\u201328 text:enablerdenominator124/barrier101;pendingfundingworkshops/resources;reportedconferencepresentationsalreadycommenced;futurefundedimplementation/evaluation/livingguidelines;appendixbeliefquestionsnotpatientoutcomes. BackgroundcitesNHMRC2022butreferenceentry2020;reportdate/versionnotindependentlyfixed. Clinicalcriteriondetails/anonymousquotesnotadopted."
+      }
+    ],
+    "separate_pre_request_entries": 3,
+    "reused_target_entries_reconciled_after": 0
+  },
+  "coverage": "Direct H166developer link38;no discovery queries. One publisher-identity preflight/resolved-URLpostcheck and two exact preflighted opens of the same successful report. Three web calls,one29pageoriginal PDF,selectedtext not full clinical/figure audit. No other source failed or was recovered.",
+  "not_opened": [
+    "Stopped full guideline11771,unavailable abridged screenshot11772 and all inherited denied/failed targets untouched. No alternate format/host/range/cache/archive/copy recovery.",
+    "Original signed CEOapproval/letter/delegation or approvedfulltext,historical Act/Regulations/procedure edition,reportissue/capturehistory,surveycollectiondates or originalethicsapprovaldocument.",
+    "Raw survey data,respondent identities,patient/registry/database records,individual diagnosis,figure2bar extraction,independent programme/workinggroup/procedure instruments or conferenceattendance.",
+    "No dated post-dissemination followup,repeatedmatchedsurvey,nationalrepresentativeuptake,patientoutcome or causalimpact evidence independently inspected;no inference no later report exists.",
+    "No original further grantagreement/award/payment,workshopcontract,actualcapacityfunding,programmeexpenditure,currentstatusornewtopic."
+  ],
+  "result": "Report combines prospective/funding-conditional plans,attributed work begun/established,and baseline existingGuide survey. Six qualified findings,denominator/provisional/version/date limits preserved;not new2025rollout or clinicaleffect evidence."
+}

@@ -1,0 +1,44 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:26:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission event review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-fec165023adc51e38a37b145cf674f23",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-8236fdab1c0056f590cbfd5065b3eff9",
+      "expected_candidate_sha256": "b965b4297b4afe6d4d1c2f81113a7a92138b0555c0b63075abdb1eb39a1cd633",
+      "participants": [
+        {
+          "entity_id": "ent-2ce5f8b697dc55acb688be5a3fe328a2",
+          "role": "submitter"
+        }
+      ],
+      "queue_item_id": "rev-3b7db72a34815911a72858bfb41a8fda",
+      "rationale": "Create the event stated by the official institutional submission.",
+      "reform_ids": [
+        "ent-20a594711c355c6fa0f906f7dc8d25d0"
+      ],
+      "source_external_key": "submission:conexus:performance-test-2026",
+      "source_record_id": "srec-00dee1d5f54f54918347c3950598f51c"
+    }
+  ],
+  "generated_at": "2026-09-16T18:20:00Z",
+  "ingest_run_id": "run-6d07590a6ae9560fb7082ec9192b372a",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "conexus-performance-test-submission-2026",
+  "status": "approved"
+}

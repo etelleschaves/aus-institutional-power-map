@@ -1,0 +1,201 @@
+{
+  "P-01": "closed_conditional_sentinel_warning",
+  "accepted_screenshots": "overlap-browser.2026-10-03/",
+  "actual_actor": "assistant",
+  "authorization": "power-map/06-phase3/appointments-overlap-approval.2026-10-01.json",
+  "basis_verification": {
+    "archived_sources": 7,
+    "frozen_input_files": 95,
+    "generated_notes_and_manifest": 3194,
+    "prior_review_files": 26,
+    "protected_research_note_unchanged": true,
+    "reference_only_sources": 17
+  },
+  "blocking_findings": 0,
+  "browser_checks": {
+    "analytical_groups": 7,
+    "baseline_groups": 7,
+    "expanded_groups": 8,
+    "held_rows": 6,
+    "inspected_row_evidence_cards": 130,
+    "reviewed_rows": 36,
+    "row_checks": 42,
+    "term_boundary_checks": 144,
+    "unique_canonical_note_targets": 110
+  },
+  "canonical_database_connected": false,
+  "canonical_writes": 0,
+  "completed_at": "2026-10-03T15:56:57.237009+00:00",
+  "counts": {
+    "bodies": 5,
+    "canonical_evidence_links": 298,
+    "held_queue_items": 18,
+    "held_rows": 6,
+    "occupied_source_rows": 42,
+    "reviewed_people": 33,
+    "reviewed_rows": 36,
+    "vacancies": 2
+  },
+  "decisions_implemented": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8"
+  ],
+  "deployment_performed": false,
+  "holds_released": 0,
+  "independent_human_signoff": false,
+  "live_source_availability_rechecked": false,
+  "overlap_snapshot_counts": {
+    "distinct_body_pairs": 2,
+    "distinct_people": 2,
+    "person_body_pair_results": 2,
+    "witness_row_pairs": 2
+  },
+  "reviewer_codename": "P",
+  "source_content_substantively_rereviewed": false,
+  "status": "accepted_local_only",
+  "test_record": "test-verification.json",
+  "version": "0.2.0",
+  "working_file_fingerprints": [
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/06-phase3/appointments-overlap-approval.2026-10-01.json",
+      "path": "power-map/06-phase3/appointments-overlap-approval.2026-10-01.json",
+      "sha256": "80f163ac17aaa9c18cc4d6fcdd9a6ad533d254f6f41d4da7949c481d1aaad79b"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/06-phase3/contracts/appointments-browser.v0.1.0.schema.json",
+      "path": "power-map/06-phase3/contracts/appointments-browser.v0.1.0.schema.json",
+      "sha256": "6981f2341d79f4b809cb1ffaf798006892abd44cb69c4e60a680487c38353eb9"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/06-phase3/contracts/appointments-declared-overlap.v0.1.0.schema.json",
+      "path": "power-map/06-phase3/contracts/appointments-declared-overlap.v0.1.0.schema.json",
+      "sha256": "37d09d527eb76181b3f91717a4390ebc03fd57263c7d9864fe8ac3c5b7b6ea62"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/07-obsidian/README.md",
+      "path": "power-map/07-obsidian/README.md",
+      "sha256": "c070ee57de2087d4298d19a2ab92ad2a9ca1f9ac9c9e513ac1190c58b685bd65"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/09-appointments-interlocks/STATUS.overlap.2026-10-03.md",
+      "path": "power-map/09-appointments-interlocks/STATUS.overlap.2026-10-03.md",
+      "sha256": "483f40799285ee67032abba0a27aff6b721e76d6b2c5229d6ee5ac7ef87cb796"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/Phase_3_index.md",
+      "path": "power-map/Phase_3_index.md",
+      "sha256": "44c8685e1d4ca6d9c97c7c6ca1b7169f2d292c5c78da18f702ccd09217ba14b0"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/README.md",
+      "path": "power-map/apps/appointments-browser/README.md",
+      "sha256": "6aa717a761fa29461e55a6a0309b5d2805e7ece74eb71ff0b4a7549544e3b46f"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/browser.js",
+      "path": "power-map/apps/appointments-browser/browser.js",
+      "sha256": "bd8762c24dc9027df94f829894c3c7f66fca29c605dbed2b6dd5f4406fa9d408"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/build-verification.json",
+      "path": "power-map/apps/appointments-browser/build-verification.json",
+      "sha256": "d06eca73eb123801932a7d5668efb76b23cc622958084e8026da742575473653"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/core.js",
+      "path": "power-map/apps/appointments-browser/core.js",
+      "sha256": "8abb6b3e533b54236fe64764cf114da36abea0bb1bceed5974e6235f53412340"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/data/appointments-declared-overlap.snapshot-response.v0.1.0.json",
+      "path": "power-map/apps/appointments-browser/data/appointments-declared-overlap.snapshot-response.v0.1.0.json",
+      "sha256": "e14c6a8010b0e751f7b3911b32b9f7cdac82e075d6b971b1d19c50f6579d51df"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/data/appointments-declared-overlap.v0.1.0.json",
+      "path": "power-map/apps/appointments-browser/data/appointments-declared-overlap.v0.1.0.json",
+      "sha256": "1f7f60541a90221109c8f6b1ee80db25f57b00fc40439c6d0454843c83b36054"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/data/appointments.v0.1.0.json",
+      "path": "power-map/apps/appointments-browser/data/appointments.v0.1.0.json",
+      "sha256": "2924127e92ecef08ddcc388d271a945a5988631af610f71f6d8b365734d40d38"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/index.html",
+      "path": "power-map/apps/appointments-browser/index.html",
+      "sha256": "b14aa66a86c3db2db71aa7a88c49d9550fa235861772f4ff37b685076ce9696f"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/overlap-browser.js",
+      "path": "power-map/apps/appointments-browser/overlap-browser.js",
+      "sha256": "656fbf051b5a858b3766dc8915c1ab04a96e09c592bf72869c7f414cfb88f20d"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/overlap-core.js",
+      "path": "power-map/apps/appointments-browser/overlap-core.js",
+      "sha256": "4e71247e3833211325ca3b22382985bac57328cdf08e221cd18e2d344f8049fd"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/style.css",
+      "path": "power-map/apps/appointments-browser/style.css",
+      "sha256": "da1aab8ac0dc3c4211114b203cf2bd594274c4f70ecfa77ca31dc79b19b89e00"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/template.html",
+      "path": "power-map/apps/appointments-browser/template.html",
+      "sha256": "b7edbd9d5832cc32df0b982aa0b9ff822748885ed4932a15113d566d744f0925"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/tests/browser.cjs",
+      "path": "power-map/apps/appointments-browser/tests/browser.cjs",
+      "sha256": "4934481527cfabeb44749aca190ed965a9e8037f53d4fc89bd3755a11a7aba16"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/tests/core.test.cjs",
+      "path": "power-map/apps/appointments-browser/tests/core.test.cjs",
+      "sha256": "fef86a5d373f6d62363a5d97d3969dc2add7120743354fce538a1e226d4f104e"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/tests/overlap-browser.cjs",
+      "path": "power-map/apps/appointments-browser/tests/overlap-browser.cjs",
+      "sha256": "83fbf51143a449417cf535604c3e806a5a83f8944700164aa7340552b6317aa0"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/tests/overlap.test.cjs",
+      "path": "power-map/apps/appointments-browser/tests/overlap.test.cjs",
+      "sha256": "f2602ba88b2ae9a1e8b57f212fca68eb76d63b21f3e682dc39124231e6cc405f"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/apps/appointments-browser/tests/reference_overlap.py",
+      "path": "power-map/apps/appointments-browser/tests/reference_overlap.py",
+      "sha256": "0d1adcf4b9d0091af05beb1477c08019d68097a59b495ab4a89cc4991d66e7e4"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/system/src/power_map/appointments_browser.py",
+      "path": "power-map/system/src/power_map/appointments_browser.py",
+      "sha256": "5a1876c07dc6d35ece9763423703edd687b4f20b715ce38e404ff427ddbc5a88"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/system/src/power_map/appointments_overlap.py",
+      "path": "power-map/system/src/power_map/appointments_overlap.py",
+      "sha256": "efd2155296f880a86b0345dbe8820a6dac9375f30a937e7b5cfffdefe8df9ced"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/system/tests/test_appointments_browser.py",
+      "path": "power-map/system/tests/test_appointments_browser.py",
+      "sha256": "31081e4cc122806bee09b34e5c3829e634ea8a5c32e8913e779105a901a95abd"
+    },
+    {
+      "archive": "power-map/09-appointments-interlocks/review/outputs/overlap-implemented.2026-10-01/reviewed-release/power-map/system/tests/test_appointments_overlap.py",
+      "path": "power-map/system/tests/test_appointments_overlap.py",
+      "sha256": "a73b4e17c4a902e9cc74d807cd8d7be55c4aefa2dc50ddca9fbdf9806c70754d"
+    }
+  ]
+}

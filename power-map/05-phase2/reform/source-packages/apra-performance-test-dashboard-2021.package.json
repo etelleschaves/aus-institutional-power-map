@@ -1,0 +1,54 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "apra-performance-test-dashboard-2021",
+  "title": "MySuper Performance Test Outcomes — August 2021",
+  "catalog_source_id": "src-apra-yfys-results-2021",
+  "canonical_url": "https://www.apra.gov.au/sites/default/files/2021-08/MySuper%20Performance%20Test%20Outcomes%20-%20August%202021_0.pdf",
+  "source_type": "official_publication",
+  "published_at": "2021-08-31",
+  "expected_sha256": "40ea997d9d02c6874fb78648b373da818198f292b96530aa7810fc042b0872ed",
+  "records": [
+    {
+      "source_external_key": "performance-test-results:2021-08-31",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, MySuper Performance Test Outcomes — August 2021 dashboard",
+        "required_terms": ["80", "$900bn", "67", "$844bn", "13", "$56bn", "less than 5 years of performance history"],
+        "paraphrase": "APRA reports 80 tested MySuper products: 67 passes and 13 failures, together with aggregate assets and member accounts."
+      },
+      "payload": {
+        "event_id": "evt-apra-first-performance-test-results-2021-08-31",
+        "event_type": "test_result",
+        "name": "APRA published first MySuper performance-test outcomes",
+        "description": "APRA reported outcomes for 80 MySuper products, including 13 failures.",
+        "event_date": "2021-08-31",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "implementation",
+        "participant_external_ids": [
+          {"system": "official_website", "value": "https://www.apra.gov.au", "role": "test_administrator_and_publisher"},
+          {"system": "legislation_measure", "value": "C2021A00046:Part6A", "role": "scheme"}
+        ],
+        "reform_external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Schedule2"}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "outcome_status": "implemented",
+        "confidence": "high",
+        "attributes": {
+          "products_total": 80,
+          "products_pass": 67,
+          "products_fail": 13,
+          "products_pass_due_short_history": 4,
+          "assets_total_aud_billions": 900,
+          "assets_pass_aud_billions": 844,
+          "assets_fail_aud_billions": 56,
+          "member_accounts_total_millions": 14,
+          "member_accounts_pass_millions": 13,
+          "member_accounts_fail_millions": 1,
+          "asset_reference_date": "2021-06-30",
+          "member_account_reference_period_end": "2020-06-30"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6298 @@
+{
+  "checkpoint_date": "2026-10-07",
+  "scope": "Read-only local coverage audit; not fresh external evidence review or population",
+  "catalogue_path": "power-map/13-government-positions/population-batch-15.2026-10-07/catalog.json",
+  "catalogue_sha256": "586eddf42d8aac35f02de8e2edd7622d2323504b816093156620ef1f013ecbb9",
+  "counting_rules": {
+    "unit": "description, not person, permanent seat or establishment capacity",
+    "family_domain_counts": "Deduplicated within each group; overlap is reported, not assumed absent",
+    "function_facets": "Nonexclusive tags, not mutually exclusive constitutional branches",
+    "coverage_cells": "Research questions; applicability is not assessed by this matrix",
+    "national_completeness_percentage": null,
+    "unused_template": "No matching type tag; not proof that an entire sector is missing"
+  },
+  "totals": {
+    "descriptions": 504,
+    "identifiable": 447,
+    "pools": 57,
+    "templates": 214,
+    "used_templates": 84,
+    "unused_templates": 130,
+    "families": 20,
+    "unpopulated_families": [
+      "parliament_committees",
+      "political_staff",
+      "professional",
+      "military_justice",
+      "diplomatic",
+      "joint_inquiry"
+    ],
+    "contexts": 265,
+    "contexts_with_descriptions": 265,
+    "jurisdiction_nodes": 41,
+    "office_bearing_scope_candidates": 40,
+    "coverage_cells": 480,
+    "coverage_statuses": {
+      "not_surveyed": 372,
+      "route_only": 8,
+      "sampled": 100
+    },
+    "multi_template_descriptions": 8,
+    "multi_family_descriptions": 0,
+    "multi_facet_descriptions": 11
+  },
+  "families": [
+    {
+      "id": "crown",
+      "label": "Crown and vice-regal offices",
+      "domain": "crown",
+      "descriptions": 8,
+      "identifiable": 8,
+      "pools": 0,
+      "templates": 7,
+      "used_templates": 3,
+      "jurisdictions": [
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "unused_template_ids": [
+        "sovereign",
+        "lieutenant_governor",
+        "vice_regal_official_secretary",
+        "vice_regal_aide"
+      ]
+    },
+    {
+      "id": "parliament_membership",
+      "label": "Parliamentary membership and chamber leadership",
+      "domain": "legislature",
+      "descriptions": 17,
+      "identifiable": 15,
+      "pools": 2,
+      "templates": 12,
+      "used_templates": 4,
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "unused_template_ids": [
+        "unicameral_assembly_member",
+        "upper_house_member",
+        "deputy_speaker",
+        "deputy_chamber_president",
+        "temporary_chair",
+        "house_leader",
+        "opposition_leader",
+        "parliamentary_whip"
+      ]
+    },
+    {
+      "id": "parliament_committees",
+      "label": "Parliamentary committees",
+      "domain": "legislature",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "templates": 4,
+      "used_templates": 0,
+      "jurisdictions": [],
+      "unused_template_ids": [
+        "parliament_committee_chair",
+        "parliament_committee_deputy",
+        "parliament_committee_member",
+        "parliament_committee_secretary"
+      ]
+    },
+    {
+      "id": "parliament_support",
+      "label": "Parliamentary administration and services",
+      "domain": "legislature",
+      "descriptions": 3,
+      "identifiable": 3,
+      "pools": 0,
+      "templates": 11,
+      "used_templates": 3,
+      "jurisdictions": [
+        "AU"
+      ],
+      "unused_template_ids": [
+        "deputy_clerk",
+        "clerk_assistant",
+        "parliament_librarian",
+        "parliament_budget_officer",
+        "parliament_department_head",
+        "hansard_officer",
+        "parliament_researcher",
+        "parliament_service_officer"
+      ]
+    },
+    {
+      "id": "political_executive",
+      "label": "Political executive",
+      "domain": "political_executive",
+      "descriptions": 10,
+      "identifiable": 10,
+      "pools": 0,
+      "templates": 9,
+      "used_templates": 4,
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "unused_template_ids": [
+        "deputy_head_government",
+        "minister",
+        "assistant_minister",
+        "parliamentary_secretary",
+        "executive_councillor"
+      ]
+    },
+    {
+      "id": "political_staff",
+      "label": "Ministerial, opposition and electorate staff",
+      "domain": "political_executive",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "templates": 7,
+      "used_templates": 0,
+      "jurisdictions": [],
+      "unused_template_ids": [
+        "political_chief_of_staff",
+        "political_adviser",
+        "political_media_adviser",
+        "political_private_secretary",
+        "electorate_officer",
+        "political_office_manager",
+        "parliamentary_liaison_officer"
+      ]
+    },
+    {
+      "id": "administration",
+      "label": "Public-service leadership and organisational management",
+      "domain": "public_administration",
+      "descriptions": 177,
+      "identifiable": 177,
+      "pools": 0,
+      "templates": 16,
+      "used_templates": 11,
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "unused_template_ids": [
+        "regional_director",
+        "unit_director",
+        "team_manager",
+        "chief_scientist",
+        "government_architect"
+      ]
+    },
+    {
+      "id": "professional",
+      "label": "Public professional, operational and support work",
+      "domain": "public_administration",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "templates": 21,
+      "used_templates": 0,
+      "jurisdictions": [],
+      "unused_template_ids": [
+        "policy_officer",
+        "program_officer",
+        "project_officer",
+        "economist",
+        "statistician",
+        "government_researcher",
+        "government_engineer",
+        "government_planner",
+        "government_lawyer",
+        "procurement_officer",
+        "grants_officer",
+        "finance_officer",
+        "human_resources_officer",
+        "digital_officer",
+        "data_officer",
+        "records_officer",
+        "communications_officer",
+        "administrative_officer",
+        "customer_service_officer",
+        "operational_worker",
+        "unclassified_public_position"
+      ]
+    },
+    {
+      "id": "judicial",
+      "label": "Judicial offices",
+      "domain": "courts",
+      "descriptions": 47,
+      "identifiable": 46,
+      "pools": 1,
+      "templates": 10,
+      "used_templates": 7,
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "unused_template_ids": [
+        "deputy_chief_judge",
+        "magistrate",
+        "judicial_assessor"
+      ]
+    },
+    {
+      "id": "court_support",
+      "label": "Court registry and administration",
+      "domain": "courts",
+      "descriptions": 18,
+      "identifiable": 18,
+      "pools": 0,
+      "templates": 10,
+      "used_templates": 3,
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "unused_template_ids": [
+        "district_registrar",
+        "judicial_registrar",
+        "registry_officer",
+        "sheriff",
+        "marshal",
+        "bailiff",
+        "judge_associate"
+      ]
+    },
+    {
+      "id": "tribunal",
+      "label": "Tribunals and merits-review bodies",
+      "domain": "tribunals",
+      "descriptions": 22,
+      "identifiable": 18,
+      "pools": 4,
+      "templates": 7,
+      "used_templates": 6,
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "unused_template_ids": [
+        "tribunal_conciliator"
+      ]
+    },
+    {
+      "id": "integrity",
+      "label": "Integrity, audit, electoral and independent oversight",
+      "domain": "oversight",
+      "descriptions": 43,
+      "identifiable": 43,
+      "pools": 0,
+      "templates": 12,
+      "used_templates": 7,
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "unused_template_ids": [
+        "information_commissioner",
+        "privacy_commissioner",
+        "statutory_monitor",
+        "human_rights_commissioner",
+        "public_advocate"
+      ]
+    },
+    {
+      "id": "regulatory_legal",
+      "label": "Regulatory, revenue and public legal authority",
+      "domain": "oversight",
+      "descriptions": 11,
+      "identifiable": 9,
+      "pools": 2,
+      "templates": 13,
+      "used_templates": 7,
+      "jurisdictions": [
+        "AU"
+      ],
+      "unused_template_ids": [
+        "authorised_inspector",
+        "licensing_officer",
+        "solicitor_general",
+        "crown_prosecutor",
+        "public_trustee",
+        "statutory_registrar"
+      ]
+    },
+    {
+      "id": "governing_boards",
+      "label": "Boards, councils, committees and public corporations",
+      "domain": "boards",
+      "descriptions": 52,
+      "identifiable": 32,
+      "pools": 20,
+      "templates": 9,
+      "used_templates": 7,
+      "jurisdictions": [
+        "AU"
+      ],
+      "unused_template_ids": [
+        "committee_secretariat",
+        "statutory_representative"
+      ]
+    },
+    {
+      "id": "defence_security",
+      "label": "Defence, policing, security and emergency services",
+      "domain": "defence_security",
+      "descriptions": 7,
+      "identifiable": 7,
+      "pools": 0,
+      "templates": 11,
+      "used_templates": 3,
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "QLD",
+        "SA"
+      ],
+      "unused_template_ids": [
+        "service_chief",
+        "public_military_commander",
+        "police_commissioner",
+        "police_deputy_commissioner",
+        "public_police_commander",
+        "security_agency_head",
+        "corrections_commissioner",
+        "public_uniformed_position"
+      ]
+    },
+    {
+      "id": "military_justice",
+      "label": "Military justice",
+      "domain": "defence_security",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "templates": 5,
+      "used_templates": 0,
+      "jurisdictions": [],
+      "unused_template_ids": [
+        "judge_advocate_general",
+        "chief_judge_advocate",
+        "judge_advocate",
+        "military_prosecutions_director",
+        "military_justice_registrar"
+      ]
+    },
+    {
+      "id": "diplomatic",
+      "label": "Diplomatic and consular representation",
+      "domain": "diplomacy",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "templates": 9,
+      "used_templates": 0,
+      "jurisdictions": [],
+      "unused_template_ids": [
+        "ambassador",
+        "high_commissioner",
+        "permanent_representative",
+        "consul_general",
+        "consul",
+        "honorary_consul",
+        "diplomatic_mission_deputy",
+        "diplomatic_officer",
+        "special_envoy"
+      ]
+    },
+    {
+      "id": "local",
+      "label": "Local government and regional governance",
+      "domain": "local_government",
+      "descriptions": 72,
+      "identifiable": 47,
+      "pools": 25,
+      "templates": 14,
+      "used_templates": 10,
+      "jurisdictions": [
+        "NSW-ALBURY",
+        "NSW-BOURKE",
+        "NSW-NEWCASTLE",
+        "NSW-SYDNEY",
+        "NT-ALICE-SPRINGS",
+        "NT-CENTRAL-DESERT",
+        "NT-DARWIN",
+        "NT-TIWI",
+        "QLD-AURUKUN",
+        "QLD-BRISBANE",
+        "QLD-TOOWOOMBA",
+        "SA-ADELAIDE",
+        "SA-COOBER-PEDY",
+        "SA-MOUNT-GAMBIER",
+        "TAS-CENTRAL-HIGHLANDS",
+        "TAS-HOBART",
+        "TAS-LAUNCESTON",
+        "VIC-BULOKE",
+        "VIC-GEELONG",
+        "VIC-MELBOURNE",
+        "WA-GERALDTON",
+        "WA-HALLS-CREEK",
+        "WA-PERTH"
+      ],
+      "unused_template_ids": [
+        "local_committee_chair",
+        "local_committee_member",
+        "regional_joint_chair",
+        "regional_joint_executive"
+      ]
+    },
+    {
+      "id": "public_institutions",
+      "label": "Public education, health, culture and service institutions",
+      "domain": "service_delivery",
+      "descriptions": 17,
+      "identifiable": 14,
+      "pools": 3,
+      "templates": 17,
+      "used_templates": 9,
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "unused_template_ids": [
+        "public_teacher",
+        "tafe_head",
+        "university_chancellor",
+        "university_vice_chancellor",
+        "university_council_member",
+        "public_clinical_position",
+        "public_library_head",
+        "public_museum_head"
+      ]
+    },
+    {
+      "id": "joint_inquiry",
+      "label": "Intergovernmental, temporary inquiry and territorial arrangements",
+      "domain": "boards",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "templates": 10,
+      "used_templates": 0,
+      "jurisdictions": [],
+      "unused_template_ids": [
+        "intergovernmental_chair",
+        "intergovernmental_member",
+        "joint_authority_member",
+        "joint_secretariat_head",
+        "royal_commissioner",
+        "inquiry_chair",
+        "inquiry_member",
+        "inquiry_secretary",
+        "territory_administration_head",
+        "special_statutory_administrator"
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "id": "sovereign",
+      "label": "Sovereign",
+      "family_id": "crown",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "governor_general",
+      "label": "Governor-General",
+      "family_id": "crown",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0001"
+      ]
+    },
+    {
+      "id": "governor",
+      "label": "Governor",
+      "family_id": "crown",
+      "descriptions": 6,
+      "identifiable": 6,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0084",
+        "gpo-0085",
+        "gpo-0086",
+        "gpo-0087",
+        "gpo-0088",
+        "gpo-0089"
+      ]
+    },
+    {
+      "id": "lieutenant_governor",
+      "label": "Lieutenant-Governor",
+      "family_id": "crown",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "territory_administrator",
+      "label": "Territory Administrator",
+      "family_id": "crown",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0090"
+      ]
+    },
+    {
+      "id": "vice_regal_official_secretary",
+      "label": "Official Secretary",
+      "family_id": "crown",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "vice_regal_aide",
+      "label": "Aide-de-camp",
+      "family_id": "crown",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "house_member",
+      "label": "Lower-house member",
+      "family_id": "parliament_membership",
+      "descriptions": 1,
+      "identifiable": 0,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0005"
+      ]
+    },
+    {
+      "id": "unicameral_assembly_member",
+      "label": "Unicameral Assembly member",
+      "family_id": "parliament_membership",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "senator",
+      "label": "Senator",
+      "family_id": "parliament_membership",
+      "descriptions": 1,
+      "identifiable": 0,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0004"
+      ]
+    },
+    {
+      "id": "upper_house_member",
+      "label": "State upper-house member",
+      "family_id": "parliament_membership",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "speaker",
+      "label": "Speaker",
+      "family_id": "parliament_membership",
+      "descriptions": 9,
+      "identifiable": 9,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0006",
+        "gpo-0019",
+        "gpo-0022",
+        "gpo-0028",
+        "gpo-0031",
+        "gpo-0034",
+        "gpo-0037",
+        "gpo-0040",
+        "gpo-0096"
+      ]
+    },
+    {
+      "id": "chamber_president",
+      "label": "Chamber President",
+      "family_id": "parliament_membership",
+      "descriptions": 6,
+      "identifiable": 6,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0007",
+        "gpo-0020",
+        "gpo-0023",
+        "gpo-0029",
+        "gpo-0032",
+        "gpo-0035"
+      ]
+    },
+    {
+      "id": "deputy_speaker",
+      "label": "Deputy Speaker",
+      "family_id": "parliament_membership",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "deputy_chamber_president",
+      "label": "Deputy President",
+      "family_id": "parliament_membership",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "temporary_chair",
+      "label": "Temporary chair of proceedings",
+      "family_id": "parliament_membership",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "house_leader",
+      "label": "Leader or manager of house business",
+      "family_id": "parliament_membership",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "opposition_leader",
+      "label": "Leader of the Opposition",
+      "family_id": "parliament_membership",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliamentary_whip",
+      "label": "Parliamentary whip",
+      "family_id": "parliament_membership",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliament_committee_chair",
+      "label": "Parliamentary committee chair",
+      "family_id": "parliament_committees",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliament_committee_deputy",
+      "label": "Parliamentary committee deputy chair",
+      "family_id": "parliament_committees",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliament_committee_member",
+      "label": "Parliamentary committee member",
+      "family_id": "parliament_committees",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliament_committee_secretary",
+      "label": "Parliamentary committee secretary",
+      "family_id": "parliament_committees",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "clerk",
+      "label": "Clerk of a chamber",
+      "family_id": "parliament_support",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0008"
+      ]
+    },
+    {
+      "id": "deputy_clerk",
+      "label": "Deputy Clerk",
+      "family_id": "parliament_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "clerk_assistant",
+      "label": "Clerk Assistant",
+      "family_id": "parliament_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "serjeant_at_arms",
+      "label": "Serjeant-at-Arms",
+      "family_id": "parliament_support",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0009"
+      ]
+    },
+    {
+      "id": "usher_black_rod",
+      "label": "Usher of the Black Rod",
+      "family_id": "parliament_support",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0010"
+      ]
+    },
+    {
+      "id": "parliament_librarian",
+      "label": "Parliamentary Librarian",
+      "family_id": "parliament_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliament_budget_officer",
+      "label": "Parliamentary Budget Officer",
+      "family_id": "parliament_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliament_department_head",
+      "label": "Parliamentary department head",
+      "family_id": "parliament_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "hansard_officer",
+      "label": "Hansard officer",
+      "family_id": "parliament_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliament_researcher",
+      "label": "Parliamentary researcher",
+      "family_id": "parliament_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliament_service_officer",
+      "label": "Parliamentary service officer",
+      "family_id": "parliament_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "prime_minister",
+      "label": "Prime Minister",
+      "family_id": "political_executive",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0002"
+      ]
+    },
+    {
+      "id": "premier",
+      "label": "Premier",
+      "family_id": "political_executive",
+      "descriptions": 6,
+      "identifiable": 6,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0025",
+        "gpo-0027",
+        "gpo-0091",
+        "gpo-0092",
+        "gpo-0093",
+        "gpo-0094"
+      ]
+    },
+    {
+      "id": "chief_minister",
+      "label": "Chief Minister",
+      "family_id": "political_executive",
+      "descriptions": 2,
+      "identifiable": 2,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0038",
+        "gpo-0095"
+      ]
+    },
+    {
+      "id": "deputy_head_government",
+      "label": "Deputy head of government",
+      "family_id": "political_executive",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "minister",
+      "label": "Minister",
+      "family_id": "political_executive",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "assistant_minister",
+      "label": "Assistant minister",
+      "family_id": "political_executive",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliamentary_secretary",
+      "label": "Parliamentary secretary",
+      "family_id": "political_executive",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "cabinet_secretary",
+      "label": "Cabinet Secretary",
+      "family_id": "political_executive",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0003"
+      ]
+    },
+    {
+      "id": "executive_councillor",
+      "label": "Executive Councillor",
+      "family_id": "political_executive",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "political_chief_of_staff",
+      "label": "Chief of staff",
+      "family_id": "political_staff",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "political_adviser",
+      "label": "Policy or ministerial adviser",
+      "family_id": "political_staff",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "political_media_adviser",
+      "label": "Media adviser",
+      "family_id": "political_staff",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "political_private_secretary",
+      "label": "Private secretary",
+      "family_id": "political_staff",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "electorate_officer",
+      "label": "Electorate officer",
+      "family_id": "political_staff",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "political_office_manager",
+      "label": "Political office manager",
+      "family_id": "political_staff",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliamentary_liaison_officer",
+      "label": "Parliamentary liaison officer",
+      "family_id": "political_staff",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "department_secretary",
+      "label": "Department secretary",
+      "family_id": "administration",
+      "descriptions": 34,
+      "identifiable": 34,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0016",
+        "gpo-0047",
+        "gpo-0048",
+        "gpo-0049",
+        "gpo-0050",
+        "gpo-0051",
+        "gpo-0052",
+        "gpo-0053",
+        "gpo-0054",
+        "gpo-0055",
+        "gpo-0056",
+        "gpo-0057",
+        "gpo-0058",
+        "gpo-0059",
+        "gpo-0060",
+        "gpo-0061",
+        "gpo-0216",
+        "gpo-0218",
+        "gpo-0222",
+        "gpo-0224",
+        "gpo-0228",
+        "gpo-0250",
+        "gpo-0254",
+        "gpo-0386",
+        "gpo-0387",
+        "gpo-0388",
+        "gpo-0389",
+        "gpo-0390",
+        "gpo-0391",
+        "gpo-0392",
+        "gpo-0393",
+        "gpo-0406",
+        "gpo-0407",
+        "gpo-0408"
+      ]
+    },
+    {
+      "id": "director_general",
+      "label": "Director-General",
+      "family_id": "administration",
+      "descriptions": 14,
+      "identifiable": 14,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0232",
+        "gpo-0234",
+        "gpo-0255",
+        "gpo-0394",
+        "gpo-0395",
+        "gpo-0396",
+        "gpo-0397",
+        "gpo-0398",
+        "gpo-0399",
+        "gpo-0400",
+        "gpo-0401",
+        "gpo-0410",
+        "gpo-0411",
+        "gpo-0412"
+      ]
+    },
+    {
+      "id": "agency_head",
+      "label": "Agency head or chief executive",
+      "family_id": "administration",
+      "descriptions": 28,
+      "identifiable": 28,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0062",
+        "gpo-0077",
+        "gpo-0083",
+        "gpo-0097",
+        "gpo-0106",
+        "gpo-0116",
+        "gpo-0121",
+        "gpo-0148",
+        "gpo-0153",
+        "gpo-0173",
+        "gpo-0177",
+        "gpo-0186",
+        "gpo-0189",
+        "gpo-0233",
+        "gpo-0238",
+        "gpo-0242",
+        "gpo-0246",
+        "gpo-0258",
+        "gpo-0259",
+        "gpo-0402",
+        "gpo-0403",
+        "gpo-0404",
+        "gpo-0405",
+        "gpo-0409",
+        "gpo-0413",
+        "gpo-0414",
+        "gpo-0415",
+        "gpo-0416"
+      ]
+    },
+    {
+      "id": "deputy_agency_head",
+      "label": "Deputy secretary or deputy agency head",
+      "family_id": "administration",
+      "descriptions": 45,
+      "identifiable": 45,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0098",
+        "gpo-0099",
+        "gpo-0100",
+        "gpo-0101",
+        "gpo-0102",
+        "gpo-0107",
+        "gpo-0108",
+        "gpo-0109",
+        "gpo-0111",
+        "gpo-0112",
+        "gpo-0113",
+        "gpo-0178",
+        "gpo-0179",
+        "gpo-0180",
+        "gpo-0181",
+        "gpo-0182",
+        "gpo-0190",
+        "gpo-0217",
+        "gpo-0219",
+        "gpo-0220",
+        "gpo-0221",
+        "gpo-0223",
+        "gpo-0225",
+        "gpo-0226",
+        "gpo-0227",
+        "gpo-0229",
+        "gpo-0230",
+        "gpo-0231",
+        "gpo-0235",
+        "gpo-0236",
+        "gpo-0239",
+        "gpo-0243",
+        "gpo-0247",
+        "gpo-0252",
+        "gpo-0263",
+        "gpo-0265",
+        "gpo-0266",
+        "gpo-0267",
+        "gpo-0268",
+        "gpo-0269",
+        "gpo-0270",
+        "gpo-0271",
+        "gpo-0272",
+        "gpo-0273",
+        "gpo-0274"
+      ]
+    },
+    {
+      "id": "associate_agency_head",
+      "label": "Associate secretary or equivalent",
+      "family_id": "administration",
+      "descriptions": 4,
+      "identifiable": 4,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0251",
+        "gpo-0260",
+        "gpo-0261",
+        "gpo-0262"
+      ]
+    },
+    {
+      "id": "division_head",
+      "label": "Division head",
+      "family_id": "administration",
+      "descriptions": 27,
+      "identifiable": 27,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0125",
+        "gpo-0126",
+        "gpo-0127",
+        "gpo-0128",
+        "gpo-0129",
+        "gpo-0130",
+        "gpo-0135",
+        "gpo-0136",
+        "gpo-0137",
+        "gpo-0138",
+        "gpo-0139",
+        "gpo-0159",
+        "gpo-0160",
+        "gpo-0161",
+        "gpo-0162",
+        "gpo-0163",
+        "gpo-0164",
+        "gpo-0170",
+        "gpo-0171",
+        "gpo-0172",
+        "gpo-0240",
+        "gpo-0241",
+        "gpo-0245",
+        "gpo-0256",
+        "gpo-0257",
+        "gpo-0264",
+        "gpo-0275"
+      ]
+    },
+    {
+      "id": "branch_head",
+      "label": "Branch head",
+      "family_id": "administration",
+      "descriptions": 3,
+      "identifiable": 3,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0248",
+        "gpo-0249",
+        "gpo-0276"
+      ]
+    },
+    {
+      "id": "regional_director",
+      "label": "Regional director",
+      "family_id": "administration",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "unit_director",
+      "label": "Unit or program director",
+      "family_id": "administration",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "team_manager",
+      "label": "Team manager",
+      "family_id": "administration",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "chief_finance_officer",
+      "label": "Chief finance officer",
+      "family_id": "administration",
+      "descriptions": 8,
+      "identifiable": 8,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0105",
+        "gpo-0164",
+        "gpo-0188",
+        "gpo-0197",
+        "gpo-0201",
+        "gpo-0208",
+        "gpo-0215",
+        "gpo-0253"
+      ]
+    },
+    {
+      "id": "chief_information_officer",
+      "label": "Chief information officer",
+      "family_id": "administration",
+      "descriptions": 5,
+      "identifiable": 5,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0103",
+        "gpo-0115",
+        "gpo-0204",
+        "gpo-0211",
+        "gpo-0237"
+      ]
+    },
+    {
+      "id": "chief_operating_officer",
+      "label": "Chief operating officer",
+      "family_id": "administration",
+      "descriptions": 12,
+      "identifiable": 12,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0104",
+        "gpo-0114",
+        "gpo-0134",
+        "gpo-0169",
+        "gpo-0179",
+        "gpo-0187",
+        "gpo-0190",
+        "gpo-0202",
+        "gpo-0209",
+        "gpo-0244",
+        "gpo-0247",
+        "gpo-0251"
+      ]
+    },
+    {
+      "id": "chief_people_officer",
+      "label": "Chief people officer",
+      "family_id": "administration",
+      "descriptions": 2,
+      "identifiable": 2,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0203",
+        "gpo-0210"
+      ]
+    },
+    {
+      "id": "chief_scientist",
+      "label": "Chief scientist or scientific adviser",
+      "family_id": "administration",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "government_architect",
+      "label": "Government architect",
+      "family_id": "administration",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "policy_officer",
+      "label": "Policy officer or analyst",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "program_officer",
+      "label": "Program officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "project_officer",
+      "label": "Project officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "economist",
+      "label": "Economist",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "statistician",
+      "label": "Statistician",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "government_researcher",
+      "label": "Researcher or scientist",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "government_engineer",
+      "label": "Engineer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "government_planner",
+      "label": "Planner",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "government_lawyer",
+      "label": "Government lawyer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "procurement_officer",
+      "label": "Procurement officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "grants_officer",
+      "label": "Grants officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "finance_officer",
+      "label": "Finance officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "human_resources_officer",
+      "label": "Human resources officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "digital_officer",
+      "label": "Digital or ICT officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "data_officer",
+      "label": "Data or information officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "records_officer",
+      "label": "Records or archives officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "communications_officer",
+      "label": "Communications officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "administrative_officer",
+      "label": "Administrative support officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "customer_service_officer",
+      "label": "Service delivery officer",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "operational_worker",
+      "label": "Operational or technical worker",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "unclassified_public_position",
+      "label": "Other published public position — classification pending",
+      "family_id": "professional",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "chief_justice",
+      "label": "Chief Justice",
+      "family_id": "judicial",
+      "descriptions": 9,
+      "identifiable": 9,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0011",
+        "gpo-0021",
+        "gpo-0024",
+        "gpo-0026",
+        "gpo-0030",
+        "gpo-0033",
+        "gpo-0036",
+        "gpo-0039",
+        "gpo-0041"
+      ]
+    },
+    {
+      "id": "justice",
+      "label": "Justice or judge",
+      "family_id": "judicial",
+      "descriptions": 4,
+      "identifiable": 3,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0012",
+        "gpo-0378",
+        "gpo-0380",
+        "gpo-0385"
+      ]
+    },
+    {
+      "id": "court_president",
+      "label": "Court or appellate President",
+      "family_id": "judicial",
+      "descriptions": 10,
+      "identifiable": 10,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0316",
+        "gpo-0321",
+        "gpo-0326",
+        "gpo-0330",
+        "gpo-0335",
+        "gpo-0361",
+        "gpo-0366",
+        "gpo-0369",
+        "gpo-0370",
+        "gpo-0374"
+      ]
+    },
+    {
+      "id": "chief_judge",
+      "label": "Chief Judge",
+      "family_id": "judicial",
+      "descriptions": 8,
+      "identifiable": 8,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0318",
+        "gpo-0354",
+        "gpo-0358",
+        "gpo-0362",
+        "gpo-0364",
+        "gpo-0367",
+        "gpo-0371",
+        "gpo-0376"
+      ]
+    },
+    {
+      "id": "deputy_chief_judge",
+      "label": "Deputy Chief Judge",
+      "family_id": "judicial",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "associate_judge",
+      "label": "Associate judge or master",
+      "family_id": "judicial",
+      "descriptions": 2,
+      "identifiable": 2,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0341",
+        "gpo-0352"
+      ]
+    },
+    {
+      "id": "chief_magistrate",
+      "label": "Chief Magistrate",
+      "family_id": "judicial",
+      "descriptions": 6,
+      "identifiable": 6,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0323",
+        "gpo-0327",
+        "gpo-0332",
+        "gpo-0337",
+        "gpo-0343",
+        "gpo-0348"
+      ]
+    },
+    {
+      "id": "magistrate",
+      "label": "Magistrate",
+      "family_id": "judicial",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "coroner",
+      "label": "Coroner",
+      "family_id": "judicial",
+      "descriptions": 8,
+      "identifiable": 8,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0360",
+        "gpo-0365",
+        "gpo-0368",
+        "gpo-0373",
+        "gpo-0377",
+        "gpo-0381",
+        "gpo-0382",
+        "gpo-0384"
+      ]
+    },
+    {
+      "id": "judicial_assessor",
+      "label": "Assessor where formally appointed",
+      "family_id": "judicial",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "court_ceo",
+      "label": "Court chief executive",
+      "family_id": "court_support",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0013"
+      ]
+    },
+    {
+      "id": "principal_registrar",
+      "label": "Principal Registrar",
+      "family_id": "court_support",
+      "descriptions": 7,
+      "identifiable": 7,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0013",
+        "gpo-0317",
+        "gpo-0331",
+        "gpo-0338",
+        "gpo-0355",
+        "gpo-0359",
+        "gpo-0372"
+      ]
+    },
+    {
+      "id": "district_registrar",
+      "label": "District Registrar",
+      "family_id": "court_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "judicial_registrar",
+      "label": "Judicial Registrar",
+      "family_id": "court_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "registry_officer",
+      "label": "Court registry officer",
+      "family_id": "court_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "sheriff",
+      "label": "Sheriff",
+      "family_id": "court_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "marshal",
+      "label": "Marshal",
+      "family_id": "court_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "bailiff",
+      "label": "Bailiff",
+      "family_id": "court_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "judge_associate",
+      "label": "Judge's associate",
+      "family_id": "court_support",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "court_support_officer",
+      "label": "Court administration or support officer",
+      "family_id": "court_support",
+      "descriptions": 11,
+      "identifiable": 11,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0322",
+        "gpo-0336",
+        "gpo-0342",
+        "gpo-0344",
+        "gpo-0347",
+        "gpo-0349",
+        "gpo-0353",
+        "gpo-0363",
+        "gpo-0375",
+        "gpo-0379",
+        "gpo-0383"
+      ]
+    },
+    {
+      "id": "tribunal_president",
+      "label": "Tribunal President",
+      "family_id": "tribunal",
+      "descriptions": 9,
+      "identifiable": 9,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0142",
+        "gpo-0319",
+        "gpo-0324",
+        "gpo-0328",
+        "gpo-0333",
+        "gpo-0339",
+        "gpo-0345",
+        "gpo-0350",
+        "gpo-0356"
+      ]
+    },
+    {
+      "id": "tribunal_deputy_president",
+      "label": "Tribunal Deputy President",
+      "family_id": "tribunal",
+      "descriptions": 2,
+      "identifiable": 0,
+      "pools": 2,
+      "position_ids": [
+        "gpo-0143",
+        "gpo-0144"
+      ]
+    },
+    {
+      "id": "tribunal_senior_member",
+      "label": "Tribunal senior member",
+      "family_id": "tribunal",
+      "descriptions": 1,
+      "identifiable": 0,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0145"
+      ]
+    },
+    {
+      "id": "tribunal_member",
+      "label": "Tribunal member",
+      "family_id": "tribunal",
+      "descriptions": 1,
+      "identifiable": 0,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0146"
+      ]
+    },
+    {
+      "id": "tribunal_registrar",
+      "label": "Tribunal Registrar",
+      "family_id": "tribunal",
+      "descriptions": 9,
+      "identifiable": 9,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0147",
+        "gpo-0320",
+        "gpo-0325",
+        "gpo-0329",
+        "gpo-0334",
+        "gpo-0340",
+        "gpo-0346",
+        "gpo-0351",
+        "gpo-0357"
+      ]
+    },
+    {
+      "id": "tribunal_ceo",
+      "label": "Tribunal chief executive",
+      "family_id": "tribunal",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0147"
+      ]
+    },
+    {
+      "id": "tribunal_conciliator",
+      "label": "Tribunal conciliator or mediator",
+      "family_id": "tribunal",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "auditor_general",
+      "label": "Auditor-General",
+      "family_id": "integrity",
+      "descriptions": 9,
+      "identifiable": 9,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0014",
+        "gpo-0277",
+        "gpo-0281",
+        "gpo-0286",
+        "gpo-0290",
+        "gpo-0297",
+        "gpo-0304",
+        "gpo-0309",
+        "gpo-0313"
+      ]
+    },
+    {
+      "id": "independent_auditor",
+      "label": "Independent auditor of a public audit body",
+      "family_id": "integrity",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0015"
+      ]
+    },
+    {
+      "id": "ombudsman",
+      "label": "Ombudsman",
+      "family_id": "integrity",
+      "descriptions": 7,
+      "identifiable": 7,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0278",
+        "gpo-0283",
+        "gpo-0287",
+        "gpo-0291",
+        "gpo-0299",
+        "gpo-0306",
+        "gpo-0310"
+      ]
+    },
+    {
+      "id": "anti_corruption_commissioner",
+      "label": "Anti-corruption commissioner",
+      "family_id": "integrity",
+      "descriptions": 8,
+      "identifiable": 8,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0280",
+        "gpo-0285",
+        "gpo-0289",
+        "gpo-0295",
+        "gpo-0302",
+        "gpo-0308",
+        "gpo-0312",
+        "gpo-0315"
+      ]
+    },
+    {
+      "id": "information_commissioner",
+      "label": "Information commissioner",
+      "family_id": "integrity",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "privacy_commissioner",
+      "label": "Privacy commissioner",
+      "family_id": "integrity",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "electoral_commissioner",
+      "label": "Electoral commissioner",
+      "family_id": "integrity",
+      "descriptions": 9,
+      "identifiable": 9,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0080",
+        "gpo-0279",
+        "gpo-0284",
+        "gpo-0288",
+        "gpo-0293",
+        "gpo-0301",
+        "gpo-0307",
+        "gpo-0311",
+        "gpo-0314"
+      ]
+    },
+    {
+      "id": "inspector_general",
+      "label": "Inspector-General or independent inspector",
+      "family_id": "integrity",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0018"
+      ]
+    },
+    {
+      "id": "statutory_monitor",
+      "label": "Statutory monitor",
+      "family_id": "integrity",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "human_rights_commissioner",
+      "label": "Human rights or equal opportunity commissioner",
+      "family_id": "integrity",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "integrity_deputy",
+      "label": "Deputy integrity officeholder",
+      "family_id": "integrity",
+      "descriptions": 8,
+      "identifiable": 8,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0282",
+        "gpo-0292",
+        "gpo-0294",
+        "gpo-0296",
+        "gpo-0298",
+        "gpo-0300",
+        "gpo-0303",
+        "gpo-0305"
+      ]
+    },
+    {
+      "id": "public_advocate",
+      "label": "Public advocate or guardian",
+      "family_id": "integrity",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "regulator_head",
+      "label": "Regulator head",
+      "family_id": "regulatory_legal",
+      "descriptions": 5,
+      "identifiable": 5,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0119",
+        "gpo-0131",
+        "gpo-0150",
+        "gpo-0158",
+        "gpo-0168"
+      ]
+    },
+    {
+      "id": "regulator_commissioner",
+      "label": "Regulatory commissioner",
+      "family_id": "regulatory_legal",
+      "descriptions": 1,
+      "identifiable": 0,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0120"
+      ]
+    },
+    {
+      "id": "tax_commissioner",
+      "label": "Tax or revenue commissioner",
+      "family_id": "regulatory_legal",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0110"
+      ]
+    },
+    {
+      "id": "statutory_director",
+      "label": "Statutory director",
+      "family_id": "regulatory_legal",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0158"
+      ]
+    },
+    {
+      "id": "authorised_inspector",
+      "label": "Authorised inspector",
+      "family_id": "regulatory_legal",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "licensing_officer",
+      "label": "Licensing or compliance officer",
+      "family_id": "regulatory_legal",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "solicitor_general",
+      "label": "Solicitor-General",
+      "family_id": "regulatory_legal",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "government_solicitor",
+      "label": "Government Solicitor",
+      "family_id": "regulatory_legal",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0133"
+      ]
+    },
+    {
+      "id": "director_public_prosecutions",
+      "label": "Director of Public Prosecutions",
+      "family_id": "regulatory_legal",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0132"
+      ]
+    },
+    {
+      "id": "crown_prosecutor",
+      "label": "Crown prosecutor",
+      "family_id": "regulatory_legal",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "parliamentary_counsel",
+      "label": "Parliamentary Counsel",
+      "family_id": "regulatory_legal",
+      "descriptions": 2,
+      "identifiable": 1,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0140",
+        "gpo-0141"
+      ]
+    },
+    {
+      "id": "public_trustee",
+      "label": "Public Trustee",
+      "family_id": "regulatory_legal",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "statutory_registrar",
+      "label": "Statutory registrar",
+      "family_id": "regulatory_legal",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "board_chair",
+      "label": "Board or governing council chair",
+      "family_id": "governing_boards",
+      "descriptions": 16,
+      "identifiable": 16,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0063",
+        "gpo-0066",
+        "gpo-0069",
+        "gpo-0074",
+        "gpo-0078",
+        "gpo-0117",
+        "gpo-0122",
+        "gpo-0152",
+        "gpo-0155",
+        "gpo-0165",
+        "gpo-0174",
+        "gpo-0183",
+        "gpo-0193",
+        "gpo-0198",
+        "gpo-0205",
+        "gpo-0212"
+      ]
+    },
+    {
+      "id": "board_deputy_chair",
+      "label": "Deputy chair",
+      "family_id": "governing_boards",
+      "descriptions": 9,
+      "identifiable": 8,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0064",
+        "gpo-0070",
+        "gpo-0075",
+        "gpo-0123",
+        "gpo-0156",
+        "gpo-0166",
+        "gpo-0175",
+        "gpo-0184",
+        "gpo-0194"
+      ]
+    },
+    {
+      "id": "board_member",
+      "label": "Board or governing council member",
+      "family_id": "governing_boards",
+      "descriptions": 15,
+      "identifiable": 2,
+      "pools": 13,
+      "position_ids": [
+        "gpo-0065",
+        "gpo-0068",
+        "gpo-0072",
+        "gpo-0073",
+        "gpo-0076",
+        "gpo-0079",
+        "gpo-0118",
+        "gpo-0124",
+        "gpo-0151",
+        "gpo-0154",
+        "gpo-0157",
+        "gpo-0167",
+        "gpo-0176",
+        "gpo-0185",
+        "gpo-0195"
+      ]
+    },
+    {
+      "id": "public_company_director",
+      "label": "Government-company director",
+      "family_id": "governing_boards",
+      "descriptions": 3,
+      "identifiable": 0,
+      "pools": 3,
+      "position_ids": [
+        "gpo-0199",
+        "gpo-0206",
+        "gpo-0213"
+      ]
+    },
+    {
+      "id": "public_enterprise_ceo",
+      "label": "Public enterprise chief executive",
+      "family_id": "governing_boards",
+      "descriptions": 4,
+      "identifiable": 4,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0196",
+        "gpo-0200",
+        "gpo-0207",
+        "gpo-0214"
+      ]
+    },
+    {
+      "id": "advisory_chair",
+      "label": "Advisory committee chair",
+      "family_id": "governing_boards",
+      "descriptions": 2,
+      "identifiable": 2,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0081",
+        "gpo-0191"
+      ]
+    },
+    {
+      "id": "advisory_member",
+      "label": "Advisory committee member",
+      "family_id": "governing_boards",
+      "descriptions": 3,
+      "identifiable": 0,
+      "pools": 3,
+      "position_ids": [
+        "gpo-0082",
+        "gpo-0149",
+        "gpo-0192"
+      ]
+    },
+    {
+      "id": "committee_secretariat",
+      "label": "Committee secretariat officer",
+      "family_id": "governing_boards",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "statutory_representative",
+      "label": "Statutory representative member",
+      "family_id": "governing_boards",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "chief_defence_force",
+      "label": "Chief of the Defence Force",
+      "family_id": "defence_security",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0017"
+      ]
+    },
+    {
+      "id": "service_chief",
+      "label": "Service chief",
+      "family_id": "defence_security",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "public_military_commander",
+      "label": "Publicly disclosed military command appointment",
+      "family_id": "defence_security",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "police_commissioner",
+      "label": "Police Commissioner",
+      "family_id": "defence_security",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "police_deputy_commissioner",
+      "label": "Deputy Police Commissioner",
+      "family_id": "defence_security",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "public_police_commander",
+      "label": "Publicly disclosed police command appointment",
+      "family_id": "defence_security",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "security_agency_head",
+      "label": "Security or intelligence agency head",
+      "family_id": "defence_security",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "emergency_commissioner",
+      "label": "Emergency service commissioner or chief",
+      "family_id": "defence_security",
+      "descriptions": 4,
+      "identifiable": 4,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0493",
+        "gpo-0494",
+        "gpo-0495",
+        "gpo-0496"
+      ]
+    },
+    {
+      "id": "corrections_commissioner",
+      "label": "Corrections commissioner",
+      "family_id": "defence_security",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "public_uniformed_position",
+      "label": "Other published uniformed position",
+      "family_id": "defence_security",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "judge_advocate_general",
+      "label": "Judge Advocate General",
+      "family_id": "military_justice",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "chief_judge_advocate",
+      "label": "Chief Judge Advocate",
+      "family_id": "military_justice",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "judge_advocate",
+      "label": "Judge Advocate",
+      "family_id": "military_justice",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "military_prosecutions_director",
+      "label": "Director of Military Prosecutions",
+      "family_id": "military_justice",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "military_justice_registrar",
+      "label": "Registrar of Military Justice",
+      "family_id": "military_justice",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "ambassador",
+      "label": "Ambassador",
+      "family_id": "diplomatic",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "high_commissioner",
+      "label": "High Commissioner",
+      "family_id": "diplomatic",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "permanent_representative",
+      "label": "Permanent Representative",
+      "family_id": "diplomatic",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "consul_general",
+      "label": "Consul-General",
+      "family_id": "diplomatic",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "consul",
+      "label": "Consul",
+      "family_id": "diplomatic",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "honorary_consul",
+      "label": "Honorary consul",
+      "family_id": "diplomatic",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "diplomatic_mission_deputy",
+      "label": "Deputy head of mission",
+      "family_id": "diplomatic",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "diplomatic_officer",
+      "label": "Diplomatic or consular officer",
+      "family_id": "diplomatic",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "special_envoy",
+      "label": "Special envoy",
+      "family_id": "diplomatic",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "mayor",
+      "label": "Mayor",
+      "family_id": "local",
+      "descriptions": 12,
+      "identifiable": 12,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0042",
+        "gpo-0426",
+        "gpo-0432",
+        "gpo-0438",
+        "gpo-0444",
+        "gpo-0450",
+        "gpo-0456",
+        "gpo-0459",
+        "gpo-0462",
+        "gpo-0464",
+        "gpo-0467",
+        "gpo-0476"
+      ]
+    },
+    {
+      "id": "lord_mayor",
+      "label": "Lord Mayor",
+      "family_id": "local",
+      "descriptions": 8,
+      "identifiable": 8,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0417",
+        "gpo-0420",
+        "gpo-0423",
+        "gpo-0429",
+        "gpo-0435",
+        "gpo-0441",
+        "gpo-0447",
+        "gpo-0453"
+      ]
+    },
+    {
+      "id": "shire_president",
+      "label": "Shire or council President",
+      "family_id": "local",
+      "descriptions": 2,
+      "identifiable": 2,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0470",
+        "gpo-0479"
+      ]
+    },
+    {
+      "id": "deputy_mayor",
+      "label": "Deputy mayor or deputy president",
+      "family_id": "local",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0043"
+      ]
+    },
+    {
+      "id": "councillor",
+      "label": "Councillor",
+      "family_id": "local",
+      "descriptions": 22,
+      "identifiable": 0,
+      "pools": 22,
+      "position_ids": [
+        "gpo-0046",
+        "gpo-0418",
+        "gpo-0421",
+        "gpo-0424",
+        "gpo-0427",
+        "gpo-0430",
+        "gpo-0433",
+        "gpo-0436",
+        "gpo-0439",
+        "gpo-0442",
+        "gpo-0445",
+        "gpo-0448",
+        "gpo-0451",
+        "gpo-0454",
+        "gpo-0457",
+        "gpo-0460",
+        "gpo-0463",
+        "gpo-0465",
+        "gpo-0468",
+        "gpo-0471",
+        "gpo-0477",
+        "gpo-0480"
+      ]
+    },
+    {
+      "id": "local_ceo",
+      "label": "Council chief executive",
+      "family_id": "local",
+      "descriptions": 19,
+      "identifiable": 19,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0419",
+        "gpo-0422",
+        "gpo-0425",
+        "gpo-0428",
+        "gpo-0431",
+        "gpo-0434",
+        "gpo-0437",
+        "gpo-0440",
+        "gpo-0443",
+        "gpo-0446",
+        "gpo-0449",
+        "gpo-0452",
+        "gpo-0455",
+        "gpo-0458",
+        "gpo-0466",
+        "gpo-0472",
+        "gpo-0475",
+        "gpo-0478",
+        "gpo-0481"
+      ]
+    },
+    {
+      "id": "local_general_manager",
+      "label": "Council general manager",
+      "family_id": "local",
+      "descriptions": 3,
+      "identifiable": 3,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0044",
+        "gpo-0461",
+        "gpo-0469"
+      ]
+    },
+    {
+      "id": "local_administrator",
+      "label": "Council administrator",
+      "family_id": "local",
+      "descriptions": 2,
+      "identifiable": 1,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0473",
+        "gpo-0474"
+      ]
+    },
+    {
+      "id": "local_public_officer",
+      "label": "Council public officer",
+      "family_id": "local",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0045"
+      ]
+    },
+    {
+      "id": "local_committee_chair",
+      "label": "Local committee chair",
+      "family_id": "local",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "local_committee_member",
+      "label": "Local committee member",
+      "family_id": "local",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "local_authority_member",
+      "label": "Local authority or community board member",
+      "family_id": "local",
+      "descriptions": 2,
+      "identifiable": 0,
+      "pools": 2,
+      "position_ids": [
+        "gpo-0482",
+        "gpo-0483"
+      ]
+    },
+    {
+      "id": "regional_joint_chair",
+      "label": "Regional joint body chair",
+      "family_id": "local",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "regional_joint_executive",
+      "label": "Regional joint body executive",
+      "family_id": "local",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "school_principal",
+      "label": "Public school principal",
+      "family_id": "public_institutions",
+      "descriptions": 4,
+      "identifiable": 4,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0488",
+        "gpo-0489",
+        "gpo-0491",
+        "gpo-0492"
+      ]
+    },
+    {
+      "id": "school_deputy",
+      "label": "Public school deputy principal",
+      "family_id": "public_institutions",
+      "descriptions": 1,
+      "identifiable": 0,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0490"
+      ]
+    },
+    {
+      "id": "public_teacher",
+      "label": "Public-school teacher",
+      "family_id": "public_institutions",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "tafe_head",
+      "label": "Public vocational institution head",
+      "family_id": "public_institutions",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "university_chancellor",
+      "label": "Public-university Chancellor",
+      "family_id": "public_institutions",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "university_vice_chancellor",
+      "label": "Public-university Vice-Chancellor",
+      "family_id": "public_institutions",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "university_council_member",
+      "label": "Public-university council member",
+      "family_id": "public_institutions",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "hospital_ceo",
+      "label": "Public hospital or health-service chief executive",
+      "family_id": "public_institutions",
+      "descriptions": 4,
+      "identifiable": 4,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0484",
+        "gpo-0485",
+        "gpo-0486",
+        "gpo-0487"
+      ]
+    },
+    {
+      "id": "health_clinical_director",
+      "label": "Public clinical director",
+      "family_id": "public_institutions",
+      "descriptions": 3,
+      "identifiable": 3,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0500",
+        "gpo-0501",
+        "gpo-0502"
+      ]
+    },
+    {
+      "id": "public_clinical_position",
+      "label": "Published public clinical position",
+      "family_id": "public_institutions",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "public_library_head",
+      "label": "Public library head",
+      "family_id": "public_institutions",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "public_museum_head",
+      "label": "Public museum or gallery head",
+      "family_id": "public_institutions",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "public_broadcasting_head",
+      "label": "Public broadcaster head",
+      "family_id": "public_institutions",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0071"
+      ]
+    },
+    {
+      "id": "public_research_head",
+      "label": "Public research institution head",
+      "family_id": "public_institutions",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0067"
+      ]
+    },
+    {
+      "id": "service_institution_manager",
+      "label": "Public-service institution manager",
+      "family_id": "public_institutions",
+      "descriptions": 1,
+      "identifiable": 1,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0499"
+      ]
+    },
+    {
+      "id": "intergovernmental_chair",
+      "label": "Intergovernmental council chair",
+      "family_id": "joint_inquiry",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "intergovernmental_member",
+      "label": "Intergovernmental council member",
+      "family_id": "joint_inquiry",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "joint_authority_member",
+      "label": "Joint authority member",
+      "family_id": "joint_inquiry",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "joint_secretariat_head",
+      "label": "Joint secretariat head",
+      "family_id": "joint_inquiry",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "royal_commissioner",
+      "label": "Royal Commissioner",
+      "family_id": "joint_inquiry",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "inquiry_chair",
+      "label": "Public inquiry chair",
+      "family_id": "joint_inquiry",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "inquiry_member",
+      "label": "Public inquiry member",
+      "family_id": "joint_inquiry",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "inquiry_secretary",
+      "label": "Public inquiry secretary",
+      "family_id": "joint_inquiry",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "territory_administration_head",
+      "label": "Territorial administration head",
+      "family_id": "joint_inquiry",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "special_statutory_administrator",
+      "label": "Special statutory administrator",
+      "family_id": "joint_inquiry",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "position_ids": []
+    },
+    {
+      "id": "school_associate_principal",
+      "label": "Public school associate principal",
+      "family_id": "public_institutions",
+      "descriptions": 1,
+      "identifiable": 0,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0497"
+      ]
+    },
+    {
+      "id": "school_assistant_principal",
+      "label": "Public school assistant principal",
+      "family_id": "public_institutions",
+      "descriptions": 1,
+      "identifiable": 0,
+      "pools": 1,
+      "position_ids": [
+        "gpo-0498"
+      ]
+    },
+    {
+      "id": "emergency_operational_leader",
+      "label": "Emergency-service operational leader",
+      "family_id": "defence_security",
+      "descriptions": 2,
+      "identifiable": 2,
+      "pools": 0,
+      "position_ids": [
+        "gpo-0503",
+        "gpo-0504"
+      ]
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "AUS",
+      "label": "Australia — national scope container",
+      "level": "country",
+      "parent_id": null,
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "body_contexts": 0,
+      "cells": {}
+    },
+    {
+      "id": "AU",
+      "label": "Commonwealth of Australia",
+      "level": "commonwealth",
+      "parent_id": "AUS",
+      "descriptions": 174,
+      "identifiable": 145,
+      "pools": 29,
+      "body_contexts": 75,
+      "cells": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 85
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 3
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 6
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 15
+        },
+        "boards": {
+          "status": "sampled",
+          "descriptions": 52
+        },
+        "defence_security": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "NSW",
+      "label": "New South Wales",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 34,
+      "identifiable": 34,
+      "pools": 0,
+      "body_contexts": 24,
+      "cells": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 12
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 10
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 4
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "VIC",
+      "label": "Victoria",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 32,
+      "identifiable": 32,
+      "pools": 0,
+      "body_contexts": 21,
+      "cells": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 12
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 5
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "QLD",
+      "label": "Queensland",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 37,
+      "identifiable": 37,
+      "pools": 0,
+      "body_contexts": 22,
+      "cells": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 17
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 4
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "WA",
+      "label": "Western Australia",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 36,
+      "identifiable": 35,
+      "pools": 1,
+      "body_contexts": 21,
+      "cells": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 12
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 9
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "SA",
+      "label": "South Australia",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 38,
+      "identifiable": 37,
+      "pools": 1,
+      "body_contexts": 23,
+      "cells": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 12
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 10
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "TAS",
+      "label": "Tasmania",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 33,
+      "identifiable": 33,
+      "pools": 0,
+      "body_contexts": 19,
+      "cells": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 15
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 6
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 5
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "ACT",
+      "label": "Australian Capital Territory",
+      "level": "territory",
+      "parent_id": "AUS",
+      "descriptions": 25,
+      "identifiable": 25,
+      "pools": 0,
+      "body_contexts": 17,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 6
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 6
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 4
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 3
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "NT",
+      "label": "Northern Territory",
+      "level": "territory",
+      "parent_id": "AUS",
+      "descriptions": 23,
+      "identifiable": 22,
+      "pools": 1,
+      "body_contexts": 18,
+      "cells": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 6
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 3
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "JBT",
+      "label": "Jervis Bay Territory",
+      "level": "territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "body_contexts": 0,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "CX",
+      "label": "Christmas Island",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "body_contexts": 0,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "CC",
+      "label": "Cocos (Keeling) Islands",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "body_contexts": 0,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "NF",
+      "label": "Norfolk Island",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "body_contexts": 0,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "ACI",
+      "label": "Ashmore and Cartier Islands",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "body_contexts": 0,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "CSI",
+      "label": "Coral Sea Islands",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "body_contexts": 0,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "HIMI",
+      "label": "Heard Island and McDonald Islands",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "body_contexts": 0,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "AAT",
+      "label": "Australian Antarctic Territory",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "body_contexts": 0,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "NSW-ALBURY",
+      "label": "Albury local-government area",
+      "level": "local",
+      "parent_id": "NSW",
+      "descriptions": 5,
+      "identifiable": 4,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 5
+        }
+      }
+    },
+    {
+      "id": "NSW-SYDNEY",
+      "label": "City of Sydney — local-government research scope",
+      "level": "local",
+      "parent_id": "NSW",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "NSW-NEWCASTLE",
+      "label": "City of Newcastle — local-government research scope",
+      "level": "local",
+      "parent_id": "NSW",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "VIC-MELBOURNE",
+      "label": "City of Melbourne — local-government research scope",
+      "level": "local",
+      "parent_id": "VIC",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "VIC-GEELONG",
+      "label": "City of Greater Geelong — local-government research scope",
+      "level": "local",
+      "parent_id": "VIC",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "QLD-BRISBANE",
+      "label": "Brisbane City Council — local-government research scope",
+      "level": "local",
+      "parent_id": "QLD",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "QLD-TOOWOOMBA",
+      "label": "Toowoomba Regional Council — local-government research scope",
+      "level": "local",
+      "parent_id": "QLD",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "WA-PERTH",
+      "label": "City of Perth — local-government research scope",
+      "level": "local",
+      "parent_id": "WA",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "WA-GERALDTON",
+      "label": "City of Greater Geraldton — local-government research scope",
+      "level": "local",
+      "parent_id": "WA",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "SA-ADELAIDE",
+      "label": "City of Adelaide — local-government research scope",
+      "level": "local",
+      "parent_id": "SA",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "SA-MOUNT-GAMBIER",
+      "label": "City of Mount Gambier — local-government research scope",
+      "level": "local",
+      "parent_id": "SA",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "TAS-HOBART",
+      "label": "City of Hobart — local-government research scope",
+      "level": "local",
+      "parent_id": "TAS",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "TAS-LAUNCESTON",
+      "label": "City of Launceston — local-government research scope",
+      "level": "local",
+      "parent_id": "TAS",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "NT-DARWIN",
+      "label": "City of Darwin — local-government research scope",
+      "level": "local",
+      "parent_id": "NT",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "NT-ALICE-SPRINGS",
+      "label": "Alice Springs Town Council — local-government research scope",
+      "level": "local",
+      "parent_id": "NT",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "NSW-BOURKE",
+      "label": "Bourke Shire Council — local-government research scope",
+      "level": "local",
+      "parent_id": "NSW",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "VIC-BULOKE",
+      "label": "Buloke Shire Council — local-government research scope",
+      "level": "local",
+      "parent_id": "VIC",
+      "descriptions": 2,
+      "identifiable": 1,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 2
+        }
+      }
+    },
+    {
+      "id": "QLD-AURUKUN",
+      "label": "Aurukun Shire Council — local-government research scope",
+      "level": "local",
+      "parent_id": "QLD",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "TAS-CENTRAL-HIGHLANDS",
+      "label": "Central Highlands Council — local-government research scope",
+      "level": "local",
+      "parent_id": "TAS",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "WA-HALLS-CREEK",
+      "label": "Shire of Halls Creek — local-government research scope",
+      "level": "local",
+      "parent_id": "WA",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "SA-COOBER-PEDY",
+      "label": "District Council of Coober Pedy — local-government research scope",
+      "level": "local",
+      "parent_id": "SA",
+      "descriptions": 3,
+      "identifiable": 2,
+      "pools": 1,
+      "body_contexts": 1,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "NT-TIWI",
+      "label": "Tiwi Islands Regional Council — local-government research scope",
+      "level": "local",
+      "parent_id": "NT",
+      "descriptions": 4,
+      "identifiable": 2,
+      "pools": 2,
+      "body_contexts": 2,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 4
+        }
+      }
+    },
+    {
+      "id": "NT-CENTRAL-DESERT",
+      "label": "Central Desert Regional Council — local-government research scope",
+      "level": "local",
+      "parent_id": "NT",
+      "descriptions": 4,
+      "identifiable": 2,
+      "pools": 2,
+      "body_contexts": 2,
+      "cells": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 4
+        }
+      }
+    }
+  ],
+  "domains": [
+    {
+      "id": "crown",
+      "descriptions": 8,
+      "identifiable": 8,
+      "pools": 0,
+      "coverage_statuses": {
+        "not_surveyed": 32,
+        "sampled": 8
+      }
+    },
+    {
+      "id": "legislature",
+      "descriptions": 20,
+      "identifiable": 18,
+      "pools": 2,
+      "coverage_statuses": {
+        "not_surveyed": 31,
+        "sampled": 9
+      }
+    },
+    {
+      "id": "political_executive",
+      "descriptions": 10,
+      "identifiable": 10,
+      "pools": 0,
+      "coverage_statuses": {
+        "not_surveyed": 31,
+        "sampled": 9
+      }
+    },
+    {
+      "id": "public_administration",
+      "descriptions": 177,
+      "identifiable": 177,
+      "pools": 0,
+      "coverage_statuses": {
+        "not_surveyed": 31,
+        "sampled": 9
+      }
+    },
+    {
+      "id": "courts",
+      "descriptions": 65,
+      "identifiable": 64,
+      "pools": 1,
+      "coverage_statuses": {
+        "not_surveyed": 31,
+        "sampled": 9
+      }
+    },
+    {
+      "id": "tribunals",
+      "descriptions": 22,
+      "identifiable": 18,
+      "pools": 4,
+      "coverage_statuses": {
+        "not_surveyed": 31,
+        "sampled": 9
+      }
+    },
+    {
+      "id": "oversight",
+      "descriptions": 54,
+      "identifiable": 52,
+      "pools": 2,
+      "coverage_statuses": {
+        "not_surveyed": 31,
+        "sampled": 9
+      }
+    },
+    {
+      "id": "boards",
+      "descriptions": 52,
+      "identifiable": 32,
+      "pools": 20,
+      "coverage_statuses": {
+        "not_surveyed": 39,
+        "sampled": 1
+      }
+    },
+    {
+      "id": "defence_security",
+      "descriptions": 7,
+      "identifiable": 7,
+      "pools": 0,
+      "coverage_statuses": {
+        "not_surveyed": 35,
+        "sampled": 5
+      }
+    },
+    {
+      "id": "diplomacy",
+      "descriptions": 0,
+      "identifiable": 0,
+      "pools": 0,
+      "coverage_statuses": {
+        "not_surveyed": 40
+      }
+    },
+    {
+      "id": "service_delivery",
+      "descriptions": 17,
+      "identifiable": 14,
+      "pools": 3,
+      "coverage_statuses": {
+        "not_surveyed": 31,
+        "sampled": 9
+      }
+    },
+    {
+      "id": "local_government",
+      "descriptions": 72,
+      "identifiable": 47,
+      "pools": 25,
+      "coverage_statuses": {
+        "not_surveyed": 9,
+        "route_only": 8,
+        "sampled": 23
+      }
+    }
+  ],
+  "dimensions": {
+    "position_form": {
+      "aggregate": 57,
+      "office": 229,
+      "organisational_job": 218
+    },
+    "function_facets": {
+      "administration": 224,
+      "advisory": 6,
+      "constitutional": 8,
+      "court_administration": 18,
+      "defence": 7,
+      "judicial": 47,
+      "local_government": 72,
+      "oversight": 54,
+      "parliamentary": 20,
+      "political_executive": 10,
+      "service_delivery": 27,
+      "tribunal": 22
+    },
+    "current_status": {
+      "not_assessed": 504
+    },
+    "vacancy_status": {
+      "not_assessed": 504
+    },
+    "review_status": {
+      "unreviewed": 504
+    },
+    "identity_status": {
+      "provisional": 504
+    },
+    "classification_status": {
+      "analyst_proposed": 504
+    },
+    "observed_on": {
+      "2026-10-05": 416,
+      "2026-10-07": 88
+    }
+  },
+  "not_surveyed_by_scope_group": {
+    "main_nine": 23,
+    "eight_special_territories": 96,
+    "local_scopes": 253
+  },
+  "evidence": {
+    "source_observations": 622,
+    "distinct_exact_urls": 578,
+    "sources_by_access": {
+      "discovery_only": 16,
+      "html_read": 501,
+      "pdf_read": 3,
+      "unavailable": 102
+    },
+    "sources_by_access_date": {
+      "2026-10-05": 450,
+      "2026-10-07": 172
+    },
+    "direct_position_links": 536,
+    "direct_position_source_ids": 306,
+    "direct_position_exact_urls": 292,
+    "direct_links_by_access": {
+      "html_read": 519,
+      "pdf_read": 17
+    },
+    "direct_source_ids_by_access": {
+      "html_read": 303,
+      "pdf_read": 3
+    },
+    "claim_scopes": {
+      "existence_and_label_only": 536
+    },
+    "valid_from_known": 0,
+    "valid_to_known": 0,
+    "capacity_known": 0,
+    "repeated_exact_urls": [
+      {
+        "url": "https://cmc.nt.gov.au/about-us",
+        "observations": 2
+      },
+      {
+        "url": "https://darwinhigh.nt.edu.au/staff/",
+        "observations": 2
+      },
+      {
+        "url": "https://data.esa.act.gov.au/about-esa/organisational-structure",
+        "observations": 2
+      },
+      {
+        "url": "https://education.nt.gov.au/about",
+        "observations": 2
+      },
+      {
+        "url": "https://esa.act.gov.au/about-us",
+        "observations": 2
+      },
+      {
+        "url": "https://localcourt.nt.gov.au/about-us/judges",
+        "observations": 2
+      },
+      {
+        "url": "https://localcourt.nt.gov.au/contact-us",
+        "observations": 2
+      },
+      {
+        "url": "https://nt.gov.au/about-government/the-cabinet",
+        "observations": 2
+      },
+      {
+        "url": "https://nt.gov.au/community/local-councils-remote-communities-and-homelands/find-your-council",
+        "observations": 2
+      },
+      {
+        "url": "https://nt.gov.au/learning/primary-and-secondary-students/independent-public-schools",
+        "observations": 2
+      },
+      {
+        "url": "https://supremecourt.nsw.gov.au/about-us/judges.html",
+        "observations": 2
+      },
+      {
+        "url": "https://treasury.nt.gov.au/about-us",
+        "observations": 2
+      },
+      {
+        "url": "https://treasury.nt.gov.au/dtf/nttc/about-nttc",
+        "observations": 2
+      },
+      {
+        "url": "https://www.ambulance.qld.gov.au/about/organisational-structure",
+        "observations": 2
+      },
+      {
+        "url": "https://www.cairns-hinterland.health.qld.gov.au/about-us/who-we-are/board",
+        "observations": 2
+      },
+      {
+        "url": "https://www.cairns-hinterland.health.qld.gov.au/about-us/who-we-are/organisational-structure",
+        "observations": 2
+      },
+      {
+        "url": "https://www.canberrahealthservices.act.gov.au/about-us",
+        "observations": 2
+      },
+      {
+        "url": "https://www.canberrahealthservices.act.gov.au/about-us/Our-structure-and-executive-team",
+        "observations": 2
+      },
+      {
+        "url": "https://www.canberrahealthservices.act.gov.au/about-us/governance",
+        "observations": 2
+      },
+      {
+        "url": "https://www.courts.act.gov.au/supreme/about-the-courts/judiciary",
+        "observations": 2
+      },
+      {
+        "url": "https://www.courts.qld.gov.au/the-courts/supreme-court/judges-of-the-supreme-court",
+        "observations": 2
+      },
+      {
+        "url": "https://www.courts.sa.gov.au/our-judiciary/",
+        "observations": 2
+      },
+      {
+        "url": "https://www.dpc.sa.gov.au/about-the-department/our-chief-executive",
+        "observations": 2
+      },
+      {
+        "url": "https://www.dpc.sa.gov.au/about-the-department/strategic-direction",
+        "observations": 2
+      },
+      {
+        "url": "https://www.integrity.act.gov.au/reporting/disclosure-officers",
+        "observations": 2
+      },
+      {
+        "url": "https://www.lga.sa.gov.au/sa-councils/councils-listing",
+        "observations": 2
+      },
+      {
+        "url": "https://www.parliament.qld.gov.au/Visit-and-learn/About-Us/Officers-of-the-Queensland-Parliament",
+        "observations": 2
+      },
+      {
+        "url": "https://www.perthmodern.wa.edu.au/independent-school-report/",
+        "observations": 2
+      },
+      {
+        "url": "https://www.perthmodern.wa.edu.au/school-leadership-team/",
+        "observations": 2
+      },
+      {
+        "url": "https://www.premier.sa.gov.au/the-team",
+        "observations": 2
+      },
+      {
+        "url": "https://www.premier.tas.gov.au/your-government",
+        "observations": 2
+      },
+      {
+        "url": "https://www.premiers.qld.gov.au/about-us/our-structure.aspx",
+        "observations": 2
+      },
+      {
+        "url": "https://www.rch.org.au/rch/about-us/executive/",
+        "observations": 2
+      },
+      {
+        "url": "https://www.rch.org.au/rch/about/",
+        "observations": 2
+      },
+      {
+        "url": "https://www.sat.justice.wa.gov.au/S/sat_members.aspx",
+        "observations": 2
+      },
+      {
+        "url": "https://www.supremecourt.tas.gov.au/the-court/judges/current-judges/",
+        "observations": 2
+      },
+      {
+        "url": "https://www.supremecourt.vic.gov.au/about-the-court/our-judiciary/judges",
+        "observations": 2
+      },
+      {
+        "url": "https://www.supremecourt.wa.gov.au/J/judges.aspx",
+        "observations": 2
+      },
+      {
+        "url": "https://www.treasury.qld.gov.au/about-treasury/our-people/",
+        "observations": 2
+      },
+      {
+        "url": "https://www.treasury.sa.gov.au/about/our-branches",
+        "observations": 2
+      },
+      {
+        "url": "https://www.treasury.tas.gov.au/about-us/who-we-are/organisational-chart",
+        "observations": 2
+      },
+      {
+        "url": "https://www.vcat.vic.gov.au/about-vcat/our-organisation",
+        "observations": 2
+      },
+      {
+        "url": "https://www.wa.gov.au/government/premier-and-cabinet-ministers",
+        "observations": 2
+      },
+      {
+        "url": "https://www.wa.gov.au/organisation/law-almanac/state-courts",
+        "observations": 2
+      }
+    ]
+  },
+  "integrity_checks": {
+    "coverage_membership_exact": true,
+    "context_jurisdictions_match": true,
+    "all_direct_evidence_read": true,
+    "all_completeness_denominators_null": true
+  },
+  "history": [
+    {
+      "snapshot": "spine.v0.1.0",
+      "descriptions": 46,
+      "identifiable": 42,
+      "pools": 4,
+      "added_descriptions": 46,
+      "templates": 211,
+      "contexts": 35,
+      "scopes": 19,
+      "source_observations": 55,
+      "coverage_cells": 216,
+      "coverage_statuses": {
+        "sampled": 26,
+        "route_only": 16,
+        "not_surveyed": 174
+      }
+    },
+    {
+      "snapshot": "population-batch-02.2026-10-05",
+      "descriptions": 96,
+      "identifiable": 87,
+      "pools": 9,
+      "added_descriptions": 50,
+      "templates": 211,
+      "contexts": 75,
+      "scopes": 19,
+      "source_observations": 82,
+      "coverage_cells": 216,
+      "coverage_statuses": {
+        "sampled": 41,
+        "route_only": 9,
+        "not_surveyed": 166
+      }
+    },
+    {
+      "snapshot": "population-batch-03.2026-10-05",
+      "descriptions": 149,
+      "identifiable": 130,
+      "pools": 19,
+      "added_descriptions": 53,
+      "templates": 211,
+      "contexts": 89,
+      "scopes": 19,
+      "source_observations": 101,
+      "coverage_cells": 216,
+      "coverage_statuses": {
+        "sampled": 42,
+        "not_surveyed": 166,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-04.2026-10-05",
+      "descriptions": 215,
+      "identifiable": 185,
+      "pools": 30,
+      "added_descriptions": 66,
+      "templates": 211,
+      "contexts": 112,
+      "scopes": 19,
+      "source_observations": 134,
+      "coverage_cells": 216,
+      "coverage_statuses": {
+        "sampled": 42,
+        "not_surveyed": 166,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-05.2026-10-05",
+      "descriptions": 259,
+      "identifiable": 229,
+      "pools": 30,
+      "added_descriptions": 44,
+      "templates": 211,
+      "contexts": 128,
+      "scopes": 19,
+      "source_observations": 180,
+      "coverage_cells": 216,
+      "coverage_statuses": {
+        "sampled": 50,
+        "not_surveyed": 158,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-06.2026-10-05",
+      "descriptions": 276,
+      "identifiable": 246,
+      "pools": 30,
+      "added_descriptions": 17,
+      "templates": 211,
+      "contexts": 128,
+      "scopes": 19,
+      "source_observations": 205,
+      "coverage_cells": 216,
+      "coverage_statuses": {
+        "sampled": 50,
+        "not_surveyed": 158,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-07.2026-10-05",
+      "descriptions": 315,
+      "identifiable": 285,
+      "pools": 30,
+      "added_descriptions": 39,
+      "templates": 211,
+      "contexts": 159,
+      "scopes": 19,
+      "source_observations": 270,
+      "coverage_cells": 216,
+      "coverage_statuses": {
+        "sampled": 58,
+        "not_surveyed": 150,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-08.2026-10-05",
+      "descriptions": 357,
+      "identifiable": 327,
+      "pools": 30,
+      "added_descriptions": 42,
+      "templates": 211,
+      "contexts": 175,
+      "scopes": 19,
+      "source_observations": 326,
+      "coverage_cells": 216,
+      "coverage_statuses": {
+        "sampled": 66,
+        "not_surveyed": 142,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-09.2026-10-05",
+      "descriptions": 385,
+      "identifiable": 355,
+      "pools": 30,
+      "added_descriptions": 28,
+      "templates": 211,
+      "contexts": 197,
+      "scopes": 19,
+      "source_observations": 383,
+      "coverage_cells": 216,
+      "coverage_statuses": {
+        "sampled": 66,
+        "not_surveyed": 142,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-10.2026-10-05",
+      "descriptions": 416,
+      "identifiable": 386,
+      "pools": 30,
+      "added_descriptions": 31,
+      "templates": 211,
+      "contexts": 228,
+      "scopes": 19,
+      "source_observations": 450,
+      "coverage_cells": 216,
+      "coverage_statuses": {
+        "sampled": 66,
+        "not_surveyed": 142,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-11.2026-10-07",
+      "descriptions": 458,
+      "identifiable": 414,
+      "pools": 44,
+      "added_descriptions": 42,
+      "templates": 211,
+      "contexts": 242,
+      "scopes": 33,
+      "source_observations": 517,
+      "coverage_cells": 384,
+      "coverage_statuses": {
+        "sampled": 80,
+        "not_surveyed": 296,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-12.2026-10-07",
+      "descriptions": 483,
+      "identifiable": 429,
+      "pools": 54,
+      "added_descriptions": 25,
+      "templates": 211,
+      "contexts": 252,
+      "scopes": 41,
+      "source_observations": 561,
+      "coverage_cells": 480,
+      "coverage_statuses": {
+        "sampled": 88,
+        "not_surveyed": 384,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-13.2026-10-07",
+      "descriptions": 496,
+      "identifiable": 441,
+      "pools": 55,
+      "added_descriptions": 13,
+      "templates": 211,
+      "contexts": 264,
+      "scopes": 41,
+      "source_observations": 606,
+      "coverage_cells": 480,
+      "coverage_statuses": {
+        "sampled": 100,
+        "not_surveyed": 372,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-14.2026-10-07",
+      "descriptions": 498,
+      "identifiable": 441,
+      "pools": 57,
+      "added_descriptions": 2,
+      "templates": 213,
+      "contexts": 264,
+      "scopes": 41,
+      "source_observations": 610,
+      "coverage_cells": 480,
+      "coverage_statuses": {
+        "sampled": 100,
+        "not_surveyed": 372,
+        "route_only": 8
+      }
+    },
+    {
+      "snapshot": "population-batch-15.2026-10-07",
+      "descriptions": 504,
+      "identifiable": 447,
+      "pools": 57,
+      "added_descriptions": 6,
+      "templates": 214,
+      "contexts": 265,
+      "scopes": 41,
+      "source_observations": 622,
+      "coverage_cells": 480,
+      "coverage_statuses": {
+        "sampled": 100,
+        "not_surveyed": 372,
+        "route_only": 8
+      }
+    }
+  ],
+  "commonwealth_source_index": {
+    "source_universe": "The Title table on one Australian Government Directory Commonwealth entities and companies index, observed on 5 October 2026; all 197 listed body labels retained. Not all AGOR bodies, all government organisations, or all offices.",
+    "rows": 197,
+    "position_coverage": {
+      "not_started": 150,
+      "sampled": 47
+    },
+    "linked_position_ids": 159,
+    "linked_context_ids": 67,
+    "not_started_row_ids": [
+      "cwu-0001",
+      "cwu-0002",
+      "cwu-0004",
+      "cwu-0005",
+      "cwu-0006",
+      "cwu-0007",
+      "cwu-0008",
+      "cwu-0009",
+      "cwu-0013",
+      "cwu-0014",
+      "cwu-0015",
+      "cwu-0016",
+      "cwu-0017",
+      "cwu-0018",
+      "cwu-0019",
+      "cwu-0020",
+      "cwu-0022",
+      "cwu-0023",
+      "cwu-0024",
+      "cwu-0025",
+      "cwu-0026",
+      "cwu-0027",
+      "cwu-0028",
+      "cwu-0029",
+      "cwu-0030",
+      "cwu-0031",
+      "cwu-0032",
+      "cwu-0033",
+      "cwu-0034",
+      "cwu-0037",
+      "cwu-0039",
+      "cwu-0040",
+      "cwu-0041",
+      "cwu-0042",
+      "cwu-0043",
+      "cwu-0044",
+      "cwu-0045",
+      "cwu-0048",
+      "cwu-0049",
+      "cwu-0051",
+      "cwu-0053",
+      "cwu-0054",
+      "cwu-0056",
+      "cwu-0057",
+      "cwu-0058",
+      "cwu-0059",
+      "cwu-0060",
+      "cwu-0061",
+      "cwu-0062",
+      "cwu-0064",
+      "cwu-0066",
+      "cwu-0067",
+      "cwu-0068",
+      "cwu-0069",
+      "cwu-0070",
+      "cwu-0071",
+      "cwu-0072",
+      "cwu-0074",
+      "cwu-0076",
+      "cwu-0077",
+      "cwu-0078",
+      "cwu-0079",
+      "cwu-0081",
+      "cwu-0082",
+      "cwu-0083",
+      "cwu-0084",
+      "cwu-0085",
+      "cwu-0097",
+      "cwu-0099",
+      "cwu-0101",
+      "cwu-0104",
+      "cwu-0105",
+      "cwu-0106",
+      "cwu-0107",
+      "cwu-0108",
+      "cwu-0110",
+      "cwu-0111",
+      "cwu-0112",
+      "cwu-0113",
+      "cwu-0114",
+      "cwu-0116",
+      "cwu-0117",
+      "cwu-0118",
+      "cwu-0119",
+      "cwu-0120",
+      "cwu-0121",
+      "cwu-0122",
+      "cwu-0123",
+      "cwu-0124",
+      "cwu-0125",
+      "cwu-0126",
+      "cwu-0128",
+      "cwu-0129",
+      "cwu-0130",
+      "cwu-0131",
+      "cwu-0132",
+      "cwu-0134",
+      "cwu-0135",
+      "cwu-0136",
+      "cwu-0139",
+      "cwu-0140",
+      "cwu-0141",
+      "cwu-0144",
+      "cwu-0145",
+      "cwu-0146",
+      "cwu-0147",
+      "cwu-0149",
+      "cwu-0150",
+      "cwu-0151",
+      "cwu-0152",
+      "cwu-0153",
+      "cwu-0154",
+      "cwu-0156",
+      "cwu-0157",
+      "cwu-0158",
+      "cwu-0159",
+      "cwu-0161",
+      "cwu-0162",
+      "cwu-0163",
+      "cwu-0164",
+      "cwu-0165",
+      "cwu-0166",
+      "cwu-0167",
+      "cwu-0168",
+      "cwu-0169",
+      "cwu-0170",
+      "cwu-0171",
+      "cwu-0172",
+      "cwu-0173",
+      "cwu-0174",
+      "cwu-0176",
+      "cwu-0177",
+      "cwu-0178",
+      "cwu-0179",
+      "cwu-0180",
+      "cwu-0181",
+      "cwu-0182",
+      "cwu-0183",
+      "cwu-0184",
+      "cwu-0187",
+      "cwu-0188",
+      "cwu-0189",
+      "cwu-0190",
+      "cwu-0191",
+      "cwu-0192",
+      "cwu-0193",
+      "cwu-0194",
+      "cwu-0195",
+      "cwu-0196",
+      "cwu-0197"
+    ]
+  }
+}

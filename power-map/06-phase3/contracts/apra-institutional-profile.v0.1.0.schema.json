@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:maw-aus:apra-institutional-profile:0.1.0",
+  "title": "Bounded APRA institutional profile, local only",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "result_kind", "canonical_record", "provenance", "organisation", "historical_reform", "procurement", "positions_2026", "board_review_context", "exclusions", "limits"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"}, "result_kind": {"const": "bounded_institutional_profile"}, "canonical_record": {"const": false},
+    "provenance": {"type": "object", "additionalProperties": false, "required": ["snapshot_date", "snapshot_sha256", "approval_sha256", "audit_sha256", "scope_sha256", "source_fingerprints"], "properties": {
+      "snapshot_date": {"const": "2026-10-01"}, "snapshot_sha256": {"const": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483"},
+      "approval_sha256": {"$ref": "#/$defs/hash"}, "audit_sha256": {"$ref": "#/$defs/hash"}, "scope_sha256": {"$ref": "#/$defs/hash"},
+      "source_fingerprints": {"type": "array", "minItems": 6, "maxItems": 6, "items": {"type": "object", "additionalProperties": false, "required": ["key", "path", "sha256"], "properties": {"key": {"type": "string"}, "path": {"type": "string"}, "sha256": {"$ref": "#/$defs/hash"}}}}
+    }},
+    "organisation": {"$ref": "#/$defs/entity", "properties": {"id": {"const": "ent-2fce6be6cb3557e0b5e94ebe91d9c61c"}, "type": {"const": "organisation"}}},
+    "historical_reform": {"type": "object", "additionalProperties": false, "required": ["reform", "relationships", "events"], "properties": {
+      "reform": {"$ref": "#/$defs/entity", "properties": {"id": {"const": "ent-dad0fdc1ef2857a283d2f39b671e6b75"}}},
+      "relationships": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/reform_relationship"}},
+      "events": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/reform_event"}}
+    }},
+    "procurement": {"type": "object", "additionalProperties": false, "required": ["notices", "relationship_count", "value_semantics"], "properties": {
+      "notices": {"type": "array", "minItems": 10, "maxItems": 10, "items": {"$ref": "#/$defs/notice"}}, "relationship_count": {"const": 10}, "value_semantics": {"type": "string", "minLength": 1}
+    }},
+    "positions_2026": {"type": "object", "additionalProperties": false, "required": ["reform_id", "claims", "message"], "properties": {
+      "reform_id": {"const": "ent-20a594711c355c6fa0f906f7dc8d25d0"}, "claims": {"type": "array", "maxItems": 0}, "message": {"const": "No verified position claim for this canonical ID in the selected 2026 corpus."}
+    }},
+    "board_review_context": {"type": "object", "additionalProperties": false, "required": ["kind", "canonical_relationship", "body", "rationale", "review_assessment", "review_path", "rows"], "properties": {
+      "kind": {"const": "review_metadata_only_not_canonical_relationship"}, "canonical_relationship": {"const": false},
+      "body": {"$ref": "#/$defs/entity", "properties": {"id": {"const": "ent-c8c185f2313b5cc5b6af6c3d5c7d3be1"}, "type": {"const": "arrangement"}}},
+      "rationale": {"type": "string"}, "review_assessment": {"type": "string"},
+      "review_path": {"const": "../../09-appointments-interlocks/review/outputs/p-review.2026-10-01/p-review.json"},
+      "rows": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"$ref": "#/$defs/appointment"}}
+    }},
+    "exclusions": {"type": "object", "additionalProperties": false, "required": ["held_appointment_rows", "held_appointment_queue_items", "vacancies", "procurement_open_source_records", "total_existing_open_review_items", "new_audit_gaps_written_to_canonical_queue"], "properties": {
+      "held_appointment_rows": {"const": 6}, "held_appointment_queue_items": {"const": 18}, "vacancies": {"const": 2}, "procurement_open_source_records": {"const": 11}, "total_existing_open_review_items": {"const": 29}, "new_audit_gaps_written_to_canonical_queue": {"const": false}
+    }},
+    "limits": {"type": "array", "minItems": 7, "items": {"type": "string", "minLength": 1}}
+  },
+  "$defs": {
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "id": {"type": "string", "pattern": "^(ent|evt|rel|arow|anc|src)-[a-zA-Z0-9-]+$"},
+    "date": {"type": "string", "format": "date"}, "optional_date": {"type": ["string", "null"], "format": "date"},
+    "evidence": {"type": "object", "additionalProperties": false, "required": ["anchor_id", "source_id", "title", "url", "publisher", "locator", "paraphrase", "retrieved_at", "published_at", "source_review_status", "snapshot_status", "content_hash"], "properties": {
+      "anchor_id": {"$ref": "#/$defs/id"}, "source_id": {"$ref": "#/$defs/id"}, "title": {"type": "string"}, "url": {"type": "string", "pattern": "^https://"}, "publisher": {"type": "string"}, "locator": {"type": "string"}, "paraphrase": {"type": ["string", "null"]},
+      "retrieved_at": {"type": "string"}, "published_at": {"type": ["string", "null"]}, "source_review_status": {"type": "string"}, "snapshot_status": {"type": "string"}, "content_hash": {"type": ["string", "null"]}
+    }},
+    "record": {"type": "object", "additionalProperties": false, "required": ["kind", "id", "review_status", "confidence", "note_path", "evidence"], "properties": {
+      "kind": {"enum": ["entity", "event", "relationship"]}, "id": {"$ref": "#/$defs/id"}, "review_status": {"const": "verified"}, "confidence": {"enum": ["high", "medium"]},
+      "note_path": {"type": "string", "pattern": "^\\.\\./\\.\\./07-obsidian/generated/(entities|events|relationships)/(ent|evt|rel)-[A-Za-z0-9-]+\\.md$"},
+      "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/evidence"}}
+    }},
+    "entity": {"type": "object", "additionalProperties": false, "required": ["id", "name", "type", "record", "identifiers"], "properties": {
+      "id": {"$ref": "#/$defs/id"}, "name": {"type": "string"}, "type": {"enum": ["organisation", "arrangement", "person", "scheme", "reform"]}, "record": {"$ref": "#/$defs/record"},
+      "identifiers": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["system", "value", "valid_from", "valid_to"], "properties": {"system": {"type": "string"}, "value": {"type": "string"}, "valid_from": {"$ref": "#/$defs/optional_date"}, "valid_to": {"$ref": "#/$defs/optional_date"}}}}
+    }},
+    "reform_relationship": {"type": "object", "additionalProperties": false, "required": ["record", "predicate", "subject_id", "object", "valid_from", "valid_to", "assertion_type", "functions"], "properties": {
+      "record": {"$ref": "#/$defs/record"}, "predicate": {"enum": ["ADMINISTERS", "IMPLEMENTS"]}, "subject_id": {"const": "ent-2fce6be6cb3557e0b5e94ebe91d9c61c"}, "object": {"$ref": "#/$defs/entity"},
+      "valid_from": {"$ref": "#/$defs/date"}, "valid_to": {"$ref": "#/$defs/optional_date"}, "assertion_type": {"const": "declared"}, "functions": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+    }},
+    "reform_event": {"type": "object", "additionalProperties": false, "required": ["record", "name", "description", "event_type", "event_date", "event_end_date", "roles"], "properties": {
+      "record": {"$ref": "#/$defs/record"}, "name": {"type": "string"}, "description": {"type": "string"}, "event_type": {"enum": ["test_result", "commencement"]}, "event_date": {"$ref": "#/$defs/date"}, "event_end_date": {"$ref": "#/$defs/optional_date"}, "roles": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+    }},
+    "notice": {"type": "object", "additionalProperties": false, "required": ["notice_id", "agency_id", "supplier", "description", "category", "start_date", "end_date", "publish_date", "reported_value_aud", "standing_offer_id", "event_record", "relationship_record", "source_row"], "properties": {
+      "notice_id": {"type": "string", "pattern": "^CN[0-9]+$"}, "agency_id": {"const": "ent-2fce6be6cb3557e0b5e94ebe91d9c61c"}, "supplier": {"$ref": "#/$defs/entity"}, "description": {"type": "string"}, "category": {"type": "string"}, "start_date": {"$ref": "#/$defs/date"}, "end_date": {"$ref": "#/$defs/date"}, "publish_date": {"$ref": "#/$defs/optional_date"},
+      "reported_value_aud": {"type": "string", "pattern": "^[0-9]+\\.[0-9]{2}$"}, "standing_offer_id": {"const": "SON3751667"}, "event_record": {"$ref": "#/$defs/record"}, "relationship_record": {"$ref": "#/$defs/record"}, "source_row": {"type": "integer", "minimum": 1}
+    }},
+    "appointment": {"type": "object", "additionalProperties": false, "required": ["row_id", "person", "body_id", "role", "term", "source_cells", "source_url", "source_locator", "source_row_sha256", "review_assessment", "research_rationale", "identity_rationale", "event_record", "membership_record"], "properties": {
+      "row_id": {"$ref": "#/$defs/id"}, "person": {"$ref": "#/$defs/entity", "properties": {"type": {"const": "person"}}}, "body_id": {"const": "ent-c8c185f2313b5cc5b6af6c3d5c7d3be1"}, "role": {"type": "string"},
+      "term": {"type": "object", "additionalProperties": false, "required": ["from", "to"], "properties": {"from": {"$ref": "#/$defs/date"}, "to": {"$ref": "#/$defs/date"}}},
+      "source_cells": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "string"}}, "source_url": {"type": "string", "pattern": "^https://"}, "source_locator": {"type": "string"}, "source_row_sha256": {"$ref": "#/$defs/hash"},
+      "review_assessment": {"type": "string"}, "research_rationale": {"type": "string"}, "identity_rationale": {"type": "string"}, "event_record": {"$ref": "#/$defs/record"}, "membership_record": {"$ref": "#/$defs/record"}
+    }}
+  }
+}

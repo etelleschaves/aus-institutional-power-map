@@ -1,0 +1,115 @@
+{
+  "batch_manifest_version": "0.1.0",
+  "batch_id": "performance-test-submission-position-expansion-2026-09-16",
+  "snapshot_date": "2026-09-16",
+  "reform_external_id": {
+    "system": "treasury_consultation_id",
+    "value": "c2026-763205"
+  },
+  "component_manifest": "power-map/05-phase2/reform/performance-test-components-2026.json",
+  "coverage": {
+    "kind": "discovery_led_public_expansion_batch",
+    "is_complete_submission_universe": false,
+    "selection_rule": "Hash-verifiable primary institutional PDFs from the dated public-submission coverage register.",
+    "non_inference": "Absence from this batch is not evidence that an actor did not submit or exert influence; ASFA and AustralianSuper were excluded when automated acquisition was blocked and are tracked in the separate access-completion batch."
+  },
+  "review_order": [
+    "entity",
+    "event",
+    "relationship",
+    "claim"
+  ],
+  "sources": [
+    {
+      "package_id": "aic-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/aic-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-aic-performance-test-submission-2026",
+      "sha256": "3db157900c0a0c60aea7cc675750632de14d1a485be61e8557709732aabc0c51",
+      "expected_records": {
+        "entity": 1,
+        "event": 1,
+        "relationship": 1,
+        "claim": 2
+      }
+    },
+    {
+      "package_id": "asfi-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/asfi-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-asfi-performance-test-submission-2026",
+      "sha256": "330fb5fac81b8ebfc722784a830b067c8f20cb9255148a38bc798ae6d0aadc6a",
+      "expected_records": {
+        "entity": 1,
+        "event": 1,
+        "relationship": 1,
+        "claim": 4
+      }
+    },
+    {
+      "package_id": "ceig-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/ceig-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-ceig-performance-test-submission-2026",
+      "sha256": "62475db620551dccaa5cb0aa3c6ed52e62bbe6ab715ab2543ad01a46bad25f58",
+      "expected_records": {
+        "entity": 1,
+        "event": 1,
+        "relationship": 1,
+        "claim": 3
+      }
+    },
+    {
+      "package_id": "cfa-australia-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/cfa-australia-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-cfa-australia-performance-test-submission-2026",
+      "sha256": "fd16b342185dd9e20a29ba4efe1d37ca219fb04933311599171d916db7b76b4f",
+      "expected_records": {
+        "entity": 1,
+        "event": 1,
+        "relationship": 1,
+        "claim": 4
+      }
+    },
+    {
+      "package_id": "conexus-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/conexus-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-conexus-performance-test-submission-2026",
+      "sha256": "55d58ca6b6929e872de665218539ab954f49d73f82f27c390d502a6d2c1c4d36",
+      "expected_records": {
+        "entity": 1,
+        "event": 1,
+        "relationship": 1,
+        "claim": 4
+      }
+    },
+    {
+      "package_id": "rest-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/rest-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-rest-performance-test-submission-2026",
+      "sha256": "3bc8302a1ff679df045860f885539b5685c5cf295ee8977ba67a57978621b075",
+      "expected_records": {
+        "entity": 1,
+        "event": 1,
+        "relationship": 1,
+        "claim": 4
+      }
+    },
+    {
+      "package_id": "riaa-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/riaa-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-riaa-performance-test-submission-2026",
+      "sha256": "12e4ab8acfe97927339672a823028aa70f0b0013d91d8584e8acff634951a36b",
+      "expected_records": {
+        "entity": 1,
+        "event": 1,
+        "relationship": 1,
+        "claim": 4
+      }
+    }
+  ],
+  "expected_totals": {
+    "sources": 7,
+    "entity": 7,
+    "event": 7,
+    "relationship": 7,
+    "claim": 25
+  }
+}

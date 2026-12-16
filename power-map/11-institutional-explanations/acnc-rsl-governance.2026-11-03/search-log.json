@@ -1,0 +1,74 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    "site.acnc.gov.au \"RSL NSW\" \"enforceable undertaking\"",
+    "site.acnc.gov.au \"RSL NSW\" \"complied\"",
+    "site.acnc.gov.au \"RSL NSW\" \"undertaking\" filetype:pdf",
+    "site.rslnsw.org.au \"enforceable undertaking\" \"ACNC\" \"2021\"",
+    "\"RSL NSW\" \"ACNC\" \"undertaking\" \"completed\"",
+    "\"RSL NSW\" \"enforceable undertaking\" pdf 2018 15 measures",
+    "site.rslnsw.org.au \"ACNC\" \"2021\" \"undertaking\" \"satisfied\""
+  ],
+  "local_capture_attempts": [
+    {
+      "id": "acnc-release",
+      "url": "https://www.acnc.gov.au/media/news/acnc-takes-compliance-action-against-two-rsl-charities",
+      "started_at": "2026-11-03T15:57:09.449479+00:00",
+      "status": "failed; no retry",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T15:57:50.393963+00:00"
+    },
+    {
+      "id": "annual2021",
+      "url": "https://rslnsw.org.au/wp-content/uploads/2021/12/2021-Annual-Report-and-Financial-Statements-ending-30-June-2021_Final.pdf",
+      "started_at": "2026-11-03T15:57:38.938658+00:00",
+      "final_url": "https://rslnsw.org.au/wp-content/uploads/2021/12/2021-Annual-Report-and-Financial-Statements-ending-30-June-2021_Final.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "extraction_stderr": "",
+      "path": "/tmp/maw-rsl-acnc-20261103/annual2021.pdf",
+      "bytes": 913958,
+      "sha256": "e8bdb6dbb1397cffdd25d1af34bb877254e3e9a091633c5d24c42efa3b8fb115",
+      "completed_at": "2026-11-03T15:57:42.704240+00:00"
+    },
+    {
+      "id": "annual2019",
+      "url": "https://www.parliament.nsw.gov.au/tp/files/76953/RSL%20NSW%20Annual%20Report%202018-2019.pdf",
+      "started_at": "2026-11-03T15:57:38.938904+00:00",
+      "status": "failed; no retry",
+      "error": "HTTP Error 403: Forbidden",
+      "completed_at": "2026-11-03T15:57:39.844944+00:00"
+    }
+  ],
+  "reader_denial": {
+    "url": "https://rslnsw.org.au/wp-content/uploads/2021/12/2021-Annual-Report-and-Financial-Statements-ending-30-June-2021_Final.pdf",
+    "reason": "HTTP403 Forbidden"
+  },
+  "source_stops": [
+    {
+      "url": "https://www.acnc.gov.au/media/news/acnc-takes-compliance-action-against-two-rsl-charities",
+      "reason": "local capture read timeout; reference reader previously succeeded"
+    },
+    {
+      "url": "https://www.parliament.nsw.gov.au/tp/files/76953/RSL%20NSW%20Annual%20Report%202018-2019.pdf",
+      "reason": "local capture HTTP403; selected reader content previously succeeded"
+    },
+    {
+      "url": "https://rslnsw.org.au/wp-content/uploads/2021/12/2021-Annual-Report-and-Financial-Statements-ending-30-June-2021_Final.pdf",
+      "reason": "reader HTTP403; same-batch subsequent capture returned200 but excluded"
+    }
+  ],
+  "sequencing_exception": "The same functions.exec invocation awaited the web reader and then launched a prewritten capture script without inspecting the returned denial. Thus the2021localrequest started after the tool had internally returned403, before the assistant received/reviewed the combined result. This was a sequencing error, not a permitted successful-source inference. Capture preserved but excluded from research; no subsequent source requests.",
+  "new_HTTP403_targets": 2,
+  "technical_read_timeouts": 1,
+  "source_bytes_used_for_findings": 0,
+  "local_successful_downloads": 1,
+  "excluded_downloads": 1,
+  "same_batch_post_denial_request": true,
+  "further_requests_after_combined_results_reviewed": false,
+  "prior_stopped_sources_requested": false,
+  "alternate_route_or_mirror_requests": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "coverage_limit": "Seven searches, one release read and two report reads; two reference-only sources support findings. No original undertaking located. Search snippets about2021completion not used as findings."
+}

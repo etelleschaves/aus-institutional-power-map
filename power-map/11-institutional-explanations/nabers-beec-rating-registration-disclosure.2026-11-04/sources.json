@@ -1,0 +1,52 @@
+{
+  "observed_at_utc": "2026-11-04 T 07:32:16.713217+00:00",
+  "sources": [
+    {
+      "id": "NABERS-component",
+      "url": "https://www.cbd.gov.au/how-get-certified/nabers-energy-offices-ratings/nabers-energy-offices-rating",
+      "title": "CBD: NABERS Energy for offices rating",
+      "temporal_scope": "Currently served programme guidance, not independently verified historical/current statutory text or the full technical rating rules.",
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "BEEC-process",
+      "url": "https://www.cbd.gov.au/how-get-certified/building-energy-efficiency-certificates-beecs/building-energy-efficiency-certificate",
+      "title": "CBD: Building Energy Efficiency Certificate",
+      "temporal_scope": "Currently served process, components and validity account; not an individual application/approval or compliance audit.",
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "register-entry",
+      "url": "https://www.cbd.gov.au/which-buildings-are-affected/find-rated-building/find-rated-building",
+      "title": "CBD: Find a rated building",
+      "temporal_scope": "Public register scope and expiry warning; public embedded search discovered through visible page state.",
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "public-register",
+      "url": "https://cbdportal.cbd.gov.au/RatedBuildingSearch/",
+      "title": "Public Building Energy Efficiency Register: one address search",
+      "temporal_scope": "Manual AX/DOM observation on 4 November 2026 of one completed public search, including current/expired rows. No export, certificate PDF, history detail, assessment or private application read.",
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    }
+  ],
+  "limits": [
+    "Four official programme/register resources, not independent legal, assessment, emissions, advertising or ownership assurance. Current served guidance is not a verified statutory edition.",
+    "One public address query returned 17 visible certificate rows; this is bounded observed metadata, not a complete national/history export or proof of every physical building identity.",
+    "Certificate body, functional-space coverage, underlying bills/meters, base/whole scope, TLA, assessor accreditation instrument, approval decision, advertising/transaction and compliance records unread.",
+    "Three embedded UI control errors were checked against current state and resolved by opening the same observed public search resource top-level. No HTTP/access denial or recovery of a failed source; only one completed search.",
+    "No private assessor application portal/login, direct underlying API call, certificate/history button, export/download, source bytes/hash/archive, screenshot/visual audit, private records, contact, application or upload."
+  ]
+}

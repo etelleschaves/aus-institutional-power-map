@@ -1,0 +1,442 @@
+{
+  "artifacts": [
+    {
+      "path": "data/appointments.v0.1.0.json",
+      "sha256": "2924127e92ecef08ddcc388d271a945a5988631af610f71f6d8b365734d40d38"
+    },
+    {
+      "path": "index.html",
+      "sha256": "d493fff17e88502e690c7bed02affb5c40e8c93d5e3d5b822a76a9f4135353c0"
+    }
+  ],
+  "canonical_writes": 0,
+  "counts": {
+    "bodies": 5,
+    "canonical_evidence_links": 298,
+    "held_queue_items": 18,
+    "held_rows": 6,
+    "occupied_source_rows": 42,
+    "reviewed_people": 33,
+    "reviewed_rows": 36,
+    "vacancies": 2
+  },
+  "database_connected": false,
+  "deployment_performed": false,
+  "implementation": [
+    {
+      "path": "power-map/system/src/power_map/appointments_browser.py",
+      "sha256": "92d8e561e3f1d563a3bf8c63928d6308bfa980616139e3c0eda8f0d7947bc813"
+    },
+    {
+      "path": "power-map/06-phase3/contracts/appointments-browser.v0.1.0.schema.json",
+      "sha256": "6981f2341d79f4b809cb1ffaf798006892abd44cb69c4e60a680487c38353eb9"
+    },
+    {
+      "path": "power-map/apps/appointments-browser/template.html",
+      "sha256": "19f2eed4de22c89fc03e635021562c9b8c591aabfa6f20fdd57a06e81fb2673d"
+    },
+    {
+      "path": "power-map/apps/appointments-browser/style.css",
+      "sha256": "28acb1d44a936d06034920e2c6455ba4aecfb8ae8234ed2c80536a300401aa57"
+    },
+    {
+      "path": "power-map/apps/appointments-browser/core.js",
+      "sha256": "8abb6b3e533b54236fe64764cf114da36abea0bb1bceed5974e6235f53412340"
+    },
+    {
+      "path": "power-map/apps/appointments-browser/browser.js",
+      "sha256": "6d16573a1a50677353af93d883492a4530d6f7f7e1efe43d2d59d467deb033bc"
+    }
+  ],
+  "input_hashes": {
+    "audit": "b238af4a8e06246fd3b73952bfe7213746988a0be9f2e0d8fc02c566b98d08ce",
+    "bundle": "6288df4187cd512427db041de37cc534ecf1a912144e1112070a8fea5bc0d252",
+    "manifest": "c16d4adada417d9008f667c6e3baecbd77f32196a8feec04624cd3ae7c54a281",
+    "receipt": "b5a054ccd595a03d15c2b9fed670f7e0d935e5a582fd14962de63bba733dc365",
+    "review": "b7199c66377ef35842881b6d17cd99b6c6a65bcd05abcd605833c56cfcf56bb9",
+    "snapshot": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483"
+  },
+  "verified_frozen_files": [
+    {
+      "path": "power-map/00-governance/Appointments_reviewed_endpoint_exception.2026-10-01.md",
+      "sha256": "fa7d90ca45efdccae762a2e1e36cb48350e1df0844d85ceab1e85cbb54f397a4"
+    },
+    {
+      "path": "power-map/00-governance/Identity_and_review_workflow.md",
+      "sha256": "cc34bc05519db50539749b8bd95a7528025b5ba7b3ad9c2f93011e18194780a6"
+    },
+    {
+      "path": "power-map/01-ontology/schemas/entity.schema.v0.2.0.json",
+      "sha256": "7f652a06d56954347f4fb7e051acc0101d79f6fa5a6c73ac2404f0a519758e79"
+    },
+    {
+      "path": "power-map/01-ontology/schemas/event.schema.v0.1.0.json",
+      "sha256": "530e0b0426944f0601392a1cb39d1970286bbc1c8b088edae200c721243af0d1"
+    },
+    {
+      "path": "power-map/01-ontology/schemas/evidence.schema.v0.1.0.json",
+      "sha256": "f9dc118fcbb32d6e3ce98f9852f5573facb576c73c38ee18edcf2126422214b3"
+    },
+    {
+      "path": "power-map/01-ontology/schemas/relationship.schema.v0.2.0.json",
+      "sha256": "ed60212e8fe41980cf4a58bb7ddb11c00e0d37502f01a0a319d8c1e0cc4f57ec"
+    },
+    {
+      "path": "power-map/02-sources/source-inventory.v0.1.0.json",
+      "sha256": "3129ccc4ea4e74edc7bf2d433d25b035d0e672555c2a15ca00364dae5265cdd1"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/README.md",
+      "sha256": "4302de1eb4e85c3da292f9fc1eab247c07e6559664ef2f6c6b08ece4a7757aea"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/canonical-snapshot.json",
+      "sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/historical-product-outcomes.json",
+      "sha256": "11c6d85d5741df4f191b3ffe8a553487cf304b8cca83f746ab57317f1af32da7"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/ingest-audit.json",
+      "sha256": "b238af4a8e06246fd3b73952bfe7213746988a0be9f2e0d8fc02c566b98d08ce"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/local-refresh-lock.json",
+      "sha256": "aacf46057ee42186956f6a0f928df47d5923729b46c000f4b408a6d8cce45686"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/procurement-landscape.json",
+      "sha256": "e9013859cddb0946fb711d84d133f5bef1ba480048b7438f868c7632b6fcd38e"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/reform-position-explorer.json",
+      "sha256": "d3951b875cf9f4cbcf47870e7c99075e82d9bc0cf7f7c904028605c01d0888b4"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/refresh-verification.final.json",
+      "sha256": "d3d700c9ba1bf633cc6360ae5284755acb8ec44b30f56a62a887ef5f0b7dca93"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/refresh-verification.json",
+      "sha256": "aa49e2bd945c102d62a48b4a67322a8fcc442180562852323814ad7373c1d5b6"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/refresh_local.py",
+      "sha256": "6954d3934f8a609320665bc8228aeba1fdb5d9574854c4d5e7ad56183271a248"
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/test-verification.json",
+      "sha256": "0cc04299d4b0b6cd35e6f8881be0f4fa911857a67b51e1d1619e659ec48627ed"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/STATUS.P-review.2026-10-01.md",
+      "sha256": "38ae57b3f6c1f28aaf035dacc00752dd561cbeee689fa355897efe8a5830d113"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/STATUS.application.2026-10-01.md",
+      "sha256": "6a2b9e38e945424f9630056fe1cb26663c2a37340003cad651f246d8ea858ca6"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/STATUS.applied.2026-10-01.md",
+      "sha256": "c9f342056221c43732715955a4995e91fb04a4847de6b40cf7fa1e4f7ee30164"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/STATUS.approved.2026-10-01.md",
+      "sha256": "bd7ba7c9b3f16214f69605e4f51ba5efb929f72ce47d4a2db381b6e3c0995159"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/STATUS.ingest.2026-10-01.md",
+      "sha256": "268091b47980db01fe7cc0443bcfa8e70edf2580f2af11304e1a2b400d576efd"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/STATUS.projections.2026-10-01.md",
+      "sha256": "e746e084506b723dbe23753e416f144815ac48af9f71d15ca18173fb7201c207"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/commonwealth-appointments-pilot-scope.v0.1.0.json",
+      "sha256": "4723332e9130fe476ca4343024c9f8098386a6a614351e378a06c6121ed6c2eb"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/Reviewed_endpoint_contract.DRAFT.2026-10-01.md",
+      "sha256": "fddce19f5e24d2daef686cc7c4db29b1595e345225fec5ef802cf1a7e687efba"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/application-confirmation.2026-10-01.json",
+      "sha256": "1a5122d756a73d9fa60a9ebe7b4e4fe7f424d3653c003430df898cd1231f7a2a"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/appointments-research.2026-10-01.json",
+      "sha256": "2296919953bb6f2d486bb32361a162f9747d64f2abd28fc2d7c8527d717aebc2"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/canonical-baseline.2026-10-01.json",
+      "sha256": "3f61a4124a0df822e3c84e26f5959aa29782c3f3fe7211e5d281271a95e6fc88"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/commonwealth-appointments-domain-selection-lock.2026-09-27.json",
+      "sha256": "1f5c719457df5ff97c99ef300b1a4594fc52f0adbf6bbd376ed2579e80dd046a"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/continuation-authority.2026-10-01.json",
+      "sha256": "a73cfe360bfeaae63d2c756b91268240e4e5d11d90fb947b16ba9a66078ff7b7"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/endpoint-policy-acceptance.2026-10-01.json",
+      "sha256": "9cf3b62fdf75660cd1b35de4bc3d79181c9990c654eac6792f409a1c4a3d09e3"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/exact-manifest-approval.2026-10-01.json",
+      "sha256": "3e577c47d01e72c2c11e6ef27b076b09f6dbd55a28187405a22974f5907af24e"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-application.2026-10-01/Appointments_exact_manifest_review.md",
+      "sha256": "77384716800f2ab21fe84494874bd8a54a946d6a74c65452750510d85a428f78"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-application.2026-10-01/appointments-application-lock.json",
+      "sha256": "81906fe7c38ac9ea564b037e8ef6449ffe9eb0b26a7470a0153d9d727208f7e8"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-application.2026-10-01/appointments-application-manifest.review-ready.json",
+      "sha256": "86679ac59179f0b71b7716e90114b250be4dad9071412785be332ce19cc7527e"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-application.2026-10-01/appointments-application-preflight.json",
+      "sha256": "7dd5a742ff828c709bbb8588c7b625e2c3e041c8f5ce617a2104c062339dd415"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-application.2026-10-01/technical-verification.json",
+      "sha256": "9d620730df9b5cca0991097a3ca5f3ce464c56eab2137f692873a2269bf1f3a1"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-applied.2026-10-01/Appointments_application_completion.md",
+      "sha256": "2cc28a3a416c5ed3abb35db99f21215ae30be7da88e66f704a4ffc48ac8e881b"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-applied.2026-10-01/appointments-application-receipt.json",
+      "sha256": "b5a054ccd595a03d15c2b9fed670f7e0d935e5a582fd14962de63bba733dc365"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-applied.2026-10-01/appointments-applied-lock.json",
+      "sha256": "50e6d31eefcc866b68c727ebe3d0f53edf3ed8c35a2e0dfbd8932c454ff8e3cd"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-applied.2026-10-01/post-application-verification.json",
+      "sha256": "53ff38ac908f4aeffba01c04e28a7d875f8a82e1bac2f42e8d22171e6c8e0072"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-applied.2026-10-01/pre-application-audit.json",
+      "sha256": "aae2ca7fd25ac2c5a1b279457e952a39b54bbbb981f9c19ec5835f3feb9e67c6"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-approval.2026-10-01/Approved_manifest_confirmation.md",
+      "sha256": "81b34bd9a88def824949383a22ac98c4c8246e25fe8fc668c2675fc878a79032"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-approval.2026-10-01/appointments-application-manifest.approved.json",
+      "sha256": "c16d4adada417d9008f667c6e3baecbd77f32196a8feec04624cd3ae7c54a281"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-approval.2026-10-01/appointments-application-preflight.approved.json",
+      "sha256": "74eedb85dc1c9e5bfbd4535970dc0410474bf1efa361a8e50b582ebe8a49fdfe"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-approval.2026-10-01/appointments-approval-lock.json",
+      "sha256": "59fbf93c99e559517efa1ec6771ce601e459d8d3486e32112cd7b3bdae89be96"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-approval.2026-10-01/approval-verification.json",
+      "sha256": "d810677db26ac79646234590b74c9dfa1cf16a52a18aa36e55c6f623c5c603af"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-ingest.2026-10-01/appointments-change-manifest.draft.json",
+      "sha256": "1825c166ddd65d406323726aeb2dd15bf2287080eaf236863953011e7dcd8dd7"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-ingest.2026-10-01/appointments-ingest-lock.json",
+      "sha256": "6b74292e29d32a5d6c253f4e59d99de8ddd0b3a301abaa0e9585614350a91dc1"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-ingest.2026-10-01/appointments-preflight.json",
+      "sha256": "ef6946400310906b4b1a87451bd58cedd17ad3725451af8674dda4b22d7a4f25"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-ingest.2026-10-01/appointments-staging-bundle.json",
+      "sha256": "6288df4187cd512427db041de37cc534ecf1a912144e1112070a8fea5bc0d252"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-ingest.2026-10-01/appointments-staging-receipt.json",
+      "sha256": "9ee03b81afacc35c5203e576fc2fe3f2c8b2b8472ea1b51032c8f386e38ce7e6"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-ingest.2026-10-01/technical-verification.json",
+      "sha256": "3978ab1b7f0380d6b7a327ef6310ef830d53eebee041a65491d87657c224330b"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-pilot.2026-10-01.v0.1.1/Appointments_row_by_row_review.md",
+      "sha256": "d702e2a10314f5d1d6f4a02d7b801ee55dc2030a8be3adfd17bdb7097b5dbe5c"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-pilot.2026-10-01.v0.1.1/appointments-package-lock.json",
+      "sha256": "5fc5864e6b35bbec218213a2c6fa96c71bada8debeef504c600247cb35608077"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-pilot.2026-10-01.v0.1.1/appointments-review-package.json",
+      "sha256": "02559e1ab42592ac97b7fd7a43cdca2647ce093bda7ee10549fe75bd5c7ba6d4"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-research.2026-10-01/Appointments_researched_decisions.md",
+      "sha256": "f456247e2ef37fd024e955e12cb097eb9e80f433e95e68f964f5e01e4573a7a7"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-research.2026-10-01/appointments-research-lock.json",
+      "sha256": "c8980dfc1b951e4cf0745a450ed93c7175b1cfa52b8218d38815bba31d5a92dc"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/appointments-research.2026-10-01/appointments-research-plan.json",
+      "sha256": "0fd04276d9902cb1952051fdae7c29f73f9bef416fad112dfebc9abcd43a03e4"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/p-review.2026-10-01/P_agent_assisted_review.md",
+      "sha256": "b6cf79d85f1905b7b600ebd7f525f0efa9a9a75aa337aae242a4169928969b5b"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/p-review.2026-10-01/p-review-lock.json",
+      "sha256": "bd858967565f5c315f79aba19cda0fd6a05ede7a4fb6a951b589a08f68e309c6"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/p-review.2026-10-01/p-review.json",
+      "sha256": "b7199c66377ef35842881b6d17cd99b6c6a65bcd05abcd605833c56cfcf56bb9"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/p-review.2026-10-01/technical-verification.json",
+      "sha256": "9b059176c475f67f6c4798ead93c496e018863376838a492cadeddf24d22d6c1"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/outputs/p-review.2026-10-01/verify_mapping.py",
+      "sha256": "17f5f3e9cb6979360a6763f342e9272e7c7263ff974d9281e2243a78ae860c52"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/review/research-acceptance.2026-10-01.json",
+      "sha256": "b9598271037435da45f32a050bbc9a3e13e531312eb6d865c602d603092e7260"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/archive.v0.1.1/manifests/snap-1d41d743f7e0ff4f2244eb5f7c3e5501.json",
+      "sha256": "c68895fd9538ecb0e7d3e3101829f6b038581f13243b5d3558183be19c979cf0"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/archive.v0.1.1/manifests/snap-46fafc5454c96e8dda82316667531584.json",
+      "sha256": "be9ad521d1d93c9e78ac0aee4f4435653955a1dda5085a774d9d7436fb6e6e2c"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/archive.v0.1.1/manifests/snap-765a37f95e2fc9b2f434bb4ea1f1e548.json",
+      "sha256": "1b2132ad223f03826faec497c0a60612d9dc4bd5420a621530982eee535474b0"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/archive.v0.1.1/manifests/snap-82ed0dbf56eef5203926a205a3de1f6c.json",
+      "sha256": "408836f9161d8b0f3d73256f5092af25da1ee6888c0b3cdcfe39338033076bc9"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/archive.v0.1.1/manifests/snap-b00cbc1ca1bef60b353b83065c8777c4.json",
+      "sha256": "53f11058b5e408b41682571e0b9b3e2b1fc4fd175eb1014f7554bdeb8f02f041"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/archive.v0.1.1/raw/src-australian-government-directory/2026/10/1d/1d41d743f7e0ff4f2244eb5f7c3e550149daafcba5a2d790c6d44f35a53cb713.json",
+      "sha256": "1d41d743f7e0ff4f2244eb5f7c3e550149daafcba5a2d790c6d44f35a53cb713"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/archive.v0.1.1/raw/src-australian-government-directory/2026/10/46/46fafc5454c96e8dda823166675315847728fbddb3e1fef413fac172ceade782.json",
+      "sha256": "46fafc5454c96e8dda823166675315847728fbddb3e1fef413fac172ceade782"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/archive.v0.1.1/raw/src-australian-government-directory/2026/10/76/765a37f95e2fc9b2f434bb4ea1f1e5486677afa72835d2d5145953fbcca7ba48.json",
+      "sha256": "765a37f95e2fc9b2f434bb4ea1f1e5486677afa72835d2d5145953fbcca7ba48"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/archive.v0.1.1/raw/src-australian-government-directory/2026/10/82/82ed0dbf56eef5203926a205a3de1f6c0a5860353bee7e13a6b360a0789cd30a.json",
+      "sha256": "82ed0dbf56eef5203926a205a3de1f6c0a5860353bee7e13a6b360a0789cd30a"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/archive.v0.1.1/raw/src-australian-government-directory/2026/10/b0/b00cbc1ca1bef60b353b83065c8777c41afd61db8847808a4277bc566a6998d6.json",
+      "sha256": "b00cbc1ca1bef60b353b83065c8777c41afd61db8847808a4277bc566a6998d6"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/directory-rendered-observations.2026-10-01.json",
+      "sha256": "a9626e6bd08374122741a5bfaed36ba945ce2c6d3c91ff6ee903bdb8dd5e9d92"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/research.2026-10-01/accc-aer-annual-report-2024-25.pdf",
+      "sha256": "bafc3d9bfadef2e0a8f7db940e957a696c3aaf154e913e06ad8f2fd82be7ff0e"
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/source/research.2026-10-01/board-of-taxation-annual-report-2024-25.pdf",
+      "sha256": "266b44e60f0b00e9ae4a87114eaec49381030827fecde79eba4c78fd06d886b2"
+    },
+    {
+      "path": "power-map/system/migrations/postgresql/0007_canonical_manifest_receipts.sql",
+      "sha256": "3a97c928cf21c570abba8e59814e537ee96e3d49bbf0c7354ee6328ac2e3dcda"
+    },
+    {
+      "path": "power-map/system/migrations/sqlite/0007_canonical_manifest_receipts.sql",
+      "sha256": "b073a036ee36227ae984ac824e0aae449c4d0785f1e8f848a936741f87e39537"
+    },
+    {
+      "path": "power-map/system/src/power_map/appointments_apply.py",
+      "sha256": "bdf87656b7558b25c6b498e7e07eb30d8ab28b65a1ec1ca602b994245e5f30d4"
+    },
+    {
+      "path": "power-map/system/src/power_map/appointments_ingest.py",
+      "sha256": "5b09ac67352dd4dbb5b9bc25c4890e59d2cf483bf0f5159b191e490662f5585b"
+    },
+    {
+      "path": "power-map/system/src/power_map/appointments_pilot.py",
+      "sha256": "e2074e8654e72d46a53373c1cfa5914290ebc75ca23aee39337c26399cb20b6c"
+    },
+    {
+      "path": "power-map/system/src/power_map/appointments_research.py",
+      "sha256": "f42fdb36980fbd4ec1f35e9e0dc4d1bcaa6211ef9ed8138a5909aa56ba20cc99"
+    },
+    {
+      "path": "power-map/system/src/power_map/db.py",
+      "sha256": "83060609a9b955b605bee42e3b7d53be5605cc3ce2f38880161f05a14b9d5dba"
+    },
+    {
+      "path": "power-map/system/src/power_map/fixture_loader.py",
+      "sha256": "1c98a5da0a9dec3cd2e24456192fde62e57fc3d5f960bb61ffb764dbc5d664fb"
+    },
+    {
+      "path": "power-map/system/src/power_map/ids.py",
+      "sha256": "7c162a49160ce6548317f9e073dcbcd6ab35459745f7e8ed9d436fd357d400f8"
+    },
+    {
+      "path": "power-map/system/src/power_map/review.py",
+      "sha256": "e71f2c2ed6c8547ce5466bff4d00c85d5a071fb99d1507b60d29c5b410699287"
+    },
+    {
+      "path": "power-map/system/tests/test_appointments_apply.py",
+      "sha256": "c2262cf7174fa847831f70d3ab5813c9cc01d23a3da84377f215d038e0d0f3c4"
+    },
+    {
+      "path": "power-map/system/tests/test_appointments_ingest.py",
+      "sha256": "5542dffb5b387cc9ef6a0be8a695bab08e3d9d0f01da6e7c75171dad82a15a79"
+    },
+    {
+      "path": "power-map/system/tests/test_appointments_pilot.py",
+      "sha256": "6773daaf174eb032878ec28e22a3ddf96c4db78de4e6cfda48193f429bb6a933"
+    },
+    {
+      "path": "power-map/system/tests/test_appointments_research.py",
+      "sha256": "0cfe2adf7300e46b58745fefa4aaa0401cacf782fb8cc210eb172552454ecebc"
+    },
+    {
+      "path": "power-map/system/tests/test_migrations.py",
+      "sha256": "2d58725aa573b8ab1fa26b445b6f9d9f609b8dc778a8051f632e56daf0bc6fbd"
+    },
+    {
+      "path": "power-map/system/tests/test_postgresql_workflow.py",
+      "sha256": "9eb9226c3374eba48aee944c66135df12aba810af2ba5624bd814e84caef559c"
+    }
+  ],
+  "version": "0.1.0"
+}

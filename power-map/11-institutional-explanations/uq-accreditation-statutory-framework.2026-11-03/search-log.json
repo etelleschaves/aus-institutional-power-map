@@ -1,0 +1,30 @@
+{
+  "recorded_on": "2026-11-03",
+  "scope": "Authoritative Queensland legislation only; no Board-domain request or search.",
+  "web_attempts": [
+    {
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/2021-12-06/act-2009-045",
+      "outcome": "400 timeout"
+    },
+    {
+      "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/2022-02-02/act-2009-hprnlq",
+      "outcome": "Tool reported not accessible; no text used"
+    },
+    {
+      "url": "https://www.legislation.qld.gov.au/view/html/inforce/2022-09-15/act-2009-045/lh",
+      "outcome": "Tool reported not accessible"
+    }
+  ],
+  "successful_downloads": [
+    "https://www.legislation.qld.gov.au/view/pdf/inforce/2021-12-06/act-2009-045",
+    "https://www.legislation.qld.gov.au/view/pdf/inforce/2022-10-21/act-2009-045",
+    "https://www.legislation.qld.gov.au/view/html/inforce/2022-09-15/act-2009-045/lh"
+  ],
+  "access_explanation": "Official publisher PDF and history routes accessed with reviewed network-enabled curl. Earlier failures were tool/time-out/redirect issues, not publisher 403 or an access-control denial. No denied Board source or alternative copy of it requested.",
+  "new_denied_actions": [],
+  "denied_routes_retried": 0,
+  "board_requests": 0,
+  "external_communications": 0,
+  "validation_development": "Initial section comparison mistakenly selected contents entries; corrected to skip the first 90 physical pages, then verified actual text anchors and twelve section blocks. No contents-based comparison accepted.",
+  "stop": "Historical statutory check complete; no subsequent exercise research started."
+}

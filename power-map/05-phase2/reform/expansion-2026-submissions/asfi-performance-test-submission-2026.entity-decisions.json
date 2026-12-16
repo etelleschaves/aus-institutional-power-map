@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:12:55Z",
+    "authorization_note": "Coworker reviewer M greenlit the consolidated 2026 submission entity identity review, as confirmed by the project owner on 16 September 2026.",
+    "reviewer": "M"
+  },
+  "batch_id": "rbt-b36776455ae75fe699ee535cdc2c6914",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Sustainable Finance Institute",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "https://www.asfi.org.au",
+            "system": "official_website",
+            "value": "https://www.asfi.org.au"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "0e73eaea73efde6b07cb8644f9b251deaadc75fe5827d591a528b9604fabd5a5",
+      "queue_item_id": "rev-dd69eb59c15f5b20887d7d19118441d3",
+      "rationale": "Create a canonical source-backed entity from the official institutional submission candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "organisation:asfi",
+      "source_record_id": "srec-f8acbf811b4c5781a702714fd6efa891",
+      "target_entity_id": "ent-adfa8ff7654655668f51c03d24c66100"
+    }
+  ],
+  "generated_at": "2026-09-16T14:10:00Z",
+  "ingest_run_id": "run-463cf639368750b8a497a1e2022d462b",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "asfi-performance-test-submission-2026",
+  "status": "approved"
+}

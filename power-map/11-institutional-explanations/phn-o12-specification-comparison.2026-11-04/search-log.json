@@ -1,0 +1,90 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:health.gov.au \"PHN\" \"Indicator Specifications\" \"September 2018\"",
+    "site:health.gov.au \"O12\" \"2018\" \"contracts\"",
+    "site:health.gov.au \"appendix\" \"O12\" \"2018\" \"Numerator\"",
+    "site:health.gov.au \"indicator-specifications\" \"2018\" \"PHN\""
+  ],
+  "coverage": "Four query strings in two search calls. Search results supplied framework main/report/current-spec candidates but not exact old Appendix B URL. One preflight-checked background browser navigation to the already known readable publication page exposed the 2018 PDF href in AX node 127; tab closed, no unknown-target click. Exact PDFs then checked before each open/find. Three unique targets, two substantive PDFs and one browser metadata page; five source operations. No failed request or retry.",
+  "opened_primary_sources": 3,
+  "substantive_primary_sources_read": 2,
+  "metadata_only_targets": 1,
+  "failed_source_requests": [],
+  "reader_technical_errors": [],
+  "technical_failed_request_attempts": 0,
+  "accidental_duplicate_technical_requests": 0,
+  "new_access_denials": 0,
+  "HTTP403_denied_requests": 0,
+  "denied_source_retries": 0,
+  "previously_stopped_direct_requests": 0,
+  "previously_stopped_domains_requested": 0,
+  "capture_attempts": 0,
+  "successful_captures": 0,
+  "failed_captures": 0,
+  "screenshot_attempts": 0,
+  "visual_pages": 0,
+  "source_bytes_saved": 0,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/phn-commissioning-contract-indicators.2026-11-04/next-step.json",
+      "sha256": "bd5def8605471a311894e4ed31332d8d33f9874c13a0806e412e79f18cc04cdc"
+    },
+    "stops_checked": 60,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf"
+    ],
+    "domain_stops_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "browser open edition landing to resolve original PDF link",
+        "url": "https://www.health.gov.au/resources/publications/primary-health-networks-phn-performance-and-quality-framework",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open original PDF edition",
+        "url": "https://www.health.gov.au/sites/default/files/documents/2021/04/primary-health-networks-phn-performance-and-quality-framework-appendix-b-indicator-specifications.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open original PDF edition",
+        "url": "https://www.health.gov.au/sites/default/files/2025-05/appendix_b_-_indicator_specifications_february_2025.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "find O12",
+        "url": "https://www.health.gov.au/sites/default/files/documents/2021/04/primary-health-networks-phn-performance-and-quality-framework-appendix-b-indicator-specifications.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "find O12",
+        "url": "https://www.health.gov.au/sites/default/files/2025-05/appendix_b_-_indicator_specifications_february_2025.pdf",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": []
+  },
+  "browser": {
+    "temporary_tabs_created": 1,
+    "temporary_tabs_closed": 1,
+    "download_clicks": 0,
+    "browser_PDF_views": 0,
+    "screenshots": 0,
+    "source_bytes_saved": 0,
+    "purpose": "Resolve visible official edition href before requesting the target."
+  },
+  "excluded_RSL_artifact_accessed": false,
+  "outreach_upload_publication": false,
+  "bypass_attempted": false,
+  "pending_or_uncertain_actions": false,
+  "applicant_only_documents_accessed": false,
+  "not_opened": [
+    "All 60 inherited URL stops including four AML targets, equivalent Hort alias and ABCB domain",
+    "Main framework, annual report, FOI4653 and other search-only candidates; no alternate host/archive/cache",
+    "Intervening versions, original signed grants/service terms/variations, underlying cohorts/returns/scoring/weights or patient data",
+    "No source download/extraction/archive or visual PDF inspection"
+  ],
+  "result": "Six qualified findings and eight comparison fields. Added lifecycle explanation and changed outcome theme distinguished from retained criteria/formula and unverified actual effect."
+}

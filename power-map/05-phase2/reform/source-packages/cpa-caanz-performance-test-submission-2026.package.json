@@ -1,0 +1,160 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "cpa-caanz-performance-test-submission-2026",
+  "title": "CPA Australia and CA ANZ joint submission — Strengthening the Superannuation Performance Test",
+  "catalog_source_id": "src-cpa-caanz-performance-test-submission-2026",
+  "canonical_url": "https://www.cpaaustralia.com.au/-/media/project/cpa/corporate/documents/policy-and-advocacy/consultations-and-submissions/superannuation/2026/20260619_joint-submission---strengthening-superannuation-performance-test.pdf?rev=ce25faaeab9f40b9b1023ea22d3addeb",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-22",
+  "expected_sha256": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6",
+  "records": [
+    {
+      "source_external_key": "arrangement:cpa-caanz-joint-submission-2026",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, date and opening",
+        "required_terms": ["22 June 2026", "Chartered Accountants Australia and New Zealand", "CPA Australia"],
+        "paraphrase": "The document identifies a dated joint submission by CA ANZ and CPA Australia."
+      },
+      "payload": {
+        "entity_type": "arrangement",
+        "entity_subtypes": ["joint_policy_submission"],
+        "canonical_name": "CPA Australia and CA ANZ joint 2026 performance-test position",
+        "aliases": [{"name": "CPA Australia and CA ANZ joint submission", "alias_type": "document_name", "valid_from": "2026-06-22", "valid_to": "2026-06-22"}],
+        "external_ids": [{"system": "joint_submission_sha256", "value": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6", "valid_from": "2026-06-22", "valid_to": "2026-06-22"}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["PROF", "CONS", "INFO"],
+        "status": "historical",
+        "valid_from": "2026-06-22",
+        "valid_to": "2026-06-22"
+      }
+    },
+    {
+      "source_external_key": "submission:cpa-caanz:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, date, addressee and opening",
+        "required_terms": ["22 June 2026", "Treasury", "welcome the opportunity to provide comments"],
+        "paraphrase": "The dated joint document addresses Treasury and responds to the consultation paper."
+      },
+      "payload": {
+        "event_id": "evt-57be98c02ffe58de84a2241fa25e5ca0",
+        "event_type": "submission_made",
+        "name": "CPA Australia and CA ANZ joint submission on the 2026 performance-test consultation",
+        "description": "Joint professional-body response to Treasury's 2026 performance-test options.",
+        "event_date": "2026-06-22",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "consultation",
+        "participant_external_ids": [{"system": "joint_submission_sha256", "value": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6", "role": "joint_submitter"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {"document_sha256": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6", "joint_authors": ["CPA Australia", "Chartered Accountants Australia and New Zealand"]}
+      }
+    },
+    {
+      "source_external_key": "claim:cpa-caanz:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, proposed replacement framework",
+        "required_terms": ["incremental changes to the benchmark architecture will not adequately resolve", "should be replaced"],
+        "paraphrase": "The joint submission rejects incremental benchmark adjustments in favour of a different test architecture."
+      },
+      "payload": {
+        "claim_id": "clm-d8554eef17ea5643bd0ed85e2495d6e0",
+        "claimant_external_ids": [{"system": "joint_submission_sha256", "value": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-57be98c02ffe58de84a2241fa25e5ca0",
+        "claim_kind": "position",
+        "stance": "opposes",
+        "statement": "Reject incremental prescribed-benchmark adjustments in favour of trustee-set long-term objectives with APRA guardrails.",
+        "reasons": ["Current test is structurally mistargeted", "Prescribed benchmarks encourage benchmark hugging", "Objectives should reflect product strategy"],
+        "valid_from": "2026-06-22",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:cpa-caanz:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 9,
+        "locator": "PDF p. 9, incremental benchmark reforms",
+        "required_terms": ["We do not support replacing one prescribed benchmark methodology", "risk-adjusted metric"],
+        "paraphrase": "The joint submission rejects a prescribed risk-adjusted metric as insufficient."
+      },
+      "payload": {
+        "claim_id": "clm-d46087902ef45777899aa7fb858c1576",
+        "claimant_external_ids": [{"system": "joint_submission_sha256", "value": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-57be98c02ffe58de84a2241fa25e5ca0",
+        "claim_kind": "position",
+        "stance": "opposes",
+        "statement": "Do not replace the current prescribed benchmark with another prescribed risk-adjusted methodology.",
+        "reasons": ["Does not fix the test's core target", "Prefers trustee-set MAPI-plus objectives under APRA oversight"],
+        "valid_from": "2026-06-22",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:cpa-caanz:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 9,
+        "locator": "PDF p. 9, incremental benchmark reforms",
+        "required_terms": ["We do not support replacing one prescribed benchmark methodology", "routine benchmark review"],
+        "paraphrase": "The joint submission rejects routine review as an answer to the test's structural problem."
+      },
+      "payload": {
+        "claim_id": "clm-064a0c38775b5a9091bc4055b45e0502",
+        "claimant_external_ids": [{"system": "joint_submission_sha256", "value": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-57be98c02ffe58de84a2241fa25e5ca0",
+        "claim_kind": "position",
+        "stance": "opposes",
+        "statement": "Reject routine review as an adequate reform because it preserves an externally imposed benchmark architecture.",
+        "reasons": ["Incremental reform leaves the structural problem intact", "Standard benchmarks belong in disclosure rather than the performance test"],
+        "valid_from": "2026-06-22",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:cpa-caanz:externally-directed-products",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 10,
+        "locator": "PDF p. 10, expansion of the performance test",
+        "required_terms": ["capable of applying across the broad range", "externally directed", "assessed against the objective and strategy"],
+        "paraphrase": "The joint submission supports wide product coverage only under its proposed objective-based replacement framework."
+      },
+      "payload": {
+        "claim_id": "clm-ec753f0a943a59b692c8b8b8ef468dcd",
+        "claimant_external_ids": [{"system": "joint_submission_sha256", "value": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-57be98c02ffe58de84a2241fa25e5ca0",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Apply broad coverage, including externally directed options, under an objective-and-strategy-based replacement framework.",
+        "reasons": ["Generic benchmarks fit products unevenly", "Each option should be accountable to its stated objective"],
+        "valid_from": "2026-06-22",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

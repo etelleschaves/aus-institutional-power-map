@@ -1,0 +1,138 @@
+{
+  "research_only": true,
+  "original_agenda_section": "66",
+  "bounded_question": "Which historical statutory framework separates information requests, consent, permit issue, condition compliance, building approval and expiry for the recorded Palmerston sequence?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/palmerston-planning-conditions.2026-11-03/findings.json",
+    "sha256": "ccf62b8fe4cb6d0b7fc142fef6252ffac804d7cc9fde64e2b8efe0f1d323ef63"
+  },
+  "rows": [
+    {
+      "id": "PLS1",
+      "finding": "Applicable meeting-date editions are Planning Act 1 August 2023 and Building Act/Regulations 15 April 2024.",
+      "anchor_ids": [
+        "p-version",
+        "b-version",
+        "r-version",
+        "p-header",
+        "b-header",
+        "r-header"
+      ],
+      "qualification": "Historical intervals cover 16 August and 11 October 2024. Unknown later acts need their own temporal assessment; current title metadata and agency labels are not backdated.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "PLS2",
+      "finding": "Section 46(4)(b) permits requiring further information; written notification and receipt-based response timing are separate from s53 determination.",
+      "anchor_ids": [
+        "information",
+        "determination"
+      ],
+      "qualification": "The minutes label the step deferral. Do not treat the information-request paragraph as the express scheme-amendment deferral provision, or infer lateness/rejection from the interval between meetings; receipt and any allowed extension are unknown.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "PLS3",
+      "finding": "Sections 53A/53B/54 separate notice and permit issue according to submissions and review rights.",
+      "anchor_ids": [
+        "determination",
+        "issue"
+      ],
+      "qualification": "No submitter attendance does not establish no written submissions. The action entry does not prove actual branch, service, issue, review period or Tribunal order. No particular deadline or breach found.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "PLS4",
+      "finding": "Sections 55\u201357 allow staged/conditional controls. Section 65 provides optional certification whose stated extent/date has prima facie evidentiary effect.",
+      "anchor_ids": [
+        "conditions",
+        "certification"
+      ],
+      "qualification": "Neither the resolution nor available certificate mechanism proves endorsement or discharge. Do not require every condition to be completed before permit issue, or equate an optional certificate with automatic/all-stage compliance.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "PLS5",
+      "finding": "The s3 duration clock uses issue or a later specified review-order issue/amendment; ss58\u201359A qualify lapse by commencement, use, extension and abandonment.",
+      "anchor_ids": [
+        "p-duration"
+      ],
+      "qualification": "Default base period is two years absent a specified lapse date. This does not prove expiry: original instrument/date, qualifying activity, extensions and later law remain unknown. No universal four-year completion ceiling or current-validity finding.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "PLS6",
+      "finding": "Building ss38/55/59 separate certifier approval from planning consent. Relevant consents may be obtained or supplied concurrently, with planning conditions to be complied with.",
+      "anchor_ids": [
+        "application",
+        "certifier",
+        "building-permit",
+        "exemptions"
+      ],
+      "qualification": "Section 6 geographic declarations and regulatory exemptions require verification for specific work. This is not proof of case applicability, registration, actual grant, signatory authority, or that all planning conditions were already discharged.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "PLS7",
+      "finding": "Building r13 generally measures two years from grant, with extension mechanisms. Occupancy certification is a separate statutory stage, subject to exceptions.",
+      "anchor_ids": [
+        "r-duration",
+        "occupancy",
+        "exemptions"
+      ],
+      "qualification": "Do not use the planning meeting date as building-grant date. No actual grant, extension, exemption, inspection, occupancy or implemented outcome established; subsequent-event editions remain unknown.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "PLS8",
+      "finding": "Research recommendation: require stage-specific instruments and dates before interpreting the recorded planning sequence as authorised construction or continuing validity.",
+      "anchor_ids": [
+        "information",
+        "issue",
+        "certification",
+        "p-duration",
+        "building-permit",
+        "r-duration",
+        "occupancy"
+      ],
+      "qualification": "Assistant interpretation under mode 2; no ontology/schema adoption or application. Retain the minutes\u2019 evidentiary caution, printed clause discrepancy and unmatched unread PDF limitation from the original packet.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "version_intervals": [
+    {
+      "source_id": "planning-act",
+      "start": "2023-08-01",
+      "end_exclusive": "2025-04-08"
+    },
+    {
+      "source_id": "building-act",
+      "start": "2024-04-15",
+      "end_exclusive": "2025-04-15"
+    },
+    {
+      "source_id": "building-regs",
+      "start": "2024-04-15",
+      "end_exclusive": "2025-04-15"
+    }
+  ],
+  "tested_meeting_dates": [
+    "2024-08-16",
+    "2024-10-11"
+  ],
+  "stage_boundaries": {
+    "case_notice_branch_verified": false,
+    "actual_notice_service_verified": false,
+    "original_permit_issue_verified": false,
+    "conditions_discharged_verified": false,
+    "building_area_notice_verified": false,
+    "actual_building_approval_verified": false,
+    "actual_expiry_verified": false,
+    "outcomes_verified": false,
+    "minutes_evidentiary_caution_lifted": false
+  }
+}

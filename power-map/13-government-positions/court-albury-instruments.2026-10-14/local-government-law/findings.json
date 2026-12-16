@@ -1,0 +1,240 @@
+{
+  "document_type": "local_government_statutory_distinctions_followup",
+  "recorded_on": "2026-10-14",
+  "reviewer": "assistant_as_P",
+  "status": "recommendations_pending_user_decision",
+  "source_references": [
+    {
+      "id": "LGL-prior",
+      "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/albury/findings.json",
+      "sha256": "f3b28587c8381350d7fbf34b75556268067086f2eea362c624cb0fdd6b775fbf",
+      "pointer": "",
+      "limits": "Frozen al-gap-3 and original pathway; not amended by this follow-up."
+    }
+  ],
+  "sources": [
+    {
+      "id": "LGL-S1",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2026-10-14/act-1993-030",
+      "title": "Local Government Act 1993 No 30",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "requested_date": "2026-10-14",
+        "displayed_currency": "Current version for 10 July 2026 to date",
+        "last_modified": "2026-08-14"
+      },
+      "access_status": "selected_sections_read_in_official_browser_html",
+      "visual_status": "html_text_read_no_pdf_visual_claim",
+      "inspected_locators": [
+        "Status Information",
+        "ss55,55A,334,335,377,378,380"
+      ],
+      "limits": [
+        "Selected provisions only, not whole-Act certification or legal advice.",
+        "Current text is not automatically evidence of wording at either historical Albury meeting.",
+        "Section55(3)(n) permits other amounts prescribed by regulations; the displayed Act figures are not independently certified exhaustive operative tender thresholds."
+      ]
+    },
+    {
+      "id": "LGL-S2",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-09/act-1993-030",
+      "title": "Local Government Act 1993 No 30 — requested 9 December 2024",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "requested_date": "2024-12-09",
+        "displayed_currency": "Historical version for 21 December 2024 to 31 December 2024",
+        "linked_edition_date": "2024-11-21",
+        "edition_alignment_verified": false
+      },
+      "access_status": "selected_sections_read_but_requested_date_conflicts_with_displayed_currency",
+      "visual_status": "html_text_read_no_pdf_visual_claim",
+      "inspected_locators": [
+        "Status Information",
+        "ss55,55A,334,335,377,378,380",
+        "Standard view version controls and date input"
+      ],
+      "limits": [
+        "URL date is not treated as a verified historical effective date: status label excludes the requested meeting date.",
+        "Version controls also pair some displayed dates with different month values in linked URLs; cause not established.",
+        "Date-control attempts did not produce a verified different edition. No silent correction of publisher metadata.",
+        "Text provides corroborating structural context only, not exact 9 December 2024 law certification."
+      ]
+    },
+    {
+      "id": "LGL-S3",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2023-11-27/act-1993-030",
+      "title": "Local Government Act 1993 No 30 — requested 27 November 2023",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "requested_date": "2023-11-27",
+        "displayed_currency": null,
+        "edition_alignment_verified": false
+      },
+      "access_status": "selected_sections_read_status_information_empty",
+      "visual_status": "html_text_read_no_pdf_visual_claim",
+      "inspected_locators": [
+        "ss55,55A,334,335,377,378,380",
+        "Status Information container empty when checked"
+      ],
+      "limits": [
+        "Selected provisions were readable, but edition status was not recovered; request date alone is insufficient.",
+        "Section334 differs from the later text: the displayed earlier subsection2 labels general manager a senior staff position. No commencement or identity conclusion is derived from that difference.",
+        "Not certification of the law governing the 2023 tender resolution or Melrose award."
+      ]
+    },
+    {
+      "id": "LGL-S4",
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2024-12-09/sl-2021-0460",
+      "title": "Local Government (General) Regulation 2021 — historical tendering provisions",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "requested_date": "2024-12-09",
+        "displayed_currency": "Historical version for 2 October 2024 to 8 May 2025",
+        "last_modified": "2025-05-04",
+        "proposed_repeal_note": "1 September 2025"
+      },
+      "access_status": "part7_sections163_to179_and_status_read_in_official_browser_html",
+      "visual_status": "html_text_read_no_pdf_visual_claim",
+      "inspected_locators": [
+        "Status Information",
+        "Part7 ss163–179, especially164,165,175,178,179"
+      ],
+      "limits": [
+        "Displayed range encompasses 9 December 2024; still a selected historical Part7 reading, not independent validation of every compilation detail.",
+        "The historical proposed-repeal note is not a finding of actual repeal or the regulation's status on 14 October 2026.",
+        "2023 and current regulation versions, amendment/commencement instruments and any prescribed threshold overrides have not been verified.",
+        "Part8 section180 appeared in the targeted extraction but is not analysed or relied upon."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "LGL-F1",
+      "claim": "The displayed Act separates the obligation to invite tenders and its exceptions from delegation of functions. Section55(3)(n) shows less-than $250,000 generally and less-than $150,000 for services already provided by council employees, each allowing other prescribed amounts. These are not the Albury CEO's local tender-acceptance ceiling.",
+      "evidence": [
+        {
+          "source_id": "LGL-S1",
+          "locator": "s55(1)–(4), especially55(3)(n); s377(1)(i)"
+        }
+      ],
+      "limits": [
+        "No blanket current threshold, GST treatment or permission for a particular procurement is certified."
+      ]
+    },
+    {
+      "id": "LGL-F2",
+      "claim": "Section55A extends tendering compliance to council-formed/participated entities, with the stated public-private-partnership qualification. It does not make every such entity identical to the council or establish a particular contract.",
+      "evidence": [
+        {
+          "source_id": "LGL-S1",
+          "locator": "s55A(1)–(3)"
+        }
+      ],
+      "limits": [
+        "No entity or contract instance admitted."
+      ]
+    },
+    {
+      "id": "LGL-F3",
+      "claim": "The Act requires appointment of a general manager. Its functions include lawful decision implementation and exercising delegated council functions. Section377 authorises council delegation by resolution subject to exclusions; it excludes direct delegation under that provision to another council employee. Section378 separately permits the general manager's delegation and subdelegation, with its stated exceptions. Section380 requires periodic review.",
+      "evidence": [
+        {
+          "source_id": "LGL-S1",
+          "locator": "ss334,335(b),(g),377(1)–(3),378(1)–(3),380"
+        }
+      ],
+      "limits": [
+        "A statutory route is not evidence of a particular local grant, staff subdelegation, office-holder appointment or exercise.",
+        "No universal legal identity equivalence between the labels CEO and general manager is inferred."
+      ]
+    },
+    {
+      "id": "LGL-F4",
+      "claim": "The historical tendering rules distinguish an appropriate person designated to receive/deal with submissions, two nominated persons for formal receipt, assessment, acceptance/decline, written contract execution and notification. Negotiations under178(3)(e) require a council resolution with reasons under178(4). These are distinct capacities and decision events.",
+      "evidence": [
+        {
+          "source_id": "LGL-S4",
+          "locator": "ss163–165,175,177,178(1)–(4),179"
+        }
+      ],
+      "limits": [
+        "Do not equate Albury Tender/Quote Coordinator with the regulation's appropriate person without designation evidence.",
+        "A resolution accepting a tender does not by itself prove execution of a written contract or payment."
+      ]
+    },
+    {
+      "id": "LGL-F5",
+      "claim": "Direct statutory text access is partly recovered, but exact historical Act edition alignment remains unresolved. The 2024 requested-date/status discrepancy and missing 2023 status prevent certifying both meeting-date law versions.",
+      "evidence": [
+        {
+          "source_id": "LGL-S2",
+          "locator": "Status Information and standard-view version controls"
+        },
+        {
+          "source_id": "LGL-S3",
+          "locator": "Empty Status Information container"
+        },
+        {
+          "source_id": "LGL-S4",
+          "locator": "Status Information"
+        }
+      ],
+      "limits": [
+        "No absence, invalidity or compliance finding follows from access or metadata limitations."
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "decision_id": "LGL1",
+      "proposed_scope": "Accept the source-scoped statutory distinction between tender requirements, council delegation, general-manager subdelegation, procedural capacities and actual execution. Narrow al-gap-3 to the remaining historical Act edition alignment, 2023/current regulation and amendment/threshold checks; do not certify historical or current Albury compliance, authority exercise or legal identity.",
+      "rationale": "The Act and historical Part7 now directly support distinct analytical layers, while exposed edition limitations make a blanket closure unjustified.",
+      "evidence": [
+        {
+          "source_id": "LGL-S1",
+          "locator": "ss55,55A,334,335,377,378,380"
+        },
+        {
+          "source_id": "LGL-S4",
+          "locator": "Part7 ss163–179"
+        },
+        {
+          "source_id": "LGL-S2",
+          "locator": "Status Information"
+        },
+        {
+          "source_id": "LGL-S3",
+          "locator": "Status Information unavailable"
+        }
+      ],
+      "unresolved": [
+        "Exact 27 November 2023 and 9 December 2024 Act editions and relevant change history.",
+        "2023 and current regulation versions, amendment/commencement instruments and any threshold override.",
+        "Final-copy and operative-interval reconciliation of the selected adopted local terms, staff subdelegation, designation and contract execution remain separate evidence questions; ALF1 recovers the adoption/attachment linkage and ALF2 retains the narrower gaps."
+      ],
+      "reconsideration_trigger": "A correctly aligned authoritative historical edition or amendment instrument, operative regulation update, or contradictory local instrument changes the bounded interpretation.",
+      "user_decision": null,
+      "applied": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "LGL-G1",
+      "prior_gap": "al-gap-3",
+      "status": "partly_narrowed_pending_review",
+      "resolved_evidence": "Selected current Act text and historical Part7 directly read.",
+      "remaining": "Meeting-date Act edition alignment and amendment history; 2023/current regulation and prescribed-amount checks."
+    }
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_identity_changed": false,
+    "continuity_queue_changed": false,
+    "database_writes": false,
+    "source_bytes_archived": false,
+    "outreach": false,
+    "mcp_deployed": false,
+    "holder_names": [],
+    "holds_released": []
+  }
+}

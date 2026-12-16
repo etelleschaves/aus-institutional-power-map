@@ -1,0 +1,122 @@
+{
+  "locator_basis": "Public HTML reader lines; one-based physical PDF pages differ from printed labels. Selected text, not source-hash-bound, complete-document or visual review. Calendar check is an analyst operation, not law.",
+  "manual_rows": [
+    {
+      "id": "stage-mismatch",
+      "source_id": "NCC-initial-page",
+      "pdf_pages": [],
+      "locator": "lines39\u201343,53\u201382, final-views label versus historical application body",
+      "analyst_observation": "Do not assign stage/status by heading",
+      "source_hash_bound": false
+    },
+    {
+      "id": "empty-outcome",
+      "source_id": "NCC-outcome-navigation",
+      "pdf_pages": [],
+      "locator": "lines47\u201360, outcome navigation with blank substantive body/documents",
+      "analyst_observation": "Coverage limit, not no outcome/review",
+      "source_hash_bound": false
+    },
+    {
+      "id": "receipt-date",
+      "source_id": "NCC-detailed-page",
+      "pdf_pages": [],
+      "locator": "lines39\u201341,55, recommendation receipt26July and released24September labels",
+      "analyst_observation": "Different event/publication labels",
+      "source_hash_bound": false
+    },
+    {
+      "id": "deemed-outcome",
+      "source_id": "NCC-detailed-page",
+      "pdf_pages": [],
+      "locator": "lines56\u201363, rule description, period end23September and attributed non-publication/deemed outcome",
+      "analyst_observation": "Reported legal mechanism/exercise only",
+      "source_hash_bound": false
+    },
+    {
+      "id": "recommendation-cover",
+      "source_id": "NCC-recommendation",
+      "pdf_pages": [
+        1
+      ],
+      "locator": "physicalPDFpage1,lines0\u20138, title and22July2019date",
+      "analyst_observation": "Source version/date",
+      "source_hash_bound": false
+    },
+    {
+      "id": "service-scope",
+      "source_id": "NCC-recommendation",
+      "pdf_pages": [
+        17
+      ],
+      "locator": "physicalPDFpage17,para3.1\u20133.4,lines524\u2013553",
+      "analyst_observation": "Service definition and historical stages",
+      "source_hash_bound": false
+    },
+    {
+      "id": "Council-advice",
+      "source_id": "NCC-recommendation",
+      "pdf_pages": [
+        10,
+        16,
+        180
+      ],
+      "locator": "physicalPDFpages10,16,180;paras1.1\u20131.6,2.1\u20132.4,11.1\u201311.2;lines277\u2013305,499\u2013520,6737\u20136747",
+      "analyst_observation": "Council recommendation/reason, not Ministerial decision",
+      "source_hash_bound": false
+    },
+    {
+      "id": "reproduced-law",
+      "source_id": "NCC-recommendation",
+      "pdf_pages": [
+        21,
+        22
+      ],
+      "locator": "physicalPDFpages21\u201322,para4.2\u20134.4,lines672\u2013717",
+      "analyst_observation": "Section44J reproduced in advisory source, not independently checked Act",
+      "source_hash_bound": false
+    },
+    {
+      "id": "date-conflicts",
+      "source_id": "NCC-recommendation",
+      "pdf_pages": [
+        6,
+        10,
+        16,
+        17
+      ],
+      "locator": "physicalPDFpages6,10,16,17;definitionDeclaration/paras1.1\u20131.2,2.2,3.4;lines125\u2013127,277\u2013282,506\u2013511,548\u2013553",
+      "analyst_observation": "16July/16June and28July/2July labels retained",
+      "source_hash_bound": false
+    },
+    {
+      "id": "PNO-request-date",
+      "source_id": "PNO-request",
+      "pdf_pages": [
+        1,
+        2,
+        4
+      ],
+      "locator": "physicalPDFpages1,2,4;cover/title/selectedexecutive;lines8\u201320,31\u201333,44\u201352",
+      "analyst_observation": "Dated request and operator/trustee/service labels",
+      "source_hash_bound": false
+    },
+    {
+      "id": "calendar-basis",
+      "source_id": "NCC-detailed-page",
+      "pdf_pages": [],
+      "locator": "lines55\u201361 plus explicit analyst calendar-addition check",
+      "analyst_observation": "Calendar arithmetic is not a legal-deadline calculation",
+      "source_hash_bound": false
+    },
+    {
+      "id": "Treasury-denial",
+      "source_id": "Treasury-statement-target",
+      "pdf_pages": [],
+      "locator": "single linked click returned Failed to fetch(403)Forbidden",
+      "analyst_observation": "No Ministerial statement body inspected",
+      "source_hash_bound": false
+    }
+  ],
+  "visual_review": []
+}

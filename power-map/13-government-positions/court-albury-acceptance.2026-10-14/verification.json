@@ -1,0 +1,62 @@
+{
+  "recorded_on": "2026-10-14",
+  "validation": {
+    "status": "pass",
+    "errors": [],
+    "accepted_research_dispositions": 4,
+    "resolved_bounded_research_comparisons": 1,
+    "prior_research_updates_verified": 5,
+    "retained_global_holds": 11,
+    "protected_prior_files_verified": 602,
+    "canonical_components_verified": 14,
+    "navigation_update": "separately hash-bound",
+    "catalogue_or_canonical_applications": 0,
+    "scope": "Exact research acceptance, source qualifications, bounded LC2 resolution, retained gaps and preservation; not new evidence or legal-truth verification."
+  },
+  "tests": {
+    "status": "pass",
+    "count": 59,
+    "suites": [
+      {
+        "count": 39,
+        "directory": "court-albury-acceptance.2026-10-14",
+        "command": "python -B -m unittest -v test_acceptance.py",
+        "independently_rerun": true
+      },
+      {
+        "count": 20,
+        "directory": "court-albury-instruments.2026-10-14",
+        "command": "python -B -m unittest -v test_followup.py"
+      }
+    ]
+  },
+  "cross_review": {
+    "status": "pass",
+    "reviewer": "separate_assistant_agent_not_independent_human",
+    "outstanding_actionable_findings": [],
+    "scope": "Exact approved scopes, source/gap/unresolved/trigger snapshots, source qualifications, prior LC2/AL1–AL4 mappings, research-only resolution, current navigation and retained boundaries reviewed. Acceptance validator and 39 tests independently rerun. No fresh legal/source research."
+  },
+  "artifacts": [
+    {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/README.md",
+      "sha256": "5edcf66229c23e0fc63a204df72d4fb39aaf9294c6e4f403f2ca6a729ce0fc9e"
+    },
+    {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db"
+    },
+    {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/approval.json",
+      "sha256": "78a04e40d5281197043fb44a06330e3a8213d85504acb7e89b6e550dd08815dd"
+    },
+    {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/test_acceptance.py",
+      "sha256": "5bd86283c8dba3a410368c11ebe90bf4b448f592bc3129aaf015052fff7815b6"
+    },
+    {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/validate_acceptance.py",
+      "sha256": "ccc4e14efbedade432d44245d6bb60f2d11627c600e987276e74ac75baf9aebb"
+    }
+  ],
+  "limits": "Acceptance recording only. Earlier evidence, acceptances and navigation receipts remain frozen with their historical state. This ledger supplies the current bounded research decisions; no canonical, catalogue, operational-date, holder, database, source-archive, outreach or deployment application."
+}

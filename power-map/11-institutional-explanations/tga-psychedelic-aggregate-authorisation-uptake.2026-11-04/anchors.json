@@ -1,0 +1,299 @@
+{
+  "manual_rows": [
+    {
+      "id": "release",
+      "source_id": "release-log",
+      "locator": "HTMLL260-262",
+      "observation": "FOI27-3566 release listed11September2026, aggregate SAS/AP dataJuly2023-June2026. Not the dataset cutoff or immutable source capture.",
+      "claim_type": "release_metadata",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "methods",
+      "source_id": "aggregate",
+      "locator": "PDFpp1-2,L4-10,L28-51",
+      "observation": "Document1as-at18August2026; six-month AP reports, no patient-level information, duplicates not removable, no prescriptions/dose counts, late reports possible.",
+      "claim_type": "aggregate_method",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "source_hash_bound": false
+    },
+    {
+      "id": "patients",
+      "source_id": "aggregate",
+      "locator": "PDFp1 Table1,L12-27",
+      "observation": "Twelve product-period rows retain total patients reported and newly commenced separately. Jan-Jun2026MDMA104/92; psilocybine47/38. Not cumulative unique patients.",
+      "claim_type": "reported_treatment",
+      "pdf_pages": [
+        1
+      ],
+      "source_hash_bound": false
+    },
+    {
+      "id": "grants-active",
+      "source_id": "aggregate",
+      "locator": "PDFp2 Tables2-3,L52-78",
+      "observation": "Grants by period/product differ from active snapshot;18August2026active61MDMA/61psilocybine, dual approvals can overlap.",
+      "claim_type": "reported_authorisation",
+      "pdf_pages": [
+        2
+      ],
+      "source_hash_bound": false
+    },
+    {
+      "id": "first-year",
+      "source_id": "performance",
+      "locator": "PDFpage18(zero-basedP17),L473-485",
+      "observation": "July2023-June2024:12applications authorised,9psychiatrists;3MDMAonly,3psilocybinonly,3both. LaterFOITable2first-yeargrants3+2eachproduct yield10, not12. Units/snapshot conflict unresolved.",
+      "claim_type": "cross_source_comparison",
+      "pdf_pages": [
+        18
+      ],
+      "source_hash_bound": false
+    },
+    {
+      "id": "supply",
+      "source_id": "aggregate",
+      "locator": "PDFp3 Table4,L81-121",
+      "observation": "One sponsor report identified forJan-Jun2026;38packsof25MDMA40mgcapsules, one1gMDMApowdervial, one10gpsilocybinepowdervial. Not total supply, treatment, dosage or all sponsors.",
+      "claim_type": "limited_supply_reporting",
+      "pdf_pages": [
+        3
+      ],
+      "source_hash_bound": false
+    },
+    {
+      "id": "SAS-search",
+      "source_id": "aggregate",
+      "locator": "PDFpp3-4,L122-132",
+      "observation": "No SASA notifications or SASB approvals identified in internal reporting for1July2023-18August2026. Bounded search statement, not no access/clinical trials/compliance proof.",
+      "claim_type": "bounded_register_search",
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "source_hash_bound": false
+    },
+    {
+      "id": "adverse-events",
+      "source_id": "aggregate",
+      "locator": "PDFp5,Document2,L138-159",
+      "observation": "Request window1January-2September2026; total adverse events reported:MDMA2,psilocybin0. Separate from Document1Aug18snapshot andJan-Jun treatment period; no case detail/severity/causation/completeness.",
+      "claim_type": "reported_events_not_incidence",
+      "pdf_pages": [
+        5
+      ],
+      "source_hash_bound": false
+    },
+    {
+      "id": "denominators",
+      "source_id": "aggregate",
+      "locator": "Tables1-3 and methods compared with performancepage18",
+      "observation": "Approval flow, current active product-specific stock, self-reported period patients/new starts, supply packs and event reports use different units/windows. No patients-per-prescriber or event-rate calculation.",
+      "claim_type": "analyst_measurement_boundary",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "source_hash_bound": false
+    }
+  ],
+  "visual_review": [],
+  "selected_PDF_text_pages": {
+    "aggregate": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "performance": [
+      18
+    ]
+  },
+  "scope": "Nine manual text locators. FOI5pages and selected performancePDFpage18 only; no rendered table or source-byte verification.",
+  "manual_transcription": {
+    "disclosure_release_date": "2026-09-11",
+    "document1_data_as_at": "2026-08-18",
+    "patients": [
+      {
+        "period": "2023-07/2023-12",
+        "product": "MDMA",
+        "total_reported": 1,
+        "newly_commenced_reported": 1
+      },
+      {
+        "period": "2023-07/2023-12",
+        "product": "psilocybine",
+        "total_reported": 0,
+        "newly_commenced_reported": 0
+      },
+      {
+        "period": "2024-01/2024-06",
+        "product": "MDMA",
+        "total_reported": 19,
+        "newly_commenced_reported": 18
+      },
+      {
+        "period": "2024-01/2024-06",
+        "product": "psilocybine",
+        "total_reported": 7,
+        "newly_commenced_reported": 7
+      },
+      {
+        "period": "2024-07/2024-12",
+        "product": "MDMA",
+        "total_reported": 44,
+        "newly_commenced_reported": 34
+      },
+      {
+        "period": "2024-07/2024-12",
+        "product": "psilocybine",
+        "total_reported": 25,
+        "newly_commenced_reported": 23
+      },
+      {
+        "period": "2025-01/2025-06",
+        "product": "MDMA",
+        "total_reported": 43,
+        "newly_commenced_reported": 34
+      },
+      {
+        "period": "2025-01/2025-06",
+        "product": "psilocybine",
+        "total_reported": 31,
+        "newly_commenced_reported": 17
+      },
+      {
+        "period": "2025-07/2025-12",
+        "product": "MDMA",
+        "total_reported": 95,
+        "newly_commenced_reported": 77
+      },
+      {
+        "period": "2025-07/2025-12",
+        "product": "psilocybine",
+        "total_reported": 31,
+        "newly_commenced_reported": 27
+      },
+      {
+        "period": "2026-01/2026-06",
+        "product": "MDMA",
+        "total_reported": 104,
+        "newly_commenced_reported": 92
+      },
+      {
+        "period": "2026-01/2026-06",
+        "product": "psilocybine",
+        "total_reported": 47,
+        "newly_commenced_reported": 38
+      }
+    ],
+    "grants": [
+      {
+        "period": "2023-07/2023-12",
+        "MDMA": 3,
+        "psilocybine": 3
+      },
+      {
+        "period": "2024-01/2024-06",
+        "MDMA": 2,
+        "psilocybine": 2
+      },
+      {
+        "period": "2024-07/2024-12",
+        "MDMA": 7,
+        "psilocybine": 8
+      },
+      {
+        "period": "2025-01/2025-06",
+        "MDMA": 9,
+        "psilocybine": 5
+      },
+      {
+        "period": "2025-07/2025-12",
+        "MDMA": 28,
+        "psilocybine": 22
+      },
+      {
+        "period": "2026-01/2026-06",
+        "MDMA": 20,
+        "psilocybine": 24
+      },
+      {
+        "period": "2026-07-01/2026-08-18",
+        "MDMA": 2,
+        "psilocybine": 5
+      }
+    ],
+    "active_snapshot": {
+      "as_at": "2026-08-18",
+      "MDMA": 61,
+      "psilocybine": 61,
+      "cross_product_unique_people_verified": false
+    },
+    "performance_first_year": {
+      "period": [
+        "2023-07-01",
+        "2024-06-30"
+      ],
+      "applications_authorised": 12,
+      "psychiatrists": 9,
+      "MDMA_only": 3,
+      "psilocybin_only": 3,
+      "both": 3
+    },
+    "later_FOI_first_year_grants_derived": {
+      "MDMA": 5,
+      "psilocybine": 5,
+      "product_grants_total": 10
+    },
+    "first_year_discrepancy_unresolved": true,
+    "sponsor_report": {
+      "period": "2026-01/2026-06",
+      "relevant_reports_identified": 1,
+      "rows": [
+        {
+          "product": "MDMA",
+          "form": "40mg capsules",
+          "pack_size": "25 capsules",
+          "quantity_supplied": 38
+        },
+        {
+          "product": "MDMA",
+          "form": "100% powder for compounding",
+          "pack_size": "1g vial",
+          "quantity_supplied": 1
+        },
+        {
+          "product": "psilocybine",
+          "form": "100% powder for compounding",
+          "pack_size": "10g vial",
+          "quantity_supplied": 1
+        }
+      ],
+      "total_supply_established": false
+    },
+    "SAS_search": {
+      "period": [
+        "2023-07-01",
+        "2026-08-18"
+      ],
+      "Category_A_notifications_identified": 0,
+      "Category_B_approvals_identified": 0
+    },
+    "adverse_event_document2": {
+      "request_window": [
+        "2026-01-01",
+        "2026-09-02"
+      ],
+      "MDMA_events_reported": 2,
+      "psilocybin_events_reported": 0,
+      "exact_extraction_date_separately_stated": false,
+      "causal_incidence_or_safety_established": false
+    }
+  }
+}

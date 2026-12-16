@@ -1,0 +1,53 @@
+{
+  "application_revision": "0.1.1",
+  "browser_checks": {
+    "authenticated_production_interactions": {
+      "reason": "The automated in-app browser is not signed in to the owner-private Site; the exact authenticated checks are preserved in the coworker acceptance sheet.",
+      "status": "pending_coworker_review"
+    },
+    "initial_population_render": "pass",
+    "owner_private_access_gate": "pass",
+    "ranking_toggle": "pass"
+  },
+  "coworker_acceptance": {
+    "decision": null,
+    "notes": null,
+    "reviewed_at": null,
+    "reviewer": null,
+    "status": "pending"
+  },
+  "deployment": {
+    "access": "owner_private",
+    "deployed_at": "2026-09-26T23:23:43Z",
+    "route": "https://example.invalid/procurement",
+    "status": "succeeded"
+  },
+  "generated_at": "2026-09-26T23:27:07Z",
+  "mcp_deployment_performed": false,
+  "performance": {
+    "large_chunk_warning": false,
+    "procurement_page_chunk_bytes": 23444,
+    "production_build": "pass",
+    "static_projection_bytes": 2419436
+  },
+  "read_model": {
+    "frozen_payload_sha256": "de3e405d054424d70497c3f93fcbd0e0dfb58844e3a23b6403b9f07e9930ec3e",
+    "schema_version": "0.1.0",
+    "snapshot_date": "2026-09-26"
+  },
+  "site_source_commit": "b3d374bf129d4bcad5a132af2109c6c419aba2bb",
+  "technical_checks": {
+    "application_data_checks": {
+      "count": 18,
+      "status": "pass"
+    },
+    "phase0_validation": "pass",
+    "system_tests": {
+      "passed": 108,
+      "skipped": 3,
+      "status": "pass"
+    }
+  },
+  "technical_status": "pass",
+  "version": "0.1.0"
+}

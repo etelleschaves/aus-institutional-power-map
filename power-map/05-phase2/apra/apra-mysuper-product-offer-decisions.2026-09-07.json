@@ -1,0 +1,976 @@
+{
+  "adapter_name": "apra_mysuper_products",
+  "approval": {
+    "approved_at": "2026-09-12T18:15:54Z",
+    "authorization_note": "The workspace user approved the MySuper product model on 12 September 2026. Create an OFFERS relationship only where the APRA RSE and Product Unique Identifier each resolve to exactly one canonical entity and the relationship satisfies ontology version 0.2.0.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-9194d3b9345a5ed09b9dca4fefb9db35",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 50
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "27792b42380df017b3f24e10f0d066d4c567b874bd8b9381106a0d14e3eadb19",
+      "object_id": "ent-90a847f96e4d552ebcd187c2e489be80",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Vanguard MySuper",
+        "rse_registration": "R0001777",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-feff5ab400c252e7bca4372232680d5b",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-db41e9c8ee125399b570af9ecf0d09e0",
+      "source_external_key": "rse:R0001777:offers:27923449966549",
+      "source_record_id": "srec-a6f54b69f63257dfb5aa6127c5500f90",
+      "subject_id": "ent-fcf141c0625e5a39a3ccb15b7bfd6e00"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "297bbc4f2d4932b6f112109cf9dd06004b7414dc166dd8a3d04ef978aec307dc",
+      "object_id": "ent-ae97581927965a7493d61739b2a65198",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "REST Super",
+        "rse_registration": "R1000016",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-5f22ad8c6b5c5ad89b60bde9d90301fb",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-33425319c4795481bf3b811a8690f5f0",
+      "source_external_key": "rse:R1000016:offers:62653671394831",
+      "source_record_id": "srec-afe59c158b485b8c9c9510508bcbf8c6",
+      "subject_id": "ent-2e3ae33250035cd29e06ab418b25b589"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "b260b74cc9a155c8fd3d26b3f2efebaca6f130541c35425b2e8f9f93d0fa100b",
+      "object_id": "ent-cd08d821d5035ebaa4c422264d9575a3",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Balanced option",
+        "rse_registration": "R1000054",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-a1c0260b17b75494a65d5f1e64d5fff7",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-29b6cd1aab8a5a02b3729ce3e5a73618",
+      "source_external_key": "rse:R1000054:offers:68657495890198",
+      "source_record_id": "srec-f95b986b12f459e698acb1f298ab0b92",
+      "subject_id": "ent-3c95608db6e05e41859c8296f6bb1ec2"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "5a1a7586b0f9107f1dffde9f4c52282a443590eb711b766e6c064f5b5b3a7819",
+      "object_id": "ent-181052bedac25462898cfe4a4fd94807",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "NESS MySuper",
+        "rse_registration": "R1000115",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-ffae1a66fede5da790a21caa59f60cf4",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-d9c816664ad656d4aa7654f719d6647b",
+      "source_external_key": "rse:R1000115:offers:72229227691044",
+      "source_record_id": "srec-03b83bad088a5a58a358d0c14ea46606",
+      "subject_id": "ent-40fc430d34b753adaa5c51e6305d8e39"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "a0fc773ca1cdc8b0c648e67a67e8f30544e498ce5925ef5c35eb0052e856e866",
+      "object_id": "ent-f125fa0e6478590b93710f492bcef037",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Bendigo MySuper",
+        "rse_registration": "R1000139",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-6b22585bc5e053a5b873e8306a423037",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-5b0833f8f3705deeb4e40e9b4a81405b",
+      "source_external_key": "rse:R1000139:offers:57526653420603",
+      "source_record_id": "srec-1c6dc18b212454aaab490b73fbb47e8e",
+      "subject_id": "ent-750226c5cf97522da7d88b9281b8d3ac"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "51e9fa4a6ec1901de0b4fba850b832d24dbf1f4710692880ccde052e6fc7e8f5",
+      "object_id": "ent-8816d8faddb45f09975e2a419d7a79cf",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "LGIASuper MySuper",
+        "rse_registration": "R1000160",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-c1f8f8a28ee252689c75dbfa46a43c26",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-9c17fa9509d05225abc90890b8768ae4",
+      "source_external_key": "rse:R1000160:offers:23053121564638",
+      "source_record_id": "srec-0e73277b66ff5b258c24d82c5b81c341",
+      "subject_id": "ent-67df8b645ca35fdfa4d87d578a7fe70d"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "36d3dde1cdb1d27a654afd2542d92782d4059cb1d23ab8d6e96f5547a8522a52",
+      "object_id": "ent-e831c3babc365857a7eb29f3b2914fef",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Equipsuper MySuper",
+        "rse_registration": "R1000177",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-85ae8ffdd36352eb8dd9c6a50fc48369",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-8783bd717ea3560fae7b8bcdf6bb8ed6",
+      "source_external_key": "rse:R1000177:offers:33813823017672",
+      "source_record_id": "srec-c04abebc17fc5620ba35cc5f168adb54",
+      "subject_id": "ent-4ad40ea8557f54cb842b7df876f5e2dc"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "f651e0692fe3b099fcc5d6ecc4bdea621176c9cb97b2c4a1a9891b72949a39f0",
+      "object_id": "ent-f73183a91e90549c9ea4b17a18ef02d7",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "MyCatholicSuper",
+        "rse_registration": "R1000177",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-1649f2ee23ea5400a1ef2b53a473d0a3",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-a0258a311de85b0ca5246f70ac7f839d",
+      "source_external_key": "rse:R1000177:offers:33813823017752",
+      "source_record_id": "srec-dfeadd0fc4e051718fcf57987ab2fd95",
+      "subject_id": "ent-4ad40ea8557f54cb842b7df876f5e2dc"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "40e35a0cb4f7510cd0da58ecc3f37d8f64dcbe7d1850352009e935400224e31c",
+      "object_id": "ent-d5674fba708c57bc942c78f041a8d400",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "MySuper",
+        "rse_registration": "R1000276",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-d238d84909e65f24915ea1459b20ff1b",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-376ed0c970615723bc4eb5116dff07a1",
+      "source_external_key": "rse:R1000276:offers:60562335823668",
+      "source_record_id": "srec-0fbabaed2be95a529b173ee3a104a65a",
+      "subject_id": "ent-09cbf8993790567c9e231def9f53f743"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "2d866434c86e0e09e03e279dddd4e870b569decb7de6392bfa286252871fa482",
+      "object_id": "ent-44717523ab7758c5b876a6e8d40ecff9",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "GoalTracker",
+        "rse_registration": "R1000351",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-187fac909841543da1e85907d70d0781",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-5beff1c69c9a5c56aff1d38501ed1730",
+      "source_external_key": "rse:R1000351:offers:89384753567742",
+      "source_record_id": "srec-ae55a6a4a4265ded97ee822ffe43c115",
+      "subject_id": "ent-0feea7e6aa3f5cb7aa913437e1ca818a"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "55561a8cbaf4ce6e050b711ced0379f31bfdaf7d989bc5996fa30b2bb11cd453",
+      "object_id": "ent-159933eed0765cb3b719f4d9d093829e",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Balanced",
+        "rse_registration": "R1000412",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-5f8d7a2271385df1b9ff2f787b8ad00a",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-61392a1d3be65e90b8f381c8e428cabd",
+      "source_external_key": "rse:R1000412:offers:76641658449129",
+      "source_record_id": "srec-df7d13a4de985fa6badd10a00986208a",
+      "subject_id": "ent-12f12b57084458d293119dc14384bb0e"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "92abc50b0687af25d08734e083a16e9ca04331731ab2ecc2508252c3f813bb1b",
+      "object_id": "ent-12cfd82f2a05514584cfcf817affd885",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "smartMonday Lifecycle",
+        "rse_registration": "R1000566",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-2175f43aeaae558881e629ced2110ef7",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-5211a141613b507eb91e2f747bb35777",
+      "source_external_key": "rse:R1000566:offers:68964712340051",
+      "source_record_id": "srec-88955da0730d5d4dba39e3e72cde525e",
+      "subject_id": "ent-115a1f272cef5645864aad0bd43a0af9"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "0351f6584b62495f832bace34610f04e01eaa7bff565f6acb3a3a582682d8845",
+      "object_id": "ent-2ec92c0696225dab8e7e9c1059eedf44",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "Active Super Lifestage Product",
+        "rse_registration": "R1000603",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-316de089c3b45270929d18a5206621e4",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-ff7cf8d9e12e59bebae67cf4713077df",
+      "source_external_key": "rse:R1000603:offers:24496637884287",
+      "source_record_id": "srec-9411f601c06456cb9ea4f2328ac41c00",
+      "subject_id": "ent-c6b211811b9d593199efd55b8d76a85f"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "e5b02ea0c9feb4c9724ab7b0f4443c15ff88ab90e09748979442ca2678dcc2e1",
+      "object_id": "ent-fc74d38cf5ea5bb4b1dcaeb3d4a0186f",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Vision MySuper",
+        "rse_registration": "R1000603",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-0bd2f2a7948a5f309872fd4f4221de30",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-d7b054915ac155879c42d66c8ad54a1e",
+      "source_external_key": "rse:R1000603:offers:24496637884417",
+      "source_record_id": "srec-0df6de5f91d7587594cc73cf85d2dff7",
+      "subject_id": "ent-c6b211811b9d593199efd55b8d76a85f"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "7256e8cf19445084c80a0204c2a70172db478434520de36f3cf6f04133b8ef8d",
+      "object_id": "ent-498092cab8dc58b58372b1595a3849f7",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "IOOF MySuper",
+        "rse_registration": "R1000627",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-57296668d0ac5fdab3f079488bd1b0e8",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-ccec8358c14a5b6e85e7450fdb346666",
+      "source_external_key": "rse:R1000627:offers:70815369818036",
+      "source_record_id": "srec-e606fef4aa55524784456d1594ea04a2",
+      "subject_id": "ent-8a298464b0d6571a872a3c6977da2da9"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "1aa9feaf2e4ded9c39215831dca97040848ab2a784443e0fa81bda3bc10b8788",
+      "object_id": "ent-480f66c9c90757d28048ac001c79401d",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Diversified (MySuper)",
+        "rse_registration": "R1000818",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-43b1a379ee50527d92f0d849339d5edc",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-2deee1fd591b59d2a28a6d989c539f03",
+      "source_external_key": "rse:R1000818:offers:73549180515789",
+      "source_record_id": "srec-6825139e66f558798c9c188c6885ea88",
+      "subject_id": "ent-6c46414e50c85a1982ce87280aa2748e"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "962eeb8b59e08d923e8b4b022634296b70b930703e35b9262c27c50f3addd84f",
+      "object_id": "ent-4db720e7fda15881b0d476804ffe7730",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "ANZ Staff MySuper",
+        "rse_registration": "R1000863",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-028994bdca9b5b7baab7c8b6bb552a7c",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-91fb02529ef65e9cbe8557e2ff53d659",
+      "source_external_key": "rse:R1000863:offers:83810127567770",
+      "source_record_id": "srec-41a0ec3a030e54dba16e3e97fc6c7bbf",
+      "subject_id": "ent-58f281d01e675b0aa93f79ecb6c0d0ad"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "2f66bceee0fa97c984e5a9e7a983ec12e836ae9c479912170a9e67383d5d59b1",
+      "object_id": "ent-b310816d9bf65b40963b481bbc73c857",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Growth (Cbus MySuper)",
+        "rse_registration": "R1000979",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-177bd56736d15d37a407ebe222bc0fec",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-9ff38178fbc85e49bb601c4c4c8dbee1",
+      "source_external_key": "rse:R1000979:offers:75493363262473",
+      "source_record_id": "srec-20d48bba50f4548da856ebfc66e2a903",
+      "subject_id": "ent-77997c4ff0775796b7e3dc64c81c039a"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "3ad218edd12e82ce9ba1855172140d86f7f2175c068e0ae330fae330fad5c897",
+      "object_id": "ent-b0617ec9ab535d3bbee360158a2138de",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "ANZ Smart Choice Super for QBE Management Services Pty Ltd and their employees",
+        "rse_registration": "R1000986",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-dcf8907b6ff15bbd91b8e13bd5c6279c",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-7527ed6fab8b5fad9ad83d0a296e8444",
+      "source_external_key": "rse:R1000986:offers:61808189263065",
+      "source_record_id": "srec-604c8eee34bc5a268882b93b375a4f9d",
+      "subject_id": "ent-2b46f7e410b5597aa1f7c4ea76877db1"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "aa98ee27da48a8b5fbdcb1d74a495a6b1168b007dcf7ff7135c96f89d8a3c069",
+      "object_id": "ent-e696063b5a1e5288ae6fbc48a5e3b561",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "ANZ Smart Choice Super for employers and their employees",
+        "rse_registration": "R1000986",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-f846194e9f6a52be8278ec68ff06d746",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-e0e0b9e5d03055fc9d7b21465168f0e3",
+      "source_external_key": "rse:R1000986:offers:61808189263840",
+      "source_record_id": "srec-89d6c1323be5519898c30649d38dbb82",
+      "subject_id": "ent-2b46f7e410b5597aa1f7c4ea76877db1"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "b6a3476eaf0f33fdeb3e2f1dd5d3c61956d54e76a0d62bee411fa612a3622fe6",
+      "object_id": "ent-f4a1ea171f0b55cbb13a31f62ebf7823",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "MySuper Passive Balanced",
+        "rse_registration": "R1001341",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-11d55fe3fe2d5016a1fe7a46b91d45ed",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-de8755be5a575ddbb95347df3e4e4b62",
+      "source_external_key": "rse:R1001341:offers:43905581638357",
+      "source_record_id": "srec-2d479eac0bae51baa9b37faefeb7d863",
+      "subject_id": "ent-eb4579e7e496544d8bce630cec59bdae"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "49f4456ecde3bd0471a629fc1666601b5b36d09cab34327e046e20acede7ea85",
+      "object_id": "ent-f96c64fad99e5fd7a073d8ca0ebfdf13",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "AustralianSuper MySuper",
+        "rse_registration": "R1001693",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-be45fd6bcdeb5905b1acab0eff49a45e",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-62f0f3310ee05eb881806d3c4fdb78d9",
+      "source_external_key": "rse:R1001693:offers:65714394898856",
+      "source_record_id": "srec-f37bf76cda0a5ee29b4350a40a9457fa",
+      "subject_id": "ent-3987d1702e27584bb62699e870eb1202"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "c893fab3d2c535487750b606d305db96343aff1051d0ca0e0cb42b953d6339a9",
+      "object_id": "ent-b06e73c327a6553f9bbdfb65f6e9a616",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "UniSuper Balanced",
+        "rse_registration": "R1001716",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-05e3e3e845d85d7cab0bb78f2da1fae6",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-96f5ca9621a85a97a0f4c3e745f957b6",
+      "source_external_key": "rse:R1001716:offers:91385943850448",
+      "source_record_id": "srec-0f0a19db8df25031b82ad6a60a12da1f",
+      "subject_id": "ent-724d3eda702b54d89f0acbe508241bc2"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "e9b97e5b5bdee9358dda8df2b1e65eb6cfc4addd9431dbac1a4983a2f2d62984",
+      "object_id": "ent-250dde6c09ec5dc1aa7874ef9f741aa2",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "AMIST MySuper",
+        "rse_registration": "R1001778",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-220ac828449250fea8abac2efdf088ac",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-cb30f35b6c6f5b9184c746b7f7e5861c",
+      "source_external_key": "rse:R1001778:offers:28342064803589",
+      "source_record_id": "srec-534c875c5fc2599dad6abf89d1093ecc",
+      "subject_id": "ent-44727679308d5b5c851b8d47a6b6f362"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "bd0e29237e9e9ba01e961103edb28702e552035631995dc804a91d93a32db0c0",
+      "object_id": "ent-fad24168fe8c5ca8a27ff15cd2205a24",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Balanced (MySuper)",
+        "rse_registration": "R1004373",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-4549cbd2dbfe50ff90dd9c91875aa974",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-55dd839c0b9d581890473431e6168514",
+      "source_external_key": "rse:R1004373:offers:74559365913178",
+      "source_record_id": "srec-b927eaba1ebb5908acfbe745671308ea",
+      "subject_id": "ent-400b9388c0ab5bd68d10051aef70dc53"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "3e3fab161958b815c9781e9f4a733e6dffcead70d3ea4a31a418adef0c2b2747",
+      "object_id": "ent-9d4e81a2d403555bbfaa7ab8e1f1dc6e",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "HESTA MySuper",
+        "rse_registration": "R1004489",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-4b92c5d334115c80b5bfc472d8f82b40",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-ae3519af6ca053449d91c8d82f9ea0fe",
+      "source_external_key": "rse:R1004489:offers:64971749321585",
+      "source_record_id": "srec-23db963b7fc155c0b13def521ca3e22b",
+      "subject_id": "ent-b4834be8f66c50bcaf1abbd8081d04b4"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "1f14fff008cf2228093dc6670da4056ac3d264cd169a8c536bace8c139923050",
+      "object_id": "ent-ed62dab915a959bcba68edc934c1b079",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "PSSap MySuper Balanced",
+        "rse_registration": "R1004601",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-65f1a3a99b5d5114b3f5d6efaa3d01cf",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-69e23e1d16e05dd486a7c82f2dd166c1",
+      "source_external_key": "rse:R1004601:offers:65127917725842",
+      "source_record_id": "srec-df9c33069e715394984a2c64f84b8c26",
+      "subject_id": "ent-3e601a6b47a85899876bc40bfb480267"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "a2212a0b270eb18e379dc5ef85977a29cb77da51d37710adca18dc7dd755355c",
+      "object_id": "ent-b5318182de0f5042a08bea73c3d2fac7",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Balanced (accumulation)",
+        "rse_registration": "R1004731",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-b44f30f37b505ad19a274c9d4fcc6cdd",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-6d8452954d375689b4fb0345312d6982",
+      "source_external_key": "rse:R1004731:offers:49633667743656",
+      "source_record_id": "srec-97a5674b8e585ad6a7fef534e4c0b557",
+      "subject_id": "ent-cf34eee0d1405cd3a0ebe64ce24418ec"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "c084e939c877a3025c34efa72798e8ee84c3c171e0716b621d3b53bbd30d07a7",
+      "object_id": "ent-0863eb0cbddc5063bd981e8b870c3818",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "MySuper Lifecycle",
+        "rse_registration": "R1005134",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-c800f1a720075a24b175d549369586f4",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-3e366fea90925e7fa3ea4bd182b1b756",
+      "source_external_key": "rse:R1005134:offers:53226460365073",
+      "source_record_id": "srec-7e5a6b77e00b595e9e3dce1a91a26118",
+      "subject_id": "ent-bcd7f0dfed685aeebd414847b870615c"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "2b3962545f0e35ea8387863eddf9c0f6503006dfc352df994fbee105be337e2b",
+      "object_id": "ent-edbf06a4507b5d819748d91586433c92",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "BUSSQ MySuper",
+        "rse_registration": "R1055870",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-daa8dffc30275ddda30a55ef612a66ff",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-35f93d21a07a5c1c81c54d92386461cb",
+      "source_external_key": "rse:R1055870:offers:85571332201413",
+      "source_record_id": "srec-1be0a29276b25626a7210f23e57da7de",
+      "subject_id": "ent-55e61ceb8c585d2eaff4ff7d525c9369"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "c2528ff95cd4e32e6ad5596ebb7e3fc19013d690e107ead1102cfd4ca422f084",
+      "object_id": "ent-7341abb68e215d659c8aaa97ddd29ae7",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "FirstChoice Employer Super",
+        "rse_registration": "R1056150",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-160f781c242353e7bea09840ce308da1",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-c373a3dc512c5f71a6fcc516d2820912",
+      "source_external_key": "rse:R1056150:offers:26458298557013",
+      "source_record_id": "srec-67f69e5aefa75ea9a98e466f56fe1c11",
+      "subject_id": "ent-678f44b0e3c95effb9681ccfb129910b"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "66f48d73b96688b5d59ef083a048cd236ce0c70439136ec7d520c43affbefe0f",
+      "object_id": "ent-0dc5080478b75040983e8c875e0de99f",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "AFLPA & AFL Industry MySuper",
+        "rse_registration": "R1056433",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-a7d8976a6ff75b13918fc44f73fca1d0",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-d093687253ba568797266b4282a2f87b",
+      "source_external_key": "rse:R1056433:offers:78421957449083",
+      "source_record_id": "srec-8f412f0188d554b3a521f3cf01d8847f",
+      "subject_id": "ent-cf7b33c2600355fb949aa90a841ffc86"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "1a31fe748f2cf0b95cfdd1a5e89de42bb08974fa5a56193a7d53147ae6cdcfcb",
+      "object_id": "ent-65ded6930c1353c397f743f73f244bdb",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "AMP MySuper No.3",
+        "rse_registration": "R1056433",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-ebfc194fb98f5306b570e11929c25dc4",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-d646328e6d105133b84f7525b8c8a984",
+      "source_external_key": "rse:R1056433:offers:78421957449538",
+      "source_record_id": "srec-cb03408b70d0588eae43e0bf831c8403",
+      "subject_id": "ent-cf7b33c2600355fb949aa90a841ffc86"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "0b547ee0530d54be4398f475d0ef6b0eeb89c89a902f9e1e15ce23cd38e7e48b",
+      "object_id": "ent-ccf15155f3285f0ca13ed5afb0af61eb",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "Water Corporation MySuper",
+        "rse_registration": "R1056433",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-b6645afd865a56ada7c9142c0aeaeaf4",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-a35702c4ff725f2a91eac3ac4cd68846",
+      "source_external_key": "rse:R1056433:offers:78421957449725",
+      "source_record_id": "srec-078d133182ab5f6f9b0d988cec0f473a",
+      "subject_id": "ent-cf7b33c2600355fb949aa90a841ffc86"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "d0e2b7907bf188587c2ae88b5ebb164a062306578f0ed411322309cb04eeacd9",
+      "object_id": "ent-f629d292a156599c861af2ef991f31df",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "MySuper Balanced",
+        "rse_registration": "R1056501",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-af911f214b9e57d78a65270fb09a20ca",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-5fdc3ed20ce25445b94552f373f3767b",
+      "source_external_key": "rse:R1056501:offers:60346078879190",
+      "source_record_id": "srec-2e86abdda8fb5623a3ce43f6b1903834",
+      "subject_id": "ent-f41b50a889d95068b8c19952207617c8"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "338292dc5b7adc9d9f45ec8fb13ce55987dfe732cc79e622f664f2891c632014",
+      "object_id": "ent-b5cf5d1fe04c533a9d4e6d7390dab552",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Default Lifecycle",
+        "rse_registration": "R1056563",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-1a19ee0b93ba5ff9b1efa933e3d72390",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-2d1334b7dde0531fa5ab618afbe8cf2e",
+      "source_external_key": "rse:R1056563:offers:16457520308485",
+      "source_record_id": "srec-a9b2e0b264ee55a6999bb2a6bfea83aa",
+      "subject_id": "ent-743a5e3b8e0251419de8b56f4b3bda60"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "3f3d188dc2b2a7790eed3f6172e7e7d7c40326900f606b3d4a65d8742529f13b",
+      "object_id": "ent-8b8dbae6c56e5e9086b785799030dd5e",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "Tailored MySuper - Lutheran Superannuation",
+        "rse_registration": "R1067088",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-07dfce18c5e452419c9341af4001fc32",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-b8a78a4d64175979af68a93c192cc978",
+      "source_external_key": "rse:R1067088:offers:19905422981019",
+      "source_record_id": "srec-e36199cc0e475bbd9b809eb871c3cd9f",
+      "subject_id": "ent-66113323692853fbb8cad9404b8f1633"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "f08a9ef6fdfe4cec2bf9245dda25e27c4dd15e7ace3ab1ff995828a56506182b",
+      "object_id": "ent-2d3155ec23355792827543a7bdb85fc4",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Material Goodwill",
+        "product_name": "Virgin Money MySuper",
+        "rse_registration": "R1067088",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-4a61882b50135ed096eb9395520b7f06",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-6d73c833b3c85ef580028267e7152bb9",
+      "source_external_key": "rse:R1067088:offers:19905422981031",
+      "source_record_id": "srec-d50eb08f799d56869f9322c81dba15c9",
+      "subject_id": "ent-66113323692853fbb8cad9404b8f1633"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "6a43b5ce0633e4c4f5732320eac101911d175f5b7e7d112182909263002aa24b",
+      "object_id": "ent-f9c0ff73c2ae586dacc485eddcaba8e3",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "Mercer Tailored (CRG) MySuper",
+        "rse_registration": "R1067088",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-9471875a0d715b13b1e5f5d411c1c7cb",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-3f58739bb64c58dbb0a4667524b3d4e3",
+      "source_external_key": "rse:R1067088:offers:19905422981236",
+      "source_record_id": "srec-804c32c5f04055ffbfc68208703be0c3",
+      "subject_id": "ent-66113323692853fbb8cad9404b8f1633"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "8973e81f241db30fa589afdc1fac79df63b598168b44d567ec0e00d5e072a4fa",
+      "object_id": "ent-f85444151f365d7cb4694c46acd38a04",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Mercer SmartPath",
+        "rse_registration": "R1067088",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-b62ded4a17d255ca8e452e916d71a4fe",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-a028298c2b4f50eabfa7896e4cbe0ae0",
+      "source_external_key": "rse:R1067088:offers:19905422981252",
+      "source_record_id": "srec-e73248fb92495256b354c837372faabc",
+      "subject_id": "ent-66113323692853fbb8cad9404b8f1633"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "dfc314df24cbc52fedf8099f492c7e49119a0b1029d0f8a16450adc7c6449993",
+      "object_id": "ent-a150e89d98fe5d6f9bd01c19796fcb1b",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "Mercer WGSP MySuper",
+        "rse_registration": "R1067088",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-06bfd0d32d0352009da78bae34c39598",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-b1b420d1ed8450f5b8a333ba3969c041",
+      "source_external_key": "rse:R1067088:offers:19905422981588",
+      "source_record_id": "srec-300a831268415a78be9b7fcdd65af406",
+      "subject_id": "ent-66113323692853fbb8cad9404b8f1633"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "efb08d691922f3517a0d8fe57edede45bddc57d99233fb0cc4fa785e19ac517a",
+      "object_id": "ent-7487f819c35b5e258a23970228acc0dc",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "Macquarie Group Superannuation MySuper Product",
+        "rse_registration": "R1067088",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-9d17f9ab587b5078b98a7a0a882b8675",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-c3b27dcf79525f70a640f46e8604d063",
+      "source_external_key": "rse:R1067088:offers:19905422981705",
+      "source_record_id": "srec-1e75f14800af5fbfa6b4421bf2c7b184",
+      "subject_id": "ent-66113323692853fbb8cad9404b8f1633"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "1d33b9a34c7627c4c95f4c0b2d3ee6c57fdd9d165015ee7848c993396acd6715",
+      "object_id": "ent-7280771753805dc7ae35203572ebcd5a",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "Mercer Santos MySuper",
+        "rse_registration": "R1067088",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-2983d9bc67c651889e704092cd6d0e1a",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-0c82015c2c165e73a04d7ab64dd69301",
+      "source_external_key": "rse:R1067088:offers:19905422981977",
+      "source_record_id": "srec-f16d694c2930518bb7d7caa649221a37",
+      "subject_id": "ent-66113323692853fbb8cad9404b8f1633"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "9fbfae838e668c1d23177007123358a72847c79a07a40eb4a78214cb50722f39",
+      "object_id": "ent-a0bd679c2eb551beb8bd36d64874efba",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "First Super MySuper",
+        "rse_registration": "R1067385",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-40787fb4435658dea9da42c1537edf7c",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-4b5479c8eaf7542d9d501820af845fd2",
+      "source_external_key": "rse:R1067385:offers:56286625181006",
+      "source_record_id": "srec-bec9560b16dc5050bf300bf0500dc016",
+      "subject_id": "ent-23cab1058dbf5544b840b040180666fd"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "0f63d88c71fdc6a37d57f8944d131322f169423ac0d67f00c825c9fb3100ee72",
+      "object_id": "ent-1dd6e5b80978533ba83c93e364ce4ecb",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "QSuper Lifetime",
+        "rse_registration": "R1073034",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-6726185c46085fbd8cff1432f7848275",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-9b2aeaf0218957689564fe2d993ba447",
+      "source_external_key": "rse:R1073034:offers:60905115063050",
+      "source_record_id": "srec-7045ce5777f25c71aa7fe263490634b0",
+      "subject_id": "ent-7367fdb907b453e1aa276e9fdf2c4b6c"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "0f2d481d3c9a10d3e61cf32a9bf9b12928e0a4570d95f70d5ed33f1ae821fdca",
+      "object_id": "ent-bcc2e81200fb55a8a3b5ddcf4d016966",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Material Goodwill",
+        "product_name": "Super Savings_Lifecycle Investment Strategy",
+        "rse_registration": "R1073034",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-1bbfb204c3735bf6bb403fad4baf8d82",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-7a53c7bbb5fc51aebb361a6c36cbbc28",
+      "source_external_key": "rse:R1073034:offers:60905115063256",
+      "source_record_id": "srec-556f37a7f40e5813ae6a2576bb8e4ccf",
+      "subject_id": "ent-7367fdb907b453e1aa276e9fdf2c4b6c"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "61988b8b1c55ff183d515b131477909b2f21a30d63715365c3ce98e851f5367c",
+      "object_id": "ent-c9a0b4c23cd9532592a159ff80eaa81e",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "Essential Super",
+        "rse_registration": "R1075199",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-ca44c20360455095995eeacd54f58f2f",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-c0af25f842ce5407b51b51d6e475c1c4",
+      "source_external_key": "rse:R1075199:offers:56601925435969",
+      "source_record_id": "srec-10221697175d5c4bb696c2cac112b616",
+      "subject_id": "ent-e3cb497be1235eb6ac212611467f5357"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "44216b2ffa5f6a4d15182713adb3ea4c5661be74e779c694758a83c26fbf2a81",
+      "object_id": "ent-3cfcc4d627765200b951ecded3d47756",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "ADF MySuper",
+        "rse_registration": "R1077063",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-4df1bef9aafb50908950494b5bd47055",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-bfb7a4c2cbaf5518b8fa7f4d10cef5fc",
+      "source_external_key": "rse:R1077063:offers:90302247344958",
+      "source_record_id": "srec-e4bdbb3369325bf0be3322a63b302e13",
+      "subject_id": "ent-93544203ff195e3f863222796aa00a5b"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "f57e45788411cbae65eb88d26da1a1a82cba7251a978c4d9302084910a725bdc",
+      "object_id": "ent-bcea1ff402e053c6a9b9dfce74004f51",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Large Employer",
+        "product_name": "NAB Staff MySuper",
+        "rse_registration": "R1077223",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-1843b87196d45169b766e28fe6c1cb86",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-ddef08e009ba5f0c9673b93aaaab9ca1",
+      "source_external_key": "rse:R1077223:offers:70732426024770",
+      "source_record_id": "srec-3d3543da57e65810be9b03ac47f217e7",
+      "subject_id": "ent-00f2fd1e889a59a8909c5a7d0e8dcfc8"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "40f1aaf7ce108f1b48dc7025e52fb97c83b0eb83c15507b19ecd28c833b6510e",
+      "object_id": "ent-12d9d9bf0ac65e93bf2f5ba1eff80c6f",
+      "predicate": "OFFERS",
+      "qualifiers": {
+        "as_of": "2026-09-07",
+        "mysuper_product_type": "Generic",
+        "product_name": "MySuper",
+        "rse_registration": "R1077223",
+        "source_sheet": "MySuper Products"
+      },
+      "queue_item_id": "rev-e45a58dc62ed5bdebf802f65e6f1bf7b",
+      "rationale": "Create the declared APRA RSE-to-MySuper-product offer relationship.",
+      "relationship_id": "rel-bddacbd998b05c128be456b3ccb994c7",
+      "source_external_key": "rse:R1077223:offers:70732426024883",
+      "source_record_id": "srec-f4f2db492ffb5e129ed003e2aa44b81d",
+      "subject_id": "ent-00f2fd1e889a59a8909c5a7d0e8dcfc8"
+    }
+  ],
+  "generated_at": "2026-09-12T18:15:54Z",
+  "ingest_run_id": "run-cf9e738ba89c58f2ac4f0ee27bcc94e6",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 50,
+    "held_decision_count": 0
+  },
+  "scope_id": "apra-mysuper-rses-2026-09-07",
+  "status": "approved"
+}

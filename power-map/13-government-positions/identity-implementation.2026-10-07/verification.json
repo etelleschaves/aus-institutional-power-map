@@ -1,0 +1,147 @@
+{
+  "verified_on": "2026-10-07",
+  "final_artifact_and_link_check": {"ok":true,"artifact_hashes_checked":30,"hash_mismatches":[],"markdown_documents_checked":5,"local_links_checked":58,"missing_links":[]},
+  "status": "passed_local_implementation_checks",
+  "approval": {
+    "approved_decisions": 5,
+    "actor": "user",
+    "file": "approval.json",
+    "individual_case_approval": false
+  },
+  "fresh_checks": {
+    "implementation": {
+      "ok": true,
+      "errors": [],
+      "preservation": {
+        "ok": true,
+        "errors": [],
+        "counts": {
+          "receipts": 19,
+          "package_files": 299,
+          "canonical_files": 5
+        }
+      },
+      "models": {
+        "status": "passed",
+        "evidence_files_checked": 3,
+        "retrieval_clarifications": 9,
+        "substantive_observations": 3,
+        "temporal_claims": 6,
+        "continuity_proposals": 0,
+        "concurrent_capacity_hypotheses": 0,
+        "individual_identity_decisions": 0,
+        "canonical_writes": 0,
+        "position_validity_changes": 0
+      },
+      "limits": "Local implementation validation; not source truth, individual identity approval or canonical apply."
+    },
+    "implementation_tests": {
+      "test_count": 83,
+      "exit_code": 0,
+      "output": "...................................................................................\n----------------------------------------------------------------------\nRan 83 tests in 1.695s\n\nOK\n"
+    },
+    "frozen_review_tests": {
+      "test_count": 85,
+      "exit_code": 0,
+      "output": ".....................................................................................\n----------------------------------------------------------------------\nRan 85 tests in 1.578s\n\nOK\n"
+    }
+  },
+  "production_scope": "Bounded local typed sidecars and validators; no universal historical migration or canonical application",
+  "preservation": {
+    "ok": true,
+    "errors": [],
+    "counts": {
+      "receipts": 19,
+      "package_files": 299,
+      "canonical_files": 5
+    },
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "977429c504d56506d154dc5b6f84c689da3d6dd1dd42fa81dfb86e4becbc255b"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "6c390ab4c41c6a19e42c0894102a23be13961831b3174b9d5eaababbd96e27ce",
+      "bytes": 8709
+    },
+    "navigation_limit": "Only the mutable area README was changed. Frozen historical receipt navigation hashes remain historical and are not refreshed."
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/README.md",
+      "sha256": "6f6f3de1693334be1a3fa352c805556285789e1cf6553b4133a10eb001352376",
+      "bytes": 4377
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/approval.json",
+      "sha256": "5b40fa465491dca74773f18c188017892484059c39eae1810d09aff10e2cc115",
+      "bytes": 1965
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/continuity-proposals.json",
+      "sha256": "097db8e91436652f8fbe211972f99439c47a571f8b0b7370cf9b1ad540dd68a4",
+      "bytes": 1053
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/continuity-schema.json",
+      "sha256": "ffda3924d6dfaed1cacd6961e21ddf76b88292e0d15b8e8a38493d8cf66c3b1c",
+      "bytes": 11807
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/preservation-baseline.json",
+      "sha256": "108ae9056025c216bd873cba3b344a3a3772da5a84a065835c2b0c979a02bc5f",
+      "bytes": 6423
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/retrieval-clarifications.json",
+      "sha256": "6c77d89eec7d26a6ea305c547b379ba6446964fe2e58b4e58c5d966f6cf0cb3b",
+      "bytes": 12838
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/temporal-claims.json",
+      "sha256": "5f37470e81c7c6cca17403c5d1d98c4e39a553555b2644482e1789b9560e6801",
+      "bytes": 14799
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/temporal-schema.json",
+      "sha256": "1780c78c11f03ef0e05ac9961e5f0229585c789dd819f83642305a9255976823",
+      "bytes": 13348
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/test_implementation.py",
+      "sha256": "719887c75ac2efbfa4929e6ab3a879e8bf34c9657e1212a1e069aa88c09e00a8",
+      "bytes": 2007
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/test_models.py",
+      "sha256": "4c508e5b54ab8697ca3815e0016d126e0d18a39e5eb23998aaf465ae12692840",
+      "bytes": 17529
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/validate_implementation.py",
+      "sha256": "5bdd8ff700b853874796049ceeb2a4163d87eee7af5502165a0583f34b00f5e5",
+      "bytes": 5978
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/validate_models.py",
+      "sha256": "963fea1653c190203c860770a83145b7b2dba76cbea9cf045dba3a06990587a9",
+      "bytes": 25817
+    }
+  ],
+  "boundaries": {
+    "holders_included": false,
+    "private_contact_data_collected": false,
+    "outreach_performed": false,
+    "database_import_performed": false,
+    "canonical_ontology_changed": false,
+    "existing_snapshots_rewritten": false,
+    "mcp_deployed": false,
+    "individual_identity_cases_approved": 0
+  },
+  "limits": [
+    "Tests validate local contracts, provenance references and preservation, not source truth, statutory status or current establishment.",
+    "Seventy-three model tests plus ten approval/preservation tests passed. Synthetic continuity examples are test fixtures; the actual case queue is empty.",
+    "The six factual temporal claims use explicit adapters to frozen source observations. Additional factual claims require new reviewed adapters.",
+    "Markdown content was checked; rendered layout was not visually certified. Receipt and Python cache files are excluded from their own artifact hashes."
+  ]
+}

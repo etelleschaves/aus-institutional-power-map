@@ -1,0 +1,218 @@
+{
+  "schema_version": "0.1.0",
+  "run_id": "grattan-gas-2026-10-20",
+  "created_on": "2026-10-20",
+  "cutoff": "2026-05-31",
+  "research_as_of": "2026-10-20",
+  "main_report": "power-map/14-article-lens/reports/grattan-gas-institutional-study.2026-10-20.md",
+  "scope": "Complete88-page report reading and39-bullet coverage; selective supporting research. No complete entity/project census or model replication.",
+  "counts": {
+    "sources": 36,
+    "evidence": 86,
+    "entities": 56,
+    "claims": 79,
+    "connections": 23,
+    "gaps": 12
+  },
+  "identity_dispositions": {
+    "no_match": 33,
+    "canonical_match": 6,
+    "ambiguous": 1,
+    "research_only": 2,
+    "not_checked": 14
+  },
+  "source_access": {
+    "full_text": 21,
+    "partial": 13,
+    "search_only": 2
+  },
+  "inventory_manifest_path": "power-map/14-article-lens/inventory.json",
+  "inventory_manifest_sha256": "6f8275f7ccdc51e7621fd4ee3bdcbdb2e52489db6a3366288907ecab3d7fae85",
+  "pinned_inventory": {
+    "schema_version": "0.1.0",
+    "created_on": "2026-10-20",
+    "lookup_scope": "Bounded normalized exact and substring candidate search across canonical entity names and aliases, and separate research-spine body, position and jurisdiction labels. Candidates are not identity decisions. No live database, source acquisition or project-wide absence claim.",
+    "inventories": [
+      {
+        "id": "canonical",
+        "kind": "canonical_snapshot",
+        "path": "power-map/06-phase3/local-refresh.2026-10-01/canonical-snapshot.json",
+        "sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483",
+        "snapshot_date": "2026-10-01",
+        "counts": {
+          "entities": 535,
+          "entity_aliases": 834
+        }
+      },
+      {
+        "id": "spine",
+        "kind": "research_spine",
+        "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+        "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+        "snapshot_date": "2026-10-12",
+        "counts": {
+          "bodies": 279,
+          "positions": 675,
+          "jurisdictions": 41
+        }
+      }
+    ]
+  },
+  "lookup_method": "Read-only lens.lookup normalised exact/substring searches using the pinned manifest, with actual candidate-record inspection. Validator recomputed assigned-query matches, record IDs/labels, kinds and collisions. No live database query.",
+  "recorded_identity_queries": "Each entity's inventory.queries in the packet records its bounded checks; empty means not checked, not no match.",
+  "local_seed_evidence": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "locators": [
+      {
+        "line": 216,
+        "label": "Clean Energy Finance Corporation"
+      },
+      {
+        "line": 237,
+        "label": "Australian Energy Market Commission"
+      },
+      {
+        "line": 238,
+        "label": "Australian Energy Market Operator"
+      },
+      {
+        "line": 242,
+        "label": "National Offshore Petroleum Safety and Environmental Management Authority"
+      },
+      {
+        "line": 1130,
+        "label": "Jemena"
+      },
+      {
+        "line": 1437,
+        "label": "Grattan Institute"
+      }
+    ],
+    "interpretation": "These exact mentions establish broader project presence, not canonical admission. Removed from externally sourced claim graph; independently checked locally."
+  },
+  "method": {
+    "main_pdf": "All88 pages extracted/read, seven chapters, AppendixA, credits and bibliography. Selected figures/numeric labels visually inspected (pp28,29,50,65).",
+    "supporting_sources": "36 registered source entries; full_text versus partial versus search_only preserved. Primary Acts, rules, official guidance, regulator decisions and participant accounts distinguished.",
+    "access_upgrade": "Direct AEMC retrieval failed; ordinary IAB navigation succeeded for SoLR project overview. Publicly linked26-page final amending rule downloaded and read; source access upgraded only after inspection.",
+    "review": "Three specialist assistant researchers reviewed the synthesis and cross-checked other strands; no blinded full independent replication and no human P approval.",
+    "quantitative_check": {
+      "formula": "(2109 - 691) / 2109 * 100",
+      "result_percent": 67.2357,
+      "reported_percent": 61,
+      "limit": "Checks internal arithmetic only; original period/unit unresolved."
+    },
+    "licence": "Grattan-created report material CC BY-NC-SA4.0, p81; attribution in study and coverage. Other sources retain their own terms."
+  },
+  "verification": {
+    "all_packets_validate": {
+      "ok": true,
+      "packets": 3
+    },
+    "deterministic_render_check": {
+      "ok": true,
+      "packets": 3,
+      "writes": false
+    },
+    "existing_regression_tests": {
+      "ok": true,
+      "count": 39,
+      "command": "power-map/system/.venv/bin/python -B -m unittest discover -s power-map/14-article-lens/tests -p 'test_*.py' -v"
+    },
+    "preservation": {
+      "ok": true,
+      "files": 9,
+      "manifest": "power-map/14-article-lens/preservation.sha256"
+    },
+    "coverage": {
+      "rows": 39,
+      "unique": true,
+      "counts": [
+        6,
+        7,
+        8,
+        5,
+        3,
+        4,
+        6
+      ],
+      "claim_and_actor_references_verified": true
+    },
+    "embedded_archived_hashes_match": true,
+    "limits": "These checks establish consistency and provenance, not factual truth. Final local-link and receipt-hash check follows receipt creation."
+  },
+  "artifacts": [
+    {
+      "path": "power-map/14-article-lens/packets/grattan-gas-2026-05-31.json",
+      "bytes": 162836,
+      "sha256": "dffeeaac3169e6d299917884173925b55df64e1c3cb92f5a7fb1693e9ba58969"
+    },
+    {
+      "path": "power-map/14-article-lens/reports/grattan-gas-2026-05-31.md",
+      "bytes": 141937,
+      "sha256": "14f1ce87b6c26b4ef2b30b6dcade3b77e488cb5c6f9580d95f9cd61178d6481f"
+    },
+    {
+      "path": "power-map/14-article-lens/reports/grattan-gas-institutional-study.2026-10-20.md",
+      "bytes": 38879,
+      "sha256": "67cdbfc191df4c5013e9857ad2034cee403e4b868309a9aefc83a6d046e90c05"
+    },
+    {
+      "path": "power-map/14-article-lens/review/grattan-gas-independent-review.2026-10-20.json",
+      "bytes": 5973,
+      "sha256": "c87ce7d52f7cbd17cb71cdc3d439ee5b24ec07793876e90fdc2a6d12291e91eb"
+    },
+    {
+      "path": "power-map/14-article-lens/research/grattan-gas.2026-10-20/households-networks.md",
+      "bytes": 24767,
+      "sha256": "d664b8f624cda441e50412efc44f450be88b88bfec32625fb2f6e6cfb7969d9e"
+    },
+    {
+      "path": "power-map/14-article-lens/research/grattan-gas.2026-10-20/industry-lng.md",
+      "bytes": 27923,
+      "sha256": "83a0db78bac3b7d7b6d3070d14057cf98896e82ae7a083662a7940e7ead8dcbd"
+    },
+    {
+      "path": "power-map/14-article-lens/research/grattan-gas.2026-10-20/markets-planning.md",
+      "bytes": 26484,
+      "sha256": "cc11f0a4e9c5ef2b919aeecca7e6e8027e1decee9273329facd03b7d6c1e74b1"
+    },
+    {
+      "path": "power-map/14-article-lens/research/grattan-gas.2026-10-20/recommendation-coverage.md",
+      "bytes": 10086,
+      "sha256": "89f2e19c77d3e17f1981cd5f008b54c42579b90980dd0eabdcf2a6b4a8beb333"
+    },
+    {
+      "path": "power-map/14-article-lens/research/grattan-gas.2026-10-20/recommendation-coverage.json",
+      "bytes": 20201,
+      "sha256": "3bac49712a57bfdfcc457b06458d5639ed27173d69b23048b8d45e2360faf7ed"
+    },
+    {
+      "path": "power-map/14-article-lens/research/grattan-gas.2026-10-20/sources/aemc-solr-final-rule-2026-no5.pdf",
+      "bytes": 194661,
+      "sha256": "f4aff9be49ecf0ec936b7058fec4e327b66ce8ed69c615e619e6f1033d2d6fc0"
+    },
+    {
+      "path": "power-map/14-article-lens/research/grattan-gas.2026-10-20/sources/grattan-out-of-gas.pdf",
+      "bytes": 7365832,
+      "sha256": "612f88e4b7ad317ad473d6ec3b13e2aaddef833f3b62a8dd09131d8c37bfba3c"
+    }
+  ],
+  "artifact_hash_scope": "This receipt excludes itself and the subsequent final-verification record to avoid circular hashes.",
+  "controls": {
+    "canonical_writes": false,
+    "schema_changes": false,
+    "skill_changes": false,
+    "app_changes": false,
+    "existing_reviewed_packet_overwrites": false,
+    "emails_or_outreach": false,
+    "published": false,
+    "mcp_activated": false,
+    "offline_processing": false
+  },
+  "limits": [
+    "Only the two archived PDFs have content hashes as historical retrieval artifacts; other public pages can change.",
+    "Current page publication dates do not prove event-time knowledge.",
+    "Not every company/project/source in Grattan was independently investigated.",
+    "Twelve explicit research gaps remain; they are not findings of non-action."
+  ]
+}

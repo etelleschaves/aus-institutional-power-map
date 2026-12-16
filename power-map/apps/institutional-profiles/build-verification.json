@@ -1,0 +1,66 @@
+{
+  "artifacts": [
+    {
+      "path": "data/profiles.v0.1.0.json",
+      "sha256": "b2e71d37e838898c12a01478d7caf24d5d8dd3dcb7ed32bb4e8e8a54c5316930"
+    },
+    {
+      "path": "index.html",
+      "sha256": "859ab059022769a7fc38a45ac04756914010704541f0722dd80eb8c16a153d71"
+    },
+    {
+      "path": "semantic-parity.json",
+      "sha256": "bf88c4e1507716d46c98a26de599e3b472c40c6d5037be3ecd5c6e12eb0aed1d"
+    }
+  ],
+  "canonical_database_connected": false,
+  "canonical_writes": 0,
+  "counts": {
+    "accc": {
+      "appointments": 13,
+      "local_holds_excluded": 2,
+      "notices": 18
+    },
+    "apra": {
+      "appointments": 4,
+      "local_holds_excluded": 0,
+      "notices": 10
+    }
+  },
+  "deployment_performed": false,
+  "implementation": [
+    {
+      "path": "power-map/system/src/power_map/institutional_profiles.py",
+      "sha256": "d8e4f31abb2d7fb30f79199c757fe991d9a4a65691b51101c3f8231d07544b7c"
+    },
+    {
+      "path": "power-map/06-phase3/shared-profile-approval.2026-10-03.json",
+      "sha256": "4805533fe61048d0e0c669528f6067b3202cb3028e9fce6a180dc1d7c3b90068"
+    },
+    {
+      "path": "power-map/06-phase3/contracts/institutional-profiles.v0.1.0.schema.json",
+      "sha256": "9592062802ceb3ec12b8800c6ac54906986875dccb918d998177ef4f177f329e"
+    },
+    {
+      "path": "power-map/apps/institutional-profiles/adapters.json",
+      "sha256": "156acc0314720fecca3c23cc82ff604b9e56159766943a6ffa408ac784ba197e"
+    },
+    {
+      "path": "power-map/apps/institutional-profiles/template.html",
+      "sha256": "1ae2dac6a7f8aa0880d51e2f0a994abfbbf7449520927042b254b8c630074920"
+    },
+    {
+      "path": "power-map/apps/institutional-profiles/style.css",
+      "sha256": "1f280153165713bed3171bbac55f27538f68ffb02d07e3755262f7739cac4b1d"
+    },
+    {
+      "path": "power-map/apps/institutional-profiles/core.js",
+      "sha256": "17eb9f0fc125c994a0c093b389617f355d109bff97887af83b301f6dd85fd7d8"
+    },
+    {
+      "path": "power-map/apps/institutional-profiles/browser.js",
+      "sha256": "75beecf472f25f69f77a872a7319cbfa6b4195410b71e444a362874a8065db48"
+    }
+  ],
+  "version": "0.1.0"
+}

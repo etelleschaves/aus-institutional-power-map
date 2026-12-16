@@ -1,0 +1,129 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site:communify.org.au Redcliffe \"opened\" \"2025\"",
+    "site:brisbanenorthphn.org.au Redcliffe \"September\" \"2025\" centre",
+    "\"Redcliffe Medicare Mental Health Centre\" \"opened\" Communify",
+    "site:communify.org.au \"Redcliffe\" \"2026\"",
+    "site:brisbanenorthphn.org.au \"Redcliffe\" \"commenced\"",
+    "site:communify.org.au \"Redcliffe\" \"July 2025\""
+  ],
+  "query_calls": 3,
+  "unique_network_tool_calls": 4,
+  "source_operations": [
+    {
+      "url": "https://communify.org.au/heres-our-first-look-at-the-redcliffe-medicare-mental-health-centre/",
+      "at_utc": "2026-11-05T15:10:39.493579+00:00",
+      "preflight_passed": true,
+      "stops_checked": 129,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 6,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "outcome": "Tool-reported400timeoutfetching,no inspectable body or authenticatedoriginstatus; search preview not adopted. Stop exact/equivalent recovery routes."
+    },
+    {
+      "url": "https://communify.org.au/program-and-services-closures-for-the-end-of-2025/",
+      "at_utc": "2026-11-05T15:10:39.493691+00:00",
+      "preflight_passed": true,
+      "stops_checked": 129,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 6,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "outcome": "Tool-reported400timeoutfetching,no inspectable body or authenticatedoriginstatus; search preview not adopted. Stop exact/equivalent recovery routes."
+    },
+    {
+      "url": "https://brisbanenorthphn.org.au/web/uploads/downloads/Reports-and-Plans/NAB_ASV_Approved.pdf",
+      "at_utc": "2026-11-05T15:10:39.493786+00:00",
+      "preflight_passed": true,
+      "stops_checked": 129,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 6,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable70pagePDF2153lines;selectedphysical1\u201310firstNAB-H2H3200activity. Header2025/26\u20132028/29,reportedsmall-to-fullRedcliffe transition,blankservicedeliveryfields,activitystatusSubmitteddespiteApprovedfilename. Notexecutedcontract/approvalreceipt.",
+      "ref": "turn1639view2"
+    }
+  ],
+  "source_operations_count": 3,
+  "unique_original_targets": 3,
+  "readable_primary_publications": 1,
+  "failed_source_requests": [
+    {
+      "url": "https://communify.org.au/heres-our-first-look-at-the-redcliffe-medicare-mental-health-centre/",
+      "failure_type": "tool_timeout_fetching",
+      "tool_reported_status": 400,
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "retry_count": 0,
+      "reason": "Fetch timed out; no alternate format/host/cache/copy recovery."
+    },
+    {
+      "url": "https://communify.org.au/program-and-services-closures-for-the-end-of-2025/",
+      "failure_type": "tool_timeout_fetching",
+      "tool_reported_status": 400,
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "retry_count": 0,
+      "reason": "Fetch timed out; no alternate format/host/cache/copy recovery."
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 2,
+  "requests_after_confirmed_failure": 0,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/regional-hospital-parking-reported-implementation-c1267-boundaries.2026-11-05/next-step.json",
+      "sha256": "8ad28a360a85744f41e1f2d6dbbd8b3141cabf6ed07ceed08d3e3c04fb9c5598"
+    },
+    "stops_checked": 129,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 6,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": {
+      "at_utc": "2026-11-05T15:09:23.478866+00:00",
+      "stops_checked": 129,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 6,
+      "domains_checked": [
+        "abcb.gov.au"
+      ],
+      "queries_do_not_target_stopped_sources": true
+    },
+    "later_query_preflights": [
+      {
+        "at_utc": "2026-11-05T15:09:43.340679+00:00",
+        "stops_checked": 129,
+        "aliases_checked": 5,
+        "additional_restrictions_checked": 6,
+        "legacy_portal_held": true
+      },
+      {
+        "at_utc": "2026-11-05T15:10:15.815954+00:00",
+        "stops_checked": 129,
+        "aliases_checked": 5,
+        "additional_restrictions_checked": 6,
+        "legacy_portal_held": true
+      }
+    ],
+    "legacy_restrictions": [
+      {
+        "url": "https://portal.tenderlink.com/brisbanenorthphn/login?ReturnUrl=%2Fbrisbanenorthphn%2F",
+        "reason": "Earlier Redcliffe research reached registered-provider access; no account,login,private attachments or portal requests in this task. Retain boundary; not a new failed request.",
+        "source": "power-map/12-funding-delivery/redcliffe-agreements.2026-10-05/evidence-ledger.json"
+      }
+    ]
+  },
+  "coverage": "Sixqueries/threecalls;threeopensinonecall. Two providertimeouts stopped, separate PHN70pagesummary readable first10pagesselected. No complete report/website search, first-service logs, participant data, original contracts/payment or measured outcomes. Unrelated programmes and incidental personal-profile previews not evidence."
+}

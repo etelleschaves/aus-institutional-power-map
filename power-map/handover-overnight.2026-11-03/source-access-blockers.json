@@ -1,0 +1,144 @@
+{
+  "recorded_on": "2026-11-03",
+  "scope": "Known unresolved denied targets from overnight packets and cited inherited Assembly records; not an exhaustive internet-access inventory.",
+  "network_requests_this_handover": 0,
+  "retry_rule": "Do not retry or use alternate routes absent materially new relevant evidence and applicable authorization; check uncertain outcomes first. No elapsed-time assumption restores authorization.",
+  "blocked_targets": [
+    {
+      "id": "DEN-NSW",
+      "target": "https://legislation.nsw.gov.au/view/whole/html/inforce/2026-03-28/act-2007-093",
+      "status": "HTTP403",
+      "record_ref": {
+        "path": "power-map/13-government-positions/nsw-chief-endpoint-options.2026-11-03/search-log.json",
+        "sha256": "d5fe3618482f62200eda9b7bc29090dcc49baef42e7afcdf141b0092dd90f483"
+      },
+      "completed_before_stop": "Existing local amendment/commencement PDFs inspected.",
+      "remaining_limit": "Whole-Act source not retrieved by this route; local evidence does not reconstruct missing historical text.",
+      "outcome": "Stopped; not requested in this handover.",
+      "pending_or_uncertain": false
+    },
+    {
+      "id": "DEN-JACS",
+      "target": "https://www.justice.act.gov.au/copyright",
+      "status": "HTTP403",
+      "record_ref": {
+        "path": "power-map/13-government-positions/act-register-page-capture.2026-11-03/decisions.json",
+        "sha256": "1c6fa8eb3a508a6110fa8594f184cdbfa31ea7206c3f674e0de96c383c4099e0"
+      },
+      "completed_before_stop": "Previously read policy text; independent Register referral captured.",
+      "remaining_limit": "JACS bytes remain reference-only; do not imply archival.",
+      "outcome": "Stopped; not requested in this handover.",
+      "pending_or_uncertain": false
+    },
+    {
+      "id": "DEN-FWC-REVIEW",
+      "target": "https://www.fwc.gov.au/hearings-decisions/major-cases/annual-wage-reviews/annual-wage-review-2025",
+      "status": "HTTP403",
+      "record_ref": {
+        "path": "power-map/13-government-positions/fwc-wage-order-feasibility.2026-11-03/sources.json",
+        "sha256": "0dec844acc4e4a2db31cc2c63673f1d40c4c26856c819330c110cc84d8bba1d1"
+      },
+      "completed_before_stop": "FWO report-level information and later independent historical statute study.",
+      "remaining_limit": "Commission decision/actual panel chain unresolved.",
+      "outcome": "Stopped; not requested in this handover.",
+      "pending_or_uncertain": false
+    },
+    {
+      "id": "DEN-FWC-ORDER",
+      "target": "https://www.fwc.gov.au/hearings-decisions/major-cases/annual-wage-reviews/annual-wage-review-2025/national-minimum-wage-order-2025",
+      "status": "HTTP429",
+      "record_ref": {
+        "path": "power-map/13-government-positions/fwc-wage-order-feasibility.2026-11-03/sources.json",
+        "sha256": "0dec844acc4e4a2db31cc2c63673f1d40c4c26856c819330c110cc84d8bba1d1"
+      },
+      "completed_before_stop": "FWO reported rates; no operative order extracted.",
+      "remaining_limit": "Order/exercise chain unresolved; no unchanged429 retry.",
+      "outcome": "Stopped; not requested in this handover.",
+      "pending_or_uncertain": false
+    },
+    {
+      "id": "DEN-SA-WATER",
+      "target": "https://www.escosa.sa.gov.au/projects-and-publications/projects/electricity/electricity-generation-licence-variation-sa-water-bolivar/2020-e-glva-saw-final",
+      "status": "HTTP403",
+      "record_ref": {
+        "path": "power-map/11-institutional-explanations/victoria-retail-licence.2026-11-03/search-log.json",
+        "sha256": "b4bb899a13bd55091ceb3de9caab65eac5d55ac725a32761deb8287da3e82c3c"
+      },
+      "completed_before_stop": "Candidate feasibility request only; separate Victorian case completed.",
+      "remaining_limit": "No SA licence finding.",
+      "outcome": "Stopped; not requested in this handover.",
+      "pending_or_uncertain": false
+    },
+    {
+      "id": "DEN-ACCC-1",
+      "target": "https://www.accc.gov.au/public-registers/authorisations-and-notifications-registers/authorisations-register/south-australian-baiada-growers-group",
+      "status": "HTTP403 Forbidden",
+      "record_ref": {
+        "path": "power-map/11-institutional-explanations/vff-collective-bargaining.2026-11-03/search-log.json",
+        "sha256": "f21c4b331413251ebb1e9e4f5970e7b9eee07f7ff697ce388ad4b64c8c435a2f"
+      },
+      "completed_before_stop": "Related public media release read; no substantive South Australian determination study completed.",
+      "remaining_limit": "Candidate abandoned.",
+      "outcome": "Stopped; not requested in this handover.",
+      "pending_or_uncertain": false
+    },
+    {
+      "id": "DEN-ACCC-2",
+      "target": "https://www.accc.gov.au/system/files/public-registers/documents/D16%2B76801.pdf",
+      "status": "HTTP403 (curl exit56)",
+      "record_ref": {
+        "path": "power-map/11-institutional-explanations/vff-collective-bargaining.2026-11-03/search-log.json",
+        "sha256": "f21c4b331413251ebb1e9e4f5970e7b9eee07f7ff697ce388ad4b64c8c435a2f"
+      },
+      "completed_before_stop": "Full primary text and page locators read successfully through web tool.",
+      "remaining_limit": "No local PDF; no later access attempted.",
+      "outcome": "Stopped; not requested in this handover.",
+      "pending_or_uncertain": false
+    },
+    {
+      "id": "DEN-ACCC-3",
+      "target": "https://www.accc.gov.au/system/files/public-registers/documents/D16%2B76804.pdf",
+      "status": "HTTP403 (curl exit56)",
+      "record_ref": {
+        "path": "power-map/11-institutional-explanations/vff-collective-bargaining.2026-11-03/search-log.json",
+        "sha256": "f21c4b331413251ebb1e9e4f5970e7b9eee07f7ff697ce388ad4b64c8c435a2f"
+      },
+      "completed_before_stop": "Primary one-page letter text read successfully through web tool.",
+      "remaining_limit": "No local PDF; no later access attempted.",
+      "outcome": "Stopped; not requested in this handover.",
+      "pending_or_uncertain": false
+    },
+    {
+      "id": "DEN-ASSEMBLY-RULES",
+      "target": "https://www.parliament.nsw.gov.au/_media/documents/la/procedural-publications/Consolidated-Standing-and-Sessional-Orders-58th-Parliament-September-2026.pdf",
+      "status": "Inherited HTTP403; subsequent browser route rejected by automatic approval review as possible access-control bypass",
+      "record_ref": {
+        "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/officer-rules/findings.json",
+        "sha256": "1472aae35f17f10a32378e8466e4932db017b78d44d59f58aa77c1b6156e71bb"
+      },
+      "completed_before_stop": "Selected official text read before denial.",
+      "remaining_limit": "No PDF bytes or visual verification; no workaround.",
+      "outcome": "Stopped; not requested in this handover.",
+      "pending_or_uncertain": false
+    },
+    {
+      "id": "DEN-ASSEMBLY-REPORT",
+      "target": "https://www.parliament.nsw.gov.au/tp/files/68850/Report%20No.%205%20-%20Citizen%20s%20Right%20of%20Reply%20-%20Champion%20Homes%20-%20September%202016.pdf",
+      "status": "Inherited HTTP403",
+      "record_ref": {
+        "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/publication/findings.json",
+        "sha256": "bf993f7f162e848e420514ef4ce4c73db79bf703b1de6ca8a535581c594d1deb"
+      },
+      "completed_before_stop": "Lead identified only.",
+      "remaining_limit": "Full file/AppendixOne unread; not used to settle a finding.",
+      "outcome": "Stopped; not requested in this handover.",
+      "pending_or_uncertain": false
+    }
+  ],
+  "separate_non_denial_limits": [
+    "AASB Board-only paper4.1.8 was not accessed; not an attempted denial.",
+    "Unresolved AASB letter20/6 mapping is a provenance gap.",
+    "QLD missing executed grant and ACT exercise gaps are evidence gaps.",
+    "Web-tool timeouts/404s and missing historical editions are not automatically access denials."
+  ]
+}

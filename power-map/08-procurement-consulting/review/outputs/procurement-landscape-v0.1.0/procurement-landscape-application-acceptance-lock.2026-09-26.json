@@ -1,0 +1,42 @@
+{
+  "application_revision": "0.1.1",
+  "coworker_acceptance_status": "pending",
+  "files": [
+    {
+      "path": "power-map/08-procurement-consulting/review/outputs/procurement-landscape-v0.1.0/Procurement_Landscape_application_acceptance.2026-09-26.md",
+      "role": "coworker_acceptance_sheet",
+      "sha256": "119e87a11d90015821d65130ec00cdf2ef4307c124cd9a59a9be7d9393368d55"
+    },
+    {
+      "path": "power-map/08-procurement-consulting/review/outputs/procurement-landscape-v0.1.0/procurement-landscape-technical-acceptance.2026-09-26.json",
+      "role": "technical_acceptance_record",
+      "sha256": "35afda1e9099a7b54b45d0daa09087991758c813f2754f5468169b5e62b86c32"
+    },
+    {
+      "path": "power-map/apps/reform-position-explorer/public/data/procurement-landscape.v0.1.0.json",
+      "role": "static_application_projection",
+      "sha256": "875ec056f62e62924c15d0a875ac1b6b2052d8154bcce87da3b38fa2f1832d37"
+    },
+    {
+      "path": "power-map/apps/reform-position-explorer/app/procurement/page.tsx",
+      "role": "procurement_explorer_route",
+      "sha256": "c222d7165ad4ac26c42b1318b05f2cef59ff54414b85b4fb0cbea061288c0c4b"
+    },
+    {
+      "path": "power-map/apps/reform-position-explorer/scripts/build-procurement-data.mjs",
+      "role": "application_projection_builder",
+      "sha256": "d7a3cecffa09f64485717755f95a85a9758e2b31a8f059dc9cd34a4a4fbb5854"
+    },
+    {
+      "path": "power-map/apps/reform-position-explorer/scripts/verify-procurement-data.mjs",
+      "role": "deterministic_acceptance_checks",
+      "sha256": "7cceb5f2ed613450f9be38ddc980ce9ad3d25d7225be1c5238cb8be1abd8fd3a"
+    }
+  ],
+  "frozen_read_model_sha256": "de3e405d054424d70497c3f93fcbd0e0dfb58844e3a23b6403b9f07e9930ec3e",
+  "generated_at": "2026-09-26T23:27:07Z",
+  "mcp_deployment_performed": false,
+  "site_source_commit": "b3d374bf129d4bcad5a132af2109c6c419aba2bb",
+  "technical_acceptance_status": "pass",
+  "version": "0.1.0"
+}

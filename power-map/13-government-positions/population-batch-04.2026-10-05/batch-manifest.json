@@ -1,0 +1,662 @@
+{
+  "batch_id": "government-positions-batch-04",
+  "created_on": "2026-10-05",
+  "status": "local_research_unreviewed",
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "national_completeness_claim": false,
+  "parent_files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/catalog.json",
+      "sha256": "5be6f3114ee7e51721373c920bd94d2cca89d60c84b0c911f2303df5e919584c"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/body-universe.json",
+      "sha256": "059e704e00c2233dcc780ca51607819d22a71ed50679e1a6c0ab281f916a1151"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/verification.json",
+      "sha256": "904a1560b5b813dd25753b18815289bceb159ab227c9765da4365b758eb09e25"
+    },
+    {
+      "path": "power-map/13-government-positions/spine.v0.1.0/schema.json",
+      "sha256": "d1618f76913fef9657f8ab69f836ee666018d515e0b734ffe2d77cb534371ab1"
+    },
+    {
+      "path": "power-map/13-government-positions/spine.v0.1.0/validate.py",
+      "sha256": "3b00b53c4e87a6896b0a2291e25a99cb84c1d0db303124f7a4e6bb59666fdec8"
+    }
+  ],
+  "parent_position_ids": [
+    "gpo-0001",
+    "gpo-0002",
+    "gpo-0003",
+    "gpo-0004",
+    "gpo-0005",
+    "gpo-0006",
+    "gpo-0007",
+    "gpo-0008",
+    "gpo-0009",
+    "gpo-0010",
+    "gpo-0011",
+    "gpo-0012",
+    "gpo-0013",
+    "gpo-0014",
+    "gpo-0015",
+    "gpo-0016",
+    "gpo-0017",
+    "gpo-0018",
+    "gpo-0019",
+    "gpo-0020",
+    "gpo-0021",
+    "gpo-0022",
+    "gpo-0023",
+    "gpo-0024",
+    "gpo-0025",
+    "gpo-0026",
+    "gpo-0027",
+    "gpo-0028",
+    "gpo-0029",
+    "gpo-0030",
+    "gpo-0031",
+    "gpo-0032",
+    "gpo-0033",
+    "gpo-0034",
+    "gpo-0035",
+    "gpo-0036",
+    "gpo-0037",
+    "gpo-0038",
+    "gpo-0039",
+    "gpo-0040",
+    "gpo-0041",
+    "gpo-0042",
+    "gpo-0043",
+    "gpo-0044",
+    "gpo-0045",
+    "gpo-0046",
+    "gpo-0047",
+    "gpo-0048",
+    "gpo-0049",
+    "gpo-0050",
+    "gpo-0051",
+    "gpo-0052",
+    "gpo-0053",
+    "gpo-0054",
+    "gpo-0055",
+    "gpo-0056",
+    "gpo-0057",
+    "gpo-0058",
+    "gpo-0059",
+    "gpo-0060",
+    "gpo-0061",
+    "gpo-0062",
+    "gpo-0063",
+    "gpo-0064",
+    "gpo-0065",
+    "gpo-0066",
+    "gpo-0067",
+    "gpo-0068",
+    "gpo-0069",
+    "gpo-0070",
+    "gpo-0071",
+    "gpo-0072",
+    "gpo-0073",
+    "gpo-0074",
+    "gpo-0075",
+    "gpo-0076",
+    "gpo-0077",
+    "gpo-0078",
+    "gpo-0079",
+    "gpo-0080",
+    "gpo-0081",
+    "gpo-0082",
+    "gpo-0083",
+    "gpo-0084",
+    "gpo-0085",
+    "gpo-0086",
+    "gpo-0087",
+    "gpo-0088",
+    "gpo-0089",
+    "gpo-0090",
+    "gpo-0091",
+    "gpo-0092",
+    "gpo-0093",
+    "gpo-0094",
+    "gpo-0095",
+    "gpo-0096",
+    "gpo-0097",
+    "gpo-0098",
+    "gpo-0099",
+    "gpo-0100",
+    "gpo-0101",
+    "gpo-0102",
+    "gpo-0103",
+    "gpo-0104",
+    "gpo-0105",
+    "gpo-0106",
+    "gpo-0107",
+    "gpo-0108",
+    "gpo-0109",
+    "gpo-0110",
+    "gpo-0111",
+    "gpo-0112",
+    "gpo-0113",
+    "gpo-0114",
+    "gpo-0115",
+    "gpo-0116",
+    "gpo-0117",
+    "gpo-0118",
+    "gpo-0119",
+    "gpo-0120",
+    "gpo-0121",
+    "gpo-0122",
+    "gpo-0123",
+    "gpo-0124",
+    "gpo-0125",
+    "gpo-0126",
+    "gpo-0127",
+    "gpo-0128",
+    "gpo-0129",
+    "gpo-0130",
+    "gpo-0131",
+    "gpo-0132",
+    "gpo-0133",
+    "gpo-0134",
+    "gpo-0135",
+    "gpo-0136",
+    "gpo-0137",
+    "gpo-0138",
+    "gpo-0139",
+    "gpo-0140",
+    "gpo-0141",
+    "gpo-0142",
+    "gpo-0143",
+    "gpo-0144",
+    "gpo-0145",
+    "gpo-0146",
+    "gpo-0147",
+    "gpo-0148",
+    "gpo-0149"
+  ],
+  "new_position_ids": [
+    "gpo-0150",
+    "gpo-0151",
+    "gpo-0152",
+    "gpo-0153",
+    "gpo-0154",
+    "gpo-0155",
+    "gpo-0156",
+    "gpo-0157",
+    "gpo-0158",
+    "gpo-0159",
+    "gpo-0160",
+    "gpo-0161",
+    "gpo-0162",
+    "gpo-0163",
+    "gpo-0164",
+    "gpo-0165",
+    "gpo-0166",
+    "gpo-0167",
+    "gpo-0168",
+    "gpo-0169",
+    "gpo-0170",
+    "gpo-0171",
+    "gpo-0172",
+    "gpo-0173",
+    "gpo-0174",
+    "gpo-0175",
+    "gpo-0176",
+    "gpo-0177",
+    "gpo-0178",
+    "gpo-0179",
+    "gpo-0180",
+    "gpo-0181",
+    "gpo-0182",
+    "gpo-0183",
+    "gpo-0184",
+    "gpo-0185",
+    "gpo-0186",
+    "gpo-0187",
+    "gpo-0188",
+    "gpo-0189",
+    "gpo-0190",
+    "gpo-0191",
+    "gpo-0192",
+    "gpo-0193",
+    "gpo-0194",
+    "gpo-0195",
+    "gpo-0196",
+    "gpo-0197",
+    "gpo-0198",
+    "gpo-0199",
+    "gpo-0200",
+    "gpo-0201",
+    "gpo-0202",
+    "gpo-0203",
+    "gpo-0204",
+    "gpo-0205",
+    "gpo-0206",
+    "gpo-0207",
+    "gpo-0208",
+    "gpo-0209",
+    "gpo-0210",
+    "gpo-0211",
+    "gpo-0212",
+    "gpo-0213",
+    "gpo-0214",
+    "gpo-0215"
+  ],
+  "new_body_ids": [
+    "gpb-0090",
+    "gpb-0091",
+    "gpb-0092",
+    "gpb-0093",
+    "gpb-0094",
+    "gpb-0095",
+    "gpb-0096",
+    "gpb-0097",
+    "gpb-0098",
+    "gpb-0099",
+    "gpb-0100",
+    "gpb-0101",
+    "gpb-0102",
+    "gpb-0103",
+    "gpb-0104",
+    "gpb-0105",
+    "gpb-0106",
+    "gpb-0107",
+    "gpb-0108",
+    "gpb-0109",
+    "gpb-0110",
+    "gpb-0111",
+    "gpb-0112"
+  ],
+  "new_source_ids": [
+    "b4-reg-cer-members",
+    "b4-reg-cer-chart-route",
+    "b4-reg-reef-board",
+    "b4-reg-casa-board",
+    "b4-reg-casa-chart",
+    "b4-reg-amsa-board",
+    "b4-reg-amsa-executive",
+    "b4-culture-nla-structure",
+    "b4-culture-nla-council",
+    "b4-culture-nma-structure",
+    "b4-culture-nma-council",
+    "b4-culture-naa-structure",
+    "b4-culture-naa-advisory",
+    "b4-culture-nga-directory",
+    "b4-culture-nga-coo",
+    "b4-culture-nga-director",
+    "b4-culture-nga-staff-unavailable",
+    "b4-culture-nga-council-unavailable",
+    "b4-culture-nga-board-unavailable",
+    "b4-culture-nga-finance-unavailable",
+    "b4-culture-nga-act-unavailable",
+    "b4-culture-nga-report-unavailable",
+    "b4-enterprise-post-board",
+    "b4-enterprise-post-executive",
+    "b4-enterprise-post-context",
+    "b4-enterprise-nbn-board",
+    "b4-enterprise-nbn-executive",
+    "b4-enterprise-nbn-context",
+    "b4-enterprise-artc-board",
+    "b4-enterprise-artc-executive",
+    "b4-enterprise-artc-context",
+    "b4-enterprise-snowy-leadership",
+    "b4-enterprise-snowy-context"
+  ],
+  "selected_directory_labels": [
+    "Clean Energy Regulator",
+    "Great Barrier Reef Marine Park Authority",
+    "Civil Aviation Safety Authority",
+    "Australian Maritime Safety Authority",
+    "National Library of Australia",
+    "National Museum of Australia",
+    "National Gallery of Australia",
+    "National Archives of Australia",
+    "Australian Postal Corporation",
+    "NBN Co Limited",
+    "Australian Rail Track Corporation Limited",
+    "Snowy Hydro Ltd"
+  ],
+  "seed_dispositions": [
+    {
+      "seed_key": "au_cer_chair_ceo",
+      "position_id": "gpo-0150",
+      "directory_label": "Clean Energy Regulator"
+    },
+    {
+      "seed_key": "au_cer_other_members_pool",
+      "position_id": "gpo-0151",
+      "directory_label": "Clean Energy Regulator"
+    },
+    {
+      "seed_key": "au_reef_chairperson",
+      "position_id": "gpo-0152",
+      "directory_label": "Great Barrier Reef Marine Park Authority"
+    },
+    {
+      "seed_key": "au_reef_ceo",
+      "position_id": "gpo-0153",
+      "directory_label": "Great Barrier Reef Marine Park Authority"
+    },
+    {
+      "seed_key": "au_reef_other_members_pool",
+      "position_id": "gpo-0154",
+      "directory_label": "Great Barrier Reef Marine Park Authority"
+    },
+    {
+      "seed_key": "au_casa_chair",
+      "position_id": "gpo-0155",
+      "directory_label": "Civil Aviation Safety Authority"
+    },
+    {
+      "seed_key": "au_casa_deputy_chair",
+      "position_id": "gpo-0156",
+      "directory_label": "Civil Aviation Safety Authority"
+    },
+    {
+      "seed_key": "au_casa_other_members_pool",
+      "position_id": "gpo-0157",
+      "directory_label": "Civil Aviation Safety Authority"
+    },
+    {
+      "seed_key": "au_casa_ceo_das",
+      "position_id": "gpo-0158",
+      "directory_label": "Civil Aviation Safety Authority"
+    },
+    {
+      "seed_key": "au_casa_exec_air_navigation",
+      "position_id": "gpo-0159",
+      "directory_label": "Civil Aviation Safety Authority"
+    },
+    {
+      "seed_key": "au_casa_exec_operations",
+      "position_id": "gpo-0160",
+      "directory_label": "Civil Aviation Safety Authority"
+    },
+    {
+      "seed_key": "au_casa_exec_oversight",
+      "position_id": "gpo-0161",
+      "directory_label": "Civil Aviation Safety Authority"
+    },
+    {
+      "seed_key": "au_casa_exec_engagement",
+      "position_id": "gpo-0162",
+      "directory_label": "Civil Aviation Safety Authority"
+    },
+    {
+      "seed_key": "au_casa_exec_corporate",
+      "position_id": "gpo-0163",
+      "directory_label": "Civil Aviation Safety Authority"
+    },
+    {
+      "seed_key": "au_casa_exec_finance_cfo",
+      "position_id": "gpo-0164",
+      "directory_label": "Civil Aviation Safety Authority"
+    },
+    {
+      "seed_key": "au_amsa_chairperson",
+      "position_id": "gpo-0165",
+      "directory_label": "Australian Maritime Safety Authority"
+    },
+    {
+      "seed_key": "au_amsa_deputy_chairperson",
+      "position_id": "gpo-0166",
+      "directory_label": "Australian Maritime Safety Authority"
+    },
+    {
+      "seed_key": "au_amsa_other_members_pool",
+      "position_id": "gpo-0167",
+      "directory_label": "Australian Maritime Safety Authority"
+    },
+    {
+      "seed_key": "au_amsa_ceo",
+      "position_id": "gpo-0168",
+      "directory_label": "Australian Maritime Safety Authority"
+    },
+    {
+      "seed_key": "au_amsa_coo",
+      "position_id": "gpo-0169",
+      "directory_label": "Australian Maritime Safety Authority"
+    },
+    {
+      "seed_key": "au_amsa_exec_maritime",
+      "position_id": "gpo-0170",
+      "directory_label": "Australian Maritime Safety Authority"
+    },
+    {
+      "seed_key": "au_amsa_exec_regulation",
+      "position_id": "gpo-0171",
+      "directory_label": "Australian Maritime Safety Authority"
+    },
+    {
+      "seed_key": "au_amsa_exec_response",
+      "position_id": "gpo-0172",
+      "directory_label": "Australian Maritime Safety Authority"
+    },
+    {
+      "seed_key": "au_nla_director_general",
+      "position_id": "gpo-0173",
+      "directory_label": "National Library of Australia"
+    },
+    {
+      "seed_key": "au_nla_council_chair",
+      "position_id": "gpo-0174",
+      "directory_label": "National Library of Australia"
+    },
+    {
+      "seed_key": "au_nla_council_deputy",
+      "position_id": "gpo-0175",
+      "directory_label": "National Library of Australia"
+    },
+    {
+      "seed_key": "au_nla_council_other_pool",
+      "position_id": "gpo-0176",
+      "directory_label": "National Library of Australia"
+    },
+    {
+      "seed_key": "au_nma_director",
+      "position_id": "gpo-0177",
+      "directory_label": "National Museum of Australia"
+    },
+    {
+      "seed_key": "au_nma_deputy_collection",
+      "position_id": "gpo-0178",
+      "directory_label": "National Museum of Australia"
+    },
+    {
+      "seed_key": "au_nma_deputy_corporate",
+      "position_id": "gpo-0179",
+      "directory_label": "National Museum of Australia"
+    },
+    {
+      "seed_key": "au_nma_deputy_growth",
+      "position_id": "gpo-0180",
+      "directory_label": "National Museum of Australia"
+    },
+    {
+      "seed_key": "au_nma_deputy_first_nations",
+      "position_id": "gpo-0181",
+      "directory_label": "National Museum of Australia"
+    },
+    {
+      "seed_key": "au_nma_deputy_visitor",
+      "position_id": "gpo-0182",
+      "directory_label": "National Museum of Australia"
+    },
+    {
+      "seed_key": "au_nma_council_chair",
+      "position_id": "gpo-0183",
+      "directory_label": "National Museum of Australia"
+    },
+    {
+      "seed_key": "au_nma_council_deputy",
+      "position_id": "gpo-0184",
+      "directory_label": "National Museum of Australia"
+    },
+    {
+      "seed_key": "au_nma_council_other_pool",
+      "position_id": "gpo-0185",
+      "directory_label": "National Museum of Australia"
+    },
+    {
+      "seed_key": "au_nga_director",
+      "position_id": "gpo-0186",
+      "directory_label": "National Gallery of Australia"
+    },
+    {
+      "seed_key": "au_nga_coo",
+      "position_id": "gpo-0187",
+      "directory_label": "National Gallery of Australia"
+    },
+    {
+      "seed_key": "au_nga_cfo",
+      "position_id": "gpo-0188",
+      "directory_label": "National Gallery of Australia"
+    },
+    {
+      "seed_key": "au_naa_director_general",
+      "position_id": "gpo-0189",
+      "directory_label": "National Archives of Australia"
+    },
+    {
+      "seed_key": "au_naa_deputy_coo",
+      "position_id": "gpo-0190",
+      "directory_label": "National Archives of Australia"
+    },
+    {
+      "seed_key": "au_naa_advisory_chair",
+      "position_id": "gpo-0191",
+      "directory_label": "National Archives of Australia"
+    },
+    {
+      "seed_key": "au_naa_advisory_other_pool",
+      "position_id": "gpo-0192",
+      "directory_label": "National Archives of Australia"
+    },
+    {
+      "seed_key": "au_australia_post_board_chair",
+      "position_id": "gpo-0193",
+      "directory_label": "Australian Postal Corporation"
+    },
+    {
+      "seed_key": "au_australia_post_board_deputy_chair",
+      "position_id": "gpo-0194",
+      "directory_label": "Australian Postal Corporation"
+    },
+    {
+      "seed_key": "au_australia_post_other_director_pool",
+      "position_id": "gpo-0195",
+      "directory_label": "Australian Postal Corporation"
+    },
+    {
+      "seed_key": "au_australia_post_ceo_md",
+      "position_id": "gpo-0196",
+      "directory_label": "Australian Postal Corporation"
+    },
+    {
+      "seed_key": "au_australia_post_cfo",
+      "position_id": "gpo-0197",
+      "directory_label": "Australian Postal Corporation"
+    },
+    {
+      "seed_key": "au_nbn_board_chair",
+      "position_id": "gpo-0198",
+      "directory_label": "NBN Co Limited"
+    },
+    {
+      "seed_key": "au_nbn_other_director_pool",
+      "position_id": "gpo-0199",
+      "directory_label": "NBN Co Limited"
+    },
+    {
+      "seed_key": "au_nbn_ceo_md",
+      "position_id": "gpo-0200",
+      "directory_label": "NBN Co Limited"
+    },
+    {
+      "seed_key": "au_nbn_cfo",
+      "position_id": "gpo-0201",
+      "directory_label": "NBN Co Limited"
+    },
+    {
+      "seed_key": "au_nbn_coo",
+      "position_id": "gpo-0202",
+      "directory_label": "NBN Co Limited"
+    },
+    {
+      "seed_key": "au_nbn_people",
+      "position_id": "gpo-0203",
+      "directory_label": "NBN Co Limited"
+    },
+    {
+      "seed_key": "au_nbn_cio",
+      "position_id": "gpo-0204",
+      "directory_label": "NBN Co Limited"
+    },
+    {
+      "seed_key": "au_snowy_hydro_board_chair",
+      "position_id": "gpo-0205",
+      "directory_label": "Snowy Hydro Ltd"
+    },
+    {
+      "seed_key": "au_snowy_hydro_other_director_pool",
+      "position_id": "gpo-0206",
+      "directory_label": "Snowy Hydro Ltd"
+    },
+    {
+      "seed_key": "au_snowy_hydro_ceo_md",
+      "position_id": "gpo-0207",
+      "directory_label": "Snowy Hydro Ltd"
+    },
+    {
+      "seed_key": "au_snowy_hydro_cfo",
+      "position_id": "gpo-0208",
+      "directory_label": "Snowy Hydro Ltd"
+    },
+    {
+      "seed_key": "au_snowy_hydro_coo",
+      "position_id": "gpo-0209",
+      "directory_label": "Snowy Hydro Ltd"
+    },
+    {
+      "seed_key": "au_snowy_hydro_people",
+      "position_id": "gpo-0210",
+      "directory_label": "Snowy Hydro Ltd"
+    },
+    {
+      "seed_key": "au_snowy_hydro_cio",
+      "position_id": "gpo-0211",
+      "directory_label": "Snowy Hydro Ltd"
+    },
+    {
+      "seed_key": "au_artc_board_chair",
+      "position_id": "gpo-0212",
+      "directory_label": "Australian Rail Track Corporation Limited"
+    },
+    {
+      "seed_key": "au_artc_other_director_pool",
+      "position_id": "gpo-0213",
+      "directory_label": "Australian Rail Track Corporation Limited"
+    },
+    {
+      "seed_key": "au_artc_ceo_md",
+      "position_id": "gpo-0214",
+      "directory_label": "Australian Rail Track Corporation Limited"
+    },
+    {
+      "seed_key": "au_artc_cfo",
+      "position_id": "gpo-0215",
+      "directory_label": "Australian Rail Track Corporation Limited"
+    }
+  ],
+  "counts": {
+    "new_position_records": 66,
+    "selected_institutions": 12,
+    "new_sources": 33,
+    "new_contexts": 23
+  }
+}
+

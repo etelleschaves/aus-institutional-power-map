@@ -1,0 +1,78 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-17T13:10:29Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission claim review on 17 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-dea062158b9b55a8b473fe3470a923ec",
+  "batch_type": "claim_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 4
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "claim_id": "clm-3e7e8c42854d594d93a3ebcd9b122ff4",
+      "claimant_id": "ent-f6ced489a66456c29d578c0264050143",
+      "component_id": "cmp-3af608d9df725bbcbc90a36d7fb837ed",
+      "expected_candidate_sha256": "40da289327304ad7995dce782b18b2fbad458a07028a11653fb8644e262b4504",
+      "queue_item_id": "rev-a6114ae3aa2e5e22850e7aa8fa95e671",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:asfa:emerging-alternative-assets",
+      "source_record_id": "srec-9ea2cac0af2755108a49338f61ffb4df",
+      "submission_event_id": "evt-d737beba427652549d896da820a456f6"
+    },
+    {
+      "action": "create",
+      "claim_id": "clm-ed4712a590345702a64eff558d85aa0a",
+      "claimant_id": "ent-f6ced489a66456c29d578c0264050143",
+      "component_id": "cmp-0371ace80ec0562aae06d364167d9d3a",
+      "expected_candidate_sha256": "94f64e738b206eed5e5eea21c16f59a7381d2fd00948f58c5fde20057facb018",
+      "queue_item_id": "rev-f1c345f07f435dc0a9a8b64eecf49029",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:asfa:externally-directed-products",
+      "source_record_id": "srec-4d954b70c18059c7b77e49eb108a2c2c",
+      "submission_event_id": "evt-d737beba427652549d896da820a456f6"
+    },
+    {
+      "action": "create",
+      "claim_id": "clm-09cde7a38a0b5caba983af12312c3bc6",
+      "claimant_id": "ent-f6ced489a66456c29d578c0264050143",
+      "component_id": "cmp-4c4cafb9968e5af997cc3e80edc18db0",
+      "expected_candidate_sha256": "83f62c0ed7ea372fa35351b2f05d4ee05d1be09ceef2c27f5196f184ffab3f6e",
+      "queue_item_id": "rev-ae41e29caa3a5078afd5d455537340a5",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:asfa:risk-adjusted-returns",
+      "source_record_id": "srec-7a00cd14a9b65ae583d29b63e2ecd8ba",
+      "submission_event_id": "evt-d737beba427652549d896da820a456f6"
+    },
+    {
+      "action": "create",
+      "claim_id": "clm-9164bf1edc67596198e28b64d0743f4c",
+      "claimant_id": "ent-f6ced489a66456c29d578c0264050143",
+      "component_id": "cmp-3026236fe63d5ec4bcd2e1c9b14c7618",
+      "expected_candidate_sha256": "f4d8fbff55e6bf554256b9701469e5309b9eb3a49f3fa7e5abea6211cebb593c",
+      "queue_item_id": "rev-667748a7e1f55bce932c0429bc580e64",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:asfa:routine-benchmark-review",
+      "source_record_id": "srec-67fcac9ccad7528f9b549ddc06ea9f15",
+      "submission_event_id": "evt-d737beba427652549d896da820a456f6"
+    }
+  ],
+  "generated_at": "2026-09-16T18:36:00Z",
+  "ingest_run_id": "run-63b349ce2fb15de985a017d9c0903ebb",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_claims": [],
+    "expected_open_item_count": 4,
+    "held_decision_count": 0
+  },
+  "scope_id": "asfa-performance-test-submission-2026",
+  "status": "approved"
+}

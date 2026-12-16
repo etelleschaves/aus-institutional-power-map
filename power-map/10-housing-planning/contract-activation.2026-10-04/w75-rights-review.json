@@ -1,0 +1,62 @@
+{
+  "schema_version": "0.1.0",
+  "checked_on": "2026-10-04",
+  "inventory_id": "W75",
+  "reviewer": "assistant delegated preflight metadata inspection; not a legal opinion or independent human signoff",
+  "status": "incomplete_full_document_rights_inspection_not_performed",
+  "completed_work": [
+    "Read the PDF skill in full.",
+    "Resolved the exact selected W75 URL and title from the sealed inventory.",
+    "Read the existing W75 preflight metadata and checked its file hash against the historical packet lock.",
+    "Confirmed local read/render dependencies; no source was downloaded or rendered."
+  ],
+  "source_url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Explanation+of+provisions+-+Waterloo+Estate+(South).PDF",
+  "inventory_title": "Explanation of provisions - Waterloo Estate (South).",
+  "inventory_group": "View the documents exhibited in early 2022",
+  "input_basis": [
+    {
+      "path": "scope-review.2026-10-03/source-inventory.proposed.json",
+      "sha256": "8840e4827e827c0766318de9eba9283c85809166cd9f3fb81d97146a218258aa"
+    },
+    {
+      "path": "capture-model-trial.2026-10-03/rights-preflight.json",
+      "sha256": "1533ae20c0a4e2bea1470f4f4c573432f549844d7fd93a6a23a82dd12358c39d"
+    }
+  ],
+  "historical_preflight_only": {
+    "checked_at": "2026-10-03T19:13:48.270603+00:00",
+    "sha256": "50a7bfa05aa39598316e5332717cfe8d8512e0f88eafaa9a8123b74edc15b560",
+    "byte_length": 138315,
+    "pages": 5,
+    "bytes_retained": false,
+    "reported_page_5_signals": {
+      "explicit_copy_download_permission": false,
+      "creative_commons_notice": false,
+      "state_department_ownership_notice": true,
+      "third_party_restriction": false
+    },
+    "limitation": "Prior automated/preflight signal metadata is not a complete document-specific rights review. No fresh verification of the notice wording, ownership, third-party content or permissions was completed."
+  },
+  "fresh_inspection": {
+    "network_requests": 0,
+    "downloaded_bytes": 0,
+    "pages_text_reviewed": 0,
+    "pages_visually_reviewed": 0,
+    "source_bytes_retained": false,
+    "temporary_source_or_render_files_created": false
+  },
+  "document_type_assessment": {
+    "full_title_verified_from_document": false,
+    "authorship_verified": false,
+    "explanatory_draft_not_enacted_legislation_verified": false,
+    "note": "Inventory title/group suggest explanatory exhibition material, but document status and authorship were not checked against the five pages. Do not promote this suggestion to a verified classification."
+  },
+  "hold_released": false,
+  "operational_retention_authorized_by_this_review": false,
+  "website_policy_automatically_applied": false,
+  "canonical_writes": 0,
+  "private_archive_writes": 0,
+  "substantive_claims_extracted": 0,
+  "remaining_work": "Complete a separately authorized, capped/no-redirect in-memory inspection of all five pages, including exact notice wording, attribution and third-party/restriction signals; then apply a source-specific operational retention decision before any retention.",
+  "stop_reason": "Parent requested immediate checkpoint and no further network calls before the planned source GET/full-page review began."
+}

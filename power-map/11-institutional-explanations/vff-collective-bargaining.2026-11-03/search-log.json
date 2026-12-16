@@ -1,0 +1,56 @@
+{
+  "recorded_on": "2026-11-03",
+  "selection_reason": "Handover retains nongovernment bargaining and institutional mechanisms as priorities. ACCC profile is a frozen procurement/appointment presentation, not this authorisation study. No existing VFF A91534 case was found in the inspected project research. The Victorian matter was located independently before the South Australian denial.",
+  "queries": [
+    "site.accc.gov.au Australian Chicken Growers Council collective bargaining authorisation determination 2024",
+    "site.accc.gov.au \"collective bargaining\" \"Determination\" \"2023\" \"chicken\"",
+    "site.accc.gov.au \"NSW Farmers\" \"2024\" \"authorisation\"",
+    "site.accc.gov.au \"chicken\" \"2023\" \"final determination\"",
+    "site.accc.gov.au \"A91534\" \"7 July\"",
+    "site.legislation.gov.au Competition Consumer Act 2010 C2016C June 2016 88 90",
+    "site.legislation.gov.au \"Competition and Consumer Act 2010\" \"2016\" \"Compilation No.\" \"June\"",
+    "site.legislation.gov.au \"Competition and Consumer Act 2010\" \"1 July 2016\"",
+    "site.legislation.gov.au \"Competition and Consumer Act 2010\" \"10 March 2016\""
+  ],
+  "denied_actions": [
+    {
+      "target": "https://www.accc.gov.au/public-registers/authorisations-and-notifications-registers/authorisations-register/south-australian-baiada-growers-group",
+      "action": "Web open of South Australian authorisation register page",
+      "reason": "HTTP403 Forbidden",
+      "status": "denied",
+      "completed_before_denial": "Related public media release read; no substantive South Australian determination study completed.",
+      "retries_after_denial": 0,
+      "alternate_routes_after_denial": 0,
+      "outcome": "Candidate abandoned."
+    },
+    {
+      "target": "https://www.accc.gov.au/system/files/public-registers/documents/D16%2B76801.pdf",
+      "action": "Direct public PDF download via curl",
+      "reason": "HTTP403 (curl exit56)",
+      "status": "denied",
+      "completed_before_denial": "Full primary text and page locators read successfully through web tool.",
+      "retries_after_denial": 0,
+      "alternate_routes_after_denial": 0,
+      "outcome": "No local PDF; no later access attempted."
+    },
+    {
+      "target": "https://www.accc.gov.au/system/files/public-registers/documents/D16%2B76804.pdf",
+      "action": "Direct public PDF download via curl",
+      "reason": "HTTP403 (curl exit56)",
+      "status": "denied",
+      "completed_before_denial": "Primary one-page letter text read successfully through web tool.",
+      "retries_after_denial": 0,
+      "alternate_routes_after_denial": 0,
+      "outcome": "No local PDF; no later access attempted."
+    }
+  ],
+  "other_limits": [
+    {
+      "target": "https://www.legislation.gov.au/C2004A00109/2016-06-16/text",
+      "outcome": "Web tool inaccessible; relevant historical edition not established in bounded searches. Current law not substituted."
+    }
+  ],
+  "previously_denied_sources_reopened": 0,
+  "independent_work_after_denials": "Only analysis, local documentation and protected-state validation; no further source requests.",
+  "no_outreach_or_publication": true
+}

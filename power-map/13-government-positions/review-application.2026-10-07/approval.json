@@ -1,0 +1,74 @@
+{
+  "version": "0.1.0",
+  "approved_on": "2026-10-07",
+  "approved_at": null,
+  "date_precision": "day",
+  "actor": {
+    "kind": "user"
+  },
+  "user_statement": "I think these all make sense. Let's approve P1-P9",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_reviewer_impersonated": false
+  },
+  "approved_recommendations": {
+    "file": "recommendations.json",
+    "sha256": "2e894ffa112533349d72a8f2d8de9d011cbe01bf85d58336f62e16b6b4d32c4e"
+  },
+  "decisions": [
+    {
+      "id": "P1",
+      "decision": "approved"
+    },
+    {
+      "id": "P2",
+      "decision": "approved"
+    },
+    {
+      "id": "P3",
+      "decision": "approved"
+    },
+    {
+      "id": "P4",
+      "decision": "approved"
+    },
+    {
+      "id": "P5",
+      "decision": "approved"
+    },
+    {
+      "id": "P6",
+      "decision": "approved"
+    },
+    {
+      "id": "P7",
+      "decision": "approved"
+    },
+    {
+      "id": "P8",
+      "decision": "approved"
+    },
+    {
+      "id": "P9",
+      "decision": "approved"
+    }
+  ],
+  "approved_p3_subdecisions": [
+    "P3a",
+    "P3b",
+    "P3c",
+    "P3d"
+  ],
+  "approval_scope": "Claim-scoped research acceptance, four specified additions, four continuing holds and purpose-specific continuity safeguard implementation.",
+  "boundaries": {
+    "holders": false,
+    "canonical_import": false,
+    "identity_merges": false,
+    "individual_identity_cases_approved": 0,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "existing_snapshots_rewritten": false
+  },
+  "implementation_rule": "Append a scoped review ledger and a new population snapshot. Do not overwrite historical review statuses or equate evidence acceptance with canonical identity or currentness."
+}

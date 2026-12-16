@@ -1,0 +1,57 @@
+{
+  "record_created_at_utc": "2026-11-04T18:06:29.745876+00:00",
+  "timestamp_scope": "Record creation after observations; operation timestamps are preflight preparation times, not exact retrieval/server or historical capture times.",
+  "sources": [
+    {
+      "id": "TSA-hub",
+      "url": "https://www.tyrestewardship.org.au/tools-and-resources/accc-authorisation",
+      "title": "TPSS Guidelines and ACCC Authorisation",
+      "date_as_stated": null,
+      "read_scope": "Original HTML L53-81: official operator link19 to determination and separate operator dates account.",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "ACCC-determination-copy",
+      "url": "https://storage.googleapis.com/tsa_craftcms_media/assets/pdf-resources/TSA-Final-Determination-02.09.24.pdf",
+      "title": "Determination: revocation of AA1000409 and substitution of AA1000655",
+      "date_as_stated": "2024-09-02",
+      "read_scope": "Original ACCC-authored 50-page PDF, operator-hosted and accessed before register denial. Selected text: physical pp1-4 identity/application/levy; pp8,10-11 history; pp43-46 paragraphs5.1-6.1,Table2 and reporting condition; p47 AttachmentA disclaimer. No visual review or numeric-table audit.",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "ACCC-register-denied",
+      "url": "https://www.accc.gov.au/public-registers/authorisations-and-notifications-registers/authorisations-register/tyre-stewardship-australia-limited-0",
+      "title": "Tyre Stewardship Australia Limited authorisations register entry",
+      "date_as_stated": null,
+      "read_scope": "No body: tool-reported403Forbidden. No independently authenticated origin HTTP response. Stopped without retry/recovery.",
+      "readable_primary_content": false,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    }
+  ],
+  "publisher_provenance": {
+    "publisher_source_id": "TSA-hub",
+    "link_id": 19,
+    "linked_source_id": "ACCC-determination-copy",
+    "publisher_identity_preflight_before_click": true,
+    "exact_resolved_URL_postcheck_passed": true,
+    "copy_access_preceded_separate_register_denial": true,
+    "copy_not_a_denial_recovery_route": true,
+    "government_hosted_byte_identity_or_current_status_corroborated": false
+  },
+  "limits": [
+    "Operator-hosted original ACCC-authored decision text; no government-hosted byte match or current register corroboration. No source bytes/hash-bound archive.",
+    "Selected text only. No complete visually verified law-to-table-row mapping, full assessment/redline or AttachmentA/B numeric-performance audit.",
+    "No original application guidelines, Tribunal review/stay, current variation, original government grant/renewal, actual reporting agreement/designation, individual contribution or outcome verification."
+  ]
+}

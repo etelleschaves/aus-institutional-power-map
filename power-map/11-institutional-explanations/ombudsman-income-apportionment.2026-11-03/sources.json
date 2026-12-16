@@ -1,0 +1,55 @@
+{
+  "sources": [
+    {
+      "id": "report",
+      "url": "https://www.ombudsman.gov.au/__data/assets/pdf_file/0019/302059/Accountability-in-Action-identifying,-owning-and-fixing-errors.pdf",
+      "publisher": "Commonwealth Ombudsman",
+      "source_date": "2023-12",
+      "format": "pdf",
+      "evidence_mode": "reference_only_primary_web_reader_text",
+      "path": null,
+      "sha256": null,
+      "text_path": null,
+      "governed_archive": false,
+      "visual_review": false,
+      "capture_status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "release",
+      "url": "https://www.ombudsman.gov.au/__data/assets/pdf_file/0011/302060/Media-release-Accountability-in-Action.pdf",
+      "publisher": "Commonwealth Ombudsman",
+      "source_date": "2023-12-04",
+      "format": "pdf",
+      "evidence_mode": "reference_only_primary_web_reader_text",
+      "path": null,
+      "sha256": null,
+      "text_path": null,
+      "governed_archive": false,
+      "visual_review": false,
+      "capture_status": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "dss-statement",
+      "url": "https://www.dss.gov.au/news/statement-historic-income-apportionment",
+      "publisher": "Department of Social Services",
+      "source_date": null,
+      "format": "html",
+      "evidence_mode": "reference_only_primary_web_reader_text",
+      "path": null,
+      "sha256": null,
+      "text_path": null,
+      "governed_archive": false,
+      "visual_review": false,
+      "capture_status": "The read operation timed out"
+    }
+  ],
+  "retrieval_log": {
+    "path": "/tmp/maw-ombudsman-20261103/retrieval-log.json",
+    "sha256": "7bf212f5deffac642165c113b6f012f3f5a38c85b2724f49a250f0a37df5015b"
+  },
+  "observed_on": "2026-11-03",
+  "scope": "Report selected body text, dated release and DSS historical statement. No source bytes or reproducible extraction. Report Appendix A is image-only in the web-reader output and not inspected.",
+  "date_limits": "Report cover December2023 and release4December2023 control publication dating here. Search snippets gave inconsistent2025/report and August2023/release dates; not adopted. DSS page last modified18December2024, not established original publication date.",
+  "visual_limit": "Two screenshot requests for report PDFpages30and31 returned references without reviewable images; no completed visual review.",
+  "capture_concurrency_limit": "Web-reader follow-up and screenshot requests were issued while the parallel capture batch was pending, before its combined result disclosed the403s. The capture log records the HTTPerrors earlier than batch receipt. No further requests after learning the failures; do not describe this as a deliberate alternate-route recovery."
+}

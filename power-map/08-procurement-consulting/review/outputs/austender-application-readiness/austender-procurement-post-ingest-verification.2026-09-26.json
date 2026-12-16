@@ -1,0 +1,550 @@
+{
+  "action_presence": {
+    "entities": {
+      "expected": 320,
+      "missing": 0,
+      "present": 320
+    },
+    "events": {
+      "expected": 1023,
+      "missing": 0,
+      "present": 1023
+    },
+    "evidence_anchors": {
+      "expected": 1345,
+      "missing": 0,
+      "present": 1345
+    },
+    "evidence_sources": {
+      "expected": 220,
+      "missing": 0,
+      "present": 220
+    },
+    "identity_resolutions": {
+      "expected": 320,
+      "missing": 0,
+      "present": 320
+    },
+    "record_evidence": {
+      "expected": 4414,
+      "missing": 0,
+      "present": 4414
+    },
+    "relationships": {
+      "expected": 1019,
+      "missing": 0,
+      "present": 1019
+    },
+    "review_queue": {
+      "expected": 11,
+      "missing": 0,
+      "present": 11
+    },
+    "source_records": {
+      "expected": 2377,
+      "missing": 0,
+      "present": 2377
+    }
+  },
+  "canonical_write_performed": false,
+  "checks": [
+    {
+      "check_id": "receipt_hash",
+      "description": "The immutable application receipt has not changed.",
+      "expected": "e7656a4784b82bced4132065a2c2d23ed6785cde1ffff19b56fef374e32e1a35",
+      "observed": "e7656a4784b82bced4132065a2c2d23ed6785cde1ffff19b56fef374e32e1a35",
+      "status": "pass"
+    },
+    {
+      "check_id": "receipt_manifest_lock",
+      "description": "The receipt identifies the exact approved manifest on disk.",
+      "expected": {
+        "manifest_id": "man-5f8dbf3a69ca5efea31c2eb90d54879f",
+        "manifest_sha256": "3e3aff7f1933353c6e7cb4bca543986256daa2641286c7a39adf0d720abf7f3f",
+        "status": "applied"
+      },
+      "observed": {
+        "manifest_id": "man-5f8dbf3a69ca5efea31c2eb90d54879f",
+        "manifest_sha256": "3e3aff7f1933353c6e7cb4bca543986256daa2641286c7a39adf0d720abf7f3f",
+        "status": "applied"
+      },
+      "status": "pass"
+    },
+    {
+      "check_id": "mcp_boundary",
+      "description": "The application receipt records that MCP deployment was not performed.",
+      "expected": false,
+      "observed": false,
+      "status": "pass"
+    },
+    {
+      "check_id": "write_plan",
+      "description": "Receipt write counts equal the approved manifest write plan.",
+      "expected": {
+        "entities": 319,
+        "entity_aliases": 819,
+        "event_participants": 2046,
+        "event_reforms": 0,
+        "events": 1023,
+        "evidence_anchors": 1345,
+        "evidence_sources": 220,
+        "external_identifiers": 319,
+        "identity_resolutions": 320,
+        "ingest_runs": 1,
+        "record_evidence": 4414,
+        "relationship_events": 1023,
+        "relationships": 1019,
+        "review_queue": 11,
+        "source_records": 2377
+      },
+      "observed": {
+        "entities": 319,
+        "entity_aliases": 819,
+        "event_participants": 2046,
+        "event_reforms": 0,
+        "events": 1023,
+        "evidence_anchors": 1345,
+        "evidence_sources": 220,
+        "external_identifiers": 319,
+        "identity_resolutions": 320,
+        "ingest_runs": 1,
+        "record_evidence": 4414,
+        "relationship_events": 1023,
+        "relationships": 1019,
+        "review_queue": 11,
+        "source_records": 2377
+      },
+      "status": "pass"
+    },
+    {
+      "check_id": "database_counts",
+      "description": "Live canonical table counts equal the committed receipt counts.",
+      "expected": {
+        "entities": 497,
+        "entity_aliases": 834,
+        "event_participants": 2153,
+        "event_reforms": 103,
+        "events": 1126,
+        "evidence_anchors": 1782,
+        "evidence_sources": 247,
+        "external_identifiers": 570,
+        "identity_resolutions": 549,
+        "ingest_runs": 30,
+        "record_evidence": 4861,
+        "relationship_events": 1040,
+        "relationships": 1124,
+        "review_queue": 462,
+        "source_records": 2882
+      },
+      "observed": {
+        "entities": 497,
+        "entity_aliases": 834,
+        "event_participants": 2153,
+        "event_reforms": 103,
+        "events": 1126,
+        "evidence_anchors": 1782,
+        "evidence_sources": 247,
+        "external_identifiers": 570,
+        "identity_resolutions": 549,
+        "ingest_runs": 30,
+        "record_evidence": 4861,
+        "relationship_events": 1040,
+        "relationships": 1124,
+        "review_queue": 462,
+        "source_records": 2882
+      },
+      "status": "pass"
+    },
+    {
+      "check_id": "entities_present",
+      "description": "Every approved entities action is present.",
+      "expected": 0,
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "check_id": "events_present",
+      "description": "Every approved events action is present.",
+      "expected": 0,
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "check_id": "relationships_present",
+      "description": "Every approved relationships action is present.",
+      "expected": 0,
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "check_id": "evidence_sources_present",
+      "description": "Every approved evidence sources action is present.",
+      "expected": 0,
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "check_id": "source_records_present",
+      "description": "Every approved source records action is present.",
+      "expected": 0,
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "check_id": "identity_resolutions_present",
+      "description": "Every approved identity resolutions action is present.",
+      "expected": 0,
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "check_id": "review_queue_present",
+      "description": "Every approved review queue action is present.",
+      "expected": 0,
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "check_id": "evidence_anchors_present",
+      "description": "Every approved evidence anchor is present.",
+      "expected": 0,
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "check_id": "record_evidence_present",
+      "description": "Every approved record-to-evidence link is present.",
+      "expected": 0,
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "check_id": "ingest_run",
+      "description": "The completed ingest run preserves the approved adapter and audit counts.",
+      "expected": {
+        "adapter_name": "austender_contract_notices",
+        "adapter_version": "0.1.0",
+        "counts": {
+          "by_record_type": {
+            "entity": 321,
+            "event": 1028,
+            "relationship": 1028
+          },
+          "by_resolution_status": {
+            "created": 2361,
+            "matched": 5,
+            "unmatched": 11
+          },
+          "open_review_items": 11,
+          "source_records": 2377
+        },
+        "error": null,
+        "ingest_run_id": "run-43f291f9d7cb5a31b6d29fade17e9c3e",
+        "snapshot_id": "snap-94f3aa7a57d42b4c8780a3ac04569c25",
+        "status": "completed"
+      },
+      "observed": {
+        "adapter_name": "austender_contract_notices",
+        "adapter_version": "0.1.0",
+        "counts": {
+          "by_record_type": {
+            "entity": 321,
+            "event": 1028,
+            "relationship": 1028
+          },
+          "by_resolution_status": {
+            "created": 2361,
+            "matched": 5,
+            "unmatched": 11
+          },
+          "open_review_items": 11,
+          "source_records": 2377
+        },
+        "error": null,
+        "ingest_run_id": "run-43f291f9d7cb5a31b6d29fade17e9c3e",
+        "snapshot_id": "snap-94f3aa7a57d42b4c8780a3ac04569c25",
+        "status": "completed"
+      },
+      "status": "pass"
+    },
+    {
+      "check_id": "source_record_audit",
+      "description": "Every source record has the approved key, type, resolution and canonical target.",
+      "expected": {
+        "differences": 0,
+        "records": 2377
+      },
+      "observed": {
+        "differences": 0,
+        "records": 2377
+      },
+      "status": "pass"
+    },
+    {
+      "check_id": "resolution_accounting",
+      "description": "Resolution-status totals equal the approved ingest accounting.",
+      "expected": {
+        "created": 2361,
+        "matched": 5,
+        "unmatched": 11
+      },
+      "observed": {
+        "created": 2361,
+        "matched": 5,
+        "unmatched": 11
+      },
+      "status": "pass"
+    },
+    {
+      "check_id": "record_type_accounting",
+      "description": "Record-type totals equal the approved ingest accounting.",
+      "expected": {
+        "entity": 321,
+        "event": 1028,
+        "relationship": 1028
+      },
+      "observed": {
+        "entity": 321,
+        "event": 1028,
+        "relationship": 1028
+      },
+      "status": "pass"
+    },
+    {
+      "check_id": "resolved_record_evidence_coverage",
+      "description": "Every distinct created or matched canonical record has evidence.",
+      "expected": {
+        "missing": 0
+      },
+      "observed": {
+        "evidenced_distinct_records": 2362,
+        "missing": 0,
+        "resolved_distinct_records": 2362
+      },
+      "status": "pass"
+    },
+    {
+      "check_id": "unmatched_records_preserved",
+      "description": "The eleven held source records remain unmatched with no canonical target.",
+      "expected": [
+        "srec-05419008fb4e5d5d919817fda067734c",
+        "srec-1116b3c123ed5a56a2cc78dc58ac38f0",
+        "srec-5429a693ec615e45a948eb34847ddade",
+        "srec-7554b75953d35dd38c02f044f60cc562",
+        "srec-9a1d2385a004597db69f55423058ae2d",
+        "srec-a60b2907c52a5295b09bf682be8e9643",
+        "srec-b61536e3ac815cb89039b13ceae09518",
+        "srec-dc354001faf35221a431e02916fde159",
+        "srec-ee09c1be61385a8689c61fa34a6af54d",
+        "srec-fa055633ef5259ceb45f1ed30c49bf5a",
+        "srec-fa23e077cd5d5419963730113e03bc96"
+      ],
+      "observed": [
+        "srec-05419008fb4e5d5d919817fda067734c",
+        "srec-1116b3c123ed5a56a2cc78dc58ac38f0",
+        "srec-5429a693ec615e45a948eb34847ddade",
+        "srec-7554b75953d35dd38c02f044f60cc562",
+        "srec-9a1d2385a004597db69f55423058ae2d",
+        "srec-a60b2907c52a5295b09bf682be8e9643",
+        "srec-b61536e3ac815cb89039b13ceae09518",
+        "srec-dc354001faf35221a431e02916fde159",
+        "srec-ee09c1be61385a8689c61fa34a6af54d",
+        "srec-fa055633ef5259ceb45f1ed30c49bf5a",
+        "srec-fa23e077cd5d5419963730113e03bc96"
+      ],
+      "status": "pass"
+    },
+    {
+      "check_id": "open_review_queue",
+      "description": "Every held record has its approved open review item and no extra run item exists.",
+      "expected": [
+        "rev-1108629b06db57299d18472f80bea7d7",
+        "rev-3788bfd4fb595c52a9cd72b1ea4ba1fe",
+        "rev-3b4453ae091251a18d58418bbfee3cc0",
+        "rev-59d00eb8ae28513f865c4dda2f3f2ecc",
+        "rev-68b2286a364b5f8cb25e77045e58aa22",
+        "rev-7e346f66e632554c8b9bab89f724a21c",
+        "rev-a6f2952fdb5c57c7a30c3a108b2c0301",
+        "rev-b1e7b3f0465656a58686a7a9b42d188f",
+        "rev-e699264feb915c2693a6e8bae3ff0cfa",
+        "rev-f27be44038845a098a0ac19fa2c6e1e4",
+        "rev-f62c24ab318d576c8498d2d6bcca3ce4"
+      ],
+      "observed": [
+        "rev-1108629b06db57299d18472f80bea7d7",
+        "rev-3788bfd4fb595c52a9cd72b1ea4ba1fe",
+        "rev-3b4453ae091251a18d58418bbfee3cc0",
+        "rev-59d00eb8ae28513f865c4dda2f3f2ecc",
+        "rev-68b2286a364b5f8cb25e77045e58aa22",
+        "rev-7e346f66e632554c8b9bab89f724a21c",
+        "rev-a6f2952fdb5c57c7a30c3a108b2c0301",
+        "rev-b1e7b3f0465656a58686a7a9b42d188f",
+        "rev-e699264feb915c2693a6e8bae3ff0cfa",
+        "rev-f27be44038845a098a0ac19fa2c6e1e4",
+        "rev-f62c24ab318d576c8498d2d6bcca3ce4"
+      ],
+      "status": "pass"
+    },
+    {
+      "check_id": "excluded_events_absent",
+      "description": "All five contracts blocked by the held identity remain absent canonically.",
+      "expected": [],
+      "observed": [],
+      "status": "pass"
+    },
+    {
+      "check_id": "held_identity_absent",
+      "description": "The held National Environmental Protection Agency identity was not created.",
+      "expected": 0,
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "check_id": "relationship_consolidations",
+      "description": "The four interval-identical relationship consolidations retain both basis events.",
+      "expected": {
+        "consolidations": 4,
+        "failures": 0
+      },
+      "observed": {
+        "consolidations": 4,
+        "failures": 0
+      },
+      "status": "pass"
+    },
+    {
+      "check_id": "source_snapshot",
+      "description": "The ingest run points to the single archived AusTender source snapshot.",
+      "expected": 1,
+      "observed": 1,
+      "status": "pass"
+    }
+  ],
+  "coverage": {
+    "by_record_type": {
+      "entity": 321,
+      "event": 1028,
+      "relationship": 1028
+    },
+    "by_resolution_status": {
+      "created": 2361,
+      "matched": 5,
+      "unmatched": 11
+    },
+    "evidenced_distinct_records": 2362,
+    "missing_evidence_records": 0,
+    "resolved_distinct_records": 2362,
+    "source_records": 2377
+  },
+  "database_state_observed": {
+    "entities": 497,
+    "entity_aliases": 834,
+    "event_participants": 2153,
+    "event_reforms": 103,
+    "events": 1126,
+    "evidence_anchors": 1782,
+    "evidence_sources": 247,
+    "external_identifiers": 570,
+    "identity_resolutions": 549,
+    "ingest_runs": 30,
+    "record_evidence": 4861,
+    "relationship_events": 1040,
+    "relationships": 1124,
+    "review_queue": 462,
+    "source_records": 2882
+  },
+  "failures": [],
+  "generated_at": "2026-09-26T16:25:27Z",
+  "ingest_run": {
+    "adapter_name": "austender_contract_notices",
+    "adapter_version": "0.1.0",
+    "counts": {
+      "by_record_type": {
+        "entity": 321,
+        "event": 1028,
+        "relationship": 1028
+      },
+      "by_resolution_status": {
+        "created": 2361,
+        "matched": 5,
+        "unmatched": 11
+      },
+      "open_review_items": 11,
+      "source_records": 2377
+    },
+    "error": null,
+    "ingest_run_id": "run-43f291f9d7cb5a31b6d29fade17e9c3e",
+    "snapshot_id": "snap-94f3aa7a57d42b4c8780a3ac04569c25",
+    "status": "completed"
+  },
+  "manifest_id": "man-5f8dbf3a69ca5efea31c2eb90d54879f",
+  "manifest_sha256": "3e3aff7f1933353c6e7cb4bca543986256daa2641286c7a39adf0d720abf7f3f",
+  "mcp_deployment_performed": false,
+  "receipt_sha256": "e7656a4784b82bced4132065a2c2d23ed6785cde1ffff19b56fef374e32e1a35",
+  "relationship_consolidations": [
+    {
+      "basis_event_ids": [
+        "evt-72abfbecbb3051d4bb62e7e79602f71e",
+        "evt-889b8cf0b21d5bceaaad382b7060d277"
+      ],
+      "contract_notice_ids": [
+        "CN4230040",
+        "CN4232341"
+      ],
+      "relationship_id": "rel-1dbfe3723e8c5845bf2e21c6b8551e9b",
+      "status": "pass"
+    },
+    {
+      "basis_event_ids": [
+        "evt-269755eb6a10595f903f754f153966a7",
+        "evt-ac93b3dcfe6c5c668d62b72cbe655ebd"
+      ],
+      "contract_notice_ids": [
+        "CN4226872",
+        "CN4226878"
+      ],
+      "relationship_id": "rel-25523324421d55a3b1bfae15217a82fc",
+      "status": "pass"
+    },
+    {
+      "basis_event_ids": [
+        "evt-637deb0526ff583690acfd6f03593f61",
+        "evt-ea47b467c4a058849ccce9fbf92363e9"
+      ],
+      "contract_notice_ids": [
+        "CN4211915",
+        "CN4211917"
+      ],
+      "relationship_id": "rel-508da9ebc636515284c43ddf41e0d10e",
+      "status": "pass"
+    },
+    {
+      "basis_event_ids": [
+        "evt-556eda2b15855d11bc989582919ad16c",
+        "evt-cf797d7cd9175ae5b4b44bfead7cc067"
+      ],
+      "contract_notice_ids": [
+        "CN4251526",
+        "CN4251527"
+      ],
+      "relationship_id": "rel-6ff0b68f37a15587a0b7fb597b07641c",
+      "status": "pass"
+    }
+  ],
+  "status": "pass",
+  "unresolved": {
+    "excluded_contract_notice_ids": [
+      "CN4167571",
+      "CN4219629",
+      "CN4227710",
+      "CN4245807",
+      "CN4248599"
+    ],
+    "held_identity": "National Environmental Protection Agency",
+    "open_review_items": 11,
+    "unmatched_source_records": 11
+  },
+  "verification_sha256": "8ddc9bb7a61386ffe2d18106b8d5b9d903bb4f135c28e520b8d900cbf74ae1dc",
+  "verification_type": "austender_procurement_post_ingest",
+  "verification_version": "0.1.0"
+}

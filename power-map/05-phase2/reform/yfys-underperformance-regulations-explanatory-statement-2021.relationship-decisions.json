@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:04:00Z",
+    "authorization_note": "User instructed Codex on 14 September 2026 to proceed; APRA implementation duties were checked against the registered explanatory statement and the relationship basis event already exists.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-aa5c3c14017153938857d4d54093cb78",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "68f3173d9a2d5a0febb820e522a8bfe6a349b8a7a41a235c0e8e098f23a0c92f",
+      "object_id": "ent-dad0fdc1ef2857a283d2f39b671e6b75",
+      "predicate": "IMPLEMENTS",
+      "qualifiers": {
+        "functions": [
+          "annual performance assessment",
+          "trustee notification",
+          "specified reopening and combined-product determinations"
+        ]
+      },
+      "queue_item_id": "rev-8b98ba77084b5525b2174ee488853602",
+      "rationale": "Create the declared registered explanatory statement source-backed relationship.",
+      "reform_id": "ent-dad0fdc1ef2857a283d2f39b671e6b75",
+      "relationship_id": "rel-e70548025ef556c981db13f764928a9a",
+      "source_external_key": "relationship:apra:implements:C2021A00046:Schedule2",
+      "source_record_id": "srec-e5545672605c52ccaaddec161a7adf8b",
+      "subject_id": "ent-2fce6be6cb3557e0b5e94ebe91d9c61c"
+    }
+  ],
+  "generated_at": "2026-09-14T16:04:00Z",
+  "ingest_run_id": "run-c138471aa3655c59a2aa145dd035faf2",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "yfys-underperformance-regulations-explanatory-statement-2021",
+  "status": "approved"
+}

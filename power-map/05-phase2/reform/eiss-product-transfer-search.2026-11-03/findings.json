@@ -1,0 +1,83 @@
+{
+  "rows": [
+    {
+      "id": "EIP-F1",
+      "assertion_type": "attributed_fund_transfer_report",
+      "statement": "The fund financial statements for the year ended 30 June 2023 explicitly report a successor fund transfer with Pool A R1004861 and Pool B R1004878 on 11 May 2023. The trustee directors report also says 11 May and transfer into the Construction and Building Unions Superannuation Fund.",
+      "source_ids": [
+        "fund-2023",
+        "trustee-2023",
+        "register2021"
+      ],
+      "anchor_ids": [
+        "fund-2023-p9",
+        "trustee-2023-p3",
+        "register-row34"
+      ],
+      "qualification": "Pool A identity is tied to the existing APRA RSE identifier. These reports narrow the fund-level gap; they provide no crosswalk from PUI 22277243559311 to a receiving product. Same-group reports are not independent transaction verification."
+    },
+    {
+      "id": "EIP-F2",
+      "assertion_type": "fund_level_accounting_observation",
+      "statement": "The fund statement separately reports Pool A closing total assets 3,349,545, net assets available for members benefits 3,340,210 and total members benefits shown as a liability (3,320,925), all in $000 at 11 May 2023.",
+      "source_ids": [
+        "fund-2023"
+      ],
+      "anchor_ids": [
+        "fund-2023-p9"
+      ],
+      "qualification": "These are fund-level accounting values, not the exact MySuper product balance, cash transferred, a purchase price, payment, investment gain or realised member outcome. Pool B values and combined totals must not be assigned to the target product."
+    },
+    {
+      "id": "EIP-F3",
+      "assertion_type": "unresolved_source_date_conflict",
+      "statement": "Both financial reports use 11 May 2023 for the reported transfer, while the previously captured modern slavery statement uses 12 May 2023.",
+      "source_ids": [
+        "fund-2023",
+        "trustee-2023",
+        "statement"
+      ],
+      "anchor_ids": [
+        "fund-2023-p9",
+        "trustee-2023-p3",
+        "statement-p3"
+      ],
+      "qualification": "The conflict remains unresolved. Different accounting and legal events are a possible explanation, not a demonstrated reconciliation. The predecessor deed execution/effective date columns do not resolve it. No adjudicated legal transfer or product succession date is proposed."
+    },
+    {
+      "id": "EIP-F4",
+      "assertion_type": "regulator_report_with_identity_qualification",
+      "statement": "APRA\u2019s 31 August 2022 performance-test release names Energy Industries Superannuation Scheme-Pool A / Balanced (MySuper) among the second-time failures and states the four second-fail products were now closed to new members.",
+      "source_ids": [
+        "apra-2022",
+        "register2021"
+      ],
+      "anchor_ids": [
+        "apra-results",
+        "register-row34"
+      ],
+      "qualification": "The release does not print the PUI. Matching fund/product names to the retained row is qualified contextual association, not a new identity adjudication. Closure to new members is not authorisation cancellation, closure of existing accounts or completed transfer. Aggregate exit plans and planned transfers cannot be individually attributed to EISS or establish causation."
+    },
+    {
+      "id": "EIP-F5",
+      "assertion_type": "bounded_search_disposition",
+      "statement": "Six targeted discovery queries and three new primary captures did not establish an original Pool A product transfer schedule, receiving PUI or APRA cancellation/destination record for PUI 22277243559311.",
+      "source_ids": [
+        "fund-2023",
+        "trustee-2023",
+        "apra-2022"
+      ],
+      "anchor_ids": [
+        "fund-2023-p9",
+        "trustee-2023-p3",
+        "apra-results"
+      ],
+      "qualification": "Search coverage is incomplete; this is not evidence that such a record or transfer does not exist. Stop the unchanged search pending a new product-specific primary lead. No product successor, cessation or cancellation event is proposed."
+    }
+  ],
+  "receiving_product_identified": false,
+  "APRA_cancellation_date_verified": false,
+  "original_transfer_schedule_verified": false,
+  "transfer_date_conflict_resolved": false,
+  "member_outcomes_or_causation_verified": false
+}

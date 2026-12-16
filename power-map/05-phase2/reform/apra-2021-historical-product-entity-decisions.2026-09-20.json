@@ -1,0 +1,806 @@
+{
+  "adapter_name": "apra_mysuper_tested_products_2021",
+  "approval": {
+    "approved_at": "2026-09-20T23:41:00Z",
+    "authorization_note": "The workspace owner approved all 80 result-to-PUI mappings; create the 39 PUI-identified historical products not already present in the current canonical register.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-8f8fdfcfca725e088fb3d87ce007388a",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 39
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MySuper Balanced",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "11789425178832",
+            "system": "apra_product_unique_identifier",
+            "value": "11789425178832"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "cbbfc8d27940c38e2eae691bb48521aa56745d4874980dee25622f78fc6a4f29",
+      "queue_item_id": "rev-e3bdb31efac858e7b42a3680a30f2e07",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:11789425178832",
+      "source_record_id": "srec-143a8fb36dd7536e9c53d834c7c95d1d",
+      "target_entity_id": "ent-a8d5f51eff1559adb95de901a52eee12"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MIESF MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "17317520544110",
+            "system": "apra_product_unique_identifier",
+            "value": "17317520544110"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "26e293bfa615a53b2427c43b90032a5f5468f5fe66b319bac123703b1e8ca096",
+      "queue_item_id": "rev-257e0aca88315be0beedb22209be4c55",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:17317520544110",
+      "source_record_id": "srec-70282641456e5c2b9e17cb38573d762c",
+      "target_entity_id": "ent-643979ad7cea5134bce107ad2cf49b44"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Balanced (MySuper)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "22277243559311",
+            "system": "apra_product_unique_identifier",
+            "value": "22277243559311"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "4b7a76fd88e2fb5d11d961341183e4e401d4f1fab3eeb1ca5f45b0c83a925ced",
+      "queue_item_id": "rev-9c3bf5c71fcb560ea2e0f822e5cbb059",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:22277243559311",
+      "source_record_id": "srec-1e0956ea6437543bad88a90e0fc3851d",
+      "target_entity_id": "ent-1719c3ba9bf75aa99ec6bea918e47d45"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Guild Retirement Fund (MySuper)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "22599554834526",
+            "system": "apra_product_unique_identifier",
+            "value": "22599554834526"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "fd2e126383cc83157677efa532fa96f6578bade53d4a6ed8f81ce9911ea0bf27",
+      "queue_item_id": "rev-0ab2ddfcf48258f7ad0c14314f6516c3",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:22599554834526",
+      "source_record_id": "srec-15ca3f655426577b9fdcc1579390f911",
+      "target_entity_id": "ent-5556ca40dfe15b78afddcb54e70f1006"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Accumulate Plus Balanced",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "24248426878648",
+            "system": "apra_product_unique_identifier",
+            "value": "24248426878648"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "d59466129995f4b54f9999f8802a521c5b37081a243103475a1e31e947201352",
+      "queue_item_id": "rev-f502cf4c025e5603a0a018b3f53e1f2c",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:24248426878648",
+      "source_record_id": "srec-6e679a924d565d0aa573152ec504a836",
+      "target_entity_id": "ent-67ff4eae294a5ee08a73e4ca9cdb5d39"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "LifetimeOne",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "24680629023451",
+            "system": "apra_product_unique_identifier",
+            "value": "24680629023451"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "bbe5e6fd35feebbce1cfebcf566a6bca3b33ab70b9913c49982c277b02bd1f00",
+      "queue_item_id": "rev-030c2c33084f5484809565c800ffa03a",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:24680629023451",
+      "source_record_id": "srec-7f874f9d40b855c7904a96d5a8784972",
+      "target_entity_id": "ent-bcbc638be81054cc96340831d5d8d620"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MySuper Balanced",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "26382680883067",
+            "system": "apra_product_unique_identifier",
+            "value": "26382680883067"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "ecdec8a95e675116d0cd603b461d83ae72a98a3ea2e929c5c9e378dc99e24ba4",
+      "queue_item_id": "rev-fc43622e3d175666acafb7e02fe1b1f1",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:26382680883067",
+      "source_record_id": "srec-853608c99fb1515e976e39a7d8039422",
+      "target_entity_id": "ent-30f846da383259399a87abf8b5c97882"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Colonial First State FirstChoice Superannuation Trust",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "26458298557923",
+            "system": "apra_product_unique_identifier",
+            "value": "26458298557923"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c37228bd66c3b8e661060206277e3b92144f08777d38eb3c5a932aacd777f194",
+      "queue_item_id": "rev-4511f52830e359f49c326a04422189b2",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:26458298557923",
+      "source_record_id": "srec-c8a3275ad46959d4978d551b3f97b8a7",
+      "target_entity_id": "ent-5705361f1a845096839b2679034b1a48"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MySuper Age Based Investment Strategy",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "28901371321258",
+            "system": "apra_product_unique_identifier",
+            "value": "28901371321258"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "423db04a1df1a26867e66a69702c52c03c3ba46930339577562125e27cfe3a9d",
+      "queue_item_id": "rev-f1d4a2bfdd0751af98232c2e9009534f",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:28901371321258",
+      "source_record_id": "srec-9c58d1775f2858e897260d0cbe31f707",
+      "target_entity_id": "ent-7766383981b15a879cb16dae8e7f7c6d"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "AMG MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "30099320583624",
+            "system": "apra_product_unique_identifier",
+            "value": "30099320583624"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "74d6fd42257a12a7a95f3be18efbf620e3fe5151d01b8c17a7ce6688696a3531",
+      "queue_item_id": "rev-f5f00d1dae5d51a49c6da1816682db59",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:30099320583624",
+      "source_record_id": "srec-6ae4b00b665c5a2e8ff3edabe4691a72",
+      "target_entity_id": "ent-7f9c49c21bd2511f96038ea0811cc194"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "VISSF Balanced Option (MySuper Product)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "37024873660599",
+            "system": "apra_product_unique_identifier",
+            "value": "37024873660599"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "2a1a67fd94381e64f13e28fc93ec27d4f97ecb6215a844ad1426efc8e5d7b643",
+      "queue_item_id": "rev-ec1dd2f545c85b6187f35b9faebe001a",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:37024873660599",
+      "source_record_id": "srec-675b0c8977f25a439b034732ba87d50c",
+      "target_entity_id": "ent-c0ef158f6b9556d6bcb21de57b7011ac"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "BT Super MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "39827542991267",
+            "system": "apra_product_unique_identifier",
+            "value": "39827542991267"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "40070750e4c9c1bc0bf776c37f03aa22521671ae1572116f6f04e80fc0e9ec2e",
+      "queue_item_id": "rev-5ded3f6f2c225cf1b11d247ab71c5e28",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:39827542991267",
+      "source_record_id": "srec-ae6d663aca1957378a886280bbc8b073",
+      "target_entity_id": "ent-18dbe8001c7e5ba4b45111a3441c664a"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Westpac Group Plan MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "39827542991329",
+            "system": "apra_product_unique_identifier",
+            "value": "39827542991329"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "7fa42a51a44ce8463a544850113134bf324431ca18a977db0031f5107afb8bb1",
+      "queue_item_id": "rev-bd9bfa4cc8845980a8a0e27f832da9e9",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:39827542991329",
+      "source_record_id": "srec-5a2ff80999db5a95b8da7b369d4850ad",
+      "target_entity_id": "ent-c891ea99856958d5b26d10ac0dfcd6d8"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Glidepath",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "41272198829376",
+            "system": "apra_product_unique_identifier",
+            "value": "41272198829376"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "ebdc124071829a1c6ba355f7458b7831d0910aa777d40178de7ec039cd4dc504",
+      "queue_item_id": "rev-db0866d7c487500ea05a5e71a5cc4619",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:41272198829376",
+      "source_record_id": "srec-53f41a29e9985234bfc9f72753562e31",
+      "target_entity_id": "ent-4e77beae4c91514cba895d187108a767"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "BALANCED",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "42045077895987",
+            "system": "apra_product_unique_identifier",
+            "value": "42045077895987"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "7444786ddfcfb532acd6008da20d3c36d68d8404498cf01660fd34f47d2d776a",
+      "queue_item_id": "rev-c9ad2121238f5ce3b60c6110f8c8a03f",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:42045077895987",
+      "source_record_id": "srec-46acace6494a5dffb8a2ba29572d8e46",
+      "target_entity_id": "ent-81a1d82491b05027bca69f613c42996a"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Balanced investment option (accumulation)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "42574421650098",
+            "system": "apra_product_unique_identifier",
+            "value": "42574421650098"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "57bdb6de8d37a312aedf495ce922410329b76d219cf290c68c3cdc13edab4b39",
+      "queue_item_id": "rev-0320e7fd88495baf9290983aa5134c79",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:42574421650098",
+      "source_record_id": "srec-34c9faffbb585f199de346c93f95d5d2",
+      "target_entity_id": "ent-0fa9f45966a05299943c23d74c4f8f84"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "BOC MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "49620344668116",
+            "system": "apra_product_unique_identifier",
+            "value": "49620344668116"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "2afc39727d04335bf6f964eafb061909b4b6936f9dbe68a42f2c21ee1faaa72a",
+      "queue_item_id": "rev-5811587504f05fba8eb1140ea7ad0ca3",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:49620344668116",
+      "source_record_id": "srec-13e2982f8b005f22b9f541ae081f47ce",
+      "target_entity_id": "ent-4b9e0982d2f75b0e9178dfd15124b699"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Growth (MySuper)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "53226460365954",
+            "system": "apra_product_unique_identifier",
+            "value": "53226460365954"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "68175a764045a4a178370b213aee852fcf4b06988d610663882002fa66bed8db",
+      "queue_item_id": "rev-b828289f395f5a06ad67393840c2346d",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:53226460365954",
+      "source_record_id": "srec-502ad7a8ea285025a078588e6e236f3b",
+      "target_entity_id": "ent-2535e0379bb35e08bed964cd9c928321"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Statewide MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "54145196298820",
+            "system": "apra_product_unique_identifier",
+            "value": "54145196298820"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c99ec55b8ccff3238ea883a5d6ac764123cae0b8b7d0d67694ce889d09c96068",
+      "queue_item_id": "rev-e6ef2353f14c5c0093b6a1a898eca5e2",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:54145196298820",
+      "source_record_id": "srec-f39b1a35cc2f577a8d3fe6c8fd9bdc1c",
+      "target_entity_id": "ent-4d9c03883f2c5f9b9fc68f55e51a456e"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Goldman Sachs & JBWere Superannuation Fund_MySuper Product",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "55697537183245",
+            "system": "apra_product_unique_identifier",
+            "value": "55697537183245"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "36183a7a32aaf738fa94fc458b309c504a73bd55efbf8eea26d352433a35c241",
+      "queue_item_id": "rev-3d47e0a6e05c561c95356f52e66fd59e",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:55697537183245",
+      "source_record_id": "srec-e1cc37221a135e81a58ee9c5cc790fe4",
+      "target_entity_id": "ent-8a3905e996df5a63862c838f4ab670a5"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Commonwealth Essential Super",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "56601925435909",
+            "system": "apra_product_unique_identifier",
+            "value": "56601925435909"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "0fae28cc73c5cb0d06a5a97ebe2686e9a493c6e0717845fe2f073e1f63bfbf6e",
+      "queue_item_id": "rev-e5b2566a83c15f90bd12c3118601acac",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:56601925435909",
+      "source_record_id": "srec-6d0c46c366b85fd18278094acc6b4e89",
+      "target_entity_id": "ent-b36f8d051250537f80783505c43d449b"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Bendigo MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "57526653420532",
+            "system": "apra_product_unique_identifier",
+            "value": "57526653420532"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "2ffcbe5222502b201a25ee71f4d7559610715b82e74a10b3f5638a9cdf88d151",
+      "queue_item_id": "rev-26a977c9c4a65538a7c3b5a8d85952bf",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:57526653420532",
+      "source_record_id": "srec-b84a99742ed75f1799c20401e12d2d62",
+      "target_entity_id": "ent-1c4d60371e305393acb400614c410c3e"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "QSuper Lifetime",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "60905115063329",
+            "system": "apra_product_unique_identifier",
+            "value": "60905115063329"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "568131ac6efcc1e80e81bd713def44b0fe78d584211ed3306c6180cfd533429c",
+      "queue_item_id": "rev-deea2b8754d45cd098e4f839a7a0d35b",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:60905115063329",
+      "source_record_id": "srec-73b94a6560225a55b7ba5f69ec840a1c",
+      "target_entity_id": "ent-3388f054d1ee577280a88b0f4b1b457c"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Intrust MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "65704511371601",
+            "system": "apra_product_unique_identifier",
+            "value": "65704511371601"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "6522c23717833f0be1a281861a0e86765e5ec61671cf1cfa7cde9a57676775ec",
+      "queue_item_id": "rev-42e852ff8f7554f6b3f1e7e94b5f9564",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:65704511371601",
+      "source_record_id": "srec-0e2b296daf23528cbd9bd890c5c92481",
+      "target_entity_id": "ent-dc9f7c8c12ff5964a606b1e6916ce8e7"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "My Ethical Super",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "66628776348908",
+            "system": "apra_product_unique_identifier",
+            "value": "66628776348908"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "a0e46b347172a1d40f3990f075451d275f92f4afdfd6f79f8e31908aca9d7f29",
+      "queue_item_id": "rev-27afb984ffbf540aac62fc26b79560ed",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:66628776348908",
+      "source_record_id": "srec-4c7a6985b0735febb96d63af19d05252",
+      "target_entity_id": "ent-df11058d48ab5e72bf74fd92be34c300"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Active Balanced",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "68569795856660",
+            "system": "apra_product_unique_identifier",
+            "value": "68569795856660"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "27fc2deef0ecbd87b4132b144964f6275e822f23cf037dc395b6326954956e06",
+      "queue_item_id": "rev-e643a75441db53a8993f72f9ff5800f1",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:68569795856660",
+      "source_record_id": "srec-cef65818f5cf517cb01eadd3fd6ca25a",
+      "target_entity_id": "ent-ecd1c98d38ba54edbb912599dd897819"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Balanced (MySuper)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "77343563307717",
+            "system": "apra_product_unique_identifier",
+            "value": "77343563307717"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "cc40284e8ab6ade605908f62b46872fd275e827e0ef33290d02134448f9f0a48",
+      "queue_item_id": "rev-3fbf1aec13855a2f80446629706fa826",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:77343563307717",
+      "source_record_id": "srec-968d8d9705ca5b1aa540caf9c45a5fb1",
+      "target_entity_id": "ent-1a96eec404395c68a44e8f12fac9189f"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MYSUPER INVESTMENT OPTION",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "77455663441220",
+            "system": "apra_product_unique_identifier",
+            "value": "77455663441220"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "aeb61e3d3100bde1c03484a5d2943872f2d62a3ea3699ddb4ed725abb98c026c",
+      "queue_item_id": "rev-08a8e92b18955363996d8dedc238ba77",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:77455663441220",
+      "source_record_id": "srec-ead6fff37e6257fbaca03e83fbecadbb",
+      "target_entity_id": "ent-fa850c78f7c458d791b5fcdbf2af02db"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Macquarie Group MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "78421957449564",
+            "system": "apra_product_unique_identifier",
+            "value": "78421957449564"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "babd2e59885503aed2b52af7575421a5931c59b54b0d498ee9c804ce646ec83d",
+      "queue_item_id": "rev-337ed20206f95a09b31b22598256fe4f",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:78421957449564",
+      "source_record_id": "srec-2231744b88115e528025a1f8678633bc",
+      "target_entity_id": "ent-6b33d15d699d5f4ea9dbd476089559f9"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Woolworths Group MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "78421957449799",
+            "system": "apra_product_unique_identifier",
+            "value": "78421957449799"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "11dce0673ebed3280ab3b699da593c7c2208d52a99a8caaf404139a87023cfd6",
+      "queue_item_id": "rev-d6e4192f355f5113b513ac4f6d750947",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:78421957449799",
+      "source_record_id": "srec-48004fcac1075d458c7f6f279db57b17",
+      "target_entity_id": "ent-9202edd9c2905ed5b150e193858e3a5c"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Brookfield Australia MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "78421957449869",
+            "system": "apra_product_unique_identifier",
+            "value": "78421957449869"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "3a80457ddfb9e57ca210c4acaaa301459235bf2693b16625e52c06d7553af06c",
+      "queue_item_id": "rev-7e6a5eee68f35d96a47fc517fb6fa471",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:78421957449869",
+      "source_record_id": "srec-acd63f2086995bacbae5331877a5a099",
+      "target_entity_id": "ent-57e583a303f95f3bbd15ace1ac6b605f"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "AvSuper Growth (MySuper)",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "84421446069940",
+            "system": "apra_product_unique_identifier",
+            "value": "84421446069940"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "d7281eb0e6f961670beb17dbf5f2a61bbc62cd058e0aecac02836bc7f1c8a1f7",
+      "queue_item_id": "rev-1717fd224d945014b4707bde2e7bdf1c",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:84421446069940",
+      "source_record_id": "srec-25bcb0b166be5965a8f4b932ce0d0b1b",
+      "target_entity_id": "ent-9526c7778e605bc8958ec2014812df2a"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Telstra Super MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "85502108833326",
+            "system": "apra_product_unique_identifier",
+            "value": "85502108833326"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "0525b959062a1a1c07f9db38d420f58e0a3c1142d67a4e3cad4e28f4a5839299",
+      "queue_item_id": "rev-35f63cadd15251478935ecae50661899",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:85502108833326",
+      "source_record_id": "srec-269704869b1e50c58e2b781285f2f40b",
+      "target_entity_id": "ent-f52b3fede8b458d89f60d6ae8b736ed6"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Asgard Employee MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "90194410365092",
+            "system": "apra_product_unique_identifier",
+            "value": "90194410365092"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "db2efb033c3773053e6f9ee582a36a7d7641454a3545d631fdda112c25aa8984",
+      "queue_item_id": "rev-6fa95f3c8eda50d282104c8b7cdf7f6b",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:90194410365092",
+      "source_record_id": "srec-cf6b6795a33d543e8f117ed568cde7dc",
+      "target_entity_id": "ent-e28794f8b99b5e2dbd306f78329810cc"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Balanced Option_MySuper Compliant",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "93371348387621",
+            "system": "apra_product_unique_identifier",
+            "value": "93371348387621"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "0e7376b5fa3eaa6ef46a6735502771613fc1e990b160ef2b318112252a302312",
+      "queue_item_id": "rev-4abd6b72a63e5ca1a3ce9fd15d5d69b6",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:93371348387621",
+      "source_record_id": "srec-d394b84779a55e46bbdb88924d3c8280",
+      "target_entity_id": "ent-2cd698ae76d955a787f1a845142fc6e8"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Club Plus Super _ MySuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "95275115088045",
+            "system": "apra_product_unique_identifier",
+            "value": "95275115088045"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c4c9a1d94b29c5088b15e4db5f6f4a77c3af20c2e4e84b4811769c03f1311afa",
+      "queue_item_id": "rev-fb443ff3d29a546d9ffa41cb3f9a622a",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:95275115088045",
+      "source_record_id": "srec-26b104d494c25abdab7c77ef11105837",
+      "target_entity_id": "ent-048eb0513d5e5fa788ad2e0b031da4c6"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "CareSuper",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "98172275725867",
+            "system": "apra_product_unique_identifier",
+            "value": "98172275725867"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "b0c0450d5937bf55e7c44d479379b27adbcebdc68bdd27708e5fa2f75b813581",
+      "queue_item_id": "rev-f2696628626152b9b65a9cbee36a6890",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:98172275725867",
+      "source_record_id": "srec-9068151dcd615f51a30cd84860a74199",
+      "target_entity_id": "ent-6153a10f12715ff8bfae9aa2b070b150"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Suncorp Lifestage Funds",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "98350952022938",
+            "system": "apra_product_unique_identifier",
+            "value": "98350952022938"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "6baeaf399451831732e8786536a187a68a8ba557bce2746554a0e3f19b407464",
+      "queue_item_id": "rev-e9f4db43be1b5e119e30186a8a0f9c46",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:98350952022938",
+      "source_record_id": "srec-a9d77331308451fda90f689c17d058db",
+      "target_entity_id": "ent-98b9ad36fdef5582873dbebd225c02c6"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Sunsuper for Life",
+        "entity_type": "product",
+        "external_identifiers": [
+          {
+            "normalized_value": "98503137921996",
+            "system": "apra_product_unique_identifier",
+            "value": "98503137921996"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "937ebc7b303b428a6c61d946f11b38e09fd34f9256241fe129beb649e7a93992",
+      "queue_item_id": "rev-3f4f3a44186e565ba1e9f1502a4872e6",
+      "rationale": "Create a canonical source-backed entity from the APRA 30 August 2021 MySuper register and approved result-to-PUI mapping candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "tested-product:98503137921996",
+      "source_record_id": "srec-1502bd9350d15fdeac98c2975b5b2dcb",
+      "target_entity_id": "ent-ef4088b39118543589a693fca4da4c87"
+    }
+  ],
+  "generated_at": "2026-09-20T23:41:00Z",
+  "ingest_run_id": "run-351bfcee7a6a5f539ce590f7bbb8d811",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 39,
+    "held_decision_count": 0
+  },
+  "scope_id": "apra_mysuper_tested_products_2021",
+  "status": "approved"
+}

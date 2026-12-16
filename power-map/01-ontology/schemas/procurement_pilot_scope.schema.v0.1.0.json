@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maw-aus.local/schemas/procurement_pilot_scope.schema.v0.1.0.json",
+  "title": "Commonwealth procurement and consulting pilot scope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scope_version",
+    "scope_id",
+    "status",
+    "as_of",
+    "purpose",
+    "source",
+    "population",
+    "canonical_mapping",
+    "identity_rules",
+    "interpretation_controls",
+    "exit_criteria"
+  ],
+  "properties": {
+    "scope_version": { "const": "0.1.0" },
+    "scope_id": { "const": "commonwealth-mas-panel-contract-notices-fy2025-26" },
+    "status": { "enum": ["draft", "approved_for_adapter_build", "captured", "ingested"] },
+    "as_of": { "type": "string", "format": "date" },
+    "purpose": { "type": "string", "minLength": 1 },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["catalog_source_id", "publisher", "canonical_url", "standing_offer_notice_id", "supporting_guidance"],
+      "properties": {
+        "catalog_source_id": { "const": "src-austender" },
+        "publisher": { "type": "string", "minLength": 1 },
+        "canonical_url": { "type": "string", "format": "uri" },
+        "standing_offer_notice_id": { "const": "SON3751667" },
+        "supporting_guidance": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["title", "url", "role"],
+            "properties": {
+              "title": { "type": "string", "minLength": 1 },
+              "url": { "type": "string", "format": "uri" },
+              "role": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "population": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit", "selection_rule", "financial_year", "capture_rule", "exclusions"],
+      "properties": {
+        "unit": { "const": "AusTender contract notice" },
+        "selection_rule": { "type": "string", "minLength": 1 },
+        "financial_year": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["start", "end"],
+          "properties": {
+            "start": { "const": "2025-07-01" },
+            "end": { "const": "2026-06-30" }
+          }
+        },
+        "capture_rule": { "type": "string", "minLength": 1 },
+        "exclusions": { "$ref": "#/$defs/nonEmptyStrings" }
+      }
+    },
+    "canonical_mapping": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entities", "events", "relationships", "evidence"],
+      "properties": {
+        "entities": { "type": "array", "minItems": 2, "items": { "type": "object" } },
+        "events": { "type": "array", "minItems": 1, "items": { "type": "object" } },
+        "relationships": { "type": "array", "minItems": 1, "items": { "type": "object" } },
+        "evidence": { "type": "object" }
+      }
+    },
+    "identity_rules": { "$ref": "#/$defs/nonEmptyStrings" },
+    "interpretation_controls": { "$ref": "#/$defs/nonEmptyStrings" },
+    "exit_criteria": { "$ref": "#/$defs/nonEmptyStrings" }
+  },
+  "$defs": {
+    "nonEmptyStrings": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}

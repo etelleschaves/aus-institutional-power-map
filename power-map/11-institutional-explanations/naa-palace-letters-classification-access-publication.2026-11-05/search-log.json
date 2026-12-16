@@ -1,0 +1,158 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site:naa.gov.au \"Palace letters\" \"14 July 2020\"",
+    "site:hcourt.gov.au \"Hocking\" \"2020\" \"19\"",
+    "site:naa.gov.au \"Palace letters\" \"decision\""
+  ],
+  "query_calls": 1,
+  "unique_network_tool_calls": 4,
+  "source_operations": [
+    {
+      "url": "https://www.naa.gov.au/explore-collection/kerr-palace-letters",
+      "at_utc": "2026-11-05T16:48:52.044250+00:00",
+      "preflight_passed": true,
+      "stops_checked": 138,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable public HTML; requested URL unchanged; turn1696view0"
+    },
+    {
+      "url": "https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/hocking-v-director-general-national-archives-australia",
+      "at_utc": "2026-11-05T16:48:52.044376+00:00",
+      "preflight_passed": true,
+      "stops_checked": 138,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable public HTML; requested URL unchanged; turn1696view1"
+    },
+    {
+      "url": "https://www.naa.gov.au/about-us/media-and-publications/media-releases/past-media-releases",
+      "at_utc": "2026-11-05T16:48:52.044436+00:00",
+      "preflight_passed": true,
+      "stops_checked": 138,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable public HTML; requested URL unchanged; turn1696view2"
+    },
+    {
+      "ref_id": "turn1696view1",
+      "link_id": 2,
+      "known_link_identity": "Official full judgment PDF",
+      "preflight_passed": true,
+      "stops_checked": 138,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "scope": "Public institution-hosted publication; exact resolved URL to be postchecked; not private letter body or stopped source recovery.",
+      "url": "https://www.hcourt.gov.au/sites/default/files/eresources/2020/HCA/19.pdf",
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable official judgment PDF, 111 pages/3956 lines; selected cover orders and joint introduction only; turn1697view0"
+    },
+    {
+      "ref_id": "turn1696view2",
+      "link_id": 31,
+      "known_link_identity": "9 July 2020 release-date statement",
+      "preflight_passed": true,
+      "stops_checked": 138,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "scope": "Public institution-hosted publication; exact resolved URL to be postchecked; not private letter body or stopped source recovery.",
+      "url": "https://www.naa.gov.au/about-us/media-and-publications/media-releases/national-archives-announces-palace-letters-release-date",
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable public HTML,24 lines; turn1697view1; body selected next"
+    },
+    {
+      "ref_id": "turn1696view2",
+      "link_id": 32,
+      "known_link_identity": "2 June 2020 assessment statement",
+      "preflight_passed": true,
+      "stops_checked": 138,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "scope": "Public institution-hosted publication; exact resolved URL to be postchecked; not private letter body or stopped source recovery.",
+      "url": "https://www.naa.gov.au/about-us/media-and-publications/media-releases/media-statement-palace-letters",
+      "resolved_url_postcheck_passed": true,
+      "outcome": "HTTP403 Forbidden; no statement body; stopped, no retry or alternative copy; turn1697view2"
+    },
+    {
+      "url": "https://www.naa.gov.au/about-us/media-and-publications/media-releases/national-archives-announces-palace-letters-release-date",
+      "at_utc": "2026-11-05T16:52:02.536934+00:00",
+      "preflight_passed": true,
+      "stops_checked": 138,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable public HTML31lines, turn1698view0; full release body inspected; no source bytes archived.",
+      "current_failures_checked": 1
+    }
+  ],
+  "source_operations_count": 7,
+  "unique_original_targets": 6,
+  "readable_primary_publications": 5,
+  "substantive_primary_documents": 3,
+  "failed_source_requests": [
+    {
+      "url": "https://www.naa.gov.au/about-us/media-and-publications/media-releases/media-statement-palace-letters",
+      "status": "HTTP403 Forbidden",
+      "reason": "Origin access denied; no substantive body; no retry/copy/format recovery.",
+      "ref": "turn1697view2",
+      "outcome": "denied",
+      "retry_performed": false,
+      "failure_type": "HTTP403_Forbidden",
+      "origin_HTTP_response_authenticated": true,
+      "body_read": false,
+      "retry_count": 0
+    }
+  ],
+  "new_access_denials": 1,
+  "new_technical_failures": 0,
+  "requests_after_confirmed_failure": 0,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/wine-australia-historical-act-regulations-version-gap.2026-11-05/next-step.json",
+      "sha256": "df9bbc8dbb064a49a3db6352beb5758a22a51a091903acb83d8d8722359c8c6a"
+    },
+    "stops_checked": 138,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 7,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": {
+      "at_utc": "2026-11-05T16:48:35.639892+00:00",
+      "stops_checked": 138,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domains_checked": [
+        "abcb.gov.au"
+      ],
+      "queries_do_not_target_stopped_sources": true,
+      "scope": "DistinctoriginalagendaNationalArchivesinformation-access/judicialreviewexercise. NorelevantPalace/Hocking/NAAstoporpriorpacketmatched;nofailedWineRegulationsorotherheldtargetrecovery. Publicinstitutionalstatements/judgmentsonly,notprivateletters."
+    }
+  },
+  "coverage": "Threequeries/onecall;threepublicpageopens/onecall;threepublishedlinks/onecall (judgmentPDF,9Julyannouncement,2June403);onecontextopenforreadablerelease/onecall. Fourwebcalls,sevenoperations,sixuniqueURLs,fivereadablepublications(three substantive,twometadata/index),oneaccessdenial. Follow-up only on independently readable9Julypublication,not denied2Junerecovery. Selected court orders/joint introduction,not full111pages or historical statute. No recordsearch,letters,archives,visual/private/form access or further topic."
+}

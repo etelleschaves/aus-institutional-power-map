@@ -1,0 +1,100 @@
+{
+  "predecessor_anchors_ref": {
+    "path": "power-map/11-institutional-explanations/robodebt-pwc-order-invoices.2026-11-03/anchors.json",
+    "sha256": "eb94d9451876faeb43dd29be810397b6ff7271d8d384cf8ed9fb7e4030143ee4"
+  },
+  "predecessor_findings_ref": {
+    "path": "power-map/11-institutional-explanations/robodebt-pwc-order-invoices.2026-11-03/findings.json",
+    "sha256": "57c9d7255ce70b39f4cacb1b255e4f7d42f977b4ef0324609e48d0c427c40bf2"
+  },
+  "predecessor_mechanism_ref": {
+    "path": "power-map/11-institutional-explanations/robodebt-pwc-order-invoices.2026-11-03/mechanism.json",
+    "sha256": "07bb0f95bd1b2b5ac28772f0fcbad3885398b0df5bd6e3bbaaa3819216c05caa"
+  },
+  "stages": [
+    {
+      "stage": "Supplier signature requested",
+      "evidence": "order-transmittal",
+      "status": "documented_request"
+    },
+    {
+      "stage": "Supplier signed copy returned",
+      "evidence": "order-response",
+      "status": "sender_report_only_attachment_not_inspected"
+    },
+    {
+      "stage": "DHS routing to procurement",
+      "evidence": "order-response",
+      "status": "departmental_report_of_forwarding"
+    },
+    {
+      "stage": "Commonwealth countersignature/legal formation",
+      "evidence": null,
+      "status": "unverified"
+    },
+    {
+      "stage": "Invoice transmission",
+      "evidence": "invoice-email",
+      "status": "documented_supplier_message_with_attachment_filename"
+    },
+    {
+      "stage": "Deliverable acceptance",
+      "evidence": null,
+      "status": "unverified"
+    },
+    {
+      "stage": "Payment",
+      "evidence": null,
+      "status": "unverified"
+    }
+  ],
+  "reference_crosswalk": {
+    "order": "D281020851",
+    "invoice_reference": "8200022536",
+    "status": "unresolved",
+    "coverage": "Full reader text of three selected public correspondence exhibits only"
+  },
+  "phase_labels": {
+    "email": "BPI - Phase 1 work",
+    "invoice": "Final invoice (50%) for Phase 4 deliverables",
+    "status": "unresolved; potentially different levels of project phasing, not assumed"
+  },
+  "corporate_labels": {
+    "email_signature": "PricewaterhouseCoopers Consulting (Australia) Pty Limited",
+    "invoice_and_order": "PricewaterhouseCoopers ABN 52 780 433 757",
+    "status": "distinct source labels preserved; no legal-identity equivalence or relationship adjudicated"
+  },
+  "inherited_invoices": [
+    {
+      "number": "37033779",
+      "date": "2017-04-28",
+      "due": "2017-05-28",
+      "net_AUD": "426929.50",
+      "GST_AUD": "42692.95",
+      "gross_AUD": "469622.45",
+      "reference": "8200022536"
+    },
+    {
+      "number": "37047704",
+      "date": "2017-06-07",
+      "due": "2017-07-07",
+      "net_AUD": "426929.50",
+      "GST_AUD": "42692.95",
+      "gross_AUD": "469622.45",
+      "reference": "8200022536"
+    }
+  ],
+  "inherited_derived_gross_sum_AUD": "939244.90",
+  "inherited_order_extraction_discrepancy": {
+    "per_milestone_net_display": "422660.20",
+    "per_milestone_GST_display": "46962.24",
+    "per_milestone_gross_display": "469622.45",
+    "arithmetic_net_plus_GST": "469622.44",
+    "difference_to_displayed_gross": "0.01",
+    "invoice_net_and_GST_differ": true,
+    "disposition": "Unresolved source/OCR or document discrepancy; no image available, no silent correction or tax-compliance inference."
+  },
+  "new_fee_or_payment_evidence": false,
+  "research_only": true,
+  "canonical_edges_proposed": []
+}

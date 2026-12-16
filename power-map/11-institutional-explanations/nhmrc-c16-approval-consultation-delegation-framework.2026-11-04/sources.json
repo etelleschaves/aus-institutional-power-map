@@ -1,0 +1,60 @@
+{
+  "record_created_at_utc": "2026-11-04T22:19:31.828147+00:00",
+  "timestamp_scope": "After observations;preflight times are preparation,not exact retrieval/server/historicalcapture. Currentlatestlabel not independent historicalinterval proof.",
+  "sources": [
+    {
+      "id": "Act-current-metadata",
+      "url": "https://www.legislation.gov.au/C2004A04516/latest/text",
+      "title": "NHMRC Act1992,Register latest text metadata/contents",
+      "read_scope": "HTML L4\u201314 identifies correctActNo225/1992,C2024C00108C16dated20March2024aslatest atcurrentobservation;link100originalbody. Contents only,not historicalinterval verification.",
+      "read_type": "metadata",
+      "readable_primary_content": true,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "Act-inventory-unread",
+      "url": "https://www.legislation.gov.au/C2004A04516/versions",
+      "title": "NHMRC Act publicversion inventory",
+      "read_scope": "ToolURLnotaccessible,no body/authenticatedoriginstatus. Inventory/equivalentnavigation recovery stopped;no explicit historicalinterval established.",
+      "read_type": "failed_inventory_request",
+      "readable_primary_content": false,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "Act-C16-original",
+      "url": "https://www.legislation.gov.au/C2004A04516/2024-03-20/2024-03-20/text/original/epub/OEBPS/document_1/document_1.html",
+      "title": "NHMRC Act1992,Compilation16 original text",
+      "read_scope": "1950lineHTML:selectedidentity/compilationcaveats,ss9\u201310/13structuraldistinction,14A,14B,15,82. Compilation20March2024,registered3April2024,includesAct74/2023. Requestedwithinventorybeforefailureknown,not failedsource recovery.",
+      "read_type": "selected_original_statutory_text",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    }
+  ],
+  "publisher_provenance": [
+    {
+      "from": "NHMRC currentprocedures page,previouslyread",
+      "link_id": 8,
+      "to": "Act-current-metadata"
+    },
+    {
+      "from": "Act-current-metadata",
+      "link_id": 100,
+      "to": "Act-C16-original"
+    }
+  ],
+  "limits": [
+    "Original C16text verified,not full historical applicability on24March2025. Latestmetadata identifies C16,candidate historicaledition;explicitversioninterval unavailable afterinventoryfailure. No equivalentrecovery of inventory.",
+    "Regulations,externalmodifications/savings,actual applicableproceduraledition and specificapproval/consultation/dispensation/delegation records not independently inspected. No actualFASDcompliance or validity finding.",
+    "No sourcearchive/visual/privateclinicalrecords or consequentialaction. Sourcebody was requested in samebatch as inventory before failure known;laterreads stayed on the successful separate body resource.",
+    "H166fiveyearapprovalaccount is source-specific;no universal statutoryapprovalterm or expiry inferred from selectedActtext. Existingapproval/scope/delivery/evaluation/financialgaps remain."
+  ]
+}

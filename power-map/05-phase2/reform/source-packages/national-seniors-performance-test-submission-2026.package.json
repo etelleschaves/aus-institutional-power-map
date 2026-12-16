@@ -1,0 +1,135 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "national-seniors-performance-test-submission-2026",
+  "title": "National Seniors Australia — Strengthening the superannuation performance test",
+  "catalog_source_id": "src-nsa-performance-test-submission-2026",
+  "canonical_url": "https://nationalseniors.com.au/uploads/NSA-submission-strengthening-superannuation-performance-test.pdf",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-19",
+  "expected_sha256": "df7f1b00e6568050300a8ebb2c33b822e1eb749e00a7d98ea7d6e338722bc6dd",
+  "records": [
+    {
+      "source_external_key": "organisation:national-seniors-australia",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, introduction and signature",
+        "required_terms": ["National Seniors Australia", "Chris Grice"],
+        "paraphrase": "The document identifies National Seniors Australia as its author."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": ["consumer_advocacy_organisation"],
+        "canonical_name": "National Seniors Australia",
+        "aliases": [{"name": "NSA", "alias_type": "acronym", "valid_from": null, "valid_to": null}],
+        "external_ids": [{"system": "official_website", "value": "https://nationalseniors.com.au", "valid_from": null, "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["CONS", "INFO"],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:national-seniors:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": ["Strengthening the superannuation performance test", "opportunity to make a submission"],
+        "paraphrase": "NSA states that this document is a submission on strengthening the test."
+      },
+      "payload": {
+        "event_id": "evt-debb6c65ddd65195af61f87c8c84080f",
+        "event_type": "submission_made",
+        "name": "National Seniors Australia submission on the 2026 performance-test consultation",
+        "description": "Consumer and older-Australians advocacy response to Treasury's 2026 performance-test options.",
+        "event_date": null,
+        "event_end_date": null,
+        "date_precision": "unknown",
+        "decision_stage": "consultation",
+        "participant_external_ids": [{"system": "official_website", "value": "https://nationalseniors.com.au", "role": "submitter"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {"document_sha256": "df7f1b00e6568050300a8ebb2c33b822e1eb749e00a7d98ea7d6e338722bc6dd"}
+      }
+    },
+    {
+      "source_external_key": "relationship:national-seniors:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": ["opportunity to make a submission", "Treasury"],
+        "paraphrase": "NSA declares that it is making a submission to Treasury."
+      },
+      "payload": {
+        "subject_external_ids": [{"system": "official_website", "value": "https://nationalseniors.com.au"}],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "valid_from": null,
+        "valid_to": null,
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": ["CONSULTATIVE"],
+        "decision_stages": ["consultation"],
+        "qualifiers": {"document": "public submission"},
+        "basis_event_ids": ["evt-debb6c65ddd65195af61f87c8c84080f"]
+      }
+    },
+    {
+      "source_external_key": "claim:national-seniors:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 5,
+        "locator": "PDF p. 5, concluding position on benchmark review",
+        "required_terms": ["appropriate to further refine", "routine review", "primary focus"],
+        "paraphrase": "NSA accepts routine review but argues that underperformance and retirement products should remain primary."
+      },
+      "payload": {
+        "claim_id": "clm-5160d5b545e9545183564b49cab7c449",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://nationalseniors.com.au"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-debb6c65ddd65195af61f87c8c84080f",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Accept routine benchmark review as refinement, while prioritising broader underperformance and retirement-product coverage.",
+        "reasons": ["Benchmark review is secondary", "Large underperformance remains", "Retirement products are not tested"],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:national-seniors:externally-directed-products",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, retirement-product priority",
+        "required_terms": ["support the extension", "secondary consideration", "retirement products"],
+        "paraphrase": "NSA supports externally directed product coverage only as a lower priority than retirement products."
+      },
+      "payload": {
+        "claim_id": "clm-bd98348daf6f524a8c50f7b3ffc0420f",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://nationalseniors.com.au"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-debb6c65ddd65195af61f87c8c84080f",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Support extension to externally directed products, but only as a secondary priority to testing retirement products.",
+        "reasons": ["Retirement-phase assets are a larger coverage gap", "Performance remains important after retirement"],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

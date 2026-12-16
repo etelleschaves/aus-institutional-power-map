@@ -1,0 +1,105 @@
+{
+  "rows": [
+    {
+      "id": "SAPNL-F1",
+      "assertion_type": "edition_selection",
+      "statement": "NER version 227 covered the 21 May 2025 approval date (27 March\u201321 May); version 228 began 22 May. The SA authorised Act edition dated 10 April\u201317 December 2025 also spans approval, but its substantive NEL provisions remain unverified in this packet.",
+      "source_ids": [
+        "ner6",
+        "nel"
+      ],
+      "anchor_ids": [],
+      "metadata_ids": [
+        "ner-edition",
+        "ner-next-edition",
+        "nel-index"
+      ],
+      "qualification": "Edition selection is supported; no assertion that version 227 governs every event through June 2026, and no NEL authority conclusion from contents headings."
+    },
+    {
+      "id": "SAPNL-F2",
+      "assertion_type": "initial_vs_annual_requirement",
+      "statement": "Given the inherited 2025\u201330 control-period dates, 2025\u201326 falls in the first-year initial-pricing category of 6.18.2(a)(1). Its 15-business-day submission rule and as-soon-as-practicable approval-publication rule differ from later annual proposals (three-month submission lead and 30-business-day approval publication).",
+      "source_ids": [
+        "ner6"
+      ],
+      "anchor_ids": [
+        "first-year",
+        "effect-publication"
+      ],
+      "metadata_ids": [],
+      "qualification": "This is an analyst classification against inherited period evidence, not an audit of actual submission timestamps, completeness, promptness, publication compliance or business-day computation. Preserve the predecessor annual-pricing title as ordinary description."
+    },
+    {
+      "id": "SAPNL-F3",
+      "assertion_type": "approval_conditions",
+      "statement": "Clause 6.18.8(a) requires AER satisfaction about applicable pricing rules, relevant Chapter 11 provisions, distribution determination and tariff structure statement; indicative levels must be broadly consistent or differences explained; forecasts must be reasonable. Conditional correction powers follow in (b)\u2013(c1).",
+      "source_ids": [
+        "ner6"
+      ],
+      "anchor_ids": [
+        "approval",
+        "contents",
+        "principles-a",
+        "principles-b"
+      ],
+      "metadata_ids": [],
+      "qualification": "These are requirements. The inherited AER record reports approval, but this research does not independently replicate tariff/model compliance, prove any correction power was used, or establish validity of every step."
+    },
+    {
+      "id": "SAPNL-F4",
+      "assertion_type": "effect_and_publication",
+      "statement": "Clause 6.18.8(d) provides effect at the relevant regulatory-year start, qualified by 6.11.3(b) if a determination gap intervenes. Clause 6.18.9 imposes provider website duties and five-business-day publication requirements.",
+      "source_ids": [
+        "ner6"
+      ],
+      "anchor_ids": [
+        "effect-publication",
+        "gap"
+      ],
+      "metadata_ids": [],
+      "qualification": "Rule text is not evidence of website performance, actual billing-system implementation or later amendments; the inherited due-to-commence date remains distinct from verified execution."
+    },
+    {
+      "id": "SAPNL-F5",
+      "assertion_type": "recovery_not_actual_spend",
+      "statement": "Pricing principles address expected efficient costs and revenue; 6.18.7 governs designated pricing proposal charges and over/under recovery, including anti-duplication limits. The existence of these mechanisms does not prove actual bills, cash receipts, customer refunds, expenditure or services.",
+      "source_ids": [
+        "ner6"
+      ],
+      "anchor_ids": [
+        "principles-a",
+        "principles-b",
+        "recovery",
+        "recovery-limits"
+      ],
+      "metadata_ids": [],
+      "qualification": "Do not equate designated-charge true-ups with all revenue-cap reconciliations. Case-specific control formula, tariff schedule, ledger and outcomes have not been independently verified; no universal bill cap inferred from class side constraints."
+    },
+    {
+      "id": "SAPNL-F6",
+      "assertion_type": "transitional_qualification",
+      "statement": "Selected checks show why old provisions cannot be assumed to govern 2025: 9.29.5 defines its relevant determination by 2010, and 11.72\u201311.73 by 2015. Chapter 11 also contains conditional export-tariff and system-strength provisions requiring case-specific assessment.",
+      "source_ids": [
+        "ner9",
+        "ner11"
+      ],
+      "anchor_ids": [
+        "sa-scope",
+        "sa-constraints",
+        "old-transition",
+        "export-definition",
+        "export",
+        "system-strength"
+      ],
+      "metadata_ids": [],
+      "qualification": "No exhaustive derogation/transition census, amending-rule commencement proof, basic export level or actual SAPN tariff application. Paragraph 9.29.5(f) is retained separately rather than dismissed as expired. No blanket finding that Chapter 11 is irrelevant."
+    }
+  ],
+  "complete_NEL_framework_verified": false,
+  "case_specific_legal_or_model_compliance_verified": false,
+  "actual_bills_receipts_expenditure_or_outcomes_verified": false,
+  "all_transitions_and_derogations_verified": false,
+  "whole_service_year_rules_verified": false,
+  "source_conflicts_resolved": false
+}

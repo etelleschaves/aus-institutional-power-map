@@ -1,0 +1,114 @@
+{
+  "research_only": true,
+  "original_agenda_section": "65",
+  "bounded_question": "Do independently accessible public budget-adjustment records explain the Limestone Coast 2024\u201325 plan/report budget differences?",
+  "inherited_case_ref": {
+    "path": "power-map/11-institutional-explanations/limestone-coast-levy-chain.2026-11-03/findings.json",
+    "sha256": "2a18e32fa800d06b08d33f30251f17768a64ec2f5008e80db849cf7dd48bb3ca"
+  },
+  "statutory_packet_ref": {
+    "path": "power-map/11-institutional-explanations/limestone-coast-statutory-framework.2026-11-03/findings.json",
+    "sha256": "43943e181ef4025a1895228e7b0c095ac7218578543426a42324c713557a61d9"
+  },
+  "rows": [
+    {
+      "id": "LB1",
+      "finding": "The 20 June 2024 minutes record approval of the 2024\u201325 Business Plan. May 2024 underspend discussion concerns the prior year.",
+      "anchor_ids": [
+        "plan-adoption",
+        "prior-projects"
+      ],
+      "qualification": "Approval does not identify a numeric revision linking the plan figures to the later annual-report budgets. Intended July publication is not independently verified upload timing.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LB2",
+      "finding": "The August minutes record authority to request $374,000 expenditure carryover from 2023\u201324 into 2024\u201325 and future years.",
+      "anchor_ids": [
+        "carryover"
+      ],
+      "qualification": "This is a request decision, not Treasury approval, cash receipt, executed transfer or an amended levy-revenue budget. No numerical mapping to the two differing levy budgets is established.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LB3",
+      "finding": "February and June minutes provide contemporaneous billing-delay context. June records a forecast $500,000 water-levy revenue shortfall.",
+      "anchor_ids": [
+        "quarter2",
+        "yearend-forecast"
+      ],
+      "qualification": "A forecast is neither a revised budget nor audited actuals. The annual-report water budget less audited income is $443,000, not $500,000. Timing context alone does not explain the plan/report budget-version differences or prove the forecast became the final variance.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LB4",
+      "finding": "April planning discussion and June approval relate to the next 2025\u201326 plan/budget; the June working-capital resolution is a separate transaction authorisation.",
+      "anchor_ids": [
+        "next-plan",
+        "budget2026",
+        "transfer-resolution"
+      ],
+      "qualification": "Do not treat a future-year budget, external-project adjustment, overspend forecast or working-capital approval as a current-year levy-budget revision or proof of payment.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LB5",
+      "finding": "The scoped public minutes and two public agendas did not yield a numeric amended 2024\u201325 levy budget matching the plan/report differences. Referenced quarterly financial appendices were not obtained.",
+      "anchor_ids": [
+        "index-route",
+        "october-scope",
+        "quarter1",
+        "quarter2",
+        "yearend-forecast",
+        "agenda-feb",
+        "agenda-june"
+      ],
+      "qualification": "Six discovery queries and these records are incomplete coverage. This is not a finding that no amendment or public appendix exists. Keyword no-match results alone were not relied on; the April text includes plural budgets despite a no-match find.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LB6",
+      "finding": "The June 2024 and June 2025 minutes provide public evidence of Board approval of delegation instruments and authority for Chair signing.",
+      "anchor_ids": [
+        "delegation2024",
+        "yearend-forecast"
+      ],
+      "qualification": "Incidental lead only: actual executed instrument, dates, recipients, powers and transaction-specific applicability remain unverified. Resolutions do not establish cure of the later reported audit weakness.",
+      "claim_type": "qualified_source_finding"
+    },
+    {
+      "id": "LB7",
+      "finding": "Research recommendation: retain separate plan forecast, annual-report budget, interim forecast, audited income and audited result records until a dated numeric revision explains their relationship.",
+      "anchor_ids": [
+        "carryover",
+        "yearend-forecast",
+        "budget2026",
+        "agenda-june"
+      ],
+      "qualification": "Analyst recommendation under mode 2, not adopted ontology or canonical application. Preserve the inherited financial-result contradiction, source versions and visual-review gap; no invented explanation or causal link.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "comparison": {
+    "unit": "AUD",
+    "plan_budget": {
+      "landscape": 5489539,
+      "water": 4596339
+    },
+    "annual_report_summary_budget": {
+      "landscape": 5312000,
+      "water": 4772000
+    },
+    "report_minus_plan_budget": {
+      "landscape": -177539,
+      "water": 175661
+    },
+    "audited_water_income": 4329000,
+    "report_water_budget_less_income": 443000,
+    "june_water_shortfall_forecast": 500000,
+    "carryover_request_authority": 374000,
+    "working_capital_transfer_resolution": 2078000,
+    "numeric_budget_revision_established": false,
+    "financial_result_discrepancy_resolved": false
+  }
+}

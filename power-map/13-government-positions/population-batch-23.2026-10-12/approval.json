@@ -1,0 +1,83 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-12",
+  "approval_actor": "user",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "user_instruction": "JI1–JI7 approved",
+  "approved_recommendations": {
+    "file": "../joint-inquiry-review.2026-10-12/recommendations.json",
+    "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263"
+  },
+  "approved_decisions": [
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4",
+    "JI5",
+    "JI6",
+    "JI7"
+  ],
+  "approved_hold_decisions": [
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "admission_decisions": [
+    "JI5",
+    "JI6",
+    "JI7"
+  ],
+  "scope": "Apply four approved admission holds (JI1–JI4) and three bounded historical inquiry descriptions (JI5–JI7), adding only two Commonwealth inquiry contexts. Royal Commissioner and Chair are identifiable source descriptions; Member is one bounded aggregate pool for two selected Member-label occurrences, not two permanent seats. Retain lifecycle/role-validity distinctions. This approves neither a joint-jurisdiction schema migration nor joint catalogue records.",
+  "retained_prior_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "joint_admission_holds": [
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "continuing_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "boundaries": {
+    "new_descriptions": 3,
+    "new_role_templates": 0,
+    "new_institutional_contexts": 2,
+    "new_source_observations": 4,
+    "holders_included": false,
+    "aliases_approved": [],
+    "identity_cases_decided": 0,
+    "authority_edges_added": 0,
+    "jurisdiction_nodes_added": 0,
+    "schema_changed": false,
+    "canonical_import": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "new_source_reads_claimed": 0,
+    "new_retrievals_claimed": 0,
+    "prior_packages_unchanged": true
+  }
+}

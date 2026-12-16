@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "id": "gazette",
+      "url": "https://www.apvma.gov.au/sites/default/files/2024-10/APVMA%20Special%20Gazette%2C%2010%20October%202024.pdf",
+      "publisher": "APVMA",
+      "publication_date": "2024-10-10",
+      "evidence_mode": "reference_only_primary_web_reader_text",
+      "format": "pdf",
+      "path": null,
+      "sha256": null,
+      "text_path": null,
+      "text_sha256": null,
+      "governed_archive": false,
+      "visual_review": false
+    },
+    {
+      "id": "release",
+      "url": "https://www.apvma.gov.au/news-and-publications/media-releases/apvma-decision-immediately-cancel-all-products-chlorthal-dimethyl",
+      "publisher": "APVMA",
+      "publication_date": "2024-10-10",
+      "evidence_mode": "reference_only_primary_web_reader_text",
+      "format": "html",
+      "path": null,
+      "sha256": null,
+      "text_path": null,
+      "text_sha256": null,
+      "governed_archive": false,
+      "visual_review": false
+    },
+    {
+      "id": "news",
+      "url": "https://www.apvma.gov.au/news-and-publications/news/apvma-cancels-all-products-containing-chlorthal-dimethyl",
+      "publisher": "APVMA",
+      "publication_date": "2024-10-10",
+      "evidence_mode": "discovery_search_result_only",
+      "format": "html",
+      "path": null,
+      "sha256": null,
+      "text_path": null,
+      "text_sha256": null,
+      "governed_archive": false,
+      "visual_review": false
+    }
+  ],
+  "retrieval_log": {
+    "path": "/tmp/maw-apvma-chlorthal-20261103/retrieval-log.json",
+    "sha256": "1312f58d883d507626260b622bba84e2d9241ec763a631bd2ea4c8aaa49d716e"
+  },
+  "observed_on": "2026-11-03",
+  "scope": "Original ten-page Special Gazette read via web reader at selected locators; media release body and product table read. News page search result discovery only. No local source bytes or reproducible source extraction. Later uses of existing web-reader references read the available text; direct timed-out downloads were not repeated.",
+  "rights_limit": "Gazette copyright page reserves reproduction except as permitted by copyright law. No governed archival, republication, upload or raw source storage performed.",
+  "visual_limit": "Three screenshot requests for PDF pages4,5,10: page5 returned TimeoutError, other two yielded references without reviewable images in this execution. No page counted as visually reviewed; no screenshot retry."
+}

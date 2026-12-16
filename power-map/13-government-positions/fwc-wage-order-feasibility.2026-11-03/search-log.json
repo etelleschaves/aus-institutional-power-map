@@ -1,0 +1,28 @@
+{
+  "recorded_on": "2026-11-03",
+  "scope": "Bounded feasibility check for a historical 2025 wage-setting chain; not an exhaustive search or current pay-rate assessment.",
+  "query_log_completeness": "Retained exact queries below; preliminary discovery also inspected the FWO annual-review page and latest Act navigation. This is not a claim to enumerate every web-reader call.",
+  "retained_queries": [
+    "\"National minimum wage order 2025\" site:fwc.gov.au",
+    "\"Annual Wage Review 2024–25\" site:fwc.gov.au \"Decision\"",
+    "site:fwc.gov.au \"National minimum wage order 2025\"",
+    "site:fwc.gov.au \"2025\" \"FWCFB 3500\""
+  ],
+  "local_discovery": "rg searched project Markdown/JSON for annual wage review, national minimum wage order and 2025.*fwcfb.*3500, excluding canonical-snapshot.json, data.json and lock JSON; no output. This is not a complete canonical-identity search.",
+  "access_events": [
+    {
+      "target": "https://www.fwc.gov.au/hearings-decisions/major-cases/annual-wage-reviews/annual-wage-review-2025/national-minimum-wage-order-2025",
+      "action": "web-reader open",
+      "outcome": "HTTP 429 Too Many Requests",
+      "retry_count_after_error": 0
+    },
+    {
+      "target": "https://www.fwc.gov.au/hearings-decisions/major-cases/annual-wage-reviews/annual-wage-review-2025",
+      "action": "web-reader open",
+      "outcome": "HTTP 403 Forbidden",
+      "retry_count_after_error": 0
+    }
+  ],
+  "boundary": "No alternate route to obtain the denied Commission content was attempted. FWO statements were read for their own reported content, not treated as replacements for the missing primary records. No NSW/JACS/Assembly denial retried and no held Queensland chain reopened.",
+  "stop_reason": "Decision and operative order could not be inspected; search snippets and later/current guidance cannot close the historical chain."
+}

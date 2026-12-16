@@ -1,0 +1,40 @@
+✔ empty search preserves all eighteen records without mutation (1.988792ms)
+✔ CN, supplier, category and description searches compose (1.3395ms)
+✔ null dates remain unknown and money is explicitly currency (12.985375ms)
+✔ URL handling rejects executable links and user-info lookalikes (0.18025ms)
+✔ local canonical-note paths cannot escape their fixed subtree (0.245292ms)
+✔ held Commission rows cannot enter the reviewed profile (0.114042ms)
+✔ reviewed and held populations never mix (9.806209ms)
+✔ person search matches accents, original source spelling and multiple tokens (0.204042ms)
+✔ body and exact role filters compose (0.779416ms)
+✔ declared dates include both endpoints, never silently today (0.997459ms)
+✔ held source dates are never calculated, even with a bad date filter (0.18575ms)
+✔ invalid dates return an explicit error; calendar and leap days checked (0.138709ms)
+✔ external links exclude executable URLs and user-info lookalikes (0.169959ms)
+✔ snapshot query is exactly the schema-validated Python response (5.159167ms)
+✔ invalid dates, reversed ranges, fields and body selectors fail visibly (0.326125ms)
+✔ window clipping is non-mutating and no-match counts are explicit (1.2045ms)
+✔ union preserves a real gap and includes leap-day adjacency (0.100834ms)
+✔ same-body roles, held identities and source status remain outside derived claims (0.408667ms)
+✔ Python and JavaScript agree on 19 production and 6 synthetic cases (3243.465833ms)
+✔ empty search preserves all ten records without mutation (1.752958ms)
+✔ CN, supplier, category and description searches compose (0.859959ms)
+✔ null dates remain unknown and money is explicitly currency (13.88175ms)
+✔ URL handling rejects executable links and user-info lookalikes (0.231042ms)
+✔ local canonical-note paths cannot escape their fixed subtree (0.292541ms)
+✔ both explicit adapters select exact distinct records without mutation (3.963125ms)
+✔ unknown and prototype-shaped institution selectors fail closed (0.334833ms)
+✔ each notice search is restricted to its selected institution (1.076833ms)
+✔ cleared and empty searches preserve original cohorts (0.12925ms)
+✔ source dates and currency helpers retain semantics (13.661917ms)
+✔ unsafe external and local links rejected (0.4455ms)
+✔ context promotion and held-row insertion fail closed (3.097791ms)
+✔ associate roles and empty states are institution-specific (0.117583ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3314.27125

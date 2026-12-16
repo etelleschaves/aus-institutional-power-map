@@ -1,0 +1,1172 @@
+---
+maw_generated: true
+record_kind: "relationships_index"
+record_id: "relationships-index"
+title: "Relationships index"
+snapshot_date: "2026-10-01"
+snapshot_sha256: "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483"
+---
+<!-- MAW-AUS GENERATED VIEW — DO NOT EDIT -->
+
+# Relationships index
+
+- [[rel-0be96e3edebf571ba8ef0b25c68aa414|ADMINISTERS]] — Australian Prudential Regulation Authority → Annual Superannuation Performance Test
+- [[rel-e5403d46b18b59f6a36226c629fd5b1e|ESTABLISHES]] — Your Future, Your Super — annual performance-test reform → Annual Superannuation Performance Test
+- [[rel-e70548025ef556c981db13f764928a9a|IMPLEMENTS]] — Australian Prudential Regulation Authority → Your Future, Your Super — annual performance-test reform
+- [[rel-0733495cd55657be8d7dc30c17a95760|MEMBER_OF]] — Andrea Laing → Board of Taxation
+- [[rel-0982bcbd21115fb1aca04718a325d1ad|MEMBER_OF]] — Andrew Mills → Board of Taxation
+- [[rel-0c4c3828224d56498cee1c9b239bf42c|MEMBER_OF]] — Justin Oliver → ACCC Commission (decision-making body)
+- [[rel-16aa693736075135a74a6b7351c5f60b|MEMBER_OF]] — Gina Cass-Gottlieb → RBA Payments System Board
+- [[rel-16ff8214bfb15e62b5c01c53caddf608|MEMBER_OF]] — Clare Savage → ACCC Commission (decision-making body)
+- [[rel-1b532d600e21512e8679078ba1847c06|MEMBER_OF]] — Ross Buckley → RBA Payments System Board
+- [[rel-2dc427041e815209bb176efcda8c02d7|MEMBER_OF]] — Ian Kellock → Board of Taxation
+- [[rel-2f45485d6a925aba91b506eaf18f8048|MEMBER_OF]] — Gina Cass-Gottlieb → ACCC Commission (decision-making body)
+- [[rel-3fd7bba09c055b9b8ed17a16241ff838|MEMBER_OF]] — John Lonsdale → APRA Executive Board
+- [[rel-592305696dfd52e79f8dc723a12c605a|MEMBER_OF]] — Anna Brakey → ACCC Commission (decision-making body)
+- [[rel-5a86d494b6105ed6ac1ae0be728b2a25|MEMBER_OF]] — Scott Farrell → RBA Payments System Board
+- [[rel-5eebe179c3105f3b830a8583750cac1f|MEMBER_OF]] — Deborah Ralston → RBA Payments System Board
+- [[rel-641e3d6d2afa5b0190774e008be9cd02|MEMBER_OF]] — Iain Ross → RBA Monetary Policy Board
+- [[rel-65ba39f4d6075c0893cea0ac1d289b1d|MEMBER_OF]] — Adam Suckling → ACCC Commission (decision-making body)
+- [[rel-6fef15d236d3586e849904ec42a5d05b|MEMBER_OF]] — Renée Fry-McKibbin → RBA Monetary Policy Board
+- [[rel-711f904a5ca159c6b22ff0ff84ca60fe|MEMBER_OF]] — Carolyn Hewson → RBA Monetary Policy Board
+- [[rel-79ca2166b7635e10a3f8ceeab26992cb|MEMBER_OF]] — Michele Bullock → RBA Payments System Board
+- [[rel-7bf1c6f626405631a6608259c28996db|MEMBER_OF]] — Suzanne Smith → APRA Executive Board
+- [[rel-7c96c86596ea570ba0c3143f90f5778d|MEMBER_OF]] — John Lonsdale → RBA Payments System Board
+- [[rel-7e367d11628b5d34920934c742ab9a15|MEMBER_OF]] — Catriona Lowe → ACCC Commission (decision-making body)
+- [[rel-80aacea421f45b6b81e7521ed349bb44|MEMBER_OF]] — Philip Williams → ACCC Commission (decision-making body)
+- [[rel-81c217843bf05a4e8fc822ca4e73e725|MEMBER_OF]] — Rob Heferen → Board of Taxation
+- [[rel-a52990a5b59e5399a643067721db013d|MEMBER_OF]] — Mick Keogh → ACCC Commission (decision-making body)
+- [[rel-a5d4a2c93f385f1aa22cfc779cbc8830|MEMBER_OF]] — Ian Oppermann → ACCC Commission (decision-making body)
+- [[rel-b11046f6e55c569da7bff9b6a90df704|MEMBER_OF]] — Andrea Laing → Board of Taxation
+- [[rel-b74a9d9143ad5a4999ce18fff4320751|MEMBER_OF]] — Melinda Cilento → RBA Monetary Policy Board
+- [[rel-b757cb58cfbe5ae6a1e954bc8b9e4ff2|MEMBER_OF]] — Bruce Preston → RBA Monetary Policy Board
+- [[rel-c88b3b34b7f35039b754d90c74822c50|MEMBER_OF]] — David Bradbury → APRA Executive Board
+- [[rel-cd83cebde53c572ca73f8a38e1e89f06|MEMBER_OF]] — Judy O'Connell → Board of Taxation
+- [[rel-d3d5d00c9b575f1f8786a2969a5aa8b4|MEMBER_OF]] — Nerida O'Loughlin → ACCC Commission (decision-making body)
+- [[rel-e0e67e5bc1ea5fd087c9d4d28d43e2ab|MEMBER_OF]] — Therese McCarthy Hockey → APRA Executive Board
+- [[rel-e99827847fd15c94b80c5b5b9abbe91a|MEMBER_OF]] — Michelle Deaker → RBA Payments System Board
+- [[rel-ee42bba2f39a59979791c4349eff43fd|MEMBER_OF]] — Luke Woodward → ACCC Commission (decision-making body)
+- [[rel-f33c4c81aafc58e8b6d110970be28b81|MEMBER_OF]] — Stephen Ridgeway → ACCC Commission (decision-making body)
+- [[rel-fb94128565565ababbb1082bb80b616b|MEMBER_OF]] — Jarrod Ball → ACCC Commission (decision-making body)
+- [[rel-ffe4a54b82e457cfbb2e70e4256ff7cf|MEMBER_OF]] — Marnie Baker → RBA Monetary Policy Board
+- [[rel-0c82015c2c165e73a04d7ab64dd69301|OFFERS]] — Mercer Super Trust → Mercer Santos MySuper
+- [[rel-29b6cd1aab8a5a02b3729ce3e5a73618|OFFERS]] — HOSTPLUS Superannuation Fund → Balanced option
+- [[rel-2d1334b7dde0531fa5ab618afbe8cf2e|OFFERS]] — Team Superannuation Fund → Default Lifecycle
+- [[rel-2deee1fd591b59d2a28a6d989c539f03|OFFERS]] — NGS Super → Diversified (MySuper)
+- [[rel-33425319c4795481bf3b811a8690f5f0|OFFERS]] — Retail Employees Superannuation Trust → REST Super
+- [[rel-35f93d21a07a5c1c81c54d92386461cb|OFFERS]] — Building Unions Superannuation Scheme (Queensland) → BUSSQ MySuper
+- [[rel-376ed0c970615723bc4eb5116dff07a1|OFFERS]] — Prime Super → MySuper
+- [[rel-3e366fea90925e7fa3ea4bd182b1b756|OFFERS]] — Aware Super → MySuper Lifecycle
+- [[rel-3f58739bb64c58dbb0a4667524b3d4e3|OFFERS]] — Mercer Super Trust → Mercer Tailored (CRG) MySuper
+- [[rel-4b5479c8eaf7542d9d501820af845fd2|OFFERS]] — First Super → First Super MySuper
+- [[rel-5211a141613b507eb91e2f747bb35777|OFFERS]] — Smart Future Trust → smartMonday Lifecycle
+- [[rel-55dd839c0b9d581890473431e6168514|OFFERS]] — CareSuper → Balanced (MySuper)
+- [[rel-5b0833f8f3705deeb4e40e9b4a81405b|OFFERS]] — The Bendigo Superannuation Plan → Bendigo MySuper
+- [[rel-5beff1c69c9a5c56aff1d38501ed1730|OFFERS]] — Russell Investments Master Trust → GoalTracker
+- [[rel-5fdc3ed20ce25445b94552f373f3767b|OFFERS]] — legalsuper → MySuper Balanced
+- [[rel-61392a1d3be65e90b8f381c8e428cabd|OFFERS]] — Rei Super → Balanced
+- [[rel-62f0f3310ee05eb881806d3c4fdb78d9|OFFERS]] — AustralianSuper → AustralianSuper MySuper
+- [[rel-69e23e1d16e05dd486a7c82f2dd166c1|OFFERS]] — Public Sector Superannuation Accumulation Plan → PSSap MySuper Balanced
+- [[rel-6d73c833b3c85ef580028267e7152bb9|OFFERS]] — Mercer Super Trust → Virgin Money MySuper
+- [[rel-6d8452954d375689b4fb0345312d6982|OFFERS]] — Australian Ethical Retail Superannuation Fund → Balanced (accumulation)
+- [[rel-7527ed6fab8b5fad9ad83d0a296e8444|OFFERS]] — Retirement Portfolio Service → ANZ Smart Choice Super for QBE Management Services Pty Ltd and their employees
+- [[rel-7a53c7bbb5fc51aebb361a6c36cbbc28|OFFERS]] — Australian Retirement Trust → Super Savings_Lifecycle Investment Strategy
+- [[rel-8783bd717ea3560fae7b8bcdf6bb8ed6|OFFERS]] — equipsuper → Equipsuper MySuper
+- [[rel-91fb02529ef65e9cbe8557e2ff53d659|OFFERS]] — ANZ Australian Staff Superannuation Scheme → ANZ Staff MySuper
+- [[rel-96f5ca9621a85a97a0f4c3e745f957b6|OFFERS]] — Unisuper → UniSuper Balanced
+- [[rel-9b2aeaf0218957689564fe2d993ba447|OFFERS]] — Australian Retirement Trust → QSuper Lifetime
+- [[rel-9c17fa9509d05225abc90890b8768ae4|OFFERS]] — Brighter Super Fund → LGIASuper MySuper
+- [[rel-9ff38178fbc85e49bb601c4c4c8dbee1|OFFERS]] — CONSTRUCTION AND BUILDING UNIONS SUPERANNUATION FUND → Growth (Cbus MySuper)
+- [[rel-a0258a311de85b0ca5246f70ac7f839d|OFFERS]] — equipsuper → MyCatholicSuper
+- [[rel-a028298c2b4f50eabfa7896e4cbe0ae0|OFFERS]] — Mercer Super Trust → Mercer SmartPath
+- [[rel-a35702c4ff725f2a91eac3ac4cd68846|OFFERS]] — AMP Super Fund → Water Corporation MySuper
+- [[rel-ae3519af6ca053449d91c8d82f9ea0fe|OFFERS]] — HESTA → HESTA MySuper
+- [[rel-b1b420d1ed8450f5b8a333ba3969c041|OFFERS]] — Mercer Super Trust → Mercer WGSP MySuper
+- [[rel-b8a78a4d64175979af68a93c192cc978|OFFERS]] — Mercer Super Trust → Tailored MySuper - Lutheran Superannuation
+- [[rel-bddacbd998b05c128be456b3ccb994c7|OFFERS]] — MLC Super Fund → MySuper
+- [[rel-bfb7a4c2cbaf5518b8fa7f4d10cef5fc|OFFERS]] — Australian Defence Force Superannuation Scheme → ADF MySuper
+- [[rel-c0af25f842ce5407b51b51d6e475c1c4|OFFERS]] — Essential Super → Essential Super
+- [[rel-c373a3dc512c5f71a6fcc516d2820912|OFFERS]] — Colonial First State FirstChoice Superannuation Trust → FirstChoice Employer Super
+- [[rel-c3b27dcf79525f70a640f46e8604d063|OFFERS]] — Mercer Super Trust → Macquarie Group Superannuation MySuper Product
+- [[rel-cb30f35b6c6f5b9184c746b7f7e5861c|OFFERS]] — Australian Meat Industry Superannuation Trust → AMIST MySuper
+- [[rel-ccec8358c14a5b6e85e7450fdb346666|OFFERS]] — IOOF Portfolio Service Superannuation Fund → IOOF MySuper
+- [[rel-d093687253ba568797266b4282a2f87b|OFFERS]] — AMP Super Fund → AFLPA & AFL Industry MySuper
+- [[rel-d646328e6d105133b84f7525b8c8a984|OFFERS]] — AMP Super Fund → AMP MySuper No.3
+- [[rel-d7b054915ac155879c42d66c8ad54a1e|OFFERS]] — Local Authorities Superannuation Fund → Vision MySuper
+- [[rel-d9c816664ad656d4aa7654f719d6647b|OFFERS]] — NESS Super → NESS MySuper
+- [[rel-db41e9c8ee125399b570af9ecf0d09e0|OFFERS]] — Vanguard Super → Vanguard MySuper
+- [[rel-ddef08e009ba5f0c9673b93aaaab9ca1|OFFERS]] — MLC Super Fund → NAB Staff MySuper
+- [[rel-de8755be5a575ddbb95347df3e4e4b62|OFFERS]] — OneSuper → MySuper Passive Balanced
+- [[rel-e0e0b9e5d03055fc9d7b21465168f0e3|OFFERS]] — Retirement Portfolio Service → ANZ Smart Choice Super for employers and their employees
+- [[rel-ff7cf8d9e12e59bebae67cf4713077df|OFFERS]] — Local Authorities Superannuation Fund → Active Super Lifestage Product
+- [[rel-00496651419757fcadd8476809f4a9d3|PROCURES_FROM]] — Department of Defence → BASTION INSIGHTS PTY LTD
+- [[rel-0055e5f02a055cd29a123b5a4aeac57d|PROCURES_FROM]] — Department of Social Services → The Trustee for Coolamon Advisors Unit Trust
+- [[rel-007e8c78a79950bf910d9c32318511d9|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → THE MARSDEN JACOB UNIT TRUST
+- [[rel-008e3d23a2ba5ce299ad2822c0d9a365|PROCURES_FROM]] — Department of Health, Disability and Ageing → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-009941b5e3a05e40b3bcc20279bf29a2|PROCURES_FROM]] — Australian Securities and Investments Commission → The Trustee for KM UNIT TRUST
+- [[rel-00cd71e5f1cb5aeb8576babf7565e35b|PROCURES_FROM]] — Independent Health and Aged Care Pricing Authority → TAYLOR FRY PTY LTD
+- [[rel-0108a389a9ac554ca040d08fae9bfb20|PROCURES_FROM]] — Department of Social Services → DEPARTMENT OF THE TREASURY
+- [[rel-011224c500065fb58833a089a8519ab1|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE UNIVERSITY OF QUEENSLAND
+- [[rel-02888549d88556798a64d100635a87f7|PROCURES_FROM]] — Department of Social Services → CENTIUM PTY LTD
+- [[rel-02b432abfa3957cb9afbcf9e3bdd66e3|PROCURES_FROM]] — Department of Health, Disability and Ageing → ERNST & YOUNG
+- [[rel-02ebce5e065d5d61832f381a8c8fb804|PROCURES_FROM]] — Australian Centre for International Agricultural Research → NOUS GROUP PTY. LTD.
+- [[rel-04bc538d4b4357c9821601bea554c5d6|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → DELOITTE TOUCHE TOHMATSU
+- [[rel-04dbfc65263952a6a5bfc38c39233d86|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → KPMG
+- [[rel-04ed028d032454c3b71789c721a00fcb|PROCURES_FROM]] — Bureau of Meteorology → AITHER PTY LTD
+- [[rel-0631c40ff82f5010921c7437047edcac|PROCURES_FROM]] — Attorney-General's Department → KPMG
+- [[rel-064a6a620d23518b815bdd34ca2e1650|PROCURES_FROM]] — Department of Industry, Science and Resources → SENTENTIA CONSULTING PTY LTD
+- [[rel-0666d8190b8655d39599d57009237df5|PROCURES_FROM]] — Department of Defence → KPMG
+- [[rel-067fb0a0cb015215a0ed98460b715217|PROCURES_FROM]] — National Competition Council → AGORA CONSULTING PTY LTD
+- [[rel-06c279636554552f9ff54a428bb1020d|PROCURES_FROM]] — Australian Skills Quality Authority (National Vocational Education and Training Regulator) → JARRAH HILL PTY LTD
+- [[rel-06f9e92025de59e9ae30e33b7db87230|PROCURES_FROM]] — Department of Health, Disability and Ageing → PAPER GIANT HOLDINGS PTY LTD
+- [[rel-070da67ebe54542a944e2285bb6ae87f|PROCURES_FROM]] — Department of Social Services → BEHAVIOURAL INSIGHTS (AUSTRALIA) PTY LTD
+- [[rel-07932b335eac501ab2a521e71ac1317a|PROCURES_FROM]] — Department of Health, Disability and Ageing → Painted Dog Research Pty Ltd
+- [[rel-07a63045015e5798b3cfef7ba458d5a0|PROCURES_FROM]] — Department of Health, Disability and Ageing → KPMG
+- [[rel-07b57a40259d5b8b95fe65013273f880|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → BELLGROVE ADVISORY PTY LTD
+- [[rel-07c5aa123d6d58b39154ed08936ee5e6|PROCURES_FROM]] — Sport Integrity Australia → SYNERGY GROUP AUSTRALIA QUEENSLAND PTY LTD
+- [[rel-0866fb3272ca51b687658b784ca030d8|PROCURES_FROM]] — Office of the Director of Public Prosecutions → DELOITTE TOUCHE TOHMATSU
+- [[rel-0889adc83ee452f6ae4dfdccea247745|PROCURES_FROM]] — Department of Veterans' Affairs → AUSTRALIAN NATIONAL UNIVERSITY
+- [[rel-08d7706923c45270a53a3d7fbc45da6b|PROCURES_FROM]] — Attorney-General's Department → KPMG
+- [[rel-092c16a32d7c5d2fb1c711da65d66242|PROCURES_FROM]] — Department of Education → The Trustee for Dandolo Partners Unit Trust
+- [[rel-097a2842050953e7991c87a00ffebff1|PROCURES_FROM]] — Department of Veterans' Affairs → LA TROBE UNIVERSITY
+- [[rel-09e6321313545472b6f4e5bcafcb941e|PROCURES_FROM]] — Department of Industry, Science and Resources → WILLIAM BUCK (NSW) PTY LIMITED
+- [[rel-09e6f8d3557a5d45ba96c613139d94c1|PROCURES_FROM]] — Department of Defence → ERNST & YOUNG
+- [[rel-0a292d8602615682a906d8f64b43cb46|PROCURES_FROM]] — Australian Prudential Regulation Authority → DELOITTE TOUCHE TOHMATSU
+- [[rel-0aa8206dada654469440028bdedc3431|PROCURES_FROM]] — Department of Industry, Science and Resources → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-0b077856b4595522939d467474ce1c17|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ARCADIA SOCIAL RESEARCH PTY LTD
+- [[rel-0b3b4e11296652ef97faad3b242126f4|PROCURES_FROM]] — Independent Parliamentary Expenses Authority → Callida Pty Ltd
+- [[rel-0b9ee66b31f556f49f855730e2e158c6|PROCURES_FROM]] — Department of Industry, Science and Resources → KPMG
+- [[rel-0c27441e24bb5f65b7bc9bc6ac2bf004|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-0c28367150205cd5967b64fd68cc310c|PROCURES_FROM]] — Department of Health, Disability and Ageing → Callida Pty Ltd
+- [[rel-0c2a19a4670951158caa615e465a7742|PROCURES_FROM]] — Department of Employment and Workplace Relations → KPMG
+- [[rel-0c3f60e48e745838aae75f3812bd90b6|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → NOETIC SOLUTIONS PTY LIMITED
+- [[rel-0c5469749d4d505e9a0b63c61a9f2565|PROCURES_FROM]] — Defence and Veterans' Service Commission → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-0cf316279f555659aa084d6a12c0b099|PROCURES_FROM]] — Department of Health, Disability and Ageing → ALLEN AND CLARKE CONSULTING PTY LTD
+- [[rel-0d0176a5b8fd53959617bcb61fb26057|PROCURES_FROM]] — Department of the Treasury → UNIVERSITY OF NEW SOUTH WALES
+- [[rel-0db53cb7e683595ca264c0f131b6c57e|PROCURES_FROM]] — Australian Competition and Consumer Commission → ENERGY MARKET CONSULTING ASSOCIATES PTY LTD
+- [[rel-0dc740b3fd565b44a4798a393626eee5|PROCURES_FROM]] — Department of Education → AXIOM ASSOCIATES (AUST) PTY LTD
+- [[rel-0ebbf892e15c5279b2bf6b88e45749bd|PROCURES_FROM]] — Department of Industry, Science and Resources → KPMG
+- [[rel-0ebddce2fa1c59e5bceca2db6dba0edc|PROCURES_FROM]] — Department of Finance → THE TRUSTEE FOR DC FAMILY TRUST & THE TRUSTEE FOR LNPA FAMILY TRUST & The Trustee for The TBTFW Trust
+- [[rel-0f220159fee25697beed4a96a2be6671|PROCURES_FROM]] — Department of Home Affairs → 1 AND ONE PTY LTD
+- [[rel-100f47e4e4f45a11b3c8729958da2ff2|PROCURES_FROM]] — Australian Securities and Investments Commission → MINTERELLISON CONSULTING PTY LIMITED
+- [[rel-1013f2c069065c94862223c1d49729b5|PROCURES_FROM]] — Department of Health, Disability and Ageing → HEALTHCONSULT PTY LTD
+- [[rel-107305f84a8c5a1792dc5f003cc0d671|PROCURES_FROM]] — Department of Employment and Workplace Relations → ERNST & YOUNG
+- [[rel-1086f855912353bf885ecffa1d210081|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → NEOTERIC CONSULTING PTY LTD
+- [[rel-10a533d4b9aa52cf91e1c42028cb09ee|PROCURES_FROM]] — Department of Veterans' Affairs → PHOENIX AUSTRALIA - CENTRE FOR POSTTRAUMATIC MENTAL HEALTH LTD
+- [[rel-1116aae047bc5c979446c2110375291a|PROCURES_FROM]] — Department of the Treasury → NOUS GROUP PTY. LTD.
+- [[rel-1195b08384f45d9091e5705432bf700c|PROCURES_FROM]] — Department of Finance → KPMG
+- [[rel-11acb5502417593c83fa3d9a73616fbb|PROCURES_FROM]] — Australian Electoral Commission → KPMG
+- [[rel-11d232dff9c25ad5801878a6ac5c680f|PROCURES_FROM]] — Professional Services Review → HBA CONSULTING PTY LTD
+- [[rel-1224171af148525fb4b1c54f7f7bc54c|PROCURES_FROM]] — Office of the Official Secretary to the Governor-General → KPMG
+- [[rel-129ad4caa8dd525594d05a237813b187|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-12cae4bf37b651a2896f4765f1bea029|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → KROLL AUSTRALIA PTY LTD
+- [[rel-132bb79add6050f18a5b5eedcb01f8ad|PROCURES_FROM]] — Commonwealth Grants Commission → FRONTIER ECONOMICS PTY LTD
+- [[rel-132ff18fb28152d48313027d33259c95|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOETIC SOLUTIONS PTY LIMITED
+- [[rel-135b59605ddb5de78304ff25127fc860|PROCURES_FROM]] — Australian Transport Safety Bureau → PUZZLE PARTNERS CONSULTING PTY LIMITED
+- [[rel-13ac254b10c4542ead0c95d6bbd8e45f|PROCURES_FROM]] — Department of Defence → NEGOTIATING SKILLS AUSTRALIA PTY LIMITED
+- [[rel-13c35616e8745c68bb692d6d7bcdcf4a|PROCURES_FROM]] — Department of Industry, Science and Resources → FORGE ADVISORY PTY LTD
+- [[rel-13d1d0a6c5285e6fb32a3e5924a8d47d|PROCURES_FROM]] — Department of Social Services → FYUSION ASIA PACIFIC PTY LTD
+- [[rel-13f83cfeafd3555ab9ab3e2c8c02fb0c|PROCURES_FROM]] — NDIS Quality and Safeguards Commission → SOCIAL VENTURES AUSTRALIA LIMITED
+- [[rel-14312f0e20b65c7d85b128446326f186|PROCURES_FROM]] — Australian Securities and Investments Commission → KPMG
+- [[rel-149875f74c7b56c2ad3d71df4640216f|PROCURES_FROM]] — eSafety Commissioner → THE SOCIAL RESEARCH CENTRE PTY LTD
+- [[rel-1543901f72fc56cca85f64113cbe88cb|PROCURES_FROM]] — Australian Submarine Agency → 1LM PTY LTD
+- [[rel-156e95055e6c5f6ba28a869bb599843c|PROCURES_FROM]] — Department of Veterans' Affairs → TRADEAID PTY. LTD.
+- [[rel-158ed4632b2a5f1c9582927f749710d5|PROCURES_FROM]] — Clean Energy Regulator → CE WILKINSON & AS WHITE & OTHERS
+- [[rel-158f826413555ec4aa7e41313d5336ba|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → ICA PARTNERS PTY LTD
+- [[rel-159bbea437605ac3a0a338de36f9394e|PROCURES_FROM]] — Department of Health, Disability and Ageing → EMBER ADVISORS PTY LTD
+- [[rel-15a4ca9b2891513281dc69255965f1e8|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-15a75f19383c5c349c01e8ce36d47862|PROCURES_FROM]] — National Emergency Management Agency → MONASH UNIVERSITY
+- [[rel-15ecd2e9c66159858fcd9518a60704ea|PROCURES_FROM]] — Department of Health, Disability and Ageing → EMBER ADVISORS PTY LTD
+- [[rel-162525ca7f86525ea0387f9ff33b0e43|PROCURES_FROM]] — Services Australia → SYSTEMS PLANNING AND ANALYSIS, AUSTRALIA PTY LTD
+- [[rel-1627113c8fa45548874c325b7b919094|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → BENDELTA PTY LTD
+- [[rel-162b90c8a2e55ad0bc461cd3156ee678|PROCURES_FROM]] — Department of Education → The Trustee for Dandolo Partners Unit Trust
+- [[rel-16352ca60cbf58f7afa728810585b6e0|PROCURES_FROM]] — Office of the Commonwealth Ombudsman → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-16a2bdd5fcd95a8d9411e2328dc25cfd|PROCURES_FROM]] — Australian Competition and Consumer Commission → FRONTIER ECONOMICS PTY LTD
+- [[rel-170663be9d8e5a08a475d327d1f41356|PROCURES_FROM]] — Australian Fisheries Management Authority → PROTIVITI PTY LIMITED
+- [[rel-1898167cb0fe56429cca5d7cc34a9a92|PROCURES_FROM]] — Royal Australian Mint → SCYNE ADVISORY PTY LTD
+- [[rel-18a09be2f9d159aa8dd4b6a11ccc630d|PROCURES_FROM]] — National Indigenous Australians Agency → KPMG
+- [[rel-18c3cf8504d55bdf901be93d979400bc|PROCURES_FROM]] — Australian Centre for International Agricultural Research → GROSVENOR PERFORMANCE GROUP PTY LTD
+- [[rel-18f3a0d1af5d5774954e79c74fbb1420|PROCURES_FROM]] — eSafety Commissioner → AUSTRALIAN CATHOLIC UNIVERSITY LIMITED
+- [[rel-190abb75423f52c38c984c9c583a2a6d|PROCURES_FROM]] — Asbestos and Silica Safety and Eradication Agency → Lonergan Research Pty. Ltd.
+- [[rel-196b41112ab051e5928827aa60fd57f6|PROCURES_FROM]] — Department of Employment and Workplace Relations → TAYLOR FRY PTY LTD
+- [[rel-197209315bca557db2a262ba9d7b493c|PROCURES_FROM]] — Australian Competition and Consumer Commission → SEC NEWGATE PTY LIMITED
+- [[rel-19d083b2fe5d59649e66a622d57b483a|PROCURES_FROM]] — Australian Taxation Office → PRESTON ROWE PATERSON SYDNEY PTY LIMITED
+- [[rel-1a1623dfb5ad5cd1ba9893b73f5d13b4|PROCURES_FROM]] — Australian Institute of Family Studies → THE SOCIAL RESEARCH CENTRE PTY LTD
+- [[rel-1a3fbf5aa1525f29b97a79e6f75d6c89|PROCURES_FROM]] — Department of Social Services → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-1a7cdb4f744e575fa67e134ebdc999c0|PROCURES_FROM]] — Australian Prudential Regulation Authority → KPMG
+- [[rel-1a85b30e3eac57b1ba15a5f7e1d66f06|PROCURES_FROM]] — Department of Defence → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-1aa01ba5a36957a1aceea8ddb0090a45|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → THE MARSDEN JACOB UNIT TRUST
+- [[rel-1afa199e65ba51ccb83fb436d5140323|PROCURES_FROM]] — Aged Care Quality and Safety Commission → BEHAVIOURAL INSIGHTS (AUSTRALIA) PTY LTD
+- [[rel-1b261118116053f5ad62b29983b3e2a2|PROCURES_FROM]] — Australian Securities and Investments Commission → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-1b67ba3af4b457c2a3ac1b9a44830ac8|PROCURES_FROM]] — Australian Communications and Media Authority → KPMG
+- [[rel-1bdadb9698715b28a4de9c27046ea2f0|PROCURES_FROM]] — Australian Competition and Consumer Commission → BLUEBIRD ADVISORY PTY LTD
+- [[rel-1bdf9b69fdff5110ae73867d844fc8d2|PROCURES_FROM]] — Department of Defence → MCKINSEY PACIFIC RIM, INC.
+- [[rel-1be0fe5cbd7155fc839c0e43b8d78c6b|PROCURES_FROM]] — Department of Education → BDO SERVICES PTY LTD
+- [[rel-1bfff1a1ed1a5b988fba2afcf7584649|PROCURES_FROM]] — IP Australia → TAILORED HR SOLUTIONS PTY LTD
+- [[rel-1c3933277a7c5a989d492ca421ab9c67|PROCURES_FROM]] — Digital Transformation Agency → GROSVENOR PERFORMANCE GROUP PTY LTD
+- [[rel-1c3a2f13343155f2ad4ab7d853f1ccfe|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → MONASH UNIVERSITY
+- [[rel-1c8645aa439a5801b21483ac2368a28c|PROCURES_FROM]] — Department of Finance → TANNER JAMES MANAGEMENT CONSULTANTS PTY. LTD.
+- [[rel-1c89a455836259d3a27de8f3eb1d4316|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → THE MARSDEN JACOB UNIT TRUST
+- [[rel-1d6c30bef8e258ca9c10604e6decb4fe|PROCURES_FROM]] — IP Australia → LEADING INSIGHT GROUP PTY LTD
+- [[rel-1dbfe3723e8c5845bf2e21c6b8551e9b|PROCURES_FROM]] — Department of Employment and Workplace Relations → NOUS GROUP PTY. LTD.
+- [[rel-1e04f87140e3523a8216688978c01061|PROCURES_FROM]] — Department of Health, Disability and Ageing → EVOHEALTH PTY LTD
+- [[rel-1e2c1e8a040055e3acba2c6e465c0548|PROCURES_FROM]] — Parliamentary Budget Office → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-1e54be9e3f745affb223561e6a6da739|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → Callida Pty Ltd
+- [[rel-1ec02fddf54851948545739399b06ac7|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → 1 AND ONE PTY LTD
+- [[rel-1f0c4e3bc8355c3ba7fd12e40f79543e|PROCURES_FROM]] — Australian Public Service Commission → BUDHBHATTI & ASSOCIATES PTY LTD
+- [[rel-1fa1e30373dc53b98309a352ab7b705e|PROCURES_FROM]] — National Emergency Management Agency → DEPARTMENT OF THE TREASURY
+- [[rel-1fe35faccf7c510c90f64c4117983562|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → COMMON CAPITAL PTY LTD
+- [[rel-1ffedd312bb95cdebcf9a32ce6240412|PROCURES_FROM]] — Department of Veterans' Affairs → 1 AND ONE PTY LTD
+- [[rel-205b0d8cb2155a33a4736658074c69f2|PROCURES_FROM]] — Department of Health, Disability and Ageing → 1 AND ONE PTY LTD
+- [[rel-209a4518effb5d1cbdf17d37bf6d816d|PROCURES_FROM]] — Department of Health, Disability and Ageing → AUSTRALIAN NATIONAL UNIVERSITY
+- [[rel-20aa33bf6bec5c01ac9ecb0a2fa0a97c|PROCURES_FROM]] — Department of Defence → PARBERY CONSULTING PTY LTD
+- [[rel-20de0495a5fc52eeb37f7a97474c9752|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → HOLAN GROUP PTY LTD
+- [[rel-20dfb9e329d85dc98d5ccaeafafe383f|PROCURES_FROM]] — Department of Health, Disability and Ageing → Painted Dog Research Pty Ltd
+- [[rel-214edd8239155046809bb4e6cfbea585|PROCURES_FROM]] — Sport Integrity Australia → SENTENTIA CONSULTING PTY LTD
+- [[rel-216966722bd25db78263352793633a5c|PROCURES_FROM]] — Department of Industry, Science and Resources → SENTENTIA CONSULTING PTY LTD
+- [[rel-217a8f33cf875bad9a6cba07d050ce49|PROCURES_FROM]] — Department of Defence → THE RAND CORPORATION (AUSTRALIA) PTY LTD
+- [[rel-2183fe23bfcf59b98619916611345865|PROCURES_FROM]] — Australian Skills Quality Authority (National Vocational Education and Training Regulator) → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-21b52bd7fb6f50f8a784be839bd68a9a|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → SENTENTIA CONSULTING PTY LTD
+- [[rel-21d86d80acc658288bd156f934fe6a1d|PROCURES_FROM]] — Export Finance Australia (EFA) → ERNST & YOUNG
+- [[rel-21f1a96cc745585691263709941de149|PROCURES_FROM]] — Department of the Treasury → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-223960410bfc59a2a3ac41363aa27e44|PROCURES_FROM]] — Australian Naval Nuclear Power Safety Regulator → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-22a3394cf0a75bbea9b1df937029db38|PROCURES_FROM]] — Department of Veterans' Affairs → UNIVERSITY OF NEW SOUTH WALES
+- [[rel-22b1fb52fc25574fafb66d6e1e6441a4|PROCURES_FROM]] — National Indigenous Australians Agency → DELOITTE TOUCHE TOHMATSU
+- [[rel-22f4eff32baf5a0cbb965be2dd806b2e|PROCURES_FROM]] — Office of the Official Secretary to the Governor-General → KPMG
+- [[rel-22f574e9dd405e789a45f6c59e2c60e8|PROCURES_FROM]] — Australian Competition and Consumer Commission → BASTION INSIGHTS PTY LTD
+- [[rel-2369e5e753645c90a0db27ff2ad6d7b6|PROCURES_FROM]] — Department of Education → KPMG
+- [[rel-23914aa08d84539d87aa176cb2e9c510|PROCURES_FROM]] — Department of Defence → FREEBODY COGENT PTY LTD
+- [[rel-23ba00d3e20b57eeb65621c784781a2f|PROCURES_FROM]] — Services Australia → NOUS GROUP PTY. LTD.
+- [[rel-23f1f348c2ab5442ab2a92f2ae47424d|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-2510e4a2091c51c792eb152c381fcb34|PROCURES_FROM]] — Australian Office of Financial Management → COBALT CONSULTING SERVICES PTY LIMITED
+- [[rel-25523324421d55a3b1bfae15217a82fc|PROCURES_FROM]] — Department of Health, Disability and Ageing → Callida Pty Ltd
+- [[rel-264dcaaebfb85110baa82fa21b62c3cd|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → L.E.K. CONSULTING AUSTRALIA PTY LTD
+- [[rel-26549623ec845129bd624602874d4498|PROCURES_FROM]] — Australian Competition and Consumer Commission → ERNST & YOUNG
+- [[rel-2660c9c312ae5a52b0e659afcfd8cc6b|PROCURES_FROM]] — Independent Health and Aged Care Pricing Authority → MONASH UNIVERSITY
+- [[rel-26b94ac7d2e65806b6e2146ef9528923|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-26c7e4e657395f8088baa85b77db5b9b|PROCURES_FROM]] — Sport Integrity Australia → CORDELTA PTY. LTD.
+- [[rel-273793cdafe6526384af0a3492d0a22a|PROCURES_FROM]] — Australian Skills Quality Authority (National Vocational Education and Training Regulator) → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-27694348a93c527d8a552c9c00c50f7c|PROCURES_FROM]] — Department of Veterans' Affairs → ORIMA RESEARCH PTY LTD
+- [[rel-28a28c326afc5954a0832b7a30e47e11|PROCURES_FROM]] — Australian Taxation Office → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-29147d5ed35f596d9e7afe6070e95d9f|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → Bluebird Consultants Pty Ltd
+- [[rel-296e3ae3af4b5d93b44d16db88b28a34|PROCURES_FROM]] — Great Barrier Reef Marine Park Authority → SENTENTIA CONSULTING PTY LTD
+- [[rel-299698991cd953efa0e785d419b5f1f0|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → ERNST & YOUNG
+- [[rel-29ab69bc47c35edfb602dc5a95ba0ab9|PROCURES_FROM]] — Department of Veterans' Affairs → AHA PTY LTD
+- [[rel-29afa755d1445287b94cc8969c47f237|PROCURES_FROM]] — Department of Defence → ALDERMANE PTY LTD
+- [[rel-2a2f475cc331570cb28e62afa91cecaf|PROCURES_FROM]] — Climate Change Authority → PP&E VALUATIONS (NSW) PTY LTD
+- [[rel-2a44b133419e5e90b7a7728bbfd789e7|PROCURES_FROM]] — Safe Work Australia → THE TRUSTEE FOR DC FAMILY TRUST & THE TRUSTEE FOR LNPA FAMILY TRUST & The Trustee for The TBTFW Trust
+- [[rel-2a4da938c23d52e6a994dda3c9c1bd5f|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → KPMG
+- [[rel-2a9c43ec082d5c8dac047320831de98e|PROCURES_FROM]] — Department of the Treasury → Callida Pty Ltd
+- [[rel-2a9db50e1ea45861a13bb12c58aa1eab|PROCURES_FROM]] — Services Australia → KPMG
+- [[rel-2ab3b6e203e157918b5df8a0c39ad160|PROCURES_FROM]] — Australian Centre for International Agricultural Research → NOUS GROUP PTY. LTD.
+- [[rel-2b1db997217559d6af860290c9df1392|PROCURES_FROM]] — Department of Home Affairs → BDO SERVICES PTY LTD
+- [[rel-2b592868781a5a26a8180ed123a09f4a|PROCURES_FROM]] — National Capital Authority → TERRACE SERVICES PTY LTD
+- [[rel-2b6cb4a6d53857edacb1084ce887b13d|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → PROCUREMENT PROFESSIONALS PTY LTD
+- [[rel-2c5cfabed247552ba4653974298275d8|PROCURES_FROM]] — Great Barrier Reef Marine Park Authority → CBRE VALUATIONS PTY LIMITED
+- [[rel-2c6b9e3da01a582cab153a7f01301af4|PROCURES_FROM]] — Department of Employment and Workplace Relations → The Trustee for Coolamon Advisors Unit Trust
+- [[rel-2c720eebb8ce5d42abb218722bfd9a07|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → 1 AND ONE PTY LTD
+- [[rel-2c75f8b26cfc528c8cc3ada0a8311725|PROCURES_FROM]] — Department of the Treasury → PERCEPTIVE AUSTRALIA PTY LTD
+- [[rel-2c8cc4404d775b418c4cc705f911312f|PROCURES_FROM]] — Department of Health, Disability and Ageing → ALLEN AND CLARKE CONSULTING PTY LTD
+- [[rel-2c9e7f32df85571993fe08c146ee3db9|PROCURES_FROM]] — Department of Industry, Science and Resources → KPMG
+- [[rel-2ca150aabbe65741911ff26e4dc45df3|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → FTI CONSULTING (AUSTRALIA) PTY LTD
+- [[rel-2ce942fba6bc5c09872675804903113f|PROCURES_FROM]] — Australian Skills Quality Authority (National Vocational Education and Training Regulator) → ORIMA RESEARCH PTY LTD
+- [[rel-2cfe807c68b2531d803001bbf7e0e7ed|PROCURES_FROM]] — Bureau of Meteorology → Callida Pty Ltd
+- [[rel-2d0f18de9c185d43bd99282d5921f26f|PROCURES_FROM]] — Department of the Treasury → GRIFFITH UNIVERSITY
+- [[rel-2d0fa9cb284959e2b754e7f17267ac52|PROCURES_FROM]] — Australian Taxation Office → PROXIMITY ADVISORY SERVICES PTY LTD
+- [[rel-2d5f76db4ad252c58bc9ee5c064ca3bd|PROCURES_FROM]] — Department of Education → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-2d61c81819745da083d1efe5c05be939|PROCURES_FROM]] — Department of Employment and Workplace Relations → GROSVENOR PERFORMANCE GROUP PTY LTD
+- [[rel-2dafa8bacb9955698261d8ab487e0a92|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → BENDELTA PTY LTD
+- [[rel-2e60dceb0f34598da58a65e83a284236|PROCURES_FROM]] — Department of Veterans' Affairs → THINKPLACE OPCO PTY LTD
+- [[rel-2eae051d3db45bda98ead0ab88c1d6f6|PROCURES_FROM]] — Independent Health and Aged Care Pricing Authority → NOUS GROUP PTY. LTD.
+- [[rel-2eb2a362ba0f5a1fa6e633fdf38f127b|PROCURES_FROM]] — Department of the House of Representatives → CBRE VALUATIONS PTY LIMITED
+- [[rel-2efa0341210454d19a3d7bb07200e62d|PROCURES_FROM]] — Department of Health, Disability and Ageing → AHA PTY LTD
+- [[rel-2efe027b17e150b7b6fdc6a90b1de12c|PROCURES_FROM]] — Australian Federal Police → NOUS GROUP PTY. LTD.
+- [[rel-2f0b777c06c55464a3eb1f7d65271c84|PROCURES_FROM]] — Department of Health, Disability and Ageing → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-30444343f6a15513a8883bc1986acfe2|PROCURES_FROM]] — Department of Health, Disability and Ageing → 1 AND ONE PTY LTD
+- [[rel-30963fa9537b5aaca1a0c2d7c6477aa6|PROCURES_FROM]] — Future Fund Management Agency → THE BOSTON CONSULTING GROUP PTY LTD
+- [[rel-30dce522795f5fa8905519003902a436|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-30e1c5821d2250bda5fb52ef2efa8987|PROCURES_FROM]] — Department of Education → KPMG
+- [[rel-31ea3ecab8055263bff3a91b1bef8b7f|PROCURES_FROM]] — Australian Bureau of Statistics → BARDACH PTY LTD
+- [[rel-31f3257e50be52de8f2b8cce861680a0|PROCURES_FROM]] — Aged Care Quality and Safety Commission → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-32b714f888375c67ac7bb192f1327cc9|PROCURES_FROM]] — Productivity Commission → CE WILKINSON & AS WHITE & OTHERS
+- [[rel-332fea36661d519b9e0a6c6d17333bc7|PROCURES_FROM]] — Department of Defence → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-338f042354c95f9e9dc53c379358116a|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → NOUS GROUP PTY. LTD.
+- [[rel-343cd143102f56129bc989f07beb1890|PROCURES_FROM]] — Australian Securities and Investments Commission → DELOITTE TOUCHE TOHMATSU
+- [[rel-34d0f7f4ff795eda94092aafd760c950|PROCURES_FROM]] — Department of Home Affairs → MINTERELLISON CONSULTING PTY LIMITED
+- [[rel-34f036edaa1e5a52b82762c92005c1a8|PROCURES_FROM]] — NDIS Quality and Safeguards Commission → ERNST & YOUNG
+- [[rel-351ec050f81a5139a5945d20167da7fd|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-35a7025b09a758ff8fc6d45f096850ee|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → MONASH UNIVERSITY
+- [[rel-35ed88d6fa9655e58236d8504a449fd1|PROCURES_FROM]] — Department of Health, Disability and Ageing → ARTD PTY. LTD.
+- [[rel-35f13f628fe55f39a158e50e2ed032e5|PROCURES_FROM]] — Department of Health, Disability and Ageing → KPMG
+- [[rel-35fc3a69ca8c55b496b8de9171f004b2|PROCURES_FROM]] — Australian Taxation Office → SAPERE RESEARCH GROUP LIMITED
+- [[rel-35fe6a1ee71d5df7af6ff01c0b9b7476|PROCURES_FROM]] — Department of Employment and Workplace Relations → Yardstick Advisory Pty Limited
+- [[rel-361ac63be1fa5e04a210378dd3994665|PROCURES_FROM]] — Department of Employment and Workplace Relations → Flinders University
+- [[rel-36435148cf33580d8b3837484c4a0724|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → The Trustee for KM UNIT TRUST
+- [[rel-3650873825a75d6581602e057b6984f2|PROCURES_FROM]] — Services Australia → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-36d6c535fa485a0b926e3b8801775483|PROCURES_FROM]] — Department of Health, Disability and Ageing → HEALTHCARE MANAGEMENT ADVISORS PTY LTD
+- [[rel-374c41029f22506cbec02fb016397b46|PROCURES_FROM]] — National Archives of Australia → PAPER GIANT HOLDINGS PTY LTD
+- [[rel-376b349261295fd193feb2c29a8af01b|PROCURES_FROM]] — Department of Health, Disability and Ageing → HEALTHCONSULT PTY LTD
+- [[rel-37b8ff5c41275d5c952a08639442af77|PROCURES_FROM]] — Department of Industry, Science and Resources → MCKINSEY PACIFIC RIM, INC.
+- [[rel-37c7ba926f725b04862b816fc3ccbfc1|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → SEC NEWGATE PTY LIMITED
+- [[rel-37f3665221495d8e8a54684a2b6f0d5f|PROCURES_FROM]] — Department of Education → BDO SERVICES PTY LTD
+- [[rel-37f4d6c58dd05447bb384650c2f1914f|PROCURES_FROM]] — Department of the Treasury → Callida Pty Ltd
+- [[rel-38252dae29b855b08dcb1b8e06082c32|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → CORDELTA PTY. LTD.
+- [[rel-38488576b4145b25bf294f041ee583f2|PROCURES_FROM]] — Department of Finance → KPMG
+- [[rel-3894fe0034bd5d63bbeb469b4c58ec1a|PROCURES_FROM]] — Department of the Prime Minister and Cabinet → ERNST & YOUNG
+- [[rel-39cd08706266507aaf0d180dd5ea685b|PROCURES_FROM]] — Department of Education → DELOITTE TOUCHE TOHMATSU
+- [[rel-3a00cb3454d85c6b9300c1faccd2e6dc|PROCURES_FROM]] — Department of Social Services → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-3a41ebc0c44a512491917b5d157d99bf|PROCURES_FROM]] — Department of Industry, Science and Resources → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-3a4e1054c7965395a50a8eaebeda5a88|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → 1 AND ONE PTY LTD
+- [[rel-3aa286d6282e5ac4be45c568cd464be0|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → FARRIER SWIER CONSULTING PTY LTD
+- [[rel-3b134309099d5b1db5b0b21c69a01a53|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → CLEAR HORIZON CONSULTING PTY. LTD.
+- [[rel-3b23863266f35b1b83e3d1f14d94df5e|PROCURES_FROM]] — Department of Health, Disability and Ageing → SYNERGY GROUP AUSTRALIA PTY LTD
+- [[rel-3b715e501bf153ab98e6aa1079781971|PROCURES_FROM]] — Department of Defence → WORKPLACE RESEARCH ASSOCIATES PTY LTD
+- [[rel-3bb83ebcfaff5957b2c5b48c2c865165|PROCURES_FROM]] — Safe Work Australia → UNIVERSITY OF TECHNOLOGY SYDNEY
+- [[rel-3be3c9b59fbf5370aeda7d9afd42f98b|PROCURES_FROM]] — Department of Finance → NOUS GROUP PTY. LTD.
+- [[rel-3c2f20cfc6de527c883b608a00495762|PROCURES_FROM]] — Federal Court of Australia → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-3c35e25df1495fe09c2ca05152d009a5|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ALLUVIUM CONSULTING PTY LTD
+- [[rel-3c429f440cc85638bbea6adec80ccda0|PROCURES_FROM]] — Professional Services Review → HBA CONSULTING PTY LTD
+- [[rel-3c7111ad2a22528280bdf7c6eb73190f|PROCURES_FROM]] — Australian Securities and Investments Commission → SENTENTIA CONSULTING PTY LTD
+- [[rel-3ccd46fed8a85cbb9fc83d4fc706b0d1|PROCURES_FROM]] — Department of Health, Disability and Ageing → 35 SOUTH ADVISORS PTY LTD
+- [[rel-3ddeb5e22ab75b2aa7da17524eb4323c|PROCURES_FROM]] — Australian Securities and Investments Commission → HEARTWARD PTY LTD
+- [[rel-3e0a4dd1f1cb563399a32a7d59fcafa7|PROCURES_FROM]] — Department of Industry, Science and Resources → TRANSPORT MANAGEMENT CONSULTING PTY. LTD.
+- [[rel-3ed3ffffacfa5da7887431fe2832d190|PROCURES_FROM]] — Australian Taxation Office → JONES LANG LASALLE ADVISORY SERVICES PTY LIMITED
+- [[rel-3f01f92f8b255d449a8ce54e044d412b|PROCURES_FROM]] — Department of Health, Disability and Ageing → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-3f69db7e4f43507fbd54fcc13cea3901|PROCURES_FROM]] — Parliamentary Workplace Support Service (PWSS) → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-3f9d2dd73cb9519f903bd71b36b4679f|PROCURES_FROM]] — Department of the House of Representatives → KPMG
+- [[rel-4019c558ff7756c194dd3d157ef4bed5|PROCURES_FROM]] — Aged Care Quality and Safety Commission → Leslie VP Trust & Others
+- [[rel-401ba23436125b1c861f01c3ff26f75a|PROCURES_FROM]] — Australian Taxation Office → SAPERE RESEARCH GROUP LIMITED
+- [[rel-4035e5c314f25416848dba5649cddfa3|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-405adfa4aae55aafbf91ba5537d38734|PROCURES_FROM]] — IP Australia → PROXIMITY ADVISORY SERVICES PTY LTD
+- [[rel-40e65d3cd1da5faba510dc0ef0246071|PROCURES_FROM]] — Department of Health, Disability and Ageing → HEARTWARD PTY LTD
+- [[rel-413090799c995993bdfb30088974292e|PROCURES_FROM]] — Export Finance Australia (EFA) → MACQUARIE CAPITAL (AUSTRALIA) LIMITED
+- [[rel-41e5ef89cfbb580285c44740807eac7c|PROCURES_FROM]] — Department of Home Affairs → GRIFFIN LEGAL PTY LIMITED
+- [[rel-4248165bc7cd5db9bec0ea9ea122adef|PROCURES_FROM]] — Office of the Australian Information Commissioner → INFORMATION INTEGRITY SOLUTIONS PTY LTD
+- [[rel-424da0665389548eba18eda91f0c353f|PROCURES_FROM]] — Department of Social Services → GALENT PTY LIMITED
+- [[rel-42505cc9bc635c8a98bfeb854ed357ec|PROCURES_FROM]] — Department of Defence → SYNERGY GROUP AUSTRALIA PTY LTD
+- [[rel-4255e4efea75573596aa55683b3c06bf|PROCURES_FROM]] — Australian Prudential Regulation Authority → 1 AND ONE PTY LTD
+- [[rel-4257b9f3dd285baca2c91f7d61a3d8e9|PROCURES_FROM]] — Office of the Australian Information Commissioner → THE SOCIAL RESEARCH CENTRE PTY LTD
+- [[rel-425ee37e5ace5423a95a0e6b4f581323|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → SYNERGY GROUP AUSTRALIA QUEENSLAND PTY LTD
+- [[rel-42adc383566a50d98eb321c1a0ee1c88|PROCURES_FROM]] — Aged Care Quality and Safety Commission → THE QUANTIUM GROUP PTY LIMITED
+- [[rel-43005469f8ca5a30aab97dfd2bff12ef|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-435c587b565b5ffc8bb0617ac7cfdf90|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ERNST & YOUNG
+- [[rel-4369561161af5a7885d9807623cf8614|PROCURES_FROM]] — Commonwealth Scientific and Industrial Research Organisation → AALTO PTY LTD
+- [[rel-439d51671e655fe2842e34694f089490|PROCURES_FROM]] — Australian Transaction Reports and Analysis Centre (AUSTRAC) → NOUS GROUP PTY. LTD.
+- [[rel-43ad789f9ebd527082b21ef09c018f61|PROCURES_FROM]] — Australian Taxation Office → INTERACTION CONSULTING GROUP PTY LIMITED
+- [[rel-44371401ebb7524ba35aa494c5630d62|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → ACIL ALLEN PTY LIMITED
+- [[rel-443ab55fbf765a1599e0ed348ca8031f|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ERNST & YOUNG
+- [[rel-44f7ae8a13dc501a9312bf1fe8ee7cea|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → ALLUVIUM CONSULTING PTY LTD
+- [[rel-459f504eafa85630993b9ab0e5160825|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE BOSTON CONSULTING GROUP PTY LTD
+- [[rel-4608a8b50cc75926835bac36ac57b637|PROCURES_FROM]] — Department of Finance → N.A ACKROYD & Others
+- [[rel-46325044aa4e5648bebbb223c8c7b069|PROCURES_FROM]] — Australian Financial Security Authority → GROSVENOR PERFORMANCE GROUP PTY LTD
+- [[rel-4692cd818f025b81839d1401d27cd644|PROCURES_FROM]] — Attorney-General's Department → KPMG
+- [[rel-46a42d10b9e15962b9d2e1393296742e|PROCURES_FROM]] — Australian Transaction Reports and Analysis Centre (AUSTRAC) → Yardstick Advisory Pty Limited
+- [[rel-474e81830418517f8e5e3bf43067418e|PROCURES_FROM]] — Department of Education → GRIFFIN LEGAL PTY LIMITED
+- [[rel-47802596d7b857908c4f46b0b6330da0|PROCURES_FROM]] — Commonwealth Grants Commission → SENTENTIA CONSULTING PTY LTD
+- [[rel-47c13d1b31135c118be4086c705ef022|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE EAST HWL PRACTICE TRUST & THE WARAT HWL PRACTICE TRUST & THE MARIN HWL PRACTICE TRUST & OTHERS
+- [[rel-47dd673b77c35356ad616e9b151c0bac|PROCURES_FROM]] — Department of Defence → THE RAND CORPORATION (AUSTRALIA) PTY LTD
+- [[rel-48d292e9803155ae9d2f116ca67abfc3|PROCURES_FROM]] — Attorney-General's Department → Procure Group Pty Ltd
+- [[rel-491411f2442d59ebbb7401f1eb3c8ef4|PROCURES_FROM]] — Australian Communications and Media Authority → CENTIUM PTY LTD
+- [[rel-4973b5b6e0c75eba9bb6d6378ba070db|PROCURES_FROM]] — Department of Veterans' Affairs → CENTIUM PTY LTD
+- [[rel-49c26ec0bb0f598eb72c1292ede04313|PROCURES_FROM]] — Department of Education → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-4a10f074fde85ed6a1fe613ebc694714|PROCURES_FROM]] — Australian Securities and Investments Commission → CLAYTON UTZ
+- [[rel-4a2fa39dfb9756ac8ee2a77d96992445|PROCURES_FROM]] — Australian Competition and Consumer Commission → PROTIVITI PTY LIMITED
+- [[rel-4a76e95c7c9f5f2c8a26c3adfcb15f6e|PROCURES_FROM]] — Department of the Senate → SENTENTIA CONSULTING PTY LTD
+- [[rel-4a9ff2c9280a5c5f967ce1b4eff0d2bd|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → DELOITTE TOUCHE TOHMATSU
+- [[rel-4ac333a53d385f0ba57b05f13b4192e7|PROCURES_FROM]] — National Indigenous Australians Agency → The trustee for the Nisodan Trust
+- [[rel-4ac90c397fe75154bbdbf121e4ed5896|PROCURES_FROM]] — Department of Health, Disability and Ageing → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-4b0b185ae61750729fe47f690b40a042|PROCURES_FROM]] — Australian Skills Quality Authority (National Vocational Education and Training Regulator) → ORIMA RESEARCH PTY LTD
+- [[rel-4b1cfe7e7e3c514aa0cd0d18fa22e082|PROCURES_FROM]] — Department of Health, Disability and Ageing → IPSOS PUBLIC AFFAIRS PTY LTD
+- [[rel-4b627872733452bfaf670a9726d05f2b|PROCURES_FROM]] — Department of Industry, Science and Resources → KPMG
+- [[rel-4bc4d19a847d5b459d9deba2162ddf69|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → AITHER PTY LTD
+- [[rel-4c58ad04861b5d1db16f81ab9cb75331|PROCURES_FROM]] — Department of Employment and Workplace Relations → CUBE GROUP MANAGEMENT CONSULTING (AUSTRALIA) PTY LTD
+- [[rel-4c7cc6a94f5859c28e7b5c8b74b77635|PROCURES_FROM]] — Tertiary Education Quality and Standards Agency → THOUGHTPOST GOVERNANCE PTY. LTD.
+- [[rel-4c85b3b7fcbe5d0d87eefa3bcb96de88|PROCURES_FROM]] — National Blood Authority → KPMG
+- [[rel-4cf6308900bd5b7e99cecd8b73c97d01|PROCURES_FROM]] — Parliamentary Workplace Support Service (PWSS) → Yardstick Advisory Pty Limited
+- [[rel-4d76b67e6ef05ba292bb6450053ac89d|PROCURES_FROM]] — Climate Change Authority → PROTIVITI PTY LIMITED
+- [[rel-4e084acc61d35006bf7bfe58c13a639b|PROCURES_FROM]] — Australian Financial Security Authority → KPMG
+- [[rel-4e43ae5cd8a75a869071c91f35020c94|PROCURES_FROM]] — NDIS Quality and Safeguards Commission → SCYNE ADVISORY PTY LTD
+- [[rel-4e45d8370b395547baa2c827aba243db|PROCURES_FROM]] — Independent Health and Aged Care Pricing Authority → SCYNE ADVISORY PTY LTD
+- [[rel-4e477039344b52f2b8b9873d0b93b84d|PROCURES_FROM]] — Department of Health, Disability and Ageing → Callida Pty Ltd
+- [[rel-4e667c449777567f8abdc24f820f7ef8|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → HOLAN GROUP PTY LTD
+- [[rel-4eec252cb9d2518a968eaf3edfa1dd7f|PROCURES_FROM]] — Australian Centre for International Agricultural Research → NOUS GROUP PTY. LTD.
+- [[rel-4f40d96230ea5a8e8772e28343523a9c|PROCURES_FROM]] — Department of Education → ERNST & YOUNG
+- [[rel-4f4192defda05099bfd09c9f822c6c05|PROCURES_FROM]] — Australian Taxation Office → M3PROPERTY AUSTRALIA PTY LTD
+- [[rel-4f455c596186569281218ce3a59f86f9|PROCURES_FROM]] — Department of Industry, Science and Resources → GHD PTY LTD
+- [[rel-4fa78c1984445b50aed4bce5c07d965d|PROCURES_FROM]] — Australian Skills Quality Authority (National Vocational Education and Training Regulator) → JARRAH HILL PTY LTD
+- [[rel-4fc17b7c3735502caab31fc658d43ce1|PROCURES_FROM]] — Department of Defence → GRIFFIN LEGAL PTY LIMITED
+- [[rel-4fc843b29556534f877654e9d222008a|PROCURES_FROM]] — Office of the Australian Information Commissioner → SENTENTIA CONSULTING PTY LTD
+- [[rel-5012997c51f654318916964f046bad18|PROCURES_FROM]] — IP Australia → ALLEN AND CLARKE CONSULTING PTY LTD
+- [[rel-505ac65e62775f2693ff686012249d3b|PROCURES_FROM]] — Services Australia → BENDELTA PTY LTD
+- [[rel-50660d07ec40554ba28c9de8ba0cfeeb|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → BELLGROVE ADVISORY PTY LTD
+- [[rel-5069def4fac55e64acd929b83ec6c950|PROCURES_FROM]] — Department of the House of Representatives → KPMG
+- [[rel-5084cd29839c5be385366b3694f1c1ee|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-508da9ebc636515284c43ddf41e0d10e|PROCURES_FROM]] — Department of Defence → KPMG
+- [[rel-5140f66990ee5c499746cfaa789b9696|PROCURES_FROM]] — Department of Health, Disability and Ageing → ABT ASSOCIATES PTY LTD
+- [[rel-516580e56d7c5fc0b19627c7f50d64a5|PROCURES_FROM]] — Royal Australian Mint → CLAYTON UTZ
+- [[rel-516cbc2cba265e7cb4d85ad2ee3e3117|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → KPMG
+- [[rel-516f677fc9bb5b44a2c99b1a5e0e5137|PROCURES_FROM]] — Department of Industry, Science and Resources → BEVINGTON CONSULTING PTY. LTD.
+- [[rel-51b03b89765e5a29abdef1cd22c18807|PROCURES_FROM]] — Department of Defence → PROSCI PTY LTD
+- [[rel-51b632c3430d598cbcb77b4b12016ae6|PROCURES_FROM]] — Department of Industry, Science and Resources → Leslie VP Trust & Others
+- [[rel-51b84b5b0c6751d89310177e72a75608|PROCURES_FROM]] — Australian Taxation Office → DEPARTMENT OF THE TREASURY
+- [[rel-51ce228495b9574a8f1407b43917f5ca|PROCURES_FROM]] — Department of Veterans' Affairs → SYNERGY GROUP OPCO PTY LTD
+- [[rel-51cffe6b0f115a1cbffea77f8d0ef597|PROCURES_FROM]] — Australian Securities and Investments Commission → WALLIS CONSULTING GROUP PTY LTD
+- [[rel-51f6a2c8a9325fb881f54a1dba2fdb69|PROCURES_FROM]] — Administrative Review Tribunal → SYNERGY GROUP OPCO PTY LTD
+- [[rel-523becaebea5586f8a8ae75bc8d295db|PROCURES_FROM]] — Net Zero Economy Authority → DELOITTE TOUCHE TOHMATSU
+- [[rel-52991fa3c00f50b3b70b7725b8dad224|PROCURES_FROM]] — Department of Health, Disability and Ageing → CORDELTA PTY. LTD.
+- [[rel-52a3500f122c5141ae9cd92a0eb78ac0|PROCURES_FROM]] — Defence and Veterans' Service Commission → AXIOM ASSOCIATES (AUST) PTY LTD
+- [[rel-52b92582006255aca5e66175d2048f4d|PROCURES_FROM]] — Department of Health, Disability and Ageing → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-5315e26634c557b1b4a55276ddeefd4b|PROCURES_FROM]] — Services Australia → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-5373dc42c7585a45b50046fb4a1ac477|PROCURES_FROM]] — Office of the Fair Work Ombudsman → PROTIVITI PTY LIMITED
+- [[rel-53f8f52aa975597280adc9c657f43bce|PROCURES_FROM]] — Department of Health, Disability and Ageing → AUSTRALIAN NATIONAL UNIVERSITY
+- [[rel-543c141679ac5188ac99e4055a0e88fd|PROCURES_FROM]] — Department of Health, Disability and Ageing → ARTD PTY. LTD.
+- [[rel-54fd8205a60c58f1a92241cf068f4d43|PROCURES_FROM]] — Department of Health, Disability and Ageing → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-552d28fc4eed56f985ee57015c2265ab|PROCURES_FROM]] — Australian Taxation Office → Procure Group Pty Ltd
+- [[rel-558232e8263f56dca7f17e6dff5a818e|PROCURES_FROM]] — Department of Home Affairs → SYNERGY GROUP AUSTRALIA QUEENSLAND PTY LTD
+- [[rel-55b446f8c514536bba310974d3b4d834|PROCURES_FROM]] — Australian Transaction Reports and Analysis Centre (AUSTRAC) → DELOITTE TOUCHE TOHMATSU
+- [[rel-564c1a4c8cf957beb1d41a4ab01d56ce|PROCURES_FROM]] — Department of Health, Disability and Ageing → 1LM PTY LTD
+- [[rel-56cc5e4babe459a190cfffa5323a3c51|PROCURES_FROM]] — Department of Health, Disability and Ageing → ACCENTURE AUSTRALIA PTY LIMITED
+- [[rel-579e118103b95adf816f8e175c9f8a86|PROCURES_FROM]] — National Indigenous Australians Agency → PROALLIED AUSTRALIA PTY LTD
+- [[rel-582ac5d0b7ce573ca036c817024c2c96|PROCURES_FROM]] — Department of Defence → NOUS GROUP PTY. LTD.
+- [[rel-5832b008e20b59f1bde406c46686641e|PROCURES_FROM]] — Fair Work Commission → ERNST & YOUNG
+- [[rel-58622aaa30645329bab522a9118ba3e4|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ARCADIA SOCIAL RESEARCH PTY LTD
+- [[rel-58ab982f66ed52eab3afa7e42a4031a1|PROCURES_FROM]] — National Indigenous Australians Agency → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-58aba3dcba745a959b0ae36f8406fb08|PROCURES_FROM]] — Department of Health, Disability and Ageing → MONASH UNIVERSITY
+- [[rel-590a62bf9e325e519c5b3b23698bcc28|PROCURES_FROM]] — Australian Securities and Investments Commission → FASTER HORSES PTY LIMITED
+- [[rel-5971287dbe045e09ab86373f8a62122c|PROCURES_FROM]] — Department of Industry, Science and Resources → NOUS GROUP PTY. LTD.
+- [[rel-59e060f13b535dbeb543dedc99868892|PROCURES_FROM]] — Office of the Director of Public Prosecutions → GRIFFIN LEGAL PTY LIMITED
+- [[rel-59e18b93b63d556b8d1c88f9ca82eb63|PROCURES_FROM]] — Australian Criminal Intelligence Commission → ORIMA RESEARCH PTY LTD
+- [[rel-5a353bcddac6545792be36a8f5290072|PROCURES_FROM]] — Department of Parliamentary Services → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-5abfa2b0100b550f851ba717170e934b|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → TSA RILEY PTY LTD
+- [[rel-5ad7df62e7985c00ac2a00b2fe20dc24|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → NOUS GROUP PTY. LTD.
+- [[rel-5b144809034d5fb9873818924114e8d9|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → CIVAS (NSW) PTY LTD
+- [[rel-5b6df7e4286f5aa285850c282ae8a067|PROCURES_FROM]] — Australian Taxation Office → The Trustee for KM UNIT TRUST
+- [[rel-5b7ed839229154e5a93d992170d528a1|PROCURES_FROM]] — Department of the Treasury → FYUSION ASIA PACIFIC PTY LTD
+- [[rel-5bab1914f70f5cfba829fc4e0b2ef23d|PROCURES_FROM]] — Department of Defence → KPMG
+- [[rel-5c35af1e2bd850f3a7159246ee6718b8|PROCURES_FROM]] — Department of Health, Disability and Ageing → ERNST & YOUNG
+- [[rel-5c3fd6c98eb15675a48b8adda25601b1|PROCURES_FROM]] — Defence and Veterans' Service Commission → SCYNE ADVISORY PTY LTD
+- [[rel-5c93c40b302c5aa987279d4fc8ef348e|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-5cab02da63cb5ca6bca64cc528f983ac|PROCURES_FROM]] — Australian Taxation Office → KPMG
+- [[rel-5ce462c8fbef5798a69e301e6d47447b|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → PRESTON ROWE PATERSON SYDNEY PTY LIMITED
+- [[rel-5ce87cf59d42512693203fbc810af3c4|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-5cfac97a29b3509d842b9e73d8704e1d|PROCURES_FROM]] — Department of Health, Disability and Ageing → ALLEN AND CLARKE CONSULTING PTY LTD
+- [[rel-5d120f3d847f5533988a97c543deff16|PROCURES_FROM]] — Australian National Audit Office → 4D INVESTMENTS PTY LIMITED & BUJARI PTY LTD & GUTHRIE & LEE (AUSTRALIA) PTY. LTD. & KNJG PTY LTD & MSOW PTY LTD & ROSEKIRK PTY LTD & R.C SCOTT & TGRA PTY LTD
+- [[rel-5d293468090155f39e4eb1cbbca5f7d9|PROCURES_FROM]] — Department of Defence → The Trustee for Dandolo Partners Unit Trust
+- [[rel-5d451d9f2520520eacd343e1c6583e48|PROCURES_FROM]] — Sport Integrity Australia → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-5d4e20d2924a58dfb35e5c31130059c6|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → DELOITTE TOUCHE TOHMATSU
+- [[rel-5d64d2072d285b1ba4c31a66e927664d|PROCURES_FROM]] — Australian Human Rights Commission → Yardstick Advisory Pty Limited
+- [[rel-5d670801c9db5fee8ca19a9da7058205|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-5db46501c90653b4944ccb0cdb1cc68c|PROCURES_FROM]] — Department of Health, Disability and Ageing → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-5dbb659a326d595f9c79acfecc8f7791|PROCURES_FROM]] — Australian Taxation Office → HKA GLOBAL PTY LTD
+- [[rel-5dfb70390c9a507eb350e118b9870aa6|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → THE MARSDEN JACOB UNIT TRUST
+- [[rel-5e04ea9ca63755c584ff94205a15007d|PROCURES_FROM]] — Department of Health, Disability and Ageing → ALLEN AND CLARKE CONSULTING PTY LTD
+- [[rel-5e5cbb6b496e58d7acbef4b3d77ebcf6|PROCURES_FROM]] — Australian Electoral Commission → PUBLICIS SAPIENT AUSTRALIA PTY LTD
+- [[rel-5e60f51b9ca45559b566ef840f253f91|PROCURES_FROM]] — Aged Care Quality and Safety Commission → TAYLOR FRY PTY LTD
+- [[rel-5e9628e420bc5a99a2a8b5037899b7c7|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → CLEAR HORIZON CONSULTING PTY. LTD.
+- [[rel-5f0d0eabf6215a9eb3d9bfac781578d7|PROCURES_FROM]] — Department of Health, Disability and Ageing → ACIL ALLEN PTY LIMITED
+- [[rel-5f45d3e5d8f15825aa14b054d4e07637|PROCURES_FROM]] — Department of Health, Disability and Ageing → EMBER ADVISORS PTY LTD
+- [[rel-5f6a00dae1025c76b08e70a776d1cce5|PROCURES_FROM]] — Department of Health, Disability and Ageing → SENTENTIA CONSULTING PTY LTD
+- [[rel-603ea497832156429b0b903ab6ad539f|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ALLUVIUM CONSULTING PTY LTD
+- [[rel-60926ef71c685925acc25912fd1dafeb|PROCURES_FROM]] — Bureau of Meteorology → Agilient Pty Limited
+- [[rel-60a81c9ab3e65533a9b9c3b10019657b|PROCURES_FROM]] — Department of Health, Disability and Ageing → SENTENTIA CONSULTING PTY LTD
+- [[rel-60da3f28f62558bd8f9c388ec969dbdd|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → BEVINGTON CONSULTING PTY. LTD.
+- [[rel-618faa2cb85353d8a80e9d051c2ea1ee|PROCURES_FROM]] — Australian Taxation Office → CENTIUM PTY LTD
+- [[rel-61beb544368d5662b61e3f0f07f630fb|PROCURES_FROM]] — Australian Submarine Agency → ARTEMIS PARTNERS PTY LTD
+- [[rel-62193b2888ba5770bfd58b9dfd2ce411|PROCURES_FROM]] — Department of Finance → ICA PARTNERS PTY LTD
+- [[rel-62452d4f414d585f8869877e56c752db|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ALLUVIUM CONSULTING PTY LTD
+- [[rel-626553f340095a63bbf150036d964325|PROCURES_FROM]] — Department of Home Affairs → NOUS GROUP PTY. LTD.
+- [[rel-6272ff036c5153e4a24ba78fb0ec0553|PROCURES_FROM]] — Australian Transport Safety Bureau → CLAYTON UTZ
+- [[rel-628783ff34ff5adbacf4f0149de3a0ec|PROCURES_FROM]] — Australian Institute of Criminology → AUSTRALIAN NATIONAL UNIVERSITY
+- [[rel-62b4d1cf90e4548d92d902b68c545634|PROCURES_FROM]] — Department of Veterans' Affairs → AUXIOM PTY LTD
+- [[rel-63334932b7b5555f9a6ffc6118614d8c|PROCURES_FROM]] — Department of Health, Disability and Ageing → SENTENTIA CONSULTING PTY LTD
+- [[rel-63f5b36e630f5860910ee1f60eb4fd47|PROCURES_FROM]] — Department of Health, Disability and Ageing → ERNST & YOUNG
+- [[rel-640b3a3d2c685c8dafcda9a232d53403|PROCURES_FROM]] — Australian Digital Health Agency → DELOITTE TOUCHE TOHMATSU
+- [[rel-6412f5dcc60c5f63bda5ca76aeb986b2|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → Yardstick Advisory Pty Limited
+- [[rel-6450a1eaa21f534a87bd7fec83d32c17|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → Callida Pty Ltd
+- [[rel-6470320dc72e54e598639b2f94295a84|PROCURES_FROM]] — Australian Prudential Regulation Authority → PROTIVITI PTY LIMITED
+- [[rel-648bbdea9c1e50f89c70b4e3a5303d18|PROCURES_FROM]] — Australian Skills Quality Authority (National Vocational Education and Training Regulator) → SCYNE ADVISORY PTY LTD
+- [[rel-650561221b605870b2f84aaec24399ba|PROCURES_FROM]] — Independent Health and Aged Care Pricing Authority → SCYNE ADVISORY PTY LTD
+- [[rel-6505f6db9f265fab967f918c704cf3c4|PROCURES_FROM]] — Department of Foreign Affairs and Trade → STRATEGIC DEVELOPMENT GROUP PTY LTD
+- [[rel-6593ee4ae5475e5c990ebd66ea43839a|PROCURES_FROM]] — Department of Health, Disability and Ageing → MONASH UNIVERSITY
+- [[rel-65eeefe778ba5afca0c532b77bd9edc2|PROCURES_FROM]] — Department of Health, Disability and Ageing → CORDELTA PTY. LTD.
+- [[rel-6612baafc0d05875b013bcc69611ed7d|PROCURES_FROM]] — Department of Veterans' Affairs → EMBER ADVISORS PTY LTD
+- [[rel-665740eb721557ea99b445465a20966e|PROCURES_FROM]] — Australian Electoral Commission → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-669eabcc84835228b963087cc0ac043f|PROCURES_FROM]] — Australian Centre for International Agricultural Research → TERRACE SERVICES PTY LTD
+- [[rel-6730a5d94e495c148cef8829fccfc49b|PROCURES_FROM]] — Department of Health, Disability and Ageing → ALLEN AND CLARKE CONSULTING PTY LTD
+- [[rel-67b65095be805bcc8eafc53df67d9e5e|PROCURES_FROM]] — Department of Defence → CORAS SOLUTIONS PTY. LTD.
+- [[rel-6826f4b26c5e5751b3b2f2d97968e77d|PROCURES_FROM]] — National Anti-Corruption Commission → Australian Survey Research Group Pty Ltd
+- [[rel-688a505fbc06566b965bde6299028221|PROCURES_FROM]] — Department of Industry, Science and Resources → SYSTEMS PLANNING AND ANALYSIS, AUSTRALIA PTY LTD
+- [[rel-6922d27d18fc59d790b09feb24a835c4|PROCURES_FROM]] — Attorney-General's Department → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-693e022443ff5ae4926c9427cda4af23|PROCURES_FROM]] — Australian Fisheries Management Authority → HOLAN GROUP PTY LTD
+- [[rel-695552c051355dfcab4d95dfb1178980|PROCURES_FROM]] — Department of Foreign Affairs and Trade → KPMG
+- [[rel-69728db670905be1ba0c4fe6f9fe7a89|PROCURES_FROM]] — Department of Education → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-6981f889445e51bcad3cd3767929f95c|PROCURES_FROM]] — Department of Defence → CHARTERPOINT PTY LTD
+- [[rel-699a77ba19745d858241efc18d7e3003|PROCURES_FROM]] — National Indigenous Australians Agency → BDO SERVICES PTY LTD
+- [[rel-69d9fef4f10c575c96f5d3e9bc2929d2|PROCURES_FROM]] — Department of Health, Disability and Ageing → ERNST & YOUNG
+- [[rel-69f01c8775a35fda85bcca62fd1ec252|PROCURES_FROM]] — National Archives of Australia → ARTD PTY. LTD.
+- [[rel-6a98c3b3397f59b4982f0196b982e582|PROCURES_FROM]] — Australian Research Council → SCYNE ADVISORY PTY LTD
+- [[rel-6aecd576040e5afca6bbdc811d875db8|PROCURES_FROM]] — Australian Taxation Office → CIVAS (NSW) PTY LTD
+- [[rel-6af9feff96835ae7a447d3176cd8f36c|PROCURES_FROM]] — Department of the Treasury → THE UNIVERSITY OF QUEENSLAND
+- [[rel-6b1344f0ca0e570cb6ff2430f8b59b4e|PROCURES_FROM]] — Department of Health, Disability and Ageing → AHA PTY LTD
+- [[rel-6b2a18a0066651d5bb07275d82ef0cb1|PROCURES_FROM]] — Department of Health, Disability and Ageing → MINTERELLISON CONSULTING PTY LIMITED
+- [[rel-6b7290e8c45c55c2a4aa441c51a30394|PROCURES_FROM]] — Department of Industry, Science and Resources → SENTENTIA CONSULTING PTY LTD
+- [[rel-6b784b63bf9e52feaba50a5238f0c465|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ORIMA RESEARCH PTY LTD
+- [[rel-6b7c2b349f9658ca886eb94ddbb2ded5|PROCURES_FROM]] — Australian Centre for International Agricultural Research → INTEGRITY PARTNERS AUSTRALIA PTY LTD
+- [[rel-6bbf297034185989ae8a00456a1f9ab8|PROCURES_FROM]] — Australian Competition and Consumer Commission → FRONTIER ECONOMICS PTY LTD
+- [[rel-6bc99c9cf9555b6992c149e4ee3fde0b|PROCURES_FROM]] — Department of Foreign Affairs and Trade → KPMG
+- [[rel-6bdef24209be5e9d825250fc9a41e9ed|PROCURES_FROM]] — Department of Health, Disability and Ageing → MONASH UNIVERSITY
+- [[rel-6c3016950dcf510b88f68be181b27a1c|PROCURES_FROM]] — Department of the Treasury → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-6c3514c4ef3d52879174ca13a6646354|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → SAPERE RESEARCH GROUP LIMITED
+- [[rel-6c4f098d8a8d5238bc71efcdb1100372|PROCURES_FROM]] — Australian Energy Regulator → PROCUREMENT PROFESSIONALS PTY LTD
+- [[rel-6c9aa30a75b7506a8d5c242c801cd0b9|PROCURES_FROM]] — Professional Services Review → HBA CONSULTING PTY LTD
+- [[rel-6cb08bcc3a1856cfb32248526e80ba5f|PROCURES_FROM]] — Department of Health, Disability and Ageing → ERNST & YOUNG
+- [[rel-6cb5b8fca2bb5f21b5b68187efa71eda|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → Procure Group Pty Ltd
+- [[rel-6d410326d1f25e34869126df49b13b8f|PROCURES_FROM]] — Australian Taxation Office → The Trustee for The Leeson Family Trust
+- [[rel-6d650aac03d25d89b09a10541c668d07|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → LEADENHALL VALUATION SERVICES PTY LTD
+- [[rel-6d934fa39ebe527dbb3e432ebfad181e|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → TAILORED HR SOLUTIONS PTY LTD
+- [[rel-6daf285a32a85433a6d25827565ec990|PROCURES_FROM]] — Safe Work Australia → ERNST & YOUNG
+- [[rel-6ddef889f8b75a91a423000df75c24e9|PROCURES_FROM]] — Australian Trade and Investment Commission (Austrade) → CBRE VALUATIONS PTY LIMITED
+- [[rel-6dedbfc7484c54e5bc4a9124a511de41|PROCURES_FROM]] — Safe Work Australia → PROTIVITI PTY LIMITED
+- [[rel-6dffdf80eaff587eaef553df07cbbc1f|PROCURES_FROM]] — Department of Employment and Workplace Relations → The Trustee for Coolamon Advisors Unit Trust
+- [[rel-6ef31f113dd05bd7904421e21d05def8|PROCURES_FROM]] — Department of Employment and Workplace Relations → DEPARTMENT OF THE TREASURY
+- [[rel-6f4e10b919a35611a942b0a876e81dbd|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-6f86cb6402b3560183808e4aaf2a535c|PROCURES_FROM]] — Department of the Treasury → TAILORED HR SOLUTIONS PTY LTD
+- [[rel-6fc1272872ac50948fb74593dd5c265c|PROCURES_FROM]] — Department of Home Affairs → JONES LANG LASALLE ADVISORY SERVICES PTY LIMITED
+- [[rel-6ff0b68f37a15587a0b7fb597b07641c|PROCURES_FROM]] — Department of Foreign Affairs and Trade → ERNST & YOUNG
+- [[rel-704d2fe0ddce5fe8a6b8802e7f6e12dd|PROCURES_FROM]] — Department of Industry, Science and Resources → ERNST & YOUNG
+- [[rel-7066fcee53435af386ae6fbd6ae1fb21|PROCURES_FROM]] — Australian Competition and Consumer Commission → ORIMA RESEARCH PTY LTD
+- [[rel-708f91d9e11656dbb93c11d2d2ba5019|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → DEPARTMENT OF THE TREASURY
+- [[rel-7095133d64d2517d92ebc89bc4f9897c|PROCURES_FROM]] — Australian Securities and Investments Commission → SEC NEWGATE PTY LIMITED
+- [[rel-713c35a4e4c55996a475f2d96b1e9635|PROCURES_FROM]] — Australian Centre for Disease Control → PROJECT MANAGEMENT PARTNERS PTY LIMITED
+- [[rel-7143a5e0ea255845a2395691ae1bb404|PROCURES_FROM]] — Services Australia → DELOITTE TOUCHE TOHMATSU
+- [[rel-727c2007d3b458aa8c4fa00c877fb8fc|PROCURES_FROM]] — Australian Fisheries Management Authority → NEOTERIC CONSULTING PTY LTD
+- [[rel-728e3544f72153839b06464682200d41|PROCURES_FROM]] — Department of Finance → DELOITTE TOUCHE TOHMATSU
+- [[rel-72b40ba5b9345ae29c3bd401806f3be0|PROCURES_FROM]] — Department of Health, Disability and Ageing → UNIVERSITY OF TECHNOLOGY SYDNEY
+- [[rel-72b6e4ed03445964b8bfac3e83396b66|PROCURES_FROM]] — Department of the Treasury → SYSTEMS PLANNING AND ANALYSIS, AUSTRALIA PTY LTD
+- [[rel-7318d52a0ea25169bac0c93c64780311|PROCURES_FROM]] — Department of Parliamentary Services → KPMG
+- [[rel-7368675fdc865881860ed7e4080c6218|PROCURES_FROM]] — Department of Defence → Providence Consulting Group Pty Ltd
+- [[rel-737e4a0c32685a89a84610d489caa238|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE UNIVERSITY OF WOLLONGONG
+- [[rel-7393e2a23f3c523f842bae9c2c168b50|PROCURES_FROM]] — Department of Health, Disability and Ageing → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-73947e6a604c5d01adda22f0cc8d2af8|PROCURES_FROM]] — Australian Taxation Office → SAPERE RESEARCH GROUP LIMITED
+- [[rel-7420e509fc36523d9c5f2ae9ad7d93db|PROCURES_FROM]] — Aged Care Quality and Safety Commission → ERNST & YOUNG
+- [[rel-74937458fd4a5b1d9252e9f5dbbfaa6f|PROCURES_FROM]] — National Emergency Management Agency → ERNST & YOUNG
+- [[rel-752a2941a3d75c579ea35088ae00a4b3|PROCURES_FROM]] — Administrative Review Tribunal → SCYNE ADVISORY PTY LTD
+- [[rel-75353c702359583e805b55544895d110|PROCURES_FROM]] — Australian Digital Health Agency → AXIOM ASSOCIATES (AUST) PTY LTD
+- [[rel-753ce275d40f5c109852041a3118facb|PROCURES_FROM]] — National Blood Authority → Aspex Consulting Pty. Ltd.
+- [[rel-755109ccdb2057e3b9b45dbc962cc0ea|PROCURES_FROM]] — Department of Education → DEPARTMENT OF THE TREASURY
+- [[rel-7595261b19b85f65a1272dd65964fb61|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → PROCUREMENT PROFESSIONALS PTY LTD
+- [[rel-75cb4e6cf7815b89be5c78a121829f1e|PROCURES_FROM]] — Australian Securities and Investments Commission → TOWERS WATSON AUSTRALIA PTY LTD
+- [[rel-763fb8399e11573083b8cf6c58ee4d85|PROCURES_FROM]] — Office of the Fair Work Ombudsman → DEPARTMENT OF THE TREASURY
+- [[rel-76892ad5e9605e519a4ebeaed819c30a|PROCURES_FROM]] — National Emergency Management Agency → The Trustee for KM UNIT TRUST
+- [[rel-76d60a6ff08c51a99f7a5e3b5cc0c22d|PROCURES_FROM]] — Australian Financial Security Authority → SENTENTIA CONSULTING PTY LTD
+- [[rel-781925b692515fb09077be9966fe9072|PROCURES_FROM]] — Department of the Prime Minister and Cabinet → SYNERGY GROUP AUSTRALIA PTY LTD
+- [[rel-78786f3db32e55339708333707e7ac66|PROCURES_FROM]] — Climate Change Authority → ERNST & YOUNG
+- [[rel-788d88690aee588cb7e80eae9948e8be|PROCURES_FROM]] — National Indigenous Australians Agency → The Trustee for KM UNIT TRUST
+- [[rel-793daf07bbd25eecb57767ed06f4a468|PROCURES_FROM]] — Australian Transaction Reports and Analysis Centre (AUSTRAC) → GRIFFIN LEGAL PTY LIMITED
+- [[rel-794caed85ea356edb35206b77f2b9b85|PROCURES_FROM]] — Department of Health, Disability and Ageing → ERNST & YOUNG
+- [[rel-794dd6303ee15305b2ccf6b140da753a|PROCURES_FROM]] — Department of Employment and Workplace Relations → TAYLOR FRY PTY LTD
+- [[rel-79976eb097005733abfddb4b8348bbac|PROCURES_FROM]] — Department of Defence → CE WILKINSON & AS WHITE & OTHERS
+- [[rel-79cec5dbc6735cdd925c8b79da793590|PROCURES_FROM]] — Australian Transaction Reports and Analysis Centre (AUSTRAC) → MACQUARIE UNIVERSITY
+- [[rel-7ab593727f1752a4925cff064391839b|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → MCKINSEY PACIFIC RIM, INC.
+- [[rel-7adb67bb373458a39b068d6e130b8736|PROCURES_FROM]] — Department of Defence → PROMINENCE PTY. LTD.
+- [[rel-7b0ad9b2fa4a50ffb38fe722defe2ea9|PROCURES_FROM]] — Department of Health, Disability and Ageing → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-7b35ccb622dc511d87a11e3a11879514|PROCURES_FROM]] — Australian Securities and Investments Commission → SENTENTIA CONSULTING PTY LTD
+- [[rel-7b52d649c26a5954925a71cddb69372d|PROCURES_FROM]] — Department of Education → Leslie VP Trust & Others
+- [[rel-7b8c41b260ed56e48b199e953326438c|PROCURES_FROM]] — Australian Electoral Commission → SCYNE ADVISORY PTY LTD
+- [[rel-7c1760daa4ab596eaa104e914a2c8042|PROCURES_FROM]] — Department of Health, Disability and Ageing → PROSCI PTY LTD
+- [[rel-7c339f6332bf56ca849c823198eed84b|PROCURES_FROM]] — Department of Employment and Workplace Relations → HBA CONSULTING PTY LTD
+- [[rel-7c656cf0f5915470b4e00760e07d8dea|PROCURES_FROM]] — Safe Work Australia → MONASH UNIVERSITY
+- [[rel-7cc95cf57e945c5aa5694e7b6a68069b|PROCURES_FROM]] — Office of the Inspector-General of Intelligence and Security → Yardstick Advisory Pty Limited
+- [[rel-7d2bc40d54675da69aa667e37373d884|PROCURES_FROM]] — Department of Veterans' Affairs → THINKPLACE OPCO PTY LTD
+- [[rel-7e44bcf13c5a52db86efed1a8404f79f|PROCURES_FROM]] — Services Australia → SENTENTIA CONSULTING PTY LTD
+- [[rel-7e5ad0a2cb305e88b50bab1f006ad39b|PROCURES_FROM]] — Department of Veterans' Affairs → TRADEAID PTY. LTD.
+- [[rel-7e67619986b85505b1358723a729a187|PROCURES_FROM]] — Office of the Inspector-General of Aged Care → The Trustee for HQC Trust
+- [[rel-7e89516e4d495308a6470863207fe293|PROCURES_FROM]] — Department of Defence → ERNST & YOUNG
+- [[rel-7ee6e220f51e53229e5a72c2f09a339c|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → AITHER PTY LTD
+- [[rel-7f031dd6d30e5132a8618ac764408e08|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-7f04a0a6a57c503d88804647fcb386e4|PROCURES_FROM]] — Department of Defence → KPMG
+- [[rel-7f1fa07bdbf55d7dbdeaf778020eadc5|PROCURES_FROM]] — Department of Home Affairs → The Trustee for Coolamon Advisors Unit Trust
+- [[rel-7f499897e1dd5342aa26b019492b9585|PROCURES_FROM]] — Department of Employment and Workplace Relations → ERNST & YOUNG
+- [[rel-7f7afbbc56bb5bea8f42a53f3fc11693|PROCURES_FROM]] — Department of Education → NOUS GROUP PTY. LTD.
+- [[rel-7fac031d230c5775bc60490fdd6a5169|PROCURES_FROM]] — Department of Social Services → TAYLOR FRY PTY LTD
+- [[rel-7ff7a0a0a5ce5549acb5d785cb80f822|PROCURES_FROM]] — Department of Veterans' Affairs → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-80be90346c9157a8862cf4c629378e41|PROCURES_FROM]] — Department of Health, Disability and Ageing → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-81e5a58225135ae2b3628beb2419f5ea|PROCURES_FROM]] — National Health Funding Body → SCYNE ADVISORY PTY LTD
+- [[rel-82560ad24ccd5bdf82eda47245f0c343|PROCURES_FROM]] — Australian Financial Security Authority → ACUMENTIS PTY LTD
+- [[rel-82717d926acf5d9b90ae9cc0f94a2980|PROCURES_FROM]] — Department of Industry, Science and Resources → KPMG
+- [[rel-827d21eb22ea5f7886b54916a38d0b35|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → BDO SERVICES PTY LTD
+- [[rel-82b6b859575a5174896276ad328afb8d|PROCURES_FROM]] — Department of Health, Disability and Ageing → KPMG
+- [[rel-8352b29fde4c50218f77ebcc703e643d|PROCURES_FROM]] — Great Barrier Reef Marine Park Authority → Callida Pty Ltd
+- [[rel-839b43a316f3534fb0d8dbd79172ce59|PROCURES_FROM]] — Department of Foreign Affairs and Trade → SCYNE ADVISORY PTY LTD
+- [[rel-83bd6b9f4bed5e078971a30797aeaf6c|PROCURES_FROM]] — Department of Health, Disability and Ageing → SENTENTIA CONSULTING PTY LTD
+- [[rel-83d7c0abacda5eff8e247444dbf3aed6|PROCURES_FROM]] — Department of Finance → Callida Pty Ltd
+- [[rel-849396f3df2c5ffe96130bcaf95cfdf8|PROCURES_FROM]] — National Archives of Australia → TANNER JAMES MANAGEMENT CONSULTANTS PTY. LTD.
+- [[rel-84de8c8a8b2150adb51450c821b799b6|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → Callida Pty Ltd
+- [[rel-84f1ad3d660253449e1c4df4dc9c7317|PROCURES_FROM]] — Department of Veterans' Affairs → GRIFFIN LEGAL PTY LIMITED
+- [[rel-84f894540ffd5e70a42bf8b1d71a94c3|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → NOUS GROUP PTY. LTD.
+- [[rel-8508cf7d6b5057e68d3740bb58e688db|PROCURES_FROM]] — Department of Foreign Affairs and Trade → DELOITTE TOUCHE TOHMATSU
+- [[rel-850c6f84b0f455d2ab8c94c62f3edb9b|PROCURES_FROM]] — Department of Veterans' Affairs → SENTENTIA CONSULTING PTY LTD
+- [[rel-85506e2f746a54e3ae3731c6607127fd|PROCURES_FROM]] — Australian Communications and Media Authority → CBRE VALUATIONS PTY LIMITED
+- [[rel-8590f59fdd6d558d85c33a00dda0d141|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → Callida Pty Ltd
+- [[rel-8598ae9352855313869a23ea3221b801|PROCURES_FROM]] — Australian Competition and Consumer Commission → KPMG
+- [[rel-85cd59506c59568aac554b6cbb0f2a04|PROCURES_FROM]] — Department of Foreign Affairs and Trade → The Trustee for Anstie Trust
+- [[rel-869e0a0786a05cae8a288eab93bd26e4|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-8713cc117d80507084ce4c3d10dcffe2|PROCURES_FROM]] — Department of Defence → CE WILKINSON & AS WHITE & OTHERS
+- [[rel-875462fe2a135d77a9cea74239b4e280|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → GHD PTY LTD
+- [[rel-87a6160104285d729a38c15940cc5c42|PROCURES_FROM]] — Aged Care Quality and Safety Commission → CE WILKINSON & AS WHITE & OTHERS
+- [[rel-87abf25a9c0f50f481cacd61f77f5212|PROCURES_FROM]] — Department of Industry, Science and Resources → 1 AND ONE PTY LTD
+- [[rel-87c663a2a8e05ec48f96f25bfff4a093|PROCURES_FROM]] — Australian Energy Regulator → Oakley Greenwood Pty Ltd
+- [[rel-87d839a830835252b89568f640a13abc|PROCURES_FROM]] — Department of Veterans' Affairs → UNIVERSITY OF NEW SOUTH WALES
+- [[rel-87f4cebab8e45c07899a9f6fd9d89579|PROCURES_FROM]] — Australian Securities and Investments Commission → DELOITTE TOUCHE TOHMATSU
+- [[rel-883b40fe53c851099ef0633abfb75cc8|PROCURES_FROM]] — Administrative Review Tribunal → INTEGRITY PARTNERS AUSTRALIA PTY LTD
+- [[rel-883ecdaf51e057f2aa39e29aef775aa1|PROCURES_FROM]] — Department of the Prime Minister and Cabinet → MCKINSEY PACIFIC RIM, INC.
+- [[rel-8928c011d6b95c9caf059955a2265526|PROCURES_FROM]] — Department of Health, Disability and Ageing → ARTD PTY. LTD.
+- [[rel-89a80ebf52075531a7417790a2a87035|PROCURES_FROM]] — Export Finance Australia (EFA) → MACQUARIE CAPITAL (AUSTRALIA) LIMITED
+- [[rel-89e247e59af6521c9d1419a87ef7ceb4|PROCURES_FROM]] — Australian Taxation Office → CIVAS (NSW) PTY LTD
+- [[rel-8a0e3fa8c7f95002850b4fe155a1fe13|PROCURES_FROM]] — Australian Submarine Agency → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-8a4574340d5d561d9d573ed87f38a14d|PROCURES_FROM]] — Department of Defence → SYNERGY GROUP OPCO PTY LTD
+- [[rel-8a4d3788ee345bc9a21fefb82eae5433|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → Callida Pty Ltd
+- [[rel-8a56a4cd214d55ad8faae1349fe54100|PROCURES_FROM]] — Department of the Prime Minister and Cabinet → ARTD PTY. LTD.
+- [[rel-8a8fa74d72c35ffc900eb37f55a23c0f|PROCURES_FROM]] — Department of Health, Disability and Ageing → Providence Consulting Group Pty Ltd
+- [[rel-8ae6216411e75c2980157eceb2b3b280|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → NOUS GROUP PTY. LTD.
+- [[rel-8aeac447e6a2563381e3d63ad0c43aac|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-8b01b1fb739657a9984b48d6d4495d0f|PROCURES_FROM]] — Department of Industry, Science and Resources → AUXIOM PTY LTD
+- [[rel-8b5cc19a385a53c78eded6609be24b48|PROCURES_FROM]] — Australian Federal Police → SYNERGY GROUP AUSTRALIA PTY LTD
+- [[rel-8b8e30ccc2cb57478eeb661d8c0b55f7|PROCURES_FROM]] — Department of Defence → PROTIVITI PTY LIMITED
+- [[rel-8bd1b612c49d569b97cc0662e6974795|PROCURES_FROM]] — Department of Industry, Science and Resources → KPMG
+- [[rel-8bf20f177f9d5c769778fc35d98c0f38|PROCURES_FROM]] — Australian National Audit Office → THINKPLACE OPCO PTY LTD
+- [[rel-8c3aa3518647591fbabc6e4667c8e641|PROCURES_FROM]] — Department of Industry, Science and Resources → ICENI GROUP PTY LTD
+- [[rel-8c54637c96595ec394cdb3e6b318f590|PROCURES_FROM]] — Department of Foreign Affairs and Trade → ERNST & YOUNG
+- [[rel-8c5570d19e4e5b19b6384fa52dd5e4cc|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-8c6d036b21755d26b58f6242bf4ef52d|PROCURES_FROM]] — Cancer Australia → DELOITTE TOUCHE TOHMATSU
+- [[rel-8c82727e87ce53589b31f211fd1546f2|PROCURES_FROM]] — Department of Health, Disability and Ageing → ARTD PTY. LTD.
+- [[rel-8cd936c2b68d5cb2a01f3979e832b32c|PROCURES_FROM]] — Australian Prudential Regulation Authority → BENDELTA PTY LTD
+- [[rel-8d13fdc618c55c728851d582e317a251|PROCURES_FROM]] — Department of the Treasury → ORIMA RESEARCH PTY LTD
+- [[rel-8d288364526250aeb18600e5a13eef81|PROCURES_FROM]] — Australian Institute of Family Studies → TMS CONSULTING
+- [[rel-8d32ce0558a45401a4471047a182917a|PROCURES_FROM]] — Department of Industry, Science and Resources → ICENI GROUP PTY LTD
+- [[rel-8d501568251351d3b0796a16ad563266|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → SYNERGY GROUP AUSTRALIA PTY LTD
+- [[rel-8e3ed3cb0bd25e5e97a977414aa545a4|PROCURES_FROM]] — Department of Industry, Science and Resources → NOETIC SOLUTIONS PTY LIMITED
+- [[rel-8e8a2c85e9365c96bd1c8b93a2dd2965|PROCURES_FROM]] — Department of Finance → Callida Pty Ltd
+- [[rel-8ec81779aea45da89da5d4556e541661|PROCURES_FROM]] — Department of Health, Disability and Ageing → KPMG
+- [[rel-8f330703206953a8b724912a43927c21|PROCURES_FROM]] — Department of Education → PROCUREMENT PROFESSIONALS PTY LTD
+- [[rel-8f415be5e2a95fc38a969d3377c727e9|PROCURES_FROM]] — Australian Securities and Investments Commission → KPMG
+- [[rel-8f46d70026c25479b7d1efeb90813a47|PROCURES_FROM]] — Department of Defence → N.A ACKROYD & Others
+- [[rel-8fc94012e37d53b0a687519f9139e638|PROCURES_FROM]] — Australian Transaction Reports and Analysis Centre (AUSTRAC) → GRANT THORNTON AUSTRALIA LIMITED
+- [[rel-902f0de8e751500ea06937c102db794a|PROCURES_FROM]] — Department of Veterans' Affairs → Procure Group Pty Ltd
+- [[rel-9035c7a597c357de9157398b2a6c15ba|PROCURES_FROM]] — Department of Industry, Science and Resources → FLAGSTAFF PARTNERS PTY LTD
+- [[rel-904c1de3152058a4891df291440cae7f|PROCURES_FROM]] — Department of Industry, Science and Resources → DELOITTE TOUCHE TOHMATSU
+- [[rel-906e427e5a1b5d0b83eb8ef5b6bd64d9|PROCURES_FROM]] — Department of Health, Disability and Ageing → ORIMA RESEARCH PTY LTD
+- [[rel-90af4948a2225644884d9c90568fc129|PROCURES_FROM]] — High Speed Rail Authority → CE WILKINSON & AS WHITE & OTHERS
+- [[rel-90df3edf708159fcae2114185afc1e4f|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → THE MARSDEN JACOB UNIT TRUST
+- [[rel-90e200430df25eeeb3bb3e6c7df0155c|PROCURES_FROM]] — Australian Transport Safety Bureau → PUZZLE PARTNERS CONSULTING PTY LIMITED
+- [[rel-90e5c2b7530859d2a092f2a160d70abe|PROCURES_FROM]] — Department of Defence → KPMG
+- [[rel-90fcf8795bff539798cfa6a4a5366a8d|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → The Trustee for SYNERGIES ECONOMIC CONSULTING UNIT TRUST
+- [[rel-910b2abb5a5e5bf3b6bdf42a50c57b62|PROCURES_FROM]] — Department of Health, Disability and Ageing → BEACON STRATEGIES PTY LTD
+- [[rel-911c70b68c5350a08c914bd66c28a94a|PROCURES_FROM]] — Department of Health, Disability and Ageing → TAYLOR FRY PTY LTD
+- [[rel-91a1f95e87695b4ba62d3d4348b5e306|PROCURES_FROM]] — Australian Financial Security Authority → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-91f4c2b20b9c5368b878827eaa5ed87e|PROCURES_FROM]] — Aged Care Quality and Safety Commission → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-9206e032d8095fa3bbcf3e93b6f1bb6c|PROCURES_FROM]] — Australian Taxation Office → The Trustee for KM UNIT TRUST
+- [[rel-924e3104693a54d894a3fae633507da1|PROCURES_FROM]] — Climate Change Authority → TAILORED HR SOLUTIONS PTY LTD
+- [[rel-925cb3d1f1d25e7c957680fb697c936e|PROCURES_FROM]] — Sport Integrity Australia → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-92621b12b4465e61852a2f8254d12e59|PROCURES_FROM]] — Department of Finance → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-92cb7bddb2875714ad210929bb54976a|PROCURES_FROM]] — Australian Competition and Consumer Commission → ACIL ALLEN PTY LIMITED
+- [[rel-92d8fd7f9d265d95bc875454874ff482|PROCURES_FROM]] — Department of the Treasury → The Trustee for KM UNIT TRUST
+- [[rel-936ea03a062a51a29b36d2c6fb4a88e6|PROCURES_FROM]] — Department of Health, Disability and Ageing → UNIVERSITY OF NEW SOUTH WALES
+- [[rel-938769e31afa51a6becd83e2e85d8cc1|PROCURES_FROM]] — Australian Competition and Consumer Commission → BASTION INSIGHTS PTY LTD
+- [[rel-93e4417d43555303a78c0ead0fbcdc79|PROCURES_FROM]] — National Emergency Management Agency → DEPARTMENT OF THE TREASURY
+- [[rel-94a03552d6e1561393732f2e213fb96b|PROCURES_FROM]] — Services Australia → NGAMURU ADVISORY PTY LTD
+- [[rel-94ab86d377b45395a88d2a416b7e87ad|PROCURES_FROM]] — Bureau of Meteorology → VALQUIP CONSULTING PTY LTD
+- [[rel-94ac5d193b2b59a6aacc5d6a4dcd826e|PROCURES_FROM]] — Department of Health, Disability and Ageing → LEEPER, GEOFFREY
+- [[rel-94ba0082e77b59088e41ac3080e86845|PROCURES_FROM]] — Department of Employment and Workplace Relations → The Trustee for KM UNIT TRUST
+- [[rel-94d911527eab58c2b57d864323f87838|PROCURES_FROM]] — Department of Industry, Science and Resources → DELOITTE TOUCHE TOHMATSU
+- [[rel-955290b43f1e51a7a37def1720ed8dd3|PROCURES_FROM]] — Department of Education → Callida Pty Ltd
+- [[rel-959623a26bef51f99e04090b3be3e7a4|PROCURES_FROM]] — Department of Industry, Science and Resources → NGAMURU ADVISORY PTY LTD
+- [[rel-95a5cb33a2135ac0b824ffc4a5f9346b|PROCURES_FROM]] — Australian Criminal Intelligence Commission → THE UNIVERSITY OF QUEENSLAND
+- [[rel-95d4ae1d3cc35916b455e3c929e4d005|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → DELOITTE TOUCHE TOHMATSU
+- [[rel-95e1ca94b9d1538b9264bf07da662a95|PROCURES_FROM]] — Department of Health, Disability and Ageing → SYSTEMS PLANNING AND ANALYSIS, AUSTRALIA PTY LTD
+- [[rel-964e775eb2dc59e5a34048e51ee4bfb6|PROCURES_FROM]] — Australian Naval Nuclear Power Safety Regulator → NOUS GROUP PTY. LTD.
+- [[rel-96917e22310f58b496dd63009e1957c9|PROCURES_FROM]] — Department of Home Affairs → GRIFFIN LEGAL PTY LIMITED
+- [[rel-98d9163820c95122ba8e1e3386031417|PROCURES_FROM]] — Department of Industry, Science and Resources → MACQUARIE CAPITAL (AUSTRALIA) LIMITED
+- [[rel-98ff8d37b58d54238404ca79c45dcd60|PROCURES_FROM]] — Services Australia → GALENT PTY LIMITED
+- [[rel-99347e43e1095240b72084a6cb3b07ba|PROCURES_FROM]] — Digital Transformation Agency → GRIFFIN LEGAL PTY LIMITED
+- [[rel-997e6bbf1d135ad6a0bda869b8f5ee7e|PROCURES_FROM]] — Department of the Treasury → KPMG
+- [[rel-999215177da456b5b03729f6f143fb5d|PROCURES_FROM]] — Department of Finance → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-99922c6dcb25579f808eeac78d878cc9|PROCURES_FROM]] — Department of Health, Disability and Ageing → KPMG
+- [[rel-99a6df0a95fe5fd2b66c45254fa2e267|PROCURES_FROM]] — Bureau of Meteorology → CAPDA PTY LTD
+- [[rel-99abb185c09f53e2aa7f9b481bbde4d1|PROCURES_FROM]] — Department of Defence → SYNERGY GROUP OPCO PTY LTD
+- [[rel-99c18fbef081521584c475bbb5ad5dc0|PROCURES_FROM]] — Department of Defence → DELOITTE TOUCHE TOHMATSU
+- [[rel-99f896f55d7d560d8fd502f378f3e3b3|PROCURES_FROM]] — Department of Health, Disability and Ageing → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-9a5fc65ee83e59d28dc30ab712e0d3d8|PROCURES_FROM]] — Department of Industry, Science and Resources → Australian Survey Research Group Pty Ltd
+- [[rel-9a6728409e095551906ba96571a9cf38|PROCURES_FROM]] — Office of the Director of Public Prosecutions → Callida Pty Ltd
+- [[rel-9a79830b222d59d382fe8c6e18758220|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → ERNST & YOUNG
+- [[rel-9a889d4f6f325120bd84dfff1a58d88d|PROCURES_FROM]] — Department of Home Affairs → GRIFFIN LEGAL PTY LIMITED
+- [[rel-9a9a8153f8425fb0a074f4e2c329734f|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → UNIVERSITY OF TECHNOLOGY SYDNEY
+- [[rel-9af402c8158854ed82940dd42e97739d|PROCURES_FROM]] — Department of Health, Disability and Ageing → SCYNE ADVISORY PTY LTD
+- [[rel-9b2454a1c98e562fbc14f4e628845ae9|PROCURES_FROM]] — Department of Education → KPMG
+- [[rel-9b9e873f90ac5ca695b17fdb77139b46|PROCURES_FROM]] — Independent Health and Aged Care Pricing Authority → DELOITTE TOUCHE TOHMATSU
+- [[rel-9bd1d392ae015d78bb0098ac3fed2a02|PROCURES_FROM]] — Department of Defence → ERNST & YOUNG
+- [[rel-9bd7cacda53a5add873580061c9edaa5|PROCURES_FROM]] — Bureau of Meteorology → UNIVERSITY OF CANBERRA
+- [[rel-9bdbef362b66588c9f2f5c88da211483|PROCURES_FROM]] — Department of Veterans' Affairs → ELEMENTAL INSIGHT PTY LTD
+- [[rel-9bfc3640e1165e83a4ac0d2905b25e7f|PROCURES_FROM]] — Department of Defence → JONES LANG LASALLE ADVISORY SERVICES PTY LIMITED
+- [[rel-9c361f85e81f5d90aac11247465e7540|PROCURES_FROM]] — Australian Communications and Media Authority → ORIMA RESEARCH PTY LTD
+- [[rel-9c3732123f26559aa272a08cdf7b1835|PROCURES_FROM]] — Department of Defence → LA TROBE UNIVERSITY
+- [[rel-9d8d5b82735b576f9110932e244d59cb|PROCURES_FROM]] — Department of Defence → GURUGUN PTY LTD
+- [[rel-9d904f9f4b82533d8dace0715a548651|PROCURES_FROM]] — Australian Submarine Agency → SYNERGY GROUP OPCO PTY LTD
+- [[rel-9d9602f71221587ba1ef09f6a84fddfc|PROCURES_FROM]] — Australian Securities and Investments Commission → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-9da1c760b5315ba79252d735e060a4fa|PROCURES_FROM]] — Parliamentary Workplace Support Service (PWSS) → CENTIUM PTY LTD
+- [[rel-9db9eb828ae15c2bbb0bb865dc916a05|PROCURES_FROM]] — Services Australia → Procure Group Pty Ltd
+- [[rel-9e00e033bb525865a0fb34620664105a|PROCURES_FROM]] — Tertiary Education Quality and Standards Agency → THOUGHTPOST GOVERNANCE PTY. LTD.
+- [[rel-9e0d49ca97165a4db245ac8dd0bbaa6a|PROCURES_FROM]] — Department of Education → BDO SERVICES PTY LTD
+- [[rel-9e41f9b358c056179bfc9085b8b90185|PROCURES_FROM]] — Australian Competition and Consumer Commission → ENERGY MARKET CONSULTING ASSOCIATES PTY LTD
+- [[rel-9e695458737e51d0bb25b0b77ab4dffa|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → THE MARSDEN JACOB UNIT TRUST
+- [[rel-9e96aba5d30f5ad5a510acb050a15880|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → Oakley Greenwood Pty Ltd
+- [[rel-9f17095145ba58fcb03e2ddcd593d493|PROCURES_FROM]] — Department of Veterans' Affairs → TAYLOR FRY PTY LTD
+- [[rel-9f5a4559d3e85c5d979ad58a04ae2b72|PROCURES_FROM]] — Australian Securities and Investments Commission → SCYNE ADVISORY PTY LTD
+- [[rel-9f7ae474ec2a5852971c4c6edcd12d51|PROCURES_FROM]] — Seafarers Safety, Rehabilitation and Compensation Authority → TAYLOR FRY PTY LTD
+- [[rel-9fb3f2af1e6f529c887b0518cd20b466|PROCURES_FROM]] — Department of Employment and Workplace Relations → NOUS GROUP PTY. LTD.
+- [[rel-9fd6cf2a7ff25b2a814a6e1c4b26f550|PROCURES_FROM]] — Department of Home Affairs → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-a0349462ebe25a52b717b00bbe2ae2fc|PROCURES_FROM]] — Department of Defence → ORIMA RESEARCH PTY LTD
+- [[rel-a0b556e5780a562992f927c42cc3086e|PROCURES_FROM]] — Administrative Review Tribunal → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-a0fd690a36335eafa705f4689026490f|PROCURES_FROM]] — Professional Services Review → GRIFFIN LEGAL PTY LIMITED
+- [[rel-a14c4ca8718359d5bfbb4c18d24e12ab|PROCURES_FROM]] — Aged Care Quality and Safety Commission → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-a1a527aab0da59ffa312c4901bcfe14d|PROCURES_FROM]] — Department of Industry, Science and Resources → PERCEPTIVE AUSTRALIA PTY LTD
+- [[rel-a1c54e1ffe055d00ad7a2e5b27ebcd3d|PROCURES_FROM]] — Department of Home Affairs → GRIFFIN LEGAL PTY LIMITED
+- [[rel-a26eb4b22fd556cfb4c56f241fd29e1f|PROCURES_FROM]] — Department of Industry, Science and Resources → ACIL ALLEN PTY LIMITED
+- [[rel-a27690fcbdb65fc4aaaabc3321cdc68d|PROCURES_FROM]] — Department of Foreign Affairs and Trade → KPMG
+- [[rel-a305e0b1d4b7587fb025ac15e721c1dd|PROCURES_FROM]] — Department of Industry, Science and Resources → TURNER & TOWNSEND PTY LTD
+- [[rel-a30f55dcd6f65c679cb13997dbb46e44|PROCURES_FROM]] — Department of Veterans' Affairs → ARTEMIS PARTNERS PTY LTD
+- [[rel-a3806821da27506fb83940e997971e74|PROCURES_FROM]] — Australian Criminal Intelligence Commission → THINKPLACE OPCO PTY LTD
+- [[rel-a39661ab2468560cbce6f4b4b3b94488|PROCURES_FROM]] — Australian Fisheries Management Authority → HOLAN GROUP PTY LTD
+- [[rel-a3c79576a811536e94c848c7afe14782|PROCURES_FROM]] — Australian Electoral Commission → BUDHBHATTI & ASSOCIATES PTY LTD
+- [[rel-a3f2893768955bcfaaf12236c8c8b5a9|PROCURES_FROM]] — Department of Health, Disability and Ageing → AHA PTY LTD
+- [[rel-a41ef6327c5357e9b67c60f2390f5cac|PROCURES_FROM]] — Fair Work Commission → CBRE VALUATIONS PTY LIMITED
+- [[rel-a4634cab06fa574d8fc067f48b07605f|PROCURES_FROM]] — Department of Education → NOUS GROUP PTY. LTD.
+- [[rel-a46b2b813bd4539f9cc99d0a8246c839|PROCURES_FROM]] — Bureau of Meteorology → TANNER JAMES MANAGEMENT CONSULTANTS PTY. LTD.
+- [[rel-a4df1fb50de659f2b86bee666494b2d7|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → MONASH UNIVERSITY
+- [[rel-a5308d153e08567b9d46cb109f5f1b33|PROCURES_FROM]] — Services Australia → AUXIOM PTY LTD
+- [[rel-a5f3db2a15505aeb9e0dacdb965efda7|PROCURES_FROM]] — Australian Energy Regulator → Oakley Greenwood Pty Ltd
+- [[rel-a60c3e800dc55aafbf3ac48b3e0a9b56|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → INSTINCT AND REASON PTY LTD
+- [[rel-a6635107b61b5fed83e7b3c9bebec573|PROCURES_FROM]] — Safe Work Australia → MONASH UNIVERSITY
+- [[rel-a66e57fd2f005579acc88a0d33a2e73c|PROCURES_FROM]] — Department of Defence → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-a670db2b77585705b422f8d1c4af5ffd|PROCURES_FROM]] — Department of Health, Disability and Ageing → ORIMA RESEARCH PTY LTD
+- [[rel-a6aba7a6e02158fa9427fb792d140809|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → JACOBS GROUP (AUSTRALIA) PTY LTD
+- [[rel-a70f98a1f3a95175a0b7c9c46e5585c3|PROCURES_FROM]] — Safe Work Australia → UNIVERSITY OF TECHNOLOGY SYDNEY
+- [[rel-a727300aa5315af89be90efecb432a9e|PROCURES_FROM]] — Department of Education → ERNST & YOUNG
+- [[rel-a76b063130475f13b36ccd7f9cfb9e8a|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → MOTT MACDONALD AUSTRALIA PTY LIMITED
+- [[rel-a7999fbdab535a2fae41f6dc968a0bee|PROCURES_FROM]] — Australian Prudential Regulation Authority → GRIFFIN LEGAL PTY LIMITED
+- [[rel-a825ec3bcdce5d82ba4c4d170ba1246d|PROCURES_FROM]] — Department of Industry, Science and Resources → PARBERY CONSULTING PTY LTD
+- [[rel-a8499c00ca595625b2f78bc79ce76c38|PROCURES_FROM]] — National Commission for Aboriginal and Torres Strait Islander Children and Young People → UNIVERSITY OF TECHNOLOGY SYDNEY
+- [[rel-a874415029c15cf6acb3e7a6e33419c2|PROCURES_FROM]] — Department of Health, Disability and Ageing → ORIMA RESEARCH PTY LTD
+- [[rel-a8c3b48e15c55880b025000ccea34c1a|PROCURES_FROM]] — Independent Health and Aged Care Pricing Authority → TAYLOR FRY PTY LTD
+- [[rel-a8ee5bfa699a51d4b74d921432bc4b05|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE BOSTON CONSULTING GROUP PTY LTD
+- [[rel-a98831efe2045dd49fb4c88b959a5df5|PROCURES_FROM]] — Department of Veterans' Affairs → PHOENIX AUSTRALIA - CENTRE FOR POSTTRAUMATIC MENTAL HEALTH LTD
+- [[rel-a990e4df817154c69bc9821204345dd4|PROCURES_FROM]] — Australian Criminal Intelligence Commission → THE UNIVERSITY OF QUEENSLAND
+- [[rel-a9d066900f6c5bd2bcfd62c4a44b7cda|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → KPMG
+- [[rel-aa825d757dc5584ea506df4c45e36362|PROCURES_FROM]] — Geoscience Australia → NOUS GROUP PTY. LTD.
+- [[rel-aa8c479fb373516b9956ae2e33279150|PROCURES_FROM]] — Department of Education → INCEPT LABS AUSTRALIA PTY LIMITED
+- [[rel-aacffe624a715ce0bb723d5d0b0e01c4|PROCURES_FROM]] — Australian Bureau of Statistics → KPMG
+- [[rel-aafba91463d551daa466e07805959a1e|PROCURES_FROM]] — Department of Finance → BAYLEY FAMILY TRUST
+- [[rel-ab0ce253e6a25984bdf10fe1e5b5a378|PROCURES_FROM]] — Australian Criminal Intelligence Commission → Yardstick Advisory Pty Limited
+- [[rel-ab22e0c099da56de80a184af32e02b8a|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE QUANTIUM GROUP PTY LIMITED
+- [[rel-ab34bcf164c85769b6083aabc55a1340|PROCURES_FROM]] — Department of Health, Disability and Ageing → AHA PTY LTD
+- [[rel-ab4788de7cc854719499b2d08363cc0f|PROCURES_FROM]] — Department of Industry, Science and Resources → NGAMURU ADVISORY PTY LTD
+- [[rel-ab7cd11fd4bf58beb646767e3d787851|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ERNST & YOUNG
+- [[rel-ab9a66613569586fa51b77badd99ca8f|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → DELOITTE TOUCHE TOHMATSU
+- [[rel-abaf3d29fcdc57f2a59c153c40e861e5|PROCURES_FROM]] — Regional Investment Corporation → NOUS GROUP PTY. LTD.
+- [[rel-abb41b9ef0375c12a7c3adb65f8969de|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE SOCIAL RESEARCH CENTRE PTY LTD
+- [[rel-abce46e123b053e09d75a6a1747a3bf4|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → KPMG
+- [[rel-abfd32912c085ab6897be0aa00d75951|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → SENTENTIA CONSULTING PTY LTD
+- [[rel-ac17a70dfe575e88a37f1e466f2a47f1|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → ACIL ALLEN PTY LIMITED
+- [[rel-ac40cf760ca756acbd90b103b9f520e3|PROCURES_FROM]] — Australian Taxation Office → HKA GLOBAL PTY LTD
+- [[rel-ac84c9ad796b553991a495e11a84d9be|PROCURES_FROM]] — Department of Defence → NOUS GROUP PTY. LTD.
+- [[rel-ac9a267277895eb08649fe14ffe5bbfb|PROCURES_FROM]] — Office of the Commonwealth Ombudsman → Lonergan Research Pty. Ltd.
+- [[rel-ad42aa1d0c8c594da690583970628eda|PROCURES_FROM]] — Department of Education → EMBER ADVISORS PTY LTD
+- [[rel-ad610d1ca27b5d9fb3262189871f03ae|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-adc91b253082502c93a0b39e4c70f959|PROCURES_FROM]] — Department of Defence → The Trustee for Projects Assured Trust
+- [[rel-adccd5e259145832b668fec163100303|PROCURES_FROM]] — Department of Defence → DPM CONFERENCING PTY LTD
+- [[rel-adda2bf181e954d8b56b1219d21dba16|PROCURES_FROM]] — Department of Industry, Science and Resources → ICENI GROUP PTY LTD
+- [[rel-aec2a5fb6afd5a79abee9b3965a1c3be|PROCURES_FROM]] — Independent Health and Aged Care Pricing Authority → ERNST & YOUNG
+- [[rel-afadb458917a542e82b60461dd3c259f|PROCURES_FROM]] — Australian Taxation Office → NOUS GROUP PTY. LTD.
+- [[rel-afe71a76f30753b588c55d794aca4863|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → KPMG
+- [[rel-afe8c5a8ce4f55d4bf426131017e784e|PROCURES_FROM]] — Department of Social Services → NOUS GROUP PTY. LTD.
+- [[rel-afede5cd63fb56b685c198ea6dfecb35|PROCURES_FROM]] — Department of Industry, Science and Resources → COBALT CONSULTING SERVICES PTY LIMITED
+- [[rel-b009e40ddddb5a81b2bd65a52fcb426f|PROCURES_FROM]] — Australian Signals Directorate → NOUS GROUP PTY. LTD.
+- [[rel-b055a84bf0b55e9b9f64d1859cce67c3|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → Callida Pty Ltd
+- [[rel-b0e5bc5948275ed0af513bd180e8422c|PROCURES_FROM]] — Australian Taxation Office → CENTIUM PTY LTD
+- [[rel-b11e3619b247506dbd547c5ee24f0f8d|PROCURES_FROM]] — Office of the Director of Public Prosecutions → KPMG
+- [[rel-b138373f8a0a5e34b54ea84fc7f59c87|PROCURES_FROM]] — Department of Veterans' Affairs → AUSTRALIAN INSTITUTE OF HEALTH AND WELFARE
+- [[rel-b1540420a8e35ba4abb7660a2708f77b|PROCURES_FROM]] — Department of Veterans' Affairs → EMBER ADVISORS PTY LTD
+- [[rel-b17f877ae7dc5773b742e382614bc851|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → Procure Group Pty Ltd
+- [[rel-b1d12e79a8ad5c808962eb03b3372902|PROCURES_FROM]] — Department of Veterans' Affairs → EMBER ADVISORS PTY LTD
+- [[rel-b2c2da3fc27a5a149b653006f0ffe522|PROCURES_FROM]] — National Archives of Australia → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-b317432aff86599dbb7ba2f36ba45342|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE QUANTIUM GROUP PTY LIMITED
+- [[rel-b32dbc3d909057389cd50bb68d6d263c|PROCURES_FROM]] — Australian Criminal Intelligence Commission → THE UNIVERSITY OF QUEENSLAND
+- [[rel-b35b1fa05fc250d78d7a9dedb43a90a2|PROCURES_FROM]] — Department of Health, Disability and Ageing → ERNST & YOUNG
+- [[rel-b35c1f314a215e0da6cfb910580d9065|PROCURES_FROM]] — Department of Health, Disability and Ageing → DELOITTE TOUCHE TOHMATSU
+- [[rel-b397a5f9510b517bb2d9c3b64552a5cf|PROCURES_FROM]] — Department of Veterans' Affairs → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-b3c24de5ca0a5ffbba2cbf9d4751f170|PROCURES_FROM]] — Department of Health, Disability and Ageing → TAYLOR FRY PTY LTD
+- [[rel-b47254c3cbf751db80b11a2ab9042ebc|PROCURES_FROM]] — Department of the Treasury → JONES LANG LASALLE ADVISORY SERVICES PTY LIMITED
+- [[rel-b4fa0a170e6d50458553184d7ba5ec80|PROCURES_FROM]] — Department of Veterans' Affairs → KPMG
+- [[rel-b5076e6dbaf05942b44a55daf934335a|PROCURES_FROM]] — Department of Finance → ERNST & YOUNG
+- [[rel-b554c3ea0536530eb721339c7a15f2d3|PROCURES_FROM]] — Australian Transaction Reports and Analysis Centre (AUSTRAC) → BUDHBHATTI & ASSOCIATES PTY LTD
+- [[rel-b59c129618065db89b82411ff304eb10|PROCURES_FROM]] — Great Barrier Reef Marine Park Authority → AALTO PTY LTD
+- [[rel-b5a32894980f5c35a9edf380806508bd|PROCURES_FROM]] — Department of Defence → SCYNE ADVISORY PTY LTD
+- [[rel-b5f370e9fc7f5f1c8c0bf611ea3b3f97|PROCURES_FROM]] — National Blood Authority → KPMG
+- [[rel-b6327f0cef735b69a6b55fef655c958e|PROCURES_FROM]] — Department of Health, Disability and Ageing → ROYAL MELBOURNE INSTITUTE OF TECHNOLOGY
+- [[rel-b64394d46e765efdb9cf66382d8316be|PROCURES_FROM]] — Department of Health, Disability and Ageing → AHA PTY LTD
+- [[rel-b65c36446cfa582296f974e90da56354|PROCURES_FROM]] — Department of Defence → 1LM PTY LTD
+- [[rel-b686147a3d8f5874ae0608e83d0b7019|PROCURES_FROM]] — Aged Care Quality and Safety Commission → ORIMA RESEARCH PTY LTD
+- [[rel-b6988c47ee75593aa610ec227d898c98|PROCURES_FROM]] — Department of Industry, Science and Resources → ALLEN AND CLARKE CONSULTING PTY LTD
+- [[rel-b6b00318865c5458b68cc0345e8a09fd|PROCURES_FROM]] — Director of National Parks → ORIMA RESEARCH PTY LTD
+- [[rel-b70f5688378c58b79917ff63ca973712|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-b7644ae53bad56e29349844d277b5cc2|PROCURES_FROM]] — Department of Home Affairs → 1LM PTY LTD
+- [[rel-b79791bfdd09554381a3b6dc93b6cd10|PROCURES_FROM]] — Department of Home Affairs → GRIFFIN LEGAL PTY LIMITED
+- [[rel-b79f14edfbc153c88dc244d4f159df52|PROCURES_FROM]] — Australian Taxation Office → PRESTON ROWE PATERSON SYDNEY PTY LIMITED
+- [[rel-b7ae9fd2e18b56eabf4afb71a3dfa7f2|PROCURES_FROM]] — Office of the Director of Public Prosecutions → INTEGRITY PARTNERS AUSTRALIA PTY LTD
+- [[rel-b8ff9c84ac3256ce97ec9bdcb8499168|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ALDERMANE PTY LTD
+- [[rel-b92bac4e268b52d38e90980250a0a300|PROCURES_FROM]] — Department of Defence → NOUS GROUP PTY. LTD.
+- [[rel-b92d1ce2a0d95ea09f24b1bd810846ef|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → CAMBRIDGE ECONOMIC POLICY ASSOCIATES PTY LTD
+- [[rel-b9819de7db7a5891b41a10db3f1f3589|PROCURES_FROM]] — Office of the Director of Public Prosecutions → SYNERGY GROUP AUSTRALIA PTY LTD
+- [[rel-b98bdd2231eb51cbba9ab8f66d578cf9|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → THE TRUSTEE FOR JWS RESEARCH UNIT TRUST
+- [[rel-b9ce73df54ea5b9a88ac8bc8bc720ca9|PROCURES_FROM]] — Administrative Review Tribunal → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-b9fea85254385d02b4ca6541cd225c81|PROCURES_FROM]] — Department of Health, Disability and Ageing → TAYLOR FRY PTY LTD
+- [[rel-ba719b097f0b5a6d9c489c68edc84b7d|PROCURES_FROM]] — Department of Health, Disability and Ageing → Yardstick Advisory Pty Limited
+- [[rel-bae8b5a1a9b75b77b2be9c7d7fb8c0c9|PROCURES_FROM]] — Department of Health, Disability and Ageing → INSTINCT AND REASON PTY LTD
+- [[rel-bb01200c422558bc94f245da7aba8f09|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → S.N ARONEY & A.P BROWN & D CURRY & S.A LEWIN & J.A MAZZOTTA & J.V NERURKER & J PRICE & A GADIEL & A SPALDING & A BREARLEY & A WHEALY & B TAYLOR & C HALLGATH & C GOTIS-GRAHAM & R WHITE & OTHERS
+- [[rel-bb3bc2e460bf56ea98e65b54e5f8c837|PROCURES_FROM]] — Australian Centre for International Agricultural Research → NOUS GROUP PTY. LTD.
+- [[rel-bb57ec0bf73a543b928dd8ed429c4e18|PROCURES_FROM]] — Australian Federal Police → Callida Pty Ltd
+- [[rel-bbaa6e3589b254c4bc3bdf4e9cd80560|PROCURES_FROM]] — Department of Industry, Science and Resources → KPMG
+- [[rel-bc3e26f710995dd3953a0812989ddd55|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → STRATEGIC DEVELOPMENT GROUP PTY LTD
+- [[rel-bc6f67bbfa745e92953bfdf82941e7b7|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → AUXIOM PTY LTD
+- [[rel-bc77c26774495ebf82edcadebe0217b3|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → KPMG
+- [[rel-bd002633c70d5822b9c4e35b3a93353f|PROCURES_FROM]] — Department of Veterans' Affairs → BARDACH PTY LTD
+- [[rel-bd0b9b846f995098970192cdddd5a711|PROCURES_FROM]] — Department of Foreign Affairs and Trade → THE BOSTON CONSULTING GROUP PTY LTD
+- [[rel-bd372a29443a5f5495df859533d466b1|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → DEPARTMENT OF THE TREASURY
+- [[rel-bd3f83c2dde0540a8b68af1f11a04199|PROCURES_FROM]] — Australian Securities and Investments Commission → KPMG
+- [[rel-bdc9a0b930825b93b7b69d703f3aedbd|PROCURES_FROM]] — Attorney-General's Department → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-bddd6d4a5abc523cb0be263a644a70d5|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → Procure Group Pty Ltd
+- [[rel-bded7594694d596c9f41396401d8d601|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE UNIVERSITY OF QUEENSLAND
+- [[rel-be0975f30e3151629bb4f11a12e36551|PROCURES_FROM]] — Office of the Fair Work Ombudsman → WALLIS CONSULTING GROUP PTY LTD
+- [[rel-be51b1bf1693540bb625a64bc07124b8|PROCURES_FROM]] — Department of the Treasury → 35 SOUTH ADVISORS PTY LTD
+- [[rel-be788f268ed65bc5826a380d56452c6b|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-be88080632195ce9bb3673b2fe072cbc|PROCURES_FROM]] — Department of Education → MONASH UNIVERSITY
+- [[rel-bea1d2733ad555abbdad9693bef4972a|PROCURES_FROM]] — Australian Competition and Consumer Commission → HOUSTON KEMP PTY LTD
+- [[rel-bf10b0fd55c85553aaf392c39380df44|PROCURES_FROM]] — Department of Health, Disability and Ageing → Callida Pty Ltd
+- [[rel-bf8ae230608f570e828a6c70931125e4|PROCURES_FROM]] — Department of Health, Disability and Ageing → EMBER ADVISORS PTY LTD
+- [[rel-bfbb757354925c7798498ba340bd88f7|PROCURES_FROM]] — Department of Defence → NEGOTIATING SKILLS AUSTRALIA PTY LIMITED
+- [[rel-c01adf3a0aee5909b85e3466780931ca|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-c0284bdc23d35230b0765c5cc80a4037|PROCURES_FROM]] — Department of Industry, Science and Resources → VESCIENT PTY. LTD.
+- [[rel-c0ef7ebc55165a8f82e0037a0f263070|PROCURES_FROM]] — Australian Taxation Office → CENTIUM PTY LTD
+- [[rel-c10698e26aa75e3b8f5bb2fd3b40baca|PROCURES_FROM]] — Department of Veterans' Affairs → ORIMA RESEARCH PTY LTD
+- [[rel-c1abb14549ca5081922c1f2d046690c2|PROCURES_FROM]] — Department of Health, Disability and Ageing → VERIAN GROUP AUSTRALIA PTY LTD
+- [[rel-c1b5b710333c5fbf9162b9d9fa0d36dd|PROCURES_FROM]] — Department of Social Services → NOUS GROUP PTY. LTD.
+- [[rel-c1bbc8a1abce5638a818f58a567bb8b5|PROCURES_FROM]] — Australian Securities and Investments Commission → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-c1f63f8416c65fd284135d852c604d5e|PROCURES_FROM]] — Geoscience Australia → CBRE VALUATIONS PTY LIMITED
+- [[rel-c217ad48165757c998dd429375f52a20|PROCURES_FROM]] — Department of Defence → KPMG
+- [[rel-c2678918b0935a988be25e6f3abae9a4|PROCURES_FROM]] — Australian Taxation Office → The Trustee for KM UNIT TRUST
+- [[rel-c2a839f7861158f99f5f5978c4a990e8|PROCURES_FROM]] — Australian Skills Quality Authority (National Vocational Education and Training Regulator) → KPMG
+- [[rel-c2e159de89ce50fbb3a51217cdf29bba|PROCURES_FROM]] — Department of Veterans' Affairs → BEHAVIOURAL INSIGHTS (AUSTRALIA) PTY LTD
+- [[rel-c33da6c8ff8751ef842de1a7544d645f|PROCURES_FROM]] — Department of Health, Disability and Ageing → SENTENTIA CONSULTING PTY LTD
+- [[rel-c353fedb10d9510eaab9d31036f3c6f5|PROCURES_FROM]] — Department of Health, Disability and Ageing → BENDELTA PTY LTD
+- [[rel-c41674dbb26d5ca589aee4737edb1a55|PROCURES_FROM]] — Australian Centre for Disease Control → ALLEN AND CLARKE CONSULTING PTY LTD
+- [[rel-c4763d4522dc559d81a0edbb70a0ced3|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-c47c68f7ac135b02b1e54c328f134d35|PROCURES_FROM]] — Department of Health, Disability and Ageing → ERNST & YOUNG
+- [[rel-c4bdcecba3235fd2bceecc6b15d1045b|PROCURES_FROM]] — Australian Competition and Consumer Commission → AGORA CONSULTING PTY LTD
+- [[rel-c4bf2ebf90f65b78bf2db16a9c8b3df0|PROCURES_FROM]] — Department of Education → DELOITTE TOUCHE TOHMATSU
+- [[rel-c4d37fe1815b582886186704ac2f1e18|PROCURES_FROM]] — Department of Industry, Science and Resources → SCYNE ADVISORY PTY LTD
+- [[rel-c4dee3c9a40f5528b3ab0b43ff9f1bc7|PROCURES_FROM]] — Department of Health, Disability and Ageing → Providence Consulting Group Pty Ltd
+- [[rel-c4e90cb3491f5586a1d2c6836e2de3aa|PROCURES_FROM]] — Safe Work Australia → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-c4f5b5b36d175dbaa5901bb515ef3221|PROCURES_FROM]] — Department of Veterans' Affairs → EMBER ADVISORS PTY LTD
+- [[rel-c56fc64e679b52678d2201154f165f0b|PROCURES_FROM]] — National Indigenous Australians Agency → DELOITTE TOUCHE TOHMATSU
+- [[rel-c580d62ae7275e1fbe290fffb6d3fd2d|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → RPS AAP CONSULTING PTY LTD
+- [[rel-c5910ef51f325f54817cc47db2aa350b|PROCURES_FROM]] — Royal Australian Mint → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-c5979e93bc1959028548a4b8e9f48bad|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE QUANTIUM GROUP PTY LIMITED
+- [[rel-c5a0e4dd54dd59fca81e38011d46a963|PROCURES_FROM]] — Clean Energy Regulator → BEVINGTON CONSULTING PTY. LTD.
+- [[rel-c5d1620574e65bd18364910b6b4a1095|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → SYNERGY GROUP AUSTRALIA QUEENSLAND PTY LTD
+- [[rel-c697c7bd65d0538a9c2448d1d7e27e33|PROCURES_FROM]] — National Capital Authority → JONES LANG LASALLE ADVISORY SERVICES PTY LIMITED
+- [[rel-c6ac91bbf4ea565298b1a39651651b6b|PROCURES_FROM]] — Department of Health, Disability and Ageing → ARTD PTY. LTD.
+- [[rel-c6b6dfdd53335bb498d20aff8efbbd45|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → NEOTERIC CONSULTING PTY LTD
+- [[rel-c6d3dffff9e95efabc2d10796034f97d|PROCURES_FROM]] — Department of Health, Disability and Ageing → EMBER ADVISORS PTY LTD
+- [[rel-c6fca77dc51255b09e16d302656a1375|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → NOUS GROUP PTY. LTD.
+- [[rel-c7b03fdc91e35790af555829b867a957|PROCURES_FROM]] — Department of Defence → THE BOSTON CONSULTING GROUP PTY LTD
+- [[rel-c7e0395b180a5beaac755105e43f75d1|PROCURES_FROM]] — Department of Health, Disability and Ageing → KPMG
+- [[rel-c7fce41791295af6ac3f75a16e5c0a68|PROCURES_FROM]] — Geoscience Australia → GROSVENOR PERFORMANCE GROUP PTY LTD
+- [[rel-c81af8f8b3c1585e8bd2099c400a8b3e|PROCURES_FROM]] — Department of Defence → ARTD PTY. LTD.
+- [[rel-c870fb6007cb54098cca3996da805615|PROCURES_FROM]] — Department of Health, Disability and Ageing → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-c8720f0fff545229a293e07cb9f92288|PROCURES_FROM]] — Department of Industry, Science and Resources → KPMG
+- [[rel-c8774c8d5cff5f3fb94b2c38f79263de|PROCURES_FROM]] — Australian Centre for International Agricultural Research → The Trustee for DLH Trust
+- [[rel-c87af8fa5cda5434816528f0149c9995|PROCURES_FROM]] — National Indigenous Australians Agency → KPMG
+- [[rel-c87b58b985725aad99b6873163b66c89|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ALLUVIUM CONSULTING PTY LTD
+- [[rel-c882c9302f345f9b8028e830e26942f0|PROCURES_FROM]] — Australian Securities and Investments Commission → KPMG
+- [[rel-c95fb594fa5a5d6698483d95af21288b|PROCURES_FROM]] — Federal Court of Australia → NOUS GROUP PTY. LTD.
+- [[rel-ca63f4959ebd50b5ad707b8ff5971729|PROCURES_FROM]] — Department of Education → The Trustee for Dandolo Partners Unit Trust
+- [[rel-cb284a1d006557048edc3853a6e052b3|PROCURES_FROM]] — Sport Integrity Australia → GRIFFIN LEGAL PTY LIMITED
+- [[rel-cb2fc086daca555d833023c2de18e281|PROCURES_FROM]] — National Health and Medical Research Council → SENTENTIA CONSULTING PTY LTD
+- [[rel-cb48f7014ac657b29c5c5c3c50e2edc8|PROCURES_FROM]] — Department of Social Services → BEHAVIOURAL INSIGHTS (AUSTRALIA) PTY LTD
+- [[rel-cb7689226e5a5e75b6f8548ec4f1e54a|PROCURES_FROM]] — National Emergency Management Agency → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-cb84520ef439523abe0428a937ea4e1c|PROCURES_FROM]] — Geoscience Australia → The Trustee for Anstie Trust
+- [[rel-cbc6b98294cd52039a0b2c5afd1819b3|PROCURES_FROM]] — Services Australia → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-cbc7b08d7d2750b297c06843512e2999|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-cc4cc3115ade5ff483c01540e04c0555|PROCURES_FROM]] — Department of Health, Disability and Ageing → UNIVERSITY OF NEW SOUTH WALES
+- [[rel-cc5dfef93e7459f291470660fbf49260|PROCURES_FROM]] — Bureau of Meteorology → KPMG
+- [[rel-cc9606884e67567abdd7e7884dfe7738|PROCURES_FROM]] — Office of the Fair Work Ombudsman → DEPARTMENT OF THE TREASURY
+- [[rel-cd4b71a58fea56fbb55794d7c07b4f69|PROCURES_FROM]] — Department of Industry, Science and Resources → CENTIUM PTY LTD
+- [[rel-cd719ccf85f25adba555197018e85602|PROCURES_FROM]] — Department of Home Affairs → 1 AND ONE PTY LTD
+- [[rel-ce2f0906982c5414a5be873f4fd3a388|PROCURES_FROM]] — Department of Social Services → Providence Consulting Group Pty Ltd
+- [[rel-ce48b4d151c7510a9b9a2b6109eab75b|PROCURES_FROM]] — Department of Health, Disability and Ageing → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-ced50cda89655f4eb4bb28df1014e469|PROCURES_FROM]] — Department of Foreign Affairs and Trade → DELOITTE TOUCHE TOHMATSU
+- [[rel-cee0b31764e05e388dd16d301e88635c|PROCURES_FROM]] — Department of Health, Disability and Ageing → ORIMA RESEARCH PTY LTD
+- [[rel-cf094c2b29bb570c98d00ab96cb79b6f|PROCURES_FROM]] — Department of Industry, Science and Resources → MONASH UNIVERSITY
+- [[rel-cf5caf1e0f4752c7b7f9a576fdc34fcc|PROCURES_FROM]] — Department of Industry, Science and Resources → SYSTEMS PLANNING AND ANALYSIS, AUSTRALIA PTY LTD
+- [[rel-cf6ae398f5195e2283f396e89e573dee|PROCURES_FROM]] — Department of Industry, Science and Resources → Pitt Group Pty Ltd
+- [[rel-cfb277d2249059d9bdc4b7a44a4f1f12|PROCURES_FROM]] — eSafety Commissioner → FIFTY-FIVE FIVE PTY. LTD.
+- [[rel-d01cb0b887195ab9b4d27edd8545d8ec|PROCURES_FROM]] — Australian Criminal Intelligence Commission → INTEGRITY PARTNERS AUSTRALIA PTY LTD
+- [[rel-d045f077211b5e299ca286a917f7efaf|PROCURES_FROM]] — Australian Taxation Office → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-d0afaaca7d865e31add0e8133c9b38fa|PROCURES_FROM]] — Department of Defence → SYNERGY GROUP AUSTRALIA PTY LTD
+- [[rel-d0e0de316bd65278b7f9b350268e5477|PROCURES_FROM]] — Australian Securities and Investments Commission → NOUS GROUP PTY. LTD.
+- [[rel-d1011b2fce6657c5b28f0a81fa36b675|PROCURES_FROM]] — Department of Defence → DPM CONFERENCING PTY LTD
+- [[rel-d109da227e0050bb93959b7e92b8c29e|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → NOUS GROUP PTY. LTD.
+- [[rel-d1151d5131b155779ea6c3fa30aeefb7|PROCURES_FROM]] — Services Australia → CHARLES KENDALL AUSTRALIA PTY LTD
+- [[rel-d1b1e76241b6551baf25f9156992d3aa|PROCURES_FROM]] — Department of Industry, Science and Resources → Flinders University
+- [[rel-d1cf9b828afb5820972ccd10d6bae3f6|PROCURES_FROM]] — National Indigenous Australians Agency → ERNST & YOUNG
+- [[rel-d2daf38fd65f58a6b115b19d5df078aa|PROCURES_FROM]] — Royal Australian Mint → INSTINCT AND REASON PTY LTD
+- [[rel-d2e1d4f9a3895f30b48b336cedb97655|PROCURES_FROM]] — Australian Submarine Agency → DELOITTE TOUCHE TOHMATSU
+- [[rel-d369a5b5a94d59b7b6544f9961163358|PROCURES_FROM]] — Department of Finance → TURNER & TOWNSEND PTY LTD
+- [[rel-d36c0248f5235bff8408d740a6148a7b|PROCURES_FROM]] — Independent Parliamentary Expenses Authority → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-d36d480e23b45441b6dac03d2a3454cf|PROCURES_FROM]] — Australian Communications and Media Authority → KPMG
+- [[rel-d38ce660a3855aae8b0417c00d3af5b7|PROCURES_FROM]] — Australian Prudential Regulation Authority → BDO SERVICES PTY LTD
+- [[rel-d3b263ae470a5f34b41f7df6971701e5|PROCURES_FROM]] — Department of Industry, Science and Resources → SYSTEMS PLANNING AND ANALYSIS, AUSTRALIA PTY LTD
+- [[rel-d3b816a06e9a53bfbb82102e67faf5b9|PROCURES_FROM]] — Safe Work Australia → SAPERE RESEARCH GROUP LIMITED
+- [[rel-d3c07a61fb075960a93f6de7cffdc76e|PROCURES_FROM]] — Department of Education → The Trustee for Coolamon Advisors Unit Trust
+- [[rel-d3f9cd4e86c75e11ac395ba8cbabf991|PROCURES_FROM]] — Department of Health, Disability and Ageing → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-d40672f3109f56fd916e2a03f5cb0fbb|PROCURES_FROM]] — Australian Fisheries Management Authority → HOLAN GROUP PTY LTD
+- [[rel-d4136466371e596885be158fdcd6ca77|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ACIL ALLEN PTY LIMITED
+- [[rel-d464bca1c47a5bdd9c28f6a81d4c8206|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-d47d0c389ff056439b161de6a8c0dd2c|PROCURES_FROM]] — Australian Federal Police → BDO SERVICES PTY LTD
+- [[rel-d4daaabc3bb35e9aa5ec57bd90359cb8|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → Callida Pty Ltd
+- [[rel-d547cb3c4e485f01976bd4347dd3a00b|PROCURES_FROM]] — Department of Employment and Workplace Relations → CLAYTON UTZ
+- [[rel-d551a6fc28d558759e48b2374ad6028d|PROCURES_FROM]] — Department of Veterans' Affairs → The Trustee for KM UNIT TRUST
+- [[rel-d58c6a3d7d345118a5cf86370a45c0b8|PROCURES_FROM]] — Department of Veterans' Affairs → EMBER ADVISORS PTY LTD
+- [[rel-d5a7903e66ce5d98a7fe94c897cd664b|PROCURES_FROM]] — Australian Energy Regulator → BEVINGTON CONSULTING PTY. LTD.
+- [[rel-d642a585459252429f68c7111ae03ada|PROCURES_FROM]] — Department of Industry, Science and Resources → SENTENTIA CONSULTING PTY LTD
+- [[rel-d65b7abf9aff50879c63050229137b64|PROCURES_FROM]] — Department of the Treasury → HOLAN GROUP PTY LTD
+- [[rel-d65b9ac8c14a59c69a98792dd4df2dab|PROCURES_FROM]] — Department of Health, Disability and Ageing → MCKINSEY PACIFIC RIM, INC.
+- [[rel-d660bdc5c50058e3b60bcb33ca74d385|PROCURES_FROM]] — Australian Competition and Consumer Commission → Oakley Greenwood Pty Ltd
+- [[rel-d67f9f813f1b5a44b2002de7b8cfba38|PROCURES_FROM]] — National Emergency Management Agency → The Trustee for KM UNIT TRUST
+- [[rel-d748c3be64f55d0ea97804881e956512|PROCURES_FROM]] — Australian Securities and Investments Commission → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-d76ae4f76f29515e8657e1690d1934d7|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → KPMG
+- [[rel-d77417383a335352b0248b4670f42296|PROCURES_FROM]] — Department of Health, Disability and Ageing → AUSTRALIAN NATIONAL UNIVERSITY
+- [[rel-d7830712a1b75233a61bf3de47fc5499|PROCURES_FROM]] — Australian Submarine Agency → KPMG
+- [[rel-d78d7b01d63f50d0819032d1e5abfe71|PROCURES_FROM]] — Department of Health, Disability and Ageing → DELOITTE TOUCHE TOHMATSU
+- [[rel-d7c47849350158e39fc412d1af2283c8|PROCURES_FROM]] — Department of Veterans' Affairs → CENTIUM PTY LTD
+- [[rel-d860b86612cb5d62a717e2f562695f5c|PROCURES_FROM]] — Australian Prudential Regulation Authority → The Trustee for KM UNIT TRUST
+- [[rel-d8a2b42e47505e1ab2f651aa4276ae92|PROCURES_FROM]] — Department of the Treasury → INTEGRITY PARTNERS AUSTRALIA PTY LTD
+- [[rel-d8a8d388bdb45829a9c2667c84785186|PROCURES_FROM]] — National Archives of Australia → KPMG
+- [[rel-d8cb29b43f1353ec87e8aaf73db38e20|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → KPMG
+- [[rel-d975e4d2d99e5901b00c5a3496d054ad|PROCURES_FROM]] — Department of the Treasury → AUSTRALIAN NATIONAL UNIVERSITY
+- [[rel-d99553c44c945e28a6a0389af916b7d7|PROCURES_FROM]] — Department of Health, Disability and Ageing → 1 AND ONE PTY LTD
+- [[rel-da0ff3b7bd2552bb8f87cf5cb5ddff44|PROCURES_FROM]] — Department of Veterans' Affairs → AUSTRALIAN INSTITUTE OF HEALTH AND WELFARE
+- [[rel-da9f8185bea75da7bf36247ed75936cb|PROCURES_FROM]] — Clean Energy Regulator → ERNST & YOUNG
+- [[rel-daddbbabcb625206a2f2e0f13320b2d8|PROCURES_FROM]] — National Indigenous Australians Agency → NOUS GROUP PTY. LTD.
+- [[rel-db1c4fdf9b4856a4ba279127e15dff73|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → Ninti One Limited
+- [[rel-db3fa9ece7e954b4a83fbe7dc40b34f3|PROCURES_FROM]] — Services Australia → KPMG
+- [[rel-db688f7a4bb35e79a9a598ee3dc9898d|PROCURES_FROM]] — Australian Institute of Family Studies → THE SOCIAL RESEARCH CENTRE PTY LTD
+- [[rel-db6eb83765f35debb9faed5b5dd822de|PROCURES_FROM]] — National Indigenous Australians Agency → 4D INVESTMENTS PTY LIMITED & BUJARI PTY LTD & GUTHRIE & LEE (AUSTRALIA) PTY. LTD. & KNJG PTY LTD & MSOW PTY LTD & ROSEKIRK PTY LTD & R.C SCOTT & TGRA PTY LTD
+- [[rel-db733a2e1fb85ce69fea9f7483e1746b|PROCURES_FROM]] — Department of Health, Disability and Ageing → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-dba78a5199e650f890911d24fa26c700|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → AITHER PTY LTD
+- [[rel-dbf1090427dd520899c2323e99adb447|PROCURES_FROM]] — Office of the Official Secretary to the Governor-General → KPMG
+- [[rel-dc4947542caf51a49e22a6f1804d2a5b|PROCURES_FROM]] — Department of Health, Disability and Ageing → SENTENTIA CONSULTING PTY LTD
+- [[rel-dc755842edc75418afc4c708e86cffd9|PROCURES_FROM]] — Department of Health, Disability and Ageing → ARCADIA SOCIAL RESEARCH PTY LTD
+- [[rel-dc80c3f14f0c5ad69db127133df78a53|PROCURES_FROM]] — Australian Public Service Commission → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-dc8af2c8acc95d5d9cccf77c11343bbc|PROCURES_FROM]] — Department of Health, Disability and Ageing → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-dceece0a3afd58e095a3699759d97dc6|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE AUSTRALIAN COUNCIL FOR EDUCATIONAL RESEARCH LIMITED
+- [[rel-dcf2cc8d3d6b5000b49555364f836236|PROCURES_FROM]] — Department of Industry, Science and Resources → CHARTERPOINT PTY LTD
+- [[rel-dd21de09bfdd5f1f9899e5e04e5dbc9a|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE UNIVERSITY OF QUEENSLAND
+- [[rel-dd67d41914525cbe87153a8d80cd4aaf|PROCURES_FROM]] — National Archives of Australia → CIVAS (NSW) PTY LTD
+- [[rel-dd7b7b2e60ef5b9b98427dfd3eba837a|PROCURES_FROM]] — Bureau of Meteorology → KPMG
+- [[rel-ddc8f49f34015a9294e6bbe597d8f75d|PROCURES_FROM]] — Department of Employment and Workplace Relations → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-ddcd529b57245c0b8615178c60ace616|PROCURES_FROM]] — National Emergency Management Agency → SCYNE ADVISORY PTY LTD
+- [[rel-ddf84b40a36658dc9d26c6f9c7850d1c|PROCURES_FROM]] — Department of Defence → KPMG
+- [[rel-de3cbf1ff9d3572c852aa61965d8b993|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → CHARTERPOINT PTY LTD
+- [[rel-de8d6a21c73e5fe8bd1919b70616ce93|PROCURES_FROM]] — Digital Transformation Agency → GREY ADVANTAGE CONSULTING PTY LIMITED
+- [[rel-df6d28093ea85215a742dbd1c6a14d51|PROCURES_FROM]] — Services Australia → CENTIUM PTY LTD
+- [[rel-df95f95a8c9d5d77b7959a33803400e6|PROCURES_FROM]] — Department of Employment and Workplace Relations → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-df9c5a04a91259c194bd4648a1db383c|PROCURES_FROM]] — Department of Foreign Affairs and Trade → PUZZLE PARTNERS CONSULTING PTY LIMITED
+- [[rel-dfe961f05f645ac59aa34e03c09c16ad|PROCURES_FROM]] — Department of Parliamentary Services → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-e032161a46f15c16a76f55287f6e7fe8|PROCURES_FROM]] — Australian Skills Quality Authority (National Vocational Education and Training Regulator) → CURBYMCLINTOCK PTY LIMITED
+- [[rel-e04d55ed561b54d9902f030f53ee06ed|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → KPMG
+- [[rel-e0943ed5aa3653338b9305555e94571f|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → The Trustee for Resilient Results
+- [[rel-e0baabc747fd591db5c7a71041aa6dd2|PROCURES_FROM]] — Office of the Commonwealth Ombudsman → CIVAS (NSW) PTY LTD
+- [[rel-e0c210f5127259e9b0c81c437651d4fa|PROCURES_FROM]] — Department of Health, Disability and Ageing → SCYNE ADVISORY PTY LTD
+- [[rel-e0c8ce2ae4fb5c4a869eebf448ef81df|PROCURES_FROM]] — Australian Securities and Investments Commission → SENTENTIA CONSULTING PTY LTD
+- [[rel-e0e124127e825e87bfdd29bb3e87b9e1|PROCURES_FROM]] — Aged Care Quality and Safety Commission → GREY ADVANTAGE CONSULTING PTY LIMITED
+- [[rel-e0e3669e922b51e5b8353d011686a4be|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE UNIVERSITY OF QUEENSLAND
+- [[rel-e10aaacd6c985446aea6ea68ced3580d|PROCURES_FROM]] — Department of the Treasury → THE TRUSTEE FOR JWS RESEARCH UNIT TRUST
+- [[rel-e124218083d75d7db05938680d819c2c|PROCURES_FROM]] — Department of Finance → AECOM AUSTRALIA PTY LTD
+- [[rel-e14061c7b40054f4a55f9e19181434fb|PROCURES_FROM]] — Department of Veterans' Affairs → Flinders University
+- [[rel-e18a6d3a53c951598ab08441791d8ffd|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → NOUS GROUP PTY. LTD.
+- [[rel-e19461d96b9b5407a668c91a15d0e132|PROCURES_FROM]] — Department of Health, Disability and Ageing → BEACON STRATEGIES PTY LTD
+- [[rel-e1d1e8f840d25d6da2c506af9b9b613b|PROCURES_FROM]] — Department of Veterans' Affairs → DEPARTMENT OF THE TREASURY
+- [[rel-e26fc1f5b2d05c8eb5aec3cfd72dc835|PROCURES_FROM]] — Administrative Review Tribunal → Yardstick Advisory Pty Limited
+- [[rel-e27a5db5d5ec54b3bd206eb9a1f562b4|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-e2f7d9077ee651508a9c5bf1bac65e3e|PROCURES_FROM]] — Bureau of Meteorology → KPMG
+- [[rel-e303ba02de0a5d76bb418360dd804b87|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-e307f53355755caea2e06f574e632e20|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → THE TRUSTEE FOR THE PAXON CONSULTING GROUP TRUST
+- [[rel-e3cd7a6704a25b4bb0f067bf9fcc2b41|PROCURES_FROM]] — Australian Financial Security Authority → EMBER ADVISORS PTY LTD
+- [[rel-e3e98e341b365e74b9ec87fe25c5424b|PROCURES_FROM]] — Department of the Treasury → AUSTRALIAN NATIONAL UNIVERSITY
+- [[rel-e45c78e7849456f6a450499b618ec8fb|PROCURES_FROM]] — Australian Securities and Investments Commission → KPMG
+- [[rel-e50b312017115403bcd3c9b01fc8b8df|PROCURES_FROM]] — Australian Securities and Investments Commission → Mercer Consulting (Australia) Pty Ltd
+- [[rel-e56afb073c6950dc887d9f71258ead30|PROCURES_FROM]] — Tertiary Education Quality and Standards Agency → Agilient Pty Limited
+- [[rel-e5ab6781399d5685a0733dcd51bce9d1|PROCURES_FROM]] — Department of Employment and Workplace Relations → The Trustee for KM UNIT TRUST
+- [[rel-e5dc3e98dcbf54d6be3629cee882bf08|PROCURES_FROM]] — Department of Defence → THE BOSTON CONSULTING GROUP PTY LTD
+- [[rel-e640568637d8562b8f0ffb069741dd12|PROCURES_FROM]] — Department of Industry, Science and Resources → ICENI GROUP PTY LTD
+- [[rel-e6655e8a166258f7b6e1b2b4e4d22643|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → GROSVENOR PERFORMANCE GROUP PTY LTD
+- [[rel-e69e255afb4254749bef1f399ee90f5c|PROCURES_FROM]] — Department of Health, Disability and Ageing → Marchant Consulting Services Pty Ltd
+- [[rel-e6d4cc44213b55f58cb62c5b4eda7bb8|PROCURES_FROM]] — Australian Centre for Disease Control → GROSVENOR PERFORMANCE GROUP PTY LTD
+- [[rel-e6eb7e0f61755cf883a0374918905d35|PROCURES_FROM]] — Net Zero Economy Authority → ARTD PTY. LTD.
+- [[rel-e6fff536285c5a229c8c5653295caf9d|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-e74657c265d856039cbab5f7f293564b|PROCURES_FROM]] — Australian Competition and Consumer Commission → Baringa Partners LLP
+- [[rel-e77c2fcbdd5e57b1bd0d1b0c15d8a6ad|PROCURES_FROM]] — Australian Taxation Office → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-e7dfb9982d5750109bb48221745e6a30|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → SYNERGY GROUP AUSTRALIA QUEENSLAND PTY LTD
+- [[rel-e7f2a8445fcf5994b8739e79a025433a|PROCURES_FROM]] — National Indigenous Australians Agency → DELOITTE TOUCHE TOHMATSU
+- [[rel-e8465b7b7ec259d58ba21419fae16f06|PROCURES_FROM]] — Department of Health, Disability and Ageing → SCYNE ADVISORY PTY LTD
+- [[rel-e89e278e956f5b62a9346c78d479f8c5|PROCURES_FROM]] — Department of Social Services → ARTD PTY. LTD.
+- [[rel-e915c5d674685e1896bc54490ed853d4|PROCURES_FROM]] — Great Barrier Reef Marine Park Authority → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-e94ced579c7d53d8874076977c5628eb|PROCURES_FROM]] — Services Australia → KPMG
+- [[rel-e9951861da9850969278313777f43bdb|PROCURES_FROM]] — Australian Competition and Consumer Commission → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-e9f1eb0cea0f55c8ad8160c3ce577a58|PROCURES_FROM]] — Office of the Director of Public Prosecutions → TAILORED HR SOLUTIONS PTY LTD
+- [[rel-e9ff3dd8660f5024a874788806bdb863|PROCURES_FROM]] — Department of Health, Disability and Ageing → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-ea27c74f7b0e54ac940ed72aaaf5a082|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → DELOITTE TOUCHE TOHMATSU
+- [[rel-ea2b32e813355aeda22398a433bcd5fd|PROCURES_FROM]] — Australian Trade and Investment Commission (Austrade) → DELOITTE TOUCHE TOHMATSU
+- [[rel-ea3b238dec915fdabcab60499967357a|PROCURES_FROM]] — Department of Finance → KPMG
+- [[rel-eb379160275e5ab19714b98449512706|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-eb9999e6ba965494b25a5053051f0cbb|PROCURES_FROM]] — Australian Bureau of Statistics → SCYNE ADVISORY PTY LTD
+- [[rel-ebde93e5d36d5396bcf1b8a186744d01|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → ARTEMIS PARTNERS PTY LTD
+- [[rel-ec384092a7d45fdc9d0fa0fa01848da8|PROCURES_FROM]] — Office of the Fair Work Ombudsman → WORKPLACE RESEARCH ASSOCIATES PTY LTD
+- [[rel-ec51c01298505c2bb57fb8cbbf090126|PROCURES_FROM]] — Department of Industry, Science and Resources → SENTENTIA CONSULTING PTY LTD
+- [[rel-ec8d3e9bc5a859c58e453cbf9bcf94ce|PROCURES_FROM]] — Department of Employment and Workplace Relations → DEPARTMENT OF THE TREASURY
+- [[rel-ec9ca30364165035b6086956222bead2|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE TRUSTEE FOR JWS RESEARCH UNIT TRUST
+- [[rel-ecacaac3efad5e76abc670fa6579b1ae|PROCURES_FROM]] — Department of Health, Disability and Ageing → ERNST & YOUNG
+- [[rel-ecf8d4321c6655f39749eb3b2f9f5c3b|PROCURES_FROM]] — High Speed Rail Authority → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-ecf9550143815a57a3946ab2b44ee566|PROCURES_FROM]] — Great Barrier Reef Marine Park Authority → AALTO PTY LTD
+- [[rel-ed3c8ab339ff5ba8b32eb7a3a7ccb9ed|PROCURES_FROM]] — Great Barrier Reef Marine Park Authority → CHARLES KENDALL AUSTRALIA PTY LTD
+- [[rel-ed4649b35a0a5999b0395df099f8dca9|PROCURES_FROM]] — High Speed Rail Authority → PROTIVITI PTY LIMITED
+- [[rel-ed775805c8245028b386a6b7c977c4ec|PROCURES_FROM]] — Department of Finance → THE EAST HWL PRACTICE TRUST & THE WARAT HWL PRACTICE TRUST & THE MARIN HWL PRACTICE TRUST & OTHERS
+- [[rel-edda009bece8528db018a110e5eb7510|PROCURES_FROM]] — Australian Securities and Investments Commission → KPMG
+- [[rel-eebf963922c45e32bf47a85613592da2|PROCURES_FROM]] — Department of Health, Disability and Ageing → ACCENTURE AUSTRALIA PTY LIMITED
+- [[rel-ef159f9dd9325c8d8f70f5f6ec595cbe|PROCURES_FROM]] — Department of Health, Disability and Ageing → SCYNE ADVISORY PTY LTD
+- [[rel-ef47aa2b67095a6ba332e3769982fd64|PROCURES_FROM]] — Department of the House of Representatives → THE TRUSTEE FOR BIRDANCO PRACTICE TRUST
+- [[rel-efa4378bf4045c46874eac93c36a9490|PROCURES_FROM]] — Australian Research Council → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-f0a9a655a37a58c9973801b497e8b5d8|PROCURES_FROM]] — Australian Securities and Investments Commission → Yardstick Advisory Pty Limited
+- [[rel-f0f3b1eb0067504a9da41d0c3a4a45fc|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-f14d2f4d84e15846b84d52468d185d23|PROCURES_FROM]] — Department of Social Services → SOCIAL VENTURES AUSTRALIA LIMITED
+- [[rel-f1e68fb3445b50aab90d32f6db61c9a2|PROCURES_FROM]] — Australian Centre for Disease Control → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-f1f10497a13b5d6bbb7a3a017d648411|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → The Trustee for KM UNIT TRUST
+- [[rel-f2494fd703f553fdadb847785034363e|PROCURES_FROM]] — Office of the Commonwealth Ombudsman → ACCENTURE AUSTRALIA PTY LIMITED
+- [[rel-f272967a8df55d01911072edd1999c0a|PROCURES_FROM]] — Department of Health, Disability and Ageing → ERNST & YOUNG
+- [[rel-f29874952b085d9aa3d90486b1024c7e|PROCURES_FROM]] — Department of Veterans' Affairs → Callida Pty Ltd
+- [[rel-f32540b9ecf85b559171961397fb1e8a|PROCURES_FROM]] — Department of Veterans' Affairs → KPMG
+- [[rel-f368b4e54c955dd9b287610c3cae9e88|PROCURES_FROM]] — Department of Defence → MCKINSEY PACIFIC RIM, INC.
+- [[rel-f3a027be51f357ff8fc8d458b3c81855|PROCURES_FROM]] — Australian Electoral Commission → SYNERGY GROUP OPCO PTY LTD
+- [[rel-f3a854cfeb2252bfabf14eb493bf29c3|PROCURES_FROM]] — Department of Health, Disability and Ageing → COXSWAIN ALLIANCE PTY LIMITED
+- [[rel-f3e71b864bdd53dc9cd1c7db877fef22|PROCURES_FROM]] — Workplace Gender Equality Agency → DELOITTE TOUCHE TOHMATSU
+- [[rel-f3ef77d37232581ba3a08625ac728fd9|PROCURES_FROM]] — Australian Communications and Media Authority → THE SOCIAL RESEARCH CENTRE PTY LTD
+- [[rel-f41614d1267d5bc8a3ac25ae93d1e4fb|PROCURES_FROM]] — eSafety Commissioner → OCRT TRADING PTY LTD
+- [[rel-f46ad4902eac5fc682cc77777a6a77c4|PROCURES_FROM]] — Australian Electoral Commission → ORIMA RESEARCH PTY LTD
+- [[rel-f48511a34be15aa3ac5b4466f45e9cf9|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → JACOBS GROUP (AUSTRALIA) PTY LTD
+- [[rel-f4c54f29dedf535c84d0d8cc7a498c0a|PROCURES_FROM]] — Australian Taxation Office → DELOITTE TOUCHE TOHMATSU
+- [[rel-f501d67b2b3b5ec6a20d54866e102017|PROCURES_FROM]] — Australian Prudential Regulation Authority → DELOITTE TOUCHE TOHMATSU
+- [[rel-f589e5dcb4cf5c5eb4b556b53e1b3555|PROCURES_FROM]] — Department of Health, Disability and Ageing → KPMG
+- [[rel-f59574e3061b58e98ed1f814d7101253|PROCURES_FROM]] — Professional Services Review → HBA CONSULTING PTY LTD
+- [[rel-f5f42a14212d5dd1ad6405cf0661ac2d|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → DELOITTE TOUCHE TOHMATSU
+- [[rel-f636eb85f7c9591bbb7f899cd4db8855|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-f6eb594937ea54fc8a10783b4f99b7c2|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → ALLEN AND CLARKE CONSULTING PTY LTD
+- [[rel-f7611a8b2fa15c20b17f62911711f7c5|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → MCKINSEY PACIFIC RIM, INC.
+- [[rel-f77d331fed3b5bbebca272045366eecf|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED
+- [[rel-f788fb7fa9305aa0845adfd048dd502b|PROCURES_FROM]] — Australian Skills Quality Authority (National Vocational Education and Training Regulator) → TAILORED HR SOLUTIONS PTY LTD
+- [[rel-f7bcc56bd96a5670804ea7c6886d8a50|PROCURES_FROM]] — Australian Public Service Commission → CENTIUM PTY LTD
+- [[rel-f7d72f415ac15b1d8f72a03e10b08e53|PROCURES_FROM]] — Australian Centre for Disease Control → CORDELTA PTY. LTD.
+- [[rel-f7f6420d811b562ab54b2d8820dab71a|PROCURES_FROM]] — Department of Climate Change, Energy, the Environment and Water → AITHER PTY LTD
+- [[rel-f84aa66b0ff0506888a4adf1d231b34c|PROCURES_FROM]] — Department of Health, Disability and Ageing → THE SAX INSTITUTE
+- [[rel-f919f37c2fbf51b8b01a6afbd61edbcd|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-f92180b20758599b9573f6eeef272dfb|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → ERNST & YOUNG
+- [[rel-f987d9a7d1a15ed990ef88bb50517026|PROCURES_FROM]] — Department of Finance → ORIMA RESEARCH PTY LTD
+- [[rel-f989572b29c653e2be68da84d4909e63|PROCURES_FROM]] — High Speed Rail Authority → DELOITTE TOUCHE TOHMATSU
+- [[rel-f98dc64a139157cbb35992d1b5df6ee4|PROCURES_FROM]] — Administrative Review Tribunal → BARDACH PTY LTD
+- [[rel-f9e015506e845e858d909016956d0ab8|PROCURES_FROM]] — Australian Research Council → CLONALVY NOMINEES PTY LTD & Others
+- [[rel-f9f1a721cbcc5d169b6407a6f230d869|PROCURES_FROM]] — Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts → FLXBL LEGAL SOLUTIONS PTY LTD
+- [[rel-fa73b3becd4754238a805ad8c584bc89|PROCURES_FROM]] — Department of Health, Disability and Ageing → EMBER ADVISORS PTY LTD
+- [[rel-fa96f347b9b457058a5271f8df74c191|PROCURES_FROM]] — Department of Agriculture, Fisheries and Forestry → Callida Pty Ltd
+- [[rel-faafbddb01aa579aa17af3a370c669d0|PROCURES_FROM]] — Department of Health, Disability and Ageing → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-fad3bab2c83f5acea8dc4f084a3c2fba|PROCURES_FROM]] — Department of Health, Disability and Ageing → ALLEN AND CLARKE CONSULTING PTY LTD
+- [[rel-fb35ff67268753fab3ef72b13a76d18f|PROCURES_FROM]] — Australian Federal Police → SYNERGY GROUP AUSTRALIA PTY LTD
+- [[rel-fcadb926697f5efb937b2883c8494a8a|PROCURES_FROM]] — Australian Prudential Regulation Authority → DELOITTE TOUCHE TOHMATSU
+- [[rel-fcb5a9f554ab546582a988d779dae62d|PROCURES_FROM]] — Department of Health, Disability and Ageing → 89 DEGREES EAST PTY. LTD.
+- [[rel-fcf881c116da5cac8cfe75d1dacf7367|PROCURES_FROM]] — Department of Health, Disability and Ageing → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-fd4fa8c2e9dd5e739f1b055d6c6f3e6c|PROCURES_FROM]] — Digital Transformation Agency → MOORE AUSTRALIA ACCOUNTING (VIC) PARTNERSHIP
+- [[rel-fd689cb42cf05f73a08d7d40cdd84a16|PROCURES_FROM]] — Department of Home Affairs → NOUS GROUP PTY. LTD.
+- [[rel-fd8d5f008b04505bb13a9c94facd889f|PROCURES_FROM]] — Australian Centre for Disease Control → SYNERGY GROUP AUSTRALIA QUEENSLAND PTY LTD
+- [[rel-fd93e157434b5ed5ac17643d7da13c30|PROCURES_FROM]] — Department of Health, Disability and Ageing → MONASH UNIVERSITY
+- [[rel-fe01eeb85b7a5214b73e7beab8f2bd50|PROCURES_FROM]] — NDIS Quality and Safeguards Commission → MOUNTAINSIDE PTY LTD
+- [[rel-fe1c225312415fbcbb449368809e0b90|PROCURES_FROM]] — Department of Health, Disability and Ageing → LA TROBE UNIVERSITY
+- [[rel-fe77bc9ab77753f19642142f9ebd7147|PROCURES_FROM]] — Office of the Special Investigator → PROTIVITI PTY LIMITED
+- [[rel-fecf1f7b6a9f5b35babe4dd225b6b563|PROCURES_FROM]] — Australian Centre for Disease Control → GALENT PTY LIMITED
+- [[rel-fee74b07e4f554658f92c011e4586a94|PROCURES_FROM]] — Professional Services Review → GREY ADVANTAGE CONSULTING PTY LIMITED
+- [[rel-ff3138b8cdec578881f6a624513b4637|PROCURES_FROM]] — Department of Home Affairs → SYNERGY GROUP AUSTRALIA PTY LTD
+- [[rel-ff7ab0caf31956aa9f040e9839727a4f|PROCURES_FROM]] — Department of Health, Disability and Ageing → WHERETO RESEARCH BASED CONSULTING PTY LTD
+- [[rel-ff7cb7c2d78d5c24867836f97182115b|PROCURES_FROM]] — National Emergency Management Agency → ERNST & YOUNG
+- [[rel-ff9e375a963650dc970e419d395903e2|PROCURES_FROM]] — Department of Defence → KPMG
+- [[rel-ffc656fe74c75f7592b9a7eaceafe3e9|PROCURES_FROM]] — Department of Health, Disability and Ageing → NOUS GROUP PTY. LTD.
+- [[rel-ffca49195127546db61d9b4f66d43fbc|PROCURES_FROM]] — Aged Care Quality and Safety Commission → GARNETT SOLUTIONS PTY LIMITED & Others
+- [[rel-fc88d69e49df5180aeac865349bb031f|PROPOSES_CHANGE_TO]] — Strengthening the Annual Superannuation Performance Test — 2026 process → Annual Superannuation Performance Test
+- [[rel-0041e12d8694549f936cb7c08b3d02dd|RESPONSIBLE_FOR]] — Equity Trustees Superannuation Limited → Smart Future Trust
+- [[rel-08c8918670ae5a61afc4603ed016366c|RESPONSIBLE_FOR]] — BUSS (Queensland) Pty Ltd → Building Unions Superannuation Scheme (Queensland)
+- [[rel-098d2e7c21525602bd0eaf6b520c82ba|RESPONSIBLE_FOR]] — Diversa Trustees Limited → OneSuper
+- [[rel-0d5956d3363f59929f0190df7f0379c4|RESPONSIBLE_FOR]] — Togethr Trustees Pty Ltd → equipsuper
+- [[rel-14955f463e4158d19609e5dc6f1dc215|RESPONSIBLE_FOR]] — Legal Super Pty Ltd → legalsuper
+- [[rel-202a217e484056bb870247bd4549cd24|RESPONSIBLE_FOR]] — Commonwealth Superannuation Corporation → Australian Defence Force Superannuation Scheme
+- [[rel-2172bc6401435876945af44abc5fb13f|RESPONSIBLE_FOR]] — H.E.S.T. Australia Ltd. → HESTA
+- [[rel-2e11cde0a3cc5cba9918520c206b5b98|RESPONSIBLE_FOR]] — AustralianSuper Pty Ltd → AustralianSuper
+- [[rel-2ecd891dd993500d81ff2cc998c02a94|RESPONSIBLE_FOR]] — Commonwealth Superannuation Corporation → Public Sector Superannuation Accumulation Plan
+- [[rel-3063b993dbaf54708e5ca62f40c2865e|RESPONSIBLE_FOR]] — Total Risk Management Pty Limited → Russell Investments Master Trust
+- [[rel-3b0b0d315dd75b62b1fdd29f5b7cab13|RESPONSIBLE_FOR]] — Prime Super Pty Ltd → Prime Super
+- [[rel-3d08f7e985905c53aed45cc69329ad06|RESPONSIBLE_FOR]] — Retail Employees Superannuation Pty. Limited → Retail Employees Superannuation Trust
+- [[rel-4ffe11181eaf5ccfa5e94fce2f9f101d|RESPONSIBLE_FOR]] — Bendigo Superannuation Pty Ltd → The Bendigo Superannuation Plan
+- [[rel-5b846ec5dfc056308c9aa9616c644c0f|RESPONSIBLE_FOR]] — Australian Ethical Superannuation Pty Ltd → Australian Ethical Retail Superannuation Fund
+- [[rel-5faf26fc584c51c7a67d3c1fd038c544|RESPONSIBLE_FOR]] — CareSuper Pty Ltd → CareSuper
+- [[rel-61c264047f225ef98702428346aed3d6|RESPONSIBLE_FOR]] — Avanteos Investments Limited → Colonial First State FirstChoice Superannuation Trust
+- [[rel-6f7cb805bf875fbcaeafc3879a8b13c8|RESPONSIBLE_FOR]] — Unisuper Limited → Unisuper
+- [[rel-706842ba17975aa38fb5dd948e1fd712|RESPONSIBLE_FOR]] — OnePath Custodians Pty Limited → Retirement Portfolio Service
+- [[rel-7b4dbf31b07b5628a7a042714f0b625f|RESPONSIBLE_FOR]] — United Super Pty Ltd → CONSTRUCTION AND BUILDING UNIONS SUPERANNUATION FUND
+- [[rel-7e480aad956c5210afb392e15cac52a8|RESPONSIBLE_FOR]] — First Super Pty Limited → First Super
+- [[rel-80aa467dfe505beb8289264a4388a3ec|RESPONSIBLE_FOR]] — Team Super Pty Ltd → Team Superannuation Fund
+- [[rel-8bd5b62689b1542382c81b67e57cafca|RESPONSIBLE_FOR]] — NGS Super Pty Limited → NGS Super
+- [[rel-a10d32f5fecb5f978c9a122f5e517bde|RESPONSIBLE_FOR]] — Rei Superannuation Fund Pty Limited → Rei Super
+- [[rel-a1412717527d5e1cac32c518b2c13f88|RESPONSIBLE_FOR]] — Australian Retirement Trust Pty Ltd → Australian Retirement Trust
+- [[rel-aebca0ed389a55b98a325bec9a235ee8|RESPONSIBLE_FOR]] — Brighter Super Trustee → Brighter Super Fund
+- [[rel-af39dce8ee2357fdb9b1006dc9ba693e|RESPONSIBLE_FOR]] — Mercer Superannuation (Australia) Limited → Mercer Super Trust
+- [[rel-afdaa6b0ea665ae0b4b3e53d6ab93763|RESPONSIBLE_FOR]] — Australian Treasury → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-b4af8bfb4d075b1b8f164609207519d5|RESPONSIBLE_FOR]] — Avanteos Investments Limited → Essential Super
+- [[rel-b7f6fe69c89555ba9236063a377cde66|RESPONSIBLE_FOR]] — Vision Super Pty Ltd → Local Authorities Superannuation Fund
+- [[rel-befdf28de9915113a93b6e4ea3fe3603|RESPONSIBLE_FOR]] — I.O.O.F. Investment Management Limited → IOOF Portfolio Service Superannuation Fund
+- [[rel-bf15c9ace2f150d7a9b33af9f35b9314|RESPONSIBLE_FOR]] — Nulis Nominees (Australia) Limited → MLC Super Fund
+- [[rel-c20f925272f45e9aa47d072cff54575b|RESPONSIBLE_FOR]] — NESS Super Pty Ltd → NESS Super
+- [[rel-d207c37083e35777a9ad0ef5977594b4|RESPONSIBLE_FOR]] — N. M. Superannuation Proprietary Limited → AMP Super Fund
+- [[rel-d3c85b74e7a6512d94bc88ba26e1619d|RESPONSIBLE_FOR]] — Host-Plus Pty. Limited → HOSTPLUS Superannuation Fund
+- [[rel-dca3b5bdeb385c1892cd636b6d67d37b|RESPONSIBLE_FOR]] — Aware Super Pty Ltd → Aware Super
+- [[rel-ec8f497be25f5783ab2ef59f829d5f3a|RESPONSIBLE_FOR]] — Vanguard Super Pty Ltd → Vanguard Super
+- [[rel-ed890ce897e7584ab33fffeccfad1bbb|RESPONSIBLE_FOR]] — Australian Meat Industry Superannuation Pty Ltd → Australian Meat Industry Superannuation Trust
+- [[rel-f93fb10582795eabab95246c548d0d59|RESPONSIBLE_FOR]] — ANZ Staff Superannuation (Australia) Pty. Limited → ANZ Australian Staff Superannuation Scheme
+- [[rel-01130b7d43735b2e8b50f73d2d43f54c|SUBMITS_TO]] — Association of Superannuation Funds of Australia → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-0b8db8a8dd2553ce85d67e78da82a9e9|SUBMITS_TO]] — Australian Investment Council → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-3654c8b0140f55b0bcf101c6f1c76e5c|SUBMITS_TO]] — Responsible Investment Association Australasia → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-3f211e39254352889297590fe7a868de|SUBMITS_TO]] — Super Members Council of Australia → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-647a2635b7e15b69b4cfa6c8a4231af1|SUBMITS_TO]] — National Seniors Australia → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-698f443631e45ab4b025852b258fdfaa|SUBMITS_TO]] — Australian Sustainable Finance Institute → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-7d3b8e0cb0ee55f1a480d1940ecff726|SUBMITS_TO]] — Retail Employees Superannuation Trust → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-905c316a957f5e82994e21f52272de7d|SUBMITS_TO]] — CFA Society Australia → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-a2eb76c690ff58b7bf41f056770eebb1|SUBMITS_TO]] — Clean Energy Investor Group → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-a6b536397d585fc5ad6b501a0baf5b7b|SUBMITS_TO]] — Actuaries Institute → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-c2cb005ce82457d7ad9cba65159d729f|SUBMITS_TO]] — The Conexus Institute → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-d2b40cd5bcd55dbbb89e37c337cfa14a|SUBMITS_TO]] — AustralianSuper → Strengthening the Annual Superannuation Performance Test — 2026 process
+- [[rel-fda3bf0bfee555b693b9c535f67d1f91|SUBMITS_TO]] — Climate Capital Forum → Strengthening the Annual Superannuation Performance Test — 2026 process

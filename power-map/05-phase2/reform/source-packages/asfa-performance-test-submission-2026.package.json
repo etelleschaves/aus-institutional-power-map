@@ -1,0 +1,347 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "asfa-performance-test-submission-2026",
+  "title": "Submission to Treasury: Strengthening the Superannuation Performance Test",
+  "catalog_source_id": "src-asfa-performance-test-submission-2026",
+  "canonical_url": "https://www.superannuation.asn.au/wp-content/uploads/2026/06/202636_Treasury_Strengthening-the-Superannuation-Performance-Test-web-version.pdf",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-19",
+  "expected_sha256": "771c0f5c08d12effb77a1af75d8ed8b1395b0ab080381fbc757e85777ac0a0a1",
+  "records": [
+    {
+      "source_external_key": "organisation:asfa",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, institutional identification",
+        "required_terms": [
+          "Association of Superannuation Funds of Australia",
+          "peak policy, research and advocacy body"
+        ],
+        "paraphrase": "The submission identifies Association of Superannuation Funds of Australia as its institutional author."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": [
+          "industry_peak_body"
+        ],
+        "canonical_name": "Association of Superannuation Funds of Australia",
+        "aliases": [
+          {
+            "name": "ASFA",
+            "alias_type": "acronym",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.superannuation.asn.au",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "tags": [
+          "CAP",
+          "CONS",
+          "INFO"
+        ],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:asfa:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, title and opening",
+        "required_terms": [
+          "Strengthening the Superannuation Performance Test",
+          "pleased to provide this submission"
+        ],
+        "paraphrase": "Association of Superannuation Funds of Australia identifies the document as a response to the Treasury consultation."
+      },
+      "payload": {
+        "event_id": "evt-d737beba427652549d896da820a456f6",
+        "event_type": "submission_made",
+        "name": "Association of Superannuation Funds of Australia submission on the 2026 performance-test consultation",
+        "description": "Public institutional submission responding to Treasury's 2026 performance-test options.",
+        "event_date": "2026-06-19",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "consultation",
+        "participant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.superannuation.asn.au",
+            "role": "submitter"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {
+          "document_sha256": "771c0f5c08d12effb77a1af75d8ed8b1395b0ab080381fbc757e85777ac0a0a1"
+        }
+      }
+    },
+    {
+      "source_external_key": "relationship:asfa:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, title and opening",
+        "required_terms": [
+          "Strengthening the Superannuation Performance Test",
+          "pleased to provide this submission"
+        ],
+        "paraphrase": "Association of Superannuation Funds of Australia identifies the document as a response to the Treasury consultation."
+      },
+      "payload": {
+        "subject_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.superannuation.asn.au"
+          }
+        ],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": [
+          "CONSULTATIVE"
+        ],
+        "decision_stages": [
+          "consultation"
+        ],
+        "qualifiers": {
+          "document": "public submission"
+        },
+        "basis_event_ids": [
+          "evt-d737beba427652549d896da820a456f6"
+        ]
+      }
+    },
+    {
+      "source_external_key": "claim:asfa:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "payload": {
+        "claim_id": "clm-3e7e8c42854d594d93a3ebcd9b122ff4",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.superannuation.asn.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-d737beba427652549d896da820a456f6",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Prefer Option 1.1 as an optional, narrowly defined CPI+X emerging-assets class with safeguards against gaming.",
+        "reasons": [
+          "Reduce disincentives for assets poorly represented by existing indices",
+          "Keep trustee use optional",
+          "Balance new investment flexibility against gaming risk"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      },
+      "source_anchors": [
+        {
+          "pdf_page": 3,
+          "locator": "PDF p. 3, summary of Option 1.1 position",
+          "required_terms": [
+            "Option 1.1",
+            "preferred approach",
+            "new asset class should be optional"
+          ],
+          "paraphrase": "ASFA prefers Option 1.1 subject to optional use and narrow eligibility safeguards."
+        },
+        {
+          "pdf_page": 5,
+          "locator": "PDF p. 5, Option 1.1 investment effects",
+          "required_terms": [
+            "would remove a disincentive to invest in eligible assets",
+            "Use of the new covered asset class should be optional"
+          ],
+          "paraphrase": "ASFA states that the category could remove an investment disincentive while remaining optional."
+        }
+      ]
+    },
+    {
+      "source_external_key": "claim:asfa:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "payload": {
+        "claim_id": "clm-09cde7a38a0b5caba983af12312c3bc6",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.superannuation.asn.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-d737beba427652549d896da820a456f6",
+        "claim_kind": "position",
+        "stance": "opposes",
+        "statement": "Do not prefer the simple reference portfolio approach because its volatility proxy and convergence incentives create material risks.",
+        "reasons": [
+          "Standard deviation omits important asset-specific risks",
+          "Funds could converge toward a less-diversified reference portfolio",
+          "Portfolio concentration could create systemic risk"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      },
+      "source_anchor": {
+        "pdf_page": 9,
+        "locator": "PDF p. 9, Option 2 assessment",
+        "required_terms": [
+          "source of systemic risk",
+          "sufficient concerns with the efficacy of an SRP approach"
+        ],
+        "paraphrase": "ASFA concludes that the proposed SRP raises sufficient efficacy and systemic-risk concerns."
+      }
+    },
+    {
+      "source_external_key": "claim:asfa:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "payload": {
+        "claim_id": "clm-9164bf1edc67596198e28b64d0743f4c",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.superannuation.asn.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-d737beba427652549d896da820a456f6",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support a three-to-five-year routine benchmark review overseen by APRA with independent technical input and prospective changes.",
+        "reasons": [
+          "Keep benchmarks representative and investable",
+          "Review fee and tax assumptions",
+          "Permit timely updates through a flexible instrument"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      },
+      "source_anchor": {
+        "pdf_page": 10,
+        "locator": "PDF p. 10, Option 3 response",
+        "required_terms": [
+          "A routine review of the benchmarks would facilitate this",
+          "three to five year review cycle"
+        ],
+        "paraphrase": "ASFA endorses a recurring APRA-led benchmark review with expert input."
+      }
+    },
+    {
+      "source_external_key": "claim:asfa:externally-directed-products",
+      "proposed_record_type": "claim",
+      "payload": {
+        "claim_id": "clm-ed4712a590345702a64eff558d85aa0a",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.superannuation.asn.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-d737beba427652549d896da820a456f6",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Address platform-product design, pathway, tax and data issues before extending the test to diversified externally directed products.",
+        "reasons": [
+          "Separately managed accounts can be member-customised",
+          "Investment pathways should be assessed separately",
+          "Test outcomes should not reflect reporting-data differences"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      },
+      "source_anchors": [
+        {
+          "pdf_page": 12,
+          "locator": "PDF p. 12, Option 4 design response",
+          "required_terms": [
+            "ahead of extending the test to externally directed products",
+            "Each pathway should be assessed separately"
+          ],
+          "paraphrase": "ASFA conditions extension to EDPs on resolving specified platform-design issues."
+        },
+        {
+          "pdf_page": 13,
+          "locator": "PDF p. 13, Option 4 implementation and data",
+          "required_terms": [
+            "Data availability presents an implementation challenge",
+            "rather data quality differences"
+          ],
+          "paraphrase": "ASFA identifies standardized, timely data as an implementation condition for extending the test."
+        }
+      ]
+    }
+  ]
+}

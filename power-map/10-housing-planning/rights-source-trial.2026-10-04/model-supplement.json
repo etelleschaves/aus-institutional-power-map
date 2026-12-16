@@ -1,0 +1,28 @@
+{
+  "schema_version": "local-authority-gap-supplement.0.1.0",
+  "status": "draft_noncanonical_evidence_supplement",
+  "recorded_on": "2026-10-04",
+  "parent_packet_sha256": "b78a7ed233a3539e899554b13cdd9bf3720bda4ae1c0a77e2aa1022783e095ab",
+  "prior_T10_supplement_sha256": "f14c6f50862e52a7211e936a6473002192e3e3eb9d1ebe24bc50bbb43611ddf4",
+  "contract_relationship": "Append-only supplement alongside the prior T10 supplement. Not a replacement seed packet, not an instance of the seed-bound draft schema, and not an import instruction.",
+  "controls": {"canonical_writes": 0, "import_ready": false, "full_extraction_authorized": false, "ontology_changes": false, "independent_human_signoff": false, "new_source_snapshots": 0},
+  "deltas": [
+    {
+      "delta_id": "local:delta:waterloo:t02:delegation-attachment-pointer",
+      "research_id": "local:research:t02",
+      "seed_record_key": "T02",
+      "seed_record_sha256": "cd99eda2f306344c26cbb7b2b499b8c084ad5a27202f31bc97e9fbfbd9fd0ec8",
+      "kind": "authority_instrument_gap",
+      "evidence_state": "source_backed_partial",
+      "attribution_basis": "report_attachment_index",
+      "anchor": {"source_ref": "local:source:w12", "inventory_id": "W12", "content_sha256": "851ccdf8293552a0645edf166f2609d365bea51eb073911e52b765967d27851c", "snapshot_reference": "snap-851ccdf8293552a0645edf166f2609d3", "pdf_page": 56, "printed_page": "53", "locator": "Final attachment table, row H", "text_check": "delegated assistant read retained page; primary assistant checked rendered row", "visual_check": "primary assistant, 4 October 2026, complete page rendered with Poppler 26.04.0 at scale-to 1500", "temporary_render_sha256": "2a99750bb5707929be58e863714e6c79d85f0f259fbba79c8278567073ccf908", "render_retained": false},
+      "finding": "The retained Gateway determination report lists an inner Attachment H titled Planning Proposal Authority Delegation.",
+      "listed_attachment": {"letter": "H", "title": "Planning Proposal Authority Delegation", "source_is_listed_instrument": false, "instrument_url": null, "instrument_id": null, "instrument_date": null, "operative_scope": null},
+      "inventory_reconciliation": {"approved_inventory_titles_explicitly_containing_appointment_or_delegation": 0, "retained_grant_instrument_identified": false, "all_unretained_document_contents_searched": false},
+      "grant_instrument_verified": false,
+      "remaining_holds": ["H1", "original_appointment_instrument", "original_delegation_instrument", "identity_review"],
+      "interpretation_limits": ["An index entry identifies a document lead, not proof of a grant, its date, valid period or scope.", "The inner Attachment H is not the same object as the outer finalisation-package label Attachment H used for W12 itself.", "No inventory title explicitly names the instrument; this does not prove it is absent from every unretained document.", "W119 is a Gateway letter to the PPA, not established as the listed delegation grant.", "X01 is the LEP amendment and cannot alone verify the PPA appointment/delegation chain."]
+    }
+  ],
+  "unchanged_trial_slots": {"T03": "Legal source rights held; commencement remains unverified", "T04": "W75 type/rights inspected, but no new substantive provision comparison; X01 also held", "T10": "Prior conflict supplement unchanged; no date adjudication"}
+}

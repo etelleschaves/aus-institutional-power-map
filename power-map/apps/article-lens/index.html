@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; img-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <title>Article Lens — MAW-AUS</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="reader.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to case</a>
+  <header class="masthead">
+    <a class="brand" href="#content"><span class="brand-mark" aria-hidden="true">a.</span><span>Article Lens<small>MAW-AUS / INSTITUTIONAL RESEARCH</small></span></a>
+    <div class="header-note"><span class="local-dot" aria-hidden="true"></span>Local reader<span class="version">0.2</span></div>
+  </header>
+  <div class="workspace">
+    <aside class="rail">
+      <div class="rail-label">CASE LIBRARY</div>
+      <label for="case-select">Choose a case</label>
+      <select id="case-select" aria-describedby="case-help"></select>
+      <p class="small" id="case-help">Three research cases. No canonical imports.</p>
+      <nav id="navigation" aria-label="Case views"></nav>
+      <div class="rail-boundary">
+        <span class="rail-label">THE READING RULE</span>
+        <p>A proposal is not a decision.<br>A power is not its exercise.<br>Silence is not non-action.</p>
+      </div>
+      <div class="rail-foot">LOCAL FILES · NO SERVICE<br>Source websites open only if you choose a citation.</div>
+    </aside>
+    <main id="content" tabindex="-1">
+      <div class="case-heading">
+        <div>
+          <p class="eyebrow" id="case-eyebrow">RESEARCH CASE</p>
+          <h1 id="case-title">Article Lens</h1>
+          <p id="case-meta" class="meta"></p>
+        </div>
+        <button id="audit-button" class="quiet" type="button">View provenance ↗</button>
+      </div>
+      <div id="review-banner" class="review-banner" role="status"></div>
+      <div id="stats" class="stats" aria-label="Case counts"></div>
+      <section id="filter-panel" class="filter-panel" aria-label="Filter claims and actors">
+        <div class="search-field">
+          <label for="search">Search claims, actors or IDs</label>
+          <input id="search" type="search" placeholder="Try AEMO, authority, c-r6c…" autocomplete="off">
+        </div>
+        <div>
+          <label for="mode">Meaning</label>
+          <select id="mode">
+            <option value="all">All claim types</option>
+            <option value="proposal">Proposals</option>
+            <option value="announcement">Announcements</option>
+            <option value="authority">Institutional powers</option>
+            <option value="reported_action">Reported actions</option>
+            <option value="documented_action">Documented actions</option>
+            <option value="analysis">Analysis</option>
+            <option value="identity">Identity</option>
+            <option value="jurisdiction">Jurisdiction</option>
+            <option value="negative_finding">Evidenced non-action</option>
+            <option value="unknown">Unknown</option>
+          </select>
+        </div>
+        <div>
+          <label for="discovery">Actor discovery</label>
+          <select id="discovery">
+            <option value="all">All actors</option>
+            <option value="explicit">Named in article</option>
+            <option value="unnamed">Beyond explicit mentions</option>
+            <option value="jurisdictional_lead">Jurisdictional leads only</option>
+          </select>
+        </div>
+        <div>
+          <label for="time">Evidence boundary</label>
+          <select id="time">
+            <option value="all">Include later enrichment</option>
+            <option value="cutoff">Published by article cutoff</option>
+          </select>
+        </div>
+        <button id="reset" class="quiet" type="button">Reset</button>
+        <p id="filter-note" class="filter-note"></p>
+      </section>
+      <div id="view-status" class="view-status" aria-live="polite"></div>
+      <section id="view" aria-label="Selected case view"></section>
+      <footer class="page-foot">Noncanonical research · The ontology is incomplete. Consistency checks do not establish factual or legal truth. No human approval is implied.</footer>
+    </main>
+  </div>
+  <dialog id="claim-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top"><span class="eyebrow">CLAIM / EVIDENCE / BOUNDARIES</span><button id="close-dialog" type="button">Close <span aria-hidden="true">×</span></button></div>
+    <div id="dialog-body"></div>
+  </dialog>
+  <noscript><p class="fatal">JavaScript is needed to explore this local data bundle. The original Markdown reports remain available in power-map/14-article-lens/reports.</p></noscript>
+</body>
+</html>

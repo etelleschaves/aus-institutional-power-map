@@ -1,0 +1,72 @@
+{
+  "recorded_on": "2026-11-03",
+  "web_queries": [
+    {
+      "query": "site.planning.vic.gov.au \"C376melb\""
+    },
+    {
+      "query": "site.gazette.vic.gov.au \"C376\" Melbourne"
+    },
+    {
+      "query": "\"C376melb\"",
+      "domains": [
+        "planning.vic.gov.au",
+        "gazette.vic.gov.au",
+        "planning-schemes.app.planning.vic.gov.au"
+      ]
+    },
+    {
+      "query": "\"C376\" \"Melbourne\"",
+      "domains": [
+        "gazette.vic.gov.au"
+      ]
+    },
+    {
+      "query": "Victorian planning scheme amendment register search amendments Melbourne",
+      "domains": [
+        "planning.vic.gov.au"
+      ]
+    }
+  ],
+  "query_result_limit": "First batch returned out-of-domain Council-linked S3 material and secondary sources; none was opened or used. Later calls used explicit domain filters. Search metadata dates treated as discovery only.",
+  "navigation_sources": [
+    "https://www.planning.vic.gov.au/planning-schemes/amendments",
+    "https://www.gazette.vic.gov.au/",
+    "https://www.gazette.vic.gov.au/gazette_bin/recent_gazettes.cfm?bct=home%7Crecentgazettes",
+    "https://www.gazette.vic.gov.au/gazette_bin/search_gateway.cfm?bct=home%7Crecentgazettes%7Csearchgazettes"
+  ],
+  "public_browser_searches": [
+    "register C376melb",
+    "Gazette C376melb",
+    "Gazette C376"
+  ],
+  "pdf_targets_opened": [
+    "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023G009.pdf",
+    "https://www.gazette.vic.gov.au/gazette/Gazettes2025/GG2025S548.pdf",
+    "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023S514.pdf",
+    "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023G022.pdf"
+  ],
+  "technical_limits": [
+    {
+      "target": "https://planning-schemes.app.planning.vic.gov.au/All%20schemes/amendments",
+      "result": "Web reader exposed JavaScript-required shell; ordinary browser rendered public search and detail successfully. No restriction bypass."
+    },
+    {
+      "target": "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023G022.pdf",
+      "result": "Web reader 400 timeout; contents unread; not retried."
+    }
+  ],
+  "successful_downloads": 1,
+  "failed_downloads": [],
+  "new_access_denials": [],
+  "inherited_denial_log": {
+    "path": "power-map/11-institutional-explanations/melbourne-c376-planning-stages.2026-11-03/search-log.json",
+    "sha256": "7feef5056228cc92e4a2f3319c5259c7d9689912938a2e9e7ab1068b134e49d8"
+  },
+  "denied_council_or_panel_targets_accessed": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "saved_search_or_alert_created": false,
+  "pending_or_uncertain_actions": false,
+  "coverage": "Observed register detail plus Gazette exact query all one result, broad query first page (1\u201350 of 74), selected 2023+ PDFs. No exhaustive issue-by-issue archive review or legal-status certification."
+}

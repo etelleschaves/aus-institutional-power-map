@@ -1,0 +1,406 @@
+{
+  "coverage_register_version": "0.1.0",
+  "register_id": "performance-test-public-submission-coverage-2026",
+  "snapshot_date": "2026-09-16",
+  "reform": {
+    "external_id": {
+      "system": "treasury_consultation_id",
+      "value": "c2026-763205"
+    },
+    "title": "Strengthening the superannuation performance test",
+    "canonical_url": "https://consult.treasury.gov.au/c2026-763205",
+    "opened": "2026-05-07",
+    "closed": "2026-06-19"
+  },
+  "coverage": {
+    "kind": "discovery_led_public_institutional_source_register",
+    "is_complete_submission_universe": false,
+    "official_submission_list_available": false,
+    "selection_rule": "Record public institutional copies or official institutional confirmation found through exact-title discovery, targeted searches of affected stakeholder classes, and current institutional submission indexes. Record selected high-salience negative searches separately as not_located; do not treat them as submissions.",
+    "non_inference": "Absence, not_located status, or lack of a public copy is not evidence that an actor did not submit, was not consulted, or did not exert influence.",
+    "known_limitations": [
+      "The Treasury consultation page did not expose a complete published submission list at the snapshot date.",
+      "The register can discover only public copies and official confirmations indexed or linked by institutions.",
+      "Confidential submissions and documents published after the snapshot date are outside the observable set.",
+      "The targeted not_located checks are analytical leads, not a complete roster of potentially affected actors."
+    ]
+  },
+  "discovery": {
+    "performed_at": "2026-09-16",
+    "methods": [
+      "treasury_consultation_page",
+      "exact_title_web_search",
+      "targeted_institutional_site_search",
+      "institutional_submission_index",
+      "primary_source_snowball"
+    ],
+    "source_policy": "Use Treasury only for the consultation boundary and use the submitting institution's own website or document host to confirm a public submission. Search results are discovery aids, not canonical evidence.",
+    "query_notes": [
+      "Searched the exact consultation title and close-date language across Australian institutional domains.",
+      "Checked public policy or submission indexes for major funds, industry peaks, professional bodies, consumer advocates, research institutes and investment-sector organisations.",
+      "Retained an official-page URL for every entry and a direct document URL when one was exposed.",
+      "Did not infer a submission from a media quote, membership, technical-working-group participation or a 2024 submission."
+    ]
+  },
+  "linked_batches": [
+    {
+      "batch_id": "performance-test-submission-position-pilot-2026",
+      "manifest_path": "power-map/05-phase2/reform/submission-position-pilot.v0.1.0.json"
+    },
+    {
+      "batch_id": "performance-test-submission-position-expansion-2026-09-16",
+      "manifest_path": "power-map/05-phase2/reform/submission-position-expansion.v0.1.0.json"
+    },
+    {
+      "batch_id": "performance-test-submission-position-access-completion-2026-09-16",
+      "manifest_path": "power-map/05-phase2/reform/submission-position-access-completion.v0.1.0.json"
+    }
+  ],
+  "entries": [
+    {
+      "entry_id": "cov-smc-performance-test-2026",
+      "actor_name": "Super Members Council of Australia",
+      "actor_category": "industry_peak",
+      "submission_title": "A Stronger Superannuation Performance Test",
+      "published_at": "2026-06-26",
+      "status": "ingested",
+      "status_reason": "The public institutional PDF is hash-locked, packaged, reviewed and represented in the canonical store.",
+      "priority": "high",
+      "next_action": "none",
+      "institutional_page_url": "https://smcaustralia.com/submissions/strengthening-the-superannuation-performance-test/",
+      "document_url": "https://smcaustralia.com/wp-content/uploads/2026/06/SMC-final-submission-strengthening-the-superannuation-performance-test.pdf",
+      "discovery_methods": ["institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "ingest_ref": {
+        "batch_id": "performance-test-submission-position-pilot-2026",
+        "package_id": "smc-performance-test-submission-2026"
+      }
+    },
+    {
+      "entry_id": "cov-actuaries-performance-test-2026",
+      "actor_name": "Actuaries Institute",
+      "actor_category": "professional_body",
+      "submission_title": "Treasury Consultation: Strengthening the superannuation performance test",
+      "published_at": "2026-06-22",
+      "status": "ingested",
+      "status_reason": "The public institutional PDF is hash-locked, packaged, reviewed and represented in the canonical store.",
+      "priority": "high",
+      "next_action": "none",
+      "institutional_page_url": "https://www.actuaries.asn.au/research-analysis/thought-leadership",
+      "document_url": "https://content.actuaries.asn.au/resources/resource-ce6yyqn64sx3-2093352434-60871",
+      "discovery_methods": ["institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "ingest_ref": {
+        "batch_id": "performance-test-submission-position-pilot-2026",
+        "package_id": "actuaries-performance-test-submission-2026"
+      }
+    },
+    {
+      "entry_id": "cov-ccf-performance-test-2026",
+      "actor_name": "Climate Capital Forum",
+      "actor_category": "investment_advocacy",
+      "submission_title": "Strengthening the Superannuation Performance Test",
+      "published_at": "2026-06-19",
+      "status": "ingested",
+      "status_reason": "The public institutional PDF is hash-locked, packaged, reviewed and represented in the canonical store.",
+      "priority": "high",
+      "next_action": "none",
+      "institutional_page_url": "https://www.climatecapitalforum.org/our-work/strengthening-the-superannuation-performance-test-submission/",
+      "document_url": "https://www.climatecapitalforum.org/wp-content/uploads/2026/06/Strengthening-the-Superannuation-Performance-Test_ccf_submission.pdf",
+      "discovery_methods": ["institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "ingest_ref": {
+        "batch_id": "performance-test-submission-position-pilot-2026",
+        "package_id": "climate-capital-forum-performance-test-submission-2026"
+      }
+    },
+    {
+      "entry_id": "cov-national-seniors-performance-test-2026",
+      "actor_name": "National Seniors Australia",
+      "actor_category": "consumer_advocacy",
+      "submission_title": "Strengthening the superannuation performance test",
+      "published_at": "2026-06-19",
+      "status": "ingested",
+      "status_reason": "The public institutional PDF is hash-locked, packaged, reviewed and represented in the canonical store.",
+      "priority": "high",
+      "next_action": "none",
+      "institutional_page_url": "https://nationalseniors.com.au/advocacy/public-submissions",
+      "document_url": "https://nationalseniors.com.au/uploads/NSA-submission-strengthening-superannuation-performance-test.pdf",
+      "discovery_methods": ["institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "ingest_ref": {
+        "batch_id": "performance-test-submission-position-pilot-2026",
+        "package_id": "national-seniors-performance-test-submission-2026"
+      }
+    },
+    {
+      "entry_id": "cov-cpa-caanz-performance-test-2026",
+      "actor_name": "CPA Australia and Chartered Accountants Australia and New Zealand",
+      "actor_category": "joint_arrangement",
+      "submission_title": "Strengthening the superannuation performance test",
+      "published_at": "2026-06-22",
+      "status": "ingested",
+      "status_reason": "The public joint PDF is hash-locked, packaged, reviewed and represented once in the canonical store.",
+      "priority": "high",
+      "next_action": "none",
+      "institutional_page_url": "https://www.cpaaustralia.com.au/policy-and-advocacy/consultations-and-submissions/superannuation",
+      "document_url": "https://www.cpaaustralia.com.au/-/media/project/cpa/corporate/documents/policy-and-advocacy/consultations-and-submissions/superannuation/2026/20260619_joint-submission---strengthening-superannuation-performance-test.pdf?rev=ce25faaeab9f40b9b1023ea22d3addeb",
+      "discovery_methods": ["institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "ingest_ref": {
+        "batch_id": "performance-test-submission-position-pilot-2026",
+        "package_id": "cpa-caanz-performance-test-submission-2026"
+      },
+      "notes": ["The joint position is one coverage entry and must not be counted once per co-author."]
+    },
+    {
+      "entry_id": "cov-asfa-performance-test-2026",
+      "actor_name": "Association of Superannuation Funds of Australia",
+      "actor_category": "industry_peak",
+      "submission_title": "Strengthening the Superannuation Performance Test",
+      "submission_date": "2026-06-19",
+      "published_at": "2026-07-08",
+      "status": "located",
+      "status_reason": "The user manually downloaded the official 14-page PDF after automated acquisition was blocked; the file is SHA-256 locked and its semantic proposals are staged for human review.",
+      "priority": "high",
+      "next_action": "review_proposals",
+      "institutional_page_url": "https://www.superannuation.asn.au/modernising-the-annual-superannuation-performance-test/",
+      "document_url": "https://www.superannuation.asn.au/wp-content/uploads/2026/06/202636_Treasury_Strengthening-the-Superannuation-Performance-Test-web-version.pdf",
+      "discovery_methods": ["exact_title_web_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "staging_ref": {
+        "batch_id": "performance-test-submission-position-access-completion-2026-09-16",
+        "package_id": "asfa-performance-test-submission-2026",
+        "sha256": "771c0f5c08d12effb77a1af75d8ed8b1395b0ab080381fbc757e85777ac0a0a1"
+      }
+    },
+    {
+      "entry_id": "cov-australiansuper-performance-test-2026",
+      "actor_name": "AustralianSuper",
+      "actor_category": "superannuation_fund",
+      "submission_title": "AustralianSuper submission to Treasury's consultation on strengthening the superannuation performance test",
+      "submission_date": "2026-06-19",
+      "status": "located",
+      "status_reason": "The user manually downloaded the official 8-page PDF after automated acquisition was blocked; the file is SHA-256 locked and its semantic proposals are staged for human review.",
+      "priority": "high",
+      "next_action": "review_proposals",
+      "institutional_page_url": "https://www.australiansuper.com/about-us/advocacy",
+      "document_url": "https://www.australiansuper.com/-/media/australian-super/files/about-us/policy-submissions/2026/submission-to-treasury---strengthening-the-superannuation-performance-test.pdf",
+      "discovery_methods": ["targeted_institutional_site_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "staging_ref": {
+        "batch_id": "performance-test-submission-position-access-completion-2026-09-16",
+        "package_id": "australiansuper-performance-test-submission-2026",
+        "sha256": "e4904f6bcf6598d101f82e5c0ef562189b60ed4e6db7f9029491b95c23deab26"
+      }
+    },
+    {
+      "entry_id": "cov-asfi-performance-test-2026",
+      "actor_name": "Australian Sustainable Finance Institute",
+      "actor_category": "industry_peak",
+      "submission_title": "ASFI Submission on Your Future Your Super Performance Test",
+      "published_at": "2026-06-19",
+      "status": "located",
+      "status_reason": "The official PDF was acquired and SHA-256 locked; semantic package proposals are staged for human review and are not canonical.",
+      "priority": "high",
+      "next_action": "review_proposals",
+      "institutional_page_url": "https://www.asfi.org.au/publications/yfys-superannuation-performance-test-reforms-submission",
+      "document_url": "https://www.asfi.org.au/s/ASFI-Submission_YFYS-Superannuation-Performance-Test_Jun26.pdf",
+      "discovery_methods": ["exact_title_web_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "staging_ref": {
+        "batch_id": "performance-test-submission-position-expansion-2026-09-16",
+        "package_id": "asfi-performance-test-submission-2026",
+        "sha256": "330fb5fac81b8ebfc722784a830b067c8f20cb9255148a38bc798ae6d0aadc6a"
+      }
+    },
+    {
+      "entry_id": "cov-conexus-performance-test-2026",
+      "actor_name": "The Conexus Institute",
+      "actor_category": "research_institute",
+      "submission_title": "Treasury consultation: Strengthening the superannuation performance test",
+      "published_at": "2026-06-26",
+      "status": "located",
+      "status_reason": "The official PDF was acquired and SHA-256 locked; semantic package proposals are staged for human review and are not canonical.",
+      "priority": "high",
+      "next_action": "review_proposals",
+      "institutional_page_url": "https://theconexusinstitute.org.au/submissions/",
+      "document_url": "https://theconexusinstitute.org.au/wp-content/uploads/2026/06/Strengthening-the-superannuation-performance-test-Conexus-Institute-sunbmission-26-June-2026-FINAL-updated.pdf",
+      "discovery_methods": ["exact_title_web_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "staging_ref": {
+        "batch_id": "performance-test-submission-position-expansion-2026-09-16",
+        "package_id": "conexus-performance-test-submission-2026",
+        "sha256": "55d58ca6b6929e872de665218539ab954f49d73f82f27c390d502a6d2c1c4d36"
+      }
+    },
+    {
+      "entry_id": "cov-riaa-performance-test-2026",
+      "actor_name": "Responsible Investment Association Australasia",
+      "actor_category": "industry_peak",
+      "submission_title": "AU Treasury — Strengthening the superannuation performance test",
+      "published_at": "2026-06-19",
+      "status": "located",
+      "status_reason": "The official PDF was acquired and SHA-256 locked; semantic package proposals are staged for human review and are not canonical.",
+      "priority": "high",
+      "next_action": "review_proposals",
+      "institutional_page_url": "https://www.responsibleinvestment.org/events-news/item/au-treasury---strengthening-the-superannuation-performance-test",
+      "document_url": "https://cdn.prod.website-files.com/67a17dcc2362afe3723b9c97/6a39e489536154d2e1e95b90_RIAA%20Submission_Performance%20Test%202026%20Proposed%20Reforms.pdf",
+      "discovery_methods": ["exact_title_web_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "staging_ref": {
+        "batch_id": "performance-test-submission-position-expansion-2026-09-16",
+        "package_id": "riaa-performance-test-submission-2026",
+        "sha256": "12e4ab8acfe97927339672a823028aa70f0b0013d91d8584e8acff634951a36b"
+      }
+    },
+    {
+      "entry_id": "cov-rest-performance-test-2026",
+      "actor_name": "Rest Super",
+      "actor_category": "superannuation_fund",
+      "submission_title": "Rest's submission to Treasury on Strengthening the Superannuation Performance Test",
+      "published_at": "2026-07-01",
+      "status": "located",
+      "status_reason": "The official PDF was acquired and SHA-256 locked; semantic package proposals are staged for human review and are not canonical.",
+      "priority": "high",
+      "next_action": "review_proposals",
+      "institutional_page_url": "https://rest.com.au/why-rest/about-rest/advocacy/policy-submissions",
+      "document_url": "https://rest.com.au/rest_web/media/documents/media-centre/rest-submission-strengthening-the-superannuation-performance-test-june-2026.pdf",
+      "discovery_methods": ["targeted_institutional_site_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "staging_ref": {
+        "batch_id": "performance-test-submission-position-expansion-2026-09-16",
+        "package_id": "rest-performance-test-submission-2026",
+        "sha256": "3bc8302a1ff679df045860f885539b5685c5cf295ee8977ba67a57978621b075"
+      }
+    },
+    {
+      "entry_id": "cov-cfa-australia-performance-test-2026",
+      "actor_name": "CFA Society Australia",
+      "actor_category": "professional_body",
+      "submission_title": "Treasury Consultation Paper: Strengthening the Superannuation Performance Test",
+      "status": "located",
+      "status_reason": "The official PDF was acquired and SHA-256 locked; semantic package proposals are staged for human review and are not canonical.",
+      "priority": "high",
+      "next_action": "review_proposals",
+      "institutional_page_url": "https://cfas.org.au/insights/advocacy/",
+      "document_url": "https://cfas.org.au/wp-content/uploads/2026/07/CFASA-Treasury-Submission-Strengthening-the-superannuation-performance-test.pdf",
+      "discovery_methods": ["exact_title_web_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "staging_ref": {
+        "batch_id": "performance-test-submission-position-expansion-2026-09-16",
+        "package_id": "cfa-australia-performance-test-submission-2026",
+        "sha256": "fd16b342185dd9e20a29ba4efe1d37ca219fb04933311599171d916db7b76b4f"
+      }
+    },
+    {
+      "entry_id": "cov-ceig-performance-test-2026",
+      "actor_name": "Clean Energy Investor Group",
+      "actor_category": "industry_peak",
+      "submission_title": "Strengthening the Superannuation Performance Test",
+      "published_at": "2026-06-26",
+      "status": "located",
+      "status_reason": "The official PDF was acquired and SHA-256 locked; semantic package proposals are staged for human review and are not canonical.",
+      "priority": "high",
+      "next_action": "review_proposals",
+      "institutional_page_url": "https://www.ceig.org.au/strengthening-the-superannuation-performance-test/",
+      "document_url": "https://www.ceig.org.au/strengthening-the-superannuation-performance-test/",
+      "discovery_methods": ["targeted_institutional_site_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "staging_ref": {
+        "batch_id": "performance-test-submission-position-expansion-2026-09-16",
+        "package_id": "ceig-performance-test-submission-2026",
+        "sha256": "62475db620551dccaa5cb0aa3c6ed52e62bbe6ab715ab2543ad01a46bad25f58"
+      }
+    },
+    {
+      "entry_id": "cov-aic-performance-test-2026",
+      "actor_name": "Australian Investment Council",
+      "actor_category": "industry_peak",
+      "submission_title": "Superannuation performance test submission",
+      "published_at": "2026-07-03",
+      "status": "located",
+      "status_reason": "The official PDF was acquired and SHA-256 locked; semantic package proposals are staged for human review and are not canonical.",
+      "priority": "high",
+      "next_action": "review_proposals",
+      "institutional_page_url": "https://investmentcouncil.com.au/site/advocacy/Submission-Pages/superannuation-performance-test.aspx?WebsiteKey=94048862-5e22-4103-8cf8-84cba7830692",
+      "document_url": "https://investmentcouncil.com.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/50d15502-515f-4fab-9a1d-608fe6f44a96/Strengthening%20the%20Superannuation%20Performance%20Test%20-%20June%202026.pdf",
+      "discovery_methods": ["targeted_institutional_site_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "staging_ref": {
+        "batch_id": "performance-test-submission-position-expansion-2026-09-16",
+        "package_id": "aic-performance-test-submission-2026",
+        "sha256": "3db157900c0a0c60aea7cc675750632de14d1a485be61e8557709732aabc0c51"
+      }
+    },
+    {
+      "entry_id": "cov-fsc-performance-test-2026",
+      "actor_name": "Financial Services Council",
+      "actor_category": "industry_peak",
+      "submission_title": "Strengthening the superannuation performance test",
+      "status": "confirmed_no_public_copy",
+      "status_reason": "The FSC's September 2026 policy update confirms that it made a submission, but no public submission document was located on the checked FSC resource pages.",
+      "priority": "normal",
+      "next_action": "locate_public_copy",
+      "institutional_page_url": "https://fsc.org.au/news/fsc-policy-updates/fsc-policy-update-issue-91",
+      "discovery_methods": ["targeted_institutional_site_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "notes": ["The 8 May 2026 FSC media release is a public position but is not treated as the submission document."]
+    },
+    {
+      "entry_id": "cov-hesta-performance-test-2026",
+      "actor_name": "HESTA",
+      "actor_category": "superannuation_fund",
+      "submission_title": "Strengthening the superannuation performance test",
+      "status": "not_located",
+      "status_reason": "HESTA's current public policy-submission index lists other 2026 submissions but no public item with this consultation title was located.",
+      "priority": "low",
+      "next_action": "recheck_source",
+      "institutional_page_url": "https://www.hesta.com.au/about-us/super-with-impact/advocating-for-change",
+      "discovery_methods": ["targeted_institutional_site_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "notes": ["This status does not establish whether HESTA submitted privately or through a representative body."]
+    },
+    {
+      "entry_id": "cov-cbus-performance-test-2026",
+      "actor_name": "Cbus Super",
+      "actor_category": "superannuation_fund",
+      "submission_title": "Strengthening the superannuation performance test",
+      "status": "not_located",
+      "status_reason": "Cbus's current submissions index lists other 2026 items and a 2024 performance-test submission, but no public 2026 consultation submission was located.",
+      "priority": "low",
+      "next_action": "recheck_source",
+      "institutional_page_url": "https://www.cbussuper.com.au/about-us/news",
+      "discovery_methods": ["targeted_institutional_site_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "notes": ["This status does not establish whether Cbus submitted privately or through a representative body."]
+    },
+    {
+      "entry_id": "cov-super-consumers-performance-test-2026",
+      "actor_name": "Super Consumers Australia",
+      "actor_category": "consumer_advocacy",
+      "submission_title": "Strengthening the superannuation performance test",
+      "status": "not_located",
+      "status_reason": "Targeted institutional searches located a contemporaneous public position and the organisation's 2024 submission, but not a public 2026 consultation submission.",
+      "priority": "low",
+      "next_action": "recheck_source",
+      "institutional_page_url": "https://superconsumers.com.au/research-and-policy/",
+      "discovery_methods": ["targeted_institutional_site_search", "institutional_submission_index"],
+      "checked_at": "2026-09-16",
+      "notes": [
+        "The 8 May 2026 media release is relevant public-position evidence but is not counted as a consultation submission.",
+        "This status does not establish whether Super Consumers Australia submitted privately."
+      ]
+    }
+  ],
+  "expected_counts": {
+    "total": 18,
+    "confirmed_no_public_copy": 1,
+    "duplicate": 0,
+    "excluded": 0,
+    "inaccessible": 0,
+    "ingested": 5,
+    "located": 9,
+    "not_located": 3
+  }
+}

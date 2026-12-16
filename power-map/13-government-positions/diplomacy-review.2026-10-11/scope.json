@@ -1,0 +1,75 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-11",
+  "status": "research_authorized_decisions_pending",
+  "authorization": "User accepted the diplomacy research-and-review sequence; individual admission decisions must return for approval before population.",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "jurisdiction": "AU",
+  "family": "diplomatic",
+  "coverage_domain": "diplomacy",
+  "research_targets": [
+    {
+      "key": "tokyo_embassy",
+      "kind": "embassy",
+      "location_target": "Tokyo, Japan"
+    },
+    {
+      "key": "wellington_high_commission",
+      "kind": "high_commission",
+      "location_target": "Wellington, New Zealand"
+    },
+    {
+      "key": "new_york_un_mission",
+      "kind": "multilateral_mission",
+      "location_target": "New York, United States",
+      "representation_target": "United Nations"
+    },
+    {
+      "key": "los_angeles_consulate",
+      "kind": "consulate_general",
+      "location_target": "Los Angeles, United States"
+    }
+  ],
+  "maximum_contexts": 4,
+  "maximum_candidates_per_context": 3,
+  "selection_rule": "Purposive four-context research sample, up to three explicit descriptions per context, no admission quota. Targets are research choices, not pre-established source findings. Prefer official DFAT/mission pages; preserve compound labels, acting/honorary qualifiers and unknowns.",
+  "source_universe_rule": "One named source page/edition per universe; define exact title-bearing fields/sections and reconcile each selected occurrence to proposed_addition, reuse, duplicate, defer or exclude. Selected transcription completeness never certifies a whole mission, national post list or simultaneous establishment.",
+  "geography_rule": "Australian governmental jurisdiction, host location, representational destination and source-reported accreditation are distinct. A location alone does not establish diplomatic accreditation, consular district, employer, legal identity or authority. Unknowns remain null; no formal credentials or acceptance event inferred.",
+  "exclusions": [
+    "Holder names, personal biographical prose and contact values; only explicitly scoped anonymous appointment/posting date observations are retained as temporal controls",
+    "Foreign governments' missions in Australia",
+    "National current-headcount and full-mission establishment claims",
+    "New authority, appointment, reporting or accreditation graph edges",
+    "Honorary consuls, envoys or subordinate staff inferred from generic titles or assumptions",
+    "Permanent aliases and cross-time identity decisions"
+  ],
+  "source_time_rule": "Observation, source publication/update, announced future appointments, credentials/events and role validity are separate. Use exact source qualifiers; all proposed validity dates, capacity, currentness and vacancy stay null/not_assessed absent separately approved role-specific evidence.",
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 665,
+    "new_position_ids_allocated": false,
+    "population_applied": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  }
+}

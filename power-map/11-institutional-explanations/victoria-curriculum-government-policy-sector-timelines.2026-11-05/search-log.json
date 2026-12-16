@@ -1,0 +1,102 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site:vcaa.vic.edu.au \"Victorian Curriculum\" \"Version 2.0\" \"approved\"",
+    "site:education.vic.gov.au \"Victorian Curriculum F\u201310 Version 2.0\" \"2025\" \"2026\"",
+    "site:vcaa.vic.edu.au \"Version 2.0\" \"implementation timeline\""
+  ],
+  "query_calls": 1,
+  "unique_network_tool_calls": 3,
+  "source_operations": [
+    {
+      "url": "https://www2.education.vic.gov.au/pal/curriculum-programs/policy",
+      "at_utc": "2026-11-05T16:16:57.774510+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable170lineofficialDepartmentpolicyupdated26October2026;currentgovernment-schoolimplementationrequirements2025/26/27,pendinglanguages,plannedcurriculumdocumentationandVCAA/Department/VRQAroles. Notasignedstatutoryadoptioninstrumentorhistorical2025policycapture."
+    },
+    {
+      "url": "https://www.vcaa.vic.edu.au/curriculum/foundation-10-version-2/victorian-curriculum-f-10-version-20",
+      "at_utc": "2026-11-05T16:16:57.774631+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable171lineVCAAcurrentoverview,Term22026timelineimageandpartialtextdescription;sectorresponsibilities,continuedv1areasand2027A-Dtransition. Imageitselfnotinspected;generalstartedteachingstatementnotindependentschoolrecords."
+    },
+    {
+      "url": "https://f10.vcaa.vic.edu.au/",
+      "at_utc": "2026-11-05T16:16:57.774695+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable115linecurrentVersion2homewithTerm42026updates,publiccurriculum/resourcecategoriesandtimetablelink. Notoriginalapprovalorproofresourceuptake/classroomdelivery."
+    },
+    {
+      "source_ref": "turn1675view0",
+      "link_id": 22,
+      "public_identity": "VCAA Revised curriculum planning and reporting guidelines public PDF linked from readable Department policy; not school/private portal",
+      "at_utc": "2026-11-05T16:17:37.182715+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "resolved_url_postcheck_required": true,
+      "outcome_pending": false,
+      "url": "https://www.vcaa.vic.edu.au/sites/default/files/Documents/viccurric/RevisedF-10CurriculumPlanningReportingGuidelines.pdf",
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable34page1177lineVCAAguidelines;selectedphysical1\u20135cover,editionMay2023,summaryscope,sectoralrequirementsandcurriculumvsschoolprogramdistinction. Currentpolicylinkdoesnotmakethisarevised2026Version2adoptioninstrument. Textonly,notarchive/visual/fullhistoricalsurvey."
+    }
+  ],
+  "source_operations_count": 4,
+  "unique_original_targets": 4,
+  "readable_primary_publications": 4,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "new_technical_failures": 0,
+  "requests_after_confirmed_failure": 0,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/cyber-commencement-search-acara-endorsement-implementation.2026-11-05/next-step.json",
+      "sha256": "a3fb3c9cb35636656b661d70bb299eb16c20ad930fe46dd88bb33f63127714e7"
+    },
+    "stops_checked": 136,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 7,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": {
+      "at_utc": "2026-11-05T16:16:42.825985+00:00",
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domains_checked": [
+        "abcb.gov.au"
+      ],
+      "queries_do_not_target_stopped_sources": true,
+      "scope": "Bounded Victorian F10curriculum local approval/implementation case; distinct from prior QCAA individual recognition/QCE work. No relevant VCAA/Department policy source stop matched; no source recovery."
+    }
+  },
+  "coverage": "Threequeries/onecall;threeofficialopens/onecall;onepubliclinkedguidelinesPDFclick/onecall:threewebcalls/fourURLidentities/fouroperations. All readable, no failed-target retry. SelectedPDFcover/summaryphysical1\u20135,notwhole34pagecontentaudit. VCAAtimelineimagewasnotrequested/inspected;partialtextdescriptionqualified. PrivateCatholicSSO/departmentportals,actualschoolrecords,fullcurriculumdiff,statutory/historicalapprovalinstrumentandpolicyarchivesnotaccessed. No additional topic."
+}

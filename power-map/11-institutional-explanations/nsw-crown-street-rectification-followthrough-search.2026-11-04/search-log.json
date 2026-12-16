@@ -1,0 +1,227 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:nsw.gov.au \"373 Crown\" \"rectification\"",
+    "site:nsw.gov.au \"373 Crown\" \"revocation\"",
+    "site:wollongong.nsw.gov.au \"373 Crown\" \"occupation certificate\"",
+    "site:nsw.gov.au \"601 764 578\" \"revoked\"",
+    "site:nsw.gov.au \"PSR Crownview Investment\" \"revoked\"",
+    "site:wollongong.nsw.gov.au \"373 Crown Street\" \"certificate\"",
+    "site:planningportal.nsw.gov.au \"373 Crown\" \"occupation\""
+  ],
+  "query_calls": 3,
+  "unique_primary_targets": 4,
+  "readable_primary_publications": 4,
+  "selected_substantive_text_publications": 3,
+  "metadata_only_publications": 1,
+  "guarded_source_operations": 8,
+  "exact_destination_preflighted_operations": 6,
+  "publisher_identity_link_preflighted_operations": 2,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "technical_failed_request_attempts": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 2,
+  "visual_pages_inspected": 0,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nsw-crown-street-prohibition-order-exercise-boundaries.2026-11-04/next-step.json",
+      "sha256": "5aaf50123e7b4c0c19b7077a5da2e2aef3da2a070c95203966237313e3b2f832"
+    },
+    "stops_checked": 111,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      },
+      {
+        "url": "https://www.psc.gov.au/sites/default/files/2025-08/The%20CPA%20Australia%20Professional%20Standards%20Scheme%20%282025-2030%29.pdf",
+        "pdf_zero_based_pages_requested": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "physical_pages_requested": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshots or claim visual review. Scheme PDF text was readable; this is a rendering/inspection limit, not an unread PDF or observed HTTP denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.nsw.gov.au/departments-and-agencies/building-commission/register-of-building-work-orders/work-order-for-373-crown-st-wollongong-2500-redacted",
+        "action": "Read matched public373CrownStreetrectification/revocation/certificate evidence;no private resident/builder portal or stopped-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 111,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:59:42.703722+00:00",
+        "outcome": "Readable official BWRO landing publication and metadata; not independent service, completed works or present-status proof."
+      },
+      {
+        "url": "https://www.nsw.gov.au/departments-and-agencies/building-commission/register-of-building-work-orders/building-work-rectification-order-373-crown-street-2-parkinson-street-wollongong-nsw-2500",
+        "action": "Read matched public373CrownStreetrectification/revocation/certificate evidence;no private resident/builder portal or stopped-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 111,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:59:42.703826+00:00",
+        "outcome": "Readable official BWRO landing publication and metadata; not independent service, completed works or present-status proof."
+      },
+      {
+        "url": "https://www.nsw.gov.au/sites/default/files/noindex/resources/building-work-rectification-order-373-crown-st-wollongong-2500-redacted.pdf",
+        "action": "Read official labelledBWROPDFlink41 from matched developer/address/lot landing page;exact destination unexposed before click.",
+        "preflight_passed": true,
+        "stops_at_preflight": 111,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:59:55.858444+00:00",
+        "publisher_link_source_url": "https://www.nsw.gov.au/departments-and-agencies/building-commission/register-of-building-work-orders/work-order-for-373-crown-st-wollongong-2500-redacted",
+        "publisher_link_id": 41,
+        "exact_destination_exposed_before_request": false,
+        "preflight_method": "Official matched BWRO publisher/address/lot/developer and labelledPDF41 identity checked against stops/restrictions;no known stopped identity overlap.",
+        "resolved_destination_checked_against_stops_after_request": true,
+        "outcome": "12pagePDFmetadata;zero extracted text lines,not access denial. Originalbody not yet visually verified."
+      },
+      {
+        "url": "https://www.nsw.gov.au/sites/default/files/noindex/resources/building-work-rectification-order-373-crown-st-wollongong-2500.pdf",
+        "action": "Read official labelledBWROPDFlink41 from matched developer/address/lot landing page;exact destination unexposed before click.",
+        "preflight_passed": true,
+        "stops_at_preflight": 111,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:59:55.858540+00:00",
+        "publisher_link_source_url": "https://www.nsw.gov.au/departments-and-agencies/building-commission/register-of-building-work-orders/building-work-rectification-order-373-crown-street-2-parkinson-street-wollongong-nsw-2500",
+        "publisher_link_id": 41,
+        "exact_destination_exposed_before_request": false,
+        "preflight_method": "Official matched BWRO publisher/address/lot/developer and labelledPDF41 identity checked against stops/restrictions;no known stopped identity overlap.",
+        "resolved_destination_checked_against_stops_after_request": true,
+        "outcome": "Readable12page435linePDF;decisiondate/version and relationship not yet inferred."
+      },
+      {
+        "url": "https://www.nsw.gov.au/sites/default/files/noindex/resources/building-work-rectification-order-373-crown-st-wollongong-2500-redacted.pdf",
+        "action": "One screenshot request for original February BWRO,zero-based page0",
+        "preflight_passed": true,
+        "stops_at_preflight": 111,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T11:00:30.652912+00:00",
+        "outcome": "String/reference only,no inspectable image,no visual finding,no repeat."
+      },
+      {
+        "url": "https://www.nsw.gov.au/sites/default/files/noindex/resources/building-work-rectification-order-373-crown-st-wollongong-2500-redacted.pdf",
+        "action": "One screenshot request for original February BWRO,zero-based page11",
+        "preflight_passed": true,
+        "stops_at_preflight": 111,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T11:00:30.652994+00:00",
+        "outcome": "String/reference only,no inspectable image,no visual finding,no repeat."
+      },
+      {
+        "url": "https://www.nsw.gov.au/sites/default/files/noindex/resources/building-work-rectification-order-373-crown-st-wollongong-2500.pdf",
+        "action": "Read March BWRO435-line extracted text",
+        "preflight_passed": true,
+        "stops_at_preflight": 111,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T11:00:30.653030+00:00",
+        "outcome": "Readable March order, selected identification,requirements,conditions and reasons;not completed work or supersession proof."
+      },
+      {
+        "url": "https://www.nsw.gov.au/sites/default/files/noindex/resources/building-work-rectification-order-373-crown-st-wollongong-2500.pdf",
+        "action": "Find revok in March BWRO",
+        "preflight_passed": true,
+        "stops_at_preflight": 111,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T11:00:30.653064+00:00",
+        "outcome": "Tool reports no matching text,despite accessible extracted body containing revoked. No absence inference or no-revocation conclusion derived from search response."
+      }
+    ],
+    "new_failures": []
+  },
+  "new_unavailable_visual_requests": [
+    {
+      "url": "https://www.nsw.gov.au/sites/default/files/noindex/resources/building-work-rectification-order-373-crown-st-wollongong-2500-redacted.pdf",
+      "physical_pages_requested": [
+        1,
+        12
+      ],
+      "zero_based_pages_requested": [
+        0,
+        11
+      ],
+      "request_calls": 1,
+      "observed_result": "Two string/reference results, no inspectable image payload. No image viewed or visual body verification completed.",
+      "source_body_status": "Twelve-page PDF metadata with zero extracted text lines; not HTTP/body access denial.",
+      "retry_or_alternate_render_used": false,
+      "do_not_repeat": true
+    }
+  ],
+  "text_search": {
+    "pattern": "revok",
+    "report": "March-PDF",
+    "extracted_lines": 435,
+    "tool_result": "No matching text found",
+    "conflicting_readable_body_contains_revoked": true,
+    "conclusion": "No absence conclusion. Readable duration/stopwork text governs our description,not failed find matching."
+  },
+  "coverage": "Sevenqueries/threecalls;fourpublicresources,eightguardedoperations. Two PDFclicks used official matched publisher/label identity then exact destination on resolution;other6exactrequests preflighted. Two February screenshot pages returned no images and were not repeated;body0text not treated as HTTPdenial. March is distinct independently published later order,not recovery of February wording. No new register-shell request or private/API/browser/copy recovery.",
+  "not_opened": [
+    "Unrelated statutory/councilfinancial/heritagetree/differentlot and same-street search results not accepted as matched records. Search-only2021DAmodificationpublication not treated as2024occupationcertificate. No complete Council/court/register universe searched.",
+    "OriginalFebruaryfullbody,serviceproof,actualdelegategrant,Actedition,technicaltestresults/completionreports,SWO,matched revocation/stay/certificate,private resident/title/account orbanksettlement not read. No sourcebytes/visualaudit,outreach/upload/publication or externalaction."
+  ],
+  "result": "February publication located/body gap persists;March issued order/requirements readable. No matched later revocation/certificate established within bounded search,not proof of absence. No failed-source request,newstop,retry or recovery."
+}

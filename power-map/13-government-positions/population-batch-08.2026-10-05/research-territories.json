@@ -1,0 +1,492 @@
+{
+  "sources": [
+    {
+      "id": "b8-territories-act-supreme-judiciary",
+      "url": "https://www.courts.act.gov.au/supreme/about-the-courts/judiciary",
+      "title": "Judiciary",
+      "publisher": "ACT Supreme Court",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Current Judiciary / Chief Justice heading and opening court composition paragraph.",
+      "scope": "Corroborates inherited Chief Justice label.",
+      "limits": "No names, numerical establishment, acting appointments or biographies imported. Page wording does not establish present occupancy; linked PDFs not read."
+    },
+    {
+      "id": "b8-territories-act-registry",
+      "url": "https://courts.act.gov.au/contact/administration",
+      "title": "ACT Courts Registry and Administration",
+      "publisher": "ACT Courts",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "ACT Supreme Court and ACT Magistrates Court contact tables, named Registrar rows.",
+      "scope": "Two court-scoped registrar labels.",
+      "limits": "Shared administrative directory is not proof of separate employers or legal appointments. Contact information and CEO rows excluded; one scope per court, no duplicate central CEO."
+    },
+    {
+      "id": "b8-territories-act-lower-judiciary",
+      "url": "https://www.courts.act.gov.au/magistrates/about-the-courts/magistrates-court-judiciary",
+      "title": "Magistrates Court Judiciary",
+      "publisher": "ACT Magistrates Court",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Current ACT Magistrates / Chief Magistrate heading.",
+      "scope": "Chief Magistrate label.",
+      "limits": "Judiciary pages may update at different times; overlapping personal listings across court pages are not occupancy evidence. No names, dates of personal appointments, special-magistrate seats or powers imported."
+    },
+    {
+      "id": "b8-territories-act-acat-structure",
+      "url": "https://www.acat.act.gov.au/about_acat/organisational-structure",
+      "title": "Organisational structure",
+      "publisher": "ACT Civil and Administrative Tribunal",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening leadership sentence and Leadership team list, President and ACAT Registrar entries.",
+      "scope": "President and tribunal registrar labels.",
+      "limits": "Other members, deputy registrars and shared ACT Courts and Tribunal CEO are not added. Administrative hosting is not a control relationship; tribunal membership is not automatically judicial office."
+    },
+    {
+      "id": "b8-territories-nt-supreme-judges",
+      "url": "https://supremecourt.nt.gov.au/about/judges",
+      "title": "Judges",
+      "publisher": "Supreme Court of the Northern Territory",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Judges list, Chief Justice and Associate Justice links.",
+      "scope": "Inherited Chief Justice label and Associate Justice wording.",
+      "limits": "Names, acting and additional judge lists and capacity excluded. Associate Justice label is not a second office alongside Associate Judge wording on its profile."
+    },
+    {
+      "id": "b8-territories-nt-associate-role",
+      "url": "https://supremecourt.nt.gov.au/about/judges/vince-luppino",
+      "title": "Associate Justice role profile",
+      "publisher": "Supreme Court of the Northern Territory",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening substantive paragraph describing the Associate Judge.",
+      "scope": "Associate Judge label, with Associate Justice heading variant.",
+      "limits": "The two labels are recorded as one description. Biographies, former Master title, judicial powers and ex officio registrar/board capacities are not new positions. No legal synonym determination."
+    },
+    {
+      "id": "b8-territories-nt-supreme-registry",
+      "url": "https://supremecourt.nt.gov.au/about/registry",
+      "title": "The Registry",
+      "publisher": "Supreme Court of the Northern Territory",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening sentence naming the Registrar of the Darwin Supreme Court and the Alice Springs counterpart.",
+      "scope": "Explicit geographic registry labels; Darwin sampled.",
+      "limits": "Older Master wording remains elsewhere on the page; no whole-page currentness finding. Names, powers, contacts and concurrent probate/tribunal/board titles excluded. Alice Springs label noted as unpopulated, not absent."
+    },
+    {
+      "id": "b8-territories-nt-lower-judges",
+      "url": "https://localcourt.nt.gov.au/about-us/judges",
+      "title": "Judges",
+      "publisher": "Local Court of the Northern Territory",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Judges table, Chief Judge row.",
+      "scope": "Chief Judge label.",
+      "limits": "Names, appointment dates, deputy seats and specialty managing roles not imported. A table of people does not establish a complete current roster of offices."
+    },
+    {
+      "id": "b8-territories-nt-lower-registry",
+      "url": "https://localcourt.nt.gov.au/contact-us",
+      "title": "Contact Us",
+      "publisher": "Local Court of the Northern Territory",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Darwin section, Principal Registrar and Director heading.",
+      "scope": "Combined Principal Registrar and Director label.",
+      "limits": "One combined display title in the Darwin section, not two legal appointments or a territory-wide staffing conclusion. Regional, judicial and other registrar labels remain outside this sample. No names or contact details imported."
+    },
+    {
+      "id": "b8-territories-nt-ntcat-about",
+      "url": "https://ntcat.nt.gov.au/about-us",
+      "title": "About Us",
+      "publisher": "Northern Territory Civil and Administrative Tribunal",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "About Us institutional description and Membership link.",
+      "scope": "Tribunal context and navigation.",
+      "limits": "Not a court classification, statutory-power assessment or advice about proceedings. Stated member totals differ from membership page; no headcount adopted."
+    },
+    {
+      "id": "b8-territories-nt-ntcat-membership",
+      "url": "https://ntcat.nt.gov.au/about-us/membership",
+      "title": "Membership",
+      "publisher": "Northern Territory Civil and Administrative Tribunal",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Membership of NTCAT, President wording and following role sentence.",
+      "scope": "President label.",
+      "limits": "The text says two permanent members but lists three people and differs from About Us total. Only the President label is adopted; no names, staffing totals or currentness certification."
+    },
+    {
+      "id": "b8-territories-nt-ntcat-review",
+      "url": "https://ntcat.nt.gov.au/after-ntcat/how-challenge-ntcat-order",
+      "title": "How to Challenge a NTCAT Order",
+      "publisher": "Northern Territory Civil and Administrative Tribunal",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Internal review paragraphs naming NTCAT President.",
+      "scope": "Corroborating President label in substantive HTML.",
+      "limits": "Procedural guidance used only for title evidence. No legal powers, appeal routes, deadlines or directions to act imported; same-site source is not independent institutional corroboration."
+    },
+    {
+      "id": "b8-territories-nt-ntcat-registrar",
+      "url": "https://ntcat.nt.gov.au/contact-us",
+      "title": "Contact",
+      "publisher": "Northern Territory Civil and Administrative Tribunal",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Feedback and Complaints, sentence naming Registrar, NTCAT.",
+      "scope": "Tribunal Registrar label.",
+      "limits": "Contact page supports a label, not appointment status, complete staffing, authority or present occupancy. No contact details imported or communications sent."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "act_sc_registrar",
+      "title": "Supreme Court Registrar",
+      "body": "Supreme Court of the Australian Capital Territory",
+      "jurisdiction": "ACT",
+      "family_key": "court_support",
+      "role_type_ids": [
+        "court_support_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b8-territories-act-registry"
+      ],
+      "locator": "ACT Supreme Court table, Supreme Court Registrar row.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. Generic registrar title is not upgraded to Principal Registrar. The court context is functional and does not assert a separate employer."
+    },
+    {
+      "key": "act_mc_chief_magistrate",
+      "title": "Chief Magistrate",
+      "body": "ACT Magistrates Court",
+      "jurisdiction": "ACT",
+      "family_key": "judicial",
+      "role_type_ids": [
+        "chief_magistrate"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b8-territories-act-lower-judiciary"
+      ],
+      "locator": "Current ACT Magistrates / Chief Magistrate heading.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. No separate special-magistrate or acting office inferred. Names occurring on other court pages do not establish concurrent officeholding."
+    },
+    {
+      "key": "act_mc_registrar",
+      "title": "Magistrates Court Registrar",
+      "body": "ACT Magistrates Court",
+      "jurisdiction": "ACT",
+      "family_key": "court_support",
+      "role_type_ids": [
+        "court_support_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b8-territories-act-registry"
+      ],
+      "locator": "ACT Magistrates Court table, Magistrates Court Registrar row.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. Court-scoped job description only; shared services and a possible formal appointment require later research."
+    },
+    {
+      "key": "act_acat_president",
+      "title": "ACAT President",
+      "body": "ACT Civil and Administrative Tribunal",
+      "jurisdiction": "ACT",
+      "family_key": "tribunal",
+      "role_type_ids": [
+        "tribunal_president"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b8-territories-act-acat-structure"
+      ],
+      "locator": "Opening sentence, ACAT President.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. Tribunal presidency is not automatically a court or Chapter III judicial office. Shared central CEO is not replicated."
+    },
+    {
+      "key": "act_acat_registrar",
+      "title": "ACAT Registrar",
+      "body": "ACT Civil and Administrative Tribunal",
+      "jurisdiction": "ACT",
+      "family_key": "tribunal",
+      "role_type_ids": [
+        "tribunal_registrar"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b8-territories-act-acat-structure"
+      ],
+      "locator": "Leadership team list, ACAT Registrar.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. Registry job classification does not exclude possible formal appointments or adjudicative functions; those require separate evidence."
+    },
+    {
+      "key": "nt_sc_associate_judge",
+      "title": "Associate Judge",
+      "body": "Supreme Court of the Northern Territory",
+      "jurisdiction": "NT",
+      "family_key": "judicial",
+      "role_type_ids": [
+        "associate_judge"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b8-territories-nt-associate-role",
+        "b8-territories-nt-supreme-judges"
+      ],
+      "locator": "Profile opening Associate Judge paragraph; judges list uses Associate Justice.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. Associate Justice is a published variant, not a second sampled office. Ex officio titles, former Master wording and acting descriptions are not separate additions."
+    },
+    {
+      "key": "nt_sc_darwin_registrar",
+      "title": "Registrar of the Darwin Supreme Court",
+      "body": "Supreme Court of the Northern Territory",
+      "jurisdiction": "NT",
+      "family_key": "court_support",
+      "role_type_ids": [
+        "court_support_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b8-territories-nt-supreme-registry"
+      ],
+      "locator": "The Registry opening sentence, Darwin registrar clause.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. Geographic qualifier retained. Alice Springs counterpart is explicitly unsampled. Listed concurrent capacities are not legally merged or split; no principal-rank inference."
+    },
+    {
+      "key": "nt_lc_chief_judge",
+      "title": "Chief Judge",
+      "body": "Local Court of the Northern Territory",
+      "jurisdiction": "NT",
+      "family_key": "judicial",
+      "role_type_ids": [
+        "chief_judge"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b8-territories-nt-lower-judges"
+      ],
+      "locator": "Judges table, Chief Judge row.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. Published Chief Judge title retained rather than normalised to Chief Magistrate. Other judges and deputy positions are outside the sample."
+    },
+    {
+      "key": "nt_lc_principal_registrar_director",
+      "title": "Principal Registrar and Director",
+      "body": "Local Court of the Northern Territory",
+      "jurisdiction": "NT",
+      "family_key": "court_support",
+      "role_type_ids": [
+        "principal_registrar"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b8-territories-nt-lower-registry"
+      ],
+      "locator": "Contact Us / Darwin, Principal Registrar and Director heading.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. Combined title preserved as one description. Darwin page placement does not establish a separate Darwin legal court, territory-wide authority or two appointments."
+    },
+    {
+      "key": "nt_ntcat_president",
+      "title": "President",
+      "body": "Northern Territory Civil and Administrative Tribunal",
+      "jurisdiction": "NT",
+      "family_key": "tribunal",
+      "role_type_ids": [
+        "tribunal_president"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b8-territories-nt-ntcat-membership",
+        "b8-territories-nt-ntcat-review"
+      ],
+      "locator": "Membership President label and role sentence; internal review paragraphs on the review page.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. Inconsistent membership totals are not adopted. This tribunal role is not classified as judicial office and no concurrent court appointment is inferred."
+    },
+    {
+      "key": "nt_ntcat_registrar",
+      "title": "Registrar, NTCAT",
+      "body": "Northern Territory Civil and Administrative Tribunal",
+      "jurisdiction": "NT",
+      "family_key": "tribunal",
+      "role_type_ids": [
+        "tribunal_registrar"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b8-territories-nt-ntcat-registrar"
+      ],
+      "locator": "Feedback and Complaints paragraph, Registrar, NTCAT wording.",
+      "limit": "Published label only; classification is analytical, not legal identity, powers, employment grade or current occupancy. No holders, vacancy, capacity or office-validity dates recorded. One tribunal registry description; multiple physical registry offices do not imply separate registrar posts. Legal appointment status remains unassessed."
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "institution_key": "act_supreme_court",
+      "label": "Supreme Court of the Australian Capital Territory",
+      "jurisdiction": "ACT",
+      "category": "supreme_court",
+      "status": "sampled",
+      "source_ids": [
+        "b8-territories-act-supreme-judiciary",
+        "b8-territories-act-registry"
+      ],
+      "seed_keys": [
+        "act_sc_registrar"
+      ],
+      "parent_position_ids": [
+        "gpo-0039"
+      ],
+      "gaps": [
+        "Inherited Chief Justice label corroborated separately, not re-created.",
+        "Deputy Registrar, judges, associate-judge history and shared central administration remain unenumerated. No headcount or occupancy reconciliation."
+      ],
+      "selection_basis": "Bounded state and territory courts and tribunals sampling"
+    },
+    {
+      "institution_key": "act_lower_court",
+      "label": "ACT Magistrates Court",
+      "jurisdiction": "ACT",
+      "category": "lower_court",
+      "status": "sampled",
+      "source_ids": [
+        "b8-territories-act-lower-judiciary",
+        "b8-territories-act-registry"
+      ],
+      "seed_keys": [
+        "act_mc_chief_magistrate",
+        "act_mc_registrar"
+      ],
+      "parent_position_ids": [],
+      "gaps": [
+        "Ordinary and special magistrates, coronial and specialist jurisdictions and shared CEO are outside this sample.",
+        "Court-scoped registry descriptions require later legal-appointment and shared-service identity research."
+      ],
+      "selection_basis": "Bounded state and territory courts and tribunals sampling"
+    },
+    {
+      "institution_key": "act_civil_administrative_tribunal",
+      "label": "ACT Civil and Administrative Tribunal",
+      "jurisdiction": "ACT",
+      "category": "civil_administrative_tribunal",
+      "status": "sampled",
+      "source_ids": [
+        "b8-territories-act-acat-structure"
+      ],
+      "seed_keys": [
+        "act_acat_president",
+        "act_acat_registrar"
+      ],
+      "parent_position_ids": [],
+      "gaps": [
+        "Presidential members, deputy registrars, ordinary members and operational roles remain unenumerated.",
+        "Common administrative support does not merge the tribunal into a court or create a duplicate CEO."
+      ],
+      "selection_basis": "Bounded state and territory courts and tribunals sampling"
+    },
+    {
+      "institution_key": "nt_supreme_court",
+      "label": "Supreme Court of the Northern Territory",
+      "jurisdiction": "NT",
+      "category": "supreme_court",
+      "status": "sampled",
+      "source_ids": [
+        "b8-territories-nt-supreme-judges",
+        "b8-territories-nt-associate-role",
+        "b8-territories-nt-supreme-registry"
+      ],
+      "seed_keys": [
+        "nt_sc_associate_judge",
+        "nt_sc_darwin_registrar"
+      ],
+      "parent_position_ids": [
+        "gpo-0041"
+      ],
+      "gaps": [
+        "Inherited Chief Justice checked without replacing its original evidence.",
+        "Alice Springs registry counterpart and concurrent registrar/board functions remain unpopulated. Associate Justice/Judge variation is one description, not legal synonym certification.",
+        "Older Master wording makes page currency uncertain; no complete roster or present occupancy finding."
+      ],
+      "selection_basis": "Bounded state and territory courts and tribunals sampling"
+    },
+    {
+      "institution_key": "nt_lower_court",
+      "label": "Local Court of the Northern Territory",
+      "jurisdiction": "NT",
+      "category": "lower_court",
+      "status": "sampled",
+      "source_ids": [
+        "b8-territories-nt-lower-judges",
+        "b8-territories-nt-lower-registry"
+      ],
+      "seed_keys": [
+        "nt_lc_chief_judge",
+        "nt_lc_principal_registrar_director"
+      ],
+      "parent_position_ids": [],
+      "gaps": [
+        "Deputy Chief Judges, specialist managing judges, regional and judicial registrars and coronial roles remain unenumerated.",
+        "Combined Principal Registrar and Director label is not split; geographic scope and formal appointments need dedicated evidence."
+      ],
+      "selection_basis": "Bounded state and territory courts and tribunals sampling"
+    },
+    {
+      "institution_key": "nt_civil_administrative_tribunal",
+      "label": "Northern Territory Civil and Administrative Tribunal",
+      "jurisdiction": "NT",
+      "category": "civil_administrative_tribunal",
+      "status": "sampled",
+      "source_ids": [
+        "b8-territories-nt-ntcat-about",
+        "b8-territories-nt-ntcat-membership",
+        "b8-territories-nt-ntcat-review",
+        "b8-territories-nt-ntcat-registrar"
+      ],
+      "seed_keys": [
+        "nt_ntcat_president",
+        "nt_ntcat_registrar"
+      ],
+      "parent_position_ids": [],
+      "gaps": [
+        "Inconsistent member numbers and membership wording make headcount unusable; only directly published title labels are retained.",
+        "Deputy, senior and sessional member roles remain unenumerated. No judicial-branch equivalence or appointment powers inferred."
+      ],
+      "selection_basis": "Bounded state and territory courts and tribunals sampling"
+    }
+  ],
+  "parent_observations": [
+    {
+      "position_id": "gpo-0039",
+      "result": "label_corroborated",
+      "source_ids": [
+        "b8-territories-act-supreme-judiciary"
+      ],
+      "locator": "Current Judiciary / Chief Justice heading.",
+      "limits": "Published label re-read only. Inherited object and evidence are unchanged; this is not independent-source verification, identity reconciliation, current occupancy or legal validity."
+    },
+    {
+      "position_id": "gpo-0041",
+      "result": "label_corroborated",
+      "source_ids": [
+        "b8-territories-nt-supreme-judges"
+      ],
+      "locator": "Judges list, Chief Justice link.",
+      "limits": "Published label re-read only. Inherited object and evidence are unchanged; this is not independent-source verification, identity reconciliation, current occupancy or legal validity."
+    }
+  ]
+}

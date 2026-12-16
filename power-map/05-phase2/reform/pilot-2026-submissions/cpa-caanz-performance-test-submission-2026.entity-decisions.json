@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:24:00Z",
+    "authorization_note": "Approved for the governed 2026 submission pilot.",
+    "reviewer": "MAW-AUS project owner"
+  },
+  "batch_id": "rbt-18bb4ba8db25549eb3c27cb9f89890d6",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "CPA Australia and CA ANZ joint 2026 performance-test position",
+        "entity_type": "arrangement",
+        "external_identifiers": [
+          {
+            "normalized_value": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6",
+            "system": "joint_submission_sha256",
+            "value": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "34cd80aba521c865f494e335c4170cdbb4e56d872325fb524dcfe4440ed14421",
+      "queue_item_id": "rev-28ba8a565dd957c6951234668972753c",
+      "rationale": "Create a canonical source-backed entity from the public institutional submission candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "arrangement:cpa-caanz-joint-submission-2026",
+      "source_record_id": "srec-4afedd235e3e5c89aae90643937b2fc8",
+      "target_entity_id": "ent-2be49e3250295c53bc60a5e4e9a750b2"
+    }
+  ],
+  "generated_at": "2026-09-14T16:24:00Z",
+  "ingest_run_id": "run-2e64f3b70c845fcc942c9fa34455b068",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "cpa-caanz-performance-test-submission-2026",
+  "status": "approved"
+}

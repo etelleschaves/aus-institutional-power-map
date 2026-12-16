@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/maw-aus/article-lens/0.2.0",
+  "title": "Noncanonical Article Lens 0.2 envelope",
+  "description": "The embedded case is additionally validated with the preserved 0.1 schema and validator. This envelope adds interpretation and audit metadata; it does not transfer an earlier review.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "packet_id", "created_on", "parent", "case", "claim_details", "source_details", "local_evidence", "connection_details", "coverage", "quantities", "calculations", "review", "controls"],
+  "properties": {
+    "schema_version": {"const": "0.2.0"},
+    "packet_id": {"$ref": "#/$defs/id"},
+    "created_on": {"$ref": "#/$defs/day"},
+    "parent": {"anyOf": [{"$ref": "#/$defs/artifact"}, {"type": "null"}]},
+    "case": {"type": "object", "description": "A complete, independently validated Article Lens 0.1 packet. For a derivative it must equal the pinned parent JSON."},
+    "claim_details": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/claimDetail"}},
+    "source_details": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sourceDetail"}},
+    "local_evidence": {"type": "array", "items": {"$ref": "#/$defs/localEvidence"}},
+    "connection_details": {"type": "array", "items": {"$ref": "#/$defs/connectionDetail"}},
+    "coverage": {"$ref": "#/$defs/coverage"},
+    "quantities": {"type": "array", "items": {"$ref": "#/$defs/quantity"}},
+    "calculations": {"type": "array", "items": {"$ref": "#/$defs/calculation"}},
+    "review": {"$ref": "#/$defs/review"},
+    "controls": {
+      "type": "object", "additionalProperties": false,
+      "required": ["canonical_record", "canonical_writes", "published", "mcp_activated"],
+      "properties": {
+        "canonical_record": {"const": false}, "canonical_writes": {"const": false},
+        "published": {"const": false}, "mcp_activated": {"const": false}
+      }
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]{0,119}$"},
+    "rowId": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,119}$"},
+    "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "day": {"type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "texts": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "nonemptyTexts": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "refs": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "nonemptyRefs": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "mode": {"enum": ["proposal", "announcement", "authority", "reported_action", "documented_action", "analysis", "identity", "jurisdiction", "negative_finding", "unknown"]},
+    "date": {
+      "type": "object", "additionalProperties": false, "required": ["value", "precision"],
+      "properties": {"value": {"type": ["string", "null"]}, "precision": {"enum": ["day", "month", "year", "unknown"]}},
+      "allOf": [
+        {"if": {"properties": {"precision": {"const": "unknown"}}}, "then": {"properties": {"value": {"type": "null"}}}, "else": {"properties": {"value": {"type": "string"}}}}
+      ]
+    },
+    "artifact": {
+      "type": "object", "additionalProperties": false, "required": ["path", "sha256"],
+      "properties": {"path": {"$ref": "#/$defs/text"}, "sha256": {"$ref": "#/$defs/hash"}}
+    },
+    "datedEvent": {
+      "type": "object", "additionalProperties": false, "required": ["kind", "date", "evidence_refs", "note"],
+      "properties": {
+        "kind": {"enum": ["publication", "announcement", "decision", "commencement", "application", "exercise", "reported_event"]},
+        "date": {"$ref": "#/$defs/date"}, "evidence_refs": {"$ref": "#/$defs/refs"}, "note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "claimDetail": {
+      "type": "object", "additionalProperties": false,
+      "required": ["claim_id", "mode", "jurisdictions", "conditions", "qualifiers", "dates", "assessment_note"],
+      "properties": {
+        "claim_id": {"$ref": "#/$defs/id"}, "mode": {"$ref": "#/$defs/mode"},
+        "jurisdictions": {"$ref": "#/$defs/texts"}, "conditions": {"$ref": "#/$defs/texts"},
+        "qualifiers": {"$ref": "#/$defs/texts"}, "dates": {"type": "array", "items": {"$ref": "#/$defs/datedEvent"}},
+        "assessment_note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "sourceDetail": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "edition", "content_date", "inspection_note", "artifact"],
+      "properties": {
+        "source_id": {"$ref": "#/$defs/id"}, "edition": {"$ref": "#/$defs/text"},
+        "content_date": {"$ref": "#/$defs/date"}, "inspection_note": {"$ref": "#/$defs/text"},
+        "artifact": {"anyOf": [{"$ref": "#/$defs/artifact"}, {"type": "null"}]}
+      }
+    },
+    "localEvidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "path", "sha256", "locator", "description", "claim_ids", "role", "limits"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "path": {"$ref": "#/$defs/text"}, "sha256": {"$ref": "#/$defs/hash"},
+        "locator": {"$ref": "#/$defs/text"}, "description": {"$ref": "#/$defs/text"},
+        "claim_ids": {"$ref": "#/$defs/refs"}, "role": {"enum": ["context", "identity"]},
+        "limits": {"$ref": "#/$defs/text"}
+      }
+    },
+    "connectionDetail": {
+      "type": "object", "additionalProperties": false, "required": ["connection_id", "mode", "note"],
+      "properties": {"connection_id": {"$ref": "#/$defs/id"}, "mode": {"$ref": "#/$defs/mode"}, "note": {"$ref": "#/$defs/text"}}
+    },
+    "coverage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "basis", "source_id", "expected_sections", "rows"],
+      "properties": {
+        "status": {"enum": ["enumerated", "not_applicable"]}, "basis": {"$ref": "#/$defs/text"},
+        "source_id": {"$ref": "#/$defs/id"},
+        "expected_sections": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["id", "expected_count"],
+            "properties": {"id": {"$ref": "#/$defs/rowId"}, "expected_count": {"type": "integer", "minimum": 1}}
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["id", "section_id", "locator", "claim_id", "check_claim_ids", "disposition", "reason", "qualifiers"],
+            "properties": {
+              "id": {"$ref": "#/$defs/rowId"}, "section_id": {"$ref": "#/$defs/rowId"},
+              "locator": {"$ref": "#/$defs/text"}, "claim_id": {"anyOf": [{"$ref": "#/$defs/id"}, {"type": "null"}]},
+              "check_claim_ids": {"$ref": "#/$defs/refs"}, "disposition": {"enum": ["represented", "deferred"]},
+              "reason": {"$ref": "#/$defs/text"}, "qualifiers": {"$ref": "#/$defs/texts"}
+            }
+          }
+        }
+      }
+    },
+    "quantity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "claim_id", "evidence_refs", "subject", "value", "unit", "period", "scenario", "edition", "note"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "claim_id": {"$ref": "#/$defs/id"}, "evidence_refs": {"$ref": "#/$defs/nonemptyRefs"},
+        "subject": {"$ref": "#/$defs/text"}, "value": {"type": "number"}, "unit": {"$ref": "#/$defs/text"},
+        "period": {"$ref": "#/$defs/text"}, "scenario": {"$ref": "#/$defs/text"}, "edition": {"$ref": "#/$defs/text"},
+        "note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "calculation": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "kind", "input_ids", "reported_quantity_id", "result_unit", "tolerance", "note"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "kind": {"enum": ["percent_decrease", "unit_conversion"]},
+        "input_ids": {"$ref": "#/$defs/nonemptyRefs"},
+        "reported_quantity_id": {"anyOf": [{"$ref": "#/$defs/id"}, {"type": "null"}]},
+        "result_unit": {"$ref": "#/$defs/text"}, "tolerance": {"type": "number", "minimum": 0},
+        "note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "review": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "reviewer", "reviewed_on", "content_sha256", "scope", "limitations", "human_approved"],
+      "properties": {
+        "status": {"enum": ["unreviewed", "assistant_reviewed"]},
+        "reviewer": {"anyOf": [{"$ref": "#/$defs/text"}, {"type": "null"}]},
+        "reviewed_on": {"anyOf": [{"$ref": "#/$defs/day"}, {"type": "null"}]},
+        "content_sha256": {"anyOf": [{"$ref": "#/$defs/hash"}, {"type": "null"}]},
+        "scope": {"$ref": "#/$defs/nonemptyTexts"}, "limitations": {"$ref": "#/$defs/nonemptyTexts"},
+        "human_approved": {"const": false}
+      }
+    }
+  }
+}

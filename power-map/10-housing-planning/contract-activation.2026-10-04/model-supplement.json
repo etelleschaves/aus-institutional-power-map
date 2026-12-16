@@ -1,0 +1,37 @@
+{
+  "schema_version": "local-supplement.0.1.0",
+  "status": "draft_noncanonical_evidence_supplement",
+  "approval_id": "waterloo-rc1-rc6-2026-10-04",
+  "recorded_on": "2026-10-04",
+  "parent": {
+    "packet_lock": "../research-contract.2026-10-04/packet-lock.json",
+    "packet_lock_sha256": "80071eddee2b5e534b0c0690c43633fa52d24c8bae544cdb55f3f094d0d56b50",
+    "example": "../research-contract.2026-10-04/examples/research-packet.example.json",
+    "example_sha256": "9364a825767578a28017eb08c283598c69ab894bc032a574c3b7a2bf603b25c7"
+  },
+  "contract_relationship": "Append-only evidence supplement, not an instance of the seed-bound draft schema, a replacement example, or a production schema extension. The approved twelve seed records remain unchanged. This file does not contain an import operation.",
+  "controls": {"canonical_writes": 0, "import_ready": false, "production_extraction_authorized": false, "ontology_change_authorized": false, "independent_human_signoff": false, "resident_profiles_created": 0, "new_source_extraction": "bounded_T10_date_assertions_only"},
+  "deltas": [
+    {
+      "delta_id": "local:delta:waterloo:t10:2026-10-04",
+      "research_id": "local:research:t10",
+      "seed_record_key": "T10",
+      "seed_record_sha256": "028ae652030ebcee7fef0092909b948ed3e00041431b9dabb145e5ceac7390bb",
+      "operation": "append_source_specific_assertions_preserve_parent",
+      "kind": "date_conflict_evidence_supplement",
+      "evidence_state": "source_backed_partial",
+      "attribution_basis": "declared_in_sources",
+      "assertions": [
+        {"assertion_id": "local:assertion:t10:x12:historical-section", "inventory_id": "X12", "source_ref": "local:source:x12", "content_sha256": "fc8d80a07f5eb243bc5a1106f2272fe4aa7b5e7babe09551a182f6a9bfc33eb1", "snapshot_reference": "snap-fc8d80a07f5eb243bc5a1106f2272fe4", "locator": "Heading: 2022 Planning proposal for Waterloo South; sentence beginning The proposal was publicly exhibited", "source_field": "historical narrative", "event_meaning": "source-reported historical planning-proposal public exhibition", "event_start_reported": "2022-03-03", "event_end_reported": "2022-04-29", "text_check": "assistant_read_retained_original", "visual_check": "not_rendered"},
+        {"assertion_id": "local:assertion:t10:x14:narrative", "inventory_id": "X14", "source_ref": "local:source:x14", "content_sha256": "08dda68d6487f2abd5d455ee0a23b15e008134d954145238f1df4d98cfaf4de8", "snapshot_reference": "snap-08dda68d6487f2abd5d455ee0a23b15e", "locator": "Heading: 2022 Waterloo South planning proposal (completed); sentence beginning The planning proposal was publicly exhibited", "source_field": "historical narrative", "event_meaning": "source-reported historical planning-proposal public exhibition", "event_start_reported": "2022-03-03", "event_end_reported": "2022-04-29", "text_check": "assistant_read_retained_original", "visual_check": "not_rendered"},
+        {"assertion_id": "local:assertion:t10:x14:exhibition-field", "inventory_id": "X14", "source_ref": "local:source:x14", "content_sha256": "08dda68d6487f2abd5d455ee0a23b15e008134d954145238f1df4d98cfaf4de8", "snapshot_reference": "snap-08dda68d6487f2abd5d455ee0a23b15e", "locator": "Activity Details > Exhibition Start-End Date", "source_field": "Exhibition Start-End Date", "event_meaning": "portal-labelled exhibition range; discrepancy from narrative unresolved", "event_start_reported": "2022-03-03", "event_end_reported": "2022-04-30", "text_check": "assistant_read_retained_original", "visual_check": "not_rendered"},
+        {"assertion_id": "local:assertion:t10:x14:previous-exhibition-field", "inventory_id": "X14", "source_ref": "local:source:x14", "content_sha256": "08dda68d6487f2abd5d455ee0a23b15e008134d954145238f1df4d98cfaf4de8", "snapshot_reference": "snap-08dda68d6487f2abd5d455ee0a23b15e", "locator": "Activity Details > Previous exhibition dates; field-field-previous-exhibition-dates", "source_field": "Previous exhibition dates", "event_meaning": "portal-labelled previous exhibition range; relation to differing end-date field unresolved", "event_start_reported": "2022-03-03", "event_end_reported": "2022-04-29", "text_check": "assistant_read_retained_original", "visual_check": "not_rendered"}
+      ],
+      "conflict_resolved": false,
+      "selected_assertion": null,
+      "historical_knowledge_verified": false,
+      "remaining_holds": ["H2", "original_exhibition_notice", "City_comparator_acquisition_and_review"],
+      "interpretation_limits": ["The fields and narrative on one portal page are not independent corroborating sources.", "Neither majority vote nor current-page recency establishes the actual historical closing date.", "Retrieval in October 2026 does not establish what the page said in 2022.", "The new exact-byte baseline does not explain unretained 3 October drift.", "No 2026 planning case facts are imported into the historical case."]
+    }
+  ]
+}

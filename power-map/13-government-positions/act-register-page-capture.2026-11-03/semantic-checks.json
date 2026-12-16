@@ -1,0 +1,63 @@
+{
+  "recorded_on": "2026-11-03",
+  "method": "Parse saved HTML, exclude script/style contents, normalize whitespace, inspect targeted page sections and require exact phrases. This checks substantive HTML rather than merely successful HTTP status.",
+  "targets": {
+    "ACT-S1": {
+      "locator": "Documents version selector/current and point-in-time editions",
+      "phrases": [
+        "R51 (current) 5 September 2026",
+        "R50 3 November 2025 - 4 September 2026",
+        "R49 26 September 2022 - 2 November 2025"
+      ],
+      "meaning": "Current response supports the previously used Coroners edition labels/date ranges."
+    },
+    "ACT-S5": {
+      "locator": "Documents version selector/current edition",
+      "phrases": [
+        "R105 (current) 16 April 2026"
+      ],
+      "meaning": "Current response supports the previously used Magistrates Court R105 edition."
+    },
+    "ACT-G2-INDEX": {
+      "locator": "Documents version selector/current edition",
+      "phrases": [
+        "R126 (current) 23 February 2026"
+      ],
+      "meaning": "Current response supports the previously used Legislation Act R126 edition."
+    },
+    "ACT-S9": {
+      "locator": "Instrument as notified; Commencement; Repeal tables",
+      "phrases": [
+        "27 June 2024 28 June 2024 - 11 July 2024",
+        "s 1, s 2 27 June 2024",
+        "remainder 28 June 2024",
+        "NI2024-379",
+        "12 July 2024"
+      ],
+      "meaning": "Notification, staged commencement and repeal remain distinct; not evidence of a coronial s11(3) appointment."
+    },
+    "ACT-S11": {
+      "locator": "Top Notes; Notification statement; Repeal table",
+      "phrases": [
+        "This instrument is not a notifiable instrument. It is included on the legislation register for information.",
+        "has been made and is notified under the Legislation Act 2001",
+        "LA s 89 (6) and see NI2019-750",
+        "1 April 2021 (8:30 AM)"
+      ],
+      "meaning": "Preserve both the informational-status note and generic notification statement. No definitive legal classification or new exercise conclusion is made."
+    },
+    "POLICY-REGISTER": {
+      "locator": "Copyright paragraph and JACS link",
+      "phrases": [
+        "Use of material on the ACT Legislation Register should be in accordance with the JACS Copyright Policy"
+      ],
+      "required_href": "https://www.justice.act.gov.au/copyright",
+      "meaning": "Current response preserves the Register’s own policy referral."
+    }
+  },
+  "limits": [
+    "No full visual browser fidelity claim; embedded assets not fetched.",
+    "Page timestamps and current edition labels are current observations, not proof of earlier unarchived page state or law lifecycle.",
+    "Scripts and navigation remain in the unaltered archive; semantic inspection does not execute them."
+  ]
+}

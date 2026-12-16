@@ -1,0 +1,300 @@
+{
+  "schema_version": "local_research_review_v1",
+  "observed_on": "2026-10-07",
+  "research_status": "analyst_review_recommendations_not_approval",
+  "proposal_ids_reviewed": ["b16-ip-01", "b16-ip-02"],
+  "scope": {
+    "purpose": "Bounded evidence review of the shadow-role classification boundary and candidate template; not a shadow-ministry population batch.",
+    "holders_included": false,
+    "positions_added": [],
+    "templates_added": [],
+    "contexts_added": [],
+    "identity_decisions_approved": false,
+    "canonical_changes_authorized": false,
+    "outreach": "prohibited",
+    "limits": "Source facts support recommendations. They do not approve a taxonomy release, legal characterisation, current establishment, office identity or appointment relationship. Public source pages display people; this file retains no holder names, personal contacts or tenure assignments."
+  },
+  "local_material_reviewed": [
+    {
+      "path": "../population-batch-16.2026-10-07/research-identity.json",
+      "locator": "proposed_decisions b16-ip-01 and b16-ip-02",
+      "finding": "The boundary proposal is precise, but the candidate-template proposal deliberately leaves family, inclusion and existence rules unresolved pending a dated source review."
+    },
+    {
+      "path": "../population-batch-16.2026-10-07/catalog.json",
+      "locator": "families parliament_membership, political_executive and political_staff; role_types opposition_leader, house_leader and parliamentary_whip; all 214 role_types",
+      "finding": "The parliament_membership family's limits expressly distinguish membership places, presiding offices and recognised party roles. Existing opposition and party templates are already in that family. There is no shadow-role template. Political-executive and public political-staff templates do not fill this gap."
+    },
+    {
+      "path": "../population-batch-16.2026-10-07/schema.json",
+      "locator": "positions.items.properties: position_form, function_facets, existence_basis, classification_status, identity_status, current_status, vacancy_status, valid_from, valid_to and review_status",
+      "finding": "Permitted forms are office, organisational_job and aggregate. parliamentary is an available function facet. This review recommends a narrowly explained use of office for an identifiable public parliamentary-political role; it does not invent a new schema enum or legal status."
+    },
+    {
+      "path": "../spine.v0.1.0/README.md",
+      "locator": "The model; Identity and time rules; Scope and boundaries; Compatibility with the existing power map",
+      "finding": "Public parliamentary machinery is in scope, but private party organisations are not automatically governmental. An institutional context is not a proven legal employer. Roles, capacities and occupants remain separate; source descriptions do not confer legal powers."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ir-shadow-s01",
+      "url": "https://peo.gov.au/understand-our-parliament/parliament-and-its-people/people-in-parliament/ministers-and-shadow-ministers",
+      "title": "Ministers and shadow ministers",
+      "publisher": "Parliamentary Education Office",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "What is a minister?; What is a shadow minister?; paragraphs immediately following the shadow-ministers image copyright information",
+      "scope": "Fresh read of official explanatory content distinguishing executive ministers, opposition policy scrutiny and shadow Cabinet.",
+      "limits": "Not a title inventory, appointment instrument, employment determination or proof of a permanent one-to-one ministry correspondence. Publication and update dates were not established."
+    },
+    {
+      "id": "ir-shadow-s02",
+      "url": "https://www.aph.gov.au/Senators_and_Members/Members/Shadow_Ministry",
+      "title": "Shadow Ministry — direct retrieval attempt",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Direct HTML page retrieval returned 403 Forbidden",
+      "scope": "Failed retrieval route only.",
+      "limits": "No content adopted from search snippets. No linked Parliament PDF was opened or used as evidence. This observation does not establish that the page or list is unavailable to every public user."
+    },
+    {
+      "id": "ir-shadow-s03",
+      "url": "https://www.liberal.org.au/2026/02/17/shadow-ministerial-arrangements",
+      "title": "Shadow Ministerial Arrangements",
+      "publisher": "Liberal Party of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Main article date 17 February 2026; opening announcement; paragraphs distinguishing outer shadow ministry, assistant roles, secretary and chamber leadership; embedded Title / Minister table",
+      "scope": "Dated primary statement by the opposition leadership on its own arrangements, with an embedded HTML title table. Used to test category distinctions, not to compile a complete register.",
+      "limits": "Official party/opposition source, not a government establishment instrument or independent certification. The observed HTML contains repeated table entries and prose/table title variations; publication date is not a guarantee of immutable historical content or of current October 2026 arrangements. Related-news dates and mutable contributor labels are not evidence dates for the article. Linked PDF and dynamic team page were not used."
+    },
+    {
+      "id": "ir-shadow-s04",
+      "url": "https://www.liberal.org.au/2026/03/16/appointments-to-shadow-ministry",
+      "title": "Appointments to Shadow Ministry",
+      "publisher": "Liberal Party of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Main article date 16 March 2026; opening appointment announcement and substantive appointment paragraphs, excluding related-news and contributor widgets",
+      "scope": "Later dated primary announcement of Nationals participation and changed shadow responsibilities.",
+      "limits": "Demonstrates that a later appointment announcement exists; not an exhaustive replacement list, a verified current roster or a legal effective-date instrument. No person names or holder changes retained. Political assessments in the statement are not adopted."
+    }
+  ],
+  "source_time_observations": [
+    {
+      "source_id": "ir-shadow-s01",
+      "observed_on": "2026-10-07",
+      "displayed_publication_date": null,
+      "displayed_update_date": null,
+      "reported_announcement_on": null,
+      "document_as_at": null,
+      "adopted_as_position_validity": false
+    },
+    {
+      "source_id": "ir-shadow-s03",
+      "observed_on": "2026-10-07",
+      "displayed_publication_date": "2026-02-17",
+      "displayed_update_date": null,
+      "reported_announcement_on": "2026-02-17",
+      "document_as_at": null,
+      "adopted_as_position_validity": false,
+      "limits": "The article's header and opening date the announcement; the observed HTML table has not been authenticated as a frozen as-at snapshot. No role-validity start or end is assigned."
+    },
+    {
+      "source_id": "ir-shadow-s04",
+      "observed_on": "2026-10-07",
+      "displayed_publication_date": "2026-03-16",
+      "displayed_update_date": null,
+      "reported_announcement_on": "2026-03-16",
+      "document_as_at": null,
+      "adopted_as_position_validity": false,
+      "limits": "A later announcement prevents treating the earlier article alone as a current complete roster; it does not automatically end every earlier described role."
+    }
+  ],
+  "source_findings": [
+    {
+      "id": "ir-shadow-f01",
+      "source_ids": ["ir-shadow-s01"],
+      "finding": "PEO distinguishes the executive government's ministers from opposition members selected for scrutiny and policy-area spokesperson responsibilities. It describes shadow Cabinet as an opposition policy group. The explanatory page does not establish statutory executive powers for shadow roles."
+    },
+    {
+      "id": "ir-shadow-f02",
+      "source_ids": ["ir-shadow-s03"],
+      "finding": "The dated announcement distinguishes senior and outer shadow roles, assistant roles, a shadow secretary, chamber-business roles and party leadership. Several responsibilities can coexist; table rows do not form a clean census of distinct people or permanent offices."
+    },
+    {
+      "id": "ir-shadow-f03",
+      "source_ids": ["ir-shadow-s03"],
+      "finding": "The article uses conventional titles including Shadow Treasurer and Shadow Attorney-General as well as a general shadow-minister pattern. It also uses Shadow Assistant Treasurer, whose classification must not be imported from the government's similarly named role."
+    },
+    {
+      "id": "ir-shadow-f04",
+      "source_ids": ["ir-shadow-s03", "ir-shadow-s04"],
+      "finding": "A later March announcement describes appointments and responsibilities after the February arrangements. The February article is therefore a dated source for classification examples, not sufficient evidence of the complete establishment on the October observation date."
+    }
+  ],
+  "decision_recommendations": [
+    {
+      "proposal_id": "b16-ip-01",
+      "review_outcome": "recommend_approve_with_explicit_boundary",
+      "approval_status": "pending_user_decision",
+      "source_ids": ["ir-shadow-s01", "ir-shadow-s03"],
+      "recommendation": "Retain the proposal: a shadow role is not an executive minister, assistant minister, public-service job or political adviser by title resemblance. Preserve the published shadow qualifier and dated opposition context. Keep parliamentary membership, shadow responsibilities, Cabinet-category membership and future occupancy separate.",
+      "clarifications": [
+        "Include a role because public evidence locates it in recognised Commonwealth parliamentary opposition machinery, not because the source publisher is a political party.",
+        "Do not turn all private party, campaign, branch or policy-committee posts into government-spine positions.",
+        "Do not add political_executive or oversight facets from colloquial descriptions of governing readiness or scrutiny; parliamentary is the bounded functional claim supported here.",
+        "Source title evidence does not supply executive authority, a public-employment relationship, remuneration or a selection/appointment edge."
+      ]
+    },
+    {
+      "proposal_id": "b16-ip-02",
+      "review_outcome": "recommend_approve_narrow_template_design",
+      "approval_status": "pending_user_decision",
+      "source_ids": ["ir-shadow-s01", "ir-shadow-s03", "ir-shadow-s04"],
+      "family_recommendation": {
+        "family_id": "parliament_membership",
+        "domain": "legislature",
+        "reason": "Use the existing family because its declared scope already includes recognised party roles and its existing templates include opposition leadership and parliamentary whips. This avoids an unnecessary family migration while keeping role identity distinct from elected membership.",
+        "alternative_not_selected": "A separate parliamentary_political_roles family could improve a later broad taxonomy, but would require an explicit cross-template migration, compatibility plan and new review. It is not required for this bounded extension."
+      },
+      "candidate_template": {
+        "id": "shadow_minister",
+        "label": "Shadow minister",
+        "family_id": "parliament_membership",
+        "status": "analytical_template",
+        "existence_rule": "Requires a read, dated primary public source identifying the exact title and its recognised parliamentary-opposition context. A parliamentary publication is preferred; an official opposition announcement may support a provisional source-described role where its authorship, date and opposition context are clear. A generic explanation, title similarity, media paraphrase or inclusion on an undated party team page alone does not establish an identifiable position. Preserve title variants and unresolved classification; do not infer currency, tenure, legal powers or continuity.",
+        "limits": "Candidate only: not inserted into the catalogue or schema. This rule is a project evidentiary threshold, not a statement that a party announcement creates a statutory office."
+      },
+      "recommended_position_defaults_if_later_approved_and_evidenced": {
+        "record_kind": "identifiable_position",
+        "position_form": "office",
+        "role_type_ids": ["shadow_minister"],
+        "function_facets": ["parliamentary"],
+        "jurisdiction_id": "AU",
+        "government_level": "commonwealth",
+        "existence_basis": "public_source_description",
+        "classification_status": "analyst_proposed",
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "canonical_entity_id": null,
+        "review_status": "unreviewed",
+        "body_id": null,
+        "limits": "Design defaults, not a schema-valid position record. office means a source-described public institutional role, not a statutory executive office. Do not choose organisational_job without distinct employment-position evidence. A separately evidenced parliamentary-opposition context must be resolved before population; do not attach automatically to gpb-0002 Australian Government."
+      },
+      "inclusion_rule": [
+        "Admit only explicitly described shadow portfolio-responsibility roles within recognised parliamentary-opposition arrangements, not all labels appearing in a shadow-ministry table.",
+        "A conventional specialist title may map to the candidate template after source-context review; literal prefix matching is neither necessary nor sufficient.",
+        "Preserve a compound published title as one description unless the source clearly separates distinct titles; repeated table labels do not generate extra offices.",
+        "Preserve an assisting qualifier and review its source classification. The words assisting and assistant must not be treated as interchangeable.",
+        "Keep the relevant source edition, article date, observation date and classification rationale alongside each eventual description."
+      ],
+      "exclusions_or_separate_review": [
+        "Shadow assistant-minister titles need their own template and evidence review; do not silently include them in shadow_minister or assistant_minister.",
+        "The assistant-treasurer shadow label remains classification-deferred until source evidence supports its tier; the government-title precedent is not enough.",
+        "Shadow secretary, opposition leader/deputy, chamber-business leader/manager, whip, party leadership and policy-committee chair titles remain distinct categories. A shared occupant does not merge them.",
+        "Minor-party or crossbench spokesperson roles are not automatically part of the recognised official opposition's shadow ministry. They require a separately scoped category and public parliamentary-boundary review.",
+        "Private party administrative, campaign, branch, fundraising and staff roles remain outside this template.",
+        "Acting or temporary allocation does not create another permanent substantive office without independent position evidence."
+      ],
+      "implementation_gate": "After explicit approval of this design, use a new append-only population snapshot to add a template and a bounded, reconciled title inventory. This review itself adds neither. Any unresolved source-table variation, duplicated label, context identity or role category remains deferred; no whole-universe completeness claim follows from reading this announcement."
+    }
+  ],
+  "conditions_before_population": [
+    "Record an explicit decision for both proposal IDs; analyst review is not user or P approval.",
+    "Choose the dated source universe and reconcile every included, reused and deferred title against it; distinguish source-title occurrences from new position descriptions and occupants.",
+    "Prefer a dated parliamentary list if accessible; if an opposition announcement is used, retain its party-primary provenance and narrower descriptive scope.",
+    "Resolve a parliamentary-opposition arrangement context with its own evidence; no implied executive-government placement, employer, control or appointment edge.",
+    "Carry the public-role boundary and descriptive meaning of office into template documentation and record limitations.",
+    "Validate exclusion of holders, name-based merges, inferred validity dates, executive facets and unsupported powers.",
+    "Leave all canonical schemas, existing catalogue snapshots, databases and MCP deployment unchanged during this review."
+  ],
+  "test_scenarios": [
+    {
+      "id": "ir-shadow-t01",
+      "input": "A source-described shadow portfolio role is normalised by deleting its shadow qualifier.",
+      "expected": "Reject: preserve the published title and do not map to executive minister."
+    },
+    {
+      "id": "ir-shadow-t02",
+      "input": "A future approved shadow template uses parliament_membership and parliamentary facet.",
+      "expected": "Accept the proposed category only after approval; membership identity and executive authority remain separate."
+    },
+    {
+      "id": "ir-shadow-t03",
+      "input": "An assistant shadow label is routed to shadow_minister by substring.",
+      "expected": "Reject or defer: assistant roles are outside the narrow template."
+    },
+    {
+      "id": "ir-shadow-t04",
+      "input": "An assisting qualifier is automatically converted to assistant status.",
+      "expected": "Reject: retain exact wording and require contextual category evidence."
+    },
+    {
+      "id": "ir-shadow-t05",
+      "input": "A conventional shadow portfolio title lacks the literal word minister.",
+      "expected": "Require explicit source-context review; do not reject or admit by string rule alone."
+    },
+    {
+      "id": "ir-shadow-t06",
+      "input": "A source table puts party leadership and a shadow portfolio responsibility beside the same person.",
+      "expected": "Keep distinct role descriptions; do not retain the person or infer identical offices."
+    },
+    {
+      "id": "ir-shadow-t07",
+      "input": "A private party campaign director is added because the party publishes the role publicly.",
+      "expected": "Reject from this template; public visibility alone does not meet the public parliamentary-role boundary."
+    },
+    {
+      "id": "ir-shadow-t08",
+      "input": "A minor-party spokesperson is automatically classified as official-opposition shadow minister.",
+      "expected": "Defer to a separately scoped category and parliamentary-boundary review."
+    },
+    {
+      "id": "ir-shadow-t09",
+      "input": "A dated article's February header is copied into every title's valid_from.",
+      "expected": "Reject: publication and announcement dates are not automatic position-validity dates."
+    },
+    {
+      "id": "ir-shadow-t10",
+      "input": "The February source is labelled complete and current in October without reconciliation with later evidence.",
+      "expected": "Reject: the later March announcement and mutable-page limits prevent that claim."
+    },
+    {
+      "id": "ir-shadow-t11",
+      "input": "A repeated source-table title creates two distinct offices solely because it appears twice.",
+      "expected": "Reject: record repeated source occurrences and review identity before any new position count."
+    },
+    {
+      "id": "ir-shadow-t12",
+      "input": "A shadow role receives the executive-government body, executive facet or statutory powers by analogy with a minister.",
+      "expected": "Reject: context, function and authority each require independent evidence."
+    },
+    {
+      "id": "ir-shadow-t13",
+      "input": "The word office is presented as proof of legal establishment or public employment.",
+      "expected": "Reject: this recommendation uses a broad descriptive role form only; legal and employment claims remain unassessed."
+    },
+    {
+      "id": "ir-shadow-t14",
+      "input": "A successful automated review changes pending_user_decision to approved or adds the candidate template.",
+      "expected": "Reject: recommendations, mechanical validation, approval and implementation are separate events."
+    }
+  ],
+  "review_limits": {
+    "claim_type": "source_grounded_analyst_modelling_recommendation",
+    "legal_opinion": false,
+    "complete_shadow_ministry_inventory": false,
+    "current_establishment_certified": false,
+    "source_bytes_archived": false,
+    "pdf_sources_read": false,
+    "approval_given": false,
+    "new_catalogue_records": 0
+  }
+}

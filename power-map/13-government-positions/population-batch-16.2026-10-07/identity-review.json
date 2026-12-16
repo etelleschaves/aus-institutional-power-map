@@ -1,0 +1,116 @@
+{
+  "version": "0.1.0",
+  "observed_on": "2026-10-07",
+  "status": "local_research_unreviewed",
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "national_completeness_claim": false,
+  "outreach": "prohibited",
+  "research_input": {
+    "path": "power-map/13-government-positions/population-batch-16.2026-10-07/research-identity.json",
+    "sha256": "00b5fd854142685aa0ba34e29927fb080736f17fbf063a3c03acaef7e9c63e46"
+  },
+  "proposals": [
+    {
+      "id": "b16-ip-01",
+      "topic": "Shadow-role classification boundary",
+      "status": "pending_review",
+      "source_ids": [
+        "b16-identity-peo-shadow"
+      ],
+      "proposal": "Never classify a shadow-minister description as minister, assistant_minister or political_adviser merely by matching or shortening its title. Preserve Shadow wording and opposition context. Keep ministerial office, shadow role, parliamentary membership and any portfolio responsibility separate.",
+      "approval_needed": "Specific taxonomy and scope review before adding a new template or shadow-role description.",
+      "limits": "This is a project modelling proposal, not a claim that every party spokesperson is a government office."
+    },
+    {
+      "id": "b16-ip-02",
+      "topic": "Candidate shadow-role taxonomy extension",
+      "status": "pending_review",
+      "source_ids": [
+        "b16-identity-peo-shadow"
+      ],
+      "proposal": "Consider a dedicated shadow_minister template, provisionally within parliament_membership because that family already covers recognised opposition and party roles. A separate parliamentary-political-role family is an alternative requiring explicit taxonomy migration. Shadow assistant-minister and party spokesperson categories need separate title evidence and must not be silently included.",
+      "approval_needed": "Choose family, inclusion rule and existence rule after reviewing a dated official shadow-ministry source. No template is added in this file.",
+      "limits": "Family placement is analyst inference. It does not assign executive powers, employment status, legal office character or a one-to-one correspondence with the government ministry."
+    },
+    {
+      "id": "b16-ip-03",
+      "topic": "House membership versus geography",
+      "status": "pending_review",
+      "source_ids": [
+        "b16-identity-aec-glossary",
+        "b16-identity-aec-gis-index"
+      ],
+      "proposal": "Future division-linked membership descriptions should reference a separately versioned electoral-division context and a chamber-specific membership basis. Retain gpo-0005 as the historical aggregate; record any later decomposition mapping without recycling its ID or adding the aggregate to individual-place counts.",
+      "approval_needed": "Review the chosen dated universe, source edition, division scope and membership identity rules before population.",
+      "limits": "No individual division-linked places, boundary geometry, current capacity or holder assignments are created here. This model must not be copied directly to Senate places, multi-member constituencies or wards."
+    },
+    {
+      "id": "b16-ip-04",
+      "topic": "Redistribution and continuity",
+      "status": "pending_review",
+      "source_ids": [
+        "b16-identity-aec-naming",
+        "b16-identity-aec-act-announcement"
+      ],
+      "proposal": "Treat name match, name change, spatial overlap and reused external codes as candidate links, not identity verdicts. Require a dated continuity review for rename, transfer, abolition, creation, split or merge, with before/after source versions and an explicit outcome: continue, distinct, related-successor or unresolved.",
+      "approval_needed": "Evidence-backed reviewer decision for each continuity event; no automatic canonical or local-ID merge.",
+      "limits": "An official naming recommendation does not determine ontology identity. Pending evidence leaves records distinct or unresolved rather than forced into continuity."
+    },
+    {
+      "id": "b16-ip-05",
+      "topic": "Claim-scoped time",
+      "status": "pending_review",
+      "source_ids": [
+        "b16-identity-aec-redistribution-faq",
+        "b16-identity-aec-act-announcement",
+        "b16-identity-aec-gis-index"
+      ],
+      "proposal": "Use a sidecar for separate observation, page publication/update, source-edition, announcement, determination and purpose-specific effective-event fields. Each asserted date needs a locator and claim scope; unknown dates stay null. Permit event text when an exact date is not evidenced. Never copy accessed_on into role validity.",
+      "approval_needed": "Review temporal field semantics and dated evidence before changing any inherited valid_from or valid_to.",
+      "limits": "A source update does not reverify every claim it contains, and a planned future event is not completed merely because it has a date."
+    }
+  ],
+  "source_findings": [
+    {
+      "id": "b16-if-01",
+      "source_ids": [
+        "b16-identity-peo-shadow"
+      ],
+      "finding": "The PEO distinguishes ministers in the executive government from opposition shadow ministers who scrutinise government and speak on assigned policy areas. Shadow Cabinet is an opposition arrangement, not Cabinet."
+    },
+    {
+      "id": "b16-if-02",
+      "source_ids": [
+        "b16-identity-aec-glossary"
+      ],
+      "finding": "The AEC describes a division as an electoral geographic area and House representation as one elected member per division. The common word seat does not itself resolve a persistent office identifier."
+    },
+    {
+      "id": "b16-if-03",
+      "source_ids": [
+        "b16-identity-aec-redistribution-faq"
+      ],
+      "finding": "AEC guidance says changed divisions apply to electing House members at the next federal election, while enrolment changes follow determination; an intervening by-election uses existing divisions."
+    },
+    {
+      "id": "b16-if-04",
+      "source_ids": [
+        "b16-identity-aec-naming",
+        "b16-identity-aec-act-announcement"
+      ],
+      "finding": "Naming guidance permits retention or change of names in redistribution and is non-binding. The ACT announcement supplies an example where names persist despite boundary changes; its formal determination date was still future at observation."
+    },
+    {
+      "id": "b16-if-05",
+      "source_ids": [
+        "b16-identity-aec-gis-index"
+      ],
+      "finding": "The GIS index separately records dataset status, redistribution edition and election application. A geographic dataset label is therefore not a sufficient substitute for a versioned membership-universe specification."
+    }
+  ],
+  "new_templates_added": [],
+  "seat_records_added": [],
+  "continuity_decisions_applied": [],
+  "limits": "Five design proposals remain pending. No shadow title, division, seat, person or authority relationship is populated from this review. Existing House and Senate pools unchanged."
+}

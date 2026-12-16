@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:31:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission relationship review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-44a441f878cf59c18267cc18119f75cd",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "abf4d49842829dd46fcfbe1f115a7c665170b8f1665bfa0503c6e5bfb1f790fe",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "SUBMITS_TO",
+      "qualifiers": {
+        "document": "public submission"
+      },
+      "queue_item_id": "rev-c6709ec201235ee6a2bbcdd298f4dfea",
+      "rationale": "Create the declared official institutional submission source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-d2b40cd5bcd55dbbb89e37c337cfa14a",
+      "source_external_key": "relationship:australiansuper:submits-to:c2026-763205",
+      "source_record_id": "srec-89d5c5ea3bdc5a7eaf5d91cf8c6c8a6c",
+      "subject_id": "ent-3987d1702e27584bb62699e870eb1202"
+    }
+  ],
+  "generated_at": "2026-09-16T18:31:00Z",
+  "ingest_run_id": "run-fee95702727c51349fc9c65fe818ebdf",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "australiansuper-performance-test-submission-2026",
+  "status": "approved"
+}

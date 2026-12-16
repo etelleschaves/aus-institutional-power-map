@@ -1,0 +1,230 @@
+{
+  "package_id": "sa-nt-chart-review.2026-10-08",
+  "review_date": "2026-10-08",
+  "status": "partial_visual_review_blocked",
+  "applied": false,
+  "constraints": {
+    "research_only": true,
+    "approval_status": "pending_user_review",
+    "new_position_ids_allocated": false,
+    "holders_retained": false,
+    "contact_details_retained": false,
+    "catalogue_changed": false,
+    "identity_changes": false,
+    "authority_edges_added": false,
+    "database_writes": false,
+    "outreach": false,
+    "mcp_deployment": false,
+    "unchanged_holds": ["R10", "R11"]
+  },
+  "sources": [
+    {
+      "id": "sant-nt-s01",
+      "url": "https://cmc.nt.gov.au/about-us",
+      "title": "About us - Department of the Chief Minister and Cabinet",
+      "publisher": "Northern Territory Government",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "access_state": "html_read",
+      "method": "Official page read through web retrieval",
+      "locator": "Our management; Organisational structure",
+      "document_date_observations": [],
+      "visual_inspection": {"completed": false, "not_required_for": "Plain HTML head-label corroboration only"},
+      "attempts": [{"method": "web_open", "outcome": "html_read"}],
+      "limits": [
+        "Chief Executive Officer wording corroborated, but no holder value retained.",
+        "The same official source route already used by the catalogue was re-read; this is not independent-source corroboration.",
+        "Functional descriptions and shared corporate services do not establish additional posts, reporting edges or attached-office identity.",
+        "No chart date, position validity or current appointment is inferred."
+      ]
+    },
+    {
+      "id": "sant-nt-s02",
+      "url": "https://cmc.nt.gov.au/media/docs/about-us/cmc-org-structure.pdf",
+      "title": "CMC organisational chart",
+      "publisher": "Northern Territory Government",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "access_state": "pdf_text_read_visual_unverified",
+      "method": "One-page PDF text exposed by web retrieval; attempted screenshot, ordinary download and in-app PDF viewing did not yield an inspectable chart",
+      "locator": "Extracted physical page 1; chart title and role/unit text only",
+      "document_date_observations": [{"kind": "chart_as_at", "value": null, "basis": "No chart date established from the extracted page; page not visually inspected"}],
+      "visual_inspection": {"completed": false, "pages_claimed": [], "source_sha256": null, "local_pdf_path": null, "reason": "No inspectable PDF page obtained"},
+      "attempts": [
+        {"method": "web_open", "outcome": "one_page_text_extracted"},
+        {"method": "web_screenshot", "outcome": "tool_returned_empty_citation_only", "limits": "No image was made available for inspection"},
+        {"method": "local_curl_sandbox", "outcome": "dns_resolution_failed"},
+        {"method": "local_curl_authorized_network", "outcome": "http_403"},
+        {"method": "ordinary_in_app_browser_navigation_and_screenshot", "outcome": "blank_gray_pdf_viewer", "limits": "Screenshot completed but no document content rendered"},
+        {"method": "in_app_browser_content_export", "outcome": "unsupported_command"},
+        {"method": "native_firefox_app_selection", "outcome": "aborted_before_inspection", "limits": "App-selection call was aborted after approximately 601 seconds; no native page or screenshot was obtained"}
+      ],
+      "limits": [
+        "Extracted executive-looking labels are leads, not approved office descriptions or evidence of title-to-box association.",
+        "No attempted screenshot is counted as a successful visual inspection.",
+        "No candidate is admitted, no chart date assigned, and no holder or reporting relationship retained.",
+        "A blank viewer and HTTP 403 are access observations, not evidence of office absence."
+      ]
+    },
+    {
+      "id": "sant-nt-s03",
+      "url": "https://treasury.nt.gov.au/about-us",
+      "title": "About us - Department of Treasury and Finance",
+      "publisher": "Northern Territory Government",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "access_state": "html_read",
+      "method": "Official page read through web retrieval",
+      "locator": "Opening paragraph and department organisation chart link",
+      "document_date_observations": [{"kind": "referenced_arrangements_date", "value": "2019-07-01", "basis": "Page text refers to an Administrative Arrangements Order of 1 July 2019; not a chart date or independently verified legal claim"}],
+      "visual_inspection": {"completed": false, "not_required_for": "HTML discovery route only"},
+      "attempts": [{"method": "web_open", "outcome": "html_read"}],
+      "limits": ["A live about page linking an older chart does not certify that older chart as the current October 2026 structure.", "Linked functions, divisions and arrangements are not additional office admissions."]
+    },
+    {
+      "id": "sant-nt-s04",
+      "url": "https://treasury.nt.gov.au/pms/corporate/1-January-2022-Org-Chart.pdf",
+      "title": "Department of Treasury and Finance organisation chart - 1 January 2022",
+      "publisher": "Northern Territory Government",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "access_state": "pdf_text_read_visual_unverified",
+      "method": "One-page PDF text exposed by web retrieval; web screenshot produced no inspectable image",
+      "locator": "Extracted physical page 1; final extracted lines state Organisation chart / As at 1 January 2022",
+      "document_date_observations": [{"kind": "chart_as_at_text_only", "value": "2022-01-01", "basis": "Explicit extracted As at wording; not visually verified, not just inferred from filename"}],
+      "visual_inspection": {"completed": false, "pages_claimed": [], "source_sha256": null, "local_pdf_path": null, "reason": "No inspectable image returned"},
+      "attempts": [
+        {"method": "web_open", "outcome": "one_page_text_extracted"},
+        {"method": "web_screenshot", "outcome": "tool_returned_empty_citation_only", "limits": "No image was made available for inspection"}
+      ],
+      "limits": [
+        "No local download or ordinary browser inspection of this PDF completed during this review.",
+        "Older text contains Under Treasurer, deputy and executive-director wording, but box associations remain unverified.",
+        "The historical date is not position validity, abolition, continuity, vacancy or currentness evidence.",
+        "No new role description admitted from extracted text alone."
+      ]
+    },
+    {
+      "id": "sant-nt-s05",
+      "url": "https://treasury.nt.gov.au/publications/annual-reports",
+      "title": "Annual reports - Department of Treasury and Finance",
+      "publisher": "Northern Territory Government",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "access_state": "html_read",
+      "method": "Official report index read through web retrieval",
+      "locator": "Department of Treasury and Finance heading; 2024-25 annual report link and description",
+      "document_date_observations": [{"kind": "linked_report_period", "value": "2024-25", "basis": "Visible HTML report title and description; not a chart as-at date"}],
+      "visual_inspection": {"completed": false, "not_required_for": "HTML report-discovery route only"},
+      "attempts": [{"method": "web_open", "outcome": "html_read"}],
+      "limits": [
+        "The latest DTF reporting-period link displayed on the inspected index is 2024-25; this does not prove no newer report exists elsewhere.",
+        "A 2024-25 report may contain a dated chart, but no chart date or role box can be asserted before inspecting the report."
+      ]
+    },
+    {
+      "id": "sant-nt-s06",
+      "url": "https://treasury.nt.gov.au/__data/assets/pdf_file/0004/1566274/2024-25-dtff-annual-report.pdf",
+      "title": "Department of Treasury and Finance Annual Report 2024-25",
+      "publisher": "Northern Territory Government",
+      "attempted_on": "2026-10-08",
+      "read_on": null,
+      "access_state": "unavailable",
+      "method": "Official index download link attempted through web retrieval and ordinary command-line download",
+      "locator": "Official annual report link only; report page and chart locators unavailable",
+      "document_date_observations": [{"kind": "report_period_from_landing_page", "value": "2024-25", "basis": "sant-nt-s05 link label only; report contents not read"}],
+      "visual_inspection": {"completed": false, "pages_claimed": [], "source_sha256": null, "local_pdf_path": null, "reason": "PDF not obtained"},
+      "attempts": [
+        {"method": "web_follow_official_link", "outcome": "content_length_limit", "reported_bytes": 13568094},
+        {"method": "local_curl_sandbox", "outcome": "dns_resolution_failed"},
+        {"method": "local_curl_authorized_network", "outcome": "http_403"}
+      ],
+      "limits": [
+        "No report page, role label, chart date, source hash or title-to-box association verified.",
+        "No browser screenshot of this PDF completed during this review.",
+        "This source is not upgraded to read because the report index was readable."
+      ]
+    },
+    {
+      "id": "sant-nt-s07",
+      "url": "https://treasury.nt.gov.au/dtf/nttc/about-nttc",
+      "title": "About NTTC",
+      "publisher": "Northern Territory Government",
+      "attempted_on": "2026-10-08",
+      "read_on": "2026-10-08",
+      "access_state": "html_read",
+      "method": "Official HTML page read through web retrieval",
+      "locator": "Corporate governance paragraph explicitly describing the Under Treasurer of the Department of Treasury and Finance",
+      "document_date_observations": [],
+      "visual_inspection": {"completed": false, "not_required_for": "Plain HTML departmental head-label corroboration only"},
+      "attempts": [{"method": "web_open", "outcome": "html_read"}],
+      "limits": [
+        "The same incidental official source route already used by the catalogue was re-read; not independent-source corroboration.",
+        "Under Treasurer label only; NTTC institutional identity, corporation-sole status, membership and legal powers are not adopted.",
+        "No holder, department establishment list, October appointment or chart structure certified."
+      ]
+    }
+  ],
+  "document_inspections": [
+    {"source_id": "sant-nt-s02", "completed": false, "inspection_date": null, "attempted_on": "2026-10-08", "pages_inspected": [], "reason": "Text extraction available but no inspectable chart image; blank in-app viewer; interrupted native-app attempt"},
+    {"source_id": "sant-nt-s04", "completed": false, "inspection_date": null, "attempted_on": "2026-10-08", "pages_inspected": [], "reason": "Text extraction available but screenshot returned no inspectable image"},
+    {"source_id": "sant-nt-s06", "completed": false, "inspection_date": null, "attempted_on": "2026-10-08", "pages_inspected": [], "reason": "Report not retrieved; web content limit and download HTTP 403"}
+  ],
+  "institution_findings": [
+    {
+      "institution_key": "nt_cmc",
+      "body_id": "gpb-0127",
+      "label": "Department of the Chief Minister and Cabinet",
+      "jurisdiction": "NT",
+      "source_ids": ["sant-nt-s01", "sant-nt-s02"],
+      "head_reconciliation": {
+        "position_id": "gpo-0258",
+        "observed_title": "Chief Executive Officer",
+        "source_ids": ["sant-nt-s01"],
+        "outcome": "same_route_label_corroboration_only",
+        "recommendation": "Preserve the existing description unchanged; record only that the official HTML head label was re-read.",
+        "approval_status": "pending_user_review",
+        "applied": false
+      },
+      "candidate_ids": [],
+      "status": "held_pending_visual_chart_inspection",
+      "findings": [
+        "Official HTML still explicitly publishes the existing Chief Executive Officer role label.",
+        "The one-page chart text contains additional administrative executive-looking labels alongside unit and office-context labels; their box associations have not been visually verified.",
+        "The retrieved chart text does not establish a chart as-at date."
+      ],
+      "limits": ["No new positions or context bodies recommended for admission from unverified layout.", "No internal lines interpreted as reporting or authority edges.", "No absence, abolition, vacancy or October 2026 establishment claim."]
+    },
+    {
+      "institution_key": "nt_dtf",
+      "body_id": "gpb-0128",
+      "label": "Department of Treasury and Finance",
+      "jurisdiction": "NT",
+      "source_ids": ["sant-nt-s03", "sant-nt-s04", "sant-nt-s05", "sant-nt-s06", "sant-nt-s07"],
+      "head_reconciliation": {
+        "position_id": "gpo-0259",
+        "observed_title": "Under Treasurer",
+        "source_ids": ["sant-nt-s07"],
+        "outcome": "same_route_label_corroboration_only",
+        "recommendation": "Preserve the existing description unchanged; record the incidental official HTML head label without upgrading chart evidence.",
+        "approval_status": "pending_user_review",
+        "applied": false
+      },
+      "candidate_ids": [],
+      "status": "held_pending_two_period_visual_comparison",
+      "findings": [
+        "The departmental about page continues to refer to a 2019 administrative arrangement and an older chart route.",
+        "Extracted chart text explicitly says As at 1 January 2022, but that date has not been visually confirmed and cannot certify a current structure.",
+        "The official index supplies a 2024-25 departmental annual-report route; the report itself could not be read, so no newer chart date or role labels were established.",
+        "The same NTTC governance page route explicitly repeats the departmental Under Treasurer label."
+      ],
+      "limits": ["No cross-date renaming, disappearance, continuity or merger adjudication.", "No executive/director additions based on 2022 text alone.", "No currentness inference from live landing-page availability.", "NTTC remains distinct from the department; incidental statutory text is not imported as authority claims."]
+    }
+  ],
+  "candidates": [],
+  "required_follow_up": [
+    {"source_id": "sant-nt-s02", "action": "Obtain an ordinary readable copy of the official CMC chart, then inspect the complete page, exact title boxes, qualifiers and any printed chart date."},
+    {"source_id": "sant-nt-s04", "action": "Obtain and visually inspect the complete January 2022 DTF chart as historical evidence only."},
+    {"source_id": "sant-nt-s06", "action": "Obtain the official 2024-25 DTF annual report and inspect its relevant organisational-chart page or pages, preserving report period separately from the printed chart as-at date."}
+  ]
+}

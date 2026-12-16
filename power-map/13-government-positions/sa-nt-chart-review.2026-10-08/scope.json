@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-08",
+  "authorization": "User accepted the recommended four-agency SA/NT evidence review and P recommendations for subsequent approval.",
+  "status": "research_authorized_decisions_pending",
+  "recommendation_actor": {"kind": "assistant", "role": "P", "human_review_claimed": false},
+  "approval_actor": null,
+  "institutions": [
+    {"key": "sa_premier_cabinet", "body_id": "gpb-0122", "jurisdiction": "SA", "label": "Department of the Premier and Cabinet"},
+    {"key": "sa_treasury_finance", "body_id": "gpb-0123", "jurisdiction": "SA", "label": "Department of Treasury and Finance"},
+    {"key": "nt_cmc", "body_id": "gpb-0127", "jurisdiction": "NT", "label": "Department of the Chief Minister and Cabinet"},
+    {"key": "nt_dtf", "body_id": "gpb-0128", "jurisdiction": "NT", "label": "Department of Treasury and Finance"}
+  ],
+  "inherited_sa_comparisons": ["gpo-0243", "gpo-0244", "gpo-0245", "gpo-0247", "gpo-0248", "gpo-0249"],
+  "head_contexts": ["gpo-0242", "gpo-0246", "gpo-0258", "gpo-0259"],
+  "candidate_selection": {
+    "maximum_per_institution": 6,
+    "unit": "Explicit public administrative or executive position description",
+    "selection_rule": "Prioritise the six inherited SA questions, then clearly distinguished subordinate executive roles. Up to six candidate descriptions per institution, with no minimum quota. This is an analyst research budget, not an official establishment or completeness denominator.",
+    "excluded": ["Holder values", "Contact details", "Unit names without an explicit job label", "Automatic ministerial or attached-body membership", "Inferred permanent seats", "Reporting or authority edges inferred from chart lines"],
+    "new_role_from_chart_requires": "Actual visual inspection of the complete relevant page and a readable title-to-box association; extracted text or a failed screenshot alone is not sufficient."
+  },
+  "source_time_rule": "Attempt, substantive read, visual inspection, publication, printed chart date and annual-report period remain distinct. None automatically fills position-validity dates or certifies October currentness.",
+  "legacy_qualifier_caution": "The inherited gpo-0247 record preserved a combined deputy/COO description but historically excluded an Acting annotation on the deputy component. Retain that historical record and explicitly carry its qualifier into this comparison; do not reinterpret it as proof of a permanent combined office.",
+  "unchanged_holds": ["R10", "R11"],
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 642,
+    "new_position_ids_allocated": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  }
+}

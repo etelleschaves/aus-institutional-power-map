@@ -1,0 +1,65 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-17T13:10:29Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission claim review on 17 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-279cb206d80b545db8d6b2895ff41aca",
+  "batch_type": "claim_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 3
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "claim_id": "clm-4ccc71767a305a36a1b1c9caf4c48533",
+      "claimant_id": "ent-8d7ee6e8cf095546adbf1747dc0cab06",
+      "component_id": "cmp-3af608d9df725bbcbc90a36d7fb837ed",
+      "expected_candidate_sha256": "f59f96860f075b22481c432e45a0e438a44a3c3941ba7840a86fe14465afd0c8",
+      "queue_item_id": "rev-9444856294d15b83a1164df23e708a65",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:ceig:emerging-alternative-assets",
+      "source_record_id": "srec-e1f5b8fa3d335184911da73360ff3fbf",
+      "submission_event_id": "evt-8d9a8e817b9b580c8d86d471be14fb2a"
+    },
+    {
+      "action": "create",
+      "claim_id": "clm-6d098813a97e5b868301fed588fdabee",
+      "claimant_id": "ent-8d7ee6e8cf095546adbf1747dc0cab06",
+      "component_id": "cmp-4c4cafb9968e5af997cc3e80edc18db0",
+      "expected_candidate_sha256": "7fd4c050b5466b430b880b3d7d55948d6cc94609c2c8bd294e2f34172d80589d",
+      "queue_item_id": "rev-92d44673cb095ea3811ee5677bf74130",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:ceig:risk-adjusted-returns",
+      "source_record_id": "srec-9f9c4fd64cbe5a99b64675616c3af1f8",
+      "submission_event_id": "evt-8d9a8e817b9b580c8d86d471be14fb2a"
+    },
+    {
+      "action": "create",
+      "claim_id": "clm-d0c8dabeab04546bb95deeaa83d3f1f0",
+      "claimant_id": "ent-8d7ee6e8cf095546adbf1747dc0cab06",
+      "component_id": "cmp-3026236fe63d5ec4bcd2e1c9b14c7618",
+      "expected_candidate_sha256": "243572bfe22038771ed11c5e691f271cc4899aee05fb626090b4a26f6fdb28c2",
+      "queue_item_id": "rev-e751fe0209f156cb9d27fe03ad8a80bb",
+      "rationale": "Create the component-level position stated by the official institutional submission.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "source_external_key": "claim:ceig:routine-benchmark-review",
+      "source_record_id": "srec-4772793f3b97596db48cb28bfe3a35aa",
+      "submission_event_id": "evt-8d9a8e817b9b580c8d86d471be14fb2a"
+    }
+  ],
+  "generated_at": "2026-09-16T18:36:00Z",
+  "ingest_run_id": "run-c825a57dbf4a5908b42a2668c605a547",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_claims": [],
+    "expected_open_item_count": 3,
+    "held_decision_count": 0
+  },
+  "scope_id": "ceig-performance-test-submission-2026",
+  "status": "approved"
+}

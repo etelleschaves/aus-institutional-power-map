@@ -1,0 +1,950 @@
+{
+  "approval": {
+    "approved_at": "2026-09-12T16:15:45Z",
+    "authorization_note": "The workspace user authorized proceeding with the recommended APRA identity-adjudication implementation on 12 September 2026; each create decision is contingent on the recorded APRA registration and ABN conflict checks.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-68e8d5253d36588890b6c2a517bcd889",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 37
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Vanguard Super",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R0001777",
+            "system": "apra_rse_registration",
+            "value": "R0001777"
+          },
+          {
+            "normalized_value": "27923449966",
+            "system": "abn",
+            "value": "27923449966"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "5a061126c51441efe781dd42fa145e52d8bb485d7ea833861bb1df3158c62b6d",
+      "queue_item_id": "rev-aa8bab8a825b56fdb5cd2897d951fc16",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R0001777",
+      "source_record_id": "srec-e194f68dd4f05af08e3722bd9501bed1",
+      "target_entity_id": "ent-fcf141c0625e5a39a3ccb15b7bfd6e00"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Retail Employees Superannuation Trust",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000016",
+            "system": "apra_rse_registration",
+            "value": "R1000016"
+          },
+          {
+            "normalized_value": "62653671394",
+            "system": "abn",
+            "value": "62653671394"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "f108c7d98b1bc909f9d5ee1085ff6ae6fbdefd4b9cbb6c8458d2f4ea7ad2e746",
+      "queue_item_id": "rev-8f2c95e565b95dc7ba1c54b0bb8514f7",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000016",
+      "source_record_id": "srec-9b9733dafe3058b1b7fc8882c8b55c2c",
+      "target_entity_id": "ent-2e3ae33250035cd29e06ab418b25b589"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "HOSTPLUS Superannuation Fund",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000054",
+            "system": "apra_rse_registration",
+            "value": "R1000054"
+          },
+          {
+            "normalized_value": "68657495890",
+            "system": "abn",
+            "value": "68657495890"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "a3d92cbfa13897c0129293a755a7b1bcfefde84b2476197956f7366739e74bec",
+      "queue_item_id": "rev-e041dd9f5a0a5bd29229c8fac375c33d",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000054",
+      "source_record_id": "srec-36b2611ff37357e39665f1287f873318",
+      "target_entity_id": "ent-3c95608db6e05e41859c8296f6bb1ec2"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "NESS Super",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000115",
+            "system": "apra_rse_registration",
+            "value": "R1000115"
+          },
+          {
+            "normalized_value": "72229227691",
+            "system": "abn",
+            "value": "72229227691"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "52a50fd0ebf863d548e9431f72d2523a5284b88f30f9ee31979a824a98bcf7b6",
+      "queue_item_id": "rev-6dd37ec202cc50dca4a3233baf2127ad",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000115",
+      "source_record_id": "srec-ac15c620b7ec566691bf15ffe06929dc",
+      "target_entity_id": "ent-40fc430d34b753adaa5c51e6305d8e39"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "The Bendigo Superannuation Plan",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000139",
+            "system": "apra_rse_registration",
+            "value": "R1000139"
+          },
+          {
+            "normalized_value": "57526653420",
+            "system": "abn",
+            "value": "57526653420"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "679c6e776892acaf9b879862d76275d5d2a86e3facb436b0cc687734e17e584c",
+      "queue_item_id": "rev-f51ea1306d695a048f61b14f12e2d8ae",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000139",
+      "source_record_id": "srec-d71f9768cade52e3950083a30b050be4",
+      "target_entity_id": "ent-750226c5cf97522da7d88b9281b8d3ac"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Brighter Super Fund",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000160",
+            "system": "apra_rse_registration",
+            "value": "R1000160"
+          },
+          {
+            "normalized_value": "23053121564",
+            "system": "abn",
+            "value": "23053121564"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "a67e6ba44c05f29ec5260546c9bd295ff5be99773a22334978be15a19c56514a",
+      "queue_item_id": "rev-9e31e265547d56cba07c9715cc8413e7",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000160",
+      "source_record_id": "srec-a40b3d12f1695a29ad17c61f7742162b",
+      "target_entity_id": "ent-67df8b645ca35fdfa4d87d578a7fe70d"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "equipsuper",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000177",
+            "system": "apra_rse_registration",
+            "value": "R1000177"
+          },
+          {
+            "normalized_value": "33813823017",
+            "system": "abn",
+            "value": "33813823017"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "e8731e44d0368d0f3feb58cba1388ed0286ea6f3daf091e507e4e9f117d56b5b",
+      "queue_item_id": "rev-1eaccc06bc615a9984b938328c755cf0",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000177",
+      "source_record_id": "srec-44e51a6e21e45ba5b9a9586ced842f79",
+      "target_entity_id": "ent-4ad40ea8557f54cb842b7df876f5e2dc"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Prime Super",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000276",
+            "system": "apra_rse_registration",
+            "value": "R1000276"
+          },
+          {
+            "normalized_value": "60562335823",
+            "system": "abn",
+            "value": "60562335823"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "90d71b93fa5d6bf6e272505d98ca1b8a849954ad125d27056351c68406ff91c0",
+      "queue_item_id": "rev-d2200b6ce8175a0380d9f3e90aa6be0c",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000276",
+      "source_record_id": "srec-f83a58565608540ab8ea44938a8ebd1e",
+      "target_entity_id": "ent-09cbf8993790567c9e231def9f53f743"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Russell Investments Master Trust",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000351",
+            "system": "apra_rse_registration",
+            "value": "R1000351"
+          },
+          {
+            "normalized_value": "89384753567",
+            "system": "abn",
+            "value": "89384753567"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "16298cdd22b3bcc692b95be6922db2a6e695f4c85383f141e2833b048d91c04a",
+      "queue_item_id": "rev-f1eac455f77452dca58a9be7ec3954e2",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000351",
+      "source_record_id": "srec-394dab2a1b405b5ea31ee55feb5843fd",
+      "target_entity_id": "ent-0feea7e6aa3f5cb7aa913437e1ca818a"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Rei Super",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000412",
+            "system": "apra_rse_registration",
+            "value": "R1000412"
+          },
+          {
+            "normalized_value": "76641658449",
+            "system": "abn",
+            "value": "76641658449"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c8d4dd326feb355606e721ffa6fc7b15077798b7fff47eaa5273e17928fe0598",
+      "queue_item_id": "rev-dc582918b4d8557f85921d6ac70dd09b",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000412",
+      "source_record_id": "srec-708e0a611d225ccb914640d70cea8faa",
+      "target_entity_id": "ent-12f12b57084458d293119dc14384bb0e"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Smart Future Trust",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000566",
+            "system": "apra_rse_registration",
+            "value": "R1000566"
+          },
+          {
+            "normalized_value": "68964712340",
+            "system": "abn",
+            "value": "68964712340"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c3c39e911cda6873344d0daab7f71a8178088cbd49567e1857f3c6ad41f6bbf4",
+      "queue_item_id": "rev-3bc91c7ae8f65698b6ca2ef4644483fc",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000566",
+      "source_record_id": "srec-8b46323ec2795eb7b31c05d4a203c925",
+      "target_entity_id": "ent-115a1f272cef5645864aad0bd43a0af9"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Local Authorities Superannuation Fund",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000603",
+            "system": "apra_rse_registration",
+            "value": "R1000603"
+          },
+          {
+            "normalized_value": "24496637884",
+            "system": "abn",
+            "value": "24496637884"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "1f5f8790b4cc7c384246d63432ecf0cc4b571853ca0d0809de93e322d97bc723",
+      "queue_item_id": "rev-76fa14e24b025225a077eee3b2e5dffd",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000603",
+      "source_record_id": "srec-7d8d4f18dfbe546eada5f5632ac7d786",
+      "target_entity_id": "ent-c6b211811b9d593199efd55b8d76a85f"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "IOOF Portfolio Service Superannuation Fund",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000627",
+            "system": "apra_rse_registration",
+            "value": "R1000627"
+          },
+          {
+            "normalized_value": "70815369818",
+            "system": "abn",
+            "value": "70815369818"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "b26f57de91b2c8c3b140b22ed1d264e65faf66a67f326d286ec96fb8a70c9716",
+      "queue_item_id": "rev-58386ed2c9335e8abf2ea7107d9e30ec",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000627",
+      "source_record_id": "srec-896adda8a86f56ca9716c681a1c5803d",
+      "target_entity_id": "ent-8a298464b0d6571a872a3c6977da2da9"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "NGS Super",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000818",
+            "system": "apra_rse_registration",
+            "value": "R1000818"
+          },
+          {
+            "normalized_value": "73549180515",
+            "system": "abn",
+            "value": "73549180515"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "4c6ef1215018073a4d8bcdc8041ec711e6f432747cf6a96eafb10380ee6abdf0",
+      "queue_item_id": "rev-bd6a8cbca0905b4783725036e92a8533",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000818",
+      "source_record_id": "srec-92b16011865c59df869349bad019ce65",
+      "target_entity_id": "ent-6c46414e50c85a1982ce87280aa2748e"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "ANZ Australian Staff Superannuation Scheme",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000863",
+            "system": "apra_rse_registration",
+            "value": "R1000863"
+          },
+          {
+            "normalized_value": "83810127567",
+            "system": "abn",
+            "value": "83810127567"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "56d1cb8baab1576d430dbed00d3c4b797d1b6b0ae35b025114e920da51aaad66",
+      "queue_item_id": "rev-e74cd57261765493a74c6d3c6f89a9ac",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000863",
+      "source_record_id": "srec-1d56fec1db12598fa0fadf58b88a4285",
+      "target_entity_id": "ent-58f281d01e675b0aa93f79ecb6c0d0ad"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "CONSTRUCTION AND BUILDING UNIONS SUPERANNUATION FUND",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000979",
+            "system": "apra_rse_registration",
+            "value": "R1000979"
+          },
+          {
+            "normalized_value": "75493363262",
+            "system": "abn",
+            "value": "75493363262"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "bdd4436a955f285f9046cc26fcad3a62b920dbfc88d4fa5c87ae3f129e3806ac",
+      "queue_item_id": "rev-76aa58d9ca67530fb13a92e59559d60a",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000979",
+      "source_record_id": "srec-3cf5283b3636561788650ce30dcbaa5c",
+      "target_entity_id": "ent-77997c4ff0775796b7e3dc64c81c039a"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Retirement Portfolio Service",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1000986",
+            "system": "apra_rse_registration",
+            "value": "R1000986"
+          },
+          {
+            "normalized_value": "61808189263",
+            "system": "abn",
+            "value": "61808189263"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "cd7ef2f57878f1f5eb36e7373140983126d04578ce53cec57af6527781de0d91",
+      "queue_item_id": "rev-aca2050b2a3057bfae5e10f5fd01a0d8",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1000986",
+      "source_record_id": "srec-27d44bfb43e15715bc8d8cbf7e251d9e",
+      "target_entity_id": "ent-2b46f7e410b5597aa1f7c4ea76877db1"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "OneSuper",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1001341",
+            "system": "apra_rse_registration",
+            "value": "R1001341"
+          },
+          {
+            "normalized_value": "43905581638",
+            "system": "abn",
+            "value": "43905581638"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "a069a219952b1dff736546dc629e2260b0decd431c361f278bbf44c5b44c796a",
+      "queue_item_id": "rev-0954969562035b6b9f741a25b6c6be10",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1001341",
+      "source_record_id": "srec-e232748bb38e537d82d505f91dc57e5e",
+      "target_entity_id": "ent-eb4579e7e496544d8bce630cec59bdae"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "AustralianSuper",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1001693",
+            "system": "apra_rse_registration",
+            "value": "R1001693"
+          },
+          {
+            "normalized_value": "65714394898",
+            "system": "abn",
+            "value": "65714394898"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "03c6ac186f2bfb34d6a7739cdaedc26967d3318bdbac157223738c24fe3d27d6",
+      "queue_item_id": "rev-774d6ca71ad15dc7964097243d88c773",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1001693",
+      "source_record_id": "srec-a22f4520eb365521a4ef074ba7eec27d",
+      "target_entity_id": "ent-3987d1702e27584bb62699e870eb1202"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Unisuper",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1001716",
+            "system": "apra_rse_registration",
+            "value": "R1001716"
+          },
+          {
+            "normalized_value": "91385943850",
+            "system": "abn",
+            "value": "91385943850"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "fbad37698d35769f987e6cfbc1f65252b25732834477845476cc7f86508e0bfa",
+      "queue_item_id": "rev-899084c5c1c052339a31228450e5484b",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1001716",
+      "source_record_id": "srec-fbe2c03579e35314ba2d87fb568831e8",
+      "target_entity_id": "ent-724d3eda702b54d89f0acbe508241bc2"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Meat Industry Superannuation Trust",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1001778",
+            "system": "apra_rse_registration",
+            "value": "R1001778"
+          },
+          {
+            "normalized_value": "28342064803",
+            "system": "abn",
+            "value": "28342064803"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "d75afa14d4c93a09be2ff32e1d6846569f20760e1813a86729d7b869cb859404",
+      "queue_item_id": "rev-a55a46b27f235f3399d4f3053d93d883",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1001778",
+      "source_record_id": "srec-8b0bf64831dc53ba8530f49534605130",
+      "target_entity_id": "ent-44727679308d5b5c851b8d47a6b6f362"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "CareSuper",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1004373",
+            "system": "apra_rse_registration",
+            "value": "R1004373"
+          },
+          {
+            "normalized_value": "74559365913",
+            "system": "abn",
+            "value": "74559365913"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "a5ed2abd81c0a1ceca9cb4d8a436f0213ead09c65dc2ca59ee4a476495718417",
+      "queue_item_id": "rev-7448313cd0ce569ba0ba6ef933ddec41",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1004373",
+      "source_record_id": "srec-8c20c3d8bdca5813b3a35abf89a25d39",
+      "target_entity_id": "ent-400b9388c0ab5bd68d10051aef70dc53"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "HESTA",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1004489",
+            "system": "apra_rse_registration",
+            "value": "R1004489"
+          },
+          {
+            "normalized_value": "64971749321",
+            "system": "abn",
+            "value": "64971749321"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "8e0fab6cf2f37ce753f20dbf8bab8ab148e15d7b6a18b340e63f1b0f8bfaf8c3",
+      "queue_item_id": "rev-05ffd775dc165c65af29a2dafd8bb760",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1004489",
+      "source_record_id": "srec-928a925283575a458c553e5f2d1d761d",
+      "target_entity_id": "ent-b4834be8f66c50bcaf1abbd8081d04b4"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Public Sector Superannuation Accumulation Plan",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1004601",
+            "system": "apra_rse_registration",
+            "value": "R1004601"
+          },
+          {
+            "normalized_value": "65127917725",
+            "system": "abn",
+            "value": "65127917725"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "9288963d3ed5402e8db6e409e3522fb605254044a638e208e6b5b800ebefbfdf",
+      "queue_item_id": "rev-457472b2be8e567a86e20d60dddaca63",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1004601",
+      "source_record_id": "srec-c4de08d8cb9e57ceb1f091fb22960c66",
+      "target_entity_id": "ent-3e601a6b47a85899876bc40bfb480267"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Ethical Retail Superannuation Fund",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1004731",
+            "system": "apra_rse_registration",
+            "value": "R1004731"
+          },
+          {
+            "normalized_value": "49633667743",
+            "system": "abn",
+            "value": "49633667743"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "3dbe00ff0d82bf79532be9acc9bdb6d007d1b942a190bc320ffb819aa3b35e3a",
+      "queue_item_id": "rev-665836fb92995c85978d041d6a9012ff",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1004731",
+      "source_record_id": "srec-f5ae4bfe3abd5ec0b2abc95b3b9ee143",
+      "target_entity_id": "ent-cf34eee0d1405cd3a0ebe64ce24418ec"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Aware Super",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1005134",
+            "system": "apra_rse_registration",
+            "value": "R1005134"
+          },
+          {
+            "normalized_value": "53226460365",
+            "system": "abn",
+            "value": "53226460365"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "e4d7ad74fe86902996142f8d5018caf1676a43c51c849d9dad96f31cab470783",
+      "queue_item_id": "rev-761731babfb7525cb19e3f055f116a8a",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1005134",
+      "source_record_id": "srec-ac3d6ca8486f5155aef58e62bfd4dff0",
+      "target_entity_id": "ent-bcd7f0dfed685aeebd414847b870615c"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Building Unions Superannuation Scheme (Queensland)",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1055870",
+            "system": "apra_rse_registration",
+            "value": "R1055870"
+          },
+          {
+            "normalized_value": "85571332201",
+            "system": "abn",
+            "value": "85571332201"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "6f143820226ffd714c4229341d2cb1aca0b83569c71d1a4ba053fef100dd2da5",
+      "queue_item_id": "rev-a24ab6c74f52547ba0e96045f24f4a0c",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1055870",
+      "source_record_id": "srec-72e5f6320e4354dba72f6b9276b80197",
+      "target_entity_id": "ent-55e61ceb8c585d2eaff4ff7d525c9369"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Colonial First State FirstChoice Superannuation Trust",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1056150",
+            "system": "apra_rse_registration",
+            "value": "R1056150"
+          },
+          {
+            "normalized_value": "26458298557",
+            "system": "abn",
+            "value": "26458298557"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "e1c9755d4c7e868315a9e892aece9f4b773b6d150cf1bab171ff6c055f783b24",
+      "queue_item_id": "rev-9368ca3b0d795bc0a376eebb08893a29",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1056150",
+      "source_record_id": "srec-fb43853906e95e4990beaa5e53dcc541",
+      "target_entity_id": "ent-678f44b0e3c95effb9681ccfb129910b"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "AMP Super Fund",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1056433",
+            "system": "apra_rse_registration",
+            "value": "R1056433"
+          },
+          {
+            "normalized_value": "78421957449",
+            "system": "abn",
+            "value": "78421957449"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "ba525c8cae97c5991f67cd633bfde7b70d8f4dfe807c56c298dfe6d60a4358d8",
+      "queue_item_id": "rev-7f8d81876f5554c5b456e13f5b811c89",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1056433",
+      "source_record_id": "srec-5f167607e9bf57b4a8eae678e0f0a713",
+      "target_entity_id": "ent-cf7b33c2600355fb949aa90a841ffc86"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "legalsuper",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1056501",
+            "system": "apra_rse_registration",
+            "value": "R1056501"
+          },
+          {
+            "normalized_value": "60346078879",
+            "system": "abn",
+            "value": "60346078879"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "7c42167b5e8cbb1fdece7f5892bc07e6a403326bfcdf21ed6676a72b028210f0",
+      "queue_item_id": "rev-a7182fcef76c56179cfd6864f397b37c",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1056501",
+      "source_record_id": "srec-e61f43c0177c53bcb27986b9b9abdb12",
+      "target_entity_id": "ent-f41b50a889d95068b8c19952207617c8"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Team Superannuation Fund",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1056563",
+            "system": "apra_rse_registration",
+            "value": "R1056563"
+          },
+          {
+            "normalized_value": "16457520308",
+            "system": "abn",
+            "value": "16457520308"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "4f076ac6a1ce15b5a4f0a17c4ac09878008a5034a59414614ffa8127a1ec0424",
+      "queue_item_id": "rev-d300177f311051b09dc9a948d3a1de4a",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1056563",
+      "source_record_id": "srec-b361b3b2a9a4564390e8d1d3392b69f9",
+      "target_entity_id": "ent-743a5e3b8e0251419de8b56f4b3bda60"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Mercer Super Trust",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1067088",
+            "system": "apra_rse_registration",
+            "value": "R1067088"
+          },
+          {
+            "normalized_value": "19905422981",
+            "system": "abn",
+            "value": "19905422981"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "ce835b46f07572d8e9025c369c44480588eb6e2917ecc81dabd9eb65233a3134",
+      "queue_item_id": "rev-be50af882de250b6b7a9c41d9f65cc89",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1067088",
+      "source_record_id": "srec-0bd3e57af085553496fed327006c4065",
+      "target_entity_id": "ent-66113323692853fbb8cad9404b8f1633"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "First Super",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1067385",
+            "system": "apra_rse_registration",
+            "value": "R1067385"
+          },
+          {
+            "normalized_value": "56286625181",
+            "system": "abn",
+            "value": "56286625181"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "545608ac8f1c74a4feabcffc9a0dfbd9389bfa62142856e1ae82d10e9c3ad8cb",
+      "queue_item_id": "rev-9c01f6218b765dbf84579c7d01f1cca3",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1067385",
+      "source_record_id": "srec-3a854aae7c275828989619c728670497",
+      "target_entity_id": "ent-23cab1058dbf5544b840b040180666fd"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Retirement Trust",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1073034",
+            "system": "apra_rse_registration",
+            "value": "R1073034"
+          },
+          {
+            "normalized_value": "60905115063",
+            "system": "abn",
+            "value": "60905115063"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "6cb4e4f62a66ef9434f36c44e9ed772aee4186f784c47d1bbba5c0b38a098f0b",
+      "queue_item_id": "rev-5add57a61ad35c4bba836f81068ae82a",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1073034",
+      "source_record_id": "srec-84643101b86c5d29a418e863fd6e4f65",
+      "target_entity_id": "ent-7367fdb907b453e1aa276e9fdf2c4b6c"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Essential Super",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1075199",
+            "system": "apra_rse_registration",
+            "value": "R1075199"
+          },
+          {
+            "normalized_value": "56601925435",
+            "system": "abn",
+            "value": "56601925435"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "7d23c678159f4a497bb3d2ea605a264501887f7ae6f4739da91aec742928b4bf",
+      "queue_item_id": "rev-8b8a75f0bb4f5210bf6804461d41dcf8",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1075199",
+      "source_record_id": "srec-60c05d1495f358fb8139a65bc351819f",
+      "target_entity_id": "ent-e3cb497be1235eb6ac212611467f5357"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Defence Force Superannuation Scheme",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1077063",
+            "system": "apra_rse_registration",
+            "value": "R1077063"
+          },
+          {
+            "normalized_value": "90302247344",
+            "system": "abn",
+            "value": "90302247344"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "245dd28e06d315ae791b10fb96a1fad27d47786068784530863c23967bdc0295",
+      "queue_item_id": "rev-c5a47115e863543496c4390abf493d8d",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1077063",
+      "source_record_id": "srec-96d47f63e8db5669bdc92b508d8f1bc1",
+      "target_entity_id": "ent-93544203ff195e3f863222796aa00a5b"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "MLC Super Fund",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "R1077223",
+            "system": "apra_rse_registration",
+            "value": "R1077223"
+          },
+          {
+            "normalized_value": "70732426024",
+            "system": "abn",
+            "value": "70732426024"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "27be3eb397ad6fcb8f4fa2c459805fee5da35ce1feb43a58d861a22b94a7913c",
+      "queue_item_id": "rev-2adba7cce57d500696e9099016d759a7",
+      "rationale": "Create a canonical RSE entity from the APRA register candidate. The APRA registration and ABN have no canonical identifier conflict.",
+      "source_external_key": "rse:R1077223",
+      "source_record_id": "srec-8948d3e9542d54a58790a007051bdbc0",
+      "target_entity_id": "ent-00f2fd1e889a59a8909c5a7d0e8dcfc8"
+    }
+  ],
+  "generated_at": "2026-09-12T16:15:45Z",
+  "ingest_run_id": "run-61632444d0825fb699dff40012f99d55",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 37,
+    "held_decision_count": 0
+  },
+  "scope_id": "apra-mysuper-rses-2026-09-07",
+  "status": "approved"
+}

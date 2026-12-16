@@ -1,0 +1,101 @@
+{
+  "recorded_on": "2026-11-03",
+  "retrieval_log": {
+    "path": "/tmp/maw-woolpoll-20261103/retrieval-log.json",
+    "sha256": "59d0f41afd7e72c029c52f4e31dac160a1047e9e08e564d2b4e863b0a0e48faa"
+  },
+  "sources": [
+    {
+      "id": "result",
+      "url": "https://www.wool.com/news-events/news/2024-woolpoll-result/",
+      "title": "2024 WoolPoll Result",
+      "publisher": "Australian Wool Innovation",
+      "observed_on": "2026-11-03",
+      "evidence_status": "reference_only_primary_web_reader",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "PDF_pages_reported_by_reader": null,
+      "local_capture_outcome": "DNS_resolution_failure_no_saved_bytes"
+    },
+    {
+      "id": "vim",
+      "url": "https://www.wool.com/globalassets/wool/woolpoll/gd4978-2024-woolpoll-vim-final-web.pdf",
+      "title": "WoolPoll 2024 Voter Information Memorandum, GD4978",
+      "publisher": "AWI / WoolPoll Panel",
+      "observed_on": "2026-11-03",
+      "evidence_status": "reference_only_primary_web_reader",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "PDF_pages_reported_by_reader": 8,
+      "local_capture_outcome": "DNS_resolution_failure_no_saved_bytes"
+    },
+    {
+      "id": "poll",
+      "url": "https://www.wool.com/woolpoll/",
+      "title": "Woolpoll 2024",
+      "publisher": "Australian Wool Innovation",
+      "observed_on": "2026-11-03",
+      "evidence_status": "reference_only_primary_web_reader",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "PDF_pages_reported_by_reader": null,
+      "local_capture_outcome": "DNS_resolution_failure_no_saved_bytes"
+    },
+    {
+      "id": "ceo",
+      "url": "https://www.wool.com/news-events/news/ceo-101/",
+      "title": "AWI working for woolgrowers, December2024 Beyond the Bale",
+      "publisher": "Australian Wool Innovation",
+      "observed_on": "2026-11-03",
+      "evidence_status": "reference_only_primary_web_reader",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "PDF_pages_reported_by_reader": null,
+      "local_capture_outcome": "DNS_resolution_failure_no_saved_bytes"
+    },
+    {
+      "id": "rates",
+      "url": "https://www.agriculture.gov.au/agriculture-land/farm-food-drought/levies/rates/wool",
+      "title": "Wool levy and export charge",
+      "publisher": "DAFF",
+      "observed_on": "2026-11-03",
+      "evidence_status": "reference_only_primary_web_reader",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "PDF_pages_reported_by_reader": null,
+      "local_capture_outcome": "DNS_resolution_failure_no_saved_bytes"
+    },
+    {
+      "id": "transition",
+      "url": "https://www.agriculture.gov.au/agriculture-land/farm-food-drought/levies/notices/new-legislation-commencement",
+      "title": "New legislation commencement dates for levies and charges",
+      "publisher": "DAFF",
+      "observed_on": "2026-11-03",
+      "evidence_status": "reference_only_primary_web_reader",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false,
+      "PDF_pages_reported_by_reader": null,
+      "local_capture_outcome": "DNS_resolution_failure_no_saved_bytes"
+    }
+  ],
+  "excluded_from_findings": [
+    {
+      "id": "graphic",
+      "url": "https://www.wool.com/globalassets/wool/news--events/2024/woolpoll/woolpoll-results.png",
+      "reason": "Linked result image opened as a reference, but no inspectable image returned and local capture failed DNS. No chart values transcribed or relied upon."
+    }
+  ],
+  "limits": [
+    "Six primary texts exposed by web reader, without retained source bytes, page hashes or fresh extraction.",
+    "Two PDF screenshot requests returned references only, not inspectable images; no visual review claimed.",
+    "Current page content is not proof of unchanged historical publication. Exact original dates of undated pages not inferred from search crawl times.",
+    "DAFF guide and transition notice are current administrative accounts, not verified historical law or actual tax receipts.",
+    "Voter memorandum is produced by the Panel using AWI information, published by the Panel and issued by AWI; not independent corroboration of forecasts."
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "kind": "draft_noncanonical_research_contract_compatibility",
+  "checked_at": "2026-10-04T11:49:47.581436+00:00",
+  "status": "passed",
+  "tests_run": 61,
+  "tests_passed": 61,
+  "failures": 0,
+  "errors": 0,
+  "tests": [
+    {
+      "test": "test_accept_all_explicit_unknown_fields",
+      "expected": "accept_valid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_accept_duplicate_content_aliases_not_duplicate_ids",
+      "expected": "accept_valid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_accept_exact_partial_seed_demonstration",
+      "expected": "accept_valid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_accept_explicit_receipt_write_to_unsealed_fixture",
+      "expected": "accept_valid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_accept_nullable_unresolved_identity_candidate",
+      "expected": "accept_valid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_accept_sector_neutral_inventory_names",
+      "expected": "accept_valid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_accept_valid_small_lock_fixture",
+      "expected": "accept_valid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_anchor_hash_drift",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_anchor_page_out_of_range",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_broken_identity_support",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_canonical_attribution_enum_substitution",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_canonical_identity_mapping",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_canonical_record_id",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_causal_influence",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_changed_lock_digest_fixture",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_changed_locked_file_fixture",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_claim_of_legal_effect",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_conflict_silently_resolved",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_conflict_winner",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_counts_combined",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_duplicate_research_id",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_duplicate_source_id",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_extra_payload_property",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_extra_root_property",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_fabricated_visual_reviewer",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_frozen_ontology_drift_without_modifying_original",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_geographic_equivalence",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_held_anchor_claiming_review",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_held_source_claiming_snapshot",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_import_flag",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_invented_resident_document",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_invented_resident_statement",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_lock_path_escape_fixture",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_lock_symlink_fixture",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_missing_required_unknown_field",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_missing_reverse_identity_binding",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_missing_source_anchor_reference",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_new_source_extraction_flag",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_nonexistent_calendar_date",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_obligation_as_performance",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_obligation_dependency_missing",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_obligation_extent_wrong_kind",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_ocr_performed_on_blocked_scan",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_parent_lock_digest_drift",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_parent_lock_pointer_drift",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_person_identity_creation",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_production_authorization",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_receipt_write_to_sealed_packet",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_release_of_seed_hold",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_reversed_authority_validity",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_reversed_date_interval",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_seed_observation_rewording",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_seed_population_truncation",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_seed_row_digest_drift",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_source_snapshot_drift_without_modifying_original",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_synthetic_ocr_as_source_evidence",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_unanchored_count_source",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_unbacked_identity_label",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_unique_people_denominator",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_unverified_author_label",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    },
+    {
+      "test": "test_reject_unverified_publication_date",
+      "expected": "reject_invalid_fixture",
+      "actual": "expectation_met",
+      "passed": true
+    }
+  ],
+  "example_validation": {
+    "schema_valid": true,
+    "local_guardrails_passed": true,
+    "records": 12,
+    "evidence_states": {
+      "source_backed_partial": 10,
+      "blocked_evidence": 2
+    },
+    "canonical_import_validated": false,
+    "parent_files_verified": 17,
+    "scope_files_verified": 6,
+    "source_snapshots_verified": 4,
+    "frozen_ontology_inputs_verified": 3,
+    "parent_bound_example": true,
+    "production_readiness": false
+  },
+  "hashes": {
+    "schemas/research-packet.schema.DRAFT.v0.1.0.json": "901cce8ff06246b35464e7ac95c461e649a86c0c2ff4541c2d7e8753ba36e54b",
+    "examples/research-packet.example.json": "9364a825767578a28017eb08c283598c69ab894bc032a574c3b7a2bf603b25c7",
+    "tools/validate_research_packet.py": "2a592f6494d6454ae415595e9936cf00c5b44274b814f46b2e3be347fb4db587",
+    "tools/test_research_contract.py": "e5adbc0496707e64c966f3e5ad14696a5817d78f03cba2fbeb619434b4cefe51"
+  },
+  "parent_lock_sha256": "a1350b3c6bbaed750cf3f1e69fa6e7ef25a3ab7d3910f7f8cf1b68048e514d52",
+  "scope_lock_sha256": "a11a3dde3670d1aefea54309a3ee9bd3b461bbbf06c3cfb7e5071529a34d35f1",
+  "runtime": {
+    "python": "3.14.7",
+    "jsonschema": "4.26.0"
+  },
+  "controls": {
+    "network_calls": 0,
+    "database_opened": false,
+    "canonical_writes": 0,
+    "ontology_changes": 0,
+    "source_extraction": false,
+    "parent_files_changed": false,
+    "import_ready": false
+  },
+  "limits": [
+    "Proposal prototype constrained to partial and blocked evidence states, not a general production engine",
+    "Schema acceptance is not factual, legal, identity or privacy approval",
+    "Twelve existing observations transformed without new extraction; ten partial and two blocked",
+    "Generic schema fixtures do not establish cross-sector empirical validation",
+    "No contract approval or new RC1-RC6 decision is recorded"
+  ]
+}

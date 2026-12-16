@@ -1,0 +1,136 @@
+{
+  "schema_version": "bounded-delegation-discovery.0.1.0",
+  "status": "draft_noncanonical_metadata_and_discovery_only",
+  "recorded_on": "2026-10-04",
+  "case_id": "PP-2021-3265",
+  "objective": "Locate the original Waterloo South PPA appointment and delegation instruments behind the retained Gateway report's inner Attachment H pointer.",
+  "outcome": "original_instruments_not_located_in_bounded_search",
+  "controls": {
+    "canonical_writes": 0,
+    "inventory_mutations": 0,
+    "source_snapshots_created": 0,
+    "permanent_source_pdf_copies_created": 0,
+    "contacts_made": 0,
+    "direct_city_of_sydney_requests": 0,
+    "access_bypass_attempts": 0,
+    "import_ready": false,
+    "authority_chain_verified": false,
+    "scope_additions_approved": false
+  },
+  "input_records": [
+    "rights-source-trial.2026-10-04/model-supplement.json",
+    "scope-review.2026-10-03/source-inventory.proposed.json"
+  ],
+  "search_bounds": {
+    "query_count": 6,
+    "primary_leads_followed": 3,
+    "method": "Official NSW search results and public HTML indexes; one search-discovered PDF inspected in memory to establish document identity. No guessed document URLs or endpoint identifiers.",
+    "stop_basis": "Six targeted searches and the three primary leads returned the existing report, current indexes, or unrelated results; no original instrument was located."
+  },
+  "verified_sources": [
+    {
+      "title": "Waterloo Estate (South)",
+      "url": "https://www.planningportal.nsw.gov.au/ppr/finalisation/waterloo-estate-south",
+      "existing_inventory_ids": ["X14"],
+      "scope_status": "existing_approved_context_reference; discovery_read_not_new_archived_baseline",
+      "inspection": "Public HTML read through its document links and activity details.",
+      "findings": [
+        "The activity number is PP-2021-3265 and the relevant planning authority field identifies the Department's Secretary.",
+        "The final plan package labels the Gateway report as outer Attachment H.",
+        "The original package lists a determination, Gateway report, IAG report, Council proposal, LAHC proposal and letter to the PPA; no displayed document title explicitly identifies the PPA appointment or delegation instrument."
+      ],
+      "does_not_prove": "A register field or absence from displayed link titles does not establish the grant, its operative scope, validity dates, or absence from every linked document."
+    },
+    {
+      "title": "Waterloo south",
+      "url": "https://www.planning.nsw.gov.au/plans-in-nsw/priority-growth-areas-and-precincts/waterloo-south",
+      "existing_inventory_ids": ["X12"],
+      "scope_status": "existing_approved_context_reference; discovery_read_not_new_archived_baseline",
+      "inspection": "Public HTML page and its historical-planning-proposal section.",
+      "findings": [
+        "The historical 2022 proposal section directs readers to the existing Planning Portal record for supporting documentation."
+      ],
+      "does_not_prove": "No original PPA appointment or delegation instrument is displayed on this overview page."
+    },
+    {
+      "title": "Gateway determination report - PP 2021 - 3265",
+      "search_result_title": "IRF21/2528",
+      "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PP-2021-3265%2120210629T080038.930%20GMT",
+      "existing_inventory_ids": [],
+      "scope_status": "new_alternate_endpoint_candidate_only_not_added_to_inventory",
+      "discovery": "Returned by the targeted official-source search; not constructed or guessed.",
+      "access": {
+        "web_open_result": "Tool cache miss; not treated as a source access denial.",
+        "initial_shell_head_result": "Sandbox DNS resolution failure.",
+        "ordinary_direct_get": "Succeeded after sandbox network escalation; bytes stayed in memory.",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "bytes": 3109796,
+        "pages": 56,
+        "sha256_inspection_only": "851ccdf8293552a0645edf166f2609d365bea51eb073911e52b765967d27851c"
+      },
+      "identity_result": "Exact SHA-256 match to the retained W12 source identified in the prior supplement; this is an alternate endpoint for the same report.",
+      "findings": [
+        "PDF page 5 (printed 2) reports the Secretary as PPA and Marcus Ray as delegate.",
+        "PDF page 7 (printed 4) reports appointment of the Secretary on 16 March 2021 and a delegation to Marcus Ray, without giving a separate delegation date.",
+        "The last PDF page, 56 (printed 53), lists inner Attachment H as Planning Proposal Authority Delegation. The file contains no pages after that index."
+      ],
+      "does_not_prove": "The report is not the original grant instrument. Its exact match to retained W12 provides no new substantive authority evidence; no instrument date, identifier, signature, valid period or operative scope is newly verified.",
+      "visual_review_basis": "This step establishes byte identity. The previous supplement records visual inspection of the retained, byte-identical final attachment-index page; no new visual review is claimed."
+    }
+  ],
+  "unsuccessful_search_log": [
+    {
+      "batch": 1,
+      "queries": [
+        "site:planningportal.nsw.gov.au \"PP-2021-3265\" \"delegation\"",
+        "site:planning.nsw.gov.au Waterloo \"Planning Proposal Authority\" \"16 March 2021\"",
+        "site:nsw.gov.au Waterloo \"Planning Proposal Authority Delegation\""
+      ],
+      "outcome": "Combined results included the alternate Gateway report endpoint and unrelated proposal records. No original Waterloo grant instrument was returned. Unrelated City of Sydney results were not opened."
+    },
+    {
+      "batch": 2,
+      "queries": [
+        {
+          "query": "\"Waterloo\" \"Marcus Ray\" \"delegation\"",
+          "domains": ["planningportal.nsw.gov.au", "planning.nsw.gov.au"]
+        },
+        {
+          "query": "\"Planning Proposal Authority Delegation\" Waterloo",
+          "domains": ["apps.planningportal.nsw.gov.au"]
+        },
+        {
+          "query": "\"Waterloo\" \"16 March 2021\" \"Secretary\"",
+          "domains": ["planning.nsw.gov.au", "planningportal.nsw.gov.au"]
+        }
+      ],
+      "outcome": "Combined results again returned the Gateway report endpoint. No original appointment or delegation instrument was returned."
+    }
+  ],
+  "existing_candidates_not_reclassified": [
+    {
+      "inventory_id": "W12",
+      "status": "Retained Gateway report and inner-attachment pointer; not the original grant. Outer Attachment H and inner Attachment H remain distinct objects."
+    },
+    {
+      "inventory_id": "W119",
+      "status": "Existing proposed Gateway letter to the PPA. Not newly inspected or reclassified as a delegation instrument."
+    },
+    {
+      "inventory_ids": ["W67"],
+      "status": "Existing report candidate; not fetched during this bounded search and not assumed to have the same bytes."
+    },
+    {
+      "inventory_id": "W115",
+      "status": "Previously retained identical-byte alias of W12, established by the sealed capture receipt. Not fetched again during this discovery step; no independent corroboration claimed."
+    }
+  ],
+  "remaining_gaps": [
+    "Original instrument appointing the Secretary as PPA.",
+    "Original inner Attachment H delegation instrument.",
+    "Instrument identifiers, dates, execution, operative scope and valid period.",
+    "Existing H1 and identity-review holds are unchanged."
+  ],
+  "interpretation_limit": "Not found describes these six queries and three followed leads only. It is not evidence that the instruments do not exist, were not validly made, or are absent from all public or unretained records."
+}

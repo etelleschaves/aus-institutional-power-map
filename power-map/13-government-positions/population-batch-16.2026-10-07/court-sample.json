@@ -1,0 +1,669 @@
+{
+  "sample_id": "state-territory-courts-tribunals-batch-08",
+  "observed_on": "2026-10-05",
+  "universe_status": "bounded_category_selection_not_exhaustive",
+  "selection_rule": "Three analyst-selected institutional categories in each of eight states and territories: Supreme Court, lower court and civil or administrative tribunal. Twenty-four selections do not enumerate every court, tribunal, division, registry or office. Existing Supreme Court head records are observed separately and not duplicated.",
+  "jurisdiction_ids": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "ACT",
+    "NT"
+  ],
+  "categories": [
+    "supreme_court",
+    "lower_court",
+    "civil_administrative_tribunal"
+  ],
+  "national_completion_percentage": null,
+  "jurisdiction_completeness": "unknown",
+  "rows": [
+    {
+      "row_id": "cts-0001",
+      "institution_key": "nsw_supreme_court",
+      "label": "Supreme Court of New South Wales",
+      "jurisdiction_id": "NSW",
+      "category": "supreme_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-east-nsw-sc-judges",
+        "b8-east-nsw-sc-committees"
+      ],
+      "context_ids": [
+        "gpb-0014"
+      ],
+      "position_ids": [
+        "gpo-0316",
+        "gpo-0317"
+      ],
+      "parent_position_ids": [
+        "gpo-0021"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Divisional chief judges, other judicial and registry roles are not exhaustively populated.",
+        "Combined registry/executive identity and legal establishment require separate verification; inherited Chief Justice is observed, not duplicated."
+      ]
+    },
+    {
+      "row_id": "cts-0002",
+      "institution_key": "nsw_lower_court",
+      "label": "Local Court of New South Wales",
+      "jurisdiction_id": "NSW",
+      "category": "lower_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-east-nsw-local-about",
+        "b8-east-nsw-local-judiciary",
+        "b8-east-nsw-local-registries"
+      ],
+      "context_ids": [
+        "gpb-0160"
+      ],
+      "position_ids": [
+        "gpo-0318"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "A unique statewide senior registry-head title was not established; local Registrar and Deputy Registrar descriptions require location-specific identity work.",
+        "Chief Judge wording is retained, but historical continuity with Chief Magistrate terminology is unresolved; deputy and ordinary judicial seats are not enumerated."
+      ]
+    },
+    {
+      "row_id": "cts-0003",
+      "institution_key": "nsw_civil_administrative_tribunal",
+      "label": "NSW Civil and Administrative Tribunal",
+      "jurisdiction_id": "NSW",
+      "category": "civil_administrative_tribunal",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-east-nsw-ncat-leadership"
+      ],
+      "context_ids": [
+        "gpb-0161"
+      ],
+      "position_ids": [
+        "gpo-0319",
+        "gpo-0320"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Division heads, deputy presidents, members and wider registry hierarchy remain outside this bounded sample.",
+        "Combined registry/executive identity and concurrent judicial capacities are not resolved into extra positions or relationships."
+      ]
+    },
+    {
+      "row_id": "cts-0004",
+      "institution_key": "vic_supreme_court",
+      "label": "Supreme Court of Victoria",
+      "jurisdiction_id": "VIC",
+      "category": "supreme_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-east-vic-sc-judges",
+        "b8-east-vic-sc-orders"
+      ],
+      "context_ids": [
+        "gpb-0017"
+      ],
+      "position_ids": [
+        "gpo-0321",
+        "gpo-0322"
+      ],
+      "parent_position_ids": [
+        "gpo-0024"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Prothonotary mapping uses a broad support template; legal identity, establishment and registry hierarchy need further verification.",
+        "Other divisional, judicial and registry positions are unpopulated; inherited Chief Justice is not duplicated."
+      ]
+    },
+    {
+      "row_id": "cts-0005",
+      "institution_key": "vic_lower_court",
+      "label": "Magistrates' Court of Victoria",
+      "jurisdiction_id": "VIC",
+      "category": "lower_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-east-vic-mcv-judicial",
+        "b8-east-vic-mcv-about-failed",
+        "b8-east-vic-mcv-about",
+        "b8-east-vic-mcv-registrars"
+      ],
+      "context_ids": [
+        "gpb-0162"
+      ],
+      "position_ids": [
+        "gpo-0323"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Generic plural registrars do not identify a unique statewide principal registry-head job; this remains unpopulated.",
+        "Multiple deputy magistrates and judicial registrars need individually bounded identities rather than invented singletons."
+      ]
+    },
+    {
+      "row_id": "cts-0006",
+      "institution_key": "vic_civil_administrative_tribunal",
+      "label": "Victorian Civil and Administrative Tribunal",
+      "jurisdiction_id": "VIC",
+      "category": "civil_administrative_tribunal",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-east-vic-vcat-organisation-failed",
+        "b8-east-vic-vcat-about-failed",
+        "b8-east-vic-vcat-president-announcement",
+        "b8-east-vic-vcat-portal"
+      ],
+      "context_ids": [
+        "gpb-0163"
+      ],
+      "position_ids": [
+        "gpo-0324",
+        "gpo-0325"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Leadership routes failed: President evidence is a dated 2023 official announcement and registry evidence an undated public portal, not a verified 2026 establishment.",
+        "Principal Registrar relationship to any executive or combined role requires direct organisational evidence; vice presidents, members and other registry roles are unpopulated."
+      ]
+    },
+    {
+      "row_id": "cts-0007",
+      "institution_key": "qld_supreme_court",
+      "label": "Supreme Court of Queensland",
+      "jurisdiction_id": "QLD",
+      "category": "supreme_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-east-qld-sc-judges",
+        "b8-east-qld-sc-registry"
+      ],
+      "context_ids": [
+        "gpb-0019"
+      ],
+      "position_ids": [
+        "gpo-0326"
+      ],
+      "parent_position_ids": [
+        "gpo-0026"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Registry material did not identify a distinct statewide senior registry-head label; regional/generic registrars were not converted into a singleton.",
+        "Any cross-court registry arrangements and the wider judicial hierarchy require further evidence; inherited Chief Justice of Queensland is observed, not duplicated."
+      ]
+    },
+    {
+      "row_id": "cts-0008",
+      "institution_key": "qld_lower_court",
+      "label": "Magistrates Court of Queensland",
+      "jurisdiction_id": "QLD",
+      "category": "lower_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-east-qld-magistrates-landing",
+        "b8-east-qld-magistrates-about",
+        "b8-east-qld-magistrates-officers"
+      ],
+      "context_ids": [
+        "gpb-0164"
+      ],
+      "position_ids": [
+        "gpo-0327"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "A distinct senior registry-head job was not established in this bounded HTML pass.",
+        "Deputy chiefs, local magistrates, judicial registrars and specialised court capacities need separate identity work; officer histories are not position counts."
+      ]
+    },
+    {
+      "row_id": "cts-0009",
+      "institution_key": "qld_civil_administrative_tribunal",
+      "label": "Queensland Civil and Administrative Tribunal",
+      "jurisdiction_id": "QLD",
+      "category": "civil_administrative_tribunal",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-east-qld-qcat-structure",
+        "b8-east-qld-qcat-glossary"
+      ],
+      "context_ids": [
+        "gpb-0165"
+      ],
+      "position_ids": [
+        "gpo-0328",
+        "gpo-0329"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "The glossary establishes a registry label but not a verified current establishment or hierarchy.",
+        "Deputy President, senior members, members, adjudicators and other registry roles remain unpopulated; concurrent judicial capacities are not expanded into extra seeds."
+      ]
+    },
+    {
+      "row_id": "cts-0010",
+      "institution_key": "wa_supreme_court",
+      "label": "Supreme Court of Western Australia",
+      "jurisdiction_id": "WA",
+      "category": "supreme_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-south-wa-sc-judges",
+        "b8-south-wa-sc-registrars"
+      ],
+      "context_ids": [
+        "gpb-0023"
+      ],
+      "position_ids": [
+        "gpo-0330",
+        "gpo-0331"
+      ],
+      "parent_position_ids": [
+        "gpo-0030"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Chief Justice is inherited and only corroborated; it is not added again.",
+        "Ordinary justices, master, appellate registrar and other registrar roles remain unenumerated; source update dates do not establish a current establishment."
+      ]
+    },
+    {
+      "row_id": "cts-0011",
+      "institution_key": "wa_lower_court",
+      "label": "Magistrates Court of Western Australia",
+      "jurisdiction_id": "WA",
+      "category": "lower_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-south-wa-lower-addressing",
+        "b8-south-wa-lower-almanac"
+      ],
+      "context_ids": [
+        "gpb-0166"
+      ],
+      "position_ids": [
+        "gpo-0332"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "No senior registry head was adopted from the inspected HTML. Principal Registrar entries elsewhere in the almanac concern other courts and are not transferred here.",
+        "Court Directorate and location-specific executive managers are outside this bounded registry sample; deputies and ordinary magistrates remain unenumerated."
+      ]
+    },
+    {
+      "row_id": "cts-0012",
+      "institution_key": "wa_civil_administrative_tribunal",
+      "label": "State Administrative Tribunal",
+      "jurisdiction_id": "WA",
+      "category": "civil_administrative_tribunal",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-south-wa-sat-members",
+        "b8-south-wa-sat-registrar",
+        "b8-south-wa-sat-almanac"
+      ],
+      "context_ids": [
+        "gpb-0167"
+      ],
+      "position_ids": [
+        "gpo-0333",
+        "gpo-0334"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Deputy presidents, ordinary or senior members and executive-management roles remain unenumerated.",
+        "No mapping between tribunal offices and simultaneous court offices, member capacity or current incumbency is established."
+      ]
+    },
+    {
+      "row_id": "cts-0013",
+      "institution_key": "sa_supreme_court",
+      "label": "Supreme Court of South Australia",
+      "jurisdiction_id": "SA",
+      "category": "supreme_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-south-sa-sc-appeal",
+        "b8-south-sa-sc-registry"
+      ],
+      "context_ids": [
+        "gpb-0026"
+      ],
+      "position_ids": [
+        "gpo-0335",
+        "gpo-0336"
+      ],
+      "parent_position_ids": [
+        "gpo-0033"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Chief Justice is inherited and corroborated without adding another head record.",
+        "The registry source uses only court registrar; principal/senior legal identity remains unresolved. Shared Higher Court Services management is not allocated exclusively to this court."
+      ]
+    },
+    {
+      "row_id": "cts-0014",
+      "institution_key": "sa_lower_court",
+      "label": "Magistrates Court of South Australia",
+      "jurisdiction_id": "SA",
+      "category": "lower_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-south-sa-lower-judiciary",
+        "b8-south-sa-lower-registry"
+      ],
+      "context_ids": [
+        "gpb-0168"
+      ],
+      "position_ids": [
+        "gpo-0337",
+        "gpo-0338"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Registry content is dated 2021 and is not a complete current organisational chart.",
+        "Judicial registrars, magistrates, regional managers and separate registry-location roles remain unenumerated."
+      ]
+    },
+    {
+      "row_id": "cts-0015",
+      "institution_key": "sa_civil_administrative_tribunal",
+      "label": "South Australian Civil and Administrative Tribunal",
+      "jurisdiction_id": "SA",
+      "category": "civil_administrative_tribunal",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-south-sa-sacat-structure"
+      ],
+      "context_ids": [
+        "gpb-0169"
+      ],
+      "position_ids": [
+        "gpo-0339",
+        "gpo-0340"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Deputy President, tribunal members and any other statutory or staff roles remain unenumerated.",
+        "The President's separately described court appointment is not merged into this office or represented as a holder relationship."
+      ]
+    },
+    {
+      "row_id": "cts-0016",
+      "institution_key": "tas_supreme_court",
+      "label": "Supreme Court of Tasmania",
+      "jurisdiction_id": "TAS",
+      "category": "supreme_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-south-tas-sc-judges",
+        "b8-south-tas-sc-contacts",
+        "b8-south-tas-sc-probate"
+      ],
+      "context_ids": [
+        "gpb-0029"
+      ],
+      "position_ids": [
+        "gpo-0341",
+        "gpo-0342"
+      ],
+      "parent_position_ids": [
+        "gpo-0036"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Chief Justice is inherited and corroborated; no separate appellate President is presumed from mainland structures.",
+        "Registrar rank and legal identity require further research; Deputy Registrar, District Registrars, Sheriff and other judicial or registry seats remain unenumerated."
+      ]
+    },
+    {
+      "row_id": "cts-0017",
+      "institution_key": "tas_lower_court",
+      "label": "Magistrates Court of Tasmania",
+      "jurisdiction_id": "TAS",
+      "category": "lower_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-south-tas-lower-about",
+        "b8-south-tas-lower-feedback-attempt",
+        "b8-south-tas-lower-feedback"
+      ],
+      "context_ids": [
+        "gpb-0170"
+      ],
+      "position_ids": [
+        "gpo-0343",
+        "gpo-0344"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Administrator of Courts is not equated with Principal Registrar, chief executive or a specific registry-head office; any such role identity remains a gap.",
+        "Deputy Chief Magistrate, District Registrars and ordinary magistrates remain unenumerated; the roster date is January 2026."
+      ]
+    },
+    {
+      "row_id": "cts-0018",
+      "institution_key": "tas_civil_administrative_tribunal",
+      "label": "Tasmanian Civil and Administrative Tribunal",
+      "jurisdiction_id": "TAS",
+      "category": "civil_administrative_tribunal",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-south-tas-tribunal-complaints",
+        "b8-south-tas-tribunal-context"
+      ],
+      "context_ids": [
+        "gpb-0171"
+      ],
+      "position_ids": [
+        "gpo-0345",
+        "gpo-0346"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Division heads, deputy presidents, deputy registrars and member seats remain unenumerated.",
+        "The two substantive HTML sources are dated 2023 and do not certify current establishment or judicial status."
+      ]
+    },
+    {
+      "row_id": "cts-0019",
+      "institution_key": "act_supreme_court",
+      "label": "Supreme Court of the Australian Capital Territory",
+      "jurisdiction_id": "ACT",
+      "category": "supreme_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-territories-act-supreme-judiciary",
+        "b8-territories-act-registry"
+      ],
+      "context_ids": [
+        "gpb-0032"
+      ],
+      "position_ids": [
+        "gpo-0347"
+      ],
+      "parent_position_ids": [
+        "gpo-0039"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Inherited Chief Justice label corroborated separately, not re-created.",
+        "Deputy Registrar, judges, associate-judge history and shared central administration remain unenumerated. No headcount or occupancy reconciliation."
+      ]
+    },
+    {
+      "row_id": "cts-0020",
+      "institution_key": "act_lower_court",
+      "label": "ACT Magistrates Court",
+      "jurisdiction_id": "ACT",
+      "category": "lower_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-territories-act-lower-judiciary",
+        "b8-territories-act-registry"
+      ],
+      "context_ids": [
+        "gpb-0172"
+      ],
+      "position_ids": [
+        "gpo-0348",
+        "gpo-0349"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Ordinary and special magistrates, coronial and specialist jurisdictions and shared CEO are outside this sample.",
+        "Court-scoped registry descriptions require later legal-appointment and shared-service identity research."
+      ]
+    },
+    {
+      "row_id": "cts-0021",
+      "institution_key": "act_civil_administrative_tribunal",
+      "label": "ACT Civil and Administrative Tribunal",
+      "jurisdiction_id": "ACT",
+      "category": "civil_administrative_tribunal",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-territories-act-acat-structure"
+      ],
+      "context_ids": [
+        "gpb-0173"
+      ],
+      "position_ids": [
+        "gpo-0350",
+        "gpo-0351"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Presidential members, deputy registrars, ordinary members and operational roles remain unenumerated.",
+        "Common administrative support does not merge the tribunal into a court or create a duplicate CEO."
+      ]
+    },
+    {
+      "row_id": "cts-0022",
+      "institution_key": "nt_supreme_court",
+      "label": "Supreme Court of the Northern Territory",
+      "jurisdiction_id": "NT",
+      "category": "supreme_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-territories-nt-supreme-judges",
+        "b8-territories-nt-associate-role",
+        "b8-territories-nt-supreme-registry"
+      ],
+      "context_ids": [
+        "gpb-0034"
+      ],
+      "position_ids": [
+        "gpo-0352",
+        "gpo-0353"
+      ],
+      "parent_position_ids": [
+        "gpo-0041"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Inherited Chief Justice checked without replacing its original evidence.",
+        "Alice Springs registry counterpart and concurrent registrar/board functions remain unpopulated. Associate Justice/Judge variation is one description, not legal synonym certification.",
+        "Older Master wording makes page currency uncertain; no complete roster or present occupancy finding."
+      ]
+    },
+    {
+      "row_id": "cts-0023",
+      "institution_key": "nt_lower_court",
+      "label": "Local Court of the Northern Territory",
+      "jurisdiction_id": "NT",
+      "category": "lower_court",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-territories-nt-lower-judges",
+        "b8-territories-nt-lower-registry"
+      ],
+      "context_ids": [
+        "gpb-0174"
+      ],
+      "position_ids": [
+        "gpo-0354",
+        "gpo-0355"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Deputy Chief Judges, specialist managing judges, regional and judicial registrars and coronial roles remain unenumerated.",
+        "Combined Principal Registrar and Director label is not split; geographic scope and formal appointments need dedicated evidence."
+      ]
+    },
+    {
+      "row_id": "cts-0024",
+      "institution_key": "nt_civil_administrative_tribunal",
+      "label": "Northern Territory Civil and Administrative Tribunal",
+      "jurisdiction_id": "NT",
+      "category": "civil_administrative_tribunal",
+      "disposition": "sampled",
+      "source_ids": [
+        "b8-territories-nt-ntcat-about",
+        "b8-territories-nt-ntcat-membership",
+        "b8-territories-nt-ntcat-review",
+        "b8-territories-nt-ntcat-registrar"
+      ],
+      "context_ids": [
+        "gpb-0175"
+      ],
+      "position_ids": [
+        "gpo-0356",
+        "gpo-0357"
+      ],
+      "parent_position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation to sampled descriptions and separately observed inherited offices; not canonical legal identity, shared incumbency, judicial-branch status, control or complete establishment.",
+      "gaps": [
+        "Inconsistent member numbers and membership wording make headcount unusable; only directly published title labels are retained.",
+        "Deputy, senior and sessional member roles remain unenumerated. No judicial-branch equivalence or appointment powers inferred."
+      ]
+    }
+  ]
+}

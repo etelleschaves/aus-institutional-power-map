@@ -1,0 +1,108 @@
+{
+  "manual_rows": [
+    {
+      "id": "M-date",
+      "source_id": "Minister-July2025",
+      "locator": "HTML L31-42: 25 July 2025; 40 further grants, over $17.3m, DIDG programme; separate announced May grants.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "M-capital",
+      "source_id": "Minister-July2025",
+      "locator": "HTML L65 and L69: Fleet Space Technologies $999,457; Aerobond Defence $837,456, equipment/tooling purposes.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "M-security",
+      "source_id": "Minister-July2025",
+      "locator": "HTML L108 and L116: Silentium Defence Trading Pty Ltd $75,332; SOIO Pty Ltd $35,501, security-control purposes.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "GO-failure",
+      "source_id": "GO6892",
+      "locator": "One explicit open: tool reports (403) Forbidden. No original opportunity/guideline body read.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "GA-failure",
+      "source_id": "GA477972",
+      "locator": "One explicit open: tool reports (403) Forbidden. No original award fields read.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "O-funnel",
+      "source_id": "OTA-process2025",
+      "locator": "Physical p1 L8-15,39-54: about1,670 potential donors,1,500 families approached,790 agreements,557 donors;233 did not proceed, mainly medical/logistical reasons.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "O-period-footer",
+      "source_id": "OTA-process2025",
+      "locator": "Physical p1 L70-81:2024 summary footer conflicts with2025 About this data; Published25February2026.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "D-region",
+      "source_id": "OTA-summary2025",
+      "locator": "Physical p2 L43-71: recipients counted by deceased donor state/territory, not recipient residence; living donations outside ACT/NT/Tas; state rows and national totals.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "D-new-registration",
+      "source_id": "OTA-summary2025",
+      "locator": "Physical p1 L14-16 label147,969 Australians registered; physicalp2 footnote3 L45 identifies new registrations on AODR.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "D-types",
+      "source_id": "OTA-summary2025",
+      "locator": "Physical p1 L0-37: deceased donation/recipients, living kidney donors, ANZKX, eye/tissue and corneal metrics are distinct categories.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "D-period-footer",
+      "source_id": "OTA-summary2025",
+      "locator": "Physical p1 L0 and p4 L198-209:2025 heading/About data and25Feb2026publication versus2024footer.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "F-family",
+      "source_id": "OTA-family",
+      "locator": "HTML L9-16: registration followed by discussion; family support sought and teams do not proceed over family objection, as operational guidance.",
+      "source_hash_bound": false
+    }
+  ],
+  "visual_review": [],
+  "unavailable_visual_requests": [
+    {
+      "url": "https://www.donatelife.gov.au/sites/default/files/2026-03/2025%20organ%20donation%20process%20factsheet%20-%20FINAL%20accessible%20PDF.pdf",
+      "physical_pages_requested": [
+        1
+      ],
+      "zero_based_pages_requested": [
+        0
+      ],
+      "request_calls": 1,
+      "observed_result": "String/reference only; no inspectable image returned. Original PDF text readable.",
+      "visual_review_completed": false,
+      "retry_or_alternate_render_used": false,
+      "do_not_repeat": true
+    },
+    {
+      "url": "https://www.donatelife.gov.au/sites/default/files/2026-03/2025%20donation%20and%20transplantation%20data%20summary%20factsheet%20-%20FINAL%20accessible%20PDF.pdf",
+      "physical_pages_requested": [
+        2
+      ],
+      "zero_based_pages_requested": [
+        1
+      ],
+      "request_calls": 1,
+      "observed_result": "String/reference only; no inspectable image returned. Original PDF table text readable.",
+      "visual_review_completed": false,
+      "retry_or_alternate_render_used": false,
+      "do_not_repeat": true
+    }
+  ],
+  "scope": "Twelve text/error locators. No byte-bound snapshot, legal assurance or visual inspection."
+}

@@ -1,0 +1,115 @@
+{
+  "selection_basis": "Original handover sections7–8 prioritize operational authority/exercise and human-services funding/delivery. Original agenda expressly lists PBAC. No prior Trikafta/PBAC/DUSC institutional-explanation README case found. This adds advice→subsidy→administrative utilisation feedback, not another product-enforcement case.",
+  "actors": [
+    "Vertex Pharmaceuticals (Australia) as sponsor named in sources",
+    "PBAC as recommending committee",
+    "DUSC as PBAC subcommittee",
+    "Department as custodian of PBS claims data",
+    "Services Australia as processor described by report"
+  ],
+  "stages": [
+    {
+      "date": "2021-12",
+      "stage": "PBAC recommendation",
+      "anchor_id": "PT-pbac-P1",
+      "limit": "Meeting month, not invented exact day. Price reduction/usage-estimate conditions discussed; no executed price agreement or listing power inferred."
+    },
+    {
+      "date": "2022-04-01",
+      "stage": "PBS listing date reported retrospectively",
+      "anchor_id": "PT-dusc-report-P1",
+      "limit": "Official report account, not captured original instrument or separate legal-effect verification."
+    },
+    {
+      "date": "2024-01-01/2024-12-31",
+      "stage": "Calendar-year dispensing reported",
+      "anchor_id": "PT-dusc-report-P1",
+      "limit": "Aggregate administrative supply measures, not adherence or health causation."
+    },
+    {
+      "date": "2025-10",
+      "stage": "DUSC consideration and request to send report to PBAC",
+      "anchor_id": "PT-dusc-report-P27",
+      "limit": "Request recorded, actual transmission/PBAC response or policy adoption unverified."
+    },
+    {
+      "date": "2026-03-20",
+      "stage": "Abstract webpage last updated",
+      "anchor_id": "PT-A1",
+      "limit": "Not assumed original publication date or October2025meeting date."
+    }
+  ],
+  "metrics": [
+    {
+      "id": "all-2024",
+      "population": "All CFTR modulators",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "patients": 3126,
+      "prescriptions": 30208,
+      "initiating_patients": 307
+    },
+    {
+      "id": "trikafta-2024",
+      "population": "ELX/TEZ/IVA",
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "patients": 2890,
+      "prescriptions": 27089,
+      "initiating_patients": 209
+    },
+    {
+      "id": "trikafta-cumulative",
+      "population": "ELX/TEZ/IVA",
+      "period_start": "2022-04-01",
+      "period_end": "2025-06-30",
+      "patients": 3209,
+      "initiated_and_only_supplied_this_therapy": 1320,
+      "reported_percentage": 41
+    }
+  ],
+  "methodology": {
+    "main_extract_date": "2025-07-07",
+    "main_period": [
+      "2014-12-01",
+      "2025-06-30"
+    ],
+    "additional_extract_date": "2025-08-06",
+    "additional_cutoff": "2025-07-31",
+    "additional_scope": "One predicted-versus-actual analysis, not all main findings",
+    "basis": "date of supply; public Services Australia statistics use date of processing and omit under-co-payment prescriptions",
+    "prevalent": "At least one CFTR supply in calendar year",
+    "initiating": "First supply of a CFTR modulator, not every switch to Trikafta",
+    "deduplication": "Unique totals differ from sums across drug groups because switching may place a person in multiple drug groups. Do not sum them.",
+    "death_data_update": "2025-02-19",
+    "duration_limit": "Median treatment duration not reached; not reliably estimable from these data."
+  },
+  "discrepancies": [
+    {
+      "id": "PT-D1",
+      "issue": "Later age eligibility",
+      "source_p25": "Narrative says listing for patients younger than two on1July2025",
+      "source_p5": "Listed July2025population criteria begin at age2; p26discusses additional-mutation eligibility for older patients",
+      "resolved": false,
+      "treatment": "Do not adopt under-two statement as verified eligibility. Original historical listing instrument needed; preserve report wording."
+    },
+    {
+      "id": "PT-D2",
+      "issue": "Switching percentage denominator",
+      "source_p25": "Of1610patients,1153(70%) supplied ELX/TEZ/IVA",
+      "derived_percentage_stated_denominator": 71.61490683229815,
+      "derived_percentage_prior_cohort": 70.04860267314702,
+      "resolved": false,
+      "treatment": "71.61% follows stated1610denominator; approximately70% follows earlier1646cohort. Candidate denominator explanation is inference, not verified correction; this ratio is not used as a substantive uptake estimate."
+    }
+  ],
+  "no_inferences": [
+    "PBAC recommendation is itself subsidy commencement or TGA authorisation",
+    "Commercial price/rebate or net expenditure known from public prices",
+    "Dispensing establishes adherence, treatment response or causation",
+    "DUSC request proves PBAC receipt/adoption",
+    "Sponsor/consumer comments prove causal influence",
+    "No later action because no record inspected"
+  ],
+  "canonical_edges_proposed": []
+}

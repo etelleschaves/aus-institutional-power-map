@@ -1,0 +1,36 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    "\"Commonwealth Inscribed Stock (Treasurer) Delegations 2023\" -site:legislation.gov.au",
+    "site:gg.gov.au \"Inscribed Stock\" \"2023\"",
+    "\"Commonwealth Inscribed Stock (Treasurer) Delegations\" [domains: aofm.gov.au, treasury.gov.au, gg.gov.au, legislation.gov.au]",
+    "\"Treasurer\" \"Delegations 2023\" \"51H\" [same four domains]"
+  ],
+  "coverage": "Four additional search-engine queries, current AOFM governance page and selected ANAO report passages. Searches returned broad/irrelevant results too; these were not accepted as evidence. No complete Register index, archival search, agency records inspection or original GG instrument. Three earlier targeted searches remain frozen in the statutory packet.",
+  "download_attempts": [
+    {
+      "url": "https://www.aofm.gov.au/about/governance",
+      "started_at": "2026-11-03T10:05:10.410067+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T10:05:50.909238+00:00"
+    },
+    {
+      "url": "https://www.anao.gov.au/work/performance-audit/aofm-management-the-australian-government-debt",
+      "started_at": "2026-11-03T10:05:50.910478+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T10:06:31.825876+00:00"
+    }
+  ],
+  "retrieval_log": {
+    "path": "/tmp/maw-green-delegation-20261103/retrieval-log.json",
+    "sha256": "1b30a4c6191201cf921312107584e723e9c0bc137b7b8a1759da10af4abfd553"
+  },
+  "successful_downloads": 0,
+  "failed_downloads": 2,
+  "failure_class": "Two ordinary public byte captures timed out without saved source bytes or HTTP denial status. Completed and not retried.",
+  "new_access_denials": [],
+  "denied_sources_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

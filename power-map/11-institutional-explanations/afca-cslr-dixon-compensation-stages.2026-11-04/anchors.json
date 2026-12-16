@@ -1,0 +1,78 @@
+{
+  "manual_rows": [
+    {
+      "id": "reported-dixon",
+      "source_id": "payments",
+      "locator": "Public text L2-6",
+      "observation": "Data current30September2026: Dixon Advisory & Superannuation Services PtyLtd row, personal financial advice,1461claims paid,$198982855, FY2024-FY2026$169415299,FY2027$29567557. E&P subsidiary label is attributed, not independently corroborated.",
+      "claim_type": "operator_report",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "reported-total",
+      "source_id": "payments",
+      "locator": "Public text L64",
+      "observation": "All-firm total1861claims,$237986156,FY2024-FY2026$206981289,FY2027$31004866. Not a Dixon total, unique-person count or full table reconciliation.",
+      "claim_type": "operator_report",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "arithmetic",
+      "source_id": "payments",
+      "locator": "Dixon L6 and total L64: selected labelled values compared arithmetically",
+      "observation": "Dixon components sum198982856, one dollar above stated198982855; all-firm components sum237986155, one dollar below stated237986156. No cause/correction assigned.",
+      "claim_type": "derived_selected_field_check",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "eligibility",
+      "source_id": "eligibility",
+      "locator": "Public text L6-39,L41-50",
+      "observation": "Four licensed-product/service categories, unpaid eligible AFCA determination, other statutory compensation exclusion and reasonable belief of nonpayment; AFCA independent merits and appropriate-steps notice. Not automatic eligibility of all investors or claims.",
+      "claim_type": "operator_guidance",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "award-offer-payment",
+      "source_id": "process",
+      "locator": "Public text L8-17,L22-39,L41-55",
+      "observation": "AFCA determination/appropriate-steps notice and operator checks precede offer; deductions and$150000limit separate award from scheme offer. Operator cannot change AFCA merits/award. Offer acceptance90days and bank details before payment; funding can delay payment.",
+      "claim_type": "operator_guidance",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "rights-and-review",
+      "source_id": "process",
+      "locator": "Public text L69-91",
+      "observation": "Operator describes limited court review and transfer/recovery rights for offered amount, retaining pursuit above offer. No actual acceptance, subrogation, recovery, appeal or individual advice inferred.",
+      "claim_type": "operator_guidance",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "dass-background",
+      "source_id": "dass",
+      "locator": "Public text L3-10",
+      "observation": "Operator reports ASIC proceedings2020,administrationJanuary2022,AFSLsuspensionApril2022 and August2022complaint recommendation; says affected people may be eligible. Allegations are not findings; not original court/licence records or current membership status.",
+      "claim_type": "attributed_background",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "funding-estimates",
+      "source_id": "estimates",
+      "locator": "Publication18March2024 text L3-15,L24-36,L41-46",
+      "observation": "Operator determines estimates, ASIC expected to issue/collect levies. First4.8m for2April-30June2024/ government, second24.1m for1July2024-30June2025/covered industry, separate pre-CSLR241m estimate/ten banking-insurance groups. Model/review and instruments not inspected; none are actual payment totals.",
+      "claim_type": "dated_operator_funding_account",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    }
+  ],
+  "visual_review": [],
+  "scope": "Eight public text/manual locators; selected arithmetic only. No rendered table, source bytes, original determination or private records."
+}

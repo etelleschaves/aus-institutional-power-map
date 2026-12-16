@@ -1,0 +1,171 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:uq.edu.au FASD guidelines launch May2025",
+    "site:child-health-research.centre.uq.edu.au FASD guidelines webinar2025",
+    "FASD Australian guidelines \"implementation\" \"follow-up\" \"2026\"",
+    "FASD \"Guideline Determinants Questionnaire\" follow-up"
+  ],
+  "query_calls": 2,
+  "unique_network_tool_calls": 4,
+  "guarded_source_operations": 4,
+  "source_open_or_click_operations": 3,
+  "source_click_operations": 1,
+  "source_open_operations": 2,
+  "source_find_operations": 1,
+  "unique_original_targets": 3,
+  "readable_primary_publications": 1,
+  "selected_substantive_text_publications": 1,
+  "failed_source_requests": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12581935/",
+      "failure_type": "browser_access_challenge",
+      "access_challenge_observed": true,
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "retry_count": 0,
+      "reason": "Article route exposed browser/reCAPTCHAchallenge only. Stop exact/equivalent work recovery;no challenge click,bypass,mirror,publishercopy,searchcache/body recovery. Searchpreviewnot evidence."
+    },
+    {
+      "url": "https://www.uq.edu.au/news/article/2025/04/new-national-guidelines-improve-fetal-alcohol-spectrum-disorder-diagnosis",
+      "failure_type": "tool_reported_403",
+      "tool_error": "403 Forbidden",
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "retry_count": 0,
+      "reason": "Developer-linked originalrelease inaccessible;no equivalenthost,format,cache,archive/searchbodyrecovery or retry. Indexlabel/URLpathnotreleasebodyevidence."
+    }
+  ],
+  "new_access_denials": 1,
+  "new_access_challenges": 1,
+  "new_source_access_restrictions": 2,
+  "origin_HTTP_denials_authenticated": 0,
+  "new_technical_failures": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_source_search_result_opened": false,
+  "new_unavailable_visual_requests": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_portal_or_workpapers_accessed": false,
+  "clinical_advice_or_patient_data": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nhmrc-fasd-implementation-evaluation-baseline-boundaries.2026-11-04/next-step.json",
+      "sha256": "d1b46ab0c4296404e444ac85aba307b989a1016da1edeba56f929b0b8e70bd59"
+    },
+    "stops_checked": 123,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://child-health-research.centre.uq.edu.au/fasd-guidelines",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T22:02:40.311625+00:00",
+        "stops_checked": 123,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find dated workshop record on developer page",
+        "outcome": "SelectedHTMLL268\u2013277 identifies fourpresentations recordedatBrisbane workshop28July2025 andlinksrecordings. Datedpublisheddeveloperaccount,not verified attendance/fulltrainingcompletion/clinicaluse."
+      },
+      {
+        "url": "https://child-health-research.centre.uq.edu.au/fasd-guidelines",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T22:03:11.163135+00:00",
+        "stops_checked": 123,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect selected dated workshop/webinar/news entries",
+        "outcome": "HTMLL244\u2013248 linksUQNews13May2025;L268\u2013282 records28July2025Brisbaneworkshop/fourpresentationlinks andconsentaccount;L328\u2013334June2025introductorywebinar. Publisheddeveloperaccounts,recordingsnotplayed,attendance/uptake/outcomesnotverified. Othernamedprofiles/clinicaltextnotadopted."
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12581935/",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T22:03:11.163303+00:00",
+        "stops_checked": 123,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect candidate original baseline/followup paper on publicPMC",
+        "outcome": "Browser/reCAPTCHAchallenge pageonly,3lines,no articlebody or authenticated originHTTPdenial. No clickchallenge/retry/equivalentpublisher/mirror/cache/bodyrecovery. Searchpreviewnotadopted as publication,collectiondate or completedfollowup evidence."
+      },
+      {
+        "url": "https://www.uq.edu.au/news/article/2025/04/new-national-guidelines-improve-fetal-alcohol-spectrum-disorder-diagnosis",
+        "publisher_identity": "UQ developer page /fasd-guidelines link50,UQNews item labelled13May2025,Australian guidelines for assessment and diagnosis of fetal alcohol spectrum disorder.",
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T22:03:49.579431+00:00",
+        "stops_checked": 123,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "reason": "Separate original university release,not retrieval of challengedPMCarticle or stopped guidelinefullvolume. Currentfailure added before request.",
+        "resolved_URL_postcheck_passed": true,
+        "action": "Inspect originalUQNews release linked by developer",
+        "outcome": "Toolreported403Forbidden,no releasebody or authenticated originstatus. Stop exact/equivalentrelease recovery,no retry/alternatehost. Developerindexlabel13May2025is not an independently read releasepublicationdate;URLpath2025/04notused asdate evidence."
+      }
+    ],
+    "separate_pre_request_entries": 4,
+    "reused_target_entries_reconciled_after": 0
+  },
+  "coverage": "Four queries in two calls. Four sourceoperations across3calls(onefind,twoopens,oneclick),4totalwebcalls because one mixed search/find. Three target identities:one readabledeveloperpage,one challengedPMCarticle,one403release. Four pre-request entries:3exactpreflights,1publisheridentity/resolvedpostcheck. No failedrequest repeated,stoppedresultopened,video/privateportal accessed or other topic.",
+  "fallback_to_distinct_topic_triggered": false,
+  "fallback_reason": "Accessible dated public developer delivery record was found;the user\u2019s no-accessible-result fallback condition did not arise. Completedfollowup remains unverified.",
+  "not_opened": [
+    "All123inherited stoppedtargets,including fullguideline11771 and unavailable abridgedscreenshot11772,untouched. Stoppedfullguideline appeared in searchresults but was not requested or used.",
+    "Four workshoprecordinglinks and introductorywebinarplayer observed only;no video playback,transcripts,uploaddate audit,attendance registers,consent records or individualclinicalmaterial inspected.",
+    "PMCarticle body and equivalentpublisher/mirror/cache/searchbody recovery not accessed after browserchallenge. Candidate study searchpreviews not adopted as originalmethods,collectiondates,publication or results.",
+    "UQNewsreleasebody unread after tool403;noalternatehost/format/releasecopy recovery. Developerindexlabel andURLpathnot releasebody ordate verification.",
+    "No completedmatchedfollowup,representativenationaluptake,clinicaloutcome/causalimpact,originalapproval/grant/payment or privatepatientrecord independently inspected. No claim no later study exists."
+  ],
+  "result": "Readable developerpage dates28July2025workshop/fourpresentationindex andJune2025introductorywebinar. Four qualified findings;completedfollowup unverified,two new accessstops,no bypass or newtopic."
+}

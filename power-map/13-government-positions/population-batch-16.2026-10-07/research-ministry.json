@@ -1,0 +1,997 @@
+{
+  "schema_version": "1.0.0",
+  "created_on": "2026-10-07",
+  "status": "analyst_proposed_unreviewed",
+  "purpose": "Office-first source-title reconciliation for a bounded Commonwealth political-executive sample.",
+  "primary_title_source_id": "b16-ministry-s02",
+  "scope": {
+    "jurisdiction_id": "AU",
+    "context_recommendation": "gpb-0002",
+    "context_label": "Australian Government",
+    "title_universe": "All Title-column main rows and separately parenthesised title labels in the PM&C Ministry list as at 1 July 2025; the responsibilities guide is a supporting classification source, not an additional enumeration universe.",
+    "source_document_as_at": "2025-07-01",
+    "observation_date": "2026-10-07",
+    "role_label_is_not_person_count": true,
+    "officeholders_retained": false,
+    "other_chamber_representatives_retained": false,
+    "national_completeness_claim": false,
+    "legal_establishment_certified": false,
+    "current_establishment_certified": false,
+    "office_validity_dates_inferred": false,
+    "source_fulltext_stored": false
+  },
+  "sources": [
+    {
+      "publisher": "Department of the Prime Minister and Cabinet",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "publication_date": null,
+      "effective_date": null,
+      "id": "b16-ministry-s01",
+      "url": "https://www.pmc.gov.au/government/administration/ministry-lists",
+      "title": "Ministry lists",
+      "locator": "Latest Ministry list; introductory scope paragraphs",
+      "document_as_at": null,
+      "scope": "Official discovery index observed linking the 1 July 2025 ministry list as latest; distinguishes cabinet, other ministers and assistant ministers; explains other-chamber representation.",
+      "limits": "Latest-linked is a webpage observation, not proof that all listed titles remain in force on retrieval date; index itself is not a row-level title inventory."
+    },
+    {
+      "publisher": "Department of the Prime Minister and Cabinet",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "publication_date": null,
+      "effective_date": null,
+      "id": "b16-ministry-s02",
+      "url": "https://www.pmc.gov.au/resources/ministry-list-1-july-2025",
+      "title": "Ministry list as at 1 July 2025",
+      "locator": "All 15 portfolio tables, Title column; table row numbers below exclude header rows",
+      "document_as_at": "2025-07-01",
+      "scope": "76 main Title-column rows and 7 explicitly parenthesised labels, completely read as HTML. Sources identify positions and additional parliamentary/executive roles; holder and Other Chamber columns deliberately excluded.",
+      "limits": "Dated title descriptions only. Portfolio boxes are not departments, employers, legal office instruments or durable identity boundaries. Typography categories do not create additional positions. No PDF inspected or relied on."
+    },
+    {
+      "publisher": "Department of the Prime Minister and Cabinet",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "publication_date": null,
+      "effective_date": null,
+      "id": "b16-ministry-s03",
+      "url": "https://www.pmc.gov.au/resources/ministerial-offices-departments-state-and-guide-responsibilities-1-july-2025",
+      "title": "Ministerial offices, departments of state and guide to responsibilities: 1 July 2025",
+      "locator": "Department of the Treasury, Office(s) and Role columns; Department of Defence and Department of the Prime Minister and Cabinet; opening qualification on responsibilities",
+      "document_as_at": "2025-07-01",
+      "scope": "Supporting classification of Assistant Treasurer as Minister; confirms Deputy Prime Minister parenthetical association and distinguishes published offices from administrative responsibility allocations.",
+      "limits": "Not the title-enumeration universe. Departmental rows can repeat an office and group several separately published offices. The guide describes practical allocations and expressly does not have legal force; no authority, reporting, employment or appointment relationships inferred."
+    },
+    {
+      "publisher": "Department of the Prime Minister and Cabinet",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "publication_date": null,
+      "effective_date": null,
+      "id": "b16-ministry-s04",
+      "url": "https://www.pmc.gov.au/government/administration/ministerial-offices-departments-state-and-guide-responsibilities",
+      "title": "Ministerial offices, departments of state and guide to responsibilities",
+      "locator": "Current guide to responsibilities",
+      "document_as_at": null,
+      "scope": "Official discovery route observed linking the 1 July 2025 responsibilities guide.",
+      "limits": "Route observation only; not an independent title universe or 2026-currentness certification."
+    }
+  ],
+  "identity_rules": [
+    "Every observation refers to primary_title_source_id unless it has explicit additional classification evidence. Its locator is portfolio_heading + Title column + table_row (one-based, header excluded); parenthetical titles also name their parent main observation.",
+    "Each separately published main Title-column row is one provisional description, even where the source assigns several titles to the same unnamed person. Neither people nor independent permanent establishment seats are counted.",
+    "Do not split a compound title at commas or conjunctions. For example, Minister for Trade and Tourism and Assistant Minister for Productivity, Competition, Charities and Treasury each remain single descriptions.",
+    "Explicit standalone parenthetical titles are recorded separately from the adjacent main title. This records publication structure, not automatic creation of a legal office.",
+    "The two already represented labels are reuse observations only. Inherited descriptions, evidence, conditional status and dates remain unchanged.",
+    "Included executive titles reuse Australian Government context gpb-0002. Portfolio headings remain source locator metadata; no portfolio institutions or minister-as-department-employee claims are created.",
+    "Cabinet versus other-minister grouping is not a second office. Assistant-minister wording does not turn a role into parliamentary staff. Assistant Treasurer is classified by the supporting Role column as minister.",
+    "Deputy Prime Minister is included as a separately explicit parenthetical role using deputy_head_government, not treated as part of Minister for Defence or as an additional person.",
+    "Five parliamentary leadership/business labels and the Executive Council vice-presidency remain explicit deferred observations pending dedicated context/taxonomy checks.",
+    "The source as-at date is not an office commencement, appointment, term, vacancy or currentness date. All proposed positions retain valid_from/valid_to/capacity null and current/vacancy status not_assessed."
+  ],
+  "reconciliation": {
+    "portfolio_section_count": 15,
+    "main_title_row_count": 76,
+    "parenthetical_title_count": 7,
+    "observed_title_occurrence_count": 83,
+    "distinct_observed_title_count": 83,
+    "duplicate_title_occurrences": [],
+    "included_new_description_count": 75,
+    "reused_description_count": 2,
+    "deferred_title_count": 6,
+    "included_by_template": {
+      "minister": 49,
+      "assistant_minister": 25,
+      "deputy_head_government": 1
+    },
+    "portfolio_row_counts": [
+      {
+        "portfolio_heading": "Prime Minister and Cabinet",
+        "main_title_rows": 8,
+        "parenthetical_titles": 2
+      },
+      {
+        "portfolio_heading": "Defence",
+        "main_title_rows": 5,
+        "parenthetical_titles": 1
+      },
+      {
+        "portfolio_heading": "Foreign Affairs and Trade",
+        "main_title_rows": 7,
+        "parenthetical_titles": 2
+      },
+      {
+        "portfolio_heading": "Treasury",
+        "main_title_rows": 8,
+        "parenthetical_titles": 0
+      },
+      {
+        "portfolio_heading": "Finance",
+        "main_title_rows": 3,
+        "parenthetical_titles": 0
+      },
+      {
+        "portfolio_heading": "Home Affairs",
+        "main_title_rows": 8,
+        "parenthetical_titles": 1
+      },
+      {
+        "portfolio_heading": "Health, Disability and Ageing",
+        "main_title_rows": 8,
+        "parenthetical_titles": 1
+      },
+      {
+        "portfolio_heading": "Climate Change, Energy, the Environment and Water",
+        "main_title_rows": 3,
+        "parenthetical_titles": 0
+      },
+      {
+        "portfolio_heading": "Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+        "main_title_rows": 8,
+        "parenthetical_titles": 0
+      },
+      {
+        "portfolio_heading": "Employment and Workplace Relations",
+        "main_title_rows": 3,
+        "parenthetical_titles": 0
+      },
+      {
+        "portfolio_heading": "Education",
+        "main_title_rows": 4,
+        "parenthetical_titles": 0
+      },
+      {
+        "portfolio_heading": "Attorney-General's",
+        "main_title_rows": 1,
+        "parenthetical_titles": 0
+      },
+      {
+        "portfolio_heading": "Social Services",
+        "main_title_rows": 3,
+        "parenthetical_titles": 0
+      },
+      {
+        "portfolio_heading": "Agriculture, Fisheries and Forestry",
+        "main_title_rows": 2,
+        "parenthetical_titles": 0
+      },
+      {
+        "portfolio_heading": "Industry, Science and Resources",
+        "main_title_rows": 5,
+        "parenthetical_titles": 0
+      }
+    ],
+    "completeness_limit": "83 of 83 title occurrences in this single dated ministry-list source are dispositioned; this is source reconciliation only, not government or political-executive completeness."
+  },
+  "observations": [
+    {
+      "id": "b16-ministry-observation-001",
+      "title": "Prime Minister",
+      "portfolio_heading": "Prime Minister and Cabinet",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "reuse",
+      "role_type_recommendation": "prime_minister",
+      "existing_position_id": "gpo-0002",
+      "reuse_limit": "Reconcile source label to inherited description; do not duplicate or amend inherited evidence/current status."
+    },
+    {
+      "id": "b16-ministry-observation-002",
+      "title": "Minister for the Public Service",
+      "portfolio_heading": "Prime Minister and Cabinet",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-003",
+      "title": "Minister for Women",
+      "portfolio_heading": "Prime Minister and Cabinet",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister",
+      "published_parenthetical_labels": [
+        "Vice-President of the Executive Council",
+        "Manager of Government Business in the Senate"
+      ]
+    },
+    {
+      "id": "b16-ministry-observation-004",
+      "title": "Vice-President of the Executive Council",
+      "portfolio_heading": "Prime Minister and Cabinet",
+      "table_row": 3,
+      "observation_kind": "parenthetical_title",
+      "parent_main_observation_id": "b16-ministry-observation-003",
+      "published_display": "(Vice-President of the Executive Council)",
+      "disposition": "deferred",
+      "role_type_recommendation": null,
+      "context_recommendation": "Federal Executive Council context to be verified",
+      "deferral_reason": "A vice-presidency needs explicit context and role-template treatment; executive_councillor membership is not an exact substitute. Source label retained, not treated as absence."
+    },
+    {
+      "id": "b16-ministry-observation-005",
+      "title": "Manager of Government Business in the Senate",
+      "portfolio_heading": "Prime Minister and Cabinet",
+      "table_row": 3,
+      "observation_kind": "parenthetical_title",
+      "parent_main_observation_id": "b16-ministry-observation-003",
+      "published_display": "(Manager of Government Business in the Senate)",
+      "disposition": "deferred",
+      "role_type_recommendation": "house_leader",
+      "context_recommendation": "gpb-0003",
+      "deferral_reason": "Parliamentary leadership/business role needs a separate chamber-specific evidence and identity pass; not absorbed into the adjacent ministerial office. Source label retained, not treated as absence."
+    },
+    {
+      "id": "b16-ministry-observation-006",
+      "title": "Minister for Indigenous Australians",
+      "portfolio_heading": "Prime Minister and Cabinet",
+      "table_row": 4,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-007",
+      "title": "Assistant Minister to the Prime Minister",
+      "portfolio_heading": "Prime Minister and Cabinet",
+      "table_row": 5,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-008",
+      "title": "Assistant Minister for the Public Service",
+      "portfolio_heading": "Prime Minister and Cabinet",
+      "table_row": 6,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-009",
+      "title": "Assistant Minister for Women",
+      "portfolio_heading": "Prime Minister and Cabinet",
+      "table_row": 7,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-010",
+      "title": "Cabinet Secretary",
+      "portfolio_heading": "Prime Minister and Cabinet",
+      "table_row": 8,
+      "observation_kind": "main_title",
+      "disposition": "reuse",
+      "role_type_recommendation": "cabinet_secretary",
+      "existing_position_id": "gpo-0003",
+      "reuse_limit": "Dated list observation reconciled to inherited label only; do not replace the existing conditional_description, change current status, or infer continuous ministerial employment form."
+    },
+    {
+      "id": "b16-ministry-observation-011",
+      "title": "Minister for Defence",
+      "portfolio_heading": "Defence",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister",
+      "published_parenthetical_labels": [
+        "Deputy Prime Minister"
+      ]
+    },
+    {
+      "id": "b16-ministry-observation-012",
+      "title": "Deputy Prime Minister",
+      "portfolio_heading": "Defence",
+      "table_row": 1,
+      "observation_kind": "parenthetical_title",
+      "parent_main_observation_id": "b16-ministry-observation-011",
+      "published_display": "(Deputy Prime Minister)",
+      "disposition": "include",
+      "role_type_recommendation": "deputy_head_government"
+    },
+    {
+      "id": "b16-ministry-observation-013",
+      "title": "Minister for Defence Industry",
+      "portfolio_heading": "Defence",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-014",
+      "title": "Minister for Veterans' Affairs",
+      "portfolio_heading": "Defence",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-015",
+      "title": "Minister for Defence Personnel",
+      "portfolio_heading": "Defence",
+      "table_row": 4,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-016",
+      "title": "Assistant Minister for Defence",
+      "portfolio_heading": "Defence",
+      "table_row": 5,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-017",
+      "title": "Minister for Foreign Affairs",
+      "portfolio_heading": "Foreign Affairs and Trade",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister",
+      "published_parenthetical_labels": [
+        "Leader of the Government in the Senate"
+      ]
+    },
+    {
+      "id": "b16-ministry-observation-018",
+      "title": "Leader of the Government in the Senate",
+      "portfolio_heading": "Foreign Affairs and Trade",
+      "table_row": 1,
+      "observation_kind": "parenthetical_title",
+      "parent_main_observation_id": "b16-ministry-observation-017",
+      "published_display": "(Leader of the Government in the Senate)",
+      "disposition": "deferred",
+      "role_type_recommendation": "house_leader",
+      "context_recommendation": "gpb-0003",
+      "deferral_reason": "Parliamentary leadership/business role needs a separate chamber-specific evidence and identity pass; not absorbed into the adjacent ministerial office. Source label retained, not treated as absence."
+    },
+    {
+      "id": "b16-ministry-observation-019",
+      "title": "Minister for Trade and Tourism",
+      "portfolio_heading": "Foreign Affairs and Trade",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister",
+      "published_parenthetical_labels": [
+        "Deputy Leader of the Government in the Senate"
+      ]
+    },
+    {
+      "id": "b16-ministry-observation-020",
+      "title": "Deputy Leader of the Government in the Senate",
+      "portfolio_heading": "Foreign Affairs and Trade",
+      "table_row": 2,
+      "observation_kind": "parenthetical_title",
+      "parent_main_observation_id": "b16-ministry-observation-019",
+      "published_display": "(Deputy Leader of the Government in the Senate)",
+      "disposition": "deferred",
+      "role_type_recommendation": "house_leader",
+      "context_recommendation": "gpb-0003",
+      "deferral_reason": "Parliamentary leadership/business role needs a separate chamber-specific evidence and identity pass; not absorbed into the adjacent ministerial office. Source label retained, not treated as absence."
+    },
+    {
+      "id": "b16-ministry-observation-021",
+      "title": "Minister for Pacific Island Affairs",
+      "portfolio_heading": "Foreign Affairs and Trade",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-022",
+      "title": "Minister for International Development",
+      "portfolio_heading": "Foreign Affairs and Trade",
+      "table_row": 4,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-023",
+      "title": "Assistant Minister for Foreign Affairs and Trade",
+      "portfolio_heading": "Foreign Affairs and Trade",
+      "table_row": 5,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-024",
+      "title": "Assistant Minister for Tourism",
+      "portfolio_heading": "Foreign Affairs and Trade",
+      "table_row": 6,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-025",
+      "title": "Assistant Minister for Pacific Island Affairs",
+      "portfolio_heading": "Foreign Affairs and Trade",
+      "table_row": 7,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-026",
+      "title": "Treasurer",
+      "portfolio_heading": "Treasury",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-027",
+      "title": "Minister for Housing",
+      "portfolio_heading": "Treasury",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-028",
+      "title": "Minister for Homelessness",
+      "portfolio_heading": "Treasury",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-029",
+      "title": "Minister for Cities",
+      "portfolio_heading": "Treasury",
+      "table_row": 4,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-030",
+      "title": "Minister for Small Business",
+      "portfolio_heading": "Treasury",
+      "table_row": 5,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-031",
+      "title": "Assistant Treasurer",
+      "portfolio_heading": "Treasury",
+      "table_row": 6,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister",
+      "classification_evidence": {
+        "source_id": "b16-ministry-s03",
+        "locator": "Department of the Treasury table; Role = Minister; Office(s) includes Assistant Treasurer and Minister for Financial Services",
+        "note": "The word Assistant does not place this title in the assistant_minister template."
+      }
+    },
+    {
+      "id": "b16-ministry-observation-032",
+      "title": "Minister for Financial Services",
+      "portfolio_heading": "Treasury",
+      "table_row": 7,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-033",
+      "title": "Assistant Minister for Productivity, Competition, Charities and Treasury",
+      "portfolio_heading": "Treasury",
+      "table_row": 8,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-034",
+      "title": "Minister for Finance",
+      "portfolio_heading": "Finance",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-035",
+      "title": "Minister for Government Services",
+      "portfolio_heading": "Finance",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-036",
+      "title": "Special Minister of State",
+      "portfolio_heading": "Finance",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-037",
+      "title": "Minister for Home Affairs",
+      "portfolio_heading": "Home Affairs",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-038",
+      "title": "Minister for Immigration and Citizenship",
+      "portfolio_heading": "Home Affairs",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-039",
+      "title": "Minister for Cyber Security",
+      "portfolio_heading": "Home Affairs",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister",
+      "published_parenthetical_labels": [
+        "Leader of the House"
+      ]
+    },
+    {
+      "id": "b16-ministry-observation-040",
+      "title": "Leader of the House",
+      "portfolio_heading": "Home Affairs",
+      "table_row": 3,
+      "observation_kind": "parenthetical_title",
+      "parent_main_observation_id": "b16-ministry-observation-039",
+      "published_display": "(Leader of the House)",
+      "disposition": "deferred",
+      "role_type_recommendation": "house_leader",
+      "context_recommendation": "gpb-0004",
+      "deferral_reason": "Parliamentary leadership/business role needs a separate chamber-specific evidence and identity pass; not absorbed into the adjacent ministerial office. Source label retained, not treated as absence."
+    },
+    {
+      "id": "b16-ministry-observation-041",
+      "title": "Minister for Multicultural Affairs",
+      "portfolio_heading": "Home Affairs",
+      "table_row": 4,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-042",
+      "title": "Minister for Emergency Management",
+      "portfolio_heading": "Home Affairs",
+      "table_row": 5,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-043",
+      "title": "Assistant Minister for Immigration",
+      "portfolio_heading": "Home Affairs",
+      "table_row": 6,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-044",
+      "title": "Assistant Minister for Emergency Management",
+      "portfolio_heading": "Home Affairs",
+      "table_row": 7,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-045",
+      "title": "Assistant Minister for Citizenship, Customs and Multicultural Affairs",
+      "portfolio_heading": "Home Affairs",
+      "table_row": 8,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-046",
+      "title": "Minister for Health and Ageing",
+      "portfolio_heading": "Health, Disability and Ageing",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-047",
+      "title": "Minister for Disability and the National Disability Insurance Scheme",
+      "portfolio_heading": "Health, Disability and Ageing",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister",
+      "published_parenthetical_labels": [
+        "Deputy Leader of the House"
+      ]
+    },
+    {
+      "id": "b16-ministry-observation-048",
+      "title": "Deputy Leader of the House",
+      "portfolio_heading": "Health, Disability and Ageing",
+      "table_row": 2,
+      "observation_kind": "parenthetical_title",
+      "parent_main_observation_id": "b16-ministry-observation-047",
+      "published_display": "(Deputy Leader of the House)",
+      "disposition": "deferred",
+      "role_type_recommendation": "house_leader",
+      "context_recommendation": "gpb-0004",
+      "deferral_reason": "Parliamentary leadership/business role needs a separate chamber-specific evidence and identity pass; not absorbed into the adjacent ministerial office. Source label retained, not treated as absence."
+    },
+    {
+      "id": "b16-ministry-observation-049",
+      "title": "Minister for the National Disability Insurance Scheme",
+      "portfolio_heading": "Health, Disability and Ageing",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-050",
+      "title": "Minister for Aged Care and Seniors",
+      "portfolio_heading": "Health, Disability and Ageing",
+      "table_row": 4,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-051",
+      "title": "Assistant Minister for Mental Health and Suicide Prevention",
+      "portfolio_heading": "Health, Disability and Ageing",
+      "table_row": 5,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-052",
+      "title": "Assistant Minister for Rural and Regional Health",
+      "portfolio_heading": "Health, Disability and Ageing",
+      "table_row": 6,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-053",
+      "title": "Assistant Minister for Health and Aged Care",
+      "portfolio_heading": "Health, Disability and Ageing",
+      "table_row": 7,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-054",
+      "title": "Assistant Minister for Indigenous Health",
+      "portfolio_heading": "Health, Disability and Ageing",
+      "table_row": 8,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-055",
+      "title": "Minister for Climate Change and Energy",
+      "portfolio_heading": "Climate Change, Energy, the Environment and Water",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-056",
+      "title": "Minister for the Environment and Water",
+      "portfolio_heading": "Climate Change, Energy, the Environment and Water",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-057",
+      "title": "Assistant Minister for Climate Change and Energy",
+      "portfolio_heading": "Climate Change, Energy, the Environment and Water",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-058",
+      "title": "Minister for Infrastructure, Transport, Regional Development and Local Government",
+      "portfolio_heading": "Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-059",
+      "title": "Minister for Northern Australia",
+      "portfolio_heading": "Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-060",
+      "title": "Minister for Communications",
+      "portfolio_heading": "Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-061",
+      "title": "Minister for Sport",
+      "portfolio_heading": "Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "table_row": 4,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-062",
+      "title": "Minister for the Arts",
+      "portfolio_heading": "Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "table_row": 5,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-063",
+      "title": "Minister for Regional Development, Local Government and Territories",
+      "portfolio_heading": "Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "table_row": 6,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-064",
+      "title": "Assistant Minister for Regional Development",
+      "portfolio_heading": "Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "table_row": 7,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-065",
+      "title": "Assistant Minister for Northern Australia",
+      "portfolio_heading": "Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
+      "table_row": 8,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-066",
+      "title": "Minister for Employment and Workplace Relations",
+      "portfolio_heading": "Employment and Workplace Relations",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-067",
+      "title": "Minister for Skills and Training",
+      "portfolio_heading": "Employment and Workplace Relations",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-068",
+      "title": "Assistant Minister for Employment and Workplace Relations",
+      "portfolio_heading": "Employment and Workplace Relations",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-069",
+      "title": "Minister for Education",
+      "portfolio_heading": "Education",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-070",
+      "title": "Minister for Early Childhood Education",
+      "portfolio_heading": "Education",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-071",
+      "title": "Minister for Youth",
+      "portfolio_heading": "Education",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-072",
+      "title": "Assistant Minister for International Education",
+      "portfolio_heading": "Education",
+      "table_row": 4,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-073",
+      "title": "Attorney-General",
+      "portfolio_heading": "Attorney-General's",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-074",
+      "title": "Minister for Social Services",
+      "portfolio_heading": "Social Services",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-075",
+      "title": "Assistant Minister for Social Services",
+      "portfolio_heading": "Social Services",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-076",
+      "title": "Assistant Minister for the Prevention of Family Violence",
+      "portfolio_heading": "Social Services",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-077",
+      "title": "Minister for Agriculture, Fisheries and Forestry",
+      "portfolio_heading": "Agriculture, Fisheries and Forestry",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-078",
+      "title": "Assistant Minister for Agriculture, Fisheries and Forestry",
+      "portfolio_heading": "Agriculture, Fisheries and Forestry",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-079",
+      "title": "Minister for Resources",
+      "portfolio_heading": "Industry, Science and Resources",
+      "table_row": 1,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-080",
+      "title": "Minister for Industry and Innovation",
+      "portfolio_heading": "Industry, Science and Resources",
+      "table_row": 2,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-081",
+      "title": "Minister for Science",
+      "portfolio_heading": "Industry, Science and Resources",
+      "table_row": 3,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "minister"
+    },
+    {
+      "id": "b16-ministry-observation-082",
+      "title": "Assistant Minister for Resources",
+      "portfolio_heading": "Industry, Science and Resources",
+      "table_row": 4,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    },
+    {
+      "id": "b16-ministry-observation-083",
+      "title": "Assistant Minister for Science, Technology and the Digital Economy",
+      "portfolio_heading": "Industry, Science and Resources",
+      "table_row": 5,
+      "observation_kind": "main_title",
+      "disposition": "include",
+      "role_type_recommendation": "assistant_minister"
+    }
+  ],
+  "cross_source_notes": [
+    "The responsibilities guide contains repeated office labels across department tables; those repetitions are not additional ministry-list title occurrences or new descriptions.",
+    "Assistant Treasurer and Minister for Financial Services are distinct main title rows in the ministry list. The guide's combined Office(s) cell does not merge them; its Role cell supports minister classification for both.",
+    "The guide's Home Affairs table does not itself display Assistant Minister for Immigration in the readable HTML; that title is supported by the primary ministry list, not falsely marked as cross-verified by the guide.",
+    "Minister for Disability and the National Disability Insurance Scheme and Minister for the National Disability Insurance Scheme are different published main titles, preserved separately without asserting independent people or exclusive statutory powers.",
+    "Cabinet Secretary is already represented conditionally. A dated ministerial-list observation does not retrospectively erase that general inherited limitation."
+  ]
+}

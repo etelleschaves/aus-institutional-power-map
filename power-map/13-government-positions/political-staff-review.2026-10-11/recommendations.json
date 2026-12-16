@@ -1,0 +1,244 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-11",
+  "status": "pending_user_review",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "base_catalogue": {
+    "path": "../population-batch-20.2026-10-09/catalog.json",
+    "sha256": "db9ced515896f30f62432edec6648c3796c090dd2c3532f7f988f82ec1f119ad",
+    "descriptions": 661
+  },
+  "contexts": [
+    {
+      "id": "ps-context-ministerial",
+      "label": "Melbourne ministerial office — PWSS node 539",
+      "kind": "ministerial_office",
+      "source_ids": [
+        "ps-s01"
+      ],
+      "scope": "Office expressly described by vacancy with July 2026 closing date; portfolio and cross-time identity not inferred.",
+      "depends_on": [
+        "PS1"
+      ],
+      "jurisdiction_id": "AU",
+      "context_kind": "institutional_context",
+      "status": "proposed_unapproved",
+      "canonical_entity_id": null,
+      "proposed_body_id": null,
+      "holder_retained": false,
+      "identity_status": "provisional"
+    },
+    {
+      "id": "ps-context-opposition",
+      "label": "Leader of the Opposition office — historical description in transcript 16175",
+      "kind": "opposition_office",
+      "source_ids": [
+        "ps-s02"
+      ],
+      "scope": "Earlier opposition-office setting recalled in the 2008 release; not the later PM office or present Coalition Shadow Ministry.",
+      "depends_on": [
+        "PS2"
+      ],
+      "jurisdiction_id": "AU",
+      "context_kind": "institutional_context",
+      "status": "proposed_unapproved",
+      "canonical_entity_id": null,
+      "proposed_body_id": null,
+      "holder_retained": false,
+      "identity_status": "provisional"
+    },
+    {
+      "id": "ps-context-electorate",
+      "label": "Senator's electorate office in Paddington — PWSS nodes 577 and 594",
+      "kind": "electorate_office",
+      "source_ids": [
+        "ps-s03",
+        "ps-s04"
+      ],
+      "scope": "Same office explicitly identified by both advertisements; location is not electoral-division or permanent seat identity.",
+      "depends_on": [
+        "PS3",
+        "PS4"
+      ],
+      "jurisdiction_id": "AU",
+      "context_kind": "institutional_context",
+      "status": "proposed_unapproved",
+      "canonical_entity_id": null,
+      "proposed_body_id": null,
+      "holder_retained": false,
+      "identity_status": "provisional"
+    }
+  ],
+  "proposals": [
+    {
+      "id": "PS1",
+      "title": "Media and Digital Adviser - Adviser 3",
+      "role_phrase": "Media and Digital Adviser",
+      "classification_qualifier": "Adviser 3",
+      "context_id": "ps-context-ministerial",
+      "proposed_role_template": "political_media_adviser",
+      "source_ids": [
+        "ps-s01"
+      ],
+      "title_treatment": "Role-and-classification excerpt from Position Title; trailing employing-person name omitted. Hyphen follows that field, not heading en dash.",
+      "justification": "One description; media grouping is analytical and retains Digital. Classification suffix does not create another position.",
+      "description_kind": "advertised_description",
+      "limits": "Closing 2026-07-26; actual vacancy, occupancy and continuity unknown.",
+      "recommendation": "propose_description",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "position_form": "organisational_job",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "id": "PS2",
+      "title": "Chief of Staff and Principal Adviser",
+      "role_phrase": "Chief of Staff and Principal Adviser",
+      "classification_qualifier": null,
+      "context_id": "ps-context-opposition",
+      "proposed_role_template": "political_chief_of_staff",
+      "source_ids": [
+        "ps-s02",
+        "ps-s10"
+      ],
+      "title_treatment": "Exact compound role phrase, restricted to express historical Opposition Leader context.",
+      "justification": "Chief-of-staff grouping; retain Principal Adviser within one description. Do not split or transfer to PM context.",
+      "description_kind": "historical_retrospective_description",
+      "limits": "Publication 2008-10-10 dates the statement only. Opposition service dates and formal employment instrument unknown.",
+      "recommendation": "propose_description",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "position_form": "organisational_job",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "id": "PS3",
+      "title": "Electorate Officer - Policy and Engagement Support",
+      "role_phrase": "Electorate Officer - Policy and Engagement Support",
+      "classification_qualifier": "EOA",
+      "context_id": "ps-context-electorate",
+      "proposed_role_template": "electorate_officer",
+      "source_ids": [
+        "ps-s03",
+        "ps-s07"
+      ],
+      "title_treatment": "Exact Position Title; EOA retained separately from page heading.",
+      "justification": "Title and electorate-office setting support existing template. No separate policy adviser inferred.",
+      "description_kind": "advertised_description",
+      "limits": "Closing 2026-10-04; current vacancy and recruitment result unknown.",
+      "recommendation": "propose_description",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "position_form": "organisational_job",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    },
+    {
+      "id": "PS4",
+      "title": "Executive Assistant",
+      "role_phrase": "Executive Assistant",
+      "classification_qualifier": "EOB",
+      "context_id": "ps-context-electorate",
+      "proposed_role_template": "electorate_officer",
+      "source_ids": [
+        "ps-s04",
+        "ps-s07"
+      ],
+      "title_treatment": "Exact Position Title; EOB retained separately from page heading.",
+      "justification": "Explicit electorate-office setting and EOB support electorate_officer without renaming the title or treating it as an APS/private-secretary post.",
+      "description_kind": "advertised_description",
+      "limits": "Closing 2026-10-22 is prospective on observation; no later recruitment event asserted.",
+      "recommendation": "propose_description",
+      "decision_status": "pending_user_review",
+      "applied": false,
+      "proposed_position_id": null,
+      "position_form": "organisational_job",
+      "record_guards": {
+        "identity_status": "provisional",
+        "classification_status": "analyst_proposed",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      }
+    }
+  ],
+  "new_templates": [],
+  "conditional_counts_if_all_approved": {
+    "new_descriptions": 4,
+    "catalogue_descriptions": 665,
+    "new_source_scoped_contexts": 3,
+    "new_templates": 0
+  },
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 661,
+    "new_position_ids_allocated": false,
+    "population_applied": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  }
+}

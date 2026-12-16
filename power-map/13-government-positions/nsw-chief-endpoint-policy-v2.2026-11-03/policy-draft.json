@@ -1,0 +1,255 @@
+{
+  "id": "NSW-EP-B",
+  "revision": 2,
+  "recorded_on": "2026-11-03",
+  "status": "research_only_revised_draft_not_adopted",
+  "supersedes_for_evaluation_only": {
+    "path": "power-map/13-government-positions/nsw-chief-endpoint-options.2026-11-03/endpoint-policy-draft.json",
+    "sha256": "9b30664d1800d281f684b6fc2aa35182e1e3130c11c006e0c39ae100631a7de0"
+  },
+  "input_refs": {
+    "original_draft": {
+      "path": "power-map/13-government-positions/nsw-chief-endpoint-options.2026-11-03/endpoint-policy-draft.json",
+      "sha256": "9b30664d1800d281f684b6fc2aa35182e1e3130c11c006e0c39ae100631a7de0"
+    },
+    "assessment": {
+      "path": "power-map/13-government-positions/nsw-chief-endpoint-assessment.2026-11-03/assessment.json",
+      "sha256": "4f39834ed5028d8e39d1778334d3f88173f40888365e5d69cdc141dee1af3b04"
+    },
+    "prior_cases": {
+      "path": "power-map/13-government-positions/nsw-chief-endpoint-assessment.2026-11-03/cases.json",
+      "sha256": "4faa2aedccdebb8bd165e86fd035f8c9b2a26c82775294c9077edbc6363cc63b"
+    },
+    "anchors": {
+      "path": "power-map/13-government-positions/nsw-chief-anchor-inventory.2026-11-03/anchors.json",
+      "sha256": "98763171f6e81407d154d653a1347236e3f760e970c7278eed435dd43512839f"
+    },
+    "provenance": {
+      "path": "power-map/13-government-positions/nsw-chief-anchor-inventory.2026-11-03/provenance.json",
+      "sha256": "f34b190d88e44876136d7ac2279e891c5268e75165ad3930eed8b7d530d0388e"
+    },
+    "acceptance": {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db"
+    },
+    "identity_policy": {
+      "path": "power-map/00-governance/Identity_and_review_workflow.md",
+      "sha256": "cc34bc05519db50539749b8bd95a7528025b5ba7b3ad9c2f93011e18194780a6"
+    },
+    "assertion_policy": {
+      "path": "power-map/00-governance/Assertion_and_evidence_policy.md",
+      "sha256": "99cd6e98bced98a8d7addb6c19fbbcef7781483727ca49456a695e8058d69311"
+    },
+    "authority": {
+      "path": "power-map/00-governance/delegated-research-auto-approval.2026-11-03.json",
+      "sha256": "8cbddf319b47788b9d2c8956fea2ee32a94a5c8a817fbb6c7aa15ed542972ec4"
+    }
+  },
+  "scope": {
+    "maximum_office_endpoints": 2,
+    "maximum_relationships": 1,
+    "entity_type": "office",
+    "jurisdiction": "AU-NSW",
+    "court": "Local Court of New South Wales",
+    "endpoints": [
+      {
+        "role": "predecessor",
+        "label": "Chief Magistrate",
+        "catalogue_id": null,
+        "canonical_id": null
+      },
+      {
+        "role": "successor",
+        "label": "Chief Judge",
+        "catalogue_id": "gpo-0318",
+        "canonical_id": null
+      }
+    ],
+    "predicate": "SUCCEEDS",
+    "direction": "successor_to_predecessor",
+    "accepted_comparison": "LCF1 only",
+    "excluded": [
+      "Other courts",
+      "Other judicial classes and acting capacities",
+      "Persons and holders",
+      "Appointment events",
+      "Court-body creation or merger",
+      "Catalogue application",
+      "Identity merge or predecessor alias",
+      "Blanket transfer of powers",
+      "Other batches and global identity rules"
+    ]
+  },
+  "proposed_exception": "After exact scoped adoption, permit independently reviewed immutable canonical office mappings without trustworthy external office identifiers for only this pair and at most one scoped SUCCEEDS assertion, subject to every control and release gate.",
+  "controls": [
+    {
+      "id": "C1",
+      "title": "Exact pair and evidence",
+      "requirement": "Verify legal role, court, jurisdiction, entity type and temporal scope independently for each endpoint. A title, shared holder, court ABN or common provision URL cannot resolve identity. Check the distinct-office and appointment anchors NSW-AN5–8, the qualified correspondence anchors NSW-AN11–12 and the commencement anchor NSW-AN13. Retain proceedings/position savings as contextual qualifications, not proof of every inherited function. The relationship needs its own review; matching endpoint types alone is insufficient."
+    },
+    {
+      "id": "C2",
+      "title": "Separate create and match paths",
+      "requirement": "Each endpoint proposal specifies one action, its source record, ingest run, queue item, candidate fingerprint, anchors, rationale and target/precondition. Before proposing a create, search live canonical candidates and identifier conflicts and adjudicate plausible duplicates. A plausible existing target stops creation; it does not automatically authorize a match. A match requires the exact existing office’s legal scope, type, state fingerprint and evidence. Ambiguous or conflicting candidates stay open. No merge, alias substitution, automatic create-to-match switch or new external identifier is authorized."
+    },
+    {
+      "id": "C3",
+      "title": "Stable internal identity decisions",
+      "requirement": "Before any future ID allocation, create an authorized immutable identity-decision key under a documented allocation contract. Within this two-office scope, each endpoint slot must have at most one accepted identity decision and target ID. Record a bijection between each accepted decision key and its target; detect duplicate decisions for the same office before allocating. Proposed deterministic ID generation may use the existing stable-ID helper with a dedicated internal namespace and immutable decision key. The exact namespace/serialization and persistence design require separate review and tests. Titles, source URLs, byte hashes, policy revisions and file paths are not ID seeds or external identifiers. Refreshing evidence cannot mint another identity. A collision or attempted key reuse stops the action and requires adjudication; no suffix-based repair. Already assigned IDs remain immutable."
+    },
+    {
+      "id": "C4",
+      "title": "Separate time claims",
+      "requirement": "Retain 28 March 2026 as the accepted transition date only. Review endpoint lifespans and relationship validity separately, including boundary conventions and unknown values. Do not derive a last-valid-day of 27 March, assume a continuing interval from null, backdate to assent, or confuse publication with commencement. Preserve Schedule 2.5/2.40 exceptions. The blocked consolidated HTML and later compilation discrepancy remain unresolved; do not manufacture them from the amendment PDF."
+    },
+    {
+      "id": "C5",
+      "title": "Explicit assertion and evidence decisions",
+      "requirement": "Bind every proposed record to source editions, hashes, precise anchors and known provenance limitations. The two local PDF copies are usable evidence references, not governed archive snapshots or proof of original retrieval time. Decide assertion type, confidence, review status, dates and qualifiers explicitly. Analyst interpretation is not automatically deterministic `derived` data. Do not invoke a generic creation function that writes `verified` or defaults values before the intended record has received substantive review. Source registration and any required preservation have their own gate; do not fabricate timestamps or bypass access restrictions."
+    },
+    {
+      "id": "C6",
+      "title": "Truthful actor attribution",
+      "requirement": "Record actual preparer and decision maker, delegated authority reference, timestamp, rationale and whether independent human review occurred. Agent work must not appear as independent human signoff. Before implementation, resolve how current `human_create`/`human_match` method labels are interpreted and rendered. Either demonstrate a truthful, explicitly approved contract using existing fields or separately propose a required audit/schema change. No method reinterpretation, new enum value or schema change is adopted here. If attribution cannot be recorded truthfully, the action remains blocked."
+    },
+    {
+      "id": "C7",
+      "title": "Authorization, drift and atomicity",
+      "requirement": "Policy adoption must bind this exact artifact hash and scope. Adoption is distinct from implementation authorization, endpoint adjudication, named exact-manifest approval and separate action-time application confirmation. The manifest must include source records, queue membership, candidate and target fingerprints, intended actions, record payloads, evidence links and hold exclusions. Recheck them immediately before a transaction; drift requires new preparation and authorization. All dependent records and audit changes commit atomically, with rollback on failure and an immutable receipt. Recovery after an uncertain outcome starts by checking the receipt/state, never blindly replaying a write."
+    },
+    {
+      "id": "C8",
+      "title": "Post-commit correction",
+      "requirement": "On discovering a committed error, first stop further dependent application and record the issue without changing canonical state. Inventory affected entities, relationships, events, evidence links, identity decisions, queues, receipts and downstream exports. Distinguish an assertion error, wrong endpoint mapping, duplicate identity and a suspected false merge. Prepare an exact correction manifest with old/new payloads, dependency treatment, reason, source anchors and drift hashes. Preserve original IDs, evidence and receipts; do not delete/recreate IDs or silently retarget unrelated references. Obtain separate correction approval and application confirmation, then apply atomically with a linked receipt and verify ordinary and historical query results. If correction requires a merge, split or unsupported operation, stop for a separate scoped design; this exception supplies no such authority. No restoration or rollback-after-commit capability is assumed. A tested correction procedure is required before initial application."
+    }
+  ],
+  "anchor_inventory": [
+    "NSW-AN1",
+    "NSW-AN2",
+    "NSW-AN3",
+    "NSW-AN4",
+    "NSW-AN5",
+    "NSW-AN6",
+    "NSW-AN7",
+    "NSW-AN8",
+    "NSW-AN9",
+    "NSW-AN10",
+    "NSW-AN11",
+    "NSW-AN12",
+    "NSW-AN13"
+  ],
+  "release_gates": [
+    {
+      "id": "G1",
+      "title": "Exact scoped policy adoption",
+      "requirement": "Named authorized decision binding this complete artifact hash, scope, exclusions and every gate; current research disposition is not adoption.",
+      "status": "not_satisfied_by_this_draft"
+    },
+    {
+      "id": "G2",
+      "title": "Implementation and audit design authorization",
+      "requirement": "Separately authorize design/implementation; resolve identity-key storage/serialization and reviewer-method semantics before any relevant code or schema change.",
+      "status": "not_satisfied_by_this_draft"
+    },
+    {
+      "id": "G3",
+      "title": "Evidence readiness",
+      "requirement": "Register exact source/evidence/anchor records with truthful provenance and any required rights/preservation checks; no assumed original retrieval times or reconstructed HTML.",
+      "status": "not_satisfied_by_this_draft"
+    },
+    {
+      "id": "G4",
+      "title": "Endpoint and assertion adjudication",
+      "requirement": "Resolve both offices independently against live candidates; review action, type, exact institutional scope, time boundaries, assertion type, confidence and review status. Allocate IDs only under an authorized tested contract.",
+      "status": "not_satisfied_by_this_draft"
+    },
+    {
+      "id": "G5",
+      "title": "Application and correction validation",
+      "requirement": "Demonstrate conflict, collision, duplicate-evidence, wrong-type/scope, rollback, retry-after-uncertain-outcome, idempotence, dependency correction and ordinary/historical-query behaviour for this pair.",
+      "status": "not_satisfied_by_this_draft"
+    },
+    {
+      "id": "G6",
+      "title": "Exact manifest approval",
+      "requirement": "Named reviewer, timestamp and authority note bind final ingest/source/queue/target/evidence fingerprints and complete intended record actions; no approval inherited from research.",
+      "status": "not_satisfied_by_this_draft"
+    },
+    {
+      "id": "G7",
+      "title": "Separate application confirmation and live recheck",
+      "requirement": "Obtain the separately required exact-hash action-time confirmation; revalidate all drift/hold controls immediately before atomic execution and produce immutable receipt.",
+      "status": "not_satisfied_by_this_draft"
+    }
+  ],
+  "unresolved_questions": [
+    {
+      "id": "Q1",
+      "question": "Internal identity-key persistence, namespace, serialization and collision contract",
+      "blocking_gates": [
+        "G2",
+        "G5"
+      ]
+    },
+    {
+      "id": "Q2",
+      "question": "Truthful meaning/rendering of human_create/human_match versus actual delegated actor; any audit/schema change needs separate authorization",
+      "blocking_gates": [
+        "G2",
+        "G5"
+      ]
+    },
+    {
+      "id": "Q3",
+      "question": "Canonical source and anchor records; rights/preservation requirements and unknown acquisition metadata",
+      "blocking_gates": [
+        "G3"
+      ]
+    },
+    {
+      "id": "Q4",
+      "question": "Exact endpoint lifespans, succession interval/boundary conventions and assertion/review-state choices",
+      "blocking_gates": [
+        "G4"
+      ]
+    },
+    {
+      "id": "Q5",
+      "question": "Live target candidates, conflicts and exact create/match actions",
+      "blocking_gates": [
+        "G4",
+        "G6"
+      ]
+    },
+    {
+      "id": "Q6",
+      "question": "Postcommit dependency queries, correction record representation, normal/historical outputs and recovery checks",
+      "blocking_gates": [
+        "G2",
+        "G5"
+      ]
+    }
+  ],
+  "readiness": {
+    "governance_decision_ready": true,
+    "decision_scope": "Adopt, revise or retain baseline for a conditional policy only; adoption alone satisfies none of G2–G7.",
+    "endpoint_adjudication_ready": false,
+    "implementation_release_ready": false,
+    "application_ready": false,
+    "policy_adopted": false
+  },
+  "baseline_until_adoption": "Existing external-identifier relationship rule (NSW-EP-A).",
+  "adoption_does_not_authorize": [
+    "ID allocation",
+    "Endpoint decisions",
+    "Code or schema changes",
+    "Source archival",
+    "Catalogue/canonical writes",
+    "Hold releases",
+    "Exact-manifest approval",
+    "Application confirmation",
+    "External outreach/publication"
+  ],
+  "canonical_ids_allocated": [],
+  "production_code_changed": false
+}

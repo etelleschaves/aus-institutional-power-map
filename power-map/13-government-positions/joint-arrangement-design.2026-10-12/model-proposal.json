@@ -1,0 +1,439 @@
+{
+  "document_type": "joint_arrangement_design_proposal",
+  "design_version": "0.1.0",
+  "recorded_on": "2026-10-12",
+  "status": "pending_user_design_review",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "applied": false,
+  "scope": "Conceptual design and illustrative data only. No production schema, sidecar registry, query application, catalogue migration or held-case release is implemented.",
+  "base_catalogue": {
+    "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+    "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+    "pointer": ""
+  },
+  "inputs": {
+    "recommendations": {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+      "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+      "pointer": ""
+    },
+    "sources": {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+      "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+      "pointer": ""
+    },
+    "universes": {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/source-universes.json",
+      "sha256": "a4f19b7c9a3e12f3dc280406725d97239446c893f0f155f5441fe4950172379a",
+      "pointer": ""
+    },
+    "gaps": {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+      "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+      "pointer": ""
+    },
+    "catalogue": {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "pointer": ""
+    },
+    "approval": {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/approval.json",
+      "sha256": "ae40cd5f5d021c2bb508c2c571f87504b965442c70ff3392280169a86fa034b2",
+      "pointer": ""
+    },
+    "schema": {
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/schema.json",
+      "sha256": "64898b6056d2afa21747e5f67d613bd2547510085191cf46190f4480f38c2ced",
+      "pointer": ""
+    },
+    "continuity": {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/continuity-schema.v0.2.0.json",
+      "sha256": "451331feb64bd40b3fdc492c1f6a2a3175fc357a2c2f2e8548c68dd0bfc4d419",
+      "pointer": ""
+    }
+  },
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "schema_changed": false,
+    "canonical_changed": false,
+    "coverage_cells_changed": 0,
+    "new_position_ids_allocated": false,
+    "new_context_ids_allocated": false,
+    "new_jurisdiction_nodes": 0,
+    "holders_included": false,
+    "accepted_underlying_office_links": 0,
+    "actual_appointments_asserted": 0,
+    "authority_edges_added": 0,
+    "identity_cases_decided": 0,
+    "aliases_approved": 0,
+    "current_law_certified": false,
+    "new_source_reads_claimed": 0,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "holds_released": []
+  },
+  "alternatives": [
+    {
+      "id": "status_quo",
+      "disposition": "safe_fallback",
+      "benefit": "Preserves all controls with no model change.",
+      "cost": "Joint relationships remain prose-only and difficult to query."
+    },
+    {
+      "id": "jurisdiction_array",
+      "disposition": "not_recommended",
+      "benefit": "Allows multiple scope labels on one record.",
+      "cost": "Does not distinguish participation from ownership or office from role; breaks singular jurisdiction/level and coverage contracts."
+    },
+    {
+      "id": "research_sidecar",
+      "disposition": "recommended",
+      "benefit": "Separates concepts and evidence with no catalogue migration.",
+      "cost": "Needs its own read-only query and counting contract before integration."
+    }
+  ],
+  "components": [
+    {
+      "id": "arrangement_description",
+      "purpose": "Source-scoped forum or council context, not automatically a legal entity or government.",
+      "proposed_fields": [
+        "local_design_id",
+        "source_label",
+        "arrangement_kind",
+        "source_edition_refs",
+        "identity_status",
+        "legal_identity_status",
+        "lifecycle_claim_refs"
+      ],
+      "invariants": [
+        "No inferred sovereign jurisdiction or legal identity.",
+        "Do not merge Council, Authority and Officials Committee.",
+        "Aliases or succession require separate evidence and approval."
+      ]
+    },
+    {
+      "id": "participant_scope_assertion",
+      "purpose": "A source-edition statement about government participation or office classes, not a current roster.",
+      "proposed_fields": [
+        "arrangement_ref",
+        "scope_expression",
+        "government_scope_ids",
+        "basis_kind",
+        "source_edition_ref",
+        "locator",
+        "completeness_status"
+      ],
+      "invariants": [
+        "Distinguish source_enumerated from analyst_mapped.",
+        "Jurisdiction codes are scope labels only; no new government entities.",
+        "Do not fan out source classes into seats or office records."
+      ]
+    },
+    {
+      "id": "underlying_office_reference",
+      "purpose": "An optional reviewed reference to an existing office description, separate from eligibility wording.",
+      "proposed_fields": [
+        "office_eligibility_expression",
+        "candidate_reference",
+        "accepted_reference",
+        "review_scope",
+        "qualifying_evidence_refs"
+      ],
+      "invariants": [
+        "Candidate and accepted references are distinct.",
+        "Exact title or home jurisdiction alone cannot establish identity.",
+        "All candidates/accepted references remain empty in these examples."
+      ]
+    },
+    {
+      "id": "role_capacity_description",
+      "purpose": "The chair/member role in a particular arrangement under a particular source-described rule.",
+      "proposed_fields": [
+        "arrangement_ref",
+        "role_capacity_kind",
+        "selected_source_class",
+        "eligibility_expression",
+        "selection_rule_ref",
+        "source_edition_ref",
+        "overlap_qualification"
+      ],
+      "invariants": [
+        "Not an independently occupied job or numeric capacity.",
+        "Chair and member descriptions may overlap without identity or person linkage.",
+        "Acting, observer, invitation, attendance, accompaniment and support are separate claim types, not automatic standing membership."
+      ]
+    }
+  ],
+  "cross_cutting_controls": {
+    "rule_contract": "Source rules describe eligibility/selection and dependencies. They do not prove an individual assignment or actual attendance.",
+    "assignment_contract": "A future assignment claim must identify arrangement, government scope, underlying office if resolved, role kind, applicable rule, qualifying evidence and review scope. No person layer is introduced.",
+    "evidence_contract": "Every substantive claim has its own source edition and locator; a local file hash binds curated observations, not unarchived remote HTML.",
+    "temporal_contract": "Keep observed_on, source_edition_date, source_updated_date, arrangement events, rule-effect claims and role-validity claims distinct. Unknown remains unknown; no clock-based promotion to operative/current.",
+    "identity_contract": "Arrangement identity, government identity, office identity and role-capacity identity are different review targets. Reuse continuity principles, not the sealed parliamentary contract or queue.",
+    "counting_contract": "No additive grand total across layers. No source-row, government-scope, chair/member or pool count implies people, occupied posts or fixed establishment.",
+    "coverage_contract": "The current 480-cell matrix remains solely catalogue-derived. Joint research may later have a separately labelled arrangement-based inventory; it cannot mark participant jurisdiction cells complete.",
+    "query_contract": "Future answers must return claim layer, unit, source edition, scope, review status and unknowns. Queries cannot turn candidate office references into accepted links.",
+    "capabilities_not_implemented": [
+      "typed_sidecar_schema",
+      "persistent_sidecar_registry",
+      "read_only_query_application",
+      "consumer_integration",
+      "schema_migration",
+      "hold_release"
+    ]
+  },
+  "decisions": [
+    {
+      "id": "JM1",
+      "title": "Use an independent research sidecar",
+      "recommendation": "Keep joint arrangements outside the current position catalogue. Prefer a separately versioned local research contract over jurisdiction arrays, duplicated offices or a synthetic joint-government jurisdiction.",
+      "rationale": "The catalogue already permits an arrangement label but its bodies and positions share one jurisdiction. A sidecar preserves existing counts and permits role-capacity reasoning without implying admission.",
+      "tradeoff": "Requires an explicit read-only join for future exploration rather than silently appearing in every existing consumer.",
+      "evidence_refs": [
+        {
+          "path": "power-map/13-government-positions/population-batch-16.2026-10-07/schema.json",
+          "sha256": "64898b6056d2afa21747e5f67d613bd2547510085191cf46190f4480f38c2ced",
+          "pointer": ""
+        },
+        {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": ""
+        }
+      ],
+      "status": "pending_user_design_review",
+      "approval_actor": null,
+      "applied": false,
+      "approval_effect": "Accept this design direction only; implementation and individual case/application approval remain separate."
+    },
+    {
+      "id": "JM2",
+      "title": "Separate arrangement and participant scope",
+      "recommendation": "Represent an arrangement description and edition-specific participant-scope assertions separately. Refer to existing jurisdiction codes only as government-scope labels, not new government legal identities or ownership edges.",
+      "rationale": "Chair, web host, secretariat, territorial subject matter and participating government are different facts. Source-enumerated government scope differs from analyst mapping of office classes.",
+      "tradeoff": "Unknown or partially described participation must remain visible; a neat roster cannot be manufactured.",
+      "evidence_refs": [
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+          "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+          "pointer": ""
+        },
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+          "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+          "pointer": ""
+        }
+      ],
+      "status": "pending_user_design_review",
+      "approval_actor": null,
+      "applied": false,
+      "approval_effect": "Accept this design direction only; implementation and individual case/application approval remain separate."
+    },
+    {
+      "id": "JM3",
+      "title": "Separate home offices from roles in the arrangement",
+      "recommendation": "Use role_capacity_kind for chair/member role descriptions. Keep the source office-eligibility expression separately; resolve any underlying catalogue office only through a later claim-specific review.",
+      "rationale": "Chairing does not create a second Prime Minister or ministerial office. Existing capacity is a numeric-establishment field and must not be reused for this concept.",
+      "tradeoff": "Some questions return unresolved office references until adequate evidence and identity review exist.",
+      "evidence_refs": [
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+          "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+          "pointer": ""
+        },
+        {
+          "path": "power-map/13-government-positions/population-batch-16.2026-10-07/schema.json",
+          "sha256": "64898b6056d2afa21747e5f67d613bd2547510085191cf46190f4480f38c2ced",
+          "pointer": ""
+        }
+      ],
+      "status": "pending_user_design_review",
+      "approval_actor": null,
+      "applied": false,
+      "approval_effect": "Accept this design direction only; implementation and individual case/application approval remain separate."
+    },
+    {
+      "id": "JM4",
+      "title": "Distinguish rules from actual assignments",
+      "recommendation": "Store source-edition selection rules independently of any actual assignment claim. Allow rules to depend on other rules, including Basin chairing through the appointed Commonwealth minister. Keep assignments and accepted office links empty in the pilot.",
+      "rationale": "A written-appointment requirement is not proof that an appointment happened; holding a water portfolio is insufficient. Office-linked eligibility, appointment, invitation, acting substitution, attendance, accompaniment and secretariat support are not interchangeable.",
+      "tradeoff": "A future assignment requires both the applicable rule and matching qualifying evidence, not title similarity or generic event evidence.",
+      "evidence_refs": [
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+          "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+          "pointer": ""
+        },
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+          "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+          "pointer": ""
+        }
+      ],
+      "status": "pending_user_design_review",
+      "approval_actor": null,
+      "applied": false,
+      "approval_effect": "Accept this design direction only; implementation and individual case/application approval remain separate."
+    },
+    {
+      "id": "JM5",
+      "title": "Keep provenance time and identity claim specific",
+      "recommendation": "Bind every source-based example to a frozen file hash, pointer, source locator and edition limitation. Separate observation, source edition/update, arrangement lifecycle, rule effect and role validity. Keep identities provisional and continuity unresolved.",
+      "rationale": "The 2025 Basin compilation is not current-law certification. Source omissions and report/establishment events do not settle office validity. The Directory discrepancy and 1993 continuity question remain open.",
+      "tradeoff": "As-of answers may be unknown; the existing parliamentary continuity contract cannot be silently extended to joint arrangements.",
+      "evidence_refs": [
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+          "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+          "pointer": ""
+        },
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+          "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+          "pointer": ""
+        },
+        {
+          "path": "power-map/13-government-positions/review-application.2026-10-07/continuity-schema.v0.2.0.json",
+          "sha256": "451331feb64bd40b3fdc492c1f6a2a3175fc357a2c2f2e8548c68dd0bfc4d419",
+          "pointer": ""
+        }
+      ],
+      "status": "pending_user_design_review",
+      "approval_actor": null,
+      "applied": false,
+      "approval_effect": "Accept this design direction only; implementation and individual case/application approval remain separate."
+    },
+    {
+      "id": "JM6",
+      "title": "Make counting non additive",
+      "recommendation": "Count arrangement descriptions, scope assertions, role-class observations, source occurrences and accepted underlying offices separately. Exclude this layer from the 675-description total and all 480 coverage cells.",
+      "rationale": "A chair may also be a member. JI2 stays one plural fragment, not eight newly inferred positions. A participation-scope list is not a seat count, roster, denominator or evidence of independent occupancy.",
+      "tradeoff": "Views need labelled units and deduplication rules; a single total would be misleading.",
+      "evidence_refs": [
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/source-universes.json",
+          "sha256": "a4f19b7c9a3e12f3dc280406725d97239446c893f0f155f5441fe4950172379a",
+          "pointer": ""
+        },
+        {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": ""
+        }
+      ],
+      "status": "pending_user_design_review",
+      "approval_actor": null,
+      "applied": false,
+      "approval_effect": "Accept this design direction only; implementation and individual case/application approval remain separate."
+    },
+    {
+      "id": "JM7",
+      "title": "Test bounded examples and explicit failure cases",
+      "recommendation": "Use National Cabinet and the Basin Council as two illustrative arrangements with four held role-class examples. Add negative tests for forced ownership, portfolio-based membership, double counting, current-law inference, automatic linkage and approval leakage.",
+      "rationale": "These contrasting frozen examples expose the relevant modelling problems without expanding research or deciding current appointments.",
+      "tradeoff": "This pilot does not validate every joint authority, cross-border body, inquiry, international arrangement or support workforce.",
+      "evidence_refs": [
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+          "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+          "pointer": ""
+        },
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+          "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+          "pointer": ""
+        }
+      ],
+      "status": "pending_user_design_review",
+      "approval_actor": null,
+      "applied": false,
+      "approval_effect": "Accept this design direction only; implementation and individual case/application approval remain separate."
+    },
+    {
+      "id": "JM8",
+      "title": "Separate design approval from implementation and release",
+      "recommendation": "After design approval, request a bounded implementation of a local typed sidecar and read-only query prototype. Review evidence and each held case separately. Consider a versioned catalogue migration only if the prototype demonstrates a need; obtain explicit release approval.",
+      "rationale": "Conceptual agreement does not approve actual identity, appointment, jurisdiction, authority or catalogue records. JI1–JI4 and all seven earlier holds remain in force.",
+      "tradeoff": "The next deliverable is a prototype, not automatic catalogue population, deployment or a hold-release batch.",
+      "evidence_refs": [
+        {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/approval.json",
+          "sha256": "ae40cd5f5d021c2bb508c2c571f87504b965442c70ff3392280169a86fa034b2",
+          "pointer": ""
+        },
+        {
+          "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+          "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+          "pointer": ""
+        }
+      ],
+      "status": "pending_user_design_review",
+      "approval_actor": null,
+      "applied": false,
+      "approval_effect": "Accept this design direction only; implementation and individual case/application approval remain separate."
+    }
+  ],
+  "next_gates": [
+    {
+      "order": 1,
+      "name": "Design approval",
+      "required": "User approves, denies or amends JM1–JM8.",
+      "permits": "Record accepted conceptual choices.",
+      "does_not_permit": "Schema or catalogue changes; JI1–JI4 release."
+    },
+    {
+      "order": 2,
+      "name": "Bounded prototype",
+      "required": "Explicit request to implement the accepted local sidecar contract and read-only query prototype.",
+      "permits": "Separate local schema, illustrative fixtures, validators and read-only queries.",
+      "does_not_permit": "Automatic office links, membership/authority edges or catalogue admission."
+    },
+    {
+      "order": 3,
+      "name": "Source and case review",
+      "required": "Choose an as-of/edition scope and review rule-specific evidence and the exact JI1–JI4 outcomes.",
+      "permits": "New scoped recommendations; historical rules need not wait for current appointments.",
+      "does_not_permit": "Current appointment or identity claims without their own qualifying evidence."
+    },
+    {
+      "order": 4,
+      "name": "Migration necessity and application",
+      "required": "Decide whether catalogue integration is needed; if so review versioned contracts, consumers, coverage, preservation and rollback; obtain explicit case/application approval.",
+      "permits": "Only the specifically approved future release.",
+      "does_not_permit": "Canonical import, database writes, outreach or MCP deployment by implication."
+    }
+  ],
+  "deferred_gap_ids": [
+    "JI-G1",
+    "JI-G2",
+    "JI-G3",
+    "JI-G4",
+    "JI-G5",
+    "JI-G6",
+    "JI-G7"
+  ],
+  "gap_disposition": "JI-G1 receives a design proposal, not closure. All gaps remain open; military justice and broader professional/operational coverage stay outside this task."
+}

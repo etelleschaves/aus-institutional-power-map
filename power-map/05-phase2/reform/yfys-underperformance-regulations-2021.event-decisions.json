@@ -1,0 +1,98 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:01:00Z",
+    "authorization_note": "User instructed Codex on 14 September 2026 to proceed with the next implementation step; each event was checked against the cited as-made regulation page anchor and the statutory consequence boundary was preserved.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-68c941bd951f5570bce284370e7fc80c",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 4
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-yfys-underperformance-regulations-commenced-2021-08-06",
+      "expected_candidate_sha256": "77565e04f849a1a8c011be21a694ecec34499e2a6d6e29e0fcaa3bef9538f7f5",
+      "participants": [
+        {
+          "entity_id": "ent-dad0fdc1ef2857a283d2f39b671e6b75",
+          "role": "reform_regulations_commenced"
+        }
+      ],
+      "queue_item_id": "rev-e952488173d35a7eb32452dfecaee083",
+      "rationale": "Create the event stated by the Federal Register of Legislation.",
+      "reform_ids": [
+        "ent-dad0fdc1ef2857a283d2f39b671e6b75"
+      ],
+      "source_external_key": "event:F2021L01077:commenced",
+      "source_record_id": "srec-d6e746fac18c57c0ae6c2fba479a6f39"
+    },
+    {
+      "action": "create",
+      "event_id": "evt-performance-test-consequence-rules-commenced-2021-08-06",
+      "expected_candidate_sha256": "4a3b2cb7ea57563c771bc5347e91e7e3f3b8a8b41eda01decc7fd366fce34de4",
+      "participants": [
+        {
+          "entity_id": "ent-2fce6be6cb3557e0b5e94ebe91d9c61c",
+          "role": "reopening_determination_authority"
+        }
+      ],
+      "queue_item_id": "rev-d5b04af5a0085f16be00ba4d4fb3df36",
+      "rationale": "Create the event stated by the Federal Register of Legislation.",
+      "reform_ids": [
+        "ent-dad0fdc1ef2857a283d2f39b671e6b75"
+      ],
+      "source_external_key": "event:F2021L01077:consequence-rules-commenced",
+      "source_record_id": "srec-c5d3935b01a352cc8550d325e123f78f"
+    },
+    {
+      "action": "create",
+      "event_id": "evt-yfys-underperformance-regulations-made-2021-08-05",
+      "expected_candidate_sha256": "b508c91dd02748ef0b37d352a7e5652bc4711ed61f6e32948339a3b41881cbe0",
+      "participants": [
+        {
+          "entity_id": "ent-dad0fdc1ef2857a283d2f39b671e6b75",
+          "role": "reform_implemented_by_regulation"
+        }
+      ],
+      "queue_item_id": "rev-30ef45fae5405c0d880e13a53ff06594",
+      "rationale": "Create the event stated by the Federal Register of Legislation.",
+      "reform_ids": [
+        "ent-dad0fdc1ef2857a283d2f39b671e6b75"
+      ],
+      "source_external_key": "event:F2021L01077:made",
+      "source_record_id": "srec-e997651152f65c4abf4f40d3c02ea171"
+    },
+    {
+      "action": "create",
+      "event_id": "evt-performance-test-methodology-commenced-2021-08-06",
+      "expected_candidate_sha256": "1b6467f369dfe2cedb43e3e0564d115eb111f9a8104fe2d0da6ee065934fb927",
+      "participants": [
+        {
+          "entity_id": "ent-2e153f69643e5b7fb74d3003ae151f5b",
+          "role": "scheme_methodology_activated"
+        }
+      ],
+      "queue_item_id": "rev-a9517e3bac2b5c2bbef615f6ac0f5d83",
+      "rationale": "Create the event stated by the Federal Register of Legislation.",
+      "reform_ids": [
+        "ent-dad0fdc1ef2857a283d2f39b671e6b75"
+      ],
+      "source_external_key": "event:F2021L01077:methodology-commenced",
+      "source_record_id": "srec-0e7423fc8c57540e8989049e3753e32e"
+    }
+  ],
+  "generated_at": "2026-09-14T16:01:00Z",
+  "ingest_run_id": "run-59f5ab9f99265aa1ae7278727a715aa5",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 4,
+    "held_decision_count": 0
+  },
+  "scope_id": "yfys-underperformance-regulations-2021",
+  "status": "approved"
+}

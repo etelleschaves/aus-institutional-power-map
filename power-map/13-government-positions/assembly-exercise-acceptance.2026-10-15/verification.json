@@ -1,0 +1,61 @@
+{
+  "recorded_on": "2026-10-15",
+  "validation": {
+    "status": "pass",
+    "errors": [],
+    "accepted_research_dispositions": 3,
+    "retained_study_gaps": 9,
+    "prior_research_updates_verified": 4,
+    "prior_gap_updates_verified": 7,
+    "retained_global_holds": 11,
+    "protected_prior_files_verified": 640,
+    "canonical_components_verified": 14,
+    "catalogue_description_count": 675,
+    "operational_authority_chain_complete": false,
+    "current_authority_certified": false,
+    "navigation_update": "separately hash-bound",
+    "catalogue_or_canonical_applications": 0,
+    "scope": "Exact research acceptance, source qualifications, narrowly updated prior dispositions, retained gaps and preservation; not new evidence or legal-truth verification."
+  },
+  "tests": {
+    "status": "pass",
+    "acceptance_tests": 66,
+    "original_research_tests": 37,
+    "total": 103,
+    "independently_rerun_by_root": true,
+    "commands": [
+      "../../system/.venv/bin/python -B -m unittest -v test_acceptance.py",
+      "../../system/.venv/bin/python -B -m unittest -v test_followup.py"
+    ],
+    "scope": "Focused acceptance and original research validator fixtures, including scope, source-limit, gap, approval and preservation tamper rejection. Actual acceptance-package validation separately recorded above."
+  },
+  "cross_review": {
+    "status": "pass",
+    "reviewer": "separate_assistant_agent_not_independent_human",
+    "outstanding_actionable_findings": [],
+    "scope": "Read-only comparison of three approved scopes, unresolved questions, reconsideration triggers, source limits and nine study gaps against frozen proposals; checked four prior-research updates and seven prior-gap dispositions. Root reviewed validator changes and independently reran all 103 tests and actual-package validation. README wording was narrowed so it does not imply a final/corrected House edition exists."
+  },
+  "artifacts": [
+    {
+      "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/README.md",
+      "sha256": "7cebab3b50cf1a5226348fa156656d875ced8085487e3576247502ca067f950a"
+    },
+    {
+      "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/acceptance-ledger.json",
+      "sha256": "27c01aec420db01a5de8da6d172d12e54964c5cf9ef309f8e2055d3ef9f04bdb"
+    },
+    {
+      "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/approval.json",
+      "sha256": "deaab9fa83d49ae9ec7e2f13904fc3ee1640b22e531014691c66ab195ddb9736"
+    },
+    {
+      "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/test_acceptance.py",
+      "sha256": "659d190c1efb96afcce2557dd67f84fd7d0d175db7a1cf0e1313fa58c9f45b61"
+    },
+    {
+      "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/validate_acceptance.py",
+      "sha256": "71323e25c1a6b88d8a59ee7198149570872e410a4f76c337f7723fa9063a3e16"
+    }
+  ],
+  "limits": "Records the user's exact scoped research acceptance, not new evidence, completed rule-PDF visual checks, a complete authority/exercise chain, present staffing or current-law certification. All nine study gaps and eleven global holds remain. Original review documents keep historical pending fields and are unchanged. No catalogue, canonical, queue, holder, source archive, database, outreach or MCP deployment changes. Prior navigation hashes remain historical; the acceptance record separately binds the latest navigation."
+}

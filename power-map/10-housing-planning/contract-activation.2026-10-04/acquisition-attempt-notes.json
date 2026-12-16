@@ -1,0 +1,8 @@
+{
+  "recorded_on": "2026-10-04",
+  "notes": [
+    {"inventory_id": "X12", "attempt": "initial sandbox request", "outcome": "DNS/network unavailable; no body retained; retried with approved network permission"},
+    {"inventory_id": "X14", "attempt": "first permitted request", "outcome": "Body rejected before retention by an overly narrow hostname-only document filter in the new helper; sealed inventory contains 118 S3 links and one apps.planningportal link. Filter corrected to recognize exact approved URLs plus PDF/PublicDocuments links. This rejection is not evidence of source change. A fresh single-fetch candidate will be reviewed independently; no comparison to the unretained response is claimed."}
+  ],
+  "historical_receipts_modified": false
+}

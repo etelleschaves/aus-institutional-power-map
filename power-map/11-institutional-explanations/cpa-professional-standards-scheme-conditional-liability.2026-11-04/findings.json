@@ -1,0 +1,121 @@
+{
+  "research_only": true,
+  "original_agenda_section": "13",
+  "bounded_question": "How do CPA membership, scheme participation, Council approval and a conditional occupational-liability limit differ?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/udi-original-legal-framework-phasing-check.2026-11-04/findings.json",
+    "sha256": "111ff0118895adacbfef5690acdf8717d40a1bc271aacfea29af3a252c79d9dd"
+  },
+  "rows": [
+    {
+      "id": "CP1",
+      "finding": "The Councils announce that NSW, acting with the other Councils, approved CPA\u2019s new scheme on 9 May 2025.",
+      "anchor_ids": [
+        "approval"
+      ],
+      "qualification": "Publication is dated 20 May 2025. This is a regulator-reported approval, not independently inspected minutes, signed decision or Minister notice.",
+      "claim_type": "regulator_reported_approval"
+    },
+    {
+      "id": "CP2",
+      "finding": "The current Council index lists CPA 2025\u20132030 and reports extension of its preceding scheme through 20 August 2025.",
+      "anchor_ids": [
+        "listing-extension"
+      ],
+      "qualification": "Current served listing, not a reconstructed historical Gazette chain or proof of no intervening change.",
+      "claim_type": "published_register_account"
+    },
+    {
+      "id": "CP3",
+      "finding": "Scheme text distinguishes the occupational association, participants with a current Public Practice Certificate, corresponding-law persons and exemption discretion.",
+      "anchor_ids": [
+        "participation",
+        "operator-account"
+      ],
+      "qualification": "Ordinary membership is not enough here to establish an individual\u2019s participation or claim coverage. No certificate, exemption or participant record verified.",
+      "claim_type": "association_participation_distinction"
+    },
+    {
+      "id": "CP4",
+      "finding": "Clause 4 conditions liability limitation on applicable damages, service/group and insurance requirements, including court satisfaction.",
+      "anchor_ids": [
+        "insurance-court",
+        "definitions",
+        "temporal-and-higher"
+      ],
+      "qualification": "The $2m threshold is not a universal cap. Tables, definitions, mixed services, dates and other law require application-specific assessment; no individual calculation, judgment or indemnity established. Text-only review.",
+      "claim_type": "conditional_limit_not_automatic_immunity"
+    },
+    {
+      "id": "CP5",
+      "finding": "Scheme commencement text qualifies ACT and South Australia by a same-or-later Minister-notice date, while CPA\u2019s table states the common 21 August 2025 start.",
+      "anchor_ids": [
+        "jurisdiction-date",
+        "operator-account"
+      ],
+      "qualification": "Preserve both accounts. They are not necessarily contradictory; original ACT/SA notices and all-jurisdiction legal effect have not been verified. Term is qualified by revocation, cessation and extension.",
+      "claim_type": "jurisdiction_and_temporal_qualification"
+    },
+    {
+      "id": "CP6",
+      "finding": "The text gives CPA discretion on application to exempt a participant or specify a higher maximum liability.",
+      "anchor_ids": [
+        "participation",
+        "temporal-and-higher"
+      ],
+      "qualification": "These stated powers are separate from Council approval and court application of a cap. No particular application, delegation, exemption, higher limit or exercised decision established.",
+      "claim_type": "power_not_observed_exercise"
+    },
+    {
+      "id": "CP7",
+      "finding": "Scheme insurance, risk-management and reporting accounts do not establish individual compliance, insurer payment or improved professional outcomes.",
+      "anchor_ids": [
+        "undertakings-not-outcomes",
+        "operator-account"
+      ],
+      "qualification": "CPA describes the scheme as distinct from insurance. Undertakings and benefits remain attributed, not independently demonstrated implementation, reduced premiums or consumer recovery.",
+      "claim_type": "undertaking_not_performance_or_outcome"
+    },
+    {
+      "id": "CP8",
+      "finding": "Recommendation: model association, scheme, participant eligibility, approval/commencement and claim-specific application as separate research stages.",
+      "anchor_ids": [
+        "approval",
+        "participation",
+        "insurance-court",
+        "jurisdiction-date",
+        "undertakings-not-outcomes"
+      ],
+      "qualification": "Assistant mode 2 recommendation only; no adopted schema/policy, canonical IDs, legal advice, application or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "Council_report_published": "2025-05-20",
+    "Council_reported_approval": "2025-05-09",
+    "current_index_term": "2025-2030",
+    "previous_extension_reported_through": "2025-08-20",
+    "CPA_table_common_start": "2025-08-21",
+    "CPA_table_common_end": "2030-08-20",
+    "scheme_clause_6_1_2_ACT_SA_notice_qualification": true,
+    "scheme_clause_4_1_damages_threshold_AUD": 2000000,
+    "threshold_is_universal_cap": false,
+    "court_insurance_conditions_in_scheme": true,
+    "CPA_exemption_and_higher_ceiling_discretion_described": true,
+    "scheme_is_insurance": false,
+    "PDF_pages": 6,
+    "visual_pages_inspected": 0
+  },
+  "stage_boundaries": {
+    "original_Gazette_Minister_notices_and_complete_historical_law_verified": false,
+    "individual_membership_certificate_exemption_or_coverage_verified": false,
+    "actual_discretionary_decision_court_limit_insurer_payment_or_compliance_verified": false,
+    "measured_insurance_cost_consumer_recovery_or_professional_outcomes_verified": false,
+    "canonical_identifier_allocated_or_schema_policy_adopted": false,
+    "canonical_application_or_hold_release": false
+  }
+}

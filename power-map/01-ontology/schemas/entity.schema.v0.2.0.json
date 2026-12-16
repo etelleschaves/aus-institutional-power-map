@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maw-aus.local/schemas/entity.schema.v0.2.0.json",
+  "title": "MAW-AUS canonical entity",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_type",
+    "entity_id",
+    "entity_type",
+    "canonical_name",
+    "aliases",
+    "external_ids",
+    "jurisdictions",
+    "status",
+    "valid_from",
+    "valid_to",
+    "review_status",
+    "confidence",
+    "source_ids",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "schema_version": {"const": "0.2.0"},
+    "record_type": {"const": "entity"},
+    "entity_id": {"type": "string", "pattern": "^ent-[a-z0-9][a-z0-9-]*$"},
+    "entity_type": {
+      "enum": ["organisation", "office", "person", "arrangement", "scheme", "product", "asset", "place", "reform"]
+    },
+    "entity_subtypes": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+      "uniqueItems": true
+    },
+    "canonical_name": {"type": "string", "minLength": 1},
+    "description": {"type": ["string", "null"]},
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "alias_type", "valid_from", "valid_to", "source_ids"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "alias_type": {"enum": ["abbreviation", "former_name", "trading_name", "common_name", "alternate_spelling"]},
+          "valid_from": {"type": ["string", "null"], "format": "date"},
+          "valid_to": {"type": ["string", "null"], "format": "date"},
+          "source_ids": {
+            "type": "array",
+            "items": {"type": "string", "pattern": "^src-[a-z0-9][a-z0-9-]*$"},
+            "uniqueItems": true
+          }
+        }
+      }
+    },
+    "external_ids": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["system", "value", "valid_from", "valid_to", "source_ids"],
+        "properties": {
+          "system": {"type": "string", "minLength": 1},
+          "value": {"type": "string", "minLength": 1},
+          "valid_from": {"type": ["string", "null"], "format": "date"},
+          "valid_to": {"type": ["string", "null"], "format": "date"},
+          "source_ids": {
+            "type": "array",
+            "items": {"type": "string", "pattern": "^src-[a-z0-9][a-z0-9-]*$"},
+            "uniqueItems": true
+          }
+        }
+      }
+    },
+    "jurisdictions": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "tags": {
+      "type": "array",
+      "items": {"enum": ["SOV", "EXEC", "REG", "FISC", "CAP", "DEL", "DELIV", "PEAK", "CONS", "PMC", "INFO", "PIPE", "LOBBY", "VETO", "PARTY"]},
+      "uniqueItems": true
+    },
+    "status": {"enum": ["current", "former", "defunct", "proposed", "historical", "unknown"]},
+    "valid_from": {"type": ["string", "null"], "format": "date"},
+    "valid_to": {"type": ["string", "null"], "format": "date"},
+    "review_status": {"enum": ["proposed", "verified", "disputed", "rejected", "superseded"]},
+    "confidence": {"enum": ["high", "medium", "low"]},
+    "source_ids": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^src-[a-z0-9][a-z0-9-]*$"},
+      "uniqueItems": true
+    },
+    "created_at": {"type": "string", "format": "date-time"},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "notes": {"type": ["string", "null"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"review_status": {"const": "verified"}}, "required": ["review_status"]},
+      "then": {"properties": {"source_ids": {"minItems": 1}}}
+    }
+  ]
+}

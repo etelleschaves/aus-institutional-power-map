@@ -1,0 +1,196 @@
+{
+  "recorded_on": "2026-11-05",
+  "source_reads_on": "2026-11-04",
+  "queries": [
+    "site:parliament.nsw.gov.au \"6 August 2026\" \"173\" \"Corrected\"",
+    "site:parliament.nsw.gov.au \"Votes and Proceedings\" \"6 August 2026\"",
+    "site:parliament.nsw.gov.au \"Parliamentary Budget Officer\" \"18 August 2026\""
+  ],
+  "query_calls": 2,
+  "unique_network_tool_calls": 5,
+  "source_operations": [
+    {
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/legislative-assembly/votes-proceedings",
+      "preflight_passed": true,
+      "at_utc": "2026-11-04T22:25:24.777886+00:00",
+      "stops_checked": 126,
+      "aliases_checked": 4,
+      "additional_restrictions_checked": 2,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "action": "Inspect currentofficialVotesandProceedings index",
+      "outcome": "Readable214lineHTML;2026filter/42results,currentindexNo173Thu6August2026session58/1link68. Metadataentry,no final/correctededitionstatus yet;futureplannedstatutoryinstrumentcrossreference searchsnippetsnotused tochangeacceptedrecord.",
+      "legacy_assembly_stops_checked": 3,
+      "current_task_failures_checked": 0,
+      "current_task_aliases_checked": 0,
+      "scope_annotations_reconciled_after_connection": true
+    },
+    {
+      "url": "https://search.parliament.nsw.gov.au/s/redirect?auth=6g7vWB8%2BBV5kEn6FUDtczw&collection=pon1~sp-house-papers&index_url=https%3A%2F%2Fponsw%2Fhousepaper%2F31380&profile=la-votes-proceedings&query=%21FunDoesNotExist%3Apadrenull+%7Cyear%3A%22%24%2B%2B+2026+%24%2B%2B%22&rank=13&url=https%3A%2F%2Ffiles.parliament.nsw.gov.au%2Ffileapi%2FParlFiles%2FGetArtifact%3FserverRelativeUrl%3D%252Fhp%252Fhousepaper%252F31380%252F173-VAP-Proof.pdf",
+      "publisher_identity": "CurrentofficialVotesandProceedings2026indexlink68:No173Thursday6August2026session58/1,not ChampionHomes2016/report/deniedrulePDF or privatecase.",
+      "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+      "preflight_passed": true,
+      "at_utc": "2026-11-04T22:25:56.258501+00:00",
+      "stops_checked": 126,
+      "aliases_checked": 4,
+      "additional_restrictions_checked": 2,
+      "domain_copy_restrictions_checked": true,
+      "legacy_assembly_stops_checked": 4,
+      "outcome_pending": false,
+      "reason": "Examine presentlypublishedHouse record identity/edition for acceptedPE1final-editiongap;no guessedCorrectedfilename,private/allegationcontent or rulePDFrecovery.",
+      "resolved_URL_postcheck_passed": true,
+      "action": "Inspect currentindexNo173record",
+      "outcome": "Toolreported403on publicsearchredirect,bodyunread/noauthenticatedoriginstatus. URLcontainsdecodedProof.pdfdestination;notopened separately orrecovered. Currentindexpointerdoesnotestablish final/correctededition orbodychange.",
+      "current_task_failures_checked": 0,
+      "current_task_aliases_checked": 0,
+      "scope_annotations_reconciled_after_connection": true
+    },
+    {
+      "url": "https://www.parliament.nsw.gov.au/__data/assets/pdf_file/0020/25067/Procedural-Digest-No.-5-August-2026.pdf",
+      "preflight_passed": true,
+      "at_utc": "2026-11-04T22:28:11.459550+00:00",
+      "stops_checked": 126,
+      "aliases_checked": 4,
+      "additional_restrictions_checked": 2,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "legacy_assembly_stops_checked": 4,
+      "current_task_failures_checked": 1,
+      "current_task_aliases_checked": 1,
+      "scope_annotations_reconciled_after_connection": true,
+      "action": "Inspect distinctPBOappointmentdigestlead",
+      "outcome": "Knownsuccessfulreadbeforedisconnect:6pageofficialdigestNo5/2026,4\u20136August2026;physical1L13\u201320recordsSpeaker4AugustannouncementofjointSpeaker/Presidentappointmentfrom18August2026,citess6,Votes2037andHansardProof2.Not signedappointment/directHansard/legalverification orNo173bodyrecovery.No request repeated."
+    },
+    {
+      "url": "https://www.parliament.nsw.gov.au/about-parliament/corporate/parliamentary-budget-office",
+      "preflight_passed": true,
+      "at_utc": "2026-11-04T23:09:59.239309+00:00",
+      "stops_checked": 126,
+      "aliases_checked": 4,
+      "additional_restrictions_checked": 2,
+      "domain_copy_restrictions_checked": true,
+      "legacy_assembly_stops_checked": 4,
+      "current_task_failures_checked": 1,
+      "current_task_aliases_checked": 1,
+      "outcome_pending": false,
+      "action": "Inspect officialPBO page",
+      "outcome": "Knownsuccessfulread2026-11-04(turn1623view0):HTML282lines,L135\u201318018August2026start/toJune2027andgenericafter1Septemberlanguage;L187\u2013193costingassumptions/notpolicymerits.Incidentalcalendar/biographyexcluded.No request repeated."
+    },
+    {
+      "url": "https://www.parliament.nsw.gov.au/__data/assets/pdf_file/0017/25316/2026-27-pbo-operational-plan.pdf",
+      "preflight_passed": true,
+      "at_utc": "2026-11-04T23:09:59.239522+00:00",
+      "stops_checked": 126,
+      "aliases_checked": 4,
+      "additional_restrictions_checked": 2,
+      "domain_copy_restrictions_checked": true,
+      "legacy_assembly_stops_checked": 4,
+      "current_task_failures_checked": 1,
+      "current_task_aliases_checked": 1,
+      "outcome_pending": false,
+      "action": "Inspect originalPBOoperationalplan",
+      "outcome": "Knownsuccessfulread2026-11-04(turn1623view1):28pagePDF977lines;cover14September2026;physical2jointappointment18August2026\u201311June2027;physical2\u20133draftapproval/bothHousetablinggate/prospectiveschedule.No originalinstrument/legalverification or actualcostingdelivery.No request repeated."
+    }
+  ],
+  "guarded_source_operations": 5,
+  "unique_original_targets": 5,
+  "readable_primary_publications": 4,
+  "selected_substantive_text_publications": 3,
+  "failed_source_requests": [
+    {
+      "url": "https://search.parliament.nsw.gov.au/s/redirect?auth=6g7vWB8%2BBV5kEn6FUDtczw&collection=pon1~sp-house-papers&index_url=https%3A%2F%2Fponsw%2Fhousepaper%2F31380&profile=la-votes-proceedings&query=%21FunDoesNotExist%3Apadrenull+%7Cyear%3A%22%24%2B%2B+2026+%24%2B%2B%22&rank=13&url=https%3A%2F%2Ffiles.parliament.nsw.gov.au%2Ffileapi%2FParlFiles%2FGetArtifact%3FserverRelativeUrl%3D%252Fhp%252Fhousepaper%252F31380%252F173-VAP-Proof.pdf",
+      "failure_type": "tool_reported_403",
+      "tool_error": "403 Forbidden",
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "retry_count": 0,
+      "reason": "Currentindexredirectdenied;stopredirect/decodedProofPDF andequivalentrecovery.No targetbodyrequest or bypass."
+    }
+  ],
+  "new_access_denials": 1,
+  "origin_HTTP_denials_authenticated": 0,
+  "new_technical_failures": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "source_bytes_saved": 0,
+  "pending_current_task_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nhmrc-c16-approval-consultation-delegation-framework.2026-11-04/next-step.json",
+      "sha256": "226bd4337e5e86c31f418a7bf0ad585f4bfe7fad2b1af406b1c626ad27d7f484"
+    },
+    "stops_checked": 126,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "legacy_case_restrictions": [
+      {
+        "url": "https://www.parliament.nsw.gov.au/tp/files/68850/Report%20No.%205%20-%20Citizen%20s%20Right%20of%20Reply%20-%20Champion%20Homes%20-%20September%202016.pdf",
+        "reason": "full_file_unread_web_inaccessible_and_public_download_403",
+        "inherited_from": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/publication/findings.json"
+      },
+      {
+        "url": "https://www.parliament.nsw.gov.au/_layouts/15/NSWParliament/HousePaperBrowseResults.aspx?date=13092016&house=LA&type=",
+        "reason": "inaccessible_via_web_reader",
+        "inherited_from": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/publication/findings.json"
+      },
+      {
+        "url": "https://www.parliament.nsw.gov.au/la/houseprocedures/standingorders/Documents/Consolidated%20Standing%20and%20Sessional%20Orders%2058th%20Parliament%20March%202026.pdf",
+        "reason": "search_lead_only_direct_open_404",
+        "inherited_from": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/officer-rules/findings.json"
+      },
+      {
+        "url": "https://www.parliament.nsw.gov.au/_media/documents/la/procedural-publications/Consolidated-Standing-and-Sessional-Orders-58th-Parliament-September-2026.pdf",
+        "reason": "Prior directdownload403andbrowserauto-reviewdenial/access-controlbypassrisk;no newauthority torepeat orrecover. Previouslyacceptedtextnotvisualclearance.",
+        "inherited_from": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/officer-rules/findings.json"
+      }
+    ]
+  },
+  "recovery": "Confirmed5ops,3closed/2pending,onefailure/alias and4legacyrestrictions;builder/packet/H170absent.Lastlargewritecommanddidnotpersist. CloseknownsuccessfulPBOreadswithoutrefetch. Priorpause superseded bylatestcontinuation;currentworkfinishrecoverythenoneboundedtopic.",
+  "coverage": "3queries/2calls;5sourceoperations(4opens,1click),5webcalls because one mixedsearch/open call.One403redirect;aliasdecoded/notrequested.No originalappointment,Act/Hansard,approval/twoHousetabling,costingdelivery oroutcomesverified.Alburywaslocalprescreenonly,knownheldroutesnotreopened.",
+  "latest_continuation_supersedes_previous_pause": true,
+  "inherited_BEEC_download_outcome_uncertain": true
+}

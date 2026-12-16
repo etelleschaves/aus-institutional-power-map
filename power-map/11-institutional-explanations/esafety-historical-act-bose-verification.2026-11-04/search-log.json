@@ -1,0 +1,141 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "site.legislation.gov.au \"Online Safety Act 2021\" \"22 February 2023\""
+    },
+    {
+      "q": "site.legislation.gov.au \"Online Safety (Basic Online Safety Expectations) Determination 2022\""
+    },
+    {
+      "q": "\"Online Safety Act 2021\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"Online Safety (Basic Online Safety Expectations) Determination 2022\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"Online Safety Act 2021\" \"2023\" \"C202\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"F2022L00062\" \"2022\" \"2024\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"Online Safety Act 2021\" \"Compilation No.\" \"2022\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"Online Safety Act 2021\" \"2023-02\" ",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"F2022L00062\" \"asmade\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    }
+  ],
+  "query_calls": 4,
+  "unique_opened_primary_targets": 4,
+  "guarded_source_operations": 4,
+  "metadata_shell_records_read": 1,
+  "substantive_legislative_text_records_read": 0,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2021A00076/versions",
+      "attempts": 1,
+      "failure": "URL is not accessible via this tool; no HTTP status or historical content.",
+      "outcome": "technical_unavailable_stopped_without_retry"
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2022L00062/versions",
+      "attempts": 1,
+      "failure": "URL is not accessible via this tool; no HTTP status or historical content.",
+      "outcome": "technical_unavailable_stopped_without_retry"
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2022L00062/asmade/text",
+      "attempts": 1,
+      "failure": "URL is not accessible via this tool; no HTTP status or BOSE text.",
+      "outcome": "technical_unavailable_stopped_without_retry"
+    }
+  ],
+  "technical_failed_request_attempts": 3,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/esafety-x-reporting-review-consent-penalty.2026-11-04/next-step.json",
+      "sha256": "0479383d2fece68cde14e3ba045d38d1938716eb68b3093471c23d907a3d5d0b"
+    },
+    "stops_checked": 74,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open Register version history to select historical text",
+        "url": "https://www.legislation.gov.au/C2021A00076/versions",
+        "preflight_passed": true,
+        "stops_at_preflight": 74
+      },
+      {
+        "operation": "open Register version history to select historical text",
+        "url": "https://www.legislation.gov.au/F2022L00062/versions",
+        "preflight_passed": true,
+        "stops_at_preflight": 74
+      },
+      {
+        "operation": "open separately published original as-made legislative text, not recovery of version-history page",
+        "url": "https://www.legislation.gov.au/C2021A00076/asmade/text",
+        "preflight_passed": true,
+        "stops_at_preflight": 76
+      },
+      {
+        "operation": "open separately published original as-made legislative text, not recovery of version-history page",
+        "url": "https://www.legislation.gov.au/F2022L00062/asmade/text",
+        "preflight_passed": true,
+        "stops_at_preflight": 76
+      }
+    ],
+    "new_failures": [
+      "https://www.legislation.gov.au/C2021A00076/versions",
+      "https://www.legislation.gov.au/F2022L00062/versions",
+      "https://www.legislation.gov.au/F2022L00062/asmade/text"
+    ]
+  },
+  "coverage": "Nine query strings across four search calls. Initial two strings used site.legislation syntax rather than a site: operator; subsequent calls used official-domain filters. Search results were leads only, not inspected historic text. Four explicit Register targets requested once each: two version histories unavailable, original Act shell readable, original BOSE text unavailable. Search for separately published original texts was not recovery of the failed history pages.",
+  "not_opened": [
+    "All74 inherited stops, equivalent aliases, ABCB domain, denied ACCC register, failed original2025appeal and restricted C/D annexures.",
+    "No recovery of the three new failures through alternate URL, format, host, browser, cache, archive or copy.",
+    "Current Act text, current authorises index,2024/2025regulatory guidance, proposed amendments, unrelated laws, third-party commentary/Wikisource/Policai and private records not used as historic law.",
+    "No guessed as-at2023 URLs, source downloads, extraction, visual review, private casefile, contact, outreach, upload/publication or excluded RSL artifact/validator."
+  ],
+  "result": "Historical verification incomplete. Five accepted bounded limit/recommendation findings; no independently read legislative provision bodies. Three technical stops make77; two aliases/domain/holds/gaps retained."
+}

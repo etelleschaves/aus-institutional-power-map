@@ -1,0 +1,353 @@
+{
+  "document_type": "joint_arrangement_case_review_recommendations",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-12",
+  "status": "pending_user_review",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "descriptive_acceptances_applied": [],
+  "catalogue_admissions_applied": [],
+  "holds_released": [],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "decision_semantics": "Recommend source-scoped descriptive acceptance in a future separate review record. Do not equate that status with case_admitted=true in the frozen prototype. No change is applied by this study.",
+  "base_refs": [
+    {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8"
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+      "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561"
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/verification.json",
+      "sha256": "bd902b1666cd501ce41668832f2cb694c72767b66592d947f901ba074bca6352"
+    }
+  ],
+  "cases": [
+    {
+      "decision_id": "JI1",
+      "prototype_role_id": "ja-role-1",
+      "source_label": "Prime Minister (Chair)",
+      "recommended_choice": "B",
+      "recommendation": "accept_observed_office_class_linked_chair_description_only",
+      "review_status": "pending_user_review",
+      "source_observation_ids": [
+        "jcs-s01",
+        "jcs-s02"
+      ],
+      "source_scope": {
+        "kind": "observed_mutable_html",
+        "observed_on": "2026-10-12",
+        "edition_date": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null
+      },
+      "prototype_questions": [
+        "Q1",
+        "Q5",
+        "Q6"
+      ],
+      "rationale": "Direct chair-class evidence can be retained without creating a second office or resolving a specific office identity.",
+      "confidence": {
+        "selected_description": "high",
+        "office_identity": "not_adjudicated",
+        "actual_assignment": "not_assessed",
+        "currentness": "not_certified"
+      },
+      "choices": [
+        {
+          "choice": "A",
+          "treatment": "New independent chair office",
+          "recommendation": "do_not_infer"
+        },
+        {
+          "choice": "B",
+          "treatment": "Separate chair description associated with office class",
+          "recommendation": "recommended"
+        },
+        {
+          "choice": "C",
+          "treatment": "Withhold description pending holder research",
+          "recommendation": "unnecessary_for_selected_claim"
+        }
+      ],
+      "candidate_office_ids_for_future_review": [
+        "gpo-0002"
+      ],
+      "candidate_links_accepted": false,
+      "accepted_office_ref": null,
+      "actual_assignments": [],
+      "retained_unknowns": [
+        "Role effect and validity dates",
+        "Meeting-specific chair exercise",
+        "Acting-chair succession",
+        "Specific office identity",
+        "Independent establishment and powers"
+      ],
+      "next_evidence": "Bounded source-description reconciliation of existing Prime Minister record; stronger temporal or acting claims require separate evidence.",
+      "catalogue_admission": "retain_hold"
+    },
+    {
+      "decision_id": "JI2",
+      "prototype_role_id": "ja-role-2",
+      "source_label": "State Premiers and the Territory Chief Ministers",
+      "recommended_choice": "B",
+      "recommendation": "accept_one_observed_plural_participation_class_only",
+      "review_status": "pending_user_review",
+      "source_observation_ids": [
+        "jcs-s01",
+        "jcs-s02"
+      ],
+      "source_scope": {
+        "kind": "observed_mutable_html",
+        "observed_on": "2026-10-12",
+        "edition_date": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null
+      },
+      "prototype_questions": [
+        "Q2",
+        "Q5",
+        "Q6"
+      ],
+      "rationale": "Retains source granularity while allowing later separately reviewed home-office references; no extra office count or roster inferred.",
+      "confidence": {
+        "selected_description": "high",
+        "office_identity": "not_adjudicated",
+        "actual_assignment": "not_assessed",
+        "currentness": "not_certified"
+      },
+      "choices": [
+        {
+          "choice": "A",
+          "treatment": "Expand into eight new member-office records",
+          "recommendation": "do_not_infer"
+        },
+        {
+          "choice": "B",
+          "treatment": "Retain plural class and review home-office references later",
+          "recommendation": "recommended"
+        },
+        {
+          "choice": "C",
+          "treatment": "Treat attendance or support as standing membership",
+          "recommendation": "reject"
+        }
+      ],
+      "candidate_office_ids_for_future_review": [
+        "gpo-0091",
+        "gpo-0025",
+        "gpo-0027",
+        "gpo-0092",
+        "gpo-0093",
+        "gpo-0094",
+        "gpo-0038",
+        "gpo-0095"
+      ],
+      "candidate_links_accepted": false,
+      "accepted_office_ref": null,
+      "actual_assignments": [],
+      "retained_unknowns": [
+        "Individual office identities",
+        "Historical role intervals",
+        "Meeting participation and qualifying acting approvals",
+        "Exhaustive roster or establishment"
+      ],
+      "next_evidence": "Reconcile eight existing home-office candidates by source and jurisdiction; keep invitation, representation, accompaniment and support separate.",
+      "catalogue_admission": "retain_hold",
+      "count_unit": "one_selected_source_class_fragment",
+      "chair_excluded_from_membership": false,
+      "government_scope_status": "analyst_mapping_not_membership_edges"
+    },
+    {
+      "decision_id": "JI3",
+      "prototype_role_id": "ja-role-3",
+      "source_label": "Chair of the Ministerial Council",
+      "recommended_choice": "B",
+      "recommendation": "accept_historical_dependent_chair_rule_only",
+      "review_status": "pending_user_review",
+      "source_observation_ids": [
+        "jcs-s03",
+        "jcs-s04",
+        "jcs-s05",
+        "jcs-s06"
+      ],
+      "primary_rule_evidence": "jcs-s03",
+      "corroborating_rule_evidence": "jcs-s06",
+      "source_scope": {
+        "kind": "historical_compilation_with_separate_newer_corroboration",
+        "primary_edition_date": "2025-07-01",
+        "corroborating_edition_date": "2026-09-05",
+        "observed_on": "2026-10-12",
+        "continuous_validity_claimed": false,
+        "rule_effect_from": null,
+        "rule_effect_to": null
+      },
+      "prototype_questions": [
+        "Q4",
+        "Q5",
+        "Q6"
+      ],
+      "rationale": "Rule dependency is evidenced without establishing a particular appointee, home office or independent occupied post.",
+      "confidence": {
+        "selected_rule_reading": "high",
+        "office_identity": "not_adjudicated",
+        "actual_assignment": "not_assessed",
+        "current_law": "not_certified"
+      },
+      "choices": [
+        {
+          "choice": "A",
+          "treatment": "Independent or rotating chair post",
+          "recommendation": "do_not_infer"
+        },
+        {
+          "choice": "B",
+          "treatment": "Dependent chair rule linked at rule level to JI4",
+          "recommendation": "recommended"
+        },
+        {
+          "choice": "C",
+          "treatment": "Direct portfolio or Authority-chair identity link",
+          "recommendation": "reject_without_qualifying_evidence"
+        }
+      ],
+      "depends_on_decision_id": "JI4",
+      "prototype_dependency": {
+        "from": "ja-rule-3",
+        "to": "ja-rule-4",
+        "kind": "rule_not_actual_assignment"
+      },
+      "candidate_office_ids_for_future_review": [],
+      "candidate_links_accepted": false,
+      "accepted_office_ref": null,
+      "actual_assignments": [],
+      "retained_unknowns": [
+        "Actual qualifying Commonwealth appointment",
+        "Specific underlying office",
+        "Acting-chair claims",
+        "Role validity and complete legal applicability",
+        "Independent occupied-post count"
+      ],
+      "next_evidence": "For an assignment question, establish qualifying Commonwealth appointment, dates and office mapping after an explicit as-of and scope choice.",
+      "catalogue_admission": "retain_hold"
+    },
+    {
+      "decision_id": "JI4",
+      "prototype_role_id": "ja-role-4",
+      "source_label": "Minister of each of the Contracting Governments",
+      "recommended_choice": "B",
+      "recommendation": "accept_historical_ministerial_class_and_appointment_rule_only",
+      "review_status": "pending_user_review",
+      "source_observation_ids": [
+        "jcs-s03",
+        "jcs-s04",
+        "jcs-s05",
+        "jcs-s06"
+      ],
+      "primary_rule_evidence": "jcs-s03",
+      "corroborating_rule_evidence": "jcs-s06",
+      "source_scope": {
+        "kind": "historical_compilation_with_separate_newer_corroboration",
+        "primary_edition_date": "2025-07-01",
+        "corroborating_edition_date": "2026-09-05",
+        "observed_on": "2026-10-12",
+        "continuous_validity_claimed": false,
+        "rule_effect_from": null,
+        "rule_effect_to": null
+      },
+      "prototype_questions": [
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6"
+      ],
+      "rationale": "Represent selection mechanism separately from any assertion that a qualifying appointment occurred.",
+      "confidence": {
+        "selected_rule_reading": "high",
+        "office_identity": "not_adjudicated",
+        "actual_assignment": "not_assessed",
+        "current_law": "not_certified"
+      },
+      "choices": [
+        {
+          "choice": "A",
+          "treatment": "Automatic membership from portfolio titles",
+          "recommendation": "reject"
+        },
+        {
+          "choice": "B",
+          "treatment": "Ministerial class and rule with empty actual assignments",
+          "recommendation": "recommended"
+        },
+        {
+          "choice": "C",
+          "treatment": "Infer nonmembership or invalidity from missing public evidence",
+          "recommendation": "reject"
+        },
+        {
+          "choice": "D",
+          "treatment": "Fixed seats or universal power edges from government scope",
+          "recommendation": "reject"
+        }
+      ],
+      "candidate_office_ids_for_future_review": [],
+      "candidate_links_accepted": false,
+      "accepted_office_ref": null,
+      "actual_assignments": [],
+      "retained_unknowns": [
+        "Individual qualifying appointments",
+        "Acting and substitution events",
+        "Specific underlying offices",
+        "Role cessation and validity",
+        "Issue-specific decision participation",
+        "Continuous institutional identity"
+      ],
+      "negative_evidence_policy": "Missing public appointment evidence is unverified, not proof of vacancy, nonmembership or invalidity.",
+      "next_evidence": "Appointment instruments or other authoritative evidence of the qualifying written appointment, dates and government; individual office reconciliation and acting/cessation questions separate.",
+      "catalogue_admission": "retain_hold",
+      "count_unit": "one_selected_ministerial_class_not_establishment_count"
+    }
+  ],
+  "proposed_sequence": [
+    "User decides four descriptive recommendations; all catalogue holds continue.",
+    "If separately requested, apply only approved scopes in a new versioned review record; preserve frozen prototype.",
+    "Review nine existing first-minister office-description candidates without holders.",
+    "Choose historical or newly reviewed edition scope for later Basin work; appointment research only for a separately scoped actual-assignment question."
+  ],
+  "unchanged_boundaries": {
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "coverage_cells": 480,
+    "new_catalogue_records": 0,
+    "accepted_identity_links": 0,
+    "actual_assignments": 0,
+    "government_membership_edges": 0,
+    "authority_edges": 0,
+    "holders_included": false,
+    "current_law_certified": false,
+    "catalogue_schema_changed": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": false,
+    "mcp_deployment": false
+  }
+}

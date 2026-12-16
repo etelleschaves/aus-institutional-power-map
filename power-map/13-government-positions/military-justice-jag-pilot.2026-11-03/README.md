@@ -1,0 +1,15 @@
+# Military justice: JAG reporting and internal legal-review pilot
+
+3 November 2026. Research only; the catalogue’s military-justice coverage remains unchanged. The [handover](../../Project_handover_overnight_v4.2026-11-03.md) identifies this as an unfinished priority. This pilot adds a statutory office/conditional review pathway and a published reporting record; it does not populate the catalogue or infer case outcomes.
+
+[DFDA compilation 35](https://www.legislation.gov.au/C2004A02711/2022-12-13/text) covers 13 December 2022–27 November 2023; [compilation 36](https://www.legislation.gov.au/C2004A02711/2023-11-28/text) covers 28 November 2023–10 December 2024. Together they cover the reporting year and printed letter date. Eleven selected provisions match across those editions. This is historical research, not a current-law statement.
+
+The [six findings](findings.json) separate JAG/deputy appointment conditions, reviewing authorities and binding legal opinions, CJA delegation limits, DMP functions, and the JAG-to-Minister-to-Parliament reporting pathway. In particular, s154’s legal opinion is not the whole review decision. Section155 requires a JAG or directed-deputy report for the further review it describes; s156 adds appeal-related limits. [Provision anchors](provisions.json) and [temporal scope](temporal-scope.json) preserve the conditions.
+
+The [2023 report](https://www.defence.gov.au/sites/default/files/2024-11/JAG-Annual-Report-2023-Defence-Force-Discipline-Act-1982.pdf) has a letter dated 26 August 2024 and an aggregate account of deputy legal reports. [Passage anchors](passage-anchors.json) record the limited text inspection. A published letter is not a receipt or tabling record. The annual-report obligation and each House’s fifteen-sitting-day clock require separate evidence before assessing compliance.
+
+The assistant accepted six bounded research findings under [delegated authority](../../00-governance/Delegated_research_auto_approval.2026-11-03.md), with exact scope in [decisions](decisions.json). No individual user review or independent review is claimed. No particular appointment, direction, case outcome, current officeholder, implementation or timeliness determination is accepted.
+
+[Sources](sources.json) preserves four temporary Register HTML/text pairs with current response-completion timestamps. The Defence index/report remain reference-only: local PDF download failed and screenshot calls produced no inspectable images. There is no source-byte or visual verification for that PDF. [Search log](search-log.json) records those technical failures; no denied target or previously failed source was reopened. Nothing was uploaded, published or archived under a governed capture workflow.
+
+[Verification](verification.json) checks the 1,060-file protected inventory, four raw/text pairs, twenty-two provision blocks, eleven comparisons and local links. All eleven holds and seven NSW gates remain. This is scoped integrity validation, not a live-database, independent legal or whole-workspace audit. [Next task](next-step.json) is exact-report parliamentary tabling evidence; it has not begun.

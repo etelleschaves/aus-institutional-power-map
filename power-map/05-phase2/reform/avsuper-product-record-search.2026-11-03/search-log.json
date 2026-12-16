@@ -1,0 +1,71 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "q": "\"84421446069940\"",
+      "domains": []
+    },
+    {
+      "q": "\"AvSuper\" \"transfer\" \"MySuper\" \"2024\"",
+      "domains": [
+        "apra.gov.au"
+      ]
+    },
+    {
+      "q": "site:apra.gov.au MySuper authorisations cancelled register AvSuper",
+      "domains": []
+    },
+    {
+      "q": "\"84421446069940\" \"transfer\"",
+      "domains": []
+    },
+    {
+      "q": "\"AvSuper\" \"MySuper\" \"schedule\" transfer 2024",
+      "domains": []
+    },
+    {
+      "q": "site:apra.gov.au \"Register of MySuper\"",
+      "domains": []
+    },
+    {
+      "q": "site:apra.gov.au \"AvSuper\" \"authorisation\"",
+      "domains": []
+    },
+    {
+      "q": "\"84421446069940\" \"2024\"",
+      "domains": []
+    },
+    {
+      "q": "\"AvSuper\" \"transfer schedule\"",
+      "domains": []
+    }
+  ],
+  "coverage": "Nine query requests, exact-PUI and name/schedule/authorisation variants; official APRA register index and two independently located public APRA workbooks. Search indexing and these listings are not comprehensive historical authorisation or transfer coverage.",
+  "leads_only": [
+    "Third-party historical listing and merger accounts were not used to establish destination.",
+    "APRA 2021 performance-test results/contingency expectations and 2023 choice heatmap did not establish an exercised transfer for this PUI."
+  ],
+  "technical_events": [
+    {
+      "targets": [
+        "https://www.apra.gov.au/system/files/list_of_rses_and_rse_licensees_and_mysuper_authorised_products_and_erfs_.xlsx",
+        "https://www.apra.gov.au/system/files/2026-11/List%20of%20RSES%20and%20RSE%20Licensees%20and%20MySuper%20Authorised%20products%202%20November%202026%20.xlsx"
+      ],
+      "event": "Web reader returned unsupported XLSX content-type for each, not access denial.",
+      "resolution": "One local network-enabled download per URL after sandbox DNS failures, approved by tool; both HTTP200 and valid openpyxl workbooks."
+    }
+  ],
+  "retrieval_attempts": 4,
+  "new_access_denials": [],
+  "blocked_targets_not_requested": [
+    "https://www.australianretirementtrust.com.au/media-releases/art-and-avsuper-successfully-complete-merger",
+    "https://www.australianretirementtrust.com.au/about/annual-reports"
+  ],
+  "prior_failed_targets_not_requested": [
+    "https://www.avsuper.com.au/",
+    "https://cdne.australianretirementtrust.com.au/media/project/art/publicweb/pdfs/annual-reports/annual-report-2023-24.pdf"
+  ],
+  "bypass_attempted": false,
+  "pending_or_uncertain_actions": false,
+  "outreach_upload_publication": false
+}

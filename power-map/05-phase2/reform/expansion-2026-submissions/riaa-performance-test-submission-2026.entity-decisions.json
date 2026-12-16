@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:12:55Z",
+    "authorization_note": "Coworker reviewer M greenlit the consolidated 2026 submission entity identity review, as confirmed by the project owner on 16 September 2026.",
+    "reviewer": "M"
+  },
+  "batch_id": "rbt-4a7041b3b6bb55a7893045aee0c6fc55",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Responsible Investment Association Australasia",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "https://www.responsibleinvestment.org",
+            "system": "official_website",
+            "value": "https://www.responsibleinvestment.org"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "c4ad60df91c9b1be0f6a84e6e6c1838c2a18fc0493644d7b8142e0b66abff41c",
+      "queue_item_id": "rev-d89501d24a325a23a6e8f7295655904a",
+      "rationale": "Create a canonical source-backed entity from the official institutional submission candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "organisation:riaa",
+      "source_record_id": "srec-5b46453b444d59ac945736f60d211b67",
+      "target_entity_id": "ent-7d3553f2a9a05615b3f98244c42b123d"
+    }
+  ],
+  "generated_at": "2026-09-16T14:10:00Z",
+  "ingest_run_id": "run-dc35ac98c0285151a4fd958d9b7d09a7",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "riaa-performance-test-submission-2026",
+  "status": "approved"
+}

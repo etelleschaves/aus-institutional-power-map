@@ -1,0 +1,94 @@
+{
+  "version": "0.1.0",
+  "status": "approved_bounded_local_implementation",
+  "recorded_at": "2026-10-03 17:27:55 UTC",
+  "approval_origin": "explicit_user_authorization",
+  "authorization_quote": "Let's do the recommended sequence",
+  "sequence": [
+    "offline_ACCC_profile",
+    "agent_assisted_P_row_by_row_acceptance",
+    "APRA_ACCC_reusable_template_assessment"
+  ],
+  "scope": {
+    "organisation_id": "ent-6c4ca66180de59919755e0b34b3c695b",
+    "body_id": "ent-a18cc45239c55f06863bd18f441af86c",
+    "body_presentation": "separate_labelled_review_metadata_not_canonical_parent_edge",
+    "procurement_notice_ids": [
+      "CN4172569",
+      "CN4183962",
+      "CN4183965",
+      "CN4187040",
+      "CN4187709",
+      "CN4191750",
+      "CN4198096",
+      "CN4205795",
+      "CN4206553",
+      "CN4207236",
+      "CN4228029",
+      "CN4228870",
+      "CN4231808",
+      "CN4234392",
+      "CN4235610",
+      "CN4238744",
+      "CN4240722",
+      "CN4255695"
+    ],
+    "reviewed_appointment_row_ids": [
+      "arow-3b4217ab8e495d4baf7897d7337ade2a",
+      "arow-45bd4e5ad77e583bb7bbdc754c188303",
+      "arow-5a9641d6b1995b21a707f9de8f57ab47",
+      "arow-7f6efe1970c652259d101c1ae76db688",
+      "arow-94b96102932d5e77bf133ffb0c2c39f8",
+      "arow-983d8b3e59785ef39541297eff613157",
+      "arow-a6a7bd90543253bc88f55a80fda4cf8f",
+      "arow-a99ef4bdad4a57b4bd57adfabd88c83f",
+      "arow-aa2eda507e955ca9adabf12c1f6c2db3",
+      "arow-aed14dadbfff57ff9b169821139bf7a6",
+      "arow-cfcaf8b789e056dd9b2c145069e938ec",
+      "arow-f558617384595406a8c9f76c3ffcada4",
+      "arow-f8db2561003450a68f3307adf5822330"
+    ],
+    "excluded_held_row_ids": [
+      "arow-30d0e2337d2d5c15b7ab49e85289a9b8",
+      "arow-5d3f0663467a5c57a0c04e0536e932ca"
+    ],
+    "snapshot_sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483"
+  },
+  "preserved_predecessors": [
+    {
+      "path": "power-map/06-phase3/apra-profile-release.2026-10-03/apra-profile-release-lock.json",
+      "sha256": "cdd8f506214d4eab495db8f386533dcebf1d2fa64c10ac520ad5d5883f0f4017"
+    },
+    {
+      "path": "power-map/06-phase3/cross-domain-audit.2026-10-03/Institutional_profile_prototype_scope.proposed.md",
+      "sha256": "6b44f7b0939a6d29dcf9ae7a0c967dec015d794facb380a7c87384cbb0422d03"
+    },
+    {
+      "path": "power-map/06-phase3/cross-domain-audit.2026-10-03/audit-checkpoint-lock.json",
+      "sha256": "a6dd2c8bd407a9203bfbc520d080b2e28fa0b2abe3d00bbc8cbecd1b498d2244"
+    }
+  ],
+  "authorized": [
+    "existing_frozen_records_only",
+    "offline_read_model_and_interface",
+    "separate_commission_review_context",
+    "tests",
+    "agent_assisted_P_acceptance",
+    "local_preview",
+    "document_reuse_assessment"
+  ],
+  "not_authorized": [
+    "canonical_write",
+    "identity_merge",
+    "new_parent_predicate",
+    "hold_release",
+    "source_acquisition",
+    "population_expansion_beyond_existing_ACCC_selection",
+    "APRA_release_rewrite",
+    "hosted_registry_change",
+    "site_publish",
+    "HTTP_deployment",
+    "MCP_activation"
+  ],
+  "independent_human_review_asserted": false
+}

@@ -1,0 +1,120 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:nsw.gov.au \"Dungowan\" \"Infrastructure Australia\"",
+    "site:minister.infrastructure.gov.au \"Dungowan\" \"2023\"",
+    "site:minister.dcceew.gov.au \"Dungowan\" \"2023\"",
+    "site:budget.gov.au \"2023-24\" \"Dungowan\""
+  ],
+  "query_calls": 2,
+  "unique_primary_targets": 4,
+  "readable_primary_publications": 4,
+  "guarded_source_operations": 4,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/infrastructure-australia-dungowan-assessment-boundaries.2026-11-04/next-step.json",
+      "sha256": "7c8d1892af8c545bead62d4014abeea66c49ad765c9b0d27bdeaaadc9e4b1fdc"
+    },
+    "stops_checked": 95,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.nsw.gov.au/media-releases/update-on-dungowan-dam",
+        "operation": "open_dated_NSW_government_response_citing_IA",
+        "stops_at_preflight": 95,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_10May2023_NSW_response"
+      },
+      {
+        "url": "https://www.planningportal.nsw.gov.au/major-projects/projects/dungowan-dam",
+        "operation": "open_public_planning_metadata_only",
+        "stops_at_preflight": 95,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_public_planning_header_Withdrawn_only_accepted"
+      },
+      {
+        "url": "https://archive.budget.gov.au/2023-24/bp2/download/bp2_2023-24.pdf",
+        "operation": "find_original_Commonwealth_budget_Dungowan_measure",
+        "stops_at_preflight": 95,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_selected_BP2_measure_printed_page74_physical_page88"
+      },
+      {
+        "url": "https://minister.dcceew.gov.au/plibersek/media-releases/secure-water-pipeline-tamworth",
+        "operation": "open_joint_ministerial_stage1_pipeline_delivery_account",
+        "stops_at_preflight": 95,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_11August2023_joint_pipeline_account"
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Four queries in two calls. Read the dated NSW response, official public planning header, original selected Commonwealth Budget measure and joint ministerial pipeline account. Budget read used a single Dungowan find on the original PDF. No primary source failure, screenshot request, browser, repeat or recovery. Planning-page public submissions were incidental returned material, not accepted as official findings.",
+  "not_opened": [
+    "Search-only copies of IA\u2019s assessment, public submissions, prior Budgets, ministerial Q&A and new recycling/alternative-funding announcements were not accepted as additional evidence.",
+    "No original Cabinet minute, grant variation/termination, withdrawal instrument, appropriation/financial ledger, audited account, completion certificate, commissioning/handover/asset-transfer record, actual flow or causal evaluation read.",
+    "No portal login, notify/subscription form, individual submitter attachment, private account, source bytes/archive, image/visual review, contact or upload. All prior source stops, unavailable IA visual requests and related Swimming-copy restriction preserved."
+  ],
+  "result": "Eight qualified research conclusions link the independent public response to a budget-policy and State disposition account while separating retained pipeline works, current planning metadata, cash, commissioning and causal/outcome limits. No new failures/stops/retries."
+}

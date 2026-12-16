@@ -1,0 +1,211 @@
+{
+  "verified_on": "2026-10-05",
+  "batch_id": "government-positions-batch-07",
+  "status": "passed",
+  "validator_ok": true,
+  "tests": {
+    "original_spine": 27,
+    "batch_two": 20,
+    "batch_three": 62,
+    "batch_four": 73,
+    "batch_five": 103,
+    "batch_six": 164,
+    "batch_seven": 106,
+    "total": 555,
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "batch_seven_duration_seconds": 36.584,
+    "batch_seven_adversarial_cases": 88,
+    "batch_seven_supporting_checks": 18
+  },
+  "parent_snapshots": {
+    "checks": [
+      {
+        "version": "spine.v0.1.0",
+        "checkedFiles": 9,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-02.2026-10-05",
+        "checkedFiles": 14,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-03.2026-10-05",
+        "checkedFiles": 12,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-04.2026-10-05",
+        "checkedFiles": 12,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-05.2026-10-05",
+        "checkedFiles": 13,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-06.2026-10-05",
+        "checkedFiles": 14,
+        "all_ok": true
+      }
+    ],
+    "total_recorded_files": 74,
+    "all_recorded_hashes_unchanged": true
+  },
+  "canonical_hashes_unchanged": true,
+  "canonical_files_checked": 5,
+  "local_schema_byte_identical": true,
+  "commonwealth_index_byte_identical": true,
+  "historical_jurisdiction_sample_byte_identical": true,
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "outreach_performed": false,
+  "mcp_deployed": false,
+  "counts": {
+    "positions": 315,
+    "identifiable_positions": 285,
+    "position_pools": 30,
+    "role_templates": 211,
+    "institutional_contexts": 159,
+    "sources": 270,
+    "added_positions": 39,
+    "added_bodies": 31,
+    "added_sources": 65,
+    "selected_category_rows": 32,
+    "sampled_category_rows": 31,
+    "deferred_category_rows": 1,
+    "sources_by_access": {
+      "html_read": 217,
+      "discovery_only": 11,
+      "unavailable": 39,
+      "pdf_read": 3
+    },
+    "added_positions_by_jurisdiction": {
+      "NSW": 4,
+      "VIC": 5,
+      "QLD": 4,
+      "WA": 7,
+      "SA": 7,
+      "TAS": 5,
+      "ACT": 4,
+      "NT": 3
+    }
+  },
+  "coverage_status_counts": {
+    "sampled": 58,
+    "route_only": 8,
+    "not_surveyed": 150
+  },
+  "review": {
+    "type": "assistant_checks_not_human_approval",
+    "result": "No blocking data-integration defect found. Independent research and row-by-row integration checks retained shared-office and identity-transition caveats; all additions remain provisional and unreviewed.",
+    "scope": [
+      "39 new position descriptions, 31 new institutional contexts and 65 source observations project exactly from three research files.",
+      "32 selected category rows are distinguished from an agency universe: 31 sampled and one deferred NT ombudsman interpretation with no new standalone context or position.",
+      "ACT shared Commonwealth/ACT arrangement and the single NT Integrity and Ethics Commissioner description independently re-read against official pages.",
+      "All 276 inherited records, 128 inherited contexts, 205 inherited sources, taxonomy and catalogue metadata preserved. Only eight state/territory oversight coverage cells extended.",
+      "Actual immutable parent-six bundle and three PDF inspection receipts validate before the combined legacy compatibility check. No new PDF evidence used.",
+      "Full batch-seven validator and 106 tests pass; all 449 prior tests pass. Eight additional independent in-memory QA probes behaved as expected.",
+      "All 74 prior recorded file hashes and five canonical protected-file hashes unchanged.",
+      "Markdown reports match 39 position rows, 32 selection rows and 65 source rows including URLs, locators and limitations. Reports and area overview read back."
+    ],
+    "caveats": [
+      "This is not P or coworker approval, a legal-currentness audit, an exhaustive office census or an assessment of occupancy.",
+      "NT combined-office legal continuity remains unresolved; defer separate legacy offices without asserting abolition or merger.",
+      "Some office labels rely on dated announcements or older HTML. Multiple official URLs need not be independent evidence.",
+      "SA/NT organisational-chart deferrals and six unresolved SA descriptions from batch six remain open and unchanged.",
+      "PDF receipts remain inherited parent dependencies. No PDF visuals or downloaded source-byte hashes were re-inspected in this batch; stored receipts are not a permanent source archive.",
+      "Offline tests assess stored evidence accounting and invariants, not live source truth.",
+      "Markdown layout was not rendered for visual QA."
+    ],
+    "test_development_note": "The initial run exposed one test-only phrase mismatch in the ACT caveat assertion. The assertion was corrected to the unchanged documented wording; the complete final 106-test run passed."
+  },
+  "inherited_provenance": {
+    "pdf_sources": 3,
+    "actual_parent_bundle_validated": true,
+    "pdf_receipts_validated": true,
+    "new_pdf_sources": 0,
+    "new_html_read_sources": 46,
+    "new_unavailable_sources": 19,
+    "compatibility_projection_persisted": false
+  },
+  "readable_register_checks": {
+    "new_position_rows": 39,
+    "institution_selection_rows": 32,
+    "new_source_rows": 65,
+    "all_references_match": true,
+    "markdown_read_back": true,
+    "rendered_layout_verified": false
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/Institution_research_ledger.md",
+      "sha256": "7d65ba63e7a6aa7eff440067e62f3364d8be2b864f7c0b7575df31c1c21a59ff"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/Position_register.md",
+      "sha256": "27619cdc9618bc023fe2b8c82f8a96c5b8df7300638869a2ba96a127f05ca768"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/README.md",
+      "sha256": "49dc9e6be395bc4b8ea0746f85e3dda105cea659cf4983c10671bffe463f9912"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/Sources_and_gaps.md",
+      "sha256": "0fdcf57d473384984afe52593255c0dbf463465ea5411cdae85382e89be67ede"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/batch-manifest.json",
+      "sha256": "e89ec52d039911c15ef185823af256fda422283c0160b8b402f9b44ff07a9abc"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/body-universe.json",
+      "sha256": "17198bce2d3090ee9caa192f0bf60a2a9ce18e8ae726a176103e1b4d160a7392"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/catalog.json",
+      "sha256": "c0de2c37e2dbe133a02a981c47a74f9c9609b727980b729978ced3907056a7c7"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/integrity-sample.json",
+      "sha256": "76427afd1ae72b5a2b209bd3a88837cfd88506f369dc8ce6cfd3b3c3f67886a7"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/jurisdiction-sample.json",
+      "sha256": "a5e6fb52457992c3d76d950d2b8fa89c28acf0a54c2e1106029e581b4cc58250"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/research-east.json",
+      "sha256": "3732260a5c3b367268c403fce74f6ccedc62f44f9805e629b834daf1c35783ee"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/research-south.json",
+      "sha256": "a1bbf43db622c6e113fa5c402438314d211f74079ff8fe685205c286983657b4"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/research-territories.json",
+      "sha256": "b5e488db00223bc195d89845d0cfe407d77d379350a898a05daf24f29a6efd89"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/schema.json",
+      "sha256": "64898b6056d2afa21747e5f67d613bd2547510085191cf46190f4480f38c2ced"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/test_batch.py",
+      "sha256": "4c7e2f40e1f1be6030b0ae41c22092c47f95f546f294ed365ad35a88619cce6a"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-07.2026-10-05/validate_batch.py",
+      "sha256": "f5d356ee416eae94f2f6eafab294dc244553b3cdee829905f36b1037306ea3e9"
+    }
+  ]
+}

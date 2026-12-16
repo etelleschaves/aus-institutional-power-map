@@ -1,0 +1,111 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11"
+  ],
+  "bounded_question": "What official historical Act/Rules editions can be independently verified for the Crown case, separating conduct and penalty dates from later law?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/austrac-crown-proposal-order-payment.2026-11-04/findings.json",
+    "sha256": "80af7c56785c638e32958b3b889e1243b9d77c98cd4007a6435ce5dd4e0c6135"
+  },
+  "rows": [
+    {
+      "id": "CH1",
+      "finding": "Act compilation48 is independently readable for its20December2018\u201331January2020 metadata window.",
+      "anchor_ids": [
+        "edition",
+        "compilation"
+      ],
+      "qualification": "Compilation date, registration and title-level In force badge differ. No full conduct-period or judgment-date edition chain established.",
+      "claim_type": "primary_historical_edition_observation"
+    },
+    {
+      "id": "CH2",
+      "finding": "In that edition, ss36 and81 establish civil monitoring and programme duties.",
+      "anchor_ids": [
+        "monitoring",
+        "programme-duty"
+      ],
+      "qualification": "Retain statutory qualifications/exemptions. No independent determination of all Crown conduct, all service coverage or later unchanged law.",
+      "claim_type": "primary_historical_text_observation"
+    },
+    {
+      "id": "CH3",
+      "finding": "Sections83\u201385 distinguish standard/joint written programmes, PartsA/B and Rules requirements;83(2) excludes the programme itself from legislative-instrument status.",
+      "anchor_ids": [
+        "programme-form"
+      ],
+      "qualification": "The enabling Act, legislative Rules and entity programme are different objects. Actual programme/Rules compliance is not independently verified.",
+      "claim_type": "primary_historical_text_observation"
+    },
+    {
+      "id": "CH4",
+      "finding": "Sections175\u2013176 distinguish Court penalty/debt powers from CEO application, preserving DPP saving.",
+      "anchor_ids": [
+        "penalty",
+        "applicant"
+      ],
+      "qualification": "Version-bound powers/factors/caps and same-conduct limitation; no actual delegation,2023law verification, automatic payment or remedy completion. No penalty-unit dollar conversion or maximum multiplication.",
+      "claim_type": "primary_historical_text_observation"
+    },
+    {
+      "id": "CH5",
+      "finding": "Rules compilation68 metadata is dated16June2022, after the inherited1March2022conduct endpoint.",
+      "anchor_ids": [
+        "late-rules"
+      ],
+      "qualification": "Not used retroactively. No chapters4,8,9,15 read; original2007commencement is not proof of unchanged later chapters. Differing title/download labels remain unresolved.",
+      "claim_type": "analyst_temporal_and_text_limit"
+    },
+    {
+      "id": "CH6",
+      "finding": "Four primary targets were tool-unavailable; one Court refresh was inadvertently duplicated.",
+      "anchor_ids": [
+        "unavailable"
+      ],
+      "qualification": "Five technical failed attempts, no HTTP status/denial or source body. No fresh judgment access claimed; earlier verified Court packet stays unchanged. All four now stopped, no more requests.",
+      "claim_type": "analyst_access_coverage_limit"
+    },
+    {
+      "id": "CH7",
+      "finding": "Recommendation: accept only the verified intermediate-edition observations; leave the full historical Act/Rules chain unresolved.",
+      "anchor_ids": [
+        "edition",
+        "compilation",
+        "late-rules",
+        "unavailable"
+      ],
+      "qualification": "Mode2 assistant research decision, not user/independent review, policy adoption or application. Do not fill gaps with later law or infer payment/completed remediation. Further work needs a genuinely new permissible historical source lead.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "temporal_scope": {
+    "observed_on": "2026-11-04",
+    "verified_Act_compilation": "C2019C00011",
+    "compilation_number": 48,
+    "compilation_date": "2018-12-20",
+    "metadata_effective_end": "2020-01-31",
+    "registered": "2019-01-07",
+    "inherited_conduct_start": "2016-03-01",
+    "inherited_conduct_end": "2022-03-01",
+    "inherited_order_date": "2023-07-11",
+    "Rules_metadata_version": "F2022C00715",
+    "Rules_metadata_date": "2022-06-16",
+    "full_historical_Act_Rules_chain_verified": false,
+    "judgment_date_law_verified": false,
+    "operative_Rules_chapters_read": false
+  },
+  "stage_boundaries": {
+    "canonical_identity_admitted": false,
+    "actual_delegation_verified": false,
+    "full_conduct_or_penalty_date_edition_chain_verified": false,
+    "actual_payment_or_full_settlement_verified": false,
+    "completed_remediation_or_causal_outcomes_verified": false,
+    "fresh_judgment_body_read": false
+  }
+}

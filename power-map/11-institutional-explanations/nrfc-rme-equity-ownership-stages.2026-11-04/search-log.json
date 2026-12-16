@@ -1,0 +1,88 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "National Reconstruction Fund first investment Russell Mineral Equipment 40 million ownership",
+      "domains": [
+        "nrfc.gov.au"
+      ]
+    },
+    {
+      "q": "National Reconstruction Fund Russell Mineral Equipment 40 million first investment November 2024"
+    },
+    {
+      "q": "National Reconstruction Fund Russell Mineral Equipment equity Bradken completion"
+    }
+  ],
+  "query_calls": 2,
+  "unique_opened_primary_targets": 4,
+  "guarded_source_operations": 5,
+  "substantive_source_records_read": 4,
+  "original_transaction_or_governance_instruments_read": 0,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nt-shiplift-access-operator-instrument-search.2026-11-04/next-step.json",
+      "sha256": "4101a522d99b01e9146c9c48bc880187a1538556b7e5848283511789d8953171"
+    },
+    "stops_checked": 81,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open independently published primary financier, department or investee transaction account",
+        "url": "https://www.nrf.gov.au/news-and-media-releases/national-reconstruction-fund-corporation-announces-first-investments",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      },
+      {
+        "operation": "open independently published primary financier, department or investee transaction account",
+        "url": "https://www.industry.gov.au/news/national-reconstruction-fund-corporation-invests-40-million-manufacturing",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      },
+      {
+        "operation": "open independently published primary financier, department or investee transaction account",
+        "url": "https://www.rmeglobal.com/resources/rme-welcomes-novo-tellus/",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      },
+      {
+        "operation": "open independently published primary financier, department or investee transaction account",
+        "url": "https://www.nrf.gov.au/our-investments/russell-mineral-equipment",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      },
+      {
+        "operation": "read substantive department announcement and explicit equity classification/date below navigation",
+        "url": "https://www.industry.gov.au/news/national-reconstruction-fund-corporation-invests-40-million-manufacturing",
+        "preflight_passed": true,
+        "stops_at_preflight": 81
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Three query strings in two calls. Initial domain-filtered query returned no results; this was not a failed source request or domain denial. A broader query identified the actual financier site. Four explicit primary URLs and five preflighted operations, including focused reading of the successful Department page below navigation. All four were readable.",
+  "not_opened": [
+    "All81 inherited stops/two aliases/ABCB restriction remain untouched; no stopped DLI recovery.",
+    "Search-only commercial databases, news media, investor social posts, RME2025 third-party republication and NRFC news index were not inspected or used as substantive evidence.",
+    "No original share/subscription/sale/partnership agreement, corporate register, private fund data, official historical Act/Mandate or project-specific legal delegation obtained.",
+    "The NRFC investment image was not separately inspected; no bytes/hash/archive/download, visual review, private portal, contact/subscription, upload/publication or excluded RSL artifact/validator access."
+  ],
+  "result": "Nine qualified research findings distinguish equity and commitment scope, attributed transaction milestones, ownership/governance and outcomes. No failed request or new stop."
+}

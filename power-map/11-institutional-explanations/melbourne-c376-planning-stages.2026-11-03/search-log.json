@@ -1,0 +1,75 @@
+{
+  "recorded_on": "2026-11-03",
+  "selection_basis": "Original handover housing/planning and state/local operational mechanism priorities. Scoped local README/next-step search in housing/planning and institutional-explanations found no C376 case; not a whole-project absence assertion. Waterloo remains held.",
+  "query_requests": [
+    {
+      "query": "site.planning.vic.gov.au \"C376melb\" approved gazetted",
+      "domain_filter": [
+        "planning.vic.gov.au"
+      ]
+    },
+    {
+      "query": "site.melbourne.vic.gov.au \"C376\" amendment approved Minister",
+      "domain_filter": [
+        "melbourne.vic.gov.au"
+      ]
+    },
+    {
+      "query": "site.melbourne.vic.gov.au \"29 July 2025\" \"minutes\" \"C376\"",
+      "domain_filter": [
+        "melbourne.vic.gov.au"
+      ]
+    }
+  ],
+  "coverage": "Feasibility queries, Council announcement/overview, report intro and selected report searches, meeting-page attempt and linked adopted-package attempt. No exhaustive gazette, Ministerial-register, current-status or implementation search.",
+  "meeting_denial": {
+    "target": "https://www.melbourne.vic.gov.au/meeting/council-meeting-29-july-2025",
+    "reason": "HTTP 403 Forbidden",
+    "retried": false
+  },
+  "adopted_package_web_failure": {
+    "target": "https://participate.melbourne.vic.gov.au/download_file/view/18991/2318",
+    "reason": "Web reader HTTP 400: content length too large (18987050 bytes)",
+    "subsequent_byte_request_basis": "Independent normal download to handle reader size limit; no access denial was known for this target then. It returned 403 and stopped."
+  },
+  "failed_downloads": [
+    {
+      "url": "https://participate.melbourne.vic.gov.au/download_file/view/17851/2318",
+      "started_at": "2026-11-03T08:34:24.670648+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "completed_at": "2026-11-03T08:34:25.693858+00:00"
+    },
+    {
+      "url": "https://participate.melbourne.vic.gov.au/download_file/view/18991/2318",
+      "started_at": "2026-11-03T08:34:25.694939+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "completed_at": "2026-11-03T08:34:25.890038+00:00"
+    },
+    {
+      "url": "https://participate.melbourne.vic.gov.au/amendment-c376/amendment-c376-adopted",
+      "started_at": "2026-11-03T08:34:25.891039+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "completed_at": "2026-11-03T08:34:26.090947+00:00"
+    },
+    {
+      "url": "https://participate.melbourne.vic.gov.au/amendment-c376/amendment-overview",
+      "started_at": "2026-11-03T08:34:26.091895+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "completed_at": "2026-11-03T08:34:26.291159+00:00"
+    }
+  ],
+  "successful_downloads": 0,
+  "download_retries": 0,
+  "same_batch_read_disclosure": "A previously planned panel web-text read returned in the same tool batch that surfaced the four download 403 results. Those results had not yet been seen by the assistant when the batch was issued. No further source request followed after the denials were observed; the additional selected text is not used as a separate accepted finding.",
+  "new_access_denials": [
+    "https://www.melbourne.vic.gov.au/meeting/council-meeting-29-july-2025",
+    "https://participate.melbourne.vic.gov.au/download_file/view/17851/2318",
+    "https://participate.melbourne.vic.gov.au/download_file/view/18991/2318",
+    "https://participate.melbourne.vic.gov.au/amendment-c376/amendment-c376-adopted",
+    "https://participate.melbourne.vic.gov.au/amendment-c376/amendment-overview"
+  ],
+  "prior_held_chains_reopened": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

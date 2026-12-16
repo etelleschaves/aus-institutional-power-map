@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:31:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission relationship review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-10910cb1dcb35c50bff3e794cd18574e",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "19e8b64e495366a06c9294f2a070b2748c92c6685f3381d4ab1a718107ca1d91",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "SUBMITS_TO",
+      "qualifiers": {
+        "document": "public submission"
+      },
+      "queue_item_id": "rev-3da30fdd8c195bd3879bbf6a74a4d3a4",
+      "rationale": "Create the declared official institutional submission source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-3654c8b0140f55b0bcf101c6f1c76e5c",
+      "source_external_key": "relationship:riaa:submits-to:c2026-763205",
+      "source_record_id": "srec-b15b0caad4935cafaaa1c09d29bd13fd",
+      "subject_id": "ent-7d3553f2a9a05615b3f98244c42b123d"
+    }
+  ],
+  "generated_at": "2026-09-16T18:31:00Z",
+  "ingest_run_id": "run-dc35ac98c0285151a4fd958d9b7d09a7",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "riaa-performance-test-submission-2026",
+  "status": "approved"
+}

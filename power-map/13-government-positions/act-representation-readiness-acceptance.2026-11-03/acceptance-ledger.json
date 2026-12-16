@@ -1,0 +1,423 @@
+{
+  "document_type": "accepted_act_g1_representation_readiness_ledger",
+  "recorded_on": "2026-11-03",
+  "status": "accepted_research_only_not_applied",
+  "approval_actor": "assistant_acting_under_delegated_authority",
+  "authority_ref": {
+    "path": "power-map/00-governance/delegated-research-auto-approval.2026-11-03.json",
+    "sha256": "8cbddf319b47788b9d2c8956fea2ee32a94a5c8a817fbb6c7aa15ed542972ec4"
+  },
+  "rows": [
+    {
+      "decision_id": "ACT-G1-P1",
+      "status": "accepted_bounded_research",
+      "approval_actor": "assistant_acting_under_delegated_authority",
+      "user_reviewed_this_finding": false,
+      "independent_review": false,
+      "recorded_on": "2026-11-03",
+      "accepted_scope": "Retain Chief Magistrate and Chief Coroner as distinct linked research descriptions under the accepted concurrent-capacity finding; leave their canonical entity identities and representation unresolved, without a merge, alias or succession inference.",
+      "decision_rationale": "Accept the bounded research-layer disposition: it preserves ACT1 and explicitly leaves canonical identity and office-count adjudication open. Existing protocol and predicate checks support the restraint.",
+      "study_ref": {
+        "path": "power-map/13-government-positions/act-representation-readiness.2026-11-03/findings.json",
+        "sha256": "158cc1e49e11f7dfcadb9fe3e3d7ebed7da2f2c3d7c49a095572fafa34ee7415",
+        "pointer": "/proposals/0"
+      },
+      "accepted_proposal_snapshot": {
+        "id": "ACT-G1-P1",
+        "statement": "Retain Chief Magistrate and Chief Coroner as distinct linked research descriptions under the accepted concurrent-capacity finding; leave their canonical entity identities and representation unresolved, without a merge, alias or succession inference.",
+        "observation_ids": [
+          "O1",
+          "O2",
+          "O3",
+          "O4"
+        ],
+        "rationale": "The statutory link explains co-held functions without determining how many canonical office entities or independently staffed posts should exist. Office is conceptually compatible, but compatibility is not an identity adjudication.",
+        "alternatives": [
+          "One canonical office plus a separately described coronial capacity may be considered in a future design; an alias alone would lose the distinct statutory function.",
+          "Two office entities with an explicit rule might preserve both descriptions, but the rule has no faithful frozen predicate and endpoints are not reconciled."
+        ],
+        "gap_ids": [
+          "G1-I",
+          "G1-R",
+          "G1-T"
+        ],
+        "record_kind": "analyst_research_recommendation",
+        "canonical_assertion_type": null,
+        "review_status": "proposed",
+        "accepted": false,
+        "applied": false
+      },
+      "supporting_observations_snapshot": [
+        {
+          "id": "O1",
+          "record_kind": "accepted_research",
+          "statement": "ACT1 and ACT2 accept distinct concurrent-capacity descriptions; they do not accept canonical identity, classification changes, holders or operative intervals.",
+          "source_ids": [
+            "G1-S1"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O2",
+          "record_kind": "local_file_observation",
+          "statement": "All four catalogue descriptions are provisional and unreviewed, with null canonical IDs, validity and capacity. Chief roles are office-labelled; both registrar descriptions are organisational_job-labelled.",
+          "source_ids": [
+            "G1-S3"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O3",
+          "record_kind": "local_contract_observation",
+          "statement": "The research protocol includes concurrent_capacity and separates office, job, capacity, appointment and person; names and body context do not establish identity or authority.",
+          "source_ids": [
+            "G1-S4",
+            "G1-S5"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O4",
+          "record_kind": "local_contract_observation",
+          "statement": "The canonical glossary permits persistent statutory positions as office entities. Capacity is not a top-level entity type or a dedicated relationship predicate in the frozen vocabulary.",
+          "source_ids": [
+            "G1-S6",
+            "G1-S7",
+            "G1-S16"
+          ],
+          "canonical_assertion_type": null
+        }
+      ],
+      "retained_gap_snapshot": [
+        {
+          "id": "G1-I",
+          "question": "Which canonical identities, if any, should represent the underlying offices and coronial capacities?",
+          "next_step": "Only in a separately scoped reconciliation review: resolve candidate endpoints and conflicts using the applicable identifier policy; no name-based match or extension of another pilot exception."
+        },
+        {
+          "id": "G1-R",
+          "question": "Is machine-queryable automatic capacity linkage needed, and in which layer?",
+          "next_step": "If requested, compare a bounded research sidecar contract with canonical representation options; specify semantics, consumers and release gates separately. Existing ledgers suffice for current preservation."
+        },
+        {
+          "id": "G1-T",
+          "question": "What claim-specific time scope is supported for any future representation?",
+          "next_step": "Preserve null establishment/tenure dates. A selected law edition may support a bounded rule reading, not the entire lifecycle; choose the intended time claim before seeking evidence."
+        }
+      ],
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "schema_change_approved": false
+    },
+    {
+      "decision_id": "ACT-G1-P2",
+      "status": "accepted_bounded_research",
+      "approval_actor": "assistant_acting_under_delegated_authority",
+      "user_reviewed_this_finding": false,
+      "independent_review": false,
+      "recorded_on": "2026-11-03",
+      "accepted_scope": "Treat the Magistrates Court registrar as a statutory-office candidate and the coronial registrar as its distinct statutory capacity for representation review; reassess the two organisational_job labels separately without recoding either catalogue row.",
+      "decision_rationale": "Accept statutory-office candidate status for representation review only: accepted ACT2 supplies the appointment and capacity basis. The candidate wording preserves employment, classification and identity uncertainty without recoding.",
+      "study_ref": {
+        "path": "power-map/13-government-positions/act-representation-readiness.2026-11-03/findings.json",
+        "sha256": "158cc1e49e11f7dfcadb9fe3e3d7ebed7da2f2c3d7c49a095572fafa34ee7415",
+        "pointer": "/proposals/1"
+      },
+      "accepted_proposal_snapshot": {
+        "id": "ACT-G1-P2",
+        "statement": "Treat the Magistrates Court registrar as a statutory-office candidate and the coronial registrar as its distinct statutory capacity for representation review; reassess the two organisational_job labels separately without recoding either catalogue row.",
+        "observation_ids": [
+          "O1",
+          "O2",
+          "O3",
+          "O4"
+        ],
+        "rationale": "Accepted ACT2 cites the s9(1) appointment basis and s11(1) capacity link. This supports a statutory-position reading under the glossary, but does not settle employment structure, independent staffing, canonical identity or the coronial representation.",
+        "alternatives": [
+          "Retain organisational_job as the complete explanation: preserves the old label but omits the accepted statutory basis.",
+          "Classify both automatically as separate canonical offices: conflates source descriptions and automatic capacity with canonical identity and independent posts."
+        ],
+        "gap_ids": [
+          "G1-C",
+          "G1-I",
+          "G1-R",
+          "G1-T"
+        ],
+        "record_kind": "analyst_research_recommendation",
+        "canonical_assertion_type": null,
+        "review_status": "proposed",
+        "accepted": false,
+        "applied": false
+      },
+      "supporting_observations_snapshot": [
+        {
+          "id": "O1",
+          "record_kind": "accepted_research",
+          "statement": "ACT1 and ACT2 accept distinct concurrent-capacity descriptions; they do not accept canonical identity, classification changes, holders or operative intervals.",
+          "source_ids": [
+            "G1-S1"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O2",
+          "record_kind": "local_file_observation",
+          "statement": "All four catalogue descriptions are provisional and unreviewed, with null canonical IDs, validity and capacity. Chief roles are office-labelled; both registrar descriptions are organisational_job-labelled.",
+          "source_ids": [
+            "G1-S3"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O3",
+          "record_kind": "local_contract_observation",
+          "statement": "The research protocol includes concurrent_capacity and separates office, job, capacity, appointment and person; names and body context do not establish identity or authority.",
+          "source_ids": [
+            "G1-S4",
+            "G1-S5"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O4",
+          "record_kind": "local_contract_observation",
+          "statement": "The canonical glossary permits persistent statutory positions as office entities. Capacity is not a top-level entity type or a dedicated relationship predicate in the frozen vocabulary.",
+          "source_ids": [
+            "G1-S6",
+            "G1-S7",
+            "G1-S16"
+          ],
+          "canonical_assertion_type": null
+        }
+      ],
+      "retained_gap_snapshot": [
+        {
+          "id": "G1-I",
+          "question": "Which canonical identities, if any, should represent the underlying offices and coronial capacities?",
+          "next_step": "Only in a separately scoped reconciliation review: resolve candidate endpoints and conflicts using the applicable identifier policy; no name-based match or extension of another pilot exception."
+        },
+        {
+          "id": "G1-C",
+          "question": "How should the underlying registrar office, potential employment job and coronial capacity be classified separately?",
+          "next_step": "Research acceptance of a statutory-office candidate is not a row recode; any catalogue disposition needs its own exact review."
+        },
+        {
+          "id": "G1-R",
+          "question": "Is machine-queryable automatic capacity linkage needed, and in which layer?",
+          "next_step": "If requested, compare a bounded research sidecar contract with canonical representation options; specify semantics, consumers and release gates separately. Existing ledgers suffice for current preservation."
+        },
+        {
+          "id": "G1-T",
+          "question": "What claim-specific time scope is supported for any future representation?",
+          "next_step": "Preserve null establishment/tenure dates. A selected law edition may support a bounded rule reading, not the entire lifecycle; choose the intended time claim before seeking evidence."
+        }
+      ],
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "schema_change_approved": false
+    },
+    {
+      "decision_id": "ACT-G1-P3",
+      "status": "accepted_bounded_research",
+      "approval_actor": "assistant_acting_under_delegated_authority",
+      "user_reviewed_this_finding": false,
+      "independent_review": false,
+      "recorded_on": "2026-11-03",
+      "accepted_scope": "Keep the accepted capacity links in the existing research ledgers and mark canonical linkage as not ready under the frozen model; consider a separate representation design only if a machine-queryable capacity rule is required.",
+      "decision_rationale": "Accept retaining the ledgers and deferring canonical linkage: the complete predicate inventory and schema probes support the model limitation. This does not approve a new schema or declare that all future admission is impossible.",
+      "study_ref": {
+        "path": "power-map/13-government-positions/act-representation-readiness.2026-11-03/findings.json",
+        "sha256": "158cc1e49e11f7dfcadb9fe3e3d7ebed7da2f2c3d7c49a095572fafa34ee7415",
+        "pointer": "/proposals/2"
+      },
+      "accepted_proposal_snapshot": {
+        "id": "ACT-G1-P3",
+        "statement": "Keep the accepted capacity links in the existing research ledgers and mark canonical linkage as not ready under the frozen model; consider a separate representation design only if a machine-queryable capacity rule is required.",
+        "observation_ids": [
+          "O3",
+          "O4",
+          "O5",
+          "O6",
+          "O7",
+          "O8",
+          "O9",
+          "O10"
+        ],
+        "rationale": "The ledgers already preserve acceptance without altering catalogue contracts. No reviewed predicate expresses automatic co-holding. Free-text notes, qualifiers and permissive subtype strings do not create governed semantics. No new schema is needed merely to preserve these findings.",
+        "alternatives": [
+          "Reuse APPOINTS, HOLDS_OFFICE or SUCCEEDS: fails meaning, endpoint types or evidence requirements.",
+          "Put accepted research into the frozen unreviewed-hypothesis schema: misstates acceptance status.",
+          "Extend a schema/predicate or reuse the joint-arrangement prototype automatically: those are separate design and release decisions, not an ACT research acceptance."
+        ],
+        "gap_ids": [
+          "G1-R",
+          "G1-I",
+          "G1-T"
+        ],
+        "record_kind": "analyst_research_recommendation",
+        "canonical_assertion_type": null,
+        "review_status": "proposed",
+        "accepted": false,
+        "applied": false
+      },
+      "supporting_observations_snapshot": [
+        {
+          "id": "O3",
+          "record_kind": "local_contract_observation",
+          "statement": "The research protocol includes concurrent_capacity and separates office, job, capacity, appointment and person; names and body context do not establish identity or authority.",
+          "source_ids": [
+            "G1-S4",
+            "G1-S5"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O4",
+          "record_kind": "local_contract_observation",
+          "statement": "The canonical glossary permits persistent statutory positions as office entities. Capacity is not a top-level entity type or a dedicated relationship predicate in the frozen vocabulary.",
+          "source_ids": [
+            "G1-S6",
+            "G1-S7",
+            "G1-S16"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O5",
+          "record_kind": "local_contract_observation",
+          "statement": "The catalogue schema requires null capacity and offers only office, organisational_job or aggregate position forms; it has no statutory_capacity form.",
+          "source_ids": [
+            "G1-S10",
+            "G1-S11"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O6",
+          "record_kind": "local_contract_observation",
+          "statement": "The existing concurrent-capacity hypothesis schema fixes review state to unreviewed and identity outcome to null. It is not an accepted-research ledger contract.",
+          "source_ids": [
+            "G1-S12",
+            "G1-S13"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O7",
+          "record_kind": "local_contract_observation",
+          "statement": "Canonical entity and relationship schemas allow null validity dates. Technical permissiveness does not prove identity, date scope or a valid predicate.",
+          "source_ids": [
+            "G1-S8",
+            "G1-S9",
+            "G1-S4"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O8",
+          "record_kind": "local_contract_observation",
+          "statement": "The baseline relationship workflow requires independently resolved canonical endpoints with trustworthy external identifiers. The reviewed-endpoint exception is limited to its named appointments pilot.",
+          "source_ids": [
+            "G1-S5",
+            "G1-S15",
+            "G1-S17"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O9",
+          "record_kind": "accepted_research",
+          "statement": "ACT3 and ACT-G2 preserve conditional appointment rules without observed exercise. The frozen APPOINTS meaning includes both authority and exercise.",
+          "source_ids": [
+            "G1-S1",
+            "G1-S2",
+            "G1-S7"
+          ],
+          "canonical_assertion_type": null
+        },
+        {
+          "id": "O10",
+          "record_kind": "local_contract_observation",
+          "statement": "Joint-arrangement sidecar approval covers its bounded examples, not automatic admission of ACT court capacities.",
+          "source_ids": [
+            "G1-S14"
+          ],
+          "canonical_assertion_type": null
+        }
+      ],
+      "retained_gap_snapshot": [
+        {
+          "id": "G1-I",
+          "question": "Which canonical identities, if any, should represent the underlying offices and coronial capacities?",
+          "next_step": "Only in a separately scoped reconciliation review: resolve candidate endpoints and conflicts using the applicable identifier policy; no name-based match or extension of another pilot exception."
+        },
+        {
+          "id": "G1-R",
+          "question": "Is machine-queryable automatic capacity linkage needed, and in which layer?",
+          "next_step": "If requested, compare a bounded research sidecar contract with canonical representation options; specify semantics, consumers and release gates separately. Existing ledgers suffice for current preservation."
+        },
+        {
+          "id": "G1-T",
+          "question": "What claim-specific time scope is supported for any future representation?",
+          "next_step": "Preserve null establishment/tenure dates. A selected law edition may support a bounded rule reading, not the entire lifecycle; choose the intended time claim before seeking evidence."
+        }
+      ],
+      "catalogue_applied": false,
+      "canonical_applied": false,
+      "schema_change_approved": false
+    }
+  ],
+  "retained_global_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "all_remaining_gaps_snapshot": [
+    {
+      "id": "G1-I",
+      "question": "Which canonical identities, if any, should represent the underlying offices and coronial capacities?",
+      "next_step": "Only in a separately scoped reconciliation review: resolve candidate endpoints and conflicts using the applicable identifier policy; no name-based match or extension of another pilot exception."
+    },
+    {
+      "id": "G1-C",
+      "question": "How should the underlying registrar office, potential employment job and coronial capacity be classified separately?",
+      "next_step": "Research acceptance of a statutory-office candidate is not a row recode; any catalogue disposition needs its own exact review."
+    },
+    {
+      "id": "G1-R",
+      "question": "Is machine-queryable automatic capacity linkage needed, and in which layer?",
+      "next_step": "If requested, compare a bounded research sidecar contract with canonical representation options; specify semantics, consumers and release gates separately. Existing ledgers suffice for current preservation."
+    },
+    {
+      "id": "G1-T",
+      "question": "What claim-specific time scope is supported for any future representation?",
+      "next_step": "Preserve null establishment/tenure dates. A selected law edition may support a bounded rule reading, not the entire lifecycle; choose the intended time claim before seeking evidence."
+    },
+    {
+      "id": "ACT-G2",
+      "status": "accepted_bounded_rules_with_residual_actor_and_event_specific_gaps",
+      "question": "Directions, stronger actor interpretation, dated instrument compliance and historical publication status remain unresolved."
+    },
+    {
+      "id": "ACT-G3",
+      "status": "unchanged_open",
+      "question": "Actual exercise remains unproved; no new lead or repeat search.",
+      "reopen_trigger": "New public-record lead only."
+    },
+    {
+      "id": "ACT-G4",
+      "status": "durable_archive_open",
+      "question": "Selected visual reviews remain completed; temporary source PDFs are not durable governed archives."
+    }
+  ],
+  "historical_status_note": "The prepared study and copied proposal snapshots retain accepted:false and proposed flags. This ledger records the later delegated decision. No individual user review is asserted.",
+  "next_bounded_action": "Assess durable archival readiness of the already reviewed ACT source PDFs against the source-snapshot policy, without expanding the legal/exercise search or designing a new schema. This is a suggested follow-on, not work completed here."
+}

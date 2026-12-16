@@ -1,0 +1,46 @@
+{
+  "application_package_version": "0.1.0",
+  "canonical_write_performed": false,
+  "deployment": {
+    "access": "owner_private",
+    "deployed_at": "2026-09-26T21:20:09Z",
+    "route": "https://example.invalid/procurement",
+    "status": "succeeded"
+  },
+  "files": [
+    {
+      "path": "power-map/08-procurement-consulting/review/outputs/procurement-landscape-v0.1.0/Procurement_Landscape_v0.1.0_coworker_review_brief.2026-09-26.md",
+      "role": "coworker_review_brief",
+      "sha256": "b1aa9da5b3eafce1d7d277e0af55b2d859d17a7dfc11a530c44d55f60de24679"
+    },
+    {
+      "path": "power-map/07-obsidian/generated/applications/commonwealth-procurement-landscape.md",
+      "role": "obsidian_application_view",
+      "sha256": "be96707fa8e887f2a2022c3b44a0014902ee3761772938b8c33da9f9d876b856"
+    },
+    {
+      "path": "power-map/system/src/power_map/obsidian_export.py",
+      "role": "obsidian_exporter",
+      "sha256": "98d85fd4018e8e655ee51412e3d5c2a4147fa60cb55519e3e2aacab7edc66786"
+    },
+    {
+      "path": "power-map/apps/reform-position-explorer/app/procurement/page.tsx",
+      "role": "procurement_explorer_route",
+      "sha256": "d2f36bd5f9e642a0e2cdaabfed934f8d493a5a87b5c9357ec7b09a1871444553"
+    },
+    {
+      "path": "power-map/apps/reform-position-explorer/app/procurement/procurement-data.json",
+      "role": "application_projection",
+      "sha256": "875ec056f62e62924c15d0a875ac1b6b2052d8154bcce87da3b38fa2f1832d37"
+    },
+    {
+      "path": "power-map/apps/reform-position-explorer/scripts/build-procurement-data.mjs",
+      "role": "application_projection_builder",
+      "sha256": "279243a5b1c0d3b5aa126687f098feae700b4128f5ae88e32f8b8f79603fa1f4"
+    }
+  ],
+  "frozen_read_model_sha256": "de3e405d054424d70497c3f93fcbd0e0dfb58844e3a23b6403b9f07e9930ec3e",
+  "generated_at": "2026-09-26T21:21:22Z",
+  "mcp_deployment_performed": false,
+  "site_source_commit": "7460cb76c0cc9e381bf38aac7aec14bb480bcc65"
+}

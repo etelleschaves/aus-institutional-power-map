@@ -1,0 +1,1258 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:maw-aus:joint-arrangement-research-prototype:0.1.0",
+  "title": "Joint arrangement research sidecar — bounded local prototype",
+  "description": "An independent typed research contract, not a revision of the government-position spine. Closed fields enforce unknown identities, no assignments and no admissions. Semantic validation additionally binds the approved frozen fixtures and all joins.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "document_type": {
+      "const": "joint_arrangement_research_sidecar"
+    },
+    "prototype_version": {
+      "const": "0.1.0"
+    },
+    "recorded_on": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "status": {
+      "const": "prototype_fixture_not_catalogue_admitted"
+    },
+    "review_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "design_proposal": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "worked_examples": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "source_observations": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "source_universes": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "base_catalogue": {
+          "$ref": "#/$defs/local_ref"
+        }
+      },
+      "required": [
+        "design_proposal",
+        "worked_examples",
+        "source_observations",
+        "source_universes",
+        "base_catalogue"
+      ]
+    },
+    "source_basis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retained_holds": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "C3",
+          "R10",
+          "R11",
+          "gpo-0648",
+          "gpo-0650",
+          "gpo-0651",
+          "gpo-0652",
+          "JI1",
+          "JI2",
+          "JI3",
+          "JI4"
+        ]
+      },
+      "minItems": 11,
+      "uniqueItems": true
+    },
+    "boundaries": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "catalogue_changed": {
+          "const": false
+        },
+        "catalogue_descriptions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "catalogue_contexts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "catalogue_sources": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "canonical_changed": {
+          "const": false
+        },
+        "coverage_cells_changed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "new_position_ids_allocated": {
+          "const": false
+        },
+        "new_context_ids_allocated": {
+          "const": false
+        },
+        "new_jurisdiction_nodes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "holders_included": {
+          "const": false
+        },
+        "accepted_underlying_office_links": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "actual_appointments_asserted": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "authority_edges_added": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "identity_cases_decided": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "aliases_approved": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "current_law_certified": {
+          "const": false
+        },
+        "new_source_reads_claimed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "database_writes": {
+          "const": false
+        },
+        "outreach": {
+          "const": "prohibited"
+        },
+        "mcp_deployment": {
+          "const": false
+        },
+        "holds_released": {
+          "type": "array",
+          "maxItems": 0,
+          "items": false
+        },
+        "existing_catalogue_schema_changed": {
+          "const": false
+        },
+        "new_local_sidecar_schema": {
+          "const": true
+        }
+      },
+      "required": [
+        "catalogue_changed",
+        "catalogue_descriptions",
+        "catalogue_contexts",
+        "catalogue_sources",
+        "canonical_changed",
+        "coverage_cells_changed",
+        "new_position_ids_allocated",
+        "new_context_ids_allocated",
+        "new_jurisdiction_nodes",
+        "holders_included",
+        "accepted_underlying_office_links",
+        "actual_appointments_asserted",
+        "authority_edges_added",
+        "identity_cases_decided",
+        "aliases_approved",
+        "current_law_certified",
+        "new_source_reads_claimed",
+        "database_writes",
+        "outreach",
+        "mcp_deployment",
+        "holds_released",
+        "existing_catalogue_schema_changed",
+        "new_local_sidecar_schema"
+      ]
+    },
+    "arrangements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/arrangement"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "participant_scopes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/participant_scope"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "office_eligibilities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/office_eligibility"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "role_capacities": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/role_capacity"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "selection_rules": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/selection_rule"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "source_universes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source_universe"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "actual_assignments": {
+      "type": "array",
+      "maxItems": 0,
+      "items": false
+    },
+    "accepted_underlying_office_links": {
+      "type": "array",
+      "maxItems": 0,
+      "items": false
+    },
+    "government_membership_edges": {
+      "type": "array",
+      "maxItems": 0,
+      "items": false
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "arrangement_descriptions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "participant_scope_assertions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "office_eligibility_descriptions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "held_role_class_descriptions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "selection_rule_descriptions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "selected_occurrences_reused": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_observations_reused": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_universes_reused": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "actual_assignments": {
+          "const": 0
+        },
+        "accepted_office_links": {
+          "const": 0
+        },
+        "new_catalogue_records": {
+          "const": 0
+        },
+        "new_coverage_cells": {
+          "const": 0
+        },
+        "independently_occupied_posts": {
+          "type": "null"
+        },
+        "additive_grand_total": {
+          "type": "null"
+        }
+      },
+      "required": [
+        "arrangement_descriptions",
+        "participant_scope_assertions",
+        "office_eligibility_descriptions",
+        "held_role_class_descriptions",
+        "selection_rule_descriptions",
+        "selected_occurrences_reused",
+        "source_observations_reused",
+        "source_universes_reused",
+        "actual_assignments",
+        "accepted_office_links",
+        "new_catalogue_records",
+        "new_coverage_cells",
+        "independently_occupied_posts",
+        "additive_grand_total"
+      ]
+    }
+  },
+  "required": [
+    "document_type",
+    "prototype_version",
+    "recorded_on",
+    "status",
+    "review_scope",
+    "provenance",
+    "source_basis",
+    "retained_holds",
+    "boundaries",
+    "arrangements",
+    "participant_scopes",
+    "office_eligibilities",
+    "role_capacities",
+    "selection_rules",
+    "sources",
+    "source_universes",
+    "actual_assignments",
+    "accepted_underlying_office_links",
+    "government_membership_edges",
+    "counts"
+  ],
+  "$defs": {
+    "local_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^power-map/13-government-positions/[^.][^\\n]*\\.json$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "pointer": {
+          "type": "string",
+          "pattern": "^(|/.*)$"
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "pointer"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "enum": [
+            "ji-s01",
+            "ji-s02",
+            "ji-s03",
+            "ji-s08"
+          ]
+        },
+        "source_universe_id": {
+          "enum": [
+            "ji-u-national-cabinet",
+            "ji-u-basin-council"
+          ]
+        },
+        "origin_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_id",
+        "source_universe_id",
+        "origin_ref",
+        "locator"
+      ]
+    },
+    "date_observation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "forum_establishment_event",
+            "legislation_compilation_date",
+            "directory_body_creation_claim",
+            "source_updated"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "precision": {
+          "const": "day"
+        },
+        "subject": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role_validity_inferred": {
+          "const": false
+        }
+      },
+      "required": [
+        "kind",
+        "value",
+        "precision",
+        "subject",
+        "locator",
+        "role_validity_inferred"
+      ]
+    },
+    "arrangement_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "enum": [
+            "ji-s01",
+            "ji-s02",
+            "ji-s03",
+            "ji-s08"
+          ]
+        },
+        "origin_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date_observations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/date_observation"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "source_updated_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "limits": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "source_id",
+        "origin_ref",
+        "locator",
+        "date_observations",
+        "source_updated_date",
+        "limits"
+      ]
+    },
+    "overlap": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "may_overlap_other_capacity": {
+          "const": true
+        },
+        "chair_excluded_from_membership": {
+          "const": false
+        },
+        "independent_post_count": {
+          "type": "null"
+        },
+        "qualification": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "may_overlap_other_capacity",
+        "chair_excluded_from_membership",
+        "independent_post_count",
+        "qualification"
+      ]
+    },
+    "arrangement": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "research_context_id": {
+          "enum": [
+            "ji-context-national-cabinet",
+            "ji-context-basin-council"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "arrangement_kind": {
+          "enum": [
+            "intergovernmental_forum",
+            "intergovernmental_council"
+          ]
+        },
+        "sovereign_jurisdiction_id": {
+          "type": "null"
+        },
+        "catalogue_body_id": {
+          "type": "null"
+        },
+        "canonical_entity_id": {
+          "type": "null"
+        },
+        "identity_status": {
+          "const": "provisional"
+        },
+        "legal_identity_status": {
+          "const": "not_assessed"
+        },
+        "source_context_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/arrangement_evidence"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "rule_edition_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "lifecycle_validity_inferred": {
+          "const": false
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^ja-arrangement-[1-9][0-9]*$"
+        },
+        "status": {
+          "const": "prototype_fixture_not_catalogue_admitted"
+        },
+        "source_universe_id": {
+          "enum": [
+            "ji-u-national-cabinet",
+            "ji-u-basin-council"
+          ]
+        },
+        "origin_ref": {
+          "$ref": "#/$defs/local_ref"
+        }
+      },
+      "required": [
+        "research_context_id",
+        "label",
+        "arrangement_kind",
+        "sovereign_jurisdiction_id",
+        "catalogue_body_id",
+        "canonical_entity_id",
+        "identity_status",
+        "legal_identity_status",
+        "source_context_ref",
+        "evidence",
+        "rule_edition_ref",
+        "lifecycle_validity_inferred",
+        "id",
+        "status",
+        "source_universe_id",
+        "origin_ref"
+      ]
+    },
+    "participant_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "government_scope_ids": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "AU",
+              "NSW",
+              "VIC",
+              "QLD",
+              "WA",
+              "SA",
+              "TAS",
+              "ACT",
+              "NT"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "basis_kind": {
+          "enum": [
+            "analyst_mapping_of_office_classes",
+            "source_enumerated_contracting_governments_in_dated_edition"
+          ]
+        },
+        "basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "current_roster_claimed": {
+          "const": false
+        },
+        "government_identity_links": {
+          "type": "array",
+          "maxItems": 0,
+          "items": false
+        },
+        "counting_unit": {
+          "const": "source_edition_scope_assertion_not_seats"
+        },
+        "national_denominator": {
+          "const": false
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^ja-scope-[1-9][0-9]*$"
+        },
+        "arrangement_ref": {
+          "type": "string",
+          "pattern": "^ja-arrangement-[1-9][0-9]*$"
+        },
+        "source_universe_id": {
+          "enum": [
+            "ji-u-national-cabinet",
+            "ji-u-basin-council"
+          ]
+        },
+        "origin_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "source_universe_relation": {
+          "const": "context_association_not_participant_enumeration"
+        }
+      },
+      "required": [
+        "government_scope_ids",
+        "basis_kind",
+        "basis",
+        "current_roster_claimed",
+        "government_identity_links",
+        "counting_unit",
+        "national_denominator",
+        "id",
+        "arrangement_ref",
+        "source_universe_id",
+        "origin_ref",
+        "evidence",
+        "source_universe_relation"
+      ]
+    },
+    "office_eligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "eligibility_expression": {
+          "type": "string",
+          "minLength": 1
+        },
+        "candidate_references": {
+          "type": "array",
+          "maxItems": 0,
+          "items": false
+        },
+        "accepted_reference": {
+          "type": "null"
+        },
+        "resolution_status": {
+          "const": "not_reviewed"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^ja-office-[1-9][0-9]*$"
+        },
+        "decision_id": {
+          "type": "string",
+          "pattern": "^JI[1-4]$"
+        },
+        "arrangement_ref": {
+          "type": "string",
+          "pattern": "^ja-arrangement-[1-9][0-9]*$"
+        },
+        "record_layer": {
+          "const": "office_eligibility_description_not_new_office"
+        },
+        "origin_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      },
+      "required": [
+        "eligibility_expression",
+        "candidate_references",
+        "accepted_reference",
+        "resolution_status",
+        "id",
+        "decision_id",
+        "arrangement_ref",
+        "record_layer",
+        "origin_ref",
+        "evidence"
+      ]
+    },
+    "selection_rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "office_linked_rule",
+            "office_class_participation_rule",
+            "dependent_chair_rule",
+            "written_government_appointment_rule"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dependency_kind": {
+          "enum": [
+            null,
+            "source_rule_dependency_not_actual_office_link"
+          ]
+        },
+        "actual_assignment_asserted": {
+          "const": false
+        },
+        "qualifying_assignment_evidence": {
+          "type": "array",
+          "maxItems": 0,
+          "items": false
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^ja-rule-[1-9][0-9]*$"
+        },
+        "decision_id": {
+          "type": "string",
+          "pattern": "^JI[1-4]$"
+        },
+        "arrangement_ref": {
+          "type": "string",
+          "pattern": "^ja-arrangement-[1-9][0-9]*$"
+        },
+        "office_eligibility_ref": {
+          "type": "string",
+          "pattern": "^ja-office-[1-9][0-9]*$"
+        },
+        "depends_on_rule": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^ja-rule-[1-9][0-9]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_universe_id": {
+          "enum": [
+            "ji-u-national-cabinet",
+            "ji-u-basin-council"
+          ]
+        },
+        "origin_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "rule_effect_status": {
+          "const": "not_assessed"
+        },
+        "rule_effect_from": {
+          "type": "null"
+        },
+        "rule_effect_to": {
+          "type": "null"
+        }
+      },
+      "required": [
+        "kind",
+        "description",
+        "dependency_kind",
+        "actual_assignment_asserted",
+        "qualifying_assignment_evidence",
+        "id",
+        "decision_id",
+        "arrangement_ref",
+        "office_eligibility_ref",
+        "depends_on_rule",
+        "source_universe_id",
+        "origin_ref",
+        "evidence",
+        "rule_effect_status",
+        "rule_effect_from",
+        "rule_effect_to"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "dependent_chair_rule"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "depends_on_rule": {
+                "type": "string",
+                "pattern": "^ja-rule-[1-9][0-9]*$"
+              },
+              "dependency_kind": {
+                "const": "source_rule_dependency_not_actual_office_link"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "depends_on_rule": {
+                "type": "null"
+              },
+              "dependency_kind": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "role_capacity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "decision_id": {
+          "type": "string",
+          "pattern": "^JI[1-4]$"
+        },
+        "source_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role_capacity_kind": {
+          "enum": [
+            "chair",
+            "member"
+          ]
+        },
+        "record_layer": {
+          "const": "role_class_observation"
+        },
+        "source_selection_unit": {
+          "const": "one_selected_role_class_fragment"
+        },
+        "origin_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "occurrence_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "primary_source_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "overlap": {
+          "$ref": "#/$defs/overlap"
+        },
+        "current_status": {
+          "const": "not_assessed"
+        },
+        "valid_from": {
+          "type": "null"
+        },
+        "valid_to": {
+          "type": "null"
+        },
+        "numeric_capacity": {
+          "type": "null"
+        },
+        "catalogue_position_id": {
+          "type": "null"
+        },
+        "admission_status": {
+          "const": "held"
+        },
+        "hold_id": {
+          "type": "string",
+          "pattern": "^JI[1-4]$"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^ja-role-[1-9][0-9]*$"
+        },
+        "arrangement_ref": {
+          "type": "string",
+          "pattern": "^ja-arrangement-[1-9][0-9]*$"
+        },
+        "office_eligibility_ref": {
+          "type": "string",
+          "pattern": "^ja-office-[1-9][0-9]*$"
+        },
+        "selection_rule_ref": {
+          "type": "string",
+          "pattern": "^ja-rule-[1-9][0-9]*$"
+        },
+        "source_universe_id": {
+          "enum": [
+            "ji-u-national-cabinet",
+            "ji-u-basin-council"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "design_example_ref": {
+          "$ref": "#/$defs/local_ref"
+        },
+        "case_admitted": {
+          "const": false
+        },
+        "admission_approval_actor": {
+          "type": "null"
+        }
+      },
+      "required": [
+        "decision_id",
+        "source_label",
+        "role_capacity_kind",
+        "record_layer",
+        "source_selection_unit",
+        "origin_ref",
+        "occurrence_ref",
+        "primary_source_ref",
+        "locator",
+        "overlap",
+        "current_status",
+        "valid_from",
+        "valid_to",
+        "numeric_capacity",
+        "catalogue_position_id",
+        "admission_status",
+        "hold_id",
+        "id",
+        "arrangement_ref",
+        "office_eligibility_ref",
+        "selection_rule_ref",
+        "source_universe_id",
+        "evidence",
+        "design_example_ref",
+        "case_admitted",
+        "admission_approval_actor"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "enum": [
+            "ji-s01",
+            "ji-s02",
+            "ji-s03",
+            "ji-s08"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose": {
+          "enum": [
+            "primary_title",
+            "context_control"
+          ]
+        },
+        "access_state": {
+          "const": "html_read"
+        },
+        "method": {
+          "const": "web_read"
+        },
+        "attempted_on": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "read_on": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "claim_summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date_observations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/date_observation"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "source_publication_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_updated_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_binary_archived": {
+          "const": false
+        },
+        "source_snapshot": {
+          "type": "string",
+          "minLength": 1
+        },
+        "limits": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin_ref": {
+          "$ref": "#/$defs/local_ref"
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "url",
+        "publisher",
+        "purpose",
+        "access_state",
+        "method",
+        "attempted_on",
+        "read_on",
+        "locator",
+        "claim_summary",
+        "date_observations",
+        "source_publication_date",
+        "source_updated_date",
+        "source_binary_archived",
+        "source_snapshot",
+        "limits",
+        "origin_ref"
+      ]
+    },
+    "source_universe": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "enum": [
+            "ji-u-national-cabinet",
+            "ji-u-basin-council"
+          ]
+        },
+        "context_id": {
+          "enum": [
+            "ji-context-national-cabinet",
+            "ji-context-basin-council"
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "ji-s01",
+              "ji-s02",
+              "ji-s03",
+              "ji-s08"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "jurisdiction_id": {
+          "type": "null"
+        },
+        "scope_kind": {
+          "const": "multi_government_arrangement"
+        },
+        "kind": {
+          "const": "office_or_membership_classes"
+        },
+        "edition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observed_on": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "source_publication_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source_updated_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "extraction_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_occurrences": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "counting_unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope_complete_transcription": {
+          "const": true
+        },
+        "institutional_completeness": {
+          "const": "unknown"
+        },
+        "national_denominator": {
+          "const": false
+        },
+        "origin_ref": {
+          "$ref": "#/$defs/local_ref"
+        }
+      },
+      "required": [
+        "id",
+        "context_id",
+        "source_ids",
+        "jurisdiction_id",
+        "scope_kind",
+        "kind",
+        "edition",
+        "observed_on",
+        "source_publication_date",
+        "source_updated_date",
+        "extraction_scope",
+        "expected_occurrences",
+        "counting_unit",
+        "scope_complete_transcription",
+        "institutional_completeness",
+        "national_denominator",
+        "origin_ref"
+      ]
+    }
+  }
+}

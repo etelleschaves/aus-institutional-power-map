@@ -1,0 +1,95 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site.primaryhealthtas.com.au \"commissioned\" \"Stride\" \"2024\"",
+    "site:wapha.org.au \"appointed\" \"360\" \"Head to Health\"",
+    "site:primaryhealthtas.com.au \"Stride\" \"Devonport\" \"2024\"",
+    "site:health.gov.au \"Primary Health Networks\" \"independent\" \"commission\"",
+    "site:health.gov.au/sites/default/files/2025-02/ \"PHN\" \"O12\" \"Appendix B\"",
+    "\"PHN\" \"Indicator Specifications\" \"February 2025\""
+  ],
+  "coverage": "Six query strings in four calls. Initial Tasmania query had site. typo; provider-specific and WAPHA leads remained search-only/unselected. Scope selected official commissioning monitoring mechanism, not a fabricated provider award. Four unique primary targets, three substantive and one metadata/links page. Seven guarded source operations, zero failure/retry. Searches inspect query terms; all explicit open/find targets checked against60stops/alias/domain before request. No click with unresolved target URL.",
+  "opened_primary_sources": 4,
+  "substantive_primary_sources_read": 3,
+  "metadata_only_targets": 1,
+  "failed_source_requests": [],
+  "reader_technical_errors": [],
+  "technical_failed_request_attempts": 0,
+  "accidental_duplicate_technical_requests": 0,
+  "new_access_denials": 0,
+  "HTTP403_denied_requests": 0,
+  "denied_source_retries": 0,
+  "previously_stopped_direct_requests": 0,
+  "previously_stopped_domains_requested": 0,
+  "capture_attempts": 0,
+  "successful_captures": 0,
+  "failed_captures": 0,
+  "screenshot_attempts": 0,
+  "visual_pages": 0,
+  "source_bytes_saved": 0,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/crown-aml-historical-edition-limits.2026-11-04/next-step.json",
+      "sha256": "85bda37e48423e63151c25f43033bae9b6478ae3f99ed19bd7b8770930b9d873"
+    },
+    "stops_checked": 60,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf"
+    ],
+    "domain_stops_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open",
+        "url": "https://www.health.gov.au/our-work/phn/what-PHNs-are",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open",
+        "url": "https://www.health.gov.au/sites/default/files/2025-02/primary-health-network-program-annual-performance-report-2021-22_0.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "find O12",
+        "url": "https://www.health.gov.au/sites/default/files/2025-02/primary-health-network-program-annual-performance-report-2021-22_0.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open methodology at line360",
+        "url": "https://www.health.gov.au/sites/default/files/2025-02/primary-health-network-program-annual-performance-report-2021-22_0.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open cited framework landing",
+        "url": "https://www.health.gov.au/resources/publications/primary-health-networks-phn-performance-and-quality-framework",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open appendix2025",
+        "url": "https://www.health.gov.au/sites/default/files/2025-05/appendix_b_-_indicator_specifications_february_2025.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "find O12 specification",
+        "url": "https://www.health.gov.au/sites/default/files/2025-05/appendix_b_-_indicator_specifications_february_2025.pdf",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": [],
+    "guard_setup_runtime_error_before_network": 1,
+    "guard_setup_error": "URLconstructor unavailable in isolatedJS; corrected hostname parsing before any request or attempt entry. Not a failed source request."
+  },
+  "excluded_RSL_artifact_accessed": false,
+  "outreach_upload_publication": false,
+  "bypass_attempted": false,
+  "pending_or_uncertain_actions": false,
+  "applicant_only_documents_accessed": false,
+  "not_opened": [
+    "All60 inherited URL stops including four AMLtargets, equivalent Hort alias and ABCBdomain",
+    "Search-only WAPHA/Tasmania/provider/socialmedia leads, ANAO/suicide-prevention and unrelated clinical statistics",
+    "Original2018AppendixB/frameworkPDFs, allintervening versions, signed PHNgrants/contracts, underlying returns/individual scoring/weights, payment/patient data",
+    "No source download/extraction/archive/screenshot or external action"
+  ],
+  "result": "Seven qualified findings/recommendation with denominator/edition/wording gaps. No new source failure, stopped-source request, access denial or pending action."
+}

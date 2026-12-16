@@ -1,0 +1,107 @@
+{
+  "recorded_on": "2026-11-03",
+  "retrieval_log": {
+    "path": "/tmp/maw-tpb-pwc-20261103/retrieval-log.json",
+    "sha256": "8b0bf827ae06596c6c594961b0fa34ef14b8663eacf9782e92082d215c465f1e"
+  },
+  "sources": [
+    {
+      "id": "release2023",
+      "url": "https://www.tpb.gov.au/former-pwc-partner-banned-integrity-breach",
+      "description": "TPB media release, 23 January 2023",
+      "retrieval": {
+        "id": "release2023",
+        "url": "https://www.tpb.gov.au/former-pwc-partner-banned-integrity-breach",
+        "started_at": "2026-11-03T16:51:45.858339+00:00",
+        "status": "failed; no retry",
+        "error": "The read operation timed out",
+        "completed_at": "2026-11-03T16:52:26.669593+00:00"
+      },
+      "web_reader_read": true,
+      "governed_archive": false,
+      "evidence_status": "reference-only web-reader text; local capture timed out; stopped"
+    },
+    {
+      "id": "update2023",
+      "url": "https://www.tpb.gov.au/pwc-breach-update",
+      "description": "TPB update, 25 July 2023",
+      "retrieval": {
+        "id": "update2023",
+        "url": "https://www.tpb.gov.au/pwc-breach-update",
+        "started_at": "2026-11-03T16:51:45.858580+00:00",
+        "status": "failed; no retry",
+        "error": "The read operation timed out",
+        "completed_at": "2026-11-03T16:52:26.675847+00:00"
+      },
+      "web_reader_read": true,
+      "governed_archive": false,
+      "evidence_status": "reference-only web-reader text; local capture timed out; stopped"
+    },
+    {
+      "id": "update2024",
+      "url": "https://www.tpb.gov.au/pwc-compliance-breach-update",
+      "description": "TPB update, 5 February 2024",
+      "retrieval": {
+        "id": "update2024",
+        "url": "https://www.tpb.gov.au/pwc-compliance-breach-update",
+        "started_at": "2026-11-03T16:51:45.858718+00:00",
+        "status": "failed; no retry",
+        "error": "The read operation timed out",
+        "completed_at": "2026-11-03T16:52:26.710258+00:00"
+      },
+      "web_reader_read": true,
+      "governed_archive": false,
+      "evidence_status": "reference-only web-reader text; local capture timed out; stopped"
+    },
+    {
+      "id": "register",
+      "url": "https://myprofile.tpb.gov.au/public-register/practitioner/?ran=16226000",
+      "description": "Current read-only public register; historical decision described; no historic snapshot established",
+      "retrieval": {
+        "id": "register",
+        "url": "https://myprofile.tpb.gov.au/public-register/practitioner/?ran=16226000",
+        "started_at": "2026-11-03T16:52:26.669794+00:00",
+        "final_url": "https://myprofile.tpb.gov.au/public-register/practitioner/?ran=16226000",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "path": "/tmp/maw-tpb-pwc-20261103/register.html",
+        "bytes": 92232,
+        "sha256": "3741e8bf1c40b6778a1b42fd2f45b9953837dd7d044a74f5b43e9347545e5cc3",
+        "completed_at": "2026-11-03T16:52:30.059360+00:00"
+      },
+      "web_reader_read": true,
+      "governed_archive": false,
+      "evidence_status": "current temporary HTML capture",
+      "source": {
+        "path": "/tmp/maw-tpb-pwc-20261103/register.html",
+        "sha256": "3741e8bf1c40b6778a1b42fd2f45b9953837dd7d044a74f5b43e9347545e5cc3"
+      },
+      "normalized_text": {
+        "path": "/tmp/maw-tpb-pwc-20261103/register.txt",
+        "sha256": "97279a37250a5dce1b9b8aee441e8784638fa6edf96d35bc3c91bbc4a6528d0a"
+      }
+    },
+    {
+      "id": "report",
+      "url": "https://www.tpb.gov.au/sites/default/files/2024-02/pwc-tpb-compliance-report-18-december-2023.pdf",
+      "description": "PwC-authored report dated 18 December 2023, hosted by TPB; Appendix A reproduces order dated 25 November 2022",
+      "retrieval": {
+        "id": "report",
+        "url": "https://www.tpb.gov.au/sites/default/files/2024-02/pwc-tpb-compliance-report-18-december-2023.pdf",
+        "started_at": "2026-11-03T16:52:26.675887+00:00",
+        "status": "failed; no retry",
+        "error": "The read operation timed out",
+        "completed_at": "2026-11-03T16:53:07.196372+00:00"
+      },
+      "web_reader_read": true,
+      "governed_archive": false,
+      "evidence_status": "reference-only web-reader text; local capture timed out; stopped"
+    }
+  ],
+  "limits": [
+    "Four readable sources lack local source bytes; reader locators are not independently reproducible offline.",
+    "No PDF visual review or signed-original authentication.",
+    "No historical TASA edition checked; legal provisions below are attributed to sources.",
+    "Read-only register banner, blank effective-date fields and incomplete history preclude a complete current-status conclusion."
+  ]
+}

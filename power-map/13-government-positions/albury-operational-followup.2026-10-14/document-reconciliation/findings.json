@@ -1,0 +1,306 @@
+{
+  "document_type": "albury_document_reconciliation_followup",
+  "recorded_on": "2026-10-14",
+  "reviewer": "assistant_as_P",
+  "status": "recommendation_pending_user_decision",
+  "scope": {
+    "research_only": true,
+    "current_authority_certified": false,
+    "full_instrument_chain_established": false,
+    "temporal_rule": "Observation and a published resolution do not themselves certify a complete operative instrument, continuous authority or actual exercise."
+  },
+  "source_references": [
+    {
+      "id": "AR-ACCEPTED",
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+      "pointer": "/rows",
+      "limits": "ALF1/ALF2 accepted historical research scopes remain frozen."
+    },
+    {
+      "id": "AR-PRIOR",
+      "path": "power-map/13-government-positions/court-albury-instruments.2026-10-14/albury/findings.json",
+      "sha256": "490cd44f1f617a5020a3981a01face29614ee0de19d4709c53e70016b2b6ad75",
+      "pointer": "",
+      "limits": "Prior 2024 attachment/read and access attempts; not a newly read final instrument."
+    }
+  ],
+  "sources": [
+    {
+      "id": "AR-S1",
+      "url": "https://docspublished.com.au/alburycity/document/5977e51a-bc54-4cd2-8b8a-dd64ed1294fa",
+      "title": "Council Meeting — 12 October 2026 — Minutes",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "meeting_date": "2026-10-12",
+        "item": "CM13.5",
+        "subsequent_confirmation_verified": false
+      },
+      "access_status": "official_published_minutes_html_and_embedded_item_pdf_read",
+      "visual_status": "complete_one_page_item_pdf_visually_inspected_in_browser",
+      "inspected_locators": [
+        "CM13.5 Comparison of CEO Tender Delegation Arrangements; both motions and LOST/CARRIED outcomes",
+        "Embedded item PDF page 1, including dated footer"
+      ],
+      "limits": [
+        "Published minutes observed two days after meeting; later confirmation, corrections and consolidated instrument not verified.",
+        "The adopted reporting range does not separately repeat a GST basis.",
+        "No source bytes or councillor/CEO holder names retained."
+      ],
+      "source_bytes_archived": false
+    },
+    {
+      "id": "AR-S2",
+      "url": "https://docspublished.com.au/alburycity/document/f005a478-e7ad-453d-9924-cb971a2bea35",
+      "title": "Council Meeting Agenda 2026 — 14 September 2026 — Minutes",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "meeting_date": "2026-09-14",
+        "item": "CM13.7",
+        "attachment_edition_verified": false
+      },
+      "access_status": "official_published_minutes_html_read",
+      "visual_status": "not_required_html_text_source",
+      "inspected_locators": [
+        "CM13.7 Delegations of Authority; complete carried motion"
+      ],
+      "limits": [
+        "The motion names a newly appointed CEO; name deliberately not retained and no holder/appointment verification undertaken.",
+        "Referenced instrument and September agenda attachment not inspected in this round.",
+        "Interim reporting requirement is described as source wording; no email or other outreach sent."
+      ],
+      "source_bytes_archived": false
+    },
+    {
+      "id": "AR-S3",
+      "url": "https://www.alburycity.nsw.gov.au/council/our-responsibilities/policies-and-procedures",
+      "title": "Policies and Procedures",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "index_observation_date": "2026-10-14",
+        "document_effect_dates_verified": false
+      },
+      "access_status": "official_html_index_and_selected_links_read",
+      "visual_status": "not_required_html_text_source",
+      "inspected_locators": [
+        "Delegations of Authority Council to Mayor and CEO Adopted 9 December 2024; 258.02 KB; RecordURI?URI=4406005",
+        "Social and Sustainable Procurement Policy; 461.42 KB; RecordURI?URI=3315025"
+      ],
+      "limits": [
+        "Publisher description calls delegations current, but does not establish incorporation of September/October 2026 decisions.",
+        "An index title, download size and numeric identifier are not proof of the contents, adoption, currency or byte identity of a document."
+      ],
+      "source_bytes_archived": false
+    },
+    {
+      "id": "AR-S4",
+      "url": "https://www.alburycity.nsw.gov.au/council/our-responsibilities/policies-and-procedures/social-and-sustainable-procurement-policy",
+      "title": "Social and Sustainable Procurement Policy",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "publication_date": null,
+        "effective_date": null
+      },
+      "access_status": "official_html_landing_read_download_body_unrecovered",
+      "visual_status": "not_required_html_text_source",
+      "inspected_locators": [
+        "Policy title and purpose",
+        "461.42 KB download link to https://eservice.alburycity.nsw.gov.au/ACCPublicDocs/RecordURI?URI=3315025"
+      ],
+      "limits": [
+        "Actual linked RecordURI route failed in web retrieval and browser navigation timed out.",
+        "The earlier DocumentViewer.aspx?DocID=3315025 route is not assumed byte-identical merely because the number matches.",
+        "Old procurement-policy landing now returns Page not found; that is not evidence of repeal or replacement adoption."
+      ],
+      "source_bytes_archived": false
+    },
+    {
+      "id": "AR-S5",
+      "url": "https://hdp-au-prod-app-albury-haveyoursay-files.s3.ap-southeast-2.amazonaws.com/3916/5648/8027/Draft_Social_and_Sustainable_Procurement_Policy_revised_June_2022_Public_Exhibition.pdf",
+      "title": "Draft Social and Sustainable Procurement Policy — revised June 2022 public exhibition",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "label": "June 2022",
+        "document_id": "DOC22/125025",
+        "draft_public_exhibition": true,
+        "adoption_verified": false
+      },
+      "access_status": "pdf_text_read_selected_clauses_only",
+      "visual_status": "text_only_no_reliable_page_pixels_returned",
+      "inspected_locators": [
+        "Sections 3, 8, 13.8, 13.11, 17 and 18; pages 1, 4, 8, 9 and 12"
+      ],
+      "limits": [
+        "Filename marks this as draft/public exhibition although its internal control table uses adopted wording; no independent adoption conclusion.",
+        "References to the Procurement Manual and delegation register are leads, not those documents or operative grants.",
+        "References to the 2005 Regulation are preserved as draft text, not a current legal conclusion.",
+        "Not a substitute for the unread linked policy or a source of current amounts."
+      ],
+      "source_bytes_archived": false
+    },
+    {
+      "id": "AR-S6",
+      "url": "https://eservice.alburycity.nsw.gov.au/ACCPublicDocs/RecordURI?URI=4406005",
+      "title": "Index-linked Council-to-Mayor/CEO delegation instrument",
+      "observed_on": "2026-10-14",
+      "edition": {
+        "index_label_adopted": "2024-12-09",
+        "final_copy_edition_verified": false
+      },
+      "access_status": "link_reobserved_body_not_retried_after_prior_failed_routes",
+      "visual_status": "unavailable_not_visually_verified",
+      "inspected_locators": [
+        "Policies index label and exact link only; no instrument clauses newly read"
+      ],
+      "limits": [
+        "Earlier failed retrievals preserved in AR-PRIOR; not reclassified as a fresh successful read.",
+        "Full final instrument, signatures, updates and byte comparison with DOC24/266857 remain unresolved."
+      ],
+      "source_bytes_archived": false
+    }
+  ],
+  "findings": [
+    {
+      "id": "AR-F1",
+      "claim": "The 12 October 2026 CM13.5 minutes mark the motion retaining AUD 1 million including GST as LOST, and the separate motion authorising CEO acceptance of Council-invited section 55 tenders up to AUD 750,000 including GST as CARRIED. The carried motion also calls for quarterly reporting of delegated awards between AUD 250,000 and AUD 750,000, identifying value, contractor, project and approved budget source.",
+      "evidence": [
+        {
+          "source_id": "AR-S1",
+          "locator": "CM13.5 both motions; embedded PDF p1"
+        }
+      ],
+      "limits": [
+        "This is a documented decision, not a complete current instrument or transaction-level compliance finding.",
+        "Do not convert reporting ranges into a separate spending or signature grant, or add an unstated GST qualifier to the reporting clause."
+      ]
+    },
+    {
+      "id": "AR-F2",
+      "claim": "The 14 September 2026 CM13.7 minutes record delegation by reference to the named CEO instrument, a request for comparable-council tender analysis, and interim advice to councillors for delegated tender acceptances exceeding AUD 250,000 pending consideration of that report.",
+      "evidence": [
+        {
+          "source_id": "AR-S2",
+          "locator": "CM13.7 complete carried motion"
+        }
+      ],
+      "limits": [
+        "No holder, underlying appointment, exact September attachment contents, universal revocation or survival of every condition is established.",
+        "September and October form a documented sequence, not proof of every intervening or later amendment."
+      ]
+    },
+    {
+      "id": "AR-F3",
+      "claim": "The accepted December 2024 AUD 1 million description remains historical. The October 2026 decision prevents treating that old amount or the index's current label as sufficient evidence of a current ceiling.",
+      "evidence": [
+        {
+          "source_id": "AR-ACCEPTED",
+          "locator": "/rows/1"
+        },
+        {
+          "source_id": "AR-PRIOR",
+          "locator": "/recommendations/0"
+        },
+        {
+          "source_id": "AR-S1",
+          "locator": "CM13.5 carried AUD 750,000 motion"
+        },
+        {
+          "source_id": "AR-S3",
+          "locator": "Delegations index card"
+        }
+      ],
+      "limits": [
+        "Earlier accepted files remain byte-identical; this is a new temporal qualification, not a rewritten historical source.",
+        "Do not create a canonical authority interval from these observations."
+      ]
+    },
+    {
+      "id": "AR-F4",
+      "claim": "The live policy index provides the Social and Sustainable Procurement Policy through RecordURI?URI=3315025. The body was not recovered. The June 2022 exhibition draft references a separate delegation register/manual but cannot establish the present policy, staff powers or final instrument.",
+      "evidence": [
+        {
+          "source_id": "AR-S3",
+          "locator": "Social and Sustainable Procurement Policy card and href"
+        },
+        {
+          "source_id": "AR-S4",
+          "locator": "Landing and download link"
+        },
+        {
+          "source_id": "AR-S5",
+          "locator": "Selected clauses and section18 control table"
+        },
+        {
+          "source_id": "AR-S6",
+          "locator": "Index-linked final instrument route only"
+        }
+      ],
+      "limits": [
+        "Non-recovery is not evidence of nonexistence, invalidity or refusal.",
+        "No current policy edition, adoption date or document identity match is accepted."
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "decision_id": "AR1",
+      "proposed_scope": "Accept the source-scoped September–October 2026 delegation decision sequence, especially the carried 12 October AUD 750,000 GST-inclusive tender-acceptance motion and lost AUD 1 million alternative. Preserve the accepted December 2024 amount as historical, correct the policy download route, and retain final-instrument, policy-body, full-amendment and currentness gaps. Do not apply authority intervals, holder records or operational powers.",
+      "rationale": "Primary published minutes provide materially later decision evidence than the accepted 2024 attachment; source and temporal distinctions avoid carrying a historical amount forward as current. Index and draft evidence cannot complete the operative grant chain.",
+      "evidence": [
+        {
+          "source_id": "AR-S1",
+          "locator": "CM13.5"
+        },
+        {
+          "source_id": "AR-S2",
+          "locator": "CM13.7"
+        },
+        {
+          "source_id": "AR-S3",
+          "locator": "Delegations and procurement policy cards"
+        },
+        {
+          "source_id": "AR-ACCEPTED",
+          "locator": "/rows/1 and /rows/2"
+        }
+      ],
+      "unresolved": [
+        "Consolidated final delegation and exact legal effect/continuing conditions",
+        "Later confirmation/corrections and complete amendment history",
+        "Current policy body, adoption and manual/register",
+        "Individual holder, staff subdelegation and actual exercise"
+      ],
+      "reconsideration_trigger": "Revisit if a corrected minute, final consolidated instrument, current policy/register or later amendment is obtained. Match dates and scope rather than overwriting the accepted historical record.",
+      "user_decision": null,
+      "applied": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "AR-G1",
+      "status": "open_narrowed",
+      "description": "Final delegation body and complete amendment/revocation sequence remain missing; the September and October decisions are now directly documented."
+    },
+    {
+      "id": "AR-G2",
+      "status": "open",
+      "description": "Current linked procurement policy body/adoption, operative manual and staff register remain unread. Corrected link is a route, not substantive policy evidence."
+    },
+    {
+      "id": "AR-G3",
+      "status": "open",
+      "description": "October minute confirmation/corrections and operative grant interpretation remain unverified; no current authority certification."
+    }
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_identity_changed": false,
+    "continuity_queue_changed": false,
+    "database_writes": false,
+    "outreach": false,
+    "mcp_deployed": false,
+    "source_bytes_archived": false,
+    "holder_names": [],
+    "holds_released": []
+  }
+}

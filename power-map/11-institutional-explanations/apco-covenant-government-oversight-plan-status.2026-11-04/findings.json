@@ -1,0 +1,125 @@
+{
+  "research_only": true,
+  "original_agenda_section": "64",
+  "cross_reference_agenda_sections": [
+    "3",
+    "11",
+    "13"
+  ],
+  "bounded_question": "How do APCO covenant administration and member obligations differ from government oversight/enforcement and the publication-time endorsement status of its2030plan?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/beec-b1525-certificate-coverage-access-check.2026-11-04/findings.json",
+    "sha256": "ca0681458f681e771c7073a2b3962f44240d1db7f7d7ef327f25151f28681350"
+  },
+  "rows": [
+    {
+      "id": "AP1",
+      "finding": "DCCEEW describes APCO as administering the industry covenant within an existing co-regulatory arrangement and calls it an accredited stewardship scheme.",
+      "anchor_ids": [
+        "framework-routes",
+        "agency-status"
+      ],
+      "qualification": "An agency account, not an independently verified statutory delegation or accreditation grant. Do not merge operator, agreement, regulator and accreditation instrument.",
+      "claim_type": "attributed_scheme_role"
+    },
+    {
+      "id": "AP2",
+      "finding": "The agency describes alternative compliance routes and jurisdiction-specific arrangements, including no NT equivalent.",
+      "anchor_ids": [
+        "framework-routes",
+        "jurisdiction-limit",
+        "covenant-compliance",
+        "plan-intent"
+      ],
+      "qualification": "Scope is not a uniform law or case-specific liability finding. DCCEEW/2017 Covenant use $5 million or more; plan Version 1 says more than $5 million. Preserve that boundary-language difference without resolving legal coverage.",
+      "claim_type": "attributed_scope_with_threshold_qualification"
+    },
+    {
+      "id": "AP3",
+      "finding": "The 2017 Covenant separates APCO/Board administration, advisory groups and Government Officials Group oversight.",
+      "anchor_ids": [
+        "covenant-governance"
+      ],
+      "qualification": "Textual institutional design, not proof actual membership, independence, meetings or exercise followed it. Advisory groups are not treated as additional governing boards.",
+      "claim_type": "published_governance_design"
+    },
+    {
+      "id": "AP4",
+      "finding": "The Covenant provides scheme monitoring/audit/removal/referral processes and distinct jurisdictional compliance roles.",
+      "anchor_ids": [
+        "covenant-compliance"
+      ],
+      "qualification": "No member removal, referral, governmental sanction or audit outcome established. Scheme status does not itself prove statutory compliance.",
+      "claim_type": "published_process_not_case_exercise"
+    },
+    {
+      "id": "AP5",
+      "finding": "APCO lists annual-report and action-plan deadlines of 31 March and 31 May, with publication, fees and audit obligations.",
+      "anchor_ids": [
+        "member-reporting"
+      ],
+      "qualification": "Member reporting and forward commitments are different stages. Requirements or a published summary are not independent verification of performance, payment or recycling outcomes.",
+      "claim_type": "operator_obligations_not_fulfilment"
+    },
+    {
+      "id": "AP6",
+      "finding": "Plan Version 1,15 August 2024, states it had not yet been provided to ministers for endorsement at publication.",
+      "anchor_ids": [
+        "plan-status"
+      ],
+      "qualification": "Do not infer endorsement from publication or the July 2024\u2013June 2030 title, or infer continued non-endorsement/current invalidity from a historical caveat. Later decision/successor version not searched.",
+      "claim_type": "version_specific_endorsement_limit"
+    },
+    {
+      "id": "AP7",
+      "finding": "The plan proposes fee modulation and contracted services; government guidance says existing arrangements remain while reforms are explored.",
+      "anchor_ids": [
+        "plan-intent",
+        "agency-status"
+      ],
+      "qualification": "Plan ambitions and reform discussion do not establish new law, adopted fee rules, executed procurement, cash, recycled tonnage or causally attributable environmental benefits.",
+      "claim_type": "proposal_not_implementation"
+    },
+    {
+      "id": "AP8",
+      "finding": "Recommendation: represent operator/agreement, member obligations, jurisdictional enforcement, government endorsement and implementation as separate evidenced stages.",
+      "anchor_ids": [
+        "framework-routes",
+        "covenant-governance",
+        "covenant-compliance",
+        "member-reporting",
+        "plan-status"
+      ],
+      "qualification": "Assistant mode 2 modelling recommendation only. A later bounded official endorsement/successor-version check is a useful independent lead. No schema adoption, canonical IDs, application or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "Covenant_cover_date": "2017-01-01",
+    "Covenant_PDF_pages": 29,
+    "plan_version": 1,
+    "plan_publication_date": "2024-08-15",
+    "plan_period": "2024-07/2030-06",
+    "plan_PDF_pages": 48,
+    "plan_provided_to_ministers_at_publication": false,
+    "present_day_endorsement_status_established": false,
+    "member_annual_report_deadline_display": "31 March",
+    "member_action_plan_deadline_display": "31 May",
+    "government_threshold_language": "$5 million or more",
+    "plan_v1_threshold_language": "more than $5 million",
+    "Northern_Territory_no_equivalent": "Attributed DCCEEW jurisdiction table, not independently verified territory law."
+  },
+  "stage_boundaries": {
+    "historical_current_statutory_editions_or_individual_liability_verified": false,
+    "original_accreditation_or_actual_delegation_verified": false,
+    "actual_member_report_audit_removal_referral_or_sanction_verified": false,
+    "current_plan_endorsement_or_successor_status_verified": false,
+    "adopted_fee_contract_payment_or_recycling_outcome_verified": false,
+    "causal_environmental_benefit_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

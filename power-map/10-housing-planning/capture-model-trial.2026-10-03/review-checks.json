@@ -1,0 +1,41 @@
+{
+  "checked_on": "2026-10-03",
+  "reviewer": "assistant with agent-assisted technical review",
+  "independent_human_signoff": false,
+  "unit_tests": {
+    "capture_safety": {"passed": 24, "failed": 0},
+    "trial_guardrails": {"passed": 27, "failed": 0},
+    "total_passed": 51,
+    "runtime": "python3",
+    "execution": "Offline stdlib unittest, no source fetches or database"
+  },
+  "synthetic_model_compatibility": {"expectations_met": 13, "unexpected_results": 0},
+  "visual_checks": {
+    "inventory_id": "W01",
+    "original_sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+    "pdf_pages_one_based": [11, 12, 25, 26, 34, 40],
+    "method": "Poppler pdftoppm render, assistant visual inspection against extracted text and table structure",
+    "status": "cited passages and table associations checked",
+    "renders": "Temporary derivatives only, not original evidence or publication assets",
+    "other_cited_pdf_passages": "text-reviewed only"
+  },
+  "ocr_helper": {
+    "method": "macOS Vision local Swift helper",
+    "synthetic_two_line_test": "passed, agent-executed",
+    "real_waterloo_scanned_page_test": "not performed; rights-held",
+    "cloud_uploads": 0
+  },
+  "review_fixes": [
+    "Reject redirects before contacting unapproved destinations",
+    "Enforce exact D1-D8 approval keys",
+    "Reject evidence path symlinks/nonregular files and unsafe existing modes",
+    "Check original header lengths where no prior GET length was available",
+    "Preserve duplicate source aliases and content-drift holds",
+    "Separate appointment date from undated reported delegation",
+    "Clarify wrapper assertion labels are not canonical enums",
+    "Describe request disposition narrowly as no change proposed"
+  ],
+  "canonical_writes": 0,
+  "full_extraction_approved": false,
+  "model_fit_review_outcome": "awaiting project-owner review of partial result"
+}

@@ -1,0 +1,90 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "q": "Ausgrid 2016 50.4 99 year lease AustralianSuper IFM 16.189",
+      "domains": [
+        "nsw.gov.au"
+      ],
+      "outcome": "No results"
+    },
+    {
+      "q": "Ausgrid 2016 acquisition 50.4 IFM AustralianSuper 1 December",
+      "domains": [
+        "ifminvestors.com",
+        "australiansuper.com",
+        "ausgrid.com.au"
+      ]
+    },
+    {
+      "q": "Ausgrid partial lease 2016 16.189 audit",
+      "domains": [
+        "audit.nsw.gov.au",
+        "treasury.nsw.gov.au"
+      ]
+    },
+    {
+      "q": "site.audit.nsw.gov.au \"Ausgrid\" \"2017\" \"lease\"",
+      "domains": []
+    },
+    {
+      "q": "site.treasury.nsw.gov.au \"Ausgrid\" \"December 2016\"",
+      "domains": []
+    }
+  ],
+  "coverage": "Five discovery queries; opened Treasury page and attempted Audit Office page. Downloaded Treasury successfully; two separately identified participant/financial reports denied. Off-domain media/Wikipedia/other search results not used. No financial amounts or exact completion dates accepted from snippets; no original agreement, statute, guarantee or subsequent performance search.",
+  "download_attempts": [
+    {
+      "url": "https://www.nsw.gov.au/departments-and-agencies/nsw-treasury/projects-reviews-and-consultation/commercial-projects",
+      "started_at": "2026-11-03T11:31:00.632657+00:00",
+      "status": 200,
+      "final_url": "https://www.nsw.gov.au/departments-and-agencies/nsw-treasury/projects-reviews-and-consultation/commercial-projects",
+      "content_type": "text/html; charset=UTF-8",
+      "path": "/tmp/maw-ausgrid-20261103/treasury.html",
+      "bytes": 161856,
+      "sha256": "0602ebde2ce89f11255cbb73e6d36c7a55f4e596761ef0ae8c5cae328d6cf446",
+      "completed_at": "2026-11-03T11:31:02.997607+00:00"
+    },
+    {
+      "url": "https://www.australiansuper.com/-/media/australian-super/files/about-us/annual-reports/2017-annual-report.pdf",
+      "started_at": "2026-11-03T11:31:00.632896+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "completed_at": "2026-11-03T11:31:01.399998+00:00"
+    },
+    {
+      "url": "https://www.parliament.nsw.gov.au/tp/files/72380/Attachment%20L%20-%20Treasury%20volume%202%20-%20Crown%20Related%20Entities%20-%20Annual%20Report%202016-17.pdf",
+      "started_at": "2026-11-03T11:31:00.633030+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "completed_at": "2026-11-03T11:31:01.495458+00:00"
+    }
+  ],
+  "stopped_targets": [
+    {
+      "url": "https://www.audit.nsw.gov.au/our-work/reports/state-finances-2017",
+      "action": "web reader open",
+      "reason": "HTTP405 Method Not Allowed",
+      "classification": "method/access failure; no inference about substantive report",
+      "outcome": "stopped, no retry or alternate route"
+    },
+    {
+      "url": "https://www.australiansuper.com/-/media/australian-super/files/about-us/annual-reports/2017-annual-report.pdf",
+      "action": "download PDF to /tmp",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "HTTP403 access denial",
+      "outcome": "stopped, no bytes, no retry or bypass"
+    },
+    {
+      "url": "https://www.parliament.nsw.gov.au/tp/files/72380/Attachment%20L%20-%20Treasury%20volume%202%20-%20Crown%20Related%20Entities%20-%20Annual%20Report%202016-17.pdf",
+      "action": "download PDF to /tmp",
+      "reason": "HTTP Error 403: Forbidden",
+      "classification": "HTTP403 access denial",
+      "outcome": "stopped, no bytes, no retry or bypass"
+    }
+  ],
+  "successful_downloads": 1,
+  "failed_downloads": 2,
+  "denied_sources_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

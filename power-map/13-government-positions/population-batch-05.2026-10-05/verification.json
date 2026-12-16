@@ -1,0 +1,167 @@
+{
+  "verified_on": "2026-10-05",
+  "batch_id": "government-positions-batch-05",
+  "status": "passed",
+  "validator_ok": true,
+  "tests": {
+    "original_spine": 27,
+    "batch_two": 20,
+    "batch_three": 62,
+    "batch_four": 73,
+    "batch_five": 103,
+    "total": 285,
+    "exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "parent_snapshots": {
+    "checks": [
+      {
+        "version": "spine.v0.1.0",
+        "exit_code": 0,
+        "checkedFiles": 9,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-02.2026-10-05",
+        "exit_code": 0,
+        "checkedFiles": 14,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-03.2026-10-05",
+        "exit_code": 0,
+        "checkedFiles": 12,
+        "all_ok": true
+      },
+      {
+        "version": "population-batch-04.2026-10-05",
+        "exit_code": 0,
+        "checkedFiles": 12,
+        "all_ok": true
+      }
+    ],
+    "all_recorded_hashes_unchanged": true
+  },
+  "canonical_hashes_unchanged": true,
+  "commonwealth_index_byte_identical": true,
+  "review": {
+    "type": "assistant_checks_not_human_approval",
+    "result": "No blocking data-integration defect found. Four validator gaps were fixed and independently retested, with two additional selection safeguards.",
+    "scope": [
+      "44 new singleton seeds across 16 institutions and all eight selected jurisdictions; one-to-one source, seed, manifest and sample accounting.",
+      "Independent integration checks of parent arrays, all 12 batch-four recorded file hashes, eight changed public-administration coverage cells, and unchanged Commonwealth index.",
+      "Independent re-fetch and review of the five ACT and NT seed records, including combined ACT directorate and stream-head classification.",
+      "Singleton cardinality, institutional context kind, public-source existence basis and navigation-only link text are now enforced.",
+      "Selection rule and sample row identities are pinned; six added adversarial tests pass.",
+      "Readable Markdown register, source and institution rows match machine-readable identifiers."
+    ],
+    "caveats": [
+      "Not P or coworker approval.",
+      "Not an independent re-fetch of every source, current-law audit or page-byte archive.",
+      "Role-template and formal-rank interpretations remain provisional."
+    ]
+  },
+  "counts": {
+    "new_position_records": 44,
+    "new_identifiable_positions": 44,
+    "new_pools": 0,
+    "identifiable_positions": 229,
+    "position_pools": 30,
+    "total_position_records": 259,
+    "role_templates": 211,
+    "institutional_contexts": 128,
+    "new_contexts": 16,
+    "new_source_observations": 46,
+    "new_sources_html_read": 41,
+    "new_sources_unavailable": 5,
+    "selected_institutions": 16,
+    "selected_jurisdictions": 8,
+    "new_positions_by_jurisdiction": {
+      "NSW": 8,
+      "VIC": 8,
+      "QLD": 2,
+      "WA": 8,
+      "SA": 8,
+      "TAS": 5,
+      "ACT": 3,
+      "NT": 2
+    },
+    "commonwealth_directory_rows": 197,
+    "commonwealth_rows_linked_to_sampled_contexts": 47,
+    "commonwealth_rows_awaiting_position_research": 150
+  },
+  "readable_register_checks": {
+    "new_position_rows": 44,
+    "new_source_rows": 46,
+    "institution_rows": 16,
+    "markdown_read_back": true,
+    "rendered_layout_verified": false
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/catalog.json",
+      "sha256": "51b39cb175d9eae50746206efd6880f0df15510ee35e7553751dd3fb77011504"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/body-universe.json",
+      "sha256": "17198bce2d3090ee9caa192f0bf60a2a9ce18e8ae726a176103e1b4d160a7392"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/jurisdiction-sample.json",
+      "sha256": "a5e6fb52457992c3d76d950d2b8fa89c28acf0a54c2e1106029e581b4cc58250"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/batch-manifest.json",
+      "sha256": "96cd81eb3e17602bd9e632c966c926be703f8a633b6c43f06d3c0d1ddf669649"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/research-east.json",
+      "sha256": "99f7dbb989c1eade8724c7b171b6b019f311dc63e6daec15a5a440ce9bda5ca9"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/research-southwest.json",
+      "sha256": "ae46ac58a60caf2c5ebd619cbfbba53b68d8bbc7ab40f7abca70aafd43154f55"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/research-territories.json",
+      "sha256": "8e38b3b078d1ad6c4bed48bde5aa64f83d475b7f91857e3b27d5aacc9ab35353"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/validate_batch.py",
+      "sha256": "7cb97b4203d88cb3311203d440f8895ba15a37ba6c26d03b116d9a023c15fb66"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/test_batch.py",
+      "sha256": "9bc8196e5cf22c870b579b9509da4ecd275113b08fe605e2eebe1e9455f41179"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/README.md",
+      "sha256": "798ab72d84e53ca4a1925335c9781dd7c1e46bc469b296e2dbd925bcf4bc1710"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/Position_register.md",
+      "sha256": "18602ddbeb0587455d226a0b96f6572c29b74c2a795ecf4ff4e507aa0d7d5fcd"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/Sources_and_gaps.md",
+      "sha256": "d477b8e9b1f17a90425d8df822d289198c16fbcbfb955a0110078eb301d6746f"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-05.2026-10-05/Jurisdiction_research_ledger.md",
+      "sha256": "c8e10a3b962a87c66a69e0ffdacfe829316931b7ff435fd2bd93ddf1934af11d"
+    }
+  ],
+  "limits": [
+    "The selected-body set is not a fully enumerated state or territory agency universe; no completeness percentage is supported.",
+    "South Australian deputy, operating and selected director evidence is dated 30 June 2025; other incidental or older role evidence requires freshness reconciliation.",
+    "Queensland and NT departments are head-only samples, and Tasmania Treasury is Secretary-only; uninspected chart roles are gaps, not absent offices.",
+    "Linked PDF, PPTX, DOCX and image charts were not inspected; no original webpage bytes archived.",
+    "No holder records, contact details, outreach, database import or MCP deployment."
+  ]
+}
+

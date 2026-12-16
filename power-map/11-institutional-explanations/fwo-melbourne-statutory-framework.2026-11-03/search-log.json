@@ -1,0 +1,96 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    "site.legislation.gov.au \"Fair Work Act 2009\" \"11 December 2024\"",
+    "site.legislation.gov.au \"Fair Work Act 2009\" \"26 August 2024\" \"715\""
+  ],
+  "coverage": "Initial discovery searches did not resolve the version. Official series and C64/C65 metadata then resolved it. Read official volume3 s715 and s716(4), compilation caveats, and volume4 s715 amendment-history entry. Other office provisions incidentally returned, not relied upon. No FWO source download, court-docket or performance search.",
+  "web_failures": [
+    {
+      "url": "https://www.legislation.gov.au/C2009A00028/versions",
+      "outcome": "Web reader inaccessible; no stated HTTP denial. Earlier packet also recorded failure, discovered after this opening; not repeated."
+    }
+  ],
+  "unrelied_discovery": "Current 2026 volume4 and other search results were not used as historical law.",
+  "local_transport_issue": {
+    "operation": "Create and run /tmp/download-melbourne-law.py",
+    "first_outcome": "Process creation failed: exec-server transport disconnected. No command execution expected.",
+    "resolution": "Read-only pwd succeeded; filesystem checks confirmed script, target capture directory and packet absent. Then created and ran downloader once successfully. No permission denial."
+  },
+  "download_attempts": [
+    {
+      "url": "https://www.legislation.gov.au/series/c2009a00028",
+      "started_at": "2026-11-03T11:48:27.289785+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/series/c2009a00028",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-melbourne-law-20261103/series.html",
+      "bytes": 180725,
+      "sha256": "f5af7294fc411a16fcb27d1a9166534cf572d8c9923fd29d12e27209caa3c7aa",
+      "completed_at": "2026-11-03T11:48:30.270237+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2009A00028/2024-10-14/text",
+      "started_at": "2026-11-03T11:48:27.290040+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C2009A00028/2024-10-14/text",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-melbourne-law-20261103/c64-meta.html",
+      "bytes": 1165171,
+      "sha256": "e0eb8070f15950c0f649f3ffc153f96b23ddb505ceac1adc76b1b2719f56e809",
+      "completed_at": "2026-11-03T11:48:30.957172+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2009A00028/2024-12-11/text",
+      "started_at": "2026-11-03T11:48:27.290190+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C2009A00028/2024-12-11/text",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-melbourne-law-20261103/c65-meta.html",
+      "bytes": 1165111,
+      "sha256": "56425a8a9afcd725e97aa99c77bbeed67933379c729af805be5c21b07687f28a",
+      "completed_at": "2026-11-03T11:48:31.016396+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2009A00028/2024-10-14/2024-10-14/text/original/epub/OEBPS/document_3/document_3.html",
+      "started_at": "2026-11-03T11:48:30.270309+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C2009A00028/2024-10-14/2024-10-14/text/original/epub/OEBPS/document_3/document_3.html",
+      "content_type": "text/html",
+      "path": "/tmp/maw-melbourne-law-20261103/c64-v3.html",
+      "bytes": 1766189,
+      "sha256": "fb39bd149870668a5b753aa072f2c1102a7f85842a6a30e2ec355fadeb656b9b",
+      "completed_at": "2026-11-03T11:48:31.819304+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2009A00028/2024-12-11/2024-12-11/text/original/epub/OEBPS/document_3/document_3.html",
+      "started_at": "2026-11-03T11:48:30.957229+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C2009A00028/2024-12-11/2024-12-11/text/original/epub/OEBPS/document_3/document_3.html",
+      "content_type": "text/html",
+      "path": "/tmp/maw-melbourne-law-20261103/c65-v3.html",
+      "bytes": 1766302,
+      "sha256": "9a100b0896f3e63289ea7511f73101763a19efe18fcf88b672ff5315e4c287e6",
+      "completed_at": "2026-11-03T11:48:33.255115+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2009A00028/2024-10-14/2024-10-14/text/original/epub/OEBPS/document_4/document_4.html",
+      "started_at": "2026-11-03T11:48:31.016433+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C2009A00028/2024-10-14/2024-10-14/text/original/epub/OEBPS/document_4/document_4.html",
+      "content_type": "text/html",
+      "path": "/tmp/maw-melbourne-law-20261103/c64-v4.html",
+      "bytes": 1493657,
+      "sha256": "beb4cb19d0073fc75075fbb03a3dfb2bf699e845fd9cc1176f8cf9aaf08b2c05",
+      "completed_at": "2026-11-03T11:48:33.946269+00:00"
+    }
+  ],
+  "successful_captures": 6,
+  "failed_captures": 0,
+  "new_access_denials": [],
+  "FWO_DNS_failed_downloads_retried": false,
+  "denied_sources_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

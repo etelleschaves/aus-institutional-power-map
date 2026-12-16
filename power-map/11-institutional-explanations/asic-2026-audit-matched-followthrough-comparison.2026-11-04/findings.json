@@ -1,0 +1,262 @@
+{
+  "research_only": true,
+  "original_agenda_section": "26.1;13",
+  "bounded_question": "Does official 2025\u201326 audit reporting establish matched follow-through on earlier program/actions, with comparable samples and implementation evidence?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/audit-oversight-roles-asic-2025-surveillance-boundaries.2026-11-04/findings.json",
+    "sha256": "2578c4b7edd60aa6f73bf664306579123aa09629173e7a0070acac1ce446c628"
+  },
+  "rows": [
+    {
+      "id": "AF1",
+      "finding": "REP842 reports the planned expansion to 25 files, with a different company/RSE split from REP819\u2019s plan.",
+      "anchor_ids": [
+        "new-cohorts",
+        "prior-plan"
+      ],
+      "qualification": "Reported aggregate program follow-through: actual 19 company/6 RSE versus planned 20/5. No same-file matching, noncompliance or plan-breach inference.",
+      "claim_type": "aggregate_plan_to_reported_action"
+    },
+    {
+      "id": "AF2",
+      "finding": "The company sample expanded from 10 to 19 files and changed from concern-based selection to 6 report-concern, 3 independence and 10 random selections.",
+      "anchor_ids": [
+        "selection",
+        "prior-response"
+      ],
+      "qualification": "Different cohorts and key-area risk selection prevent a simple year-to-year quality or population failure-rate claim. A random component does not make the entire sample representative.",
+      "claim_type": "changed_sample_and_method"
+    },
+    {
+      "id": "AF3",
+      "finding": "REP842 distinguishes 19 company surveillances, 15 comment forms/11 firms and 42 findings split 17 audit/25 other.",
+      "anchor_ids": [
+        "finding-units",
+        "new-cohorts"
+      ],
+      "qualification": "Four no findings, three audit-only, nine both and three other-only. Do not equate findings, files, firms or actual materially misstated reports; no simplistic rate comparison with the prior 10.",
+      "claim_type": "finding_units_not_misstatement_or_rate"
+    },
+    {
+      "id": "AF4",
+      "finding": "The later 16 companies/20 areas measure still combines changes made and changes agreed.",
+      "anchor_ids": [
+        "changes",
+        "prior-response"
+      ],
+      "qualification": "Not completion evidence for the prior 18 entities/19 areas, nor a matched recurrence/failure/success cohort. Individual financial reports were not independently inspected.",
+      "claim_type": "mixed_status_not_prior_case_closure"
+    },
+    {
+      "id": "AF5",
+      "finding": "ASIC reports seven auditors already taking action, while detailed remedies include proposed actions in current or subsequent periods.",
+      "anchor_ids": [
+        "reported-action",
+        "proposed-remedies"
+      ],
+      "qualification": "Preserve reported action without upgrading it to all findings closed or sustained effectiveness. Seventeen audit and 23 of 25 other findings have proposed remedies; proposal adequacy is a design assessment, not implementation proof.",
+      "claim_type": "reported_action_and_proposal_distinction"
+    },
+    {
+      "id": "AF6",
+      "finding": "REP842 explicitly links six-firm self-assessments/action plans and selected actions to the separate REP817 independence work.",
+      "anchor_ids": [
+        "REP817-link",
+        "effectiveness-future"
+      ],
+      "qualification": "Attributed program link, not proof these close REP819\u2019s nine 2024\u201325 comment forms. Original REP817 body and underlying firm/file evidence not independently checked; implemented controls do not themselves demonstrate effectiveness.",
+      "claim_type": "distinct_program_followthrough"
+    },
+    {
+      "id": "AF7",
+      "finding": "The bounded REP842 text search and selected sections did not establish case-level closure of REP819\u2019s earlier nine comment forms or original mixed-action entities.",
+      "anchor_ids": [
+        "unmatched-scope",
+        "prior-response"
+      ],
+      "qualification": "Find 819 returned no text match. This does not establish no remediation, no other public evidence or failure to act; case identifiers/supporting evidence remain missing.",
+      "claim_type": "bounded_unresolved_match"
+    },
+    {
+      "id": "AF8",
+      "finding": "ASIC plans 2026\u201327 completion-evidence requests and reporting on the 2025\u201326 remedial actions.",
+      "anchor_ids": [
+        "effectiveness-future",
+        "publication"
+      ],
+      "qualification": "Prospective regulator account as published 29 October 2026, not completed verification or a user-requested reminder/automation. No future check scheduled.",
+      "claim_type": "future_monitoring_not_completed_outcome"
+    },
+    {
+      "id": "AF9",
+      "finding": "Recommendation: retain program-level matches, separate-year metrics, proposals, reported actions, completion evidence and effectiveness as distinct research states.",
+      "anchor_ids": [
+        "new-cohorts",
+        "prior-plan",
+        "selection",
+        "changes",
+        "proposed-remedies",
+        "REP817-link",
+        "unmatched-scope"
+      ],
+      "qualification": "Assistant mode 2 recommendation only; no schema/policy adoption, canonical IDs/application or hold release. All inherited source and project limits remain.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "prior_report": "REP819",
+    "new_report": "REP842",
+    "new_report_released": "2026-10-29",
+    "new_surveillance_start": "2025-07-01",
+    "new_surveillance_end": "2026-06-30",
+    "planned_2025_26_files": {
+      "company": 20,
+      "RSE": 5,
+      "total": 25
+    },
+    "reported_2025_26_files": {
+      "company": 19,
+      "RSE": 6,
+      "total": 25
+    },
+    "company_selection": {
+      "report_concern": 6,
+      "independence_concern": 3,
+      "random": 10
+    },
+    "company_finding_categories": {
+      "none": 4,
+      "audit_only": 3,
+      "audit_and_other": 9,
+      "other_only": 3
+    },
+    "company_comment_forms": 15,
+    "firms_receiving_company_comment_forms": 11,
+    "individual_findings": {
+      "audit": 17,
+      "other": 25,
+      "total": 42
+    },
+    "proposed_remedies_for_findings": {
+      "audit": 17,
+      "other": 23
+    },
+    "auditors_reported_already_took_action": 7,
+    "earlier_819_case_completion_established": false,
+    "separate_817_link_explicit": true,
+    "future_completion_evidence_reporting_period": "2026-27",
+    "exact_destination_known_before_initial_PDF_click": false,
+    "publisher_link_identity_preflight_and_post_resolution_check_recorded": true
+  },
+  "comparison": [
+    {
+      "metric": "company_financial_reports_reviewed",
+      "unit": "financial_reports",
+      "2024_25": 254,
+      "2025_26": 311,
+      "qualification": "Different reporting populations/financial years;not matched cases."
+    },
+    {
+      "metric": "company_financial_reporting_surveillances",
+      "unit": "company_surveillances",
+      "2024_25": 22,
+      "2025_26": 30,
+      "qualification": "Different annual selections."
+    },
+    {
+      "metric": "company_audit_files",
+      "unit": "company_files",
+      "2024_25": 10,
+      "2025_26": 19,
+      "qualification": "Changed selection mix/key areas;not whole-population rates."
+    },
+    {
+      "metric": "wider_company_RSE_files",
+      "unit": "files",
+      "2024_25": 15,
+      "2025_26": 25,
+      "qualification": "Company and RSE totals;separate RSEfindings."
+    },
+    {
+      "metric": "RSE_audit_files",
+      "unit": "RSE_files",
+      "2024_25": 5,
+      "2025_26": 6,
+      "qualification": "Separate report;not allcompany findings."
+    },
+    {
+      "metric": "company_audit_firms",
+      "unit": "firms_with_company_files",
+      "2024_25": 8,
+      "2025_26": 12,
+      "qualification": "Do not confuse11firms receivingnewcommentforms."
+    },
+    {
+      "metric": "made_or_agreed_entities",
+      "unit": "companies_or_entities",
+      "2024_25": 18,
+      "2025_26": 16,
+      "qualification": "Mixed action status,not priorcase closure."
+    },
+    {
+      "metric": "areas_of_concern",
+      "unit": "areas",
+      "2024_25": 19,
+      "2025_26": 20,
+      "qualification": "Not people/cases/cash/outcomes."
+    },
+    {
+      "metric": "company_comment_forms",
+      "unit": "comment_forms",
+      "2024_25": 9,
+      "2025_26": 15,
+      "qualification": "Not findingcounts or completedremediations."
+    }
+  ],
+  "matched_followthrough": [
+    {
+      "prior_item": "REP819 planned25files in2025\u201326",
+      "later_observation": "REP842reports25with19company/6RSE,versusplanned20/5",
+      "classification": "reported_aggregate_followthrough_changed_split",
+      "case_completion_established": false
+    },
+    {
+      "prior_item": "REP819 planned adding random/independence selection",
+      "later_observation": "REP842reports6concern/3independence/10randomcompanyfiles",
+      "classification": "reported_method_followthrough_not_quality_effect",
+      "case_completion_established": false
+    },
+    {
+      "prior_item": "REP819ninecommentforms and proposedresponses",
+      "later_observation": "No case-level closure established in selectedREP842passages/text search",
+      "classification": "unresolved_specific_case_completion",
+      "case_completion_established": false
+    },
+    {
+      "prior_item": "REP81918entities madeORagreed19areas",
+      "later_observation": "REP84216companies/20areas are separate annual mixed-status data",
+      "classification": "not_a_matched_completion_cohort",
+      "case_completion_established": false
+    },
+    {
+      "prior_item": "SeparateREP817independencework",
+      "later_observation": "REP842explicitly referencesfirmself-assessment/actionplans/selectedactions",
+      "classification": "reported_link_to_distinct_program_not_819_closure",
+      "case_completion_established": false
+    }
+  ],
+  "stage_boundaries": {
+    "all_previous_819_changes_or_comment_forms_completed_verified": false,
+    "same_case_controlled_year_on_year_quality_or_population_failure_rate_established": false,
+    "all_reported_actions_independently_verified_or_effective": false,
+    "actual_payment_investor_consumer_benefit_or_causal_outcome_verified": false,
+    "private_audit_client_or_portal_record_accessed": false,
+    "future_monitoring_automation_created": false,
+    "canonical_identifier_allocated_or_schema_policy_adopted": false,
+    "canonical_application_or_hold_release": false
+  }
+}

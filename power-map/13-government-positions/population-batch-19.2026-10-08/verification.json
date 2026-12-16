@@ -1,0 +1,361 @@
+{
+  "verified_on": "2026-10-08",
+  "final_artifact_and_link_check": {
+    "ok": true,
+    "artifact_hashes_checked": 11,
+    "hash_mismatches": [],
+    "markdown_documents_checked": 2,
+    "local_links_checked": 56,
+    "missing_links": []
+  },
+  "status": "passed_local_checks_user_approved_bounded_application",
+  "approval": {
+    "approval_actor": "user",
+    "recommendation_actor": "assistant in P's review role",
+    "human_review_claimed": false,
+    "admissions_applied": 9,
+    "admitted_decisions": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9"
+    ],
+    "retained_holds": [
+      "R10",
+      "R11"
+    ],
+    "new_templates": 2,
+    "new_contexts": 1
+  },
+  "fresh_checks": {
+    "full_release": {
+      "ok": true,
+      "errors": [],
+      "checks": {
+        "preservation": {
+          "ok": true,
+          "errors": [],
+          "counts": {
+            "receipts": 24,
+            "package_files": 353,
+            "canonical_files": 5
+          }
+        },
+        "parent_batch18": {
+          "ok": true,
+          "errors": [],
+          "checks": {
+            "preservation": {
+              "ok": true,
+              "errors": [],
+              "counts": {
+                "receipts": 21,
+                "package_files": 329,
+                "canonical_files": 5
+              }
+            },
+            "reviews": {
+              "status": "passed",
+              "valid": true,
+              "target_count": 405,
+              "by_decision": {
+                "P1": 42,
+                "P2": 39,
+                "P3": 4,
+                "P4": 4,
+                "P5": 150,
+                "P6": 151,
+                "P7": 9,
+                "P8": 6
+              },
+              "frozen_inputs_verified": 5,
+              "pending_labels": 4,
+              "individual_identity_cases_adjudicated": 0
+            },
+            "continuity": {
+              "status": "passed",
+              "mode": "recorded_release",
+              "continuity_proposals": 0,
+              "evidence_files_checked": 1,
+              "individual_identity_decisions": 0,
+              "canonical_writes": 0,
+              "schema_version": "0.2.0",
+              "inherited_files_checked": 6,
+              "inherited_temporal_pilot": {
+                "status": "passed",
+                "evidence_files_checked": 3,
+                "retrieval_clarifications": 9,
+                "substantive_observations": 3,
+                "temporal_claims": 6,
+                "continuity_proposals": 0,
+                "concurrent_capacity_hypotheses": 0,
+                "individual_identity_decisions": 0,
+                "canonical_writes": 0,
+                "position_validity_changes": 0
+              },
+              "actual_proposal_queue_empty": true,
+              "authority_changes": 0
+            }
+          },
+          "summary": {
+            "descriptions": 633,
+            "identifiable_descriptions": 576,
+            "pools": 57,
+            "role_templates": 215,
+            "contexts": 269,
+            "sources": 652,
+            "sources_by_access": {
+              "html_read": 521,
+              "discovery_only": 16,
+              "unavailable": 112,
+              "pdf_read": 3
+            },
+            "new_descriptions": 4,
+            "new_templates": 0,
+            "new_contexts": 0,
+            "new_sources": 0,
+            "coverage": {
+              "sampled": 100,
+              "not_surveyed": 372,
+              "route_only": 8
+            },
+            "accepted_shadow_source_descriptions": 46,
+            "accepted_house_geographic_contexts": 150,
+            "accepted_derived_house_descriptions": 150,
+            "house_catalogue_additions": 0,
+            "continuing_shadow_label_holds": 4,
+            "individual_identity_cases_approved": 0,
+            "canonical_import": false
+          }
+        },
+        "frozen_research": {
+          "ok": true,
+          "errors": [],
+          "counts": {
+            "research_questions": 11,
+            "proposed_descriptions": 9,
+            "continuing_holds": 2,
+            "proposed_templates": 2,
+            "proposed_contexts": 1,
+            "source_observations": 26,
+            "source_access_states": {
+              "html_read": 17,
+              "pdf_text_read": 1,
+              "metadata_read": 1,
+              "unavailable": 7
+            },
+            "catalogue_descriptions": 633,
+            "conditional_descriptions_if_approved": 642,
+            "applied_descriptions": 0,
+            "identity_cases_decided": 0,
+            "direct_dependencies": 35,
+            "preservation_checked": true,
+            "preservation": {
+              "receipts": 23,
+              "package_files": 347,
+              "canonical_files": 5
+            }
+          }
+        }
+      },
+      "summary": {
+        "descriptions": 642,
+        "identifiable_descriptions": 585,
+        "pools": 57,
+        "role_templates": 217,
+        "used_role_templates": 94,
+        "contexts": 270,
+        "sources": 663,
+        "sources_by_access": {
+          "html_read": 532,
+          "discovery_only": 16,
+          "unavailable": 112,
+          "pdf_read": 3
+        },
+        "new_descriptions": 9,
+        "new_templates": 2,
+        "new_contexts": 1,
+        "adopted_html_source_observations": 11,
+        "new_source_reads": 0,
+        "coverage": {
+          "sampled": 100,
+          "not_surveyed": 372,
+          "route_only": 8
+        },
+        "accepted_shadow_source_descriptions": 49,
+        "continuing_holds": [
+          "R10",
+          "R11"
+        ],
+        "individual_identity_cases_approved": 0,
+        "aliases_approved": 0,
+        "canonical_import": false
+      }
+    },
+    "local_recheck": {
+      "catalogue_local": {
+        "ok": true,
+        "errors": []
+      },
+      "manifest": {
+        "ok": true,
+        "errors": []
+      },
+      "preservation": {
+        "ok": true,
+        "errors": [],
+        "counts": {
+          "receipts": 24,
+          "package_files": 353,
+          "canonical_files": 5
+        }
+      },
+      "summary": {
+        "descriptions": 642,
+        "identifiable_descriptions": 585,
+        "pools": 57,
+        "role_templates": 217,
+        "used_role_templates": 94,
+        "contexts": 270,
+        "sources": 663,
+        "sources_by_access": {
+          "html_read": 532,
+          "discovery_only": 16,
+          "unavailable": 112,
+          "pdf_read": 3
+        },
+        "new_descriptions": 9,
+        "new_templates": 2,
+        "new_contexts": 1,
+        "adopted_html_source_observations": 11,
+        "new_source_reads": 0,
+        "coverage": {
+          "sampled": 100,
+          "not_surveyed": 372,
+          "route_only": 8
+        },
+        "accepted_shadow_source_descriptions": 49,
+        "continuing_holds": [
+          "R10",
+          "R11"
+        ],
+        "individual_identity_cases_approved": 0,
+        "aliases_approved": 0,
+        "canonical_import": false
+      }
+    },
+    "tests": {
+      "batch19": {
+        "test_count": 104,
+        "exit_code": 0,
+        "elapsed_seconds": 53.272,
+        "executed_by": "delegated validation agent",
+        "includes_actual_full_release_gate": true
+      },
+      "frozen_research": {
+        "test_count": 108,
+        "exit_code": 0,
+        "completion_output": "...................................................\n----------------------------------------------------------------------\nRan 108 tests in 1.449s\n\nOK\n"
+      },
+      "total_tests": 212
+    },
+    "independent_data_audit": {
+      "status": "passed",
+      "scope": "Nine mappings, exact evidence locators, source scopes and dates, templates, context, inherited records and 24/353/5 preservation. R11 category-title ambiguity corrected and tested."
+    }
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/README.md",
+      "sha256": "24584d0ff1cce64f4b2c2fe3f86f0095b8ddcdf48c5551851933ef19ece0cec3",
+      "bytes": 7801
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/additions.json",
+      "sha256": "908b980a9fa6e5f687a587a99fb7c5ddc66da321926d3bb1a2975882459e0c10",
+      "bytes": 28124
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/application-ledger.json",
+      "sha256": "473309b6c2725127d3d5db17a56e293830e045078160afa86357816203b6c69c",
+      "bytes": 45745
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/approval.json",
+      "sha256": "80c1975bd63741def61fec0a67ab4a6fc78f2d70d56fc3c83d5a0639257c9a6b",
+      "bytes": 1267
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/assemble_batch.py",
+      "sha256": "837606d4a675f3b6f99ad66cb7afd837f7ec35d48dad175bc125571bbe55e521",
+      "bytes": 11571
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/batch-manifest.json",
+      "sha256": "fe9fcb146474f3a36b751b818aa9a6a9a02201784fb1c8b931afbe4a5506462f",
+      "bytes": 5059
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/catalog.json",
+      "sha256": "48bf284546143f4479a527ad8ffbb0c7294085750be9ca32d97db3d9ad6ec07d",
+      "bytes": 1842256
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/preservation-baseline.json",
+      "sha256": "ff7d17a83283ec184a036885bfe022fc27cf555383b39a02c79c05ec5831518b",
+      "bytes": 7345
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/source-adapters.json",
+      "sha256": "b6d94340a42ff9c4e3d3fee23d950c92af75158e0e9bf2a27a0236bfc636e303",
+      "bytes": 9561
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/test_batch.py",
+      "sha256": "c209165fd40aa20c7221ea6c9eb54ffe82a6aa0d802df0242ba8fffd330178bb",
+      "bytes": 18409
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-19.2026-10-08/validate_batch.py",
+      "sha256": "586cf7c152c8b9b045911492dc3859570c1d2e587cc5b7311b5bb53e303ba609",
+      "bytes": 27203
+    }
+  ],
+  "preservation": {
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "f2e3d72e2858205e2a9860200d1b8271feedee8ad52e24a95565bce923b7ad70"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "6e92e1f33ae663ceed281ec886e53472887e6c0e31612abee843ff1c509479f5",
+      "bytes": 11198
+    },
+    "scope": "All 24 prior receipts, 353 recorded package files and five canonical files unchanged. Only the mutable area README is updated outside this new package."
+  },
+  "boundaries": {
+    "holders_retained": false,
+    "aliases_approved": false,
+    "identity_cases_decided": 0,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach_performed": false,
+    "mcp_deployed": false,
+    "new_source_reads_claimed": 0
+  },
+  "limits": [
+    "Acceptance covers published labels and bounded analytical classifications, not permanent identity, legal establishment, current occupancy or national completeness.",
+    "Historical parent and research results retain their original counts and pending statuses; the new application ledger supersedes only the specified disposition targets.",
+    "Eleven HTML observation adapters preserve 7 October reads. Approval and snapshot dates are 8 October; source dates are not position validity dates.",
+    "The Executive Council handbook remains supplementary selected-page extracted text; no new PDF inspection or binary archive is claimed.",
+    "R10 remains held for classification; R11 remains held for recent role-label and shared-secretariat allocation evidence. Neither is an absence finding.",
+    "Catalogue schema v0.1.1 and canonical ontology v0.3.0 are unchanged. Broad catalogue review status stays unreviewed; claim-scoped acceptance is separate.",
+    "Receipt and Python caches are excluded from artifact hashes. No browser or rendered-document visual certification is claimed."
+  ]
+}

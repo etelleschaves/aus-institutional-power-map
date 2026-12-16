@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Commonwealth appointments · MAW-AUS</title>
+  <style>{{STYLE}}</style>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to results</a>
+  <header class="masthead"><div class="brand">MAW–AUS <span>/ Institutional research</span></div><div class="local"><span aria-hidden="true">●</span> Local · offline</div></header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div><p class="eyebrow">Appointments / Pilot 01</p><h1 id="title">People, roles<br>and declared terms.</h1><p class="lede">Explore reviewed Commonwealth appointments, then follow each row back to its evidence.</p></div>
+      <aside class="snapshot"><p class="eyebrow">Frozen snapshot</p><strong id="snapshot-date"></strong><p>Five Treasury-portfolio bodies.<br>A bounded register capture, not a complete census.</p><a href="#coverage">Read the scope &amp; limitations ↓</a></aside>
+    </section>
+    <div class="metrics" aria-label="Full pilot totals, not filtered totals">
+      <div><strong>36</strong><span>Reviewed appointment rows</span></div><div><strong>33</strong><span>Reviewed people</span></div><div><strong>5</strong><span>Distinct body arrangements</span></div><div class="held-metric"><strong>6</strong><span>Held rows · not canonical</span></div>
+    </div>
+    <section class="workspace" aria-label="Appointment browser">
+      <div class="toolbar"><div class="view-switch" role="group" aria-label="Record view"><button id="reviewed-view" aria-pressed="true">Reviewed <span>36</span></button><button id="held-view" aria-pressed="false">Held <span>6</span></button><button id="shared-view" aria-pressed="false">Shared appointees</button></div><p id="view-description">Declared membership · evidence-backed · read-only</p></div>
+      <div id="appointments-panel">
+      <p id="backing-navigation-note" class="notice" role="status" hidden></p>
+      <div class="filters">
+        <label class="search-field">Find a person<input id="search" type="search" placeholder="Name or source spelling…" autocomplete="off"></label>
+        <label>Body<select id="body"><option value="">All five bodies</option></select></label>
+        <label>Role<select id="role"><option value="">All roles</option></select></label>
+        <label>Term filter<select id="time"><option value="all">All declared terms</option><option value="on">Includes date</option></select></label>
+        <label>Date<input id="date" type="date" aria-describedby="date-note" disabled></label>
+        <button id="reset" class="quiet-button">Clear filters</button>
+      </div>
+      <p id="date-note" class="filter-note">Dates are reviewed declarations, not guaranteed tenure. Both term endpoints are included.</p>
+      <p id="filter-error" class="error" role="alert" hidden></p>
+      <div class="browse-grid">
+        <section class="results" id="results" tabindex="-1" aria-labelledby="results-title"><div class="results-heading"><h2 id="results-title">Appointments</h2><span id="result-count" role="status" aria-live="polite"></span></div><p class="list-hint">Select a row to inspect its source and review.</p><div id="row-list"></div><p id="empty" hidden>No rows match these filters. Try clearing the person, body or role.</p></section>
+        <section class="inspector" id="inspector" aria-labelledby="inspector-title"><h2 id="inspector-title" tabindex="-1">Row inspection</h2><div id="detail"></div></section>
+      </div>
+      </div>
+      <section id="shared-panel" hidden aria-labelledby="shared-title">
+        <div class="shared-intro"><p class="eyebrow">Descriptive comparison / No new canonical claim</p><h2 id="shared-title" tabindex="-1">Shared appointees — declared term overlaps</h2><p>Same reviewed person, distinct body arrangements, intersecting declared terms. This does not prove actual concurrent service, coordination or influence.</p></div>
+        <div class="overlap-filters">
+          <label>Person<input id="overlap-search" type="search" maxlength="200" placeholder="Name or source spelling…" autocomplete="off"></label>
+          <label>Time selection<select id="overlap-mode"><option value="on_date">On date</option><option value="within_window">Within window</option></select></label>
+          <label><span id="overlap-start-label">Date</span><input id="overlap-from" type="date" aria-describedby="overlap-summary"></label>
+          <label id="overlap-end-label" hidden>Window end<input id="overlap-to" type="date" aria-describedby="overlap-summary" disabled></label>
+          <label>Body A (optional)<select id="overlap-body-a"><option value="">All bodies</option></select></label>
+          <label>Body B (optional)<select id="overlap-body-b"><option value="">Any partner</option></select></label>
+          <button id="overlap-reset" class="quiet-button">Reset analysis</button>
+        </div>
+        <p class="filter-note">One selected body matches either endpoint; two select that exact pair. Both dates are inclusive. No held date enters this calculation.</p>
+        <p id="overlap-error" class="error" role="alert" hidden></p>
+        <p id="overlap-summary" class="overlap-summary" role="status" aria-live="polite"></p>
+        <div id="overlap-metrics" class="overlap-metrics" aria-label="Filtered analytical result counts"></div>
+        <p id="overlap-empty" class="notice" hidden>No qualifying reviewed declared-term overlap in this selected scope</p>
+        <div id="overlap-results">
+          <div class="comparison-heading"><h3>People × bodies</h3><p id="overlap-window-note" class="small"></p></div>
+          <div id="overlap-matrix" class="matrix-scroll" tabindex="0" role="region" aria-label="Person by body comparison; scroll horizontally on a narrow screen"></div>
+          <p class="matrix-note">Cells show backing appointments for the displayed pairs. “No eligible row” means no eligible reviewed row in this selected pair scope—not proven non-membership. Choose a pair below for its exact dates and evidence.</p>
+          <div class="overlap-grid"><section aria-labelledby="pair-list-title"><h3 id="pair-list-title">Person–body pairs</h3><div id="overlap-pairs"></div></section><section id="overlap-inspector" aria-labelledby="overlap-inspector-title"><h3 id="overlap-inspector-title" tabindex="-1">Pair inspection</h3><div id="overlap-detail"></div></section></div>
+        </div>
+        <details class="overlap-exclusions"><summary>Excluded from calculation · 6 held rows · 2 vacancies</summary><div id="overlap-exclusions"></div></details>
+        <details class="overlap-provenance"><summary>Computation provenance &amp; interpretation limits</summary><div id="overlap-provenance"></div></details>
+      </section>
+    </section>
+    <section id="coverage" class="coverage"><div><p class="eyebrow">Read before interpreting</p><h2>What this can<br>and cannot tell you.</h2></div><div><ul id="limits"></ul><details><summary>Two captured vacancies</summary><div id="vacancies"></div></details><details><summary>Snapshot &amp; approval provenance</summary><div id="provenance"></div></details></div></section>
+  </main>
+  <footer>MAW–AUS · Appointments browser v0.2.0 <span>No live database connection. No deployment.</span></footer>
+  <noscript>This offline browser needs JavaScript to filter its embedded data. The versioned JSON is available in data/appointments.v0.1.0.json.</noscript>
+  <script type="application/json" id="appointments-data">{{DATA}}</script>
+  <script type="application/json" id="overlap-data">{{OVERLAP_DATA}}</script>
+  <script>{{CORE}}</script>
+  <script>{{OVERLAP_CORE}}</script>
+  <script>{{UI}}</script>
+  <script>{{OVERLAP_UI}}</script>
+</body>
+</html>

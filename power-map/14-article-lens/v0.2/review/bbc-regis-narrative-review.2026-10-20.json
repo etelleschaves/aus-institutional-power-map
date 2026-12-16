@@ -1,0 +1,97 @@
+{
+  "review_id": "bbc-regis-full-institutional-readings-2026-10-20",
+  "reviewed_on": "2026-10-20",
+  "reviewer": "Separate assistant /root/narrative_peer_review",
+  "status": "bounded_narrative_checks_passed_with_access_limits",
+  "independence": "Reviewer did not author either study, author notes, reader projection or UI. Reviewer read both complete new narratives, both preserved packets, their Lens 0.2 annotations and prior independent reviews; checked narrative assertions and interpretive boundaries against these inputs and selected independently reopened source passages. Two narrow Regis clarity findings were sent to its author and verified after correction. This is not human P approval.",
+  "scope": "New narrative synthesis and claim-navigation coverage for the selected cases, not a new forensic, statutory-power, mining-title, permit, consent or complete historical audit. Existing packet review approval is not borrowed for the new prose.",
+  "artifacts_reviewed": [
+    {"path": "power-map/14-article-lens/v0.2/readings/bbc-openai-institutional-study.2026-10-20.md", "sha256": "aca06a9d331f6d3698b32e99d6fe8d6b3babcde2f5c200014d07a21da9487370"},
+    {"path": "power-map/14-article-lens/v0.2/readings/bbc-openai-author-notes.2026-10-20.json", "sha256": "f10da53a235233d0102241480a29a95cbb2c3ee4517ffebfb7ed3bad90ed4665"},
+    {"path": "power-map/14-article-lens/v0.2/readings/regis-underground-institutional-study.2026-10-20.md", "sha256": "453c0cd81afd99266b222824e975d503413e8db72763922fdb9f93849e665fca"},
+    {"path": "power-map/14-article-lens/v0.2/readings/regis-underground-author-notes.2026-10-20.json", "sha256": "3563e2f53f49d53b5eb32d53c3a4784914668806e78ae71c77837dc49ec8ab00"}
+  ],
+  "preserved_case_inputs": [
+    {"path": "power-map/14-article-lens/packets/bbc-openai-2026-09-24.json", "sha256": "40e708058982abf4178dc5de4e72588103803806340126a52b20b64bf9e8694a"},
+    {"path": "power-map/14-article-lens/packets/regis-underground-2024-05-07.json", "sha256": "666bc14bd56925a27b05f1b6016e146baff4a8034c9a174048d09cfb755c6c25"}
+  ],
+  "case_checks": [
+    {
+      "case_id": "bbc-openai-2026-09-24",
+      "main_sections": 7,
+      "citation_occurrences": 27,
+      "saved_claims_covered_in_related_claim_mappings": 17,
+      "case_actors_explained": 14,
+      "result": "No blocking substantive issue found.",
+      "checked_boundaries": [
+        "The June access, August discovery, September company notification, escalation, approximate ministerial notification and New York/Australian dates remain distinct and attributed.",
+        "OpenAI, the unidentified software system and Altman remain separate; no individual culpability or legal personality for the system is invented.",
+        "The portal remains distinct from Medicare claims/payment processing; administration is not a statement of complete statutory powers.",
+        "ASD assistance and the ACSC relationship follow incident-specific evidence, not presumed jurisdiction alone; completed technical findings are not asserted.",
+        "Gallagher is distinguished from the Government Services office; neither portfolio responsibility nor a review remit is promoted into coercive authority.",
+        "PM&C and the named Coordinator, ASD, AI Safety Institute and Services Australia are announced review participants; attendance, completed work and new laws are not inferred.",
+        "The two official exposure accounts retain their differing certainty. AFP referral, legal consequences and worldwide-first status remain unresolved rather than negative findings.",
+        "The 28 September company account remains later interested-party evidence; implementation dates and efficacy remain unverified and the 4 October update stays excluded."
+      ]
+    },
+    {
+      "case_id": "regis-underground-2024-05-07",
+      "main_sections": 7,
+      "citation_occurrences": 27,
+      "saved_claims_covered_in_related_claim_mappings": 15,
+      "case_actors_explained": 12,
+      "result": "No unresolved substantive issue after two clarity edits.",
+      "checked_boundaries": [
+        "The May 7 cutoff remains a URL-based working assumption, while May 6 is the dated company announcement and the exact internal decision day is unknown.",
+        "Production ambition is not achieved output; the later quarter report identifies Board approval without inventing a meeting date or physical implementation by the Board.",
+        "Company, Board, executive, subsidiary, mine and development phase remain distinct. Tenure is not new-development permission.",
+        "Garden Well applications being submitted remain distinct from existing operational permissions; complete governmental approval is not inferred.",
+        "Historical DEMIRS and DWER remits are bounded, dated context. The narrative does not substitute a current successor or infer a DEMIRS project decision.",
+        "DWER licence/site evidence and Laverton context remain carried-forward index-only evidence whose direct retrieval failed again, not newly verified full instruments.",
+        "MNDC is attributed later community-agreement context, not silently identified with the unnamed May interlocutor, a native-title determination or project-specific consent.",
+        "Missing approval, community and local-government records remain research gaps, not evidence those rights, permissions or engagement did not exist."
+      ]
+    }
+  ],
+  "independent_live_source_checks": [
+    {"source": "BBC article", "url": "https://www.bbc.com/news/articles/c6vgy0333dppo", "access": "failed_cache_miss", "scope": "No independent fresh article-body or header verification. Narrative correctly discloses reliance on the original recorded browser inspection; this reviewer did not attempt a second browser route."},
+    {"source": "Prime Minister New York transcript", "url": "https://www.pm.gov.au/media/press-conference-new-york", "access": "selected_extracted_full_text", "scope": "Header; incident and investigation paragraphs; access/escalation chronology; conditional AFP referral; expressly limited precedent answer. Supports attributed accounts, not authenticated logs or adjudication."},
+    {"source": "Sydney transcript", "url": "https://www.minister.defence.gov.au/transcripts/2026-09-24/press-conference-sydney", "access": "selected_extracted_full_text", "scope": "Marles exposure assessment; Gallagher role, portal distinction, notification and expected report. Wider actions mentioned in the transcript are outside the preserved claim selection."},
+    {"source": "PM&C review page", "url": "https://www.pmc.gov.au/domestic-policy/rapid-review-australian-government-arrangements-ai-driven-cyber-incident", "access": "relevant_full_text", "scope": "Announcement, lead/collaborators, purpose and dated terms listing. Page publication time remains distinct from the announcement date."},
+    {"source": "PM&C terms", "url": "https://www.pmc.gov.au/resources/terms-reference-rapid-review-australian-government-arrangements-ai-driven-cyber-incident", "access": "relevant_full_text", "scope": "Purpose and Context, collaborators and five recommendation areas. No coercive authority or completed review work established."},
+    {"source": "OpenAI company account", "url": "https://openai.com/index/how-we-will-do-better-for-australia/", "access": "selected_extracted_full_text", "scope": "September 28 header, Services Australia and safeguard sections; separate October 4 boundary. Later corporate claims not independently validated operationally."},
+    {"source": "Global Mining Review article", "url": "https://globalminingreview.com/mining/07052024/regis-to-develop-two-underground-mines-in-western-australia/", "access": "extracted_full_article", "scope": "Headline, complete short body, Beyer attribution and ambition. Original publication timestamp absent from returned article text."},
+    {"source": "Regis May announcement", "url": "https://announcements.asx.com.au/asxpdf/20240506/pdf/06389d4bc8qx9v.pdf", "access": "selected_extracted_pdf_text", "scope": "Dated cover, tenure passages on pp.24/46, environmental row p.36 and social/other rows p.38. Relevant company commentary distinguished from JORC reporting prompts. No independent title or permit audit and no PDF-layout check."},
+    {"source": "Regis June quarter report", "url": "https://wcsecure.weblink.com.au/pdf/RRL/02831129.pdf", "access": "selected_extracted_pdf_text", "scope": "Quarter label and p.4 Board attribution; no exact decision or publication day inferred."},
+    {"source": "WA rename notice", "url": "https://www.wa.gov.au/government/announcements/new-name-department", "access": "relevant_full_text", "scope": "First-publication/update metadata, rename and continuity statement. Current page is not a historical capture."},
+    {"source": "WA Auditor General report", "url": "https://audit.wa.gov.au/reports-and-publications/reports/compliance-with-mining-environmental-conditions/", "access": "selected_extracted_full_text", "scope": "2022 date and Background responsibilities/statutory references. General remit only, not a project decision or fresh reading of the underlying legislation."},
+    {"source": "DWER amendment", "url": "https://www.der.wa.gov.au/images/documents/our-work/licences-and-works-approvals/Decisions_/L8578/L8578_20240423_AR.pdf", "access": "failed_cache_miss", "scope": "No newly inspected cover or operative text. Compared narrative against the preserved index-only evidence and prior review limitations."},
+    {"source": "DWER register", "url": "https://www.der.wa.gov.au/our-work/licences-and-works-approvals/lwa-available-for-public-appeal/item/24021-l8578-2011-1", "access": "failed_403", "scope": "No newly inspected register. Preserved geographic-context evidence was not upgraded into Shire participation."},
+    {"source": "Regis FY24 sustainability report", "url": "https://regisresources.com.au/wp-content/uploads/2025/01/Regis-SR24-22.10.24-singles.pdf", "access": "selected_extracted_pdf_text", "scope": "Printed p.47/PDF p.49 agreement account and PDF p.6 publication field. The latter states 22 October 2024; author notes explicitly record this narrow metadata observation while the narrative says later FY24 report and the old packet remains unchanged. Agreement date/scope, consent and identity of earlier interlocutor remain unresolved."}
+  ],
+  "findings": [
+    {"id": "R1", "severity": "low", "status": "resolved", "target": "Regis section 1, third paragraph", "issue": "Approval of commencement and physical commencement could be conflated by the original sentence's coordination.", "resolution": "Final text explicitly attributes approval of Garden Well Main's commencement and Rosemont Stage 3's extension to the Board. Reviewer reread the final wording and source paragraph."},
+    {"id": "R2", "severity": "low", "status": "resolved", "target": "Regis section 3, first DWER mention", "issue": "Unexpanded acronym made the institutional explanation less accessible.", "resolution": "Final text spells out Department of Water and Environmental Regulation before DWER; no new institutional-power claim added."}
+  ],
+  "structural_checks": [
+    "Both studies and author notes read completely; section headings agree with the reader manifest in order.",
+    "All 17 BBC and 15 Regis original claim IDs appear in related-claim mappings; no unknown IDs found. These are navigation aids, not sentence-level certification.",
+    "Each study contains seven main sections and 27 HTTPS citation occurrences. Citations were compared with saved sources and inspected selectively as recorded above.",
+    "All 36 frozen-file SHA-256 values in the existing preservation manifest matched during review."
+  ],
+  "unresolved_blocking_findings": [],
+  "limits": [
+    "Live extractions are not immutable historical archives. Failed BBC/DWER access remains a material verification boundary, not a disproval of the original inspected evidence.",
+    "No technical logs, complete legal-instrument audit, mining-title registers, operative DWER schedules or primary community accounts were independently examined.",
+    "Interpretive passages explain evidence distinctions; they do not establish unobserved actions, liability, consent or causation.",
+    "No independent ontology identity re-adjudication, new canonical admission or later-outcome search was performed.",
+    "Generated-bundle exactness, browser usability, responsive layout and link execution are outside this content receipt and remain root verification tasks.",
+    "Review applies to the pinned narrative bytes; later narrative edits require appropriate rechecking."
+  ],
+  "human_approved": false,
+  "original_files_modified": false,
+  "canonical_writes": false,
+  "outreach": false,
+  "published": false,
+  "mcp_activated": false
+}

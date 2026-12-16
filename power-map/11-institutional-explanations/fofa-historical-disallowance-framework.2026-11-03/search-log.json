@@ -1,0 +1,93 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    "\"Legislative Instruments Act 2003\" \"2014\" \"42\" \"48\" (legislation.gov.au)",
+    "\"Legislative Instruments Act 2003\" \"2014-07-01\" (legislation.gov.au)",
+    "Legislation Act 2003 site:legislation.gov.au",
+    "\"Legislative Instruments Act 2003\" \"Compilation\" \"2014\"",
+    "\"C2004A01224\" \"2014\" (legislation.gov.au)",
+    "\"Legislative Instruments Act 2003\" \"C2014\" (legislation.gov.au)"
+  ],
+  "discovery": "Official Register guide/current Act led to Act series C2004A01224; current Act and unrelated results not used as historical substantive evidence. Series and date-selected official metadata identify C30; linked original historical HTML supplies text.",
+  "coverage": "One general Act edition plus official series/date metadata; ss13,38,42,44–48,48A,48C and relevant endnotes. No FOFA-specific instrument or parliamentary source accessed.",
+  "tool_failures": [
+    {
+      "targets": [
+        "https://www.legislation.gov.au/series/C2004A01224",
+        "https://www.legislation.gov.au/C2004A01224/2014-11-19/text"
+      ],
+      "outcome": "Web reader generic inaccessible errors, no HTTP403 or access-control signal. First direct official local captures succeeded HTTP200."
+    },
+    {
+      "targets": [
+        "https://www.legislation.gov.au/C2004A01224/2014-07-01/2014-07-01/text/original/epub/OEBPS/document_1/document_1.html"
+      ],
+      "outcome": "Direct local capture HTTP200 succeeded; subsequent web-reader open returned generic inaccessible. Local source remained available; no further attempt."
+    }
+  ],
+  "download_attempts": [
+    {
+      "url": "https://www.legislation.gov.au/series/C2004A01224",
+      "started_at": "2026-11-03T12:13:04.512559+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/series/C2004A01224",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-fofa-lia-20261103/series.html",
+      "bytes": 182984,
+      "sha256": "ca43318c96d14b842ac66411447ceec90a6f0f5acd66b7b5579ae948f3d139f9",
+      "completed_at": "2026-11-03T12:13:07.097978+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A01224/2014-11-19/text",
+      "started_at": "2026-11-03T12:13:04.512804+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C2004A01224/2014-11-19/text",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-fofa-lia-20261103/historical-meta.html",
+      "bytes": 130432,
+      "sha256": "a0ec65dd5ad1d46e2ce316681ffd54f9334c8e81ce2b29061af5e251b9c1ed3d",
+      "completed_at": "2026-11-03T12:13:06.498012+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A01224/2014-07-01/2014-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "started_at": "2026-11-03T12:15:55.111832+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C2004A01224/2014-07-01/2014-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "content_type": "text/html",
+      "path": "/tmp/maw-fofa-lia-20261103/historical-text.html",
+      "bytes": 418115,
+      "sha256": "b734123293c569951116176d53b43749eb7e39ee26474f4bd51f7e7bee75b66d",
+      "completed_at": "2026-11-03T12:15:57.490880+00:00"
+    }
+  ],
+  "successful_captures": 3,
+  "new_access_denials": 0,
+  "inherited_stops": [
+    {
+      "target": "aph.gov.au",
+      "action": "Domain-filtered parliamentary discovery query",
+      "outcome": "Blocked by robots.txt, non-retryable domain error; no specific target URL supplied by tool",
+      "classification": "robots_restriction",
+      "afterward": "No further APH request, browser, mirror or alternate endpoint"
+    },
+    {
+      "target": "https://www.ato.gov.au/law/view/pdf/reg/r20140208.pdf",
+      "action": "Open official ATO discovery PDF",
+      "outcome": "HTTP403 Forbidden",
+      "classification": "access_denial",
+      "afterward": "Stopped; no retry or alternative ATO route. No substantive replacement copy read."
+    },
+    {
+      "target": "https://www.comlaw.gov.au/Details/F2014L00891",
+      "redirect_target": "https://www.legislation.gov.au/Details/F2014L00891",
+      "action": "Follow Treasury link to original Streamlining Regulation",
+      "outcome": "500 redirect target inaccessible via web tool, marked non-retryable; no operative text",
+      "classification": "tool_redirect_failure",
+      "afterward": "Not retried through direct modern path or browser"
+    }
+  ],
+  "denied_targets_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

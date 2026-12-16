@@ -1,0 +1,48 @@
+{
+  "version": "0.1.0",
+  "status": "approved_exact_manifest_pending_application_confirmation",
+  "recorded_at": "2026-10-01T20:04:09Z",
+  "authorization_origin": "explicit_user_authorization",
+  "authorization_source": "Conversation user message immediately following the completed agent-assisted P review",
+  "user_instruction": "I have reviewed everything. Approved",
+  "approving_actor": "conversation user",
+  "reviewer_codename": "P",
+  "user_reports_review_complete": true,
+  "independent_human_review_asserted": false,
+  "agent_review_attribution": "Completed evidence review was agent-assisted for P; user approval is recorded separately. No claim that the conversation user is P or that a separate person P signed.",
+  "review_ready_manifest": {
+    "path": "power-map/09-appointments-interlocks/review/outputs/appointments-application.2026-10-01/appointments-application-manifest.review-ready.json",
+    "manifest_id": "man-7ce393b064855ad498c2c8eee619bbf7",
+    "sha256": "86679ac59179f0b71b7716e90114b250be4dad9071412785be332ce19cc7527e"
+  },
+  "p_review_package": {
+    "path": "power-map/09-appointments-interlocks/review/outputs/p-review.2026-10-01/p-review-lock.json",
+    "sha256": "bd858967565f5c315f79aba19cda0fd6a05ede7a4fb6a951b589a08f68e309c6"
+  },
+  "accepted_scope": {
+    "person_creates": 33,
+    "body_creates": 5,
+    "appointment_event_creates": 36,
+    "membership_creates": 36,
+    "eligible_source_queue_pairs": 113,
+    "held_source_queue_pairs": 18,
+    "held_appointments": 6,
+    "canonical_evidence_links": 298,
+    "identity_decisions": 41,
+    "caveats_and_original_evidence_preserved": true,
+    "receipt_migration": "0007_canonical_manifest_receipts, only within the separately confirmed application transaction if absent"
+  },
+  "permissions": {
+    "exact_review_ready_manifest_approved": true,
+    "prepare_immutable_approved_successor": true,
+    "present_successor_exact_apply_confirmation": true,
+    "canonical_apply": false,
+    "install_live_receipt_migration_now": false,
+    "release_held_items": false,
+    "modify_original_locked_artifacts": false,
+    "mcp_deploy": false,
+    "http_deploy": false,
+    "site_deploy": false
+  },
+  "notes": "The user's approval is interpreted in the immediate context of the exact P-reviewed manifest and the stated separate APPLY gate. recorded_at is local processing time, not a message transport timestamp. This record authorizes local successor preparation, not canonical writes or deployment."
+}

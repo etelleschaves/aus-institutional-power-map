@@ -1,0 +1,105 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site.legislation.gov.au \"Anti-Money Laundering and Counter-Terrorism Financing Act 2006\" \"2023\" \"175\"",
+    "site:legislation.gov.au \"Anti-Money Laundering and Counter-Terrorism Financing Rules Instrument 2007\" \"2016\"",
+    "site:legislation.gov.au \"Anti-Money Laundering and Counter-Terrorism Financing Act 2006\" \"2023-07\"",
+    "site:legislation.gov.au \"Anti-Money Laundering and Counter-Terrorism Financing Rules Instrument 2007 (No. 1)\" \"2022\"",
+    "site:legislation.gov.au \"Anti-Money Laundering and Counter-Terrorism Financing Act 2006\" \"C2006A00169\"",
+    "site:legislation.gov.au \"Anti-Money Laundering and Counter-Terrorism Financing Act 2006\" \"11 July 2023\"",
+    "site:legislation.gov.au/C2006A00169/2022 \"Superseded version\"",
+    "site:legislation.gov.au/F2007L01000 \"2016\" \"February\"",
+    "site:legislation.gov.au/F2007L01000 \"2021\" \"December\"",
+    "site:legislation.gov.au \"Anti-Money Laundering and Counter-Terrorism Financing Rules Instrument 2007\" \"F2018C\""
+  ],
+  "coverage": "Ten query strings in five calls. First query had site. typo, so was broader than intended; unrelated results not relied on. Seven unique opened primary targets: one substantive historical text, two metadata/contents pages, four unavailable targets. Nine locators, noPDFtextpages.2018Act full-text clicks/finds are same-source navigation. Court open error was omitted from the initially printed long result; inadvertent find repeated it once before original output was checked. Both had no content; stopped after detection.",
+  "opened_primary_sources": 7,
+  "substantive_primary_sources_read": 1,
+  "metadata_only_targets": 2,
+  "failed_source_requests": [
+    {
+      "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2023/2023fca0782",
+      "route": "Initial open, then inadvertent find before noticing omitted first error",
+      "failure": "Internal Error: URL is not accessible via this tool; no HTTP status or content.",
+      "outcome": "technical_unavailable_stopped",
+      "attempts": 2
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2007L01000/versions",
+      "route": "One Rules versions-page open",
+      "failure": "Internal Error: URL is not accessible via this tool; no HTTP status or content.",
+      "outcome": "technical_unavailable_stopped",
+      "attempts": 1
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2006A00169/2023-07-11",
+      "route": "One judgment-date Act route open",
+      "failure": "Internal Error: URL is not accessible via this tool; no HTTP status or content.",
+      "outcome": "technical_unavailable_stopped",
+      "attempts": 1
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2007L01000/2022-03-01",
+      "route": "One conduct-end-date Rules route open",
+      "failure": "Internal Error: URL is not accessible via this tool; no HTTP status or content.",
+      "outcome": "technical_unavailable_stopped",
+      "attempts": 1
+    }
+  ],
+  "reader_technical_errors": [
+    {
+      "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2023/2023fca0782",
+      "route": "Initial open, then inadvertent find before noticing omitted first error",
+      "failure": "Internal Error: URL is not accessible via this tool; no HTTP status or content.",
+      "outcome": "technical_unavailable_stopped",
+      "attempts": 2
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2007L01000/versions",
+      "route": "One Rules versions-page open",
+      "failure": "Internal Error: URL is not accessible via this tool; no HTTP status or content.",
+      "outcome": "technical_unavailable_stopped",
+      "attempts": 1
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2006A00169/2023-07-11",
+      "route": "One judgment-date Act route open",
+      "failure": "Internal Error: URL is not accessible via this tool; no HTTP status or content.",
+      "outcome": "technical_unavailable_stopped",
+      "attempts": 1
+    },
+    {
+      "url": "https://www.legislation.gov.au/F2007L01000/2022-03-01",
+      "route": "One conduct-end-date Rules route open",
+      "failure": "Internal Error: URL is not accessible via this tool; no HTTP status or content.",
+      "outcome": "technical_unavailable_stopped",
+      "attempts": 1
+    }
+  ],
+  "technical_failed_request_attempts": 5,
+  "accidental_duplicate_technical_requests": 1,
+  "new_access_denials": 0,
+  "HTTP403_denied_requests": 0,
+  "denied_source_retries": 0,
+  "previously_stopped_direct_requests": 0,
+  "previously_stopped_domains_requested": 0,
+  "capture_attempts": 0,
+  "successful_captures": 0,
+  "failed_captures": 0,
+  "screenshot_attempts": 0,
+  "visual_pages": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "outreach_upload_publication": false,
+  "bypass_attempted": false,
+  "pending_or_uncertain_actions": false,
+  "applicant_only_documents_accessed": false,
+  "not_opened": [
+    "All56 inherited exact URL stops, equivalent Hort alias and ABCB domain",
+    "Search-only Act latest2026text/series and unrelated bills/other Acts; no attribution to full original text",
+    "Rules2022download files, applicable historical Rules chapters, original amendment/saving/transitional editions across2016\u20132023",
+    "Alternate host/archive/cache or further request to four unavailable targets; no attempt to reconstruct missing source bodies",
+    "Payment, remediation, confidential/customer records, sealed Court instrument or case review history"
+  ],
+  "result": "Seven qualified observations/recommendation; only intermediate2018Act text independently read. Complete historical Act/Rules task remains partial; four newly stopped technical routes, no major project decision required."
+}

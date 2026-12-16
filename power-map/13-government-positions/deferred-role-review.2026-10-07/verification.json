@@ -1,0 +1,214 @@
+{
+  "verified_on": "2026-10-07",
+  "final_artifact_and_link_check": {"ok":true,"artifact_hashes_checked":6,"hash_mismatches":[],"markdown_documents_checked":2,"local_links_checked":46,"missing_links":[]},
+  "status": "passed_local_research_checks_pending_user_decisions",
+  "approval": {
+    "decisions_applied": 0,
+    "status": "pending_user_review",
+    "review_decision_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R10",
+      "R11"
+    ],
+    "recommendation_actor": "assistant in P's review role",
+    "human_review_claimed": false
+  },
+  "fresh_checks": {
+    "research": {
+      "ok": true,
+      "errors": [],
+      "counts": {
+        "research_questions": 11,
+        "proposed_descriptions": 9,
+        "continuing_holds": 2,
+        "proposed_templates": 2,
+        "proposed_contexts": 1,
+        "source_observations": 26,
+        "source_access_states": {
+          "html_read": 17,
+          "pdf_text_read": 1,
+          "metadata_read": 1,
+          "unavailable": 7
+        },
+        "catalogue_descriptions": 633,
+        "conditional_descriptions_if_approved": 642,
+        "applied_descriptions": 0,
+        "identity_cases_decided": 0,
+        "direct_dependencies": 35,
+        "preservation_checked": true,
+        "preservation": {
+          "receipts": 23,
+          "package_files": 347,
+          "canonical_files": 5
+        }
+      }
+    },
+    "tests": {
+      "test_count": 108,
+      "exit_code": 0,
+      "completion_output": "..........................................\n----------------------------------------------------------------------\nRan 108 tests in 1.447s\n\nOK\n"
+    },
+    "unchanged_batch18_full_gate": {
+      "ok": true,
+      "errors": [],
+      "checks": {
+        "preservation": {
+          "ok": true,
+          "errors": [],
+          "counts": {
+            "receipts": 21,
+            "package_files": 329,
+            "canonical_files": 5
+          }
+        },
+        "reviews": {
+          "status": "passed",
+          "valid": true,
+          "target_count": 405,
+          "by_decision": {
+            "P1": 42,
+            "P2": 39,
+            "P3": 4,
+            "P4": 4,
+            "P5": 150,
+            "P6": 151,
+            "P7": 9,
+            "P8": 6
+          },
+          "frozen_inputs_verified": 5,
+          "pending_labels": 4,
+          "individual_identity_cases_adjudicated": 0
+        },
+        "continuity": {
+          "status": "passed",
+          "mode": "recorded_release",
+          "continuity_proposals": 0,
+          "evidence_files_checked": 1,
+          "individual_identity_decisions": 0,
+          "canonical_writes": 0,
+          "schema_version": "0.2.0",
+          "inherited_files_checked": 6,
+          "inherited_temporal_pilot": {
+            "status": "passed",
+            "evidence_files_checked": 3,
+            "retrieval_clarifications": 9,
+            "substantive_observations": 3,
+            "temporal_claims": 6,
+            "continuity_proposals": 0,
+            "concurrent_capacity_hypotheses": 0,
+            "individual_identity_decisions": 0,
+            "canonical_writes": 0,
+            "position_validity_changes": 0
+          },
+          "actual_proposal_queue_empty": true,
+          "authority_changes": 0
+        }
+      },
+      "summary": {
+        "descriptions": 633,
+        "identifiable_descriptions": 576,
+        "pools": 57,
+        "role_templates": 215,
+        "contexts": 269,
+        "sources": 652,
+        "sources_by_access": {
+          "html_read": 521,
+          "discovery_only": 16,
+          "unavailable": 112,
+          "pdf_read": 3
+        },
+        "new_descriptions": 4,
+        "new_templates": 0,
+        "new_contexts": 0,
+        "new_sources": 0,
+        "coverage": {
+          "sampled": 100,
+          "not_surveyed": 372,
+          "route_only": 8
+        },
+        "accepted_shadow_source_descriptions": 46,
+        "accepted_house_geographic_contexts": 150,
+        "accepted_derived_house_descriptions": 150,
+        "house_catalogue_additions": 0,
+        "continuing_shadow_label_holds": 4,
+        "individual_identity_cases_approved": 0,
+        "canonical_import": false
+      }
+    },
+    "independent_evidence_audits": {
+      "shadow_questions": "R7–R10 checked against research; no actionable issues",
+      "parliamentary_questions": "R1–R6 checked; deputy template strengthened to require a read primary public source"
+    }
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/deferred-role-review.2026-10-07/README.md",
+      "sha256": "f71c549b719a7fd6ad6971a75da9ef93e35640263b143213e0c659e50d54c2f1",
+      "bytes": 10788
+    },
+    {
+      "path": "power-map/13-government-positions/deferred-role-review.2026-10-07/preservation-baseline.json",
+      "sha256": "65eb92843a9eb0e44dfd2f61f8049d02525c4c8fa6770362f95672d97416e73e",
+      "bytes": 7122
+    },
+    {
+      "path": "power-map/13-government-positions/deferred-role-review.2026-10-07/recommendations.json",
+      "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+      "bytes": 22041
+    },
+    {
+      "path": "power-map/13-government-positions/deferred-role-review.2026-10-07/sources.json",
+      "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+      "bytes": 20052
+    },
+    {
+      "path": "power-map/13-government-positions/deferred-role-review.2026-10-07/test_research.py",
+      "sha256": "85e66e7f0affdd5ff872b59dc027cfb3c0797cc5aeb955981bd0c019a367db99",
+      "bytes": 16005
+    },
+    {
+      "path": "power-map/13-government-positions/deferred-role-review.2026-10-07/validate_research.py",
+      "sha256": "5b5f89893fa12d027f4408cb66838a8800c4919caf2dd061e4f66176d3fa05fb",
+      "bytes": 26589
+    }
+  ],
+  "preservation": {
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "58234a3c34a0c3569a2aedf3cb52b33ae55e645a4f9613c73794a5651855297b"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "f2e3d72e2858205e2a9860200d1b8271feedee8ad52e24a95565bce923b7ad70",
+      "bytes": 10582
+    },
+    "scope": "23 earlier receipts, 347 recorded package files and 5 canonical files. Only the mutable area README changed; historical navigation hashes remain historical."
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_changed": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "database_writes": false,
+    "outreach_performed": false,
+    "mcp_deployed": false
+  },
+  "limits": [
+    "Tests check bounded local contracts, evidence-reference integrity and preservation; they do not certify source truth, legal establishment or present occupancy.",
+    "Nine descriptions, two templates and one context are proposals only. The 633-description catalogue is unchanged; 642 is conditional on future approval and implementation.",
+    "The source register contains selected supporting observations and material access limitations, not a complete retrieval log. Nineteen readable observations include one metadata-only source and one selected-page PDF-text source.",
+    "No visually inspected or archived new PDF binary is claimed. The handbook text is supplementary to HTML title and institutional-context evidence.",
+    "The recent Senate report record is discovery metadata only. Historical secretary evidence does not resolve current shared staffing or cross-term identity.",
+    "No manuscript layout or browser preview is visually certified. Local links and file hashes are checked separately. Receipt and Python caches are excluded from artifact hashes."
+  ]
+}

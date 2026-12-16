@@ -1,0 +1,102 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11",
+    "25",
+    "26.3",
+    "33"
+  ],
+  "bounded_question": "Can an original commissioning or Council asset-handover record establish the retained pipeline\u2019s execution stage beyond completion accounts?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/dungowan-government-response-component-boundaries.2026-11-04/findings.json",
+    "sha256": "1e3460b3c18b494ecb62b05434be79a445bb54e9ced79adffa8066ce497d60a1"
+  },
+  "rows": [
+    {
+      "id": "DH1",
+      "finding": "The departmental page, updated 17 February 2026, reports construction completion inAugust 2023 and a completed project status.",
+      "anchor_ids": [
+        "department-dates"
+      ],
+      "qualification": "A later institutional construction account, not the original completion/commissioning certificate, exact acceptance day or proof the prospective testing/handover in the earlier release was performed on a particular date.",
+      "claim_type": "reported_construction_not_original_commissioning"
+    },
+    {
+      "id": "DH2",
+      "finding": "The page describes a 21 km Calala\u2013Dungowan Showground delivery pipeline connecting to the Chaffey pipeline.",
+      "anchor_ids": [
+        "component-route"
+      ],
+      "qualification": "Do not merge replacement and drought-supply pipeline assets, ownership histories or transfer-order scope because both contain Dungowan. No canonical identity or asset chain adjudicated; reported capability is not actual flow.",
+      "claim_type": "component_identity_boundary"
+    },
+    {
+      "id": "DH3",
+      "finding": "The page\u2019s 80 m Commonwealth commitment/estimated cost includes business-case development, unlike the earlier 55 m pipeline description.",
+      "anchor_ids": [
+        "funding-scope"
+      ],
+      "qualification": "Different scope is explicit, but it does not establish an exact dollar reconciliation, overrun, actual expenditure, settled government shares or asset-transfer consideration. No numerical difference is allocated to the business case.",
+      "claim_type": "funding_scope_not_cash_reconciliation"
+    },
+    {
+      "id": "DH4",
+      "finding": "WaterNSW\u2019s report failed on a 42917371-byte reader size limit; the Council paper returned 403 Forbidden. Both bodies remain unread and stopped.",
+      "anchor_ids": [
+        "report-failure",
+        "paper-failure"
+      ],
+      "qualification": "Each target requested once. No retry, alternate route/format/host/browser, cache/archive or copy recovery. Do not accept transfer-order, commissioning or easement snippets as original evidence. Reader size failure and observed access refusal are distinct.",
+      "claim_type": "bounded_source_access_failures"
+    },
+    {
+      "id": "DH5",
+      "finding": "No original commissioning or Council asset-handover instrument was established within this six-query search.",
+      "anchor_ids": [
+        "search-limit"
+      ],
+      "qualification": "Coverage is incomplete, so no absence/noncommissioning/nontransfer/noncompliance inference. A named transfer-order search lead is not a verified signed instrument or matching asset/recipient. All earlier actual-cash, testing, ownership and outcome gaps remain.",
+      "claim_type": "qualified_original_record_gap"
+    },
+    {
+      "id": "DH6",
+      "finding": "Recommendation: retain the construction account and hold the original commissioning/transfer chain pending a specific new permissible primary lead.",
+      "anchor_ids": [
+        "department-dates",
+        "component-route",
+        "report-failure",
+        "paper-failure",
+        "search-limit"
+      ],
+      "qualification": "Assistant mode 2 recommendation, not policy/schema adoption, canonical application or hold release. Do not reopen the failed report/paper or recover their copies. An independently published matching signed transfer/acceptance record could be useful; integrate and stop.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "department_page_updated": "2026-02-17",
+    "reported_construction_completion_month": "2023-08",
+    "department_project_status": "completed",
+    "reported_length_km": 21,
+    "department_commitment_and_estimated_cost_AUD_million": 80,
+    "department_scope_includes_business_case": true,
+    "prior_reported_pipeline_cost_AUD_million": 55,
+    "report_reader_size_bytes": 42917371,
+    "Council_paper_access_status": 403,
+    "original_commissioning_or_asset_transfer_instrument_obtained": false,
+    "search_only_transfer_order_verified": false
+  },
+  "stage_boundaries": {
+    "original_commissioning_acceptance_or_transfer_verified": false,
+    "exact_testing_commissioning_handover_dates_verified": false,
+    "replacement_and_drought_pipeline_assets_merged": false,
+    "actual_cash_or_financial_reconciliation_verified": false,
+    "measured_flows_savings_or_causal_outcomes_verified": false,
+    "absence_or_noncompliance_inferred": false,
+    "canonical_application_or_hold_release": false
+  }
+}

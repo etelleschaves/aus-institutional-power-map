@@ -1,0 +1,129 @@
+{
+  "research_only": true,
+  "original_agenda_section": "66;26.4",
+  "bounded_question": "What does a public NSW prohibition order establish about delegated building-regulation exercise and the gate to occupation certification,distinct from actual repair or later status?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/ewon-historical-governing-edition-verification.2026-11-04/findings.json",
+    "sha256": "ee689ec568be85390e35333f099fa3a7bac5c20b8d2bfe46d6c9b96dca635d1c"
+  },
+  "rows": [
+    {
+      "id": "BC1",
+      "finding": "The public original records a12February2024prohibition decision for373CrownStreet, addressed to PSR Crownview Investment PtyLtd.",
+      "anchor_ids": [
+        "dates",
+        "developer",
+        "issued-decision"
+      ],
+      "qualification": "ACN and developer designation are source observations, not new canonical identities, ownership/builder-licence verification or proof every dwelling had a defect.",
+      "claim_type": "documented_decision_and_actor_scope"
+    },
+    {
+      "id": "BC2",
+      "finding": "DavidChandler acts in the text as an authorised delegate of the Secretary under citedRABActs9.",
+      "anchor_ids": [
+        "issued-decision"
+      ],
+      "qualification": "Decision-level exercise is documented; original delegation grant, historical Act edition and signature authentication remain unverified. Do not infer office-holder continuity or legality solely from recital/title.",
+      "claim_type": "recorded_exercise_not_independent_grant"
+    },
+    {
+      "id": "BC3",
+      "finding": "Operative clause11prohibits issue of an occupation certificate until revocation.",
+      "anchor_ids": [
+        "effect-scope",
+        "duration-review"
+      ],
+      "qualification": "The broader powers recital mentions strata plans,but this operative clause does not establish a strata-registration ban. It is not a stop-work,evacuation or blanket sale prohibition.",
+      "claim_type": "operative_effect_boundary"
+    },
+    {
+      "id": "BC4",
+      "finding": "The stated reason is serious-defect satisfaction linked to a separate final rectification order of the same date.",
+      "anchor_ids": [
+        "grounds"
+      ],
+      "qualification": "That original BWRO/defect schedule and engineering evidence were not inspected. Retain regulator reasoning and reported consideration of developer submissions without independent technical/causal findings or completed-repair inference.",
+      "claim_type": "attributed_grounds_not_technical_outcome"
+    },
+    {
+      "id": "BC5",
+      "finding": "The document recites email service and prospective service on other listed offices.",
+      "anchor_ids": [
+        "service"
+      ],
+      "qualification": "Recital/intention is not an independently verified dispatch or receipt. No appeal deadline is calculated from unproved notice receipt. No personal address/contact details reidentified or private account accessed.",
+      "claim_type": "service_recital_not_receipt"
+    },
+    {
+      "id": "BC6",
+      "finding": "Order notes describe revocation, appeal and stay mechanisms without establishing later case events.",
+      "anchor_ids": [
+        "duration-review"
+      ],
+      "qualification": "The30dayperiod runs from notice with possible late leave;filing alone not automatic stay according to order notes. No verified appeal,stay,revocation,certificate,conviction or penalty payment. Preserve clause12text truncation.",
+      "claim_type": "mechanism_not_later_exercise"
+    },
+    {
+      "id": "BC7",
+      "finding": "Current status and actual repair/certification/occupation remain unresolved within the bounded search.",
+      "anchor_ids": [
+        "dates",
+        "guide",
+        "register-limit",
+        "search-limit"
+      ],
+      "qualification": "Register extraction exposed no order rows,not an empty register or no-revocation finding. Publication/file-update dates differ; generic current guidance does not prove the case lifecycle or historical law.",
+      "claim_type": "bounded_status_and_version_limits"
+    },
+    {
+      "id": "BC8",
+      "finding": "Recommendation: separate authority/grant,issued order,service,review/stay,rectification,revocation,certificate and actual occupation or transaction.",
+      "anchor_ids": [
+        "issued-decision",
+        "effect-scope",
+        "grounds",
+        "service",
+        "duration-review",
+        "register-limit"
+      ],
+      "qualification": "Assistantmode2research only; no adopted schema/policy,allocated ID,canonical/catalogue application or hold release. Future research needs a permissible matched originalBWRO or later case instrument.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "order_date_recited": "2024-02-12",
+    "landing_publication_date": "2024-02-12",
+    "PDF_last_updated_date": "2024-06-21",
+    "developer_name": "PSR Crownview Investment Pty Ltd",
+    "developer_ACN": "601764578",
+    "building_address": "373 Crown Street, Wollongong NSW2500",
+    "lot": "Lot100DP1214547",
+    "reported_towers": 2,
+    "reported_dwellings": 149,
+    "decision_maker_named": "David Chandler",
+    "authority_cited": "Residential Apartment Buildings(Compliance and Enforcement Powers)Act2020,s9",
+    "operative_clause": 11,
+    "operative_restriction": "issue_of_occupation_certificate",
+    "separate_BWRO_date_recited": "2024-02-12",
+    "appeal_days_from_notice_in_order_notes": 30,
+    "extracted_clause12_truncated": true,
+    "register_rows_exposed": false,
+    "later_status_verified": false
+  },
+  "stage_boundaries": {
+    "original_historical_Act_and_delegation_independently_verified": false,
+    "actual_service_receipt_verified": false,
+    "operative_strata_registration_stopwork_eviction_or_all_sales_ban_established": false,
+    "actual_appeal_stay_revocation_certificate_verified": false,
+    "independent_defect_rectification_safe_occupation_or_transaction_verified": false,
+    "actual_conviction_fine_or_payment_verified": false,
+    "private_resident_account_accessed": false,
+    "canonical_application_or_hold_release": false,
+    "policy_or_schema_adopted": false
+  }
+}

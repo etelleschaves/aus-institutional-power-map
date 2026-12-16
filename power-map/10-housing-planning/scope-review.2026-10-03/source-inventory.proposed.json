@@ -1,0 +1,1970 @@
+{
+  "inventory_version": "0.1.0",
+  "status": "proposed_scope_review_not_capture_authorization",
+  "checked_on": "2026-10-03",
+  "case_id": "PP-2021-3265",
+  "kind": "source_link_metadata_and_access_observations_not_archived_evidence",
+  "source_index_url": "https://www.planningportal.nsw.gov.au/ppr/finalisation/waterloo-estate-south",
+  "method_notes": [
+    "Extracted distinct exact href document URLs in source order; retained first encountered title/group. Repeated appearances of identical URLs are not separate inventory rows.",
+    "W identifiers and X identifiers are local inventory references, not canonical source or entity IDs.",
+    "HEAD 200 establishes header access only, not readable content, unchanged bytes or substantive correctness.",
+    "Only temporary/in-memory PDF inspection performed; no project raw/manifests or canonical evidence created.",
+    "Literal plus characters in published S3 URLs must be preserved. A tested percent-encoded-plus variant returned404 while the exact href returned200.",
+    "Last-Modified response headers are not assumed publication dates.",
+    "Two URLs with similar titles are not deduplicated publications until version/content comparison."
+  ],
+  "summary": {
+    "portal_distinct_urls": 119,
+    "portal_head_tested": 41,
+    "portal_head_http200": 41,
+    "portal_direct_pdf_verified": 7,
+    "portal_primary_proposed": 32,
+    "supplementary_primary_proposed": 10,
+    "primary_items_proposed": 42,
+    "context_reference_items_proposed": 4,
+    "alternate_reference_only_items": 2,
+    "not_selected_portal_items": 87
+  },
+  "records": [
+    {
+      "id": "W01",
+      "title": "Plan Finalisation Report",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Plan+Finalisation+Report.pdf",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_at": "2026-10-03T18:45:27.446643+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 1010395,
+        "last_modified_header": "Thu, 10 Nov 2022 04:56:00 GMT",
+        "get_http_status": 200,
+        "bytes": 1010395,
+        "pages": 42,
+        "first_page_searchable": true,
+        "inspection_note": "Title and initial pages inspected for feasibility only; full extraction/review not performed."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W02",
+      "title": "Final Design Guide – Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Final+Design+Guide+-+Waterloo+Estate+(South).pdf",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:27.446951+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 8575130,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:59 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W03",
+      "title": "Attachment Maps – Final Maps",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+Maps+-+Final+Maps.pdf",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:27.447033+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 8562285,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:55 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W04",
+      "title": "Attachment A – Final planning proposal – Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+A+-+Final+planning+proposal+-+Waterloo+Estate+(South).PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_at": "2026-10-03T18:45:27.447094+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 12518020,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:41 GMT",
+        "get_http_status": 200,
+        "bytes": 12518020,
+        "pages": 85,
+        "first_page_searchable": true,
+        "inspection_note": "Title and initial pages inspected for feasibility only; full extraction/review not performed."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W05",
+      "title": "Attachment C – Gateway determination – Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+C+-+Gateway+Determination+-+Waterloo+Estate+(South).PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:28.274868+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 963146,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:43 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W06",
+      "title": "Attachment C1 – Alteration of Gateway determination (28 January 2022)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+C1-+Alteration+of+Gateway+determination+(28+January+2022).PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:28.289142+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 135295,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:43 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W07",
+      "title": "Attachment C2 – Alteration of Gateway determination (7 July 2022)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+C2+-+Alteration+of+Gateway+determination+(7+July+2022).PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:28.292135+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 135811,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:44 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W08",
+      "title": "Attachment D – Submissions report (Keylan) – Waterloo",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+D+-+Submissions+report+(Keylan)+-+Waterloo.PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_at": "2026-10-03T18:45:28.292296+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 642177,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:44 GMT",
+        "get_http_status": 200,
+        "bytes": 642177,
+        "pages": 29,
+        "sha256_inspection_only": "2b58ef0a38f7db9a7ee0386ae059257080d9263933063eebaaa53974675da62e",
+        "inspection_note": "Relevant pages 8,9,12 visually inspected; source counts conflict; alternate X15 byte-identical."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W09",
+      "title": "Attachment E – PPA response to LAHC submission – Waterloo south",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+E+-+PPA+response+to+LAHC+submission-+Waterloo+south.PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:28.907955+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 123386,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:45 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W10",
+      "title": "Attachment F – PPA response to Council submission – Waterloo south",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+F+-+PPA+Response+to+Council+submission+-+Waterloo+south.PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:28.916174+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 136547,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:45 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W11",
+      "title": "Attachment G – Schedule of post-exhibition amendments",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+G+-+Schedule+of+post-exhibition+amendments.PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_at": "2026-10-03T18:45:28.928900+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 128866,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:45 GMT",
+        "get_http_status": 200,
+        "bytes": 128866,
+        "pages": 8,
+        "first_page_searchable": true,
+        "inspection_note": "Title and initial pages inspected for feasibility only; full extraction/review not performed."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W12",
+      "title": "Attachment H – Gateway Determination Report",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+H+-+Gateway+Determination+Report.PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:28.929107+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 3109796,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:47 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W13",
+      "title": "Attachment I – Overshadowing analysis (Hassell) – Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+I+-++Overshadowing+analysis+(Hassell)+-+Waterloo+Estate+(South).PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:29.529340+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 7888921,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:51 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W14",
+      "title": "Attachment J – Revised addendum to urban design (Hassell) – Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Attachment+J+-+Revised+addendum+to+urban+design+(Hassell)+-+Waterloo+Estate+(South).PDF",
+      "group": "View the final plan package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:29.558173+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 166618791,
+        "last_modified_header": "Thu, 10 Nov 2022 04:55:37 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W15",
+      "title": "Cover letter and Attachment A – schedule of post-exhibition amendments",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Cover+letter+and+Attachment+A+-+schedule+of+post-exhibition+amendments.pdf",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:29.634354+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 157666,
+        "last_modified_header": "Wed, 10 Aug 2022 02:14:50 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W16",
+      "title": "Planning proposal - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/REVISE~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:29.649769+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 8236072,
+        "last_modified_header": "Wed, 10 Aug 2022 02:16:17 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W17",
+      "title": "Draft design guide - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/DRAFTD~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:30.156466+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 8641756,
+        "last_modified_header": "Wed, 10 Aug 2022 02:16:12 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W18",
+      "title": "Original supporting study - Consultation and Visioning Report - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/2CONSU~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:30.183744+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 62397616,
+        "last_modified_header": "Wed, 10 Aug 2022 02:22:29 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W19",
+      "title": "Original supporting study - Visual Impact Assessment - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/3VISUA~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W20",
+      "title": "Original supporting study - Housing Diversity and Affordability Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/5HOUSI~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:30.288810+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 11209854,
+        "last_modified_header": "Wed, 10 Aug 2022 02:22:33 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W21",
+      "title": "Original supporting study - Utilities and Infrastructure Servicing Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/6UTILI~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W22",
+      "title": "Original supporting study - Social Baseline Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/7SOCIA~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:30.289010+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 5866486,
+        "last_modified_header": "Wed, 10 Aug 2022 02:22:37 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W23",
+      "title": "Original supporting study - Social Sustainability Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/8SOCIA~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:30.841606+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 11241336,
+        "last_modified_header": "Wed, 10 Aug 2022 02:22:41 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W24",
+      "title": "Original supporting study - Flora and Fauna Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/13FLOR~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W25",
+      "title": "Original supporting study - Ecologically Sustainable Development Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/14ECOL~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W26",
+      "title": "Original supporting study - Air Quality Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/17AIRQ~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W27",
+      "title": "Original supporting study - Light Spill Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/18LIGH~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W28",
+      "title": "Original supporting study - Aeronautical Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/20AERO~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W29",
+      "title": "Original supporting study - Community Facilities Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/24COMM~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W30",
+      "title": "Original supporting study - Urban Design and Public Domain Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/1URBAN~3.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W31",
+      "title": "Original supporting study - Urban Design Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/21URBA~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W32",
+      "title": "Original supporting study - Urban Design and Public Domain Study (Appendices 1) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/1URBAN~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W33",
+      "title": "Original supporting study - Urban Design and Public Domain Study (Appendices 2) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/1URBAN~2.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W34",
+      "title": "Original supporting study - Transport Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORCFC8~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W35",
+      "title": "Original supporting study - Climate Change Adaptation Report - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/9CLIMA~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W36",
+      "title": "Original supporting study - Heritage Impact Statement - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/10HERI~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W37",
+      "title": "Original supporting study - Aboriginal Cultural Heritage Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/11ABOR~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W38",
+      "title": "Original supporting study - Urban Forest Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/12URBA~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W39",
+      "title": "Original supporting study - Water Quality, Flooding and Storm water Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/15WATE~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W40",
+      "title": "Original supporting study - Noise and Vibration Assessment - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/16NOIS~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W41",
+      "title": "Original supporting study - Pedestrian Wind Environment Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/19PEDE~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W42",
+      "title": "Original supporting study - Environmental Wind Assessment - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/22ENVI~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W43",
+      "title": "Original supporting study - Retail Review - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/23RETA~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W44",
+      "title": "Gateway required study - Financial feasibility assessment (Savills) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/1FINAN~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W45",
+      "title": "Gateway required study - Addendum to urban design report (Hassell) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/2ADDEN~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W46",
+      "title": "Gateway required study - Updated transport assessment report (Bitzios) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/3UPDAT~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W47",
+      "title": "Gateway required study - Addendum to climate change mitigation and adaptation (GHD) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/4ADDEN~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W48",
+      "title": "Gateway required study - Addendum to heritage impact assessment (Artefact) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/5ADDEN~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W49",
+      "title": "Gateway required study - Addendum to urban forest report (Aspect) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/6ADDEN~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W50",
+      "title": "Gateway required study - Water quality, flooding and storm water report (GHD) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/7WATER~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W51",
+      "title": "Gateway required study - Addendum to wind report (Arup) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/9ADDEN~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W52",
+      "title": "Gateway required study - Addendum to Economic Development, Retail and Services report (SGS Economics and Planning) - Waterloo Es",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/8ADDEN~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W53",
+      "title": "Additional supporting study - Aboriginal cultural heritage study (Artefact) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/1ADDEN~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W54",
+      "title": "Additional supporting study - Acoustic report (Marshall Day) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/2ACOUS~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W55",
+      "title": "Additional report prepared post-exhibition – Addendum updated transport assessment (Bitzios) – Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/2.+Addendum+updated+transport+assessment+(Bitzios)+-+Waterloo+Estate+.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W56",
+      "title": "Additional report prepared post-exhibition – Submissions report (Keylan) – Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/3.+Submissions+report+(Keylan)+-+Waterloo.pdf",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:31.042377+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 642177,
+        "last_modified_header": "Wed, 10 Aug 2022 08:15:36 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W57",
+      "title": "Additional report prepared post-exhibition – Revised addendum to urban design (Hassell) – Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/4.+Revised+addendum+to+urban+design+(Hassell)+-+Waterloo+Estate+(So.pdf",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W58",
+      "title": "Additional report prepared post-exhibition – Overshadowing analysis (Hassell) – Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/5.+Overshadowing+analysis+(Hassell)+-+Waterloo+Estate+(South).pdf",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W59",
+      "title": "Draft maps – Waterloo Estate (South)",
+      "source_href": "//shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/DRAFTM~1.PDF",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/DRAFTM~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W60",
+      "title": "Gateway Determination - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/1GATEW~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W61",
+      "title": "Alteration of Gateway determination (28 January 2022) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/2ALTER~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W62",
+      "title": "Alteration of Gateway determination (7 July 2022) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/3ALTER~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W63",
+      "title": "Planning Proposal maps - Draft maps - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/DRAFTM~1.PDF",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W64",
+      "title": "CPTED (Mecone) - Waterloo_M-191636",
+      "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE PEC-DPE-EP-WORK PP-2021-3265!20240705T044916.900 GMT",
+      "group": "View the finalisation document package",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W65",
+      "title": "Planning proposal submissions",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Final+submissions+document+-+Waterloo+south.pdf",
+      "group": "View the feedback collected during the exhibition",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_at": "2026-10-03T18:45:31.044490+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 27333319,
+        "last_modified_header": "Thu, 21 Jul 2022 04:37:42 GMT",
+        "get_http_status": 200,
+        "bytes": 27333319,
+        "pages": 554,
+        "inspection_note": "June 2022 cover and beginning inspected; no full item segmentation. Incidental personal information present; restricted original only after approval.",
+        "privacy_class": "public_source_contains_personal_information"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W66",
+      "title": "Gateway Determination Waterloo South Gateway Determination June 2021",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Gateway+Determination+Waterloo+South+Gateway+Determination_V1_June.pdf",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:31.044683+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 963146,
+        "last_modified_header": "Wed, 10 Aug 2022 01:01:24 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W67",
+      "title": "Gateway determination report - Waterloo South Gateway Determination Report June 2021",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/REPORT+-+Waterloo+South+Gateway+Determination+Report_V1_June.pdf",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:31.498139+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 3109796,
+        "last_modified_header": "Wed, 10 Aug 2022 01:01:26 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W68",
+      "title": "Gateway determination report - Att F - Waterloo South IAG Final Report May 2021",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Att+F+-+Waterloo+South+IAG+Final+Report+May+2021_V1.pdf",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:31.672686+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 9400949,
+        "last_modified_header": "Wed, 10 Aug 2022 00:12:39 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W69",
+      "title": "Gateway letter to council - Letter to Planning Proposal Authority Waterloo South Gateway Determination June 2021",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Letter+to+Planning+Proposal+Authority+Waterloo+South+.pdf",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:31.677042+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 550070,
+        "last_modified_header": "Wed, 10 Aug 2022 01:01:25 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W70",
+      "title": "Alteration of Gateway determination - letter to PPA January 2022",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Alteration+of+Gateway+determination+-+letter+to+PPA.pdf",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:31.677218+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 70445,
+        "last_modified_header": "Wed, 10 Aug 2022 00:12:35 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W71",
+      "title": "Attachment A - Alteration of Gateway determination January 2022",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Attachment+A+-+Alteration+of+Gateway+determination.pdf",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:32.113165+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 99652,
+        "last_modified_header": "Wed, 10 Aug 2022 00:12:39 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W72",
+      "title": "Planning proposal - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Planning+proposal+-+Waterloo+Estate+(South)_V1.pdf",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_at": "2026-10-03T18:45:32.270894+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 7291104,
+        "last_modified_header": "Wed, 10 Aug 2022 00:12:57 GMT",
+        "get_http_status": 200,
+        "bytes": 7291104,
+        "pages": 85,
+        "first_page_searchable": true,
+        "inspection_note": "Title and initial pages inspected for feasibility only; full extraction/review not performed."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W73",
+      "title": "Planning Proposal maps - Draft maps - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Draft+maps+-+Waterloo+Estate+(South)_V1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:32.278453+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 12143847,
+        "last_modified_header": "Wed, 10 Aug 2022 00:12:47 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W74",
+      "title": "Draft design guide - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Draft+design+guide+-+Waterloo+Estate+(South)_V1.pdf",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:32.286777+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 7030043,
+        "last_modified_header": "Wed, 10 Aug 2022 00:12:43 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W75",
+      "title": "Explanation of provisions - Waterloo Estate (South).",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Explanation+of+provisions+-+Waterloo+Estate+(South).PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:32.721102+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 138315,
+        "last_modified_header": "Wed, 10 Aug 2022 00:12:49 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W76",
+      "title": "Draft Infrastructure Schedule - Waterloo Estate (South) CoS & LAHC March 2022",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/Draft+Infrastructure+Schedule+-+Waterloo+Estate+(South).pdf",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:32.876505+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 138275,
+        "last_modified_header": "Wed, 10 Aug 2022 00:12:43 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W77",
+      "title": "Implementation of Gateway conditions table - Waterloo Estate (South) February 2022.",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/IMPLEM~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:32.886104+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 191649,
+        "last_modified_header": "Wed, 10 Aug 2022 00:19:15 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W78",
+      "title": "Gateway required study - Financial feasibility assessment (Savills) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/GATEWA~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W79",
+      "title": "Gateway required study - Addendum to urban design report (Hassell) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/GATEWA~2.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W80",
+      "title": "Gateway required study - Updated transport assessment report (Bitzios) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/GATEWA~3.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W81",
+      "title": "Gateway required study - Addendum to climate change mitigation and adaptation (GHD) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/GATEWA~4.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W82",
+      "title": "Gateway required study - Addendum to heritage impact assessment (Artefact) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/GABB34~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W83",
+      "title": "Additional supporting study - Aboriginal cultural heritage study (Artefact) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ADDITI~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W84",
+      "title": "Gateway required study - Addendum to urban forest report (Aspect) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/GAE9FD~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W85",
+      "title": "Gateway required study - Water quality, flooding and storm water report (GHD) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/GA57D6~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W86",
+      "title": "Gateway required study - Addendum to wind report (Arup) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/GA1106~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W87",
+      "title": "Gateway required study - Addendum to Economic Development, Retail and Services report (SGS Economics and Planning) - Waterloo Es",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/GAFCE2~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W88",
+      "title": "Additional supporting study - Acoustic report (Marshall Day) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ADDITI~2.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W89",
+      "title": "Original supporting study - Consultation and Visioning Report - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORIGIN~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W90",
+      "title": "Original supporting study - Visual Impact Assessment - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORIGIN~2.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W91",
+      "title": "Original supporting study - Housing Diversity and Affordability Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORIGIN~3.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W92",
+      "title": "Original supporting study - Utilities and Infrastructure Servicing Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORIGIN~4.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W93",
+      "title": "Original supporting study - Social Baseline Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/OR8DC2~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W94",
+      "title": "Original supporting study - Social Sustainability Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/OR157E~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W95",
+      "title": "Original supporting study - Flora and Fauna Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORCF64~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W96",
+      "title": "Original supporting study - Ecologically Sustainable Development Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORC00A~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W97",
+      "title": "Original supporting study - Air Quality Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/OR5F01~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W98",
+      "title": "Original supporting study - Light Spill Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/OR3C54~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W99",
+      "title": "Original supporting study - Aeronautical Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/OR6F25~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W100",
+      "title": "Original supporting study - Community Facilities Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORCC3B~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W101",
+      "title": "Original supporting study - Urban Design and Public Domain Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORE761~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W102",
+      "title": "Original supporting study - Urban Design Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORA6F1~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W103",
+      "title": "Original supporting study - Urban Design and Public Domain Study (Appendices 1) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/OR8655~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W104",
+      "title": "Original supporting study - Urban Design and Public Domain Study (Appendices 2) - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/OR3415~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W105",
+      "title": "Original supporting study - Climate Change Adaptation Report - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORE74D~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W106",
+      "title": "Original supporting study - Heritage Impact Statement - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORF3E4~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W107",
+      "title": "Original supporting study - Aboriginal Cultural Heritage Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORA9ED~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W108",
+      "title": "Original supporting study - Urban Forest Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORA6A5~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W109",
+      "title": "Original supporting study - Water Quality, Flooding and Storm water Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORA394~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W110",
+      "title": "Original supporting study - Noise and Vibration Assessment - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/OR377B~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W111",
+      "title": "Original supporting study - Pedestrian Wind Environment Study - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORC92A~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W112",
+      "title": "Original supporting study - Environmental Wind Assessment - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORD73A~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W113",
+      "title": "Original supporting study - Retail Review - Waterloo Estate (South)",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Exhibited+documents+-+Waterloo+South/Exhibited+documents+-+49/ORF4E2~1.PDF",
+      "group": "View the documents exhibited in early 2022",
+      "format": "pdf",
+      "scope_role": "not_selected_first_capture",
+      "access": {
+        "status": "listed_not_tested"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W114",
+      "title": "Gateway Determination Waterloo South",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Gateway+determination+-+6/Gateway+Determination+Waterloo+South+Gateway+Determination.pdf",
+      "group": "View the original planning package and Gateway Determination",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:32.888149+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 963146,
+        "last_modified_header": "Wed, 10 Aug 2022 00:09:08 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W115",
+      "title": "Report - Waterloo South Gateway Determination Report",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Gateway+determination+-+6/REPORT+-+Waterloo+South+Gateway+Determination+Report_V1.pdf",
+      "group": "View the original planning package and Gateway Determination",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:33.335454+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 3109796,
+        "last_modified_header": "Wed, 10 Aug 2022 00:09:10 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W116",
+      "title": "Att F - Waterloo South IAG Final Report May 2021",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Gateway+determination+-+6/Att+F+-+Waterloo+South+IAG+Final+Report+May+2021_V1.pdf",
+      "group": "View the original planning package and Gateway Determination",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:33.492047+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 9400949,
+        "last_modified_header": "Wed, 10 Aug 2022 00:09:07 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W117",
+      "title": "Att A - Council Planning Proposal Waterloo Estate South",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Gateway+determination+-+6/Att+A+-+Council+Planning+Proposal+Waterloo+Estate+South.pdf",
+      "group": "View the original planning package and Gateway Determination",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:33.555056+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 16136143,
+        "last_modified_header": "Wed, 10 Aug 2022 00:08:55 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W118",
+      "title": "Att D - LAHC Planning Proposal Waterloo South",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/Gateway+determination+-+6/Att+D+-+LAHC+Planning+Proposal.pdf",
+      "group": "View the original planning package and Gateway Determination",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "headers_verified_only",
+        "checked_at": "2026-10-03T18:45:33.580634+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 10309957,
+        "last_modified_header": "Wed, 10 Aug 2022 00:09:02 GMT"
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "W119",
+      "title": "Letter to Planning Proposal Authority Waterloo South Gateway Determination",
+      "url": "https://shared-drupal-s3fs.s3.ap-southeast-2.amazonaws.com/master-test/fapub_pdf/Keelie+Drupal+Documents/LETTER~1.PDF",
+      "group": "View the original planning package and Gateway Determination",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_at": "2026-10-03T18:45:33.984821+00:00",
+        "method": "HEAD",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "content_length": 550070,
+        "last_modified_header": "Wed, 10 Aug 2022 00:11:02 GMT",
+        "get_http_status": 200,
+        "bytes": 550070,
+        "pages": 2,
+        "first_page_searchable": false,
+        "inspection_note": "Two-page PDF has no extracted text; OCR and visual verification required."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X01",
+      "title": "Sydney Local Environmental Plan 2012 Amendment No 83",
+      "url": "https://legislation.nsw.gov.au/view/pdf/asmade/epi-2022-679",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "web_pdf_read",
+        "checked_on": "2026-10-03",
+        "pages": 7,
+        "inspection_note": "Clause 2 specifies commencement; complete legal authority analysis remains pending."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X02",
+      "title": "Council minutes 22 February 2021",
+      "url": "https://meetings.cityofsydney.nsw.gov.au/documents/g3800/Printed%20minutes%20Monday%2022-Feb-2021%2017.00%20Council.pdf?T=1",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "web_pdf_read",
+        "checked_on": "2026-10-03",
+        "pages": 65,
+        "inspection_note": "Printed pages 35–37, Item 9.2 inspected; requested authority is not granted authority."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X03",
+      "title": "Central Sydney Planning Committee minutes 18 February 2021",
+      "url": "https://meetings.cityofsydney.nsw.gov.au/documents/g3794/Printed%20minutes%20Thursday%2018-Feb-2021%2017.00%20Central%20Sydney%20Planning%20Committee.pdf?T=1",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_on": "2026-10-03",
+        "pages": 6,
+        "inspection_note": "Direct GET and pdfinfo verified; substantive passage review pending.",
+        "bytes": 350833
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X04",
+      "title": "Council resolution 11 April 2022 on Waterloo proposal and DCP",
+      "url": "https://meetings.cityofsydney.nsw.gov.au/ieDecisionDetails.aspx?AIId=12774",
+      "format": "html",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "web_html_read",
+        "checked_on": "2026-10-03",
+        "pages": null,
+        "inspection_note": "Clauses B–C inspected; proposal and separate DCP exhibition must remain distinct."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X05",
+      "title": "Council committee report 4 April 2022",
+      "url": "https://meetings.cityofsydney.nsw.gov.au/documents/s60935/Public%20Exhibition%20-%20Draft%20Waterloo%20Estate%20South%20Development%20Control%20Plan%20and%20Submission%20-%20Waterloo.pdf",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "web_pdf_read",
+        "checked_on": "2026-10-03",
+        "pages": 12,
+        "inspection_note": "PDF page 6 paragraph 8 inspected for exhibition dates."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X06",
+      "title": "Waterloo planning agreement executed register SVPA2023-4",
+      "url": "https://www.planningportal.nsw.gov.au/svpa/executed/209-cope-street-waterloo-2017-nsw-land-and-housing-corporation-planning-agreement",
+      "format": "html",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "web_html_read",
+        "checked_on": "2026-10-03",
+        "pages": null,
+        "inspection_note": "Contains four agreement-package attachments; notification and execution dates inspected."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X07",
+      "title": "Signed draft planning agreement 23 January 2023",
+      "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20SVPA2023-4!20230123T065504.432%20GMT",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_on": "2026-10-03",
+        "pages": 78,
+        "inspection_note": "Scanned draft; cover visually checked. OCR required; never substitute for executed agreement.",
+        "bytes": 16266720
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X08",
+      "title": "Explanatory note to draft planning agreement",
+      "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20SVPA2023-4!20230123T065504.076%20GMT",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_on": "2026-10-03",
+        "pages": 4,
+        "inspection_note": "Pages 1–3 inspected. Note expressly not for construing the agreement.",
+        "bytes": 375518
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X09",
+      "title": "Executed planning agreement for Waterloo Estate South",
+      "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20SVPA2023-4!20230228T004002.358%20GMT",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_on": "2026-10-03",
+        "pages": 79,
+        "inspection_note": "Scanned document; pages 1–5 inspected, including dated parties page. Full OCR and legal-term review pending.",
+        "bytes": 9770748
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X10",
+      "title": "Executed side deed attaching form of deed of accession",
+      "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20SVPA2023-4!20230228T004001.768%20GMT",
+      "format": "pdf",
+      "scope_role": "primary_proposed",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_on": "2026-10-03",
+        "pages": 8,
+        "inspection_note": "Pages 1–2 inspected; agreement supplement, not a delivered-development outcome.",
+        "bytes": 1297020
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X11",
+      "title": "City of Sydney project chronology",
+      "url": "https://www.cityofsydney.nsw.gov.au/nsw-government-projects/planning-proposal-waterloo-estate-south",
+      "format": "html",
+      "scope_role": "context_reference_proposed",
+      "access": {
+        "status": "web_html_read",
+        "checked_on": "2026-10-03",
+        "pages": null,
+        "inspection_note": "Retrospective discovery/context page with conflicting exhibition dates."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X12",
+      "title": "Department Waterloo South overview",
+      "url": "https://www.planning.nsw.gov.au/plans-in-nsw/priority-growth-areas-and-precincts/waterloo-south",
+      "format": "html",
+      "scope_role": "context_reference_proposed",
+      "access": {
+        "status": "web_html_read",
+        "checked_on": "2026-10-03",
+        "pages": null,
+        "inspection_note": "Retrospective page; 2026 material excluded except to distinguish cases."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X13",
+      "title": "Community feedback shapes future of Waterloo South 5 August 2022",
+      "url": "https://www.planning.nsw.gov.au/news/community-feedback-shapes-future-waterloo-south",
+      "format": "html",
+      "scope_role": "context_reference_proposed",
+      "access": {
+        "status": "web_html_read",
+        "checked_on": "2026-10-03",
+        "pages": null,
+        "inspection_note": "Contemporaneous institutional account; declared effect is not independent causal proof."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X14",
+      "title": "Waterloo South historical planning register PP-2021-3265",
+      "url": "https://www.planningportal.nsw.gov.au/ppr/finalisation/waterloo-estate-south",
+      "format": "html",
+      "scope_role": "context_reference_proposed",
+      "access": {
+        "status": "web_html_read",
+        "checked_on": "2026-10-03",
+        "pages": null,
+        "inspection_note": "119 distinct document URLs inventoried from published links; not a count of distinct publications."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X15",
+      "title": "Official alternate endpoint for Keylan July 2022 report",
+      "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PP-2021-3265%2120220801T024217.320%20GMT",
+      "format": "pdf",
+      "scope_role": "alternate_reference_only",
+      "access": {
+        "status": "direct_get_pdf_verified",
+        "checked_on": "2026-10-03",
+        "pages": 29,
+        "inspection_note": "Byte-identical alternate to W08; not a second publication or submission."
+      },
+      "canonical_record_created": false
+    },
+    {
+      "id": "X16",
+      "title": "Official alternate endpoint for Independent Advisory Group report",
+      "url": "https://apps.planningportal.nsw.gov.au/prweb/PRRestService/DocMgmt/v1/PublicDocuments/DATA-WORKATTACH-FILE%20PEC-DPE-EP-WORK%20PP-2021-3265!20210629T080037.767%20GMT",
+      "format": "pdf",
+      "scope_role": "alternate_reference_only",
+      "access": {
+        "status": "web_pdf_read",
+        "checked_on": "2026-10-03",
+        "pages": 84,
+        "inspection_note": "Pages 8–15 inspected. Candidate alternate to W116; equivalence not yet byte-verified."
+      },
+      "canonical_record_created": false
+    }
+  ]
+}

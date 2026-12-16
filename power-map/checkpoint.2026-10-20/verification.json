@@ -1,0 +1,711 @@
+{
+  "document_type": "institutional_power_map_checkpoint_verification",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-20",
+  "status": "passed",
+  "assessment_scope": "Saved local project state reviewed on 20 October, incorporating accepted work through 15 October. Not a fresh external currentness, legal, hosted-service or live-database assessment.",
+  "report": {
+    "path": "power-map/Project_checkpoint.2026-10-20.md",
+    "sha256": "045c5255452670bb6407d106d5f9579f2b6f4b80479421db9f7a68905bd8ae02",
+    "bytes": 24397
+  },
+  "measurements": {
+    "catalogue_measurements": {
+      "catalogue": {
+        "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+        "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8"
+      },
+      "positions": 675,
+      "record_kinds": {
+        "identifiable_position": 617,
+        "position_pool": 58
+      },
+      "contexts": 279,
+      "single_description_contexts": 149,
+      "templates": 217,
+      "templates_used": 107,
+      "families": 20,
+      "families_represented": 19,
+      "sources": 686,
+      "evidence_scopes": {
+        "existence_and_label_only": 713
+      },
+      "coverage_cells": 480,
+      "coverage": {
+        "sampled": 101,
+        "not_surveyed": 371,
+        "route_only": 8
+      },
+      "government_levels": {
+        "commonwealth": 326,
+        "state": 217,
+        "territory": 60,
+        "local": 72
+      },
+      "null_fields": {
+        "canonical_entity_id": 675,
+        "valid_from": 675,
+        "valid_to": 675,
+        "capacity": 675
+      },
+      "identity_status": {
+        "provisional": 675
+      },
+      "review_status": {
+        "unreviewed": 675
+      }
+    },
+    "acceptance_cohorts": [
+      {
+        "ledger": {
+          "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/acceptance-ledger.json",
+          "sha256": "9ae8f360bd415ec18c38f0613404bace336cbee21557e9a8bbd17bd2fe72afc4"
+        },
+        "count": 20,
+        "ids": [
+          "AL1",
+          "AL2",
+          "AL3",
+          "AL4",
+          "LC1",
+          "LC2",
+          "LC3",
+          "LC4",
+          "LC5",
+          "NT1",
+          "NT2",
+          "NT3",
+          "NT4",
+          "NT5",
+          "NT6",
+          "NT7",
+          "PA1",
+          "PA2",
+          "PA3",
+          "PA4"
+        ],
+        "statuses": {
+          "accepted_bounded_research": 20
+        }
+      },
+      {
+        "ledger": {
+          "path": "power-map/13-government-positions/nt-health-information-acceptance.2026-10-14/acceptance-ledger.json",
+          "sha256": "4fc37e3834d78d39731667e7c8e470b7b670d0767b6e43b09381f958e5df7e37"
+        },
+        "count": 2,
+        "ids": [
+          "NTH1",
+          "NTI1"
+        ],
+        "statuses": {
+          "accepted_bounded_research_continuity": 2
+        }
+      },
+      {
+        "ledger": {
+          "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+          "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db"
+        },
+        "count": 4,
+        "ids": [
+          "LCF1",
+          "ALF1",
+          "ALF2",
+          "LGL1"
+        ],
+        "statuses": {
+          "accepted_bounded_research": 4
+        }
+      },
+      {
+        "ledger": {
+          "path": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14/acceptance-ledger.json",
+          "sha256": "4d84a62bc717d85d974148d08c178e330be5cdd37818d192450a3a3e4c52a126"
+        },
+        "count": 4,
+        "ids": [
+          "AS1",
+          "AT1",
+          "AE1",
+          "AR1"
+        ],
+        "statuses": {
+          "accepted_bounded_research": 4
+        }
+      },
+      {
+        "ledger": {
+          "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/acceptance-ledger.json",
+          "sha256": "27c01aec420db01a5de8da6d172d12e54964c5cf9ef309f8e2055d3ef9f04bdb"
+        },
+        "count": 3,
+        "ids": [
+          "PE1",
+          "PE2",
+          "PO1"
+        ],
+        "statuses": {
+          "accepted_bounded_research": 3
+        }
+      }
+    ],
+    "accepted_decisions": 33,
+    "canonical_snapshot": {
+      "file": {
+        "path": "power-map/06-phase3/local-refresh.2026-10-01/canonical-snapshot.json",
+        "sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483"
+      },
+      "snapshot_date": "2026-10-01",
+      "table_counts": {
+        "claim_corrections": 0,
+        "claim_evidence": 57,
+        "claims": 51,
+        "decision_stage_vocabulary": 10,
+        "entities": 535,
+        "entity_aliases": 834,
+        "entity_type_vocabulary": 9,
+        "event_participants": 2225,
+        "event_reforms": 103,
+        "events": 1162,
+        "evidence_anchors": 1895,
+        "evidence_sources": 271,
+        "external_identifiers": 570,
+        "predicate_vocabulary": 34,
+        "record_evidence": 5159,
+        "reform_components": 4,
+        "relationship_events": 1076,
+        "relationships": 1160,
+        "resistance_channel_vocabulary": 14,
+        "source_catalog": 34,
+        "source_snapshots": 32
+      }
+    },
+    "preservation": {
+      "protected_files": 646,
+      "canonical_components": 14,
+      "hash_mismatches": 0,
+      "anchors": [
+        {
+          "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/preservation-baseline.json",
+          "sha256": "4f00d17e606c93808e4afe70866e463a2d7ba2942f000ffee9ec8a58730345bd"
+        },
+        {
+          "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/verification.json",
+          "sha256": "c29f3c4c0ed3ed42941e4d18f59824dbc332399f6cacc31874a8f264bf8bdfaf"
+        },
+        {
+          "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/verification.json",
+          "sha256": "a942fa6d8a56b7c6cee5c32006d2d8d8dd2c4c2787ec1a99401e68292de821c6"
+        }
+      ],
+      "derivation": "628 baseline files +11 follow-up artifacts +1 follow-up receipt +5 acceptance artifacts +1 acceptance receipt",
+      "tracked_reference_set_sha256": "5a24209490a2de8349918a43ff87c10a7770682565c77b7877aa73ea866da49d",
+      "canonical_release_components": [
+        {
+          "path": "power-map/01-ontology/Canonical_glossary.md",
+          "sha256": "8f827df26b83020df411318917c97902b4bfb811b88acacd47f1f6d4e1f98b28"
+        },
+        {
+          "path": "power-map/01-ontology/controlled-vocabulary.v0.2.0.json",
+          "sha256": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609"
+        },
+        {
+          "path": "power-map/01-ontology/schemas/entity.schema.v0.2.0.json",
+          "sha256": "7f652a06d56954347f4fb7e051acc0101d79f6fa5a6c73ac2404f0a519758e79"
+        },
+        {
+          "path": "power-map/01-ontology/schemas/relationship.schema.v0.2.0.json",
+          "sha256": "ed60212e8fe41980cf4a58bb7ddb11c00e0d37502f01a0a319d8c1e0cc4f57ec"
+        },
+        {
+          "path": "power-map/01-ontology/schemas/event.schema.v0.1.0.json",
+          "sha256": "530e0b0426944f0601392a1cb39d1970286bbc1c8b088edae200c721243af0d1"
+        },
+        {
+          "path": "power-map/01-ontology/schemas/evidence.schema.v0.1.0.json",
+          "sha256": "f9dc118fcbb32d6e3ce98f9852f5573facb576c73c38ee18edcf2126422214b3"
+        },
+        {
+          "path": "power-map/01-ontology/schemas/reform_component.schema.v0.1.0.json",
+          "sha256": "5bf4ef19c7fecdd5d07f6f5f9a3f024ee07e7af18b6107fb020dfde1e2f19074"
+        },
+        {
+          "path": "power-map/01-ontology/schemas/claim.schema.v0.1.0.json",
+          "sha256": "090a4a895aaf542507f29aba425a76fa63fc248d5579ea8c3cf0f8e37fedbe8e"
+        },
+        {
+          "path": "power-map/01-ontology/schemas/claim_correction_manifest.schema.v0.1.0.json",
+          "sha256": "831e6b6a6a59e7fde899dda0d051f8b8d5880d6fba4f5a88f32d70c9d00a73cf"
+        },
+        {
+          "path": "power-map/01-ontology/schemas/submission_coverage_register.schema.v0.1.0.json",
+          "sha256": "869eba40db8985836068340e7ecd690aeaa83ec2d03cdc3b684518b0ca8d5023"
+        },
+        {
+          "path": "power-map/00-governance/Assertion_and_evidence_policy.md",
+          "sha256": "99cd6e98bced98a8d7addb6c19fbbcef7781483727ca49456a695e8058d69311"
+        },
+        {
+          "path": "power-map/00-governance/Identity_and_review_workflow.md",
+          "sha256": "cc34bc05519db50539749b8bd95a7528025b5ba7b3ad9c2f93011e18194780a6"
+        },
+        {
+          "path": "power-map/00-governance/MySuper_product_model.md",
+          "sha256": "e9204479e98a4e65adac64614be09bf664be2dca627ef237bf090ec11a797201"
+        },
+        {
+          "path": "power-map/04-validation/human-review-and-ontology-freeze.2026-09-17.md",
+          "sha256": "dadde11b53c72a85e1dc7e05cc22f0cc5f302bbdfcde547ec086d209f502f00c"
+        }
+      ]
+    },
+    "retained_global_holds": [
+      "C3",
+      "R10",
+      "R11",
+      "gpo-0648",
+      "gpo-0650",
+      "gpo-0651",
+      "gpo-0652",
+      "JI1",
+      "JI2",
+      "JI3",
+      "JI4"
+    ]
+  },
+  "checks": {
+    "latest_acceptance_validation": {
+      "status": "pass",
+      "errors": [],
+      "accepted_research_dispositions": 3,
+      "retained_study_gaps": 9,
+      "prior_research_updates_verified": 4,
+      "prior_gap_updates_verified": 7,
+      "retained_global_holds": 11,
+      "protected_prior_files_verified": 640,
+      "canonical_components_verified": 14,
+      "catalogue_description_count": 675,
+      "operational_authority_chain_complete": false,
+      "current_authority_certified": false,
+      "navigation_update": "separately hash-bound",
+      "catalogue_or_canonical_applications": 0,
+      "scope": "Exact research acceptance, source qualifications, narrowly updated prior dispositions, retained gaps and preservation; not new evidence or legal-truth verification."
+    },
+    "tests": {
+      "status": "pass",
+      "acceptance_tests": 66,
+      "research_tests": 37,
+      "total": 103,
+      "rerun_by": "root_and_separate_assistant",
+      "scope": "Latest acceptance and follow-up suites only; not every historical project suite."
+    },
+    "workbench_build": {
+      "status": "pass",
+      "command": "power-map/system/.venv/bin/python -B power-map/apps/decision-case-workbench/tools/build_workbench.py --check",
+      "output": "PASS: 2 unchanged local cases; outputs match; no files written"
+    },
+    "local_links": {
+      "existing_occurrences_checked": 25,
+      "new_verification_link": 1,
+      "percent_encoded_paths_decoded": true
+    },
+    "independent_assistant_reviews": {
+      "human_review_claimed": false,
+      "status": "passed",
+      "reviews": [
+        {
+          "scope": "Catalogue metrics, coverage membership and preservation",
+          "result": "Independent counts and hashes agree; 646 tracked files, 14 canonical components and all 11 holds preserved. Coverage remains sampling rather than completeness."
+        },
+        {
+          "scope": "Accepted authority and identity findings",
+          "result": "33 distinct accepted decisions and later scoped resolutions verified. Current research dispositions, unperformed applications and remaining evidence gaps are distinguished."
+        },
+        {
+          "scope": "Wider project and original purpose",
+          "result": "Delivered applications and deferred deployment correctly bounded. Added explicit Treasury/body-parent reconciliation and absent-product lifecycle gaps."
+        }
+      ]
+    }
+  },
+  "input_files": [
+    {
+      "path": "Australian_institutional_power_map to provide.md",
+      "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19",
+      "bytes": 169500
+    },
+    {
+      "path": "Australian_institutional_power_map_implementation_plan.md",
+      "sha256": "c5f3a884184017f9261c96476b7fa604edce18a92a22987caa0463181c6fb681",
+      "bytes": 32946
+    },
+    {
+      "path": "power-map/01-ontology/Canonical_glossary.md",
+      "sha256": "8f827df26b83020df411318917c97902b4bfb811b88acacd47f1f6d4e1f98b28",
+      "bytes": 7260
+    },
+    {
+      "path": "power-map/01-ontology/controlled-vocabulary.v0.2.0.json",
+      "sha256": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609",
+      "bytes": 12176
+    },
+    {
+      "path": "power-map/01-ontology/releases/ontology-release.v0.3.0.json",
+      "sha256": "18c5b4364d2516e27fc694655b7d6a314cece64f02be0f56aae48fa9ab2d3d8e",
+      "bytes": 3205
+    },
+    {
+      "path": "power-map/01-ontology/schemas/entity.schema.v0.2.0.json",
+      "sha256": "7f652a06d56954347f4fb7e051acc0101d79f6fa5a6c73ac2404f0a519758e79",
+      "bytes": 3806
+    },
+    {
+      "path": "power-map/06-phase3/cross-domain-audit.2026-10-03/Cross_domain_link_audit.md",
+      "sha256": "b7a7236bdfcd4bbf4d7e24bd625de686c4222ca0436b5175db8df4e62ae1cd30",
+      "bytes": 10729
+    },
+    {
+      "path": "power-map/06-phase3/historical-outcomes-checkpoint.2026-09-21.md",
+      "sha256": "fd2f8fd97a654d0c6de61d552cc686c79619e2ea4fe3b3b900af8134c9fc56db",
+      "bytes": 2044
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/canonical-snapshot.json",
+      "sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483",
+      "bytes": 6639499
+    },
+    {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/README.md",
+      "sha256": "4302de1eb4e85c3da292f9fc1eab247c07e6559664ef2f6c6b08ece4a7757aea",
+      "bytes": 5584
+    },
+    {
+      "path": "power-map/06-phase3/shared-profile-release.2026-10-03/README.md",
+      "sha256": "662945d22a7e44385d477cb4ff8cc389015673cfc4a06a57c238564108f96005",
+      "bytes": 5623
+    },
+    {
+      "path": "power-map/08-procurement-consulting/README.md",
+      "sha256": "4bd7093cec19f71ddd4e1f516818cf8ce0af338afb8d943c222b9611dd63d642",
+      "bytes": 14465
+    },
+    {
+      "path": "power-map/09-appointments-interlocks/STATUS.overlap.2026-10-03.md",
+      "sha256": "483f40799285ee67032abba0a27aff6b721e76d6b2c5229d6ee5ac7ef87cb796",
+      "bytes": 4572
+    },
+    {
+      "path": "power-map/10-housing-planning/response-brief.2026-10-04/README.md",
+      "sha256": "8f86f251c9075057126a762de94acbec3fc353bb7dc2094c2562dbfdd9eb8fef",
+      "bytes": 3863
+    },
+    {
+      "path": "power-map/11-institutional-explanations/case-format.2026-10-05/README.md",
+      "sha256": "c448559cc3d23c876da85da0e6e1a8d2c8008e1ccc5b9974c500ddd6a0d0d631",
+      "bytes": 12384
+    },
+    {
+      "path": "power-map/11-institutional-explanations/evidence-sprint.2026-10-05/README.md",
+      "sha256": "6163b19bb6539dd5d7f650f2693e194685027fc3574b137b587f8543b9b6bb40",
+      "bytes": 3688
+    },
+    {
+      "path": "power-map/12-funding-delivery/redcliffe-agreements.2026-10-05/README.md",
+      "sha256": "a283c4e4c539f53f5c3bc4b2bdfbb8decd2ddf4c1e4a13f4810bbfed2b8dfb45",
+      "bytes": 6816
+    },
+    {
+      "path": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "4d84a62bc717d85d974148d08c178e330be5cdd37818d192450a3a3e4c52a126",
+      "bytes": 46884
+    },
+    {
+      "path": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14/approval.json",
+      "sha256": "440f869e00ee2cbfa01536231ac33dc3e30c256c82fe4e8cf5d6ccd91e57e97b",
+      "bytes": 2801
+    },
+    {
+      "path": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14/README.md",
+      "sha256": "94e4d8947f1942016ee5191aee85b9f5ce0cc3a4abf21b9d3a643fac25b16f08",
+      "bytes": 4709
+    },
+    {
+      "path": "power-map/13-government-positions/albury-operational-acceptance.2026-10-14/verification.json",
+      "sha256": "df0093298575c311f8d55c925fbb4dc9bff302a70cb3c0008289bc4064400fb2",
+      "bytes": 3095
+    },
+    {
+      "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/acceptance-ledger.json",
+      "sha256": "27c01aec420db01a5de8da6d172d12e54964c5cf9ef309f8e2055d3ef9f04bdb",
+      "bytes": 30089
+    },
+    {
+      "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/approval.json",
+      "sha256": "deaab9fa83d49ae9ec7e2f13904fc3ee1640b22e531014691c66ab195ddb9736",
+      "bytes": 2771
+    },
+    {
+      "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/README.md",
+      "sha256": "7cebab3b50cf1a5226348fa156656d875ced8085487e3576247502ca067f950a",
+      "bytes": 4398
+    },
+    {
+      "path": "power-map/13-government-positions/assembly-exercise-acceptance.2026-10-15/verification.json",
+      "sha256": "a942fa6d8a56b7c6cee5c32006d2d8d8dd2c4c2787ec1a99401e68292de821c6",
+      "bytes": 3499
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "9ae8f360bd415ec18c38f0613404bace336cbee21557e9a8bbd17bd2fe72afc4",
+      "bytes": 26569
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/approval.json",
+      "sha256": "e1c45372d67f36c019d53a78894dc279f5a52640e7c7308806a9e619cc71a64f",
+      "bytes": 3407
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/README.md",
+      "sha256": "f2a36ca11ba8849f2930c8854dae448da6c8302f539a231a5b72c7c1472ccf7c",
+      "bytes": 2239
+    },
+    {
+      "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/verification.json",
+      "sha256": "b61a3982cd788896461d41f58054c3843ce48c3608bb195571c169b19908de10",
+      "bytes": 1736
+    },
+    {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "ffd3c71b35124fc138ea2a7375b60b620011bec286bc4f50026a221389c616db",
+      "bytes": 45571
+    },
+    {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/approval.json",
+      "sha256": "78a04e40d5281197043fb44a06330e3a8213d85504acb7e89b6e550dd08815dd",
+      "bytes": 2760
+    },
+    {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/README.md",
+      "sha256": "5edcf66229c23e0fc63a204df72d4fb39aaf9294c6e4f403f2ca6a729ce0fc9e",
+      "bytes": 3647
+    },
+    {
+      "path": "power-map/13-government-positions/court-albury-acceptance.2026-10-14/verification.json",
+      "sha256": "2dfc33036f7c23f5596f5a3731e866c49909406f454c11b4b1deb741fa583141",
+      "bytes": 2833
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/README.md",
+      "sha256": "5126104c21c62a75c7888ce35043df5dd66ca18a62663ad8cb17117705e14e50",
+      "bytes": 25116
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/applicability-ledger.json",
+      "sha256": "d136590fa65d8413224357765b9da93918aea3a0d7fb96731270b7f62c132f06",
+      "bytes": 172533
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/deferred-triage.json",
+      "sha256": "4a15341b04ae33836f14d6c6e44fe3903e2ded768a3006740784bcee2904a36d",
+      "bytes": 21348
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/README.md",
+      "sha256": "6916339638a4b2dd0096a9cf96a72d5b24967e745f6a411e06c03415fd8587d3",
+      "bytes": 9507
+    },
+    {
+      "path": "power-map/13-government-positions/diplomacy-review.2026-10-11/gaps.json",
+      "sha256": "875f35bef127d113c2b4cfc0380115cca78de7e71e10774e8142634439bbd827",
+      "bytes": 4345
+    },
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-application.2026-10-12/preservation-baseline.json",
+      "sha256": "908995566a0e67eed079cf7a980804fcea2fe2b988b944b1b2e2191b57876dc2",
+      "bytes": 114169
+    },
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-application.2026-10-12/README.md",
+      "sha256": "d2743bb13add8c05d0c53fea6645c18717927798dfbdd6f9a8c70e6d988bccf3",
+      "bytes": 5402
+    },
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-application.2026-10-12/reference-ledger.json",
+      "sha256": "618ccd5d86e2cff39af6857790b9aa8aee4b6688b806eff9b4a7c2915feaeac8",
+      "bytes": 60845
+    },
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-application.2026-10-12/verification.json",
+      "sha256": "0ac90bb3508dbc40e1e97c1017f2e65d98876898b40c3f9fd9b59db3279f6085",
+      "bytes": 9140
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/continuity-proposals.json",
+      "sha256": "097db8e91436652f8fbe211972f99439c47a571f8b0b7370cf9b1ad540dd68a4",
+      "bytes": 1053
+    },
+    {
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/README.md",
+      "sha256": "6f6f3de1693334be1a3fa352c805556285789e1cf6553b4133a10eb001352376",
+      "bytes": 4377
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/README.md",
+      "sha256": "d36fd8aa5f0be4da50290c9fee8a8021aeb6e2b0a5dcd2b13b39b5cb5249835c",
+      "bytes": 8602
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+      "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+      "bytes": 43514
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/README.md",
+      "sha256": "f00d631300cfcb79cf88f4989376d4566a1c314f5f86e27b7d7afc5ecbb9f10e",
+      "bytes": 4188
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+      "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+      "bytes": 18225
+    },
+    {
+      "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+      "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+      "bytes": 4326
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "4fc37e3834d78d39731667e7c8e470b7b670d0767b6e43b09381f958e5df7e37",
+      "bytes": 15330
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-acceptance.2026-10-14/approval.json",
+      "sha256": "755b26d1df49fcbd6b999f559ca01f98b04901451291833ff72974e2fe4a5e6b",
+      "bytes": 3003
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-acceptance.2026-10-14/README.md",
+      "sha256": "19738eb2b95d2accabb4526e8c16707b04d2c235a2442385dd1f74c3dd5d1ffa",
+      "bytes": 2905
+    },
+    {
+      "path": "power-map/13-government-positions/nt-health-information-acceptance.2026-10-14/verification.json",
+      "sha256": "f122c19ba9785c2096c01b2aad907a9308fad39507a0c32780dfe4b1b267e3f3",
+      "bytes": 2598
+    },
+    {
+      "path": "power-map/13-government-positions/political-staff-review.2026-10-11/gaps.json",
+      "sha256": "5452daac74dc38d9e20aa8c992254d7d5ff0c0a5a2123b26235460127132422f",
+      "bytes": 3000
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-15.2026-10-07/catalog.json",
+      "sha256": "586eddf42d8aac35f02de8e2edd7622d2323504b816093156620ef1f013ecbb9",
+      "bytes": 1556598
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "bytes": 1968066
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/README.md",
+      "sha256": "1a046bf0c313b8455d90c17ea9055594915a9fcff585a52124e42551fa7e48bd",
+      "bytes": 6690
+    },
+    {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "74c6972bf55c1795a7bcac783b9001ec835ee7bfaf8426dc3445b77e91909e02",
+      "bytes": 28846
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/README.md",
+      "sha256": "c9b271bdf8941abc4a32b4f86734710bc88cf01b900e9205cb4edd2f0803bd45",
+      "bytes": 6095
+    },
+    {
+      "path": "power-map/13-government-positions/spine.v0.1.0/catalog.json",
+      "sha256": "0fa12be7d4f5a12012c8194642492a4e9ff56a4ceaf4b7a427441cb322cf2329",
+      "bytes": 245129
+    },
+    {
+      "path": "power-map/13-government-positions/spine.v0.1.0/README.md",
+      "sha256": "a32125ec2310d673bd0792d96dd18077a562dc52d2bd1452e1227ecbaf05edc8",
+      "bytes": 13962
+    },
+    {
+      "path": "power-map/apps/appointments-browser/README.md",
+      "sha256": "6aa717a761fa29461e55a6a0309b5d2805e7ece74eb71ff0b4a7549544e3b46f",
+      "bytes": 9527
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/build-verification.json",
+      "sha256": "aa18704028bd3d50173c71fbe5a8ed37843e220fffc44b386ea1387f802ed188",
+      "bytes": 3511
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/index.html",
+      "sha256": "c6482e551e6b4e793e64d699f66858dc7c1e7c41d06b64b015d66c6d0de6d274",
+      "bytes": 119364
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/README.md",
+      "sha256": "a41eaaba2cb3ef52584e9a8a11501a831359adb6456bbc1f7837d8cea140b53d",
+      "bytes": 8986
+    },
+    {
+      "path": "power-map/apps/institutional-profiles/README.md",
+      "sha256": "0bb54d886f3173d0a6f31a6ac090f57c72b4ed350db6bac642e16c11c92a1959",
+      "bytes": 4886
+    },
+    {
+      "path": "power-map/Phase_3_index.md",
+      "sha256": "17dc5936b357a9c99cb4c04be5cb143bbf996a7457686227044fae3c5f5b8137",
+      "bytes": 18082
+    },
+    {
+      "path": "power-map/Project_checkpoint.2026-10-05.md",
+      "sha256": "e37758273a014737136191a3835404091d29704b4c675ad4dad696c90377e0e4",
+      "bytes": 2666
+    },
+    {
+      "path": "power-map/Project_checkpoint.2026-10-12.md",
+      "sha256": "e204d3747945f560c1e562961990d79e3a76374cb48a37627e80154538d8eb77",
+      "bytes": 26303
+    },
+    {
+      "path": "power-map/system/README.md",
+      "sha256": "d6ca2036ae1c2676f1333a3e7f225d04faacfa433c3d4e0ded37309294366684",
+      "bytes": 34122
+    }
+  ],
+  "boundaries": {
+    "report_and_receipt_only": true,
+    "source_research_performed": false,
+    "source_bytes_archived": false,
+    "prior_artifacts_modified": false,
+    "area_navigation_modified": false,
+    "catalogue_changed": false,
+    "canonical_changed": false,
+    "application_changed": false,
+    "database_accessed": false,
+    "new_approvals_recorded": [],
+    "hold_releases": [],
+    "holders_added": false,
+    "full_historical_test_suites_rerun": false,
+    "monitoring_started": false,
+    "outreach": "excluded_by_user",
+    "mcp_deployment": false,
+    "act_pilot_started": false
+  },
+  "limitations": [
+    "Counts describe saved, source-scoped research records, not current occupied offices or national completeness.",
+    "Hash and fixture checks do not establish legal truth, causal influence or source freshness.",
+    "Separate assistant audits are not independent human coding or an uncoached coworker usability trial.",
+    "The 1 October canonical snapshot was counted as a frozen file; no live database or hosted-service check was performed.",
+    "Only declared preservation anchors and checkpoint inputs were checked, not every workspace file.",
+    "Recommendations are prospective and do not authorise catalogue/canonical application or start the ACT pilot."
+  ]
+}

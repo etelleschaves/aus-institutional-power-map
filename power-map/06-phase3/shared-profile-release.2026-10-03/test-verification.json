@@ -1,0 +1,29 @@
+{
+  "canonical_database_connected": false,
+  "completed_at": "2026-10-03T18:10:02.695637+00:00",
+  "javascript_command": [
+    "node",
+    "--test",
+    "power-map/apps/institutional-profiles/tests/core.test.cjs",
+    "power-map/apps/accc-institutional-profile/tests/core.test.cjs",
+    "power-map/apps/institutional-profile/tests/core.test.cjs",
+    "power-map/apps/appointments-browser/tests/core.test.cjs",
+    "power-map/apps/appointments-browser/tests/overlap.test.cjs"
+  ],
+  "javascript_tests": 32,
+  "new_profile_javascript_tests": 8,
+  "new_profile_python_tests": 16,
+  "python_command": [
+    "power-map/system/.venv/bin/python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests"
+  ],
+  "python_skips": 0,
+  "python_tests": 260,
+  "started_at": "2026-10-03T18:08:23.386678+00:00",
+  "status": "pass",
+  "test_database": "maw_aus_phase1_verify"
+}

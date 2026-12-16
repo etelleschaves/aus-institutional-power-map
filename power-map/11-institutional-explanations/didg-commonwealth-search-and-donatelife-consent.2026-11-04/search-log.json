@@ -1,0 +1,280 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:minister.defence.gov.au \"2025\" \"17.3 million\" \"grants\"",
+    "site:defence.gov.au \"Aerobond\" \"837,456\"",
+    "site:grants.gov.au \"Fleet Space\" \"999,457\"",
+    "\"Defence Industry Development\" \"2025\" \"Security\" \"guidelines\"",
+    "site:minister.defence.gov.au defence grants July 2025 Aerobond Fleet Space",
+    "site:grants.gov.au \"AEROBOND\" \"2025\"",
+    "site:grants.gov.au \"SILENTIUM\" \"Defence Industry\"",
+    "\"defence industry development\" \"security\" \"grant opportunity guidelines\" \"June 2024\"",
+    "site:grants.gov.au \"FLEET SPACE TECHNOLOGIES\" \"Defence Industry\"",
+    "site:grants.gov.au \"AEROBOND DEFENCE\"",
+    "site:grants.gov.au \"SOIO\" \"2025\"",
+    "site:grants.gov.au \"SILENTIUM\" \"82,865\"",
+    "\"Defence Industry Development\" \"Security\" \"guidelines\" \"28 February 2025\"",
+    "\"Defence Industry Development\" \"Sovereign Industrial\" \"guidelines\" \"2024\" \"2025\"",
+    "site:donatelife.gov.au 2024 donation transplantation activity report consent registration families",
+    "site:donatelife.gov.au consent family agreement registration organ tissue donation"
+  ],
+  "query_calls": 5,
+  "queries_count": 16,
+  "queries_by_topic": {
+    "DIDG": 14,
+    "DonateLife": 2
+  },
+  "guarded_source_operations": 8,
+  "unique_original_targets": 6,
+  "readable_primary_publications": 4,
+  "selected_text_publications": 4,
+  "failed_source_requests": [
+    {
+      "url": "https://www.grants.gov.au/Go/Show?GoUuid=de378221-d93f-434e-ad9c-f23f54d50e14",
+      "status": "tool_reported_403_forbidden",
+      "tool_reported_status_code": 403,
+      "observed_origin_HTTP_status": null,
+      "attempts": 1,
+      "substantive_content_read": false,
+      "retry_or_alternate_route_used": false,
+      "tool_response": "Failed to fetch: (403) Forbidden",
+      "outcome": "Access denied through tool; exact GO6892 page and equivalent routes stopped. No origin server authentication or broad domain ban inferred."
+    },
+    {
+      "url": "https://www.grants.gov.au/Ga/Show/236dd842-2a9c-45c7-94fd-5dd24b9d2dcc",
+      "status": "tool_reported_403_forbidden",
+      "tool_reported_status_code": 403,
+      "observed_origin_HTTP_status": null,
+      "attempts": 1,
+      "substantive_content_read": false,
+      "retry_or_alternate_route_used": false,
+      "tool_response": "Failed to fetch: (403) Forbidden",
+      "outcome": "Separate award GA477972 inaccessible through tool. Search discovery not accepted as original award evidence; no same-record/copy recovery or broad domain ban."
+    }
+  ],
+  "new_access_denials_through_tool": 2,
+  "new_technical_failures": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "source_open_calls": 3,
+  "source_open_operations": 6,
+  "visual_request_calls": 1,
+  "visual_pages_requested": 2,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [
+    {
+      "url": "https://www.donatelife.gov.au/sites/default/files/2026-03/2025%20organ%20donation%20process%20factsheet%20-%20FINAL%20accessible%20PDF.pdf",
+      "physical_pages_requested": [
+        1
+      ],
+      "zero_based_pages_requested": [
+        0
+      ],
+      "request_calls": 1,
+      "observed_result": "String/reference only; no inspectable image returned. Original PDF text readable.",
+      "visual_review_completed": false,
+      "retry_or_alternate_render_used": false,
+      "do_not_repeat": true
+    },
+    {
+      "url": "https://www.donatelife.gov.au/sites/default/files/2026-03/2025%20donation%20and%20transplantation%20data%20summary%20factsheet%20-%20FINAL%20accessible%20PDF.pdf",
+      "physical_pages_requested": [
+        2
+      ],
+      "zero_based_pages_requested": [
+        1
+      ],
+      "request_calls": 1,
+      "observed_result": "String/reference only; no inspectable image returned. Original PDF table text readable.",
+      "visual_review_completed": false,
+      "retry_or_alternate_render_used": false,
+      "do_not_repeat": true
+    }
+  ],
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_patient_or_portal_accessed": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/defence-sa-july-grants-and-water-law-retry.2026-11-04/next-step.json",
+      "sha256": "260a45945a1dd2a984ecbf7c649d0561eb253d5c6688ab4d113c626f98bd1a06"
+    },
+    "inherited_stops_checked": 116,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://www.minister.defence.gov.au/media-releases/2025-07-25/albanese-government-backs-australian-defence-industry-local-jobs-170-million-grant-program",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:15:05.713964+00:00",
+        "stops_checked": 116,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "outcome": "Original ministerial release readable; 131 lines, selected announcement and four matching recipient entries."
+      },
+      {
+        "url": "https://www.grants.gov.au/Go/Show?GoUuid=de378221-d93f-434e-ad9c-f23f54d50e14",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:15:05.714070+00:00",
+        "stops_checked": 116,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "outcome": "Tool reports (403) Forbidden; no body read. Stopped exact opportunity page and equivalent recovery routes."
+      },
+      {
+        "url": "https://www.grants.gov.au/Ga/Show/236dd842-2a9c-45c7-94fd-5dd24b9d2dcc",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:15:53.149531+00:00",
+        "stops_checked": 116,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "outcome": "Tool reports (403) Forbidden; no award record body read; exact GA477972 and equivalent recovery stopped."
+      },
+      {
+        "url": "https://www.donatelife.gov.au/sites/default/files/2026-03/2025%20organ%20donation%20process%20factsheet%20-%20FINAL%20accessible%20PDF.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:16:47.908353+00:00",
+        "stops_checked": 116,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original public PDF/HTML selected text",
+        "outcome": "Readable selected text; no source bytes archived."
+      },
+      {
+        "url": "https://www.donatelife.gov.au/sites/default/files/2026-03/2025%20donation%20and%20transplantation%20data%20summary%20factsheet%20-%20FINAL%20accessible%20PDF.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:16:47.908462+00:00",
+        "stops_checked": 116,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original public PDF/HTML selected text",
+        "outcome": "Readable selected text; no source bytes archived."
+      },
+      {
+        "url": "https://www.donatelife.gov.au/all-about-donation/talk-your-family-about-donation",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:16:47.908503+00:00",
+        "stops_checked": 116,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original public PDF/HTML selected text",
+        "outcome": "Readable selected text; no source bytes archived."
+      },
+      {
+        "url": "https://www.donatelife.gov.au/sites/default/files/2026-03/2025%20organ%20donation%20process%20factsheet%20-%20FINAL%20accessible%20PDF.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:17:06.140794+00:00",
+        "stops_checked": 116,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected PDF screenshot",
+        "physical_pages_requested": [
+          1
+        ],
+        "outcome": "String/reference result only; no inspectable image payload returned. No visual review completed; do not repeat."
+      },
+      {
+        "url": "https://www.donatelife.gov.au/sites/default/files/2026-03/2025%20donation%20and%20transplantation%20data%20summary%20factsheet%20-%20FINAL%20accessible%20PDF.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:17:06.140897+00:00",
+        "stops_checked": 116,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected PDF screenshot",
+        "physical_pages_requested": [
+          2
+        ],
+        "outcome": "String/reference result only; no inspectable image payload returned. No visual review completed; do not repeat."
+      }
+    ],
+    "current_task_failures_checked_before_followups": [
+      {
+        "url": "https://www.grants.gov.au/Go/Show?GoUuid=de378221-d93f-434e-ad9c-f23f54d50e14",
+        "status": "tool_reported_403_forbidden",
+        "tool_reported_status_code": 403,
+        "observed_origin_HTTP_status": null,
+        "attempts": 1,
+        "substantive_content_read": false,
+        "retry_or_alternate_route_used": false,
+        "tool_response": "Failed to fetch: (403) Forbidden",
+        "outcome": "Access denied through tool; exact GO6892 page and equivalent routes stopped. No origin server authentication or broad domain ban inferred."
+      },
+      {
+        "url": "https://www.grants.gov.au/Ga/Show/236dd842-2a9c-45c7-94fd-5dd24b9d2dcc",
+        "status": "tool_reported_403_forbidden",
+        "tool_reported_status_code": 403,
+        "observed_origin_HTTP_status": null,
+        "attempts": 1,
+        "substantive_content_read": false,
+        "retry_or_alternate_route_used": false,
+        "tool_response": "Failed to fetch: (403) Forbidden",
+        "outcome": "Separate award GA477972 inaccessible through tool. Search discovery not accepted as original award evidence; no same-record/copy recovery or broad domain ban."
+      }
+    ]
+  },
+  "topic_switch_reason": "Separate matching award GA477972 and Security opportunity GO6892 each returned tool-reported403. Original historical guideline and award bodies not verified. Under user move-on instruction, selected independent original-agenda41 DonateLife registration/consent/donation reporting boundaries; no prior DonateLife case found in H154.",
+  "coverage": "DIDG: fourteen public discovery queries/four calls, ministerial release and two separately identified GrantConnect originals. No signed award/guideline bodies read; original release provides Commonwealth announcement corroboration only. Searches also found older/different grants and current/later documents, not substituted. DonateLife: two queries/one call, three original publications and two selected screenshots. No full statutory, clinical, microdata or outcome audit.",
+  "not_opened": [
+    "Older/different Aerobond/Silentium grants; no amount/name inference substituted for exact award. Search-only dates/ABNs/terms from unread GA477972 are not original verified fields.",
+    "GO6892 equivalents/history/attachments/copies and GA477972 alternatives after403; all inherited stopped sources, water law, excluded RSL artifact and private portals not accessed.",
+    "Search-only current export guidelines, December2025 sample form, third-party summaries, broader family studies and 2024 report not substituted for historical guidelines or2025 methods."
+  ],
+  "result": "Original Commonwealth publication match established; original award and applicable historical guidelines still unverified. Per user instruction, independent DonateLife stage/denominator study completed with text-only and contradictory-footer limits. Two new primary stops, two new unavailable visual records; no retries/recovery or canonical application."
+}

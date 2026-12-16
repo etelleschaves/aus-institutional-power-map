@@ -1,0 +1,86 @@
+{
+  "research_only": true,
+  "original_agenda_section": "13",
+  "bounded_question": "What do the exact public B1525-2026/17 certificate contents establish about coverage and expiry, if inspectable without login or special access?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/nabers-beec-rating-registration-disclosure.2026-11-04/findings.json",
+    "sha256": "371d502a31a38c2bdd5696291180d946b7f47cb84e7ec48faf6d4350c2fcdf29"
+  },
+  "rows": [
+    {
+      "id": "BC1",
+      "finding": "The public register again displays B1525-2026/17 for 1 Bligh Street,5 stars,Current From 25 June 2026 and Current To 14 June 2027.",
+      "anchor_ids": [
+        "exact-row",
+        "interpretive-boundary"
+      ],
+      "qualification": "These are repeated current register observations, not newly verified certificate contents or a legal validity determination. The stated interval includes 4 November 2026.",
+      "claim_type": "observed_register_metadata"
+    },
+    {
+      "id": "BC2",
+      "finding": "A single public certificate-button action did not yield inspectable certificate content through the documented browser surfaces used.",
+      "anchor_ids": [
+        "single-action",
+        "resource-and-output-limit"
+      ],
+      "qualification": "The generated download endpoint was observed, but body/bytes and successful local download were not established. No HTTP status/access denial was observed. Downloads-folder metadata is limited evidence; no global no-download claim.",
+      "claim_type": "bounded_access_observation"
+    },
+    {
+      "id": "BC3",
+      "finding": "Certificate-specific functional-space coverage, base/whole scope, component assessment periods and the reason for its 14 June 2027 expiry remain unverified.",
+      "anchor_ids": [
+        "exact-row",
+        "single-action"
+      ],
+      "qualification": "Do not infer whole-building coverage from a street address or attribute the shorter certificate interval to NABERS/TLA expiry without the body. Underlying assessment accuracy, ownership and actual advertising/transaction compliance remain outside evidence.",
+      "claim_type": "unresolved_certificate_fields"
+    },
+    {
+      "id": "BC4",
+      "finding": "Recommendation: retain displayed interval as metadata, stop the exact uninspectable certificate resource, and pause this certificate chain pending a new legitimate basis.",
+      "anchor_ids": [
+        "single-action",
+        "resource-and-output-limit",
+        "interpretive-boundary"
+      ],
+      "qualification": "Assistant mode 2 research/process recommendation only. No replay via direct API, alternate path/host/browser/cache/archive/copy, policy adoption, canonical application or hold release. No crucial user decision is needed to preserve this limit.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "public_register_path": "/RatedBuildingSearch/",
+    "address_query": "1 Bligh",
+    "completed_public_searches": 1,
+    "visible_BEEC_rows": 17,
+    "sample": {
+      "certificate_no": "B1525-2026/17",
+      "address": "1 Bligh Street Sydney NSW 2000",
+      "current_from": "2026-06-25",
+      "current_to": "2027-06-14",
+      "assessor_display": "Madhav Dhakal CBDA0514",
+      "stars": 5
+    },
+    "public_certificate_button_actions": 1,
+    "certificate_body_read": false,
+    "component_or_space_coverage_read": false,
+    "component_expiry_reason_verified": false,
+    "generated_resource_observed": "https://cbdportal.cbd.gov.au/api/publicdata/downloadcertificate/cbdd6629-8660-f111-a826-0022489707ef/2df37036-a060-f111-a826-00224897010a",
+    "download_success_established": false,
+    "download_nonoccurrence_established": false,
+    "HTTP_status_observed": null,
+    "private_login_or_special_access_used": false
+  },
+  "stage_boundaries": {
+    "underlying_assessment_verified": false,
+    "building_ownership_verified": false,
+    "actual_advertisement_transaction_or_compliance_verified": false,
+    "legal_validity_or_component_expiry_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

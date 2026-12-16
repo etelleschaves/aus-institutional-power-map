@@ -1,0 +1,133 @@
+{
+  "research_only": true,
+  "original_agenda_section": "13",
+  "cross_reference_agenda_sections": [
+    "3",
+    "11",
+    "25",
+    "26.3"
+  ],
+  "bounded_question": "How do NABERS assessment, BEEC registration and disclosure obligations differ, and what can one public building-register observation establish?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/dungowan-commissioning-handover-source-search.2026-11-04/findings.json",
+    "sha256": "4a1024efa0a99e66af0a8713c235bcc1b12fdfa378bd345a64601938b381c9c5"
+  },
+  "rows": [
+    {
+      "id": "NB1",
+      "finding": "Programme guidance describes NSW administration of national NABERS ratings, CBD Accredited Assessor assessment/application, and departmental BEEC approval/publication.",
+      "anchor_ids": [
+        "roles",
+        "certificate-process"
+      ],
+      "qualification": "Keep scheme operator, assessor, department and building owner/tenant distinct. A described workflow is not a verified statutory delegation, individual appointment or authority exercised on a particular application.",
+      "claim_type": "declared_roles_not_actual_grants"
+    },
+    {
+      "id": "NB2",
+      "finding": "A BEEC combines an offices Energy rating, up to 12 months, and a TLA,5 years; certificate currency ends at the earlier component expiry.",
+      "anchor_ids": [
+        "certificate-process"
+      ],
+      "qualification": "This is programme guidance, not a perpetual building credential. Do not infer the sample\u2019s shorter stated period is caused by a particular component without reading its certificate/assessment.",
+      "claim_type": "component_and_validity_boundaries"
+    },
+    {
+      "id": "NB3",
+      "finding": "Guidance generally requires a current registered BEEC for affected office transactions, typically at least 1000 m\u00b2, subject to exemptions and matching space coverage.",
+      "anchor_ids": [
+        "disclosure-scope"
+      ],
+      "qualification": "Registration is not evidence a sale/lease advertisement complied, a transaction occurred, an exemption was granted or every area was covered. No independent statutory applicability or legal compliance determination made.",
+      "claim_type": "declared_disclosure_not_compliance"
+    },
+    {
+      "id": "NB4",
+      "finding": "CBD guidance excludes GreenPower purchases from its Energy rating, treats a commitment agreement alone as insufficient, and does not require voluntary Green Star.",
+      "anchor_ids": [
+        "scheme-boundaries"
+      ],
+      "qualification": "These are distinct programme/rating claims, not interchangeable credentials or all-schemes technical rules. The sample\u2019s precise base/whole scope, calculation, renewable mix or Green Star status was not verified.",
+      "claim_type": "noninterchangeable_rating_scopes"
+    },
+    {
+      "id": "NB5",
+      "finding": "The register displays B1525-2026/17 for 1 Bligh Street,5 stars,25 June 2026\u201314 June 2027, with assessor Madhav Dhakal CBDA0514.",
+      "anchor_ids": [
+        "current-sample"
+      ],
+      "qualification": "The displayed period includes the observation date, but no certificate body, approval instrument or independent assessor-accreditation record was inspected. Public professional metadata is not canonical person/office/asset identity, ownership or measured performance proof.",
+      "claim_type": "observed_public_register_entry"
+    },
+    {
+      "id": "NB6",
+      "finding": "The same search also shows expired entries, including B1525-2022/12 at 5.5 stars for 25 June 2022\u201324 June 2023.",
+      "anchor_ids": [
+        "expiry-scope",
+        "history-sample"
+      ],
+      "qualification": "Seventeen visible rows are not seventeen buildings or an exhaustive history audit. Different period/edition/scope rows do not establish causal deterioration, improvements or comparable physical performance; an expired rating is not current disclosure evidence.",
+      "claim_type": "historical_metadata_not_timeless_rating"
+    },
+    {
+      "id": "NB7",
+      "finding": "The check establishes public registration metadata and a described disclosure mechanism, not underlying measurement, advertising compliance, ownership or causal outcomes.",
+      "anchor_ids": [
+        "current-sample",
+        "UI-scope",
+        "certificate-process"
+      ],
+      "qualification": "Private assessor portal, certificate/functional spaces, bills/meters, TLA, transaction/adverts, actual information-access notices, sanctions and statutory editions remain unread. No building-specific legal or emissions assurance.",
+      "claim_type": "evidence_coverage_limit"
+    },
+    {
+      "id": "NB8",
+      "finding": "Recommendation: separate rating assessment, component scope/period, application, approval/publication, transaction obligation and actual compliance/outcome.",
+      "anchor_ids": [
+        "roles",
+        "certificate-process",
+        "current-sample",
+        "history-sample"
+      ],
+      "qualification": "Assistant mode 2 modelling recommendation, not ontology/schema adoption, canonical IDs or hold release. A later exact public certificate-body review could test coverage/expiry fields if authorised and preflighted; integrate and stop.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "public_register_path": "/RatedBuildingSearch/",
+    "address_query": "1 Bligh",
+    "completed_public_searches": 1,
+    "visible_BEEC_rows": 17,
+    "sample": {
+      "certificate_no": "B1525-2026/17",
+      "address": "1 Bligh Street Sydney NSW 2000",
+      "current_from": "2026-06-25",
+      "current_to": "2027-06-14",
+      "assessor_display": "Madhav Dhakal CBDA0514",
+      "stars": 5
+    },
+    "historical_example": {
+      "certificate_no": "B1525-2022/12",
+      "current_from": "2022-06-25",
+      "current_to": "2023-06-24",
+      "stars": 5.5
+    },
+    "certificate_body_or_functional_space_coverage_read": false,
+    "base_or_whole_sample_scope_verified": false,
+    "private_assessor_portal_accessed": false,
+    "independent_statutory_edition_or_actual_legal_grant_verified": false
+  },
+  "stage_boundaries": {
+    "sample_underlying_bills_meters_TLA_or_assessment_verified": false,
+    "sample_assessor_accreditation_or_approval_instrument_verified": false,
+    "building_owner_or_canonical_identity_verified": false,
+    "actual_advertisement_transaction_or_compliance_verified": false,
+    "information_notice_sanction_or_enforcement_verified": false,
+    "causal_emissions_or_financial_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

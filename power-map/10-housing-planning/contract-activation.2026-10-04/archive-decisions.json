@@ -1,0 +1,26 @@
+{
+  "decision_kind": "bounded_operational_retention_not_legal_opinion",
+  "checked_on": "2026-10-04",
+  "reviewer": "assistant",
+  "scope": "Restricted local unmodified originals only; no publication, embedded-resource retrieval or third-party reuse clearance.",
+  "records": [
+    {
+      "inventory_id": "X12",
+      "disposition": "archive_restricted_original",
+      "basis": "Existing source-specific department-native HTML archival basis retained. Current department copyright page inspected: department material is CC BY 4.0 subject to exclusions; all original notices preserved. This is a new exact-byte baseline, not proof about the unretained 3 October response.",
+      "policy_urls": ["https://www.planning.nsw.gov.au/copyright-and-disclaimer"],
+      "attribution": "NSW Department of Planning, Housing and Infrastructure",
+      "expected_sha256": null,
+      "constraints": ["Do not execute scripts or acquire linked assets", "Keep later 2026 case out of the historical case", "No third-party or public reuse authorized"]
+    },
+    {
+      "inventory_id": "X14",
+      "disposition": "archive_restricted_original",
+      "basis": "Existing source-specific portal-native HTML archival basis retained. Portal copyright page inspected and states CC BY 4.0 for department material subject to exclusions. The prior CC 3.0/4.0 policy-version conflict remains recorded; the terms endpoint timed out again. No expanded reuse clearance is inferred. This is a new exact-byte baseline, not proof about the unretained 3 October response.",
+      "policy_urls": ["https://www.planningportal.nsw.gov.au/copyright-and-disclaimer", "https://www.planningportal.nsw.gov.au/support/terms-and-conditions"],
+      "attribution": "NSW Department of Planning, Housing and Infrastructure / NSW Planning Portal",
+      "expected_sha256": null,
+      "constraints": ["Do not execute scripts or acquire linked assets", "Reconcile document links against the sealed inventory", "Preserve conflicting exhibition fields", "No third-party or public reuse authorized"]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+✔ reviewed and held populations never mix (9.460041ms)
+✔ person search matches accents, original source spelling and multiple tokens (0.191292ms)
+✔ body and exact role filters compose (0.141541ms)
+✔ declared dates include both endpoints, never silently today (1.0875ms)
+✔ held source dates are never calculated, even with a bad date filter (0.183834ms)
+✔ invalid dates return an explicit error; calendar and leap days checked (0.147125ms)
+✔ external links exclude executable URLs and user-info lookalikes (0.175167ms)
+✔ snapshot query is exactly the schema-validated Python response (4.657667ms)
+✔ invalid dates, reversed ranges, fields and body selectors fail visibly (0.3275ms)
+✔ window clipping is non-mutating and no-match counts are explicit (1.224166ms)
+✔ union preserves a real gap and includes leap-day adjacency (0.1065ms)
+✔ same-body roles, held identities and source status remain outside derived claims (0.386333ms)
+✔ Python and JavaScript agree on 19 production and 6 synthetic cases (3274.35275ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3342.355833

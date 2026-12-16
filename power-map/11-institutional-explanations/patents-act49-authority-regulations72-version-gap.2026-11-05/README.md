@@ -1,0 +1,11 @@
+# Patents Act 49: authority and the Regulations 72 gap
+
+The [official history](https://www.legislation.gov.au/Series/C2004A04014) identifies Act compilation 49, C2021C00369, as in force from 26 August 2021 to 17 October 2023. Its [operative text](https://www.legislation.gov.au/C2004A04014/2021-08-26/2021-08-26/text/original/epub/OEBPS/document_1/document_1.html) is dated 26 August and registered 23 September 2021. It covers the 2022 Full Court window, without being backdated to the 2020 national phase or July 2021 primary orders.
+
+[Six qualified findings](findings.json) and [nine locators](anchors.json) distinguish entitlement, applicant status, technical patentability, PCT formalities, lapse and grant. Section 208 supplies Deputy Commissioner statutory capacity, subject to directions, separately from section 209’s signed delegation to prescribed employees/classes. An unverified delegation instrument does not by itself show a Deputy lacked section 208 capacity. Actual appointment, directions and case compliance remain unverified.
+
+Sections 29A and 142 refer to prescribed PCT requirements and circumstances. The Regulations history route was inaccessible through the tool and is stopped without alternate spelling, URL, ID, format or copy recovery. Regulations compilation 72 and its detailed formality/lapse rules remain independently unverified; the Act and search snippets do not repair that gap.
+
+Section 61 distinguishes grant by Register entry and notification from an application or publication. Section 57 preserves qualified pregrant effects subject to grant and other conditions; no blanket claim of zero pregrant rights is made. No current register entry, signed case decision, service, grant, payment, commercial use or outcome was established.
+
+[Sources](sources.json), [coverage](search-log.json), [assistant mode2 dispositions](decisions.json), [process](process.json), [verification](verification.json) and [next step](next-step.json) preserve this partial evidence chain. No new visual request or retry of the held bulletin screenshot; no source archive, private portal, external action or canonical/catalogue/schema/queue/hold change. All earlier gaps remain frozen.

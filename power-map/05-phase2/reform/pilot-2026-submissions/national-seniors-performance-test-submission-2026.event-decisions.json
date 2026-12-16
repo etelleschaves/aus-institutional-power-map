@@ -1,0 +1,44 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:43:00Z",
+    "authorization_note": "Approved for the governed 2026 submission pilot.",
+    "reviewer": "MAW-AUS project owner"
+  },
+  "batch_id": "rbt-5abef73041c652e6bb229c199dbb570c",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-debb6c65ddd65195af61f87c8c84080f",
+      "expected_candidate_sha256": "12e906e73bb98de9db55cddf06b43a7076873060b599549e31d1bb8c65ba0917",
+      "participants": [
+        {
+          "entity_id": "ent-f19af54f174256f7927b03c88cfc46bd",
+          "role": "submitter"
+        }
+      ],
+      "queue_item_id": "rev-e1f654210c2e5fd5b61046811885e96f",
+      "rationale": "Create the event stated by the public institutional submission.",
+      "reform_ids": [
+        "ent-20a594711c355c6fa0f906f7dc8d25d0"
+      ],
+      "source_external_key": "submission:national-seniors:performance-test-2026",
+      "source_record_id": "srec-e16b217be5495bbd99a3d4205b08aad2"
+    }
+  ],
+  "generated_at": "2026-09-14T16:43:00Z",
+  "ingest_run_id": "run-2de0fcd14fd4505fae6ab1a0895cc466",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "national-seniors-performance-test-submission-2026",
+  "status": "approved"
+}

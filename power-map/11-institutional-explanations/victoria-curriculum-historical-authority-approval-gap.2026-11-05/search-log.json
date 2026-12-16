@@ -1,0 +1,211 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site:vcaa.vic.edu.au \"Version 2.0\" \"Board approved\"",
+    "site:vcaa.vic.edu.au \"Victorian Curriculum\" \"Minister\" \"approval\" \"2024\"",
+    "site:legislation.vic.gov.au \"Education and Training Reform Act 2006\" \"2.5.3\"",
+    "VCAA annual report 2023 2024 Victorian Curriculum 2.0 approval",
+    "Education and Training Reform Act 2006 authorised version 2024 Victoria",
+    "Victorian Curriculum Version 2.0 approved minister 2023 mathematics English"
+  ],
+  "query_calls": 2,
+  "query_outcomes": [
+    "Initial three targeted queries returned empty results; not proof no approval or statutory provision."
+  ],
+  "unique_network_tool_calls": 7,
+  "source_operations": [
+    {
+      "url": "https://www.vcaa.vic.edu.au/about-us/annual-reports",
+      "at_utc": "2026-11-05T16:23:12.671339+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable152lineannualreportindexwith2023-24publiclink;notactualapprovalrecord."
+    },
+    {
+      "url": "https://www.legislation.vic.gov.au/in-force/acts/education-and-training-reform-act-2006",
+      "at_utc": "2026-11-05T16:23:12.671463+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable158lineofficialversionhistory:version101effective6March2024followedby102from30June2024;canbracket21Junerelease,notproofapprovaldate."
+    },
+    {
+      "url": "https://www.premier.vic.gov.au/leading-curriculum-education-state",
+      "at_utc": "2026-11-05T16:23:12.671525+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable56lineofficialreleasedated21June2024;ministerannounceswebsite/curriculumrelease,earlier2023Math/Englishandsector-controlledplanned2026implementation. Announcementnotasignedapproval/payment/outcome;future2026rhetoricnotcurrentuniversaldeadline."
+    },
+    {
+      "source_ref": "turn1679view0",
+      "link_id": 8,
+      "public_identity": "VCAA annual report2023-24 official public index link",
+      "at_utc": "2026-11-05T16:23:32.274682+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "resolved_url_postcheck_required": true,
+      "outcome_pending": false,
+      "url": "https://www.vcaa.vic.edu.au/about-us/sites/default/files/Documents/vcaareports/VCAAAnnualReport2023-2024.pdf",
+      "resolved_url_postcheck_passed": true,
+      "outcome": "turn1680view0returnedtext/htmlTotalLines0,noPDFbodyorHTTPstatusauthentication;notreadableannualreport. Stopthisreport-route/content,nocorrectedpath/alternatecopyrecovery."
+    },
+    {
+      "source_ref": "turn1679view1",
+      "link_id": 10,
+      "public_identity": "Official EducationandTrainingReformAct2006 historicalversion101 effective6March2024; covers21Junerelease,notunknownapprovaldate",
+      "at_utc": "2026-11-05T16:23:32.274738+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "resolved_url_postcheck_required": true,
+      "outcome_pending": false,
+      "url": "https://www.legislation.vic.gov.au/in-force/acts/education-and-training-reform-act-2006/101",
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable164linehistoricalversionindex;authorised06-24aa101PDFlink,size3.8MB,version101from6March2024. Headercurrent-versiontailolderthanfreshtitleindex,notusedascurrentlawassertion."
+    },
+    {
+      "source_ref": "turn1680view1",
+      "link_id": 0,
+      "public_identity": "Authorised EducationandTrainingReformAct2006version101PDF,6March2024,3.8MB; distincttitlefromheldVicstatutes",
+      "at_utc": "2026-11-05T16:23:59.773305+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "current_failures_checked": 1,
+      "resolved_url_postcheck_required": true,
+      "outcome_pending": false,
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/2024-03/06-24aa101-authorised.pdf",
+      "resolved_url_postcheck_passed": true,
+      "outcome": "ReadableauthorisedPDF946pages42403lines;coverVersion101asat6March2024,tableofprovisions. Historicaleditionchosenfor21June2024releasewindow,notunknownapprovaldateorcurrent2026law. NeedtargetedPart2.5text."
+    },
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/2024-03/06-24aa101-authorised.pdf",
+      "source_ref": "turn1681view0",
+      "action": "find",
+      "pattern": "2.5.3",
+      "at_utc": "2026-11-05T16:24:14.213282+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "current_failures_checked": 1,
+      "readable_source_already_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readablefindturn1682view0Part2.5text;selectedcontinuationbodycorporate,courseapprovalfunctions,conditionalpowersandsealeddelegation. Section2.5.3firstlinespartlyomittedbyextract;needtargetedcontextbeforeadoptingfullfunctionwording. Unrelatedstudentdisciplineextractnotselected."
+    },
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/2024-03/06-24aa101-authorised.pdf",
+      "source_ref": "turn1681view0",
+      "action": "open_selected_lines",
+      "at_utc": "2026-11-05T16:24:39.552004+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "current_failures_checked": 1,
+      "readable_source_already_checked": true,
+      "outcome_pending": false,
+      "lineno": 9156,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readabletargetedcontextturn1683view0suppliesPart2.5definitions,continuationandfull2.5.3corefunctions;selectedphysical211\u2013217text,notunrelatedteacherdiscipline."
+    },
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/2024-03/06-24aa101-authorised.pdf",
+      "source_ref": "turn1681view0",
+      "action": "find",
+      "at_utc": "2026-11-05T16:24:39.552063+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "current_failures_checked": 1,
+      "readable_source_already_checked": true,
+      "outcome_pending": false,
+      "pattern": "learning standards",
+      "resolved_url_postcheck_passed": true,
+      "outcome": "turn1683view1findlearningstandardsreturnedNomatchingtextfound;sourcebodyremainsreadable. Thisisnotanaccessfailureorindependentcorroboration. Fulloperativefunctionsverifiedfromturn1683view0selectedopen;noadditionalrequestneeded.",
+      "matches_found": false
+    }
+  ],
+  "source_operations_count": 9,
+  "unique_original_targets": 6,
+  "readable_primary_publications": 3,
+  "readable_source_views": 5,
+  "substantive_primary_documents": 2,
+  "failed_source_requests": [
+    {
+      "url": "https://www.vcaa.vic.edu.au/about-us/sites/default/files/Documents/vcaareports/VCAAAnnualReport2023-2024.pdf",
+      "failure_type": "empty_tool_body_no_status",
+      "origin_HTTP_response_authenticated": false,
+      "body_read": false,
+      "retry_count": 0,
+      "observed_at_utc": "2026-11-05T16:23:59.773246+00:00",
+      "outcome": "Toolreturnedzero-linesHTMLforthepublicPDFlink,notaninspectablereport;originaccessdenialnotestablished. Noalternatecopy/formatrecovery."
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 1,
+  "requests_after_confirmed_failure": 0,
+  "no_match_finds": 1,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "additional_query_preflight": {
+    "passed": true,
+    "at_utc": "2026-11-05T16:22:51.574503+00:00",
+    "scope": "Broader discovery for same new statutory title/issuer annual report; no stopped target requested."
+  },
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/victoria-curriculum-government-policy-sector-timelines.2026-11-05/next-step.json",
+      "sha256": "50a13576aec739fdc99ce20a00b1b5adfd3f0bb10b5c55a66ba875a8c4818b14"
+    },
+    "stops_checked": 136,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 7,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": {
+      "at_utc": "2026-11-05T16:22:38.771649+00:00",
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domains_checked": [
+        "abcb.gov.au"
+      ],
+      "queries_do_not_target_stopped_sources": true,
+      "scope": "New Victorian curriculum approval/statutory title; not held planning/building/council statutes or recovery of failed copies. Relevant stops and copy/domain restrictions checked."
+    }
+  },
+  "coverage": "Sixqueries/twocalls(initialthreeempty);threeofficialopens/onecall;reportandhistoricalversionpublicclicks/onecall;ActPDFclick/onecall;sectionfind/onecall;selectedcontextopenandcomplementaryfind/onecall:sevenwebcalls,ninesourceoperations,sixURLidentities. Reportlinkzero-linesHTMLstopped;nofallbackcorrectedpath/format/copy. HistoricalActreadable;2.5.3findpartialthencontextopencompletedcoretext;learningstandardsfindnomatch(notaccessfailure),cachedoutcomeinspectedwithoutrefetch. SelectedPart2.5only,nofull946pageaudit,approvalminutes,currentor2023law,Schedule2/generalministerpowersoractualschoolrecords. Unrelatednews/searchresultmaterialnotadopted. No further topic."
+}

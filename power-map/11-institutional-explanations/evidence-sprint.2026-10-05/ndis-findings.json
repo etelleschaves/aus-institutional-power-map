@@ -1,0 +1,340 @@
+{
+  "record_kind": "bounded_ndis_research_findings",
+  "recorded_on": "2026-10-05",
+  "status": "partial_evidence_successor",
+  "case": "2024 non-psychology therapy pricing",
+  "historical_window": {"start": "2024-01-25", "end": "2024-07-01"},
+  "prior_scope": "power-map/11-institutional-explanations/research-exercise.2026-10-05/NDIS_pricing_case.md",
+  "source_storage_mode": "reference_only",
+  "source_material_reuse_clearance": false,
+  "source_archives_created": false,
+  "canonical_promotion_allowed": false,
+  "staging_import_allowed": false,
+  "database_changes_made": false,
+  "mcp_changes_made": false,
+  "contacts_made": false,
+  "production_ready": false,
+  "questions": [
+    {"question": "Who had formal authority to decide?", "status": "partial", "finding_refs": ["authority_framework", "board_route"], "gap_refs": ["final_approval"]},
+    {"question": "Who controlled money, appointments, standards, information or delivery?", "status": "partial", "finding_refs": ["earlier_applicability", "retrospective_applicability"], "gap_refs": ["original_july_instrument"]},
+    {"question": "Who had documented access?", "status": "supported_bounded_example", "finding_refs": ["deadline_extension", "ahpa_request"], "gap_refs": ["coverage_and_causation"]},
+    {"question": "Who supported, opposed, modified or implemented the decision?", "status": "partial", "finding_refs": ["ahpa_request", "review_recommendation", "announced_decision", "request_decision_comparison"], "gap_refs": ["final_approval", "observed_implementation"]},
+    {"question": "Through which institutional mechanism could each actor affect the outcome?", "status": "partial", "finding_refs": ["ahpa_request", "review_reasoning", "earlier_applicability"], "gap_refs": ["coverage_and_causation", "observed_implementation"]},
+    {"question": "What evidence supports this and how current is it?", "status": "partial", "finding_refs": ["version_history"], "gap_refs": ["original_july_instrument", "pdf_visual_verification"]}
+  ],
+  "findings": [
+    {
+      "id": "authority_framework",
+      "evidence_state": "read_historical_legislation",
+      "statement": "Sections 118–119 provide general Agency functions and powers; section 124 concerns Board policies and strategies; section 159 concerns CEO administration.",
+      "source_refs": ["historical_act"],
+      "locators": ["sections 118, 119, 124 and 159"],
+      "limit": "General authority does not establish an express therapy-pricing power or final resolution. Section 120 concerns Agency fees, not provider therapy limits."
+    },
+    {
+      "id": "board_route",
+      "evidence_state": "read_pdf_text",
+      "statement": "The review Terms of Reference directed updates and recommendations to the NDIA Board for implementation from 1 July 2024.",
+      "source_refs": ["review_tor"],
+      "locators": ["page 3, paragraph 13"],
+      "limit": "An intended approval route is not evidence that a specific final recommendation was approved."
+    },
+    {
+      "id": "deadline_extension",
+      "evidence_state": "read_official_html",
+      "statement": "On 1 March the NDIA extended provider and stakeholder consultation to 10 March 2024; participant consultation remained open until 17 March.",
+      "source_refs": ["extension_notice"],
+      "locators": ["dated heading; opening paragraph; How to Participate"],
+      "limit": "This resolves the announced extension, without establishing any individual submission receipt date."
+    },
+    {
+      "id": "ahpa_request",
+      "evidence_state": "first_party_submission_read",
+      "statement": "AHPA requested cumulative WPI/CPI indexation since July 2019, or at least a one-off 10% increase, followed by automatic indexation from 2025.",
+      "source_refs": ["ahpa_submission", "apr_report"],
+      "locators": ["submission page 4, recommendations 1–3", "review page 134 identifies AHPA's contribution"],
+      "limit": "The submission's provider-cost and service-risk assertions are AHPA's position, not independently verified sector outcomes."
+    },
+    {
+      "id": "review_recommendation",
+      "evidence_state": "review_recommendation_read",
+      "statement": "Recommendation 5 proposed no additional structural adjustment or indexation for other therapy supports on 1 July 2024.",
+      "source_refs": ["apr_report"],
+      "locators": ["page 86, recommendation 5"],
+      "limit": "Recommendation, not an operative instrument."
+    },
+    {
+      "id": "review_reasoning",
+      "evidence_state": "agency_reasoning_read",
+      "statement": "The review judged most non-psychology limits broadly compatible with private and comparable-scheme rates, acknowledging comparison limitations.",
+      "source_refs": ["apr_report"],
+      "locators": ["pages 84–85, sections 5.9–5.10"],
+      "limit": "Stated review reasoning, not a demonstrated post-decision effect."
+    },
+    {
+      "id": "announced_decision",
+      "evidence_state": "official_announcement_read_in_prior_phase",
+      "statement": "The 28 June announcement retained therapy pricing arrangements and limits except psychology, with commencement on 1 July 2024.",
+      "source_refs": ["decision_announcement"],
+      "locators": ["changes effective on 1 July, therapy bullet"],
+      "limit": "Does not itself verify final Board approval, original instrument text or provider compliance."
+    },
+    {
+      "id": "request_decision_comparison",
+      "evidence_state": "bounded_research_inference",
+      "statement": "AHPA's general increase request was not reflected in the announced retention of non-psychology limits.",
+      "source_refs": ["ahpa_submission", "decision_announcement"],
+      "locators": ["submission page 4, recommendations 1–3", "announcement therapy bullet"],
+      "limit": "Comparison does not establish a specific official response to AHPA, rejection of every request or causal influence."
+    },
+    {
+      "id": "earlier_applicability",
+      "evidence_state": "earlier_instrument_read",
+      "statement": "February 2024 rules require registered providers and limit compliance for agency-managed supports; plan managers must ensure compliance for registered or unregistered providers. Self-managed supports are exempt from these pricing arrangements.",
+      "source_refs": ["papl_february_2024"],
+      "locators": ["pages 9–10, Applicability of Price Limits and management headings"],
+      "limit": "Earlier framework only; not a substitute for the original July instrument. Prices are agreed by provider and participant subject to applicable limits."
+    },
+    {
+      "id": "retrospective_applicability",
+      "evidence_state": "later_official_analysis_read",
+      "statement": "The 2025 committee report corroborates the three management distinctions and notes mixed management across supports within a participant's plan.",
+      "source_refs": ["independent_pricing_report"],
+      "locators": ["page 15, section 1.4 and footnote 15"],
+      "limit": "Later contextual corroboration, not July instrument verification."
+    },
+    {
+      "id": "version_history",
+      "evidence_state": "later_version_metadata_read",
+      "statement": "The current official PDF is version 1.3, released and effective 1 October 2024. Its history lists version 1.0 published 28 June and effective 1 July 2024.",
+      "source_refs": ["papl_october_2024"],
+      "locators": ["page 1 cover", "page 97, Appendix A"],
+      "limit": "Historical metadata is not the original version's substantive content."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "final_approval",
+      "status": "unresolved",
+      "description": "Final approving Board resolution and precise therapy-pricing authority were not verified.",
+      "lead_refs": ["foi_log"],
+      "next_evidence": "Publicly accessible original Board decision record, or a clearly attributed official account of approval.",
+      "boundary": "The identified FOI documents are available by request. No contact or request was made."
+    },
+    {
+      "id": "original_july_instrument",
+      "status": "not_located_on_official_host",
+      "description": "Official current links serve October version 1.3. Original version 1.0 effective 1 July 2024 remains unread.",
+      "lead_refs": ["papl_october_2024"],
+      "next_evidence": "An authenticated original July instrument, with provenance and relevant applicability and therapy-item pages.",
+      "boundary": "October text and third-party search results were not substituted for original July content."
+    },
+    {
+      "id": "observed_implementation",
+      "status": "unassessed",
+      "description": "No actual July claiming, provider compliance, delivery change or participant outcome was established.",
+      "next_evidence": "A bounded dated implementation observation; separate service outcomes require additional evidence."
+    },
+    {
+      "id": "coverage_and_causation",
+      "status": "unassessed",
+      "description": "This is a selected participant/request example, not complete stakeholder coverage or proof of influence."
+    },
+    {
+      "id": "pdf_visual_verification",
+      "status": "tool_failure",
+      "description": "PDF text was available; attempted web screenshots returned cache-miss or content-type errors, or no inspectable image.",
+      "next_evidence": "Visual inspection through an authorised method if exact layout or table transcription becomes necessary.",
+      "boundary": "No local download or archive was created to work around the failure."
+    }
+  ],
+  "sources": [
+    {
+      "id": "historical_act",
+      "title": "National Disability Insurance Scheme Act 2013, compilation 18",
+      "publisher": "Federal Register of Legislation",
+      "url": "https://www.legislation.gov.au/C2013A00020/2023-10-18/text",
+      "read_url": "https://www.legislation.gov.au/C2013A00020/2023-10-18/2023-10-18/text/original/epub/OEBPS/document_1/document_1.html",
+      "version_id": "C2023C00345",
+      "version_period": {"start": "2023-10-18", "end": "2024-07-05"},
+      "access_state": "delegated_read_historical_html",
+      "read_scope": "sections 118, 119, 120, 124 and 159",
+      "accessed_on": "2026-10-05"
+    },
+    {
+      "id": "review_tor",
+      "title": "2023–24 Annual Pricing Review Terms of Reference",
+      "publisher": "National Disability Insurance Agency",
+      "url": "https://www.ndis.gov.au/media/6620/download?attachment=",
+      "date_label": "January 2024",
+      "date_precision": "month",
+      "access_state": "delegated_read_pdf_text",
+      "read_scope": "all three pages; authority description paragraphs 3–5 and Board route paragraph 13",
+      "visual_verification": false,
+      "accessed_on": "2026-10-05"
+    },
+    {
+      "id": "foi_log",
+      "title": "FOI disclosure log",
+      "publisher": "National Disability Insurance Agency",
+      "url": "https://ndis.gov.au/policies-rules-and-legal/about-freedom-information-foi/foi-disclosure-log",
+      "publication_date": null,
+      "entry_date": "2025-05-30",
+      "entry_id": "FOI 24/25-0638",
+      "access_state": "delegated_read_html_metadata_only_for_underlying_records",
+      "read_scope": "Entry lists therapy-pricing Board records including 24 October 2023, 27 March 2024 and 9 May 2024, available by email request.",
+      "underlying_records_read": false,
+      "accessed_on": "2026-10-05"
+    },
+    {
+      "id": "extension_notice",
+      "title": "Annual Pricing Review – Provider Consultation Period Extended",
+      "publisher": "National Disability Insurance Agency",
+      "url": "https://www.ndis.gov.au/news/9917-annual-pricing-review-provider-consultation-period-extended",
+      "publication_date": "2024-03-01",
+      "access_state": "read_html",
+      "read_scope": "full substantive article",
+      "accessed_on": "2026-10-05"
+    },
+    {
+      "id": "ahpa_article",
+      "title": "Submission: National Disability Insurance Agency 2023-24 Annual Pricing review Consultation",
+      "publisher": "Allied Health Professions Australia",
+      "url": "https://www.ahpa.com.au/news-updates/submission-national-disability-insurance-agency-2023-24-annual-pricing-review-consultation",
+      "publication_date": "2024-03-18",
+      "access_state": "read_html",
+      "read_scope": "full substantive article and link to first-party submission",
+      "date_limit": "Article publication is not submission receipt date.",
+      "accessed_on": "2026-10-05"
+    },
+    {
+      "id": "ahpa_submission",
+      "title": "Submission to National Disability Insurance Agency 2023-24 Annual Pricing Review Consultation",
+      "publisher": "Allied Health Professions Australia",
+      "url": "https://www.ahpa.com.au/s/AHPA-submission-to-NDIA-2023-24-Annual-Pricing-Review-010324.pdf",
+      "date_label": "March 2024",
+      "date_precision": "month",
+      "publication_date": null,
+      "access_state": "read_pdf_text",
+      "read_scope": "all six pages as extracted text; recommendations on printed page 4",
+      "page_count": 6,
+      "visual_verification": false,
+      "accessed_on": "2026-10-05"
+    },
+    {
+      "id": "apr_report",
+      "title": "2023-24 Annual Pricing Review Report",
+      "publisher": "National Disability Insurance Agency",
+      "url": "https://www.ndis.gov.au/media/7160/download",
+      "equivalent_access_url": "https://www.ndis.gov.au/media/7160/download?attachment=",
+      "date_label": "June 2024",
+      "date_precision": "month",
+      "publication_date": null,
+      "access_state": "selected_passages_read_pdf_text",
+      "read_scope": "Selected passages; not complete. Main citations: printed pages 84–86 and 134.",
+      "page_count": 142,
+      "full_document_read": false,
+      "visual_verification": false,
+      "accessed_on": "2026-10-05"
+    },
+    {
+      "id": "decision_announcement",
+      "title": "NDIA releases Annual Pricing Review ahead of further pricing reforms",
+      "publisher": "National Disability Insurance Agency",
+      "url": "https://ndis.gov.au/news/10196-ndia-releases-annual-pricing-review-ahead-further-pricing-reforms",
+      "publication_date": "2024-06-28",
+      "access_state": "read_html_in_prior_phase",
+      "read_scope": "historical announcement, especially changes effective on 1 July",
+      "accessed_on": "2026-10-05"
+    },
+    {
+      "id": "papl_february_2024",
+      "title": "NDIS Pricing Arrangements and Price Limits 2023-24",
+      "publisher": "National Disability Insurance Agency",
+      "url": "https://ndis.gov.au/media/6636/download?attachment=",
+      "version": "1.3",
+      "release_date": "2024-02-07",
+      "access_state": "selected_pages_read_pdf_text",
+      "read_scope": "cover, version table, introduction and printed pages 9–10",
+      "page_count": 94,
+      "visual_verification": false,
+      "date_caveat": "Cover extraction says valid from 1 January 2023, while version table says date of effect 1 January 2024. No correction is silently inferred; this brief relies on the explicit release date.",
+      "accessed_on": "2026-10-05"
+    },
+    {
+      "id": "papl_october_2024",
+      "title": "NDIS Pricing Arrangements and Price Limits 2024-25",
+      "publisher": "National Disability Insurance Agency",
+      "url": "https://www.ndis.gov.au/media/7150/download?attachment=undefined",
+      "other_official_search_lead": "https://www.ndis.gov.au/media/7268/download?attachment=",
+      "version": "1.3",
+      "release_date": "2024-10-01",
+      "effective_date": "2024-10-01",
+      "access_state": "read_pdf_text_wrong_historical_version",
+      "read_scope": "cover, contents, selected applicability text and page 97 history",
+      "page_count": 97,
+      "visual_verification": false,
+      "original_july_content_verified": false,
+      "accessed_on": "2026-10-05"
+    },
+    {
+      "id": "independent_pricing_report",
+      "title": "Independent Pricing Committee Final Pricing Report 2025",
+      "publisher": "Independent Pricing Committee; hosted by NDIA",
+      "url": "https://www.ndis.gov.au/media/7723/download",
+      "date_label": "2025",
+      "date_precision": "year",
+      "publication_date": null,
+      "access_state": "selected_passages_read_pdf_text",
+      "read_scope": "printed page 15, section 1.4 and footnotes, plus adjacent context",
+      "page_count": 101,
+      "visual_verification": false,
+      "accessed_on": "2026-10-05"
+    }
+  ],
+  "access_log": [
+    {"action": "read", "target": "apr_report", "result": "selected PDF text accessible"},
+    {"action": "screenshot", "target": "apr_report", "zero_based_pages_requested": [83, 84, 85, 133], "result": "cache-miss errors or no inspectable image; page 133 retried through known URL forms, returning content-type error", "visually_verified": false},
+    {"action": "read", "target": "papl_october_2024", "result": "PDF text accessible; original July candidate resolves to October version"},
+    {"action": "read", "target": "papl_february_2024", "result": "selected PDF text accessible"},
+    {"action": "read", "target": "independent_pricing_report", "result": "selected PDF text accessible"},
+    {"action": "read", "url": "https://www.ndis.gov.au/news/latest?%3Bf%5B0%5D=news_category%3A68&%3Bf%5B1%5D=news_date%3A2026-01&f%5B0%5D=news_date%3A2024-03&page=1", "result": "web reader internal error; direct article subsequently located through search"},
+    {"action": "read", "target": "extension_notice", "result": "direct official HTML accessible"},
+    {"action": "read", "target": "ahpa_article", "result": "official organisation HTML accessible"},
+    {"action": "read", "url": "https://ahpa.com.au/wp-content/uploads/2024/03/AHPA-submission-to-NDIA-2023-24-Annual-Pricing-Review-010324.pdf", "result": "web reader internal error"},
+    {"action": "follow_first_party_link", "target": "ahpa_submission", "result": "current article link yields readable six-page PDF text"},
+    {"action": "screenshot", "target": "ahpa_submission", "zero_based_pages_requested": [5], "result": "cache-miss error", "visually_verified": false},
+    {"action": "delegated_read", "targets": ["historical_act", "review_tor", "foi_log"], "result": "authority findings returned with precise locators; underlying FOI documents not obtained"}
+  ],
+  "search_log": {
+    "local_track_query_count": 14,
+    "queries": [
+      "site:ndis.gov.au \"Pricing Arrangements and Price Limits 2024-25\" \"1 July 2024\"",
+      "site:ndis.gov.au \"2024-25\" \"Version: 1.0\" pricing",
+      "\"NDIS Pricing Arrangements and Price Limits 2024-25\" \"Version 1.0\" \"ndis.gov.au\"",
+      "\"NDIS Pricing Arrangements and Price Limits\" \"28/06/2024\" site:gov.au",
+      "\"Pricing Arrangements valid from 1 July 2024\" \"Version: 1.0\" site:gov.au",
+      "\"NDIS\" \"2024-25 v1.0\" site:ndis.gov.au",
+      "\"NDIS Pricing Arrangements and Price Limits 2024-25\" \"7150\" \"June\"",
+      "site:ndis.gov.au \"2024\" \"pricing\" \"self-managed\" \"plan-managed\"",
+      "site:ndis.gov.au \"2024\" \"price limits\" \"Self-managing participants\"",
+      "site:ndis.gov.au \"June 2024\" \"pricing\" \"plan-managed\"",
+      "site:ndis.gov.au \"2023-24 Annual Pricing Review\" \"extension\"",
+      "site:ahpa.com.au \"2023-24\" \"pricing\" submission NDIS",
+      "site:ndis.gov.au \"2024\" \"3 March\" \"10 March\" \"pricing\"",
+      "site:ndis.gov.au/news \"Annual Pricing Review\" \"Provider Consultation Period Extended\""
+    ],
+    "delegated_authority_query_count": null,
+    "delegated_authority_note": "Separate bounded search of historical Act, Terms of Reference, FOI log, annual report and ANAO Board audit; exact query transcript not incorporated.",
+    "third_party_original_version_leads": "Search found copies labelled version 1.0 outside official government hosting; they were not read or substituted.",
+    "search_snippets_used_to_settle_claims": false
+  },
+  "verification_limits": [
+    "PDF text extraction is substantive textual access, not visual verification.",
+    "No complete 142-page report read is claimed.",
+    "No local source files or source archives were retained.",
+    "Source-material reuse clearance remains false despite readable copyright statements.",
+    "No source restriction was bypassed; observed access failures are logged.",
+    "This file is a local research ledger, not a common schema or canonical import packet."
+  ]
+}

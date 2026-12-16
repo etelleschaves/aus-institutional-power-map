@@ -1,0 +1,324 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "asfi-performance-test-submission-2026",
+  "title": "ASFI Submission on Your Future Your Super Performance Test",
+  "catalog_source_id": "src-asfi-performance-test-submission-2026",
+  "canonical_url": "https://www.asfi.org.au/s/ASFI-Submission_YFYS-Superannuation-Performance-Test_Jun26.pdf",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-19",
+  "expected_sha256": "330fb5fac81b8ebfc722784a830b067c8f20cb9255148a38bc798ae6d0aadc6a",
+  "records": [
+    {
+      "source_external_key": "organisation:asfi",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, institutional identification",
+        "required_terms": [
+          "Australian Sustainable Finance Institute",
+          "ASFI"
+        ],
+        "paraphrase": "The submission identifies Australian Sustainable Finance Institute as its institutional author."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": [
+          "industry_peak_body"
+        ],
+        "canonical_name": "Australian Sustainable Finance Institute",
+        "aliases": [
+          {
+            "name": "ASFI",
+            "alias_type": "acronym",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.asfi.org.au",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "tags": [
+          "CAP",
+          "CONS",
+          "INFO"
+        ],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:asfi:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "ASFI Submission on Your Future Your Super Performance Test",
+          "welcomes the opportunity"
+        ],
+        "paraphrase": "Australian Sustainable Finance Institute identifies the document as a response to the Treasury consultation."
+      },
+      "payload": {
+        "event_id": "evt-c62e797da7095d4d897d30e445bd28f9",
+        "event_type": "submission_made",
+        "name": "Australian Sustainable Finance Institute submission on the 2026 performance-test consultation",
+        "description": "Public institutional submission responding to Treasury's 2026 performance-test options.",
+        "event_date": "2026-06-19",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "consultation",
+        "participant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.asfi.org.au",
+            "role": "submitter"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {
+          "document_sha256": "330fb5fac81b8ebfc722784a830b067c8f20cb9255148a38bc798ae6d0aadc6a"
+        }
+      }
+    },
+    {
+      "source_external_key": "relationship:asfi:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "ASFI Submission on Your Future Your Super Performance Test",
+          "welcomes the opportunity"
+        ],
+        "paraphrase": "Australian Sustainable Finance Institute declares that the document responds to the Treasury consultation."
+      },
+      "payload": {
+        "subject_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.asfi.org.au"
+          }
+        ],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": [
+          "CONSULTATIVE"
+        ],
+        "decision_stages": [
+          "consultation"
+        ],
+        "qualifiers": {
+          "document": "public submission"
+        },
+        "basis_event_ids": [
+          "evt-c62e797da7095d4d897d30e445bd28f9"
+        ]
+      }
+    },
+    {
+      "source_external_key": "claim:asfi:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, summary of positions, Option 1",
+        "required_terms": [
+          "ASFI supports Option 1.1",
+          "CPI + target should be reasonably low"
+        ],
+        "paraphrase": "ASFI supports a new emerging covered assets class with design safeguards."
+      },
+      "payload": {
+        "claim_id": "clm-eee8716d52025262a65aa2047f17f5c3",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.asfi.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-c62e797da7095d4d897d30e445bd28f9",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support Option 1.1 with a reasonably low CPI+ target and clearly defined eligible assets.",
+        "reasons": [
+          "Reduce barriers for under-represented assets",
+          "Accommodate long-horizon opportunities",
+          "Prefer a new category to modifying Alternatives"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:asfi:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, summary of positions, Option 2",
+        "required_terms": [
+          "ASFI recognises strengths",
+          "does not consider this to be a priority reform"
+        ],
+        "paraphrase": "ASFI recognises strengths in the SRP but does not prioritise it and calls for further modelling."
+      },
+      "payload": {
+        "claim_id": "clm-7e68a315dde15c2aa8475d688b69a967",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.asfi.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-c62e797da7095d4d897d30e445bd28f9",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Do not prioritise an SRP transition; pursue targeted reforms now and require modelling and further consultation if SRP work continues.",
+        "reasons": [
+          "Risk of portfolio-level herding",
+          "Substantial transition burden",
+          "Insufficient evidence about behavioural effects"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:asfi:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, summary of positions, Option 3",
+        "required_terms": [
+          "ASFI supports a routine review",
+          "conducted by APRA every 3-5 years"
+        ],
+        "paraphrase": "ASFI supports routine APRA review on a three-to-five-year cadence."
+      },
+      "payload": {
+        "claim_id": "clm-917558b59b6550e7b1a72d213c39e7dc",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.asfi.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-c62e797da7095d4d897d30e445bd28f9",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support APRA-led benchmark reviews every three to five years and moving benchmark specifications into an APRA instrument.",
+        "reasons": [
+          "Keep benchmarks fit for purpose",
+          "Address undesirable market behaviour",
+          "Permit timely technical updates"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:asfi:externally-directed-products",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 11,
+        "locator": "PDF p. 11, Option 4 response",
+        "required_terms": [
+          "If the test is extended to externally directed products",
+          "appropriate benchmarks are available"
+        ],
+        "paraphrase": "ASFI makes extension conditional on benchmarks appropriate to product mandates."
+      },
+      "payload": {
+        "claim_id": "clm-3fd5f7bbf8905991a39146b1f6475534",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://www.asfi.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-c62e797da7095d4d897d30e445bd28f9",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "If the test is extended to externally directed products, require mandate-appropriate benchmarks and make the emerging-assets benchmark available to them.",
+        "reasons": [
+          "Broad indices may not reflect specialised mandates",
+          "Avoid discouraging climate and social-impact products",
+          "Preserve meaningful performance assessment"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

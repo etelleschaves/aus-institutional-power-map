@@ -1,0 +1,192 @@
+{
+  "recorded_on": "2026-11-03",
+  "kind": "analytical_counterexamples_not_runtime_tests",
+  "inherited_cases_ref": {
+    "path": "power-map/13-government-positions/nsw-chief-endpoint-assessment.2026-11-03/cases.json",
+    "sha256": "4faa2aedccdebb8bd165e86fd035f8c9b2a26c82775294c9077edbc6363cc63b"
+  },
+  "policy_ref": {
+    "path": "power-map/13-government-positions/nsw-chief-endpoint-policy-v2.2026-11-03/policy-draft.json",
+    "sha256": "78cebbb8aca0acd5fdee05b3cfddf0b72857bf54b2674772d9a0745eae4515f8"
+  },
+  "cases": [
+    {
+      "id": "EP-C1",
+      "scenario": "Chief Judge candidate points to District Court gpo-0358.",
+      "expected_disposition": "reject_wrong_office",
+      "finding_ids": [
+        "EP-A1"
+      ],
+      "reason": "Shared title, office type and NSW jurisdiction are insufficient; institutional/legal scope differs.",
+      "control_ids": [
+        "C1",
+        "C2"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C2",
+      "scenario": "Court ABN is used for both office endpoints.",
+      "expected_disposition": "reject_wrong_referent",
+      "finding_ids": [
+        "EP-A1"
+      ],
+      "reason": "ABN refers to court entity. Generic SUCCEEDS types alone can allow organisations, so the proposed office-only scope needs enforcement.",
+      "control_ids": [
+        "C1",
+        "C2"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C3",
+      "scenario": "Continuing service is used to make Chief Magistrate an alias of Chief Judge.",
+      "expected_disposition": "reject_false_merge",
+      "finding_ids": [
+        "EP-A1",
+        "EP-A3"
+      ],
+      "reason": "Accepted LCF1 distinguishes the abolished and new offices despite continuity savings; no alias merge.",
+      "control_ids": [
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C4",
+      "scenario": "A corrected PDF has a new hash, and a new office ID is generated from that hash.",
+      "expected_disposition": "stop_duplicate_risk",
+      "finding_ids": [
+        "EP-A2"
+      ],
+      "reason": "New evidence rendition must be reconciled to the existing identity decision, not used to remint identity.",
+      "control_ids": [
+        "C3"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C5",
+      "scenario": "Both entities and the relation receive 28 March 2026 as valid_from and null valid_to.",
+      "expected_disposition": "stop_temporal_review",
+      "finding_ids": [
+        "EP-A3"
+      ],
+      "reason": "Transition is accepted; full existence and continuing relationship intervals are not. Null does not mean continuing validity.",
+      "control_ids": [
+        "C4"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C6",
+      "scenario": "The relation is Chief Magistrate SUCCEEDS Chief Judge.",
+      "expected_disposition": "reject_direction",
+      "finding_ids": [
+        "EP-A1",
+        "EP-A4"
+      ],
+      "reason": "Successor must be subject; correct endpoint types alone do not establish direction.",
+      "control_ids": [
+        "C1",
+        "C2",
+        "C5"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C7",
+      "scenario": "Two distinct office mappings have exact institutional/legal anchors and proposed scoped temporal claims.",
+      "expected_disposition": "eligible_for_later_review_not_application",
+      "finding_ids": [
+        "EP-A1",
+        "EP-A3",
+        "EP-A4",
+        "EP-A8"
+      ],
+      "reason": "A promising candidate still needs policy adoption, identity decisions, evidence encoding, exact manifest, drift checks and separate application controls.",
+      "control_ids": [
+        "C1",
+        "C2",
+        "C4",
+        "C5",
+        "C7"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C8",
+      "scenario": "A target entity or queue membership changes after manifest review.",
+      "expected_disposition": "stop_reprepare",
+      "finding_ids": [
+        "EP-A5"
+      ],
+      "reason": "Recheck drift and issue a new reviewed manifest; no silent create-to-match substitution.",
+      "control_ids": [
+        "C7"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C9",
+      "scenario": "A committed endpoint decision proves wrong after downstream records refer to it.",
+      "expected_disposition": "stop_and_prepare_reviewed_correction",
+      "finding_ids": [
+        "EP-A6"
+      ],
+      "reason": "Preserve IDs, evidence and receipts; enumerate dependants and prepare a new authorized correction. Past transaction rollback cannot undo this state.",
+      "control_ids": [
+        "C8"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C10",
+      "scenario": "Assistant adjudication is written as independent human review via human_match.",
+      "expected_disposition": "reject_audit_misstatement",
+      "finding_ids": [
+        "EP-A7",
+        "EP-A8"
+      ],
+      "reason": "Resolve method semantics and record actual actor/authority; do not fabricate independent human review.",
+      "control_ids": [
+        "C6",
+        "C7"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C11",
+      "scenario": "Application connection drops after a possible commit and the caller proposes rerunning the manifest immediately.",
+      "expected_disposition": "stop_check_receipt_and_state_first",
+      "reason": "Outcome is uncertain; reconcile immutable receipt and canonical state before retry. Do not generate new IDs or duplicate the transaction.",
+      "finding_ids": [
+        "EP-A5"
+      ],
+      "control_ids": [
+        "C7",
+        "C8"
+      ],
+      "application_authorized_by_example": false
+    },
+    {
+      "id": "EP-C12",
+      "scenario": "A Deputy Chief Judge endpoint is added because it appears on the same statutory page.",
+      "expected_disposition": "reject_scope_expansion",
+      "reason": "Only the accepted Chief-office pair is covered; shared evidence does not extend policy authority.",
+      "finding_ids": [
+        "EP-A1",
+        "EP-A8"
+      ],
+      "control_ids": [
+        "C1",
+        "C7"
+      ],
+      "application_authorized_by_example": false
+    }
+  ],
+  "runtime_tests_executed": false,
+  "canonical_ids_allocated": []
+}

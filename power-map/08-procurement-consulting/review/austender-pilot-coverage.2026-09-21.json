@@ -1,0 +1,123 @@
+{
+  "coverage": {
+    "agency_candidate_count": 104,
+    "agency_source_name_count": 104,
+    "contract_end_max": "2031-08-30",
+    "contract_end_min": "2023-06-30",
+    "contract_row_count": 1028,
+    "contract_start_max": "2027-01-12",
+    "contract_start_min": "2021-11-15",
+    "criteria": {
+      "Category": "All",
+      "Date Range": "1-Jul-2025 to 30-Jun-2026",
+      "Date Type": "Publish Date",
+      "Portfolio / Agency": "All Active and Retired Agencies",
+      "SON ID": "SON3751667",
+      "Value Range (AUD)": "All"
+    },
+    "event_candidate_count": 1028,
+    "header_row": 11,
+    "malformed_supplier_abn_row_count": 0,
+    "missing_agency_reference_id_row_count": 9,
+    "missing_supplier_abn_row_count": 0,
+    "normalized_supplier_names_with_multiple_abns": 1,
+    "physical_columns": [
+      "Agency",
+      "SON ID",
+      "SON Title",
+      "SON Procurement Method",
+      "CN ID",
+      "Supplier Name",
+      "Supplier ABN",
+      "Description",
+      "Category",
+      "CN Procurement Method",
+      "Agency Ref. ID",
+      "Start Date",
+      "End Date",
+      "Value (AUD)",
+      "Panel Arrangement",
+      "Panel ID"
+    ],
+    "record_count": 2377,
+    "relationship_candidate_count": 1028,
+    "reported_value_aud_max": "14620055.45",
+    "reported_value_aud_min": "10000.00",
+    "reported_value_aud_total": "361662797.32",
+    "scope_id": "commonwealth-mas-panel-contract-notices-fy2025-26",
+    "supplier_abn_count": 217,
+    "supplier_abns_with_multiple_source_names": 110,
+    "supplier_candidate_count": 217,
+    "supplier_source_name_count": 453,
+    "unavailable_row_fields": [
+      "publish_date",
+      "consultancy_indicator",
+      "amendment_number_or_state",
+      "agency_identifier",
+      "unspsc_code",
+      "cancellation_status",
+      "confidentiality_fields",
+      "options_or_maximum_end_date"
+    ],
+    "unique_cn_id_count": 1028,
+    "worksheet": "Contract Notice by Standing Off"
+  },
+  "generated_at": "2026-09-21T15:35:45Z",
+  "limitations": [
+    "The report proves only what the downloaded point-in-time export states.",
+    "The report criteria use Publish Date, but publish date is not exported at row level.",
+    "The export does not reveal whether a row is an original notice or a later amendment.",
+    "Changes across later snapshots can be described as point-in-time deltas, not official amendment events.",
+    "Agency identity is name-only in this export.",
+    "Category is a label; no UNSPSC code is exported.",
+    "The report lacks consultancy, cancellation, confidentiality, option, and maximum-end-date fields.",
+    "AusTender reporting thresholds and non-reporting mean absence is not proof that no contract exists."
+  ],
+  "physical_schema": {
+    "columns": [
+      "Agency",
+      "SON ID",
+      "SON Title",
+      "SON Procurement Method",
+      "CN ID",
+      "Supplier Name",
+      "Supplier ABN",
+      "Description",
+      "Category",
+      "CN Procurement Method",
+      "Agency Ref. ID",
+      "Start Date",
+      "End Date",
+      "Value (AUD)",
+      "Panel Arrangement",
+      "Panel ID"
+    ],
+    "criteria": {
+      "Category": "All",
+      "Date Range": "1-Jul-2025 to 30-Jun-2026",
+      "Date Type": "Publish Date",
+      "Portfolio / Agency": "All Active and Retired Agencies",
+      "SON ID": "SON3751667",
+      "Value Range (AUD)": "All"
+    },
+    "header_row": 11,
+    "worksheet": "Contract Notice by Standing Off"
+  },
+  "proposal_accounting": {
+    "duplicate_cn_ids": 0,
+    "event_proposals": 1028,
+    "relationship_proposals": 1028,
+    "source_rows": 1028,
+    "unaccounted_source_rows": 0
+  },
+  "report_type": "austender_capture_and_proposal_coverage",
+  "report_version": "0.1.0",
+  "scope_id": "commonwealth-mas-panel-contract-notices-fy2025-26",
+  "source": {
+    "canonical_url": "https://www.tenders.gov.au/Reports/CnSonShow?AgencyStatus=-1&DateType=Publish%20Date&DateStart=01-Jul-2025&DateEnd=30-Jun-2026&SonId=SON3751667",
+    "retrieved_at": "2026-09-21T15:35:45Z",
+    "sha256": "94f3aa7a57d42b4c8780a3ac04569c25429968f9b7a2062533183f7ac6bd86ec",
+    "snapshot_id": "snap-94f3aa7a57d42b4c8780a3ac04569c25",
+    "storage_path": "raw/src-austender/2026/09/94/94f3aa7a57d42b4c8780a3ac04569c25429968f9b7a2062533183f7ac6bd86ec.xlsx"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "q": "\"22277243559311\" transfer Cbus"
+    },
+    {
+      "q": "\"EISS\" \"Pool A\" \"transfer\" \"2023\"",
+      "domains": [
+        "cbussuper.com.au",
+        "apra.gov.au"
+      ]
+    },
+    {
+      "q": "\"EISS\" \"Balanced\" \"Growth (MySuper)\" \"2023\""
+    },
+    {
+      "q": "\"EISS\" \"transfer guide\""
+    },
+    {
+      "q": "\"22277243559311\" \"authorisation\"",
+      "domains": [
+        "apra.gov.au"
+      ]
+    },
+    {
+      "q": "\"Energy Industries Superannuation Scheme\" \"cancel\" \"MySuper\"",
+      "domains": [
+        "apra.gov.au"
+      ]
+    }
+  ],
+  "coverage": "One bounded follow-up: six discovery queries, two official 2023 financial reports and one APRA 2022 release. Selected page inspection, not exhaustive historical archive/register or full-report audit. Inherited APRA workbook and statement rechecked locally.",
+  "unaccepted_leads": "Secondary InvestSmart closure label and InvestorDaily results not accepted. APRA guidance, 2021 conditions and heatmap leads were not read/applied. Cbus 2024 report search snippet not opened or accepted. No current guidance retroactively applied.",
+  "download_attempts": [
+    {
+      "url": "https://www.cbussuper.com.au/annual-financial-statements-2023",
+      "started_at": "2026-11-03T10:16:26.455998+00:00",
+      "status": 200,
+      "final_url": "https://www.cbussuper.com.au/annual-financial-statements-2023",
+      "content_type": "application/pdf",
+      "path": "/tmp/maw-eiss-followup-20261103/fund-2023.pdf",
+      "bytes": 1283241,
+      "sha256": "54b08334f0ee6aa48f8af81d0ce7d92202e7aeb4969f3e6dd5c519a1a811a110",
+      "completed_at": "2026-11-03T10:16:28.478422+00:00"
+    },
+    {
+      "url": "https://www.cbussuper.com.au/content/dam/cbus/files/governance/reporting/united-super-pty-ltd-annual-financial-report-2022-2023.pdf",
+      "started_at": "2026-11-03T10:16:28.582265+00:00",
+      "status": 200,
+      "final_url": "https://www.cbussuper.com.au/content/dam/cbus/files/governance/reporting/united-super-pty-ltd-annual-financial-report-2022-2023.pdf",
+      "content_type": "application/pdf",
+      "path": "/tmp/maw-eiss-followup-20261103/trustee-2023.pdf",
+      "bytes": 1013637,
+      "sha256": "d85662278d93cc131e97ececf71282331da097cc90584c63916ae6bc7cca61a8",
+      "completed_at": "2026-11-03T10:16:30.114275+00:00"
+    },
+    {
+      "url": "https://www.apra.gov.au/news-and-publications/apra-releases-2022-mysuper-performance-test-results",
+      "started_at": "2026-11-03T10:16:45.469321+00:00",
+      "status": 200,
+      "final_url": "https://www.apra.gov.au/news-and-publications/apra-releases-2022-mysuper-performance-test-results",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-eiss-followup-20261103/apra-2022.html",
+      "bytes": 320291,
+      "sha256": "d6458b56fd4911feb8ed6a89c4c1f9c6134f2d16a8c8e1ac30a6238c1d9d7877",
+      "completed_at": "2026-11-03T10:16:47.416163+00:00"
+    }
+  ],
+  "successful_downloads": 3,
+  "failed_downloads": 0,
+  "new_access_denials": [],
+  "denied_sources_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

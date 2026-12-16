@@ -1,0 +1,145 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11",
+    "12",
+    "25"
+  ],
+  "bounded_question": "What do dated ASQA primary records establish about Luvium registration cancellation, credential notice/decision stages and review/implementation boundaries, without individual records?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/wing-historical-aviation-edition-limits.2026-11-04/findings.json",
+    "sha256": "382b9fc57d2267424cdf0783326a5e8f08ba239a6da4e3d1e9933bd0b25ecb91"
+  },
+  "rows": [
+    {
+      "id": "AS1",
+      "finding": "The regulator links the legal provider name, trading name and RTO code.",
+      "anchor_ids": [
+        "provider-and-registration"
+      ],
+      "qualification": "Luvium PtyLtd, Australia Education & Career College and52865 are reported provider/trading/registration labels. RTO code is not an ACN/ABN or allocated canonical ID. No public register/legal-identity adjudication or unrelated-provider merge.",
+      "claim_type": "provider_identity_labels_not_canonical_resolution"
+    },
+    {
+      "id": "AS2",
+      "finding": "Provider-registration cancellation and credential cancellation are separate reported acts.",
+      "anchor_ids": [
+        "provider-and-registration",
+        "notice-not-decision"
+      ],
+      "qualification": "ASQA reports registration cancellation effective19October2024, followed by6November intent notices for credentials issued1January2023-19October2024. Neither provider cancellation nor a notice alone establishes that a particular qualification was already cancelled. Original signed decisions and lawful delegation remain uninspected.",
+      "claim_type": "registration_not_individual_credential_decision"
+    },
+    {
+      "id": "AS3",
+      "finding": "The initial notice stage allowed responses before credential decisions.",
+      "anchor_ids": [
+        "notice-not-decision",
+        "generic-stage-language"
+      ],
+      "qualification": "The original account refers to7days after receipt and7,360notified students, not7,360credentials or a current universal response deadline. Receipt/service and individual notice dates were not verified. Generic FAQs and their will/may language are not individual adjudications or a reason to ignore later dated statements.",
+      "claim_type": "notice_opportunity_not_final_status"
+    },
+    {
+      "id": "AS4",
+      "finding": "The15November update reports partial decisions while responses remained under consideration.",
+      "anchor_ids": [
+        "interim-decision"
+      ],
+      "qualification": "ASQA reports credential cancellations affecting more than6,400non-responding former students and more than780responses received. These lower bounds are not exact counts or a complete partition; do not derive an exact residual, student-specific result or credential total. Grounds are attributed regulator findings, not independently established facts about every student.",
+      "claim_type": "interim_report_and_quantity_scope"
+    },
+    {
+      "id": "AS5",
+      "finding": "The31January2025 report describes a later cancellation stage for Luvium.",
+      "anchor_ids": [
+        "later-report-and-units"
+      ],
+      "qualification": "ASQA reports credentials of7,360Luviumstudents cancelled in November/December2024. The more-than21,000credential total and around20percent response rate concern four providers. Do not relabel these as Luvium counts, equate students with credentials, infer exact individual decision dates, receipt, review/stay status or present legal effect.",
+      "claim_type": "later_report_not_individual_or_four_provider_merge"
+    },
+    {
+      "id": "AS6",
+      "finding": "The public review guidance distinguishes who made the decision.",
+      "anchor_ids": [
+        "review-maker-distinction"
+      ],
+      "qualification": "ASQA describes internal reconsideration as unavailable for a Regulator decision but potentially available for an officer decision, with ART review as described. This is attributed generic guidance, not independently verified historical law, actual delegation, review application, stay, outcome or current procedural advice for an individual.",
+      "claim_type": "maker_dependent_review_guidance_not_actual_review"
+    },
+    {
+      "id": "AS7",
+      "finding": "Publication, USI notification and certificate return are distinct implementation steps.",
+      "anchor_ids": [
+        "publication-and-USI"
+      ],
+      "qualification": "ASQA says decisions are published without personal details and the Student Identifiers Registrar is notified. No National Register entry, private USI record, notification transmission, removal, certificate return or enforcement was inspected. A published process is not proof each step occurred.",
+      "claim_type": "reported_process_not_verified_implementation"
+    },
+    {
+      "id": "AS8",
+      "finding": "Credential action does not by itself establish downstream employment or licensing outcomes.",
+      "anchor_ids": [
+        "downstream-effects",
+        "generic-stage-language"
+      ],
+      "qualification": "Historical/current guidance describes role-dependent consequences. No automatic dismissal, visa outcome, professional licence cancellation, refund, re-training, successful RPL, replacement award, competence deficit or service harm is inferred for any person. No private student/employment/clinical data assessed.",
+      "claim_type": "downstream_authority_and_outcome_limit"
+    },
+    {
+      "id": "AS9",
+      "finding": "Recommendation: preserve a dated chain of provider action, notice, credential decision, review and record implementation.",
+      "anchor_ids": [
+        "provider-and-registration",
+        "notice-not-decision",
+        "interim-decision",
+        "later-report-and-units",
+        "review-maker-distinction",
+        "publication-and-USI"
+      ],
+      "qualification": "Assistant recommendation under mode2, not adopted policy/schema. A later bounded historical NVR Act review could test cancellation and decision-maker/review powers without inferring individual compliance or outcomes. Retain source/version/unit limits, no IDs, canonical application or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "provider_name_as_reported": "Luvium Pty Ltd",
+    "trading_name_as_reported": "Australia Education & Career College",
+    "RTO_code_as_reported": "52865",
+    "registration_cancellation_effective_as_reported": "2024-10-19",
+    "credential_issue_period_as_reported": [
+      "2023-01-01",
+      "2024-10-19"
+    ],
+    "notice_date_as_reported": "2024-11-06",
+    "initial_notified_students_as_reported": 7360,
+    "initial_response_days_after_receipt_as_reported": 7,
+    "interim_statement_date": "2024-11-15",
+    "interim_nonrespondents_lower_bound_exclusive": 6400,
+    "interim_responses_lower_bound_exclusive": 780,
+    "later_statement_date": "2025-01-31",
+    "later_cancellation_months_as_reported": [
+      "2024-11",
+      "2024-12"
+    ],
+    "Luvium_student_scope_in_later_report": 7360,
+    "four_provider_credentials_lower_bound_exclusive": 21000,
+    "four_provider_response_approx_percent": 20,
+    "current_page_publication_or_update_date_verified": false,
+    "historical_statute_actual_delegation_or_individual_decisions_verified": false,
+    "National_Register_or_USI_implementation_verified": false,
+    "review_stay_or_current_individual_effect_verified": false
+  },
+  "stage_boundaries": {
+    "canonical_legal_identity_or_original_decision_resolved": false,
+    "historical_cancellation_or_review_framework_verified": false,
+    "individual_credential_competence_or_service_harm_assessed": false,
+    "actual_review_stay_USI_return_or_enforcement_verified": false,
+    "employment_licence_visa_or_remediation_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "period": "FY2022\u201323",
+  "edition": "Current2026 updated PDF",
+  "anchor_ids": [
+    "report-p13",
+    "report-p27",
+    "report-p28",
+    "report-p29"
+  ],
+  "rows": [
+    {
+      "metric": "Reported handset shipments (million)",
+      "target_as_printed": "7.17",
+      "result_as_printed": "6.83"
+    },
+    {
+      "metric": "Estimated available phones (tonnes)",
+      "target_as_printed": "116.96",
+      "result_as_printed": "798.74 [superscript5]"
+    },
+    {
+      "metric": "Mobile phone components collected (tonnes)",
+      "target_as_printed": "73",
+      "result_as_printed": "96.3"
+    },
+    {
+      "metric": "Annual collection rate",
+      "target_as_printed": "62%",
+      "result_as_printed": "12%"
+    },
+    {
+      "metric": "Diversion from landfill",
+      "target_as_printed": ">95%",
+      "result_as_printed": "89%"
+    },
+    {
+      "metric": "Material recovery",
+      "target_as_printed": ">90%",
+      "result_as_printed": "89%"
+    },
+    {
+      "metric": "Survey disposal to landfill",
+      "target_as_printed": "2%",
+      "result_as_printed": "2%"
+    },
+    {
+      "metric": "Accessibility",
+      "target_as_printed": ">80%",
+      "result_as_printed": "94%"
+    },
+    {
+      "metric": "Manufacturer participation (unit-sales market share)",
+      "target_as_printed": ">80%",
+      "result_as_printed": "96%"
+    },
+    {
+      "metric": "Carrier participation (revenue market share)",
+      "target_as_printed": ">80%",
+      "result_as_printed": "94%"
+    }
+  ],
+  "arithmetic_check": {
+    "formula": "96.3 /798.74 *100",
+    "computed_percent": 12.056488970127951,
+    "rounded_percent": 12,
+    "scope": "Internal consistency only; no independent validation of numerator/denominator or comparability."
+  },
+  "source_anomalies": [
+    "PDF table extraction merges798.74 and superscript5 as798.745; visual review separates them.",
+    "Table footnote prints5,5,6,7 while result markers are5,6,7,8. No silent renumbering."
+  ],
+  "definitions": {
+    "collections": "TES-supplied component mass, including phones, batteries, chargers, accessories and plastic coverings.",
+    "diversion": "Primary recycler dispatch to further processors/manufacturers; excludes verification of their final material recovery/residue.",
+    "disposal": "May2023 Ipsos survey of998 mobile-phone users16+, not mass-based disposal fraction.",
+    "access": "Population within10km driving catchments of2889 locations active within preceding5years, excluding AusPost satchel sites; not observed use."
+  },
+  "independent_inputs_verified": false,
+  "targets_verified_as_binding_conditions": false
+}

@@ -1,0 +1,114 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:gazette.nsw.gov.au \"Waratah\" \"14 October 2022\"",
+    "site:aer.gov.au \"Waratah Super Battery\" \"14 December 2022\" determination",
+    "site:aer.gov.au/system/files \"Waratah Super Battery\" \"SIPS Service\" \"December 2022\" filetype:pdf",
+    "site:aer.gov.au/system/files \"Revenue Determination\" \"SIPS\" \"2022\""
+  ],
+  "query_calls": 2,
+  "unique_primary_targets": 3,
+  "readable_primary_publications": 2,
+  "guarded_source_operations": 6,
+  "failed_source_requests": [
+    {
+      "url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+      "kind": "technical_reader_unavailable",
+      "reason": "Reader reports URL not accessible; no HTTP/authentication status observed. Error renders spaces as plus signs; no observed redirect or second request."
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/cefc-waratah-finance-service-operation-stages.2026-11-04/next-step.json",
+      "sha256": "11265ee75696dd7ba55f780360b5defcb41bdef86b415d5273e0e9f8a5437fd8"
+    },
+    "stops_checked": 93,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "operation": "open_original_14October2022_Gazette_direction",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "technical_reader_unavailable"
+      },
+      {
+        "url": "https://www.aer.gov.au/documents/aer-final-determination-waratah-super-battery-sips-service-component-14-december-2022",
+        "operation": "open_distinct_original_AER_determination_landing_page",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_AER_HTML"
+      },
+      {
+        "url": "https://www.aer.gov.au/documents/aer-final-determination-waratah-super-battery-sips-service-component-14-december-2022",
+        "operation": "public_AER_landing_browser_AX_for_original_PDF_href",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "public_AX_PDF_href_discovery_tab 25_closed"
+      },
+      {
+        "url": "https://www.aer.gov.au/system/files/Waratah%20Super%20Battery%20Determination%20%E2%80%93%20SIPS%20Service%20component%20%E2%80%93%20December%202022.pdf",
+        "operation": "open_original_public_redacted_AER_SIPS_determination",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_original_AER_PDF_text_49pages"
+      },
+      {
+        "url": "https://www.aer.gov.au/system/files/Waratah%20Super%20Battery%20Determination%20%E2%80%93%20SIPS%20Service%20component%20%E2%80%93%20December%202022.pdf",
+        "operation": "read_selected_original_AER_revenue_and_adjustment_sections",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "selected_sections_readable"
+      },
+      {
+        "url": "https://www.aer.gov.au/system/files/Waratah%20Super%20Battery%20Determination%20%E2%80%93%20SIPS%20Service%20component%20%E2%80%93%20December%202022.pdf",
+        "operation": "read_original_AER_final_adjustment_conditions",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "selected_final_adjustment_sections_readable"
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "kind": "technical_reader_unavailable",
+        "reason": "Reader reports URL not accessible; no HTTP/authentication status observed. Error renders spaces as plus signs; no observed redirect or second request."
+      }
+    ]
+  },
+  "browser": {
+    "created_tab": "25",
+    "pdf_link_AX_index": 35,
+    "closed": true,
+    "empty_task_tab_inventory_verified": true,
+    "purpose": "Public landing-page AX link discovery only; no PDF browser load or download, private API, screenshots or source byte capture."
+  },
+  "coverage": "Four queries in two calls; three unique primary targets, six guarded operations including successful-source section reads and public AX link discovery. Gazette failed once; distinct original AER determination selected within the express AER-or-Gazette scope. Its own reasoning is not a recovered copy of the Gazette. No repeated failed request.",
+  "not_opened": [
+    "Search-only2025/2026 AER adjustment/remaking leads, paired-generation determination, Transgrid proposal and procurement strategy were not read or accepted as evidence.",
+    "Alternate Gazette filename in a search-only Transgrid strategy is explicitly stopped as the same unread document. No copied direction/appendix/cache/archive/alternate format opened.",
+    "Original historical legislation, contracts, financing/account/ownership records, AEMO approval and dispatch/performance evidence not accessed. All prior source stops and excluded RSL artifact/validator restrictions retained."
+  ],
+  "result": "Seven qualified research decisions. One technical source failure, no observed HTTP/authentication denial, one new primary stop and two equivalent aliases; no pending source or browser action."
+}

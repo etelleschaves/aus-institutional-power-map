@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:50:00Z",
+    "authorization_note": "Approved for the governed 2026 submission pilot.",
+    "reviewer": "MAW-AUS project owner"
+  },
+  "batch_id": "rbt-2aa4a3e929465cd49f2fa842d0574515",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "737e2423c5b83c7e19285437c08bca65191734cd13f73e05e9bd27b6027a612c",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "SUBMITS_TO",
+      "qualifiers": {
+        "document": "public submission"
+      },
+      "queue_item_id": "rev-4f24156045ce5896bd475f8253eb5aac",
+      "rationale": "Create the declared public institutional submission source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-3f211e39254352889297590fe7a868de",
+      "source_external_key": "relationship:smc:submits-to:c2026-763205",
+      "source_record_id": "srec-2fb34181be1f5efbb532bd19a26e5fd0",
+      "subject_id": "ent-2cd32aef58bf5ad4931471e4a02f4320"
+    }
+  ],
+  "generated_at": "2026-09-14T16:50:00Z",
+  "ingest_run_id": "run-e0c4c025a6435a8ebd4b95a90a5531cd",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "smc-performance-test-submission-2026",
+  "status": "approved"
+}

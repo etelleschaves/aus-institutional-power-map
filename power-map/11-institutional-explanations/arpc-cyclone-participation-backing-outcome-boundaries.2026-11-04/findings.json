@@ -1,0 +1,133 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11",
+    "60",
+    "69"
+  ],
+  "bounded_question": "How do ARPCcyclone reinsurance participation,declared-event coverage,public backing and reported claims differ from retail insurance,premium analysis and market outcomes?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/nsw-land-registry-original-instrument-source-search.2026-11-04/findings.json",
+    "sha256": "b905aeabec02053ff7dd5f3c9494afe20d5c0fbb4a857cf892b6b222c1fa9aa7"
+  },
+  "rows": [
+    {
+      "id": "CY1",
+      "finding": "ARPC describes insurer-to-pool reinsurance; policyholders choose their insurer and retail insurers manage claims.",
+      "anchor_ids": [
+        "roles",
+        "participation-scope"
+      ],
+      "qualification": "The pool is not a direct household policy or universal coverage promise. Exact contracts,eligibility and individual claims are not verified.",
+      "claim_type": "attributed_reinsurance_roles"
+    },
+    {
+      "id": "CY2",
+      "finding": "ARPC reported on 2 January 2025 that all mandated insurers had joined.",
+      "anchor_ids": [
+        "joining-report",
+        "participation-scope"
+      ],
+      "qualification": "Mandated-group participation is not all insurers or retail-market entry/availability. Threshold/exception descriptions retain wording limits;original law and individual agreements/compliance unread.",
+      "claim_type": "reported_participation_not_universal_cover"
+    },
+    {
+      "id": "CY3",
+      "finding": "Programme guidance ties coverage to a declared cyclone event and 48 hours after its end.",
+      "anchor_ids": [
+        "roles"
+      ],
+      "qualification": "BoM observation,ARPC declaration,reinsurance period and underlying insured loss are separate stages. No all-flood cover,actual event instrument or particular entitlement established.",
+      "claim_type": "declared_event_and_coverage_boundaries"
+    },
+    {
+      "id": "CY4",
+      "finding": "ARPC describes reinsurance premiums and an annually reinstated $10 billion government guarantee.",
+      "anchor_ids": [
+        "funding-backing"
+      ],
+      "qualification": "Backing is not an upfront grant,capital paid,actual draw or proof of long-run cost neutrality. Original statutory/guarantee terms and contingent implementation remain unverified.",
+      "claim_type": "contingent_backing_not_cash"
+    },
+    {
+      "id": "CY5",
+      "finding": "ARPC\u2019s 26 October 2026 release reports cumulative cyclone claims paid above $1 billion since 2022 and about 3.2 million buildings covered at 30 June 2026.",
+      "anchor_ids": [
+        "claims-stock"
+      ],
+      "qualification": "Cumulative reinsurance claims are not annual expenditure or verified retail receipts;building stock is not claim count,distinct households or new insureds. Release,no audited ledger or bank verification.",
+      "claim_type": "reported_aggregate_with_units"
+    },
+    {
+      "id": "CY6",
+      "finding": "The ACCC\u2019s 22 July 2025 summary reports an 11% fall in medium/high-risk home-and-contents average premiums per $100,000 sum insured, before/after pool pricing.",
+      "anchor_ids": [
+        "measurement",
+        "different-estimates"
+      ],
+      "qualification": "Attributed regulator analysis,not this study\u2019s causal estimate or every renewal. ARPC\u2019s 2026 reported 37% highest-risk home measure differs in date/scope/unit detail;do not equate or treat the values as a contradiction.",
+      "claim_type": "dated_normalised_premium_measure"
+    },
+    {
+      "id": "CY7",
+      "finding": "The 2025 ACCC account retains high-premium/affordability concerns and limited northern-market expansion despite pool participation.",
+      "anchor_ids": [
+        "market-limit",
+        "joining-report"
+      ],
+      "qualification": "All mandated insurers joining reinsurance and no new northern retail entrants are different events,not contradictory. Report-time observations are not a universal or current 2026 market-status finding;full underlying report unread.",
+      "claim_type": "participation_not_market_entry_or_affordability"
+    },
+    {
+      "id": "CY8",
+      "finding": "Recommendation: model eligibility/participation,event declaration,reinsurance backing/claims,retail premiums and market outcomes as separately evidenced stages.",
+      "anchor_ids": [
+        "roles",
+        "participation-scope",
+        "joining-report",
+        "funding-backing",
+        "claims-stock",
+        "measurement",
+        "market-limit",
+        "different-estimates"
+      ],
+      "qualification": "Assistant mode 2 recommendation only. A later full 2025 monitoring-method check could test the reported normalised measure;do not infer individual payments or unconditional causality. No schema adoption,canonical application or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "operator_reported_pool_start": "2022-07-01",
+    "participation_release_date": "2025-01-02",
+    "performance_release_date": "2026-10-26",
+    "building_stock_date": "2026-06-30",
+    "reported_buildings_approx": 3200000,
+    "reported_cumulative_cyclone_claims_paid_more_than_AUD": 1000000000,
+    "claims_cumulative_start_year": 2022,
+    "guarantee_description_AUD": 10000000000,
+    "guarantee_annually_reinstated_description": true,
+    "reported_cyclone_event_tail_hours": 48,
+    "ACCC_summary_date": "2025-07-22",
+    "ACCC_report_ordinal": 4,
+    "ACCC_home_contents_medium_high_risk_change_percent": -11,
+    "ACCC_measure_denominator": "per AUD100000suminsured",
+    "ACCC_comparison": "before versus after insurer pool-pricing changes,as described in2025summary",
+    "ARPC_2026_summary_highest_risk_home_change_percent": -37,
+    "ARPC_assessment_month": "2026-05",
+    "exact_legal_threshold_boundary_verified": false,
+    "raw_methods_or_full_reports_read": false,
+    "individual_retail_payment_or_current_market_outcome_verified": false
+  },
+  "stage_boundaries": {
+    "original_Act_Regulations_postcode_guarantee_delegation_or_contract_verified": false,
+    "individual_insurer_joining_compliance_or_event_declaration_verified": false,
+    "independent_reinsurance_bank_or_retail_claim_settlement_verified": false,
+    "raw_premium_data_full_methods_or_causal_estimate_reproduced": false,
+    "universal_current_affordability_availability_or_actual_guarantee_draw_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

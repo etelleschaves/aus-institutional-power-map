@@ -1,0 +1,431 @@
+{
+  "coverage": {
+    "all_licensees": 53,
+    "all_mysuper_products": 50,
+    "all_rses": 646,
+    "excluded_rses": 609,
+    "selected_rses": 37,
+    "selected_trustees": 35
+  },
+  "generated_at": "2026-09-12T15:27:18Z",
+  "identity_checks": {
+    "alias_candidate_count": 0,
+    "alias_candidates": [],
+    "alias_rule": "Only exact normalized-name collisions with existing canonical names or aliases are surfaced; names never auto-resolve identity.",
+    "duplicate_group_count": 0,
+    "duplicate_groups": {
+      "abn": [],
+      "apra_rse_registration": [],
+      "normalized_name": []
+    }
+  },
+  "ingest": {
+    "adapter_name": "apra_rse_register",
+    "adapter_version": "0.2.0",
+    "canonical_entities_created_by_ingest": 0,
+    "current_resolution_counts": {
+      "unmatched": 37
+    },
+    "declared_counts": {
+      "created": 0,
+      "error": 0,
+      "matched": 0,
+      "parsed": 37,
+      "rejected": 0,
+      "unmatched": 37
+    },
+    "ingest_run_id": "run-61632444d0825fb699dff40012f99d55",
+    "open_review_items": 37,
+    "status": "completed"
+  },
+  "interpretation": {
+    "note": "Ingest stages source candidates and never creates canonical entities without a recorded review decision.",
+    "status": "review_required"
+  },
+  "report_id": "apra-pilot-identity-review-2026-09-07",
+  "report_version": "0.1.0",
+  "scope_id": "apra-mysuper-rses-2026-09-07",
+  "scope_rule": "Select each RSE whose registration number appears in the MySuper Products worksheet.",
+  "source_evidence": {
+    "register_page_url": "https://www.apra.gov.au/registers/list-superannuation-institutions",
+    "rse_snapshot_id": "snap-8b48cf27da1e0255f944cf139cb77b2b",
+    "rse_snapshot_sha256": "8b48cf27da1e0255f944cf139cb77b2b03edfd5bccf348250008961a0a658417",
+    "rse_snapshot_storage_path": "raw/src-apra-super-register/2026/09/8b/8b48cf27da1e0255f944cf139cb77b2b03edfd5bccf348250008961a0a658417.zip",
+    "workbook_sha256": "f6370e6781be9b8d1e9c31feb77d0aaf31af2f28242f7efa06ae5067609e5740",
+    "workbook_snapshot_id": "snap-f6370e6781be9b8d1e9c31feb77d0aaf",
+    "workbook_storage_path": "raw/src-apra-super-register/2026/09/f6/f6370e6781be9b8d1e9c31feb77d0aaf31af2f28242f7efa06ae5067609e5740.xlsx",
+    "workbook_url": "https://www.apra.gov.au/system/files/2026-09/List%20of%20RSES%20and%20RSE%20Licensees%20and%20MySuper%20Authorised%20products%207%20September%202026.xlsx"
+  },
+  "unmatched_records": [
+    {
+      "abn": "27923449966",
+      "name": "Vanguard Super",
+      "queue_item_id": "rev-aa8bab8a825b56fdb5cd2897d951fc16",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R0001777",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R0001777",
+      "source_record_id": "srec-e194f68dd4f05af08e3722bd9501bed1"
+    },
+    {
+      "abn": "62653671394",
+      "name": "Retail Employees Superannuation Trust",
+      "queue_item_id": "rev-8f2c95e565b95dc7ba1c54b0bb8514f7",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000016",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000016",
+      "source_record_id": "srec-9b9733dafe3058b1b7fc8882c8b55c2c"
+    },
+    {
+      "abn": "68657495890",
+      "name": "HOSTPLUS Superannuation Fund",
+      "queue_item_id": "rev-e041dd9f5a0a5bd29229c8fac375c33d",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000054",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000054",
+      "source_record_id": "srec-36b2611ff37357e39665f1287f873318"
+    },
+    {
+      "abn": "72229227691",
+      "name": "NESS Super",
+      "queue_item_id": "rev-6dd37ec202cc50dca4a3233baf2127ad",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000115",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1000115",
+      "source_record_id": "srec-ac15c620b7ec566691bf15ffe06929dc"
+    },
+    {
+      "abn": "57526653420",
+      "name": "The Bendigo Superannuation Plan",
+      "queue_item_id": "rev-f51ea1306d695a048f61b14f12e2d8ae",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000139",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1000139",
+      "source_record_id": "srec-d71f9768cade52e3950083a30b050be4"
+    },
+    {
+      "abn": "23053121564",
+      "name": "Brighter Super Fund",
+      "queue_item_id": "rev-9e31e265547d56cba07c9715cc8413e7",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000160",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000160",
+      "source_record_id": "srec-a40b3d12f1695a29ad17c61f7742162b"
+    },
+    {
+      "abn": "33813823017",
+      "name": "equipsuper",
+      "queue_item_id": "rev-1eaccc06bc615a9984b938328c755cf0",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000177",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000177",
+      "source_record_id": "srec-44e51a6e21e45ba5b9a9586ced842f79"
+    },
+    {
+      "abn": "60562335823",
+      "name": "Prime Super",
+      "queue_item_id": "rev-d2200b6ce8175a0380d9f3e90aa6be0c",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000276",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000276",
+      "source_record_id": "srec-f83a58565608540ab8ea44938a8ebd1e"
+    },
+    {
+      "abn": "89384753567",
+      "name": "Russell Investments Master Trust",
+      "queue_item_id": "rev-f1eac455f77452dca58a9be7ec3954e2",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000351",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000351",
+      "source_record_id": "srec-394dab2a1b405b5ea31ee55feb5843fd"
+    },
+    {
+      "abn": "76641658449",
+      "name": "Rei Super",
+      "queue_item_id": "rev-dc582918b4d8557f85921d6ac70dd09b",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000412",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1000412",
+      "source_record_id": "srec-708e0a611d225ccb914640d70cea8faa"
+    },
+    {
+      "abn": "68964712340",
+      "name": "Smart Future Trust",
+      "queue_item_id": "rev-3bc91c7ae8f65698b6ca2ef4644483fc",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000566",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000566",
+      "source_record_id": "srec-8b46323ec2795eb7b31c05d4a203c925"
+    },
+    {
+      "abn": "24496637884",
+      "name": "Local Authorities Superannuation Fund",
+      "queue_item_id": "rev-76fa14e24b025225a077eee3b2e5dffd",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000603",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000603",
+      "source_record_id": "srec-7d8d4f18dfbe546eada5f5632ac7d786"
+    },
+    {
+      "abn": "70815369818",
+      "name": "IOOF Portfolio Service Superannuation Fund",
+      "queue_item_id": "rev-58386ed2c9335e8abf2ea7107d9e30ec",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000627",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000627",
+      "source_record_id": "srec-896adda8a86f56ca9716c681a1c5803d"
+    },
+    {
+      "abn": "73549180515",
+      "name": "NGS Super",
+      "queue_item_id": "rev-bd6a8cbca0905b4783725036e92a8533",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000818",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000818",
+      "source_record_id": "srec-92b16011865c59df869349bad019ce65"
+    },
+    {
+      "abn": "83810127567",
+      "name": "ANZ Australian Staff Superannuation Scheme",
+      "queue_item_id": "rev-e74cd57261765493a74c6d3c6f89a9ac",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000863",
+      "sector_code": "DB_REG",
+      "source_external_key": "rse:R1000863",
+      "source_record_id": "srec-1d56fec1db12598fa0fadf58b88a4285"
+    },
+    {
+      "abn": "75493363262",
+      "name": "CONSTRUCTION AND BUILDING UNIONS SUPERANNUATION FUND",
+      "queue_item_id": "rev-76aa58d9ca67530fb13a92e59559d60a",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000979",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000979",
+      "source_record_id": "srec-3cf5283b3636561788650ce30dcbaa5c"
+    },
+    {
+      "abn": "61808189263",
+      "name": "Retirement Portfolio Service",
+      "queue_item_id": "rev-aca2050b2a3057bfae5e10f5fd01a0d8",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1000986",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1000986",
+      "source_record_id": "srec-27d44bfb43e15715bc8d8cbf7e251d9e"
+    },
+    {
+      "abn": "43905581638",
+      "name": "OneSuper",
+      "queue_item_id": "rev-0954969562035b6b9f741a25b6c6be10",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1001341",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1001341",
+      "source_record_id": "srec-e232748bb38e537d82d505f91dc57e5e"
+    },
+    {
+      "abn": "65714394898",
+      "name": "AustralianSuper",
+      "queue_item_id": "rev-774d6ca71ad15dc7964097243d88c773",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1001693",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1001693",
+      "source_record_id": "srec-a22f4520eb365521a4ef074ba7eec27d"
+    },
+    {
+      "abn": "91385943850",
+      "name": "Unisuper",
+      "queue_item_id": "rev-899084c5c1c052339a31228450e5484b",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1001716",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1001716",
+      "source_record_id": "srec-fbe2c03579e35314ba2d87fb568831e8"
+    },
+    {
+      "abn": "28342064803",
+      "name": "Australian Meat Industry Superannuation Trust",
+      "queue_item_id": "rev-a55a46b27f235f3399d4f3053d93d883",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1001778",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1001778",
+      "source_record_id": "srec-8b0bf64831dc53ba8530f49534605130"
+    },
+    {
+      "abn": "74559365913",
+      "name": "CareSuper",
+      "queue_item_id": "rev-7448313cd0ce569ba0ba6ef933ddec41",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1004373",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1004373",
+      "source_record_id": "srec-8c20c3d8bdca5813b3a35abf89a25d39"
+    },
+    {
+      "abn": "64971749321",
+      "name": "HESTA",
+      "queue_item_id": "rev-05ffd775dc165c65af29a2dafd8bb760",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1004489",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1004489",
+      "source_record_id": "srec-928a925283575a458c553e5f2d1d761d"
+    },
+    {
+      "abn": "65127917725",
+      "name": "Public Sector Superannuation Accumulation Plan",
+      "queue_item_id": "rev-457472b2be8e567a86e20d60dddaca63",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1004601",
+      "sector_code": "NON_DB_REG",
+      "source_external_key": "rse:R1004601",
+      "source_record_id": "srec-c4de08d8cb9e57ceb1f091fb22960c66"
+    },
+    {
+      "abn": "49633667743",
+      "name": "Australian Ethical Retail Superannuation Fund",
+      "queue_item_id": "rev-665836fb92995c85978d041d6a9012ff",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1004731",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1004731",
+      "source_record_id": "srec-f5ae4bfe3abd5ec0b2abc95b3b9ee143"
+    },
+    {
+      "abn": "53226460365",
+      "name": "Aware Super",
+      "queue_item_id": "rev-761731babfb7525cb19e3f055f116a8a",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1005134",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1005134",
+      "source_record_id": "srec-ac3d6ca8486f5155aef58e62bfd4dff0"
+    },
+    {
+      "abn": "85571332201",
+      "name": "Building Unions Superannuation Scheme (Queensland)",
+      "queue_item_id": "rev-a24ab6c74f52547ba0e96045f24f4a0c",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1055870",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1055870",
+      "source_record_id": "srec-72e5f6320e4354dba72f6b9276b80197"
+    },
+    {
+      "abn": "26458298557",
+      "name": "Colonial First State FirstChoice Superannuation Trust",
+      "queue_item_id": "rev-9368ca3b0d795bc0a376eebb08893a29",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1056150",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1056150",
+      "source_record_id": "srec-fb43853906e95e4990beaa5e53dcc541"
+    },
+    {
+      "abn": "78421957449",
+      "name": "AMP Super Fund",
+      "queue_item_id": "rev-7f8d81876f5554c5b456e13f5b811c89",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1056433",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1056433",
+      "source_record_id": "srec-5f167607e9bf57b4a8eae678e0f0a713"
+    },
+    {
+      "abn": "60346078879",
+      "name": "legalsuper",
+      "queue_item_id": "rev-a7182fcef76c56179cfd6864f397b37c",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1056501",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1056501",
+      "source_record_id": "srec-e61f43c0177c53bcb27986b9b9abdb12"
+    },
+    {
+      "abn": "16457520308",
+      "name": "Team Superannuation Fund",
+      "queue_item_id": "rev-d300177f311051b09dc9a948d3a1de4a",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1056563",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1056563",
+      "source_record_id": "srec-b361b3b2a9a4564390e8d1d3392b69f9"
+    },
+    {
+      "abn": "19905422981",
+      "name": "Mercer Super Trust",
+      "queue_item_id": "rev-be50af882de250b6b7a9c41d9f65cc89",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1067088",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1067088",
+      "source_record_id": "srec-0bd3e57af085553496fed327006c4065"
+    },
+    {
+      "abn": "56286625181",
+      "name": "First Super",
+      "queue_item_id": "rev-9c01f6218b765dbf84579c7d01f1cca3",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1067385",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1067385",
+      "source_record_id": "srec-3a854aae7c275828989619c728670497"
+    },
+    {
+      "abn": "60905115063",
+      "name": "Australian Retirement Trust",
+      "queue_item_id": "rev-5add57a61ad35c4bba836f81068ae82a",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1073034",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1073034",
+      "source_record_id": "srec-84643101b86c5d29a418e863fd6e4f65"
+    },
+    {
+      "abn": "56601925435",
+      "name": "Essential Super",
+      "queue_item_id": "rev-8b8a75f0bb4f5210bf6804461d41dcf8",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1075199",
+      "sector_code": "NON_DB_PO",
+      "source_external_key": "rse:R1075199",
+      "source_record_id": "srec-60c05d1495f358fb8139a65bc351819f"
+    },
+    {
+      "abn": "90302247344",
+      "name": "Australian Defence Force Superannuation Scheme",
+      "queue_item_id": "rev-c5a47115e863543496c4390abf493d8d",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1077063",
+      "sector_code": "NON_DB_REG",
+      "source_external_key": "rse:R1077063",
+      "source_record_id": "srec-96d47f63e8db5669bdc92b508d8f1bc1"
+    },
+    {
+      "abn": "70732426024",
+      "name": "MLC Super Fund",
+      "queue_item_id": "rev-2adba7cce57d500696e9099016d759a7",
+      "reason_code": "no_external_identifier_match",
+      "registration": "R1077223",
+      "sector_code": "DB_PO",
+      "source_external_key": "rse:R1077223",
+      "source_record_id": "srec-8948d3e9542d54a58790a007051bdbc0"
+    }
+  ]
+}

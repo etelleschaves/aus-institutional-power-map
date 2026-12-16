@@ -1,0 +1,4054 @@
+{
+  "audit_kind": "independent_read_only_quantitative_crosscheck",
+  "audited_on": "2026-10-07",
+  "source_path": "power-map/13-government-positions/population-batch-15.2026-10-07/catalog.json",
+  "source_sha256": "586eddf42d8aac35f02de8e2edd7622d2323504b816093156620ef1f013ecbb9",
+  "counting_rules": [
+    "Description counts are not people, seats, headcounts, current establishment, legal office equivalence, or completeness.",
+    "Each record counted once per unique family/domain; all 8 multi-template records map within one family/domain.",
+    "Coverage is a mechanical 40 research scopes x 12 domains. Uniform cells do not establish applicability or expected offices.",
+    "Source observations are distinct records, not independent source documents; URL count is exact-string deduplication.",
+    "Source accessed_on and position observed_on are retrieval dates, not effective dates.",
+    "Frozen selection ledgers are historical sampling cohorts, not live inventories."
+  ],
+  "totals": {
+    "descriptions": 504,
+    "record_kinds": {
+      "identifiable_position": 447,
+      "position_pool": 57
+    },
+    "position_forms": {
+      "office": 229,
+      "aggregate": 57,
+      "organisational_job": 218
+    },
+    "government_levels": {
+      "commonwealth": 174,
+      "state": 210,
+      "territory": 48,
+      "local": 72
+    },
+    "families": 20,
+    "templates": 214,
+    "instantiated_templates": 84,
+    "uninstantiated_templates": 130,
+    "bodies": 265,
+    "jurisdiction_nodes": 41,
+    "coverage_cells": 480,
+    "coverage_states": {
+      "sampled": 100,
+      "not_surveyed": 372,
+      "route_only": 8
+    },
+    "zero_description_families": [
+      "parliament_committees",
+      "political_staff",
+      "professional",
+      "military_justice",
+      "diplomatic",
+      "joint_inquiry"
+    ]
+  },
+  "families": [
+    {
+      "id": "crown",
+      "label": "Crown and vice-regal offices",
+      "domain": "crown",
+      "templates": 7,
+      "used_templates": 3,
+      "uninstantiated_templates": [
+        "sovereign",
+        "lieutenant_governor",
+        "vice_regal_official_secretary",
+        "vice_regal_aide"
+      ],
+      "descriptions": 8,
+      "record_kinds": {
+        "identifiable_position": 8
+      },
+      "jurisdictions": [
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "id": "parliament_membership",
+      "label": "Parliamentary membership and chamber leadership",
+      "domain": "legislature",
+      "templates": 12,
+      "used_templates": 4,
+      "uninstantiated_templates": [
+        "unicameral_assembly_member",
+        "upper_house_member",
+        "deputy_speaker",
+        "deputy_chamber_president",
+        "temporary_chair",
+        "house_leader",
+        "opposition_leader",
+        "parliamentary_whip"
+      ],
+      "descriptions": 17,
+      "record_kinds": {
+        "position_pool": 2,
+        "identifiable_position": 15
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "id": "parliament_committees",
+      "label": "Parliamentary committees",
+      "domain": "legislature",
+      "templates": 4,
+      "used_templates": 0,
+      "uninstantiated_templates": [
+        "parliament_committee_chair",
+        "parliament_committee_deputy",
+        "parliament_committee_member",
+        "parliament_committee_secretary"
+      ],
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": []
+    },
+    {
+      "id": "parliament_support",
+      "label": "Parliamentary administration and services",
+      "domain": "legislature",
+      "templates": 11,
+      "used_templates": 3,
+      "uninstantiated_templates": [
+        "deputy_clerk",
+        "clerk_assistant",
+        "parliament_librarian",
+        "parliament_budget_officer",
+        "parliament_department_head",
+        "hansard_officer",
+        "parliament_researcher",
+        "parliament_service_officer"
+      ],
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 3
+      },
+      "jurisdictions": [
+        "AU"
+      ]
+    },
+    {
+      "id": "political_executive",
+      "label": "Political executive",
+      "domain": "political_executive",
+      "templates": 9,
+      "used_templates": 4,
+      "uninstantiated_templates": [
+        "deputy_head_government",
+        "minister",
+        "assistant_minister",
+        "parliamentary_secretary",
+        "executive_councillor"
+      ],
+      "descriptions": 10,
+      "record_kinds": {
+        "identifiable_position": 10
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "id": "political_staff",
+      "label": "Ministerial, opposition and electorate staff",
+      "domain": "political_executive",
+      "templates": 7,
+      "used_templates": 0,
+      "uninstantiated_templates": [
+        "political_chief_of_staff",
+        "political_adviser",
+        "political_media_adviser",
+        "political_private_secretary",
+        "electorate_officer",
+        "political_office_manager",
+        "parliamentary_liaison_officer"
+      ],
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": []
+    },
+    {
+      "id": "administration",
+      "label": "Public-service leadership and organisational management",
+      "domain": "public_administration",
+      "templates": 16,
+      "used_templates": 11,
+      "uninstantiated_templates": [
+        "regional_director",
+        "unit_director",
+        "team_manager",
+        "chief_scientist",
+        "government_architect"
+      ],
+      "descriptions": 177,
+      "record_kinds": {
+        "identifiable_position": 177
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "id": "professional",
+      "label": "Public professional, operational and support work",
+      "domain": "public_administration",
+      "templates": 21,
+      "used_templates": 0,
+      "uninstantiated_templates": [
+        "policy_officer",
+        "program_officer",
+        "project_officer",
+        "economist",
+        "statistician",
+        "government_researcher",
+        "government_engineer",
+        "government_planner",
+        "government_lawyer",
+        "procurement_officer",
+        "grants_officer",
+        "finance_officer",
+        "human_resources_officer",
+        "digital_officer",
+        "data_officer",
+        "records_officer",
+        "communications_officer",
+        "administrative_officer",
+        "customer_service_officer",
+        "operational_worker",
+        "unclassified_public_position"
+      ],
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": []
+    },
+    {
+      "id": "judicial",
+      "label": "Judicial offices",
+      "domain": "courts",
+      "templates": 10,
+      "used_templates": 7,
+      "uninstantiated_templates": [
+        "deputy_chief_judge",
+        "magistrate",
+        "judicial_assessor"
+      ],
+      "descriptions": 47,
+      "record_kinds": {
+        "identifiable_position": 46,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "id": "court_support",
+      "label": "Court registry and administration",
+      "domain": "courts",
+      "templates": 10,
+      "used_templates": 3,
+      "uninstantiated_templates": [
+        "district_registrar",
+        "judicial_registrar",
+        "registry_officer",
+        "sheriff",
+        "marshal",
+        "bailiff",
+        "judge_associate"
+      ],
+      "descriptions": 18,
+      "record_kinds": {
+        "identifiable_position": 18
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "id": "tribunal",
+      "label": "Tribunals and merits-review bodies",
+      "domain": "tribunals",
+      "templates": 7,
+      "used_templates": 6,
+      "uninstantiated_templates": [
+        "tribunal_conciliator"
+      ],
+      "descriptions": 22,
+      "record_kinds": {
+        "identifiable_position": 18,
+        "position_pool": 4
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "id": "integrity",
+      "label": "Integrity, audit, electoral and independent oversight",
+      "domain": "oversight",
+      "templates": 12,
+      "used_templates": 7,
+      "uninstantiated_templates": [
+        "information_commissioner",
+        "privacy_commissioner",
+        "statutory_monitor",
+        "human_rights_commissioner",
+        "public_advocate"
+      ],
+      "descriptions": 43,
+      "record_kinds": {
+        "identifiable_position": 43
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "id": "regulatory_legal",
+      "label": "Regulatory, revenue and public legal authority",
+      "domain": "oversight",
+      "templates": 13,
+      "used_templates": 7,
+      "uninstantiated_templates": [
+        "authorised_inspector",
+        "licensing_officer",
+        "solicitor_general",
+        "crown_prosecutor",
+        "public_trustee",
+        "statutory_registrar"
+      ],
+      "descriptions": 11,
+      "record_kinds": {
+        "identifiable_position": 9,
+        "position_pool": 2
+      },
+      "jurisdictions": [
+        "AU"
+      ]
+    },
+    {
+      "id": "governing_boards",
+      "label": "Boards, councils, committees and public corporations",
+      "domain": "boards",
+      "templates": 9,
+      "used_templates": 7,
+      "uninstantiated_templates": [
+        "committee_secretariat",
+        "statutory_representative"
+      ],
+      "descriptions": 52,
+      "record_kinds": {
+        "identifiable_position": 32,
+        "position_pool": 20
+      },
+      "jurisdictions": [
+        "AU"
+      ]
+    },
+    {
+      "id": "defence_security",
+      "label": "Defence, policing, security and emergency services",
+      "domain": "defence_security",
+      "templates": 11,
+      "used_templates": 3,
+      "uninstantiated_templates": [
+        "service_chief",
+        "public_military_commander",
+        "police_commissioner",
+        "police_deputy_commissioner",
+        "public_police_commander",
+        "security_agency_head",
+        "corrections_commissioner",
+        "public_uniformed_position"
+      ],
+      "descriptions": 7,
+      "record_kinds": {
+        "identifiable_position": 7
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "QLD",
+        "SA"
+      ]
+    },
+    {
+      "id": "military_justice",
+      "label": "Military justice",
+      "domain": "defence_security",
+      "templates": 5,
+      "used_templates": 0,
+      "uninstantiated_templates": [
+        "judge_advocate_general",
+        "chief_judge_advocate",
+        "judge_advocate",
+        "military_prosecutions_director",
+        "military_justice_registrar"
+      ],
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": []
+    },
+    {
+      "id": "diplomatic",
+      "label": "Diplomatic and consular representation",
+      "domain": "diplomacy",
+      "templates": 9,
+      "used_templates": 0,
+      "uninstantiated_templates": [
+        "ambassador",
+        "high_commissioner",
+        "permanent_representative",
+        "consul_general",
+        "consul",
+        "honorary_consul",
+        "diplomatic_mission_deputy",
+        "diplomatic_officer",
+        "special_envoy"
+      ],
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": []
+    },
+    {
+      "id": "local",
+      "label": "Local government and regional governance",
+      "domain": "local_government",
+      "templates": 14,
+      "used_templates": 10,
+      "uninstantiated_templates": [
+        "local_committee_chair",
+        "local_committee_member",
+        "regional_joint_chair",
+        "regional_joint_executive"
+      ],
+      "descriptions": 72,
+      "record_kinds": {
+        "identifiable_position": 47,
+        "position_pool": 25
+      },
+      "jurisdictions": [
+        "NSW-ALBURY",
+        "NSW-BOURKE",
+        "NSW-NEWCASTLE",
+        "NSW-SYDNEY",
+        "NT-ALICE-SPRINGS",
+        "NT-CENTRAL-DESERT",
+        "NT-DARWIN",
+        "NT-TIWI",
+        "QLD-AURUKUN",
+        "QLD-BRISBANE",
+        "QLD-TOOWOOMBA",
+        "SA-ADELAIDE",
+        "SA-COOBER-PEDY",
+        "SA-MOUNT-GAMBIER",
+        "TAS-CENTRAL-HIGHLANDS",
+        "TAS-HOBART",
+        "TAS-LAUNCESTON",
+        "VIC-BULOKE",
+        "VIC-GEELONG",
+        "VIC-MELBOURNE",
+        "WA-GERALDTON",
+        "WA-HALLS-CREEK",
+        "WA-PERTH"
+      ]
+    },
+    {
+      "id": "public_institutions",
+      "label": "Public education, health, culture and service institutions",
+      "domain": "service_delivery",
+      "templates": 17,
+      "used_templates": 9,
+      "uninstantiated_templates": [
+        "public_teacher",
+        "tafe_head",
+        "university_chancellor",
+        "university_vice_chancellor",
+        "university_council_member",
+        "public_clinical_position",
+        "public_library_head",
+        "public_museum_head"
+      ],
+      "descriptions": 17,
+      "record_kinds": {
+        "identifiable_position": 14,
+        "position_pool": 3
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ]
+    },
+    {
+      "id": "joint_inquiry",
+      "label": "Intergovernmental, temporary inquiry and territorial arrangements",
+      "domain": "boards",
+      "templates": 10,
+      "used_templates": 0,
+      "uninstantiated_templates": [
+        "intergovernmental_chair",
+        "intergovernmental_member",
+        "joint_authority_member",
+        "joint_secretariat_head",
+        "royal_commissioner",
+        "inquiry_chair",
+        "inquiry_member",
+        "inquiry_secretary",
+        "territory_administration_head",
+        "special_statutory_administrator"
+      ],
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": []
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "AUS",
+      "label": "Australia — national scope container",
+      "level": "country",
+      "parent_id": null,
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": [],
+      "coverage_states": {},
+      "domains": {}
+    },
+    {
+      "id": "AU",
+      "label": "Commonwealth of Australia",
+      "level": "commonwealth",
+      "parent_id": "AUS",
+      "descriptions": 174,
+      "record_kinds": {
+        "identifiable_position": 145,
+        "position_pool": 29
+      },
+      "jurisdictions": [
+        "AU"
+      ],
+      "coverage_states": {
+        "sampled": 10,
+        "not_surveyed": 2
+      },
+      "domains": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 85
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 3
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 6
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 15
+        },
+        "boards": {
+          "status": "sampled",
+          "descriptions": 52
+        },
+        "defence_security": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "NSW",
+      "label": "New South Wales",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 34,
+      "record_kinds": {
+        "identifiable_position": 34
+      },
+      "jurisdictions": [
+        "NSW"
+      ],
+      "coverage_states": {
+        "sampled": 9,
+        "not_surveyed": 2,
+        "route_only": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 12
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 10
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 4
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "VIC",
+      "label": "Victoria",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 32,
+      "record_kinds": {
+        "identifiable_position": 32
+      },
+      "jurisdictions": [
+        "VIC"
+      ],
+      "coverage_states": {
+        "sampled": 8,
+        "not_surveyed": 3,
+        "route_only": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 12
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 5
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "QLD",
+      "label": "Queensland",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 37,
+      "record_kinds": {
+        "identifiable_position": 37
+      },
+      "jurisdictions": [
+        "QLD"
+      ],
+      "coverage_states": {
+        "sampled": 9,
+        "not_surveyed": 2,
+        "route_only": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 17
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 4
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "WA",
+      "label": "Western Australia",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 36,
+      "record_kinds": {
+        "identifiable_position": 35,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "WA"
+      ],
+      "coverage_states": {
+        "sampled": 8,
+        "not_surveyed": 3,
+        "route_only": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 12
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 9
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "SA",
+      "label": "South Australia",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 38,
+      "record_kinds": {
+        "identifiable_position": 37,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "SA"
+      ],
+      "coverage_states": {
+        "sampled": 9,
+        "not_surveyed": 2,
+        "route_only": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 12
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 10
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "TAS",
+      "label": "Tasmania",
+      "level": "state",
+      "parent_id": "AUS",
+      "descriptions": 33,
+      "record_kinds": {
+        "identifiable_position": 33
+      },
+      "jurisdictions": [
+        "TAS"
+      ],
+      "coverage_states": {
+        "sampled": 8,
+        "not_surveyed": 3,
+        "route_only": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 15
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 6
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 5
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "ACT",
+      "label": "Australian Capital Territory",
+      "level": "territory",
+      "parent_id": "AUS",
+      "descriptions": 25,
+      "record_kinds": {
+        "identifiable_position": 25
+      },
+      "jurisdictions": [
+        "ACT"
+      ],
+      "coverage_states": {
+        "not_surveyed": 3,
+        "sampled": 8,
+        "route_only": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 6
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 6
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 4
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 3
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "NT",
+      "label": "Northern Territory",
+      "level": "territory",
+      "parent_id": "AUS",
+      "descriptions": 23,
+      "record_kinds": {
+        "identifiable_position": 22,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "NT"
+      ],
+      "coverage_states": {
+        "sampled": 8,
+        "not_surveyed": 3,
+        "route_only": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "legislature": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "political_executive": {
+          "status": "sampled",
+          "descriptions": 1
+        },
+        "public_administration": {
+          "status": "sampled",
+          "descriptions": 6
+        },
+        "courts": {
+          "status": "sampled",
+          "descriptions": 7
+        },
+        "tribunals": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "oversight": {
+          "status": "sampled",
+          "descriptions": 3
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "sampled",
+          "descriptions": 2
+        },
+        "local_government": {
+          "status": "route_only",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "JBT",
+      "label": "Jervis Bay Territory",
+      "level": "territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": [],
+      "coverage_states": {
+        "not_surveyed": 12
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "CX",
+      "label": "Christmas Island",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": [],
+      "coverage_states": {
+        "not_surveyed": 12
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "CC",
+      "label": "Cocos (Keeling) Islands",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": [],
+      "coverage_states": {
+        "not_surveyed": 12
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "NF",
+      "label": "Norfolk Island",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": [],
+      "coverage_states": {
+        "not_surveyed": 12
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "ACI",
+      "label": "Ashmore and Cartier Islands",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": [],
+      "coverage_states": {
+        "not_surveyed": 12
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "CSI",
+      "label": "Coral Sea Islands",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": [],
+      "coverage_states": {
+        "not_surveyed": 12
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "HIMI",
+      "label": "Heard Island and McDonald Islands",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": [],
+      "coverage_states": {
+        "not_surveyed": 12
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "AAT",
+      "label": "Australian Antarctic Territory",
+      "level": "external_territory",
+      "parent_id": "AUS",
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": [],
+      "coverage_states": {
+        "not_surveyed": 12
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        }
+      }
+    },
+    {
+      "id": "NSW-ALBURY",
+      "label": "Albury local-government area",
+      "level": "local",
+      "parent_id": "NSW",
+      "descriptions": 5,
+      "record_kinds": {
+        "identifiable_position": 4,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "NSW-ALBURY"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 5
+        }
+      }
+    },
+    {
+      "id": "NSW-SYDNEY",
+      "label": "City of Sydney — local-government research scope",
+      "level": "local",
+      "parent_id": "NSW",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "NSW-SYDNEY"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "NSW-NEWCASTLE",
+      "label": "City of Newcastle — local-government research scope",
+      "level": "local",
+      "parent_id": "NSW",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "NSW-NEWCASTLE"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "VIC-MELBOURNE",
+      "label": "City of Melbourne — local-government research scope",
+      "level": "local",
+      "parent_id": "VIC",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "VIC-MELBOURNE"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "VIC-GEELONG",
+      "label": "City of Greater Geelong — local-government research scope",
+      "level": "local",
+      "parent_id": "VIC",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "VIC-GEELONG"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "QLD-BRISBANE",
+      "label": "Brisbane City Council — local-government research scope",
+      "level": "local",
+      "parent_id": "QLD",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "QLD-BRISBANE"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "QLD-TOOWOOMBA",
+      "label": "Toowoomba Regional Council — local-government research scope",
+      "level": "local",
+      "parent_id": "QLD",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "QLD-TOOWOOMBA"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "WA-PERTH",
+      "label": "City of Perth — local-government research scope",
+      "level": "local",
+      "parent_id": "WA",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "WA-PERTH"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "WA-GERALDTON",
+      "label": "City of Greater Geraldton — local-government research scope",
+      "level": "local",
+      "parent_id": "WA",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "WA-GERALDTON"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "SA-ADELAIDE",
+      "label": "City of Adelaide — local-government research scope",
+      "level": "local",
+      "parent_id": "SA",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "SA-ADELAIDE"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "SA-MOUNT-GAMBIER",
+      "label": "City of Mount Gambier — local-government research scope",
+      "level": "local",
+      "parent_id": "SA",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "SA-MOUNT-GAMBIER"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "TAS-HOBART",
+      "label": "City of Hobart — local-government research scope",
+      "level": "local",
+      "parent_id": "TAS",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "TAS-HOBART"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "TAS-LAUNCESTON",
+      "label": "City of Launceston — local-government research scope",
+      "level": "local",
+      "parent_id": "TAS",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "TAS-LAUNCESTON"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "NT-DARWIN",
+      "label": "City of Darwin — local-government research scope",
+      "level": "local",
+      "parent_id": "NT",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "NT-DARWIN"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "NT-ALICE-SPRINGS",
+      "label": "Alice Springs Town Council — local-government research scope",
+      "level": "local",
+      "parent_id": "NT",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "NT-ALICE-SPRINGS"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "NSW-BOURKE",
+      "label": "Bourke Shire Council — local-government research scope",
+      "level": "local",
+      "parent_id": "NSW",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "NSW-BOURKE"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "VIC-BULOKE",
+      "label": "Buloke Shire Council — local-government research scope",
+      "level": "local",
+      "parent_id": "VIC",
+      "descriptions": 2,
+      "record_kinds": {
+        "identifiable_position": 1,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "VIC-BULOKE"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 2
+        }
+      }
+    },
+    {
+      "id": "QLD-AURUKUN",
+      "label": "Aurukun Shire Council — local-government research scope",
+      "level": "local",
+      "parent_id": "QLD",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "QLD-AURUKUN"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "TAS-CENTRAL-HIGHLANDS",
+      "label": "Central Highlands Council — local-government research scope",
+      "level": "local",
+      "parent_id": "TAS",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "TAS-CENTRAL-HIGHLANDS"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "WA-HALLS-CREEK",
+      "label": "Shire of Halls Creek — local-government research scope",
+      "level": "local",
+      "parent_id": "WA",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "WA-HALLS-CREEK"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "SA-COOBER-PEDY",
+      "label": "District Council of Coober Pedy — local-government research scope",
+      "level": "local",
+      "parent_id": "SA",
+      "descriptions": 3,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "SA-COOBER-PEDY"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 3
+        }
+      }
+    },
+    {
+      "id": "NT-TIWI",
+      "label": "Tiwi Islands Regional Council — local-government research scope",
+      "level": "local",
+      "parent_id": "NT",
+      "descriptions": 4,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 2
+      },
+      "jurisdictions": [
+        "NT-TIWI"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 4
+        }
+      }
+    },
+    {
+      "id": "NT-CENTRAL-DESERT",
+      "label": "Central Desert Regional Council — local-government research scope",
+      "level": "local",
+      "parent_id": "NT",
+      "descriptions": 4,
+      "record_kinds": {
+        "identifiable_position": 2,
+        "position_pool": 2
+      },
+      "jurisdictions": [
+        "NT-CENTRAL-DESERT"
+      ],
+      "coverage_states": {
+        "not_surveyed": 11,
+        "sampled": 1
+      },
+      "domains": {
+        "crown": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "legislature": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "political_executive": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "public_administration": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "courts": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "tribunals": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "oversight": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "boards": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "defence_security": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "diplomacy": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "service_delivery": {
+          "status": "not_surveyed",
+          "descriptions": 0
+        },
+        "local_government": {
+          "status": "sampled",
+          "descriptions": 4
+        }
+      }
+    }
+  ],
+  "domains": [
+    {
+      "id": "crown",
+      "descriptions": 8,
+      "record_kinds": {
+        "identifiable_position": 8
+      },
+      "jurisdictions": [
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "coverage_states": {
+        "sampled": 8,
+        "not_surveyed": 32
+      }
+    },
+    {
+      "id": "legislature",
+      "descriptions": 20,
+      "record_kinds": {
+        "position_pool": 2,
+        "identifiable_position": 18
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "coverage_states": {
+        "sampled": 9,
+        "not_surveyed": 31
+      }
+    },
+    {
+      "id": "political_executive",
+      "descriptions": 10,
+      "record_kinds": {
+        "identifiable_position": 10
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "coverage_states": {
+        "sampled": 9,
+        "not_surveyed": 31
+      }
+    },
+    {
+      "id": "public_administration",
+      "descriptions": 177,
+      "record_kinds": {
+        "identifiable_position": 177
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "coverage_states": {
+        "sampled": 9,
+        "not_surveyed": 31
+      }
+    },
+    {
+      "id": "courts",
+      "descriptions": 65,
+      "record_kinds": {
+        "identifiable_position": 64,
+        "position_pool": 1
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "coverage_states": {
+        "sampled": 9,
+        "not_surveyed": 31
+      }
+    },
+    {
+      "id": "tribunals",
+      "descriptions": 22,
+      "record_kinds": {
+        "identifiable_position": 18,
+        "position_pool": 4
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "coverage_states": {
+        "sampled": 9,
+        "not_surveyed": 31
+      }
+    },
+    {
+      "id": "oversight",
+      "descriptions": 54,
+      "record_kinds": {
+        "identifiable_position": 52,
+        "position_pool": 2
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "coverage_states": {
+        "sampled": 9,
+        "not_surveyed": 31
+      }
+    },
+    {
+      "id": "boards",
+      "descriptions": 52,
+      "record_kinds": {
+        "identifiable_position": 32,
+        "position_pool": 20
+      },
+      "jurisdictions": [
+        "AU"
+      ],
+      "coverage_states": {
+        "sampled": 1,
+        "not_surveyed": 39
+      }
+    },
+    {
+      "id": "defence_security",
+      "descriptions": 7,
+      "record_kinds": {
+        "identifiable_position": 7
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "QLD",
+        "SA"
+      ],
+      "coverage_states": {
+        "sampled": 5,
+        "not_surveyed": 35
+      }
+    },
+    {
+      "id": "diplomacy",
+      "descriptions": 0,
+      "record_kinds": {},
+      "jurisdictions": [],
+      "coverage_states": {
+        "not_surveyed": 40
+      }
+    },
+    {
+      "id": "service_delivery",
+      "descriptions": 17,
+      "record_kinds": {
+        "identifiable_position": 14,
+        "position_pool": 3
+      },
+      "jurisdictions": [
+        "ACT",
+        "AU",
+        "NSW",
+        "NT",
+        "QLD",
+        "SA",
+        "TAS",
+        "VIC",
+        "WA"
+      ],
+      "coverage_states": {
+        "sampled": 9,
+        "not_surveyed": 31
+      }
+    },
+    {
+      "id": "local_government",
+      "descriptions": 72,
+      "record_kinds": {
+        "identifiable_position": 47,
+        "position_pool": 25
+      },
+      "jurisdictions": [
+        "NSW-ALBURY",
+        "NSW-BOURKE",
+        "NSW-NEWCASTLE",
+        "NSW-SYDNEY",
+        "NT-ALICE-SPRINGS",
+        "NT-CENTRAL-DESERT",
+        "NT-DARWIN",
+        "NT-TIWI",
+        "QLD-AURUKUN",
+        "QLD-BRISBANE",
+        "QLD-TOOWOOMBA",
+        "SA-ADELAIDE",
+        "SA-COOBER-PEDY",
+        "SA-MOUNT-GAMBIER",
+        "TAS-CENTRAL-HIGHLANDS",
+        "TAS-HOBART",
+        "TAS-LAUNCESTON",
+        "VIC-BULOKE",
+        "VIC-GEELONG",
+        "VIC-MELBOURNE",
+        "WA-GERALDTON",
+        "WA-HALLS-CREEK",
+        "WA-PERTH"
+      ],
+      "coverage_states": {
+        "not_surveyed": 9,
+        "route_only": 8,
+        "sampled": 23
+      }
+    }
+  ],
+  "function_facets": {
+    "constitutional": 8,
+    "political_executive": 10,
+    "parliamentary": 20,
+    "judicial": 47,
+    "court_administration": 18,
+    "oversight": 54,
+    "administration": 224,
+    "defence": 7,
+    "local_government": 72,
+    "service_delivery": 27,
+    "advisory": 6,
+    "tribunal": 22
+  },
+  "template_usage": {
+    "advisory_chair": 2,
+    "advisory_member": 3,
+    "agency_head": 28,
+    "anti_corruption_commissioner": 8,
+    "associate_agency_head": 4,
+    "associate_judge": 2,
+    "auditor_general": 9,
+    "board_chair": 16,
+    "board_deputy_chair": 9,
+    "board_member": 15,
+    "branch_head": 3,
+    "cabinet_secretary": 1,
+    "chamber_president": 6,
+    "chief_defence_force": 1,
+    "chief_finance_officer": 8,
+    "chief_information_officer": 5,
+    "chief_judge": 8,
+    "chief_justice": 9,
+    "chief_magistrate": 6,
+    "chief_minister": 2,
+    "chief_operating_officer": 12,
+    "chief_people_officer": 2,
+    "clerk": 1,
+    "coroner": 8,
+    "councillor": 22,
+    "court_ceo": 1,
+    "court_president": 10,
+    "court_support_officer": 11,
+    "department_secretary": 34,
+    "deputy_agency_head": 45,
+    "deputy_mayor": 1,
+    "director_general": 14,
+    "director_public_prosecutions": 1,
+    "division_head": 27,
+    "electoral_commissioner": 9,
+    "emergency_commissioner": 4,
+    "emergency_operational_leader": 2,
+    "government_solicitor": 1,
+    "governor": 6,
+    "governor_general": 1,
+    "health_clinical_director": 3,
+    "hospital_ceo": 4,
+    "house_member": 1,
+    "independent_auditor": 1,
+    "inspector_general": 1,
+    "integrity_deputy": 8,
+    "justice": 4,
+    "local_administrator": 2,
+    "local_authority_member": 2,
+    "local_ceo": 19,
+    "local_general_manager": 3,
+    "local_public_officer": 1,
+    "lord_mayor": 8,
+    "mayor": 12,
+    "ombudsman": 7,
+    "parliamentary_counsel": 2,
+    "premier": 6,
+    "prime_minister": 1,
+    "principal_registrar": 7,
+    "public_broadcasting_head": 1,
+    "public_company_director": 3,
+    "public_enterprise_ceo": 4,
+    "public_research_head": 1,
+    "regulator_commissioner": 1,
+    "regulator_head": 5,
+    "school_assistant_principal": 1,
+    "school_associate_principal": 1,
+    "school_deputy": 1,
+    "school_principal": 4,
+    "senator": 1,
+    "serjeant_at_arms": 1,
+    "service_institution_manager": 1,
+    "shire_president": 2,
+    "speaker": 9,
+    "statutory_director": 1,
+    "tax_commissioner": 1,
+    "territory_administrator": 1,
+    "tribunal_ceo": 1,
+    "tribunal_deputy_president": 2,
+    "tribunal_member": 1,
+    "tribunal_president": 9,
+    "tribunal_registrar": 9,
+    "tribunal_senior_member": 1,
+    "usher_black_rod": 1
+  },
+  "body_distribution": {
+    "descriptions_per_context": {
+      "1": 146,
+      "2": 56,
+      "3": 38,
+      "4": 11,
+      "5": 4,
+      "6": 5,
+      "7": 3,
+      "8": 1,
+      "9": 1
+    },
+    "unused_context_ids": []
+  },
+  "source_quality": {
+    "observations": 622,
+    "access_states": {
+      "html_read": 501,
+      "discovery_only": 16,
+      "unavailable": 102,
+      "pdf_read": 3
+    },
+    "accessed_dates": {
+      "2026-10-05": 450,
+      "2026-10-07": 172
+    },
+    "position_observation_dates": {
+      "2026-10-05": 416,
+      "2026-10-07": 88
+    },
+    "evidence_links": 536,
+    "distinct_position_evidence_source_ids": 306,
+    "position_evidence_sources_by_access": {
+      "html_read": 303,
+      "pdf_read": 3
+    },
+    "evidence_links_by_access": {
+      "html_read": 519,
+      "pdf_read": 17
+    },
+    "claim_scopes": {
+      "existence_and_label_only": 536
+    },
+    "positions_with_read_evidence": 504,
+    "source_observations_not_position_evidence": 316,
+    "unused_as_position_evidence_by_access": {
+      "html_read": 198,
+      "discovery_only": 16,
+      "unavailable": 102
+    },
+    "exact_distinct_urls": 578,
+    "repeated_exact_urls": 44,
+    "exact_distinct_read_urls": 467,
+    "urls_with_only_unavailable_observations": 99,
+    "publication_or_effective_date_fields_in_source_schema": false
+  },
+  "position_review_and_validity": {
+    "classification_status": {
+      "analyst_proposed": 504
+    },
+    "review_status": {
+      "unreviewed": 504
+    },
+    "identity_status": {
+      "provisional": 504
+    },
+    "canonical_entity_id": {
+      "None": 504
+    },
+    "existence_basis": {
+      "public_source_description": 503,
+      "conditional_description": 1
+    },
+    "current_status": {
+      "not_assessed": 504
+    },
+    "vacancy_status": {
+      "not_assessed": 504
+    },
+    "valid_from": {
+      "None": 504
+    },
+    "valid_to": {
+      "None": 504
+    },
+    "capacity": {
+      "None": 504
+    }
+  },
+  "historical_snapshot_growth": [
+    {
+      "snapshot": "spine.v0.1.0",
+      "totals": {
+        "positions": 46,
+        "sources": 55,
+        "bodies": 35,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 46,
+        "sources": 55,
+        "bodies": 35,
+        "role_types": 211
+      }
+    },
+    {
+      "snapshot": "population-batch-02.2026-10-05",
+      "totals": {
+        "positions": 96,
+        "sources": 82,
+        "bodies": 75,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 50,
+        "sources": 27,
+        "bodies": 40,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-03.2026-10-05",
+      "totals": {
+        "positions": 149,
+        "sources": 101,
+        "bodies": 89,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 53,
+        "sources": 19,
+        "bodies": 14,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-04.2026-10-05",
+      "totals": {
+        "positions": 215,
+        "sources": 134,
+        "bodies": 112,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 66,
+        "sources": 33,
+        "bodies": 23,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-05.2026-10-05",
+      "totals": {
+        "positions": 259,
+        "sources": 180,
+        "bodies": 128,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 44,
+        "sources": 46,
+        "bodies": 16,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-06.2026-10-05",
+      "totals": {
+        "positions": 276,
+        "sources": 205,
+        "bodies": 128,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 17,
+        "sources": 25,
+        "bodies": 0,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-07.2026-10-05",
+      "totals": {
+        "positions": 315,
+        "sources": 270,
+        "bodies": 159,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 39,
+        "sources": 65,
+        "bodies": 31,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-08.2026-10-05",
+      "totals": {
+        "positions": 357,
+        "sources": 326,
+        "bodies": 175,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 42,
+        "sources": 56,
+        "bodies": 16,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-09.2026-10-05",
+      "totals": {
+        "positions": 385,
+        "sources": 383,
+        "bodies": 197,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 28,
+        "sources": 57,
+        "bodies": 22,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-10.2026-10-05",
+      "totals": {
+        "positions": 416,
+        "sources": 450,
+        "bodies": 228,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 31,
+        "sources": 67,
+        "bodies": 31,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-11.2026-10-07",
+      "totals": {
+        "positions": 458,
+        "sources": 517,
+        "bodies": 242,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 42,
+        "sources": 67,
+        "bodies": 14,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-12.2026-10-07",
+      "totals": {
+        "positions": 483,
+        "sources": 561,
+        "bodies": 252,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 25,
+        "sources": 44,
+        "bodies": 10,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-13.2026-10-07",
+      "totals": {
+        "positions": 496,
+        "sources": 606,
+        "bodies": 264,
+        "role_types": 211
+      },
+      "additions": {
+        "positions": 13,
+        "sources": 45,
+        "bodies": 12,
+        "role_types": 0
+      }
+    },
+    {
+      "snapshot": "population-batch-14.2026-10-07",
+      "totals": {
+        "positions": 498,
+        "sources": 610,
+        "bodies": 264,
+        "role_types": 213
+      },
+      "additions": {
+        "positions": 2,
+        "sources": 4,
+        "bodies": 0,
+        "role_types": 2
+      }
+    },
+    {
+      "snapshot": "population-batch-15.2026-10-07",
+      "totals": {
+        "positions": 504,
+        "sources": 622,
+        "bodies": 265,
+        "role_types": 214
+      },
+      "additions": {
+        "positions": 6,
+        "sources": 12,
+        "bodies": 1,
+        "role_types": 1
+      }
+    }
+  ],
+  "selection_indices": [
+    {
+      "file": "body-universe.json",
+      "rows": 197,
+      "dispositions": {
+        "unlinked": 150,
+        "candidate_context_link": 47
+      }
+    },
+    {
+      "file": "jurisdiction-sample.json",
+      "rows": 16,
+      "dispositions": {
+        "sampled": 16
+      }
+    },
+    {
+      "file": "integrity-sample.json",
+      "rows": 32,
+      "dispositions": {
+        "sampled": 31,
+        "deferred": 1
+      }
+    },
+    {
+      "file": "court-sample.json",
+      "rows": 24,
+      "dispositions": {
+        "sampled": 24
+      }
+    },
+    {
+      "file": "specialist-sample.json",
+      "rows": 32,
+      "dispositions": {
+        "sampled": 22,
+        "deferred": 10
+      }
+    },
+    {
+      "file": "service-sample.json",
+      "rows": 32,
+      "dispositions": {
+        "sampled": 32
+      }
+    },
+    {
+      "file": "local-sample.json",
+      "rows": 15,
+      "dispositions": {
+        "full_sample": 14,
+        "context_only": 1
+      }
+    },
+    {
+      "file": "rural-sample.json",
+      "rows": 10,
+      "dispositions": {
+        "full_sample": 9,
+        "partial_sample": 1
+      }
+    },
+    {
+      "file": "frontline-sample.json",
+      "rows": 12,
+      "dispositions": {
+        "full_sample": 9,
+        "partial_sample": 3
+      }
+    },
+    {
+      "file": "school-leadership-sample.json",
+      "rows": 2,
+      "dispositions": {
+        "category_evidenced": 2
+      }
+    },
+    {
+      "file": "clinical-operational-sample.json",
+      "rows": 5,
+      "dispositions": {
+        "full_sample": 5
+      }
+    }
+  ],
+  "commonwealth_index": {
+    "rows": 197,
+    "dispositions": {
+      "unlinked": 150,
+      "candidate_context_link": 47
+    },
+    "position_coverage": {
+      "not_started": 150,
+      "sampled": 47
+    },
+    "unique_context_refs": 67,
+    "unique_position_refs": 159
+  },
+  "integrity_checks": {
+    "coverage_record_set_mismatches": [],
+    "position_body_jurisdiction_mismatches": [],
+    "multi_template_records": 8,
+    "cross_family_records": 0,
+    "positions_with_unread_evidence": []
+  }
+}

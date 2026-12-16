@@ -1,0 +1,198 @@
+{
+  "research_only": true,
+  "original_agenda_section": "62",
+  "cross_reference_agenda_sections": [
+    "3"
+  ],
+  "bounded_question": "What changes and continuities are visible between the original September 2018 and February 2025 O12 specifications, and which prior denominator/version uncertainties remain?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/phn-commissioning-contract-indicators.2026-11-04/findings.json",
+    "sha256": "fbb0da242e10cfb4081eac83f66b4c3ae66bf62261fccc173366e7f61a783630"
+  },
+  "rows": [
+    {
+      "id": "OC1",
+      "finding": "The original official 2018 and 2025 PDFs are independently readable and linked separately by the Department.",
+      "anchor_ids": [
+        "edition-links",
+        "old-cover",
+        "old-version",
+        "new-cover",
+        "new-version"
+      ],
+      "qualification": "Current retrieval and edition/version dates differ from original publication and executed-term dates. Only selected O12/version material compared.",
+      "claim_type": "primary_source_version_observation"
+    },
+    {
+      "id": "OC2",
+      "finding": "The 2025 O12 entry adds an explicit financial-year lifecycle definition for active contracts.",
+      "anchor_ids": [
+        "old-O12",
+        "new-definition"
+      ],
+      "qualification": "The 2018 text already uses active contracts. An added explanation does not itself establish expansion of the population actually counted, prior exclusion of ceased contracts or changed returns.",
+      "claim_type": "analyst_text_comparison"
+    },
+    {
+      "id": "OC3",
+      "finding": "The outcome theme and description change; the core calculation, annual cadence, data source, count criterion and initial output-only qualification persist.",
+      "anchor_ids": [
+        "old-O12",
+        "new-definition",
+        "new-calculation"
+      ],
+      "qualification": "Manual comparison of specified entries, not a full-document diff. A changed theme is not evidence commissioning practices or patient outcomes changed.",
+      "claim_type": "analyst_text_comparison"
+    },
+    {
+      "id": "OC4",
+      "finding": "The count criterion and ratio calculation coexist in both editions.",
+      "anchor_ids": [
+        "old-O12",
+        "new-calculation"
+      ],
+      "qualification": "The earlier report\u2019s count-versus-rate and active-versus-executed questions are not explained merely by the 2025 edit. Raw cohorts, weighting and scoring implementation remain unknown; no incorrect-data conclusion.",
+      "claim_type": "analyst_resolution_of_prior_question"
+    },
+    {
+      "id": "OC5",
+      "finding": "The new history places version 1.2 at 1 September 2024 for the 2021\u201322 report; the page expressly links the February 2025 appendix to that report.",
+      "anchor_ids": [
+        "edition-links",
+        "new-version"
+      ],
+      "qualification": "This supports the reporting-method application account, not legal retroactivity, signed contract changes or proof of actual operational application. No performance figures recalculated.",
+      "claim_type": "primary_reporting_application_qualification"
+    },
+    {
+      "id": "OC6",
+      "finding": "Recommendation: accept the limited textual comparison and retain unresolved scoring, contract, payment and outcome questions.",
+      "anchor_ids": [
+        "old-O12",
+        "new-definition",
+        "new-calculation",
+        "new-version"
+      ],
+      "qualification": "Assistant mode 2 research acceptance only; no user/independent review, policy adoption, canonical admission, schema change or hold release. Do not infer effect from edition changes or start another search automatically.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "comparison": [
+    {
+      "field": "Assessment and reporting",
+      "2018": "Individual PHN; twelve monthly by PHN.",
+      "2025": "Individual PHN; twelve monthly by PHN.",
+      "disposition": "unchanged_in_selected_text",
+      "anchor_ids": [
+        "old-O12",
+        "new-definition"
+      ]
+    },
+    {
+      "field": "Active-contract definition",
+      "2018": "Uses active contracts without the explicit lifecycle sentence in this O12 entry.",
+      "2025": "Adds commenced, continuing or ceased during the financial year.",
+      "disposition": "explicit_definition_added_not_proven_operational_population_change",
+      "anchor_ids": [
+        "old-O12",
+        "new-definition"
+      ]
+    },
+    {
+      "field": "Outcome theme and description",
+      "2018": "Capable Organisations; use of the commissioning cycle to respond to prioritised regional needs.",
+      "2025": "Addressing Needs; activities and initiatives address local needs.",
+      "disposition": "textual_theme_and_outcome_change",
+      "anchor_ids": [
+        "old-O12",
+        "new-definition"
+      ]
+    },
+    {
+      "field": "Performance criterion",
+      "2018": "Increase the number of contracts with both kinds of measure.",
+      "2025": "Increase the number of contracts with both kinds of measure.",
+      "disposition": "count_criterion_retained",
+      "anchor_ids": [
+        "old-O12",
+        "new-calculation"
+      ]
+    },
+    {
+      "field": "Data source",
+      "2018": "PHN supplies contract numbers and extracts of measures.",
+      "2025": "PHN supplies contract numbers and extracts of measures.",
+      "disposition": "retained",
+      "anchor_ids": [
+        "old-O12",
+        "new-calculation"
+      ]
+    },
+    {
+      "field": "Calculation",
+      "2018": "Active contracts with both measures divided by total contracts executed; multiply by 100.",
+      "2025": "Same core numerator, denominator and multiplier; presentation explicitly says percentage of total contracts.",
+      "disposition": "core_formula_retained_presentation_clarified",
+      "anchor_ids": [
+        "old-O12",
+        "new-calculation"
+      ]
+    },
+    {
+      "field": "Service-specific initial output-only qualification",
+      "2018": "Allows appropriateness of initial output-only indicators for some services.",
+      "2025": "Same qualification retained.",
+      "disposition": "retained_not_new_relaxation",
+      "anchor_ids": [
+        "old-O12",
+        "new-calculation"
+      ]
+    },
+    {
+      "field": "Version/application account",
+      "2018": "Version 1.1 effective 1 September 2018.",
+      "2025": "Version 1.2 effective 1 September 2024, stated to apply to the 2021\u201322 report.",
+      "disposition": "recorded_reporting_application_not_verified_contract_variation",
+      "anchor_ids": [
+        "old-version",
+        "new-version",
+        "edition-links"
+      ]
+    }
+  ],
+  "temporal_scope": {
+    "observed_on": "2026-11-04",
+    "older_cover": "September 2018",
+    "older_version": "1.1",
+    "older_effective": "2018-09-01",
+    "newer_cover": "February 2025",
+    "newer_recorded_version": "1.2",
+    "newer_effective": "2024-09-01",
+    "newer_stated_report_application": "2021-22",
+    "original_publication_timestamps_verified": false,
+    "executed_contract_variation_or_actual_population_change_verified": false
+  },
+  "comparison_checks": {
+    "core_formula_same_in_selected_entries": true,
+    "count_criterion_present_in_both": true,
+    "annual_reporting_in_both": true,
+    "initial_output_only_qualification_in_both": true,
+    "explicit_active_lifecycle_definition_added": true,
+    "outcome_theme_changed": true,
+    "complete_document_diff_performed": false,
+    "actual_data_or_performance_recalculated": false,
+    "prior_count_rate_question_fully_reconciled": false,
+    "prior_active_executed_population_question_fully_reconciled": false
+  },
+  "stage_boundaries": {
+    "canonical_PHN_identity_or_delegation_admitted": false,
+    "original_signed_contract_or_variation_verified": false,
+    "actual_return_cohort_scoring_or_weighting_verified": false,
+    "actual_provider_payment_or_compliance_verified": false,
+    "patient_outcome_or_causal_impact_established": false
+  }
+}

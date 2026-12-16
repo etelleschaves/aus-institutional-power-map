@@ -1,0 +1,217 @@
+{
+  "recorded_on": "2026-11-03",
+  "local_sources": [
+    {
+      "id": "G1-S1",
+      "path": "power-map/13-government-positions/act-court-registry-acceptance.2026-11-03/acceptance-ledger.json",
+      "sha256": "36b101c969088b01a1a176a8c77a9c11bc7807f126b8c12ed888cbf63a97250e",
+      "locator": "/rows/0 and /rows/1; accepted ACT1/ACT2 scopes and statutory_basis snapshots",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S2",
+      "path": "power-map/13-government-positions/act-appointment-rules-acceptance.2026-11-03/acceptance-ledger.json",
+      "sha256": "27c405b0210eeb00c94709ee9b63160e715eba2060808c1db8cbbb41df7e4767",
+      "locator": "/rows/0-2; accepted conditional actor/appointment/publication limits",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S3",
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "locator": "/positions/347, /positions/348, /positions/381, /positions/382",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S4",
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/protocol.json",
+      "sha256": "f58adca728d2372bd38af35d0ec5781b04e810166197a1bc47d00ae22fb3a9d2",
+      "locator": "/identity_rules IR1,IR3,IR4,IR6,IR7,IR8,IR12; /continuity_relations; /release_gates",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S5",
+      "path": "power-map/00-governance/Identity_and_review_workflow.md",
+      "sha256": "cc34bc05519db50539749b8bd95a7528025b5ba7b3ad9c2f93011e18194780a6",
+      "locator": "Identity rules; Automated resolution boundary; Batch adjudication",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S6",
+      "path": "power-map/01-ontology/Canonical_glossary.md",
+      "sha256": "8f827df26b83020df411318917c97902b4bfb811b88acacd47f1f6d4e1f98b28",
+      "locator": "Office; Person; Relationship; Claim; Valid time; Alias; Succession",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S7",
+      "path": "power-map/01-ontology/controlled-vocabulary.v0.2.0.json",
+      "sha256": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609",
+      "locator": "/entity_types; /entity_subtypes; complete /predicates inventory",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S8",
+      "path": "power-map/01-ontology/schemas/entity.schema.v0.2.0.json",
+      "sha256": "7f652a06d56954347f4fb7e051acc0101d79f6fa5a6c73ac2404f0a519758e79",
+      "locator": "/properties/entity_type, entity_subtypes, aliases, valid_from, valid_to, notes; /additionalProperties",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S9",
+      "path": "power-map/01-ontology/schemas/relationship.schema.v0.2.0.json",
+      "sha256": "ed60212e8fe41980cf4a58bb7ddb11c00e0d37502f01a0a319d8c1e0cc4f57ec",
+      "locator": "/properties/predicate, qualifiers, valid_from, valid_to, subject_id, object_id; /additionalProperties",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S10",
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/schema.json",
+      "sha256": "64898b6056d2afa21747e5f67d613bd2547510085191cf46190f4480f38c2ced",
+      "locator": "/properties/positions/items/properties/position_form, capacity, canonical_entity_id, valid_from, valid_to",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S11",
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/validate_batch.py",
+      "sha256": "8112ecad26126fbee6decef63bdf50c7d6518f521facc365083256d183ad6c0d",
+      "locator": "SCHEMA_PATH identifies batch16 schema as the active batch23 catalogue contract",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S12",
+      "path": "power-map/13-government-positions/review-application.2026-10-07/continuity-schema.v0.2.0.json",
+      "sha256": "451331feb64bd40b3fdc492c1f6a2a3175fc357a2c2f2e8548c68dd0bfc4d419",
+      "locator": "/properties/status; /properties/concurrent_capacity_hypotheses/items",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S13",
+      "path": "power-map/13-government-positions/identity-implementation.2026-10-07/validate_models.py",
+      "sha256": "963fea1653c190203c860770a83145b7b2dba76cbea9cf045dba3a06990587a9",
+      "locator": "validate_continuity: concurrent capacity is separate from succession/identity; reference resolution",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S14",
+      "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/README.md",
+      "sha256": "d36fd8aa5f0be4da50290c9fee8a8021aeb6e2b0a5dcd2b13b39b5cb5249835c",
+      "locator": "What is implemented; Next review: bounded pilot is not unrestricted registry; migration optional",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S15",
+      "path": "power-map/00-governance/Appointments_reviewed_endpoint_exception.2026-10-01.md",
+      "sha256": "fa7d90ca45efdccae762a2e1e36cb48350e1df0844d85ceab1e85cbb54f397a4",
+      "locator": "Bounded 36-row appointments pilot only; other batches retain external-identifier endpoint rule",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S16",
+      "path": "power-map/01-ontology/releases/ontology-release.v0.3.0.json",
+      "sha256": "18c5b4364d2516e27fc694655b7d6a314cece64f02be0f56aae48fa9ab2d3d8e",
+      "locator": "/status; /components",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S17",
+      "path": "power-map/system/src/power_map/review.py",
+      "sha256": "e71f2c2ed6c8547ce5466bff4d00c85d5a071fb99d1507b60d29c5b410699287",
+      "locator": "validate_relationship_types: canonical endpoints and predicate endpoint types",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S18",
+      "path": "power-map/00-governance/Assertion_and_evidence_policy.md",
+      "sha256": "99cd6e98bced98a8d7addb6c19fbbcef7781483727ca49456a695e8058d69311",
+      "locator": "Assertion types; Review states; evidence and correction rules",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S19",
+      "path": "power-map/Project_handover_dot_zbr.2026-11-02.md",
+      "sha256": "fc32fb42b5c01bf1b8de0e13878ac38fa1bc0e7cd34ff856987957b72533c692",
+      "locator": "sections 7 and 9; bounded admission/reconciliation preparation distinct from application",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S20",
+      "path": "power-map/13-government-positions/act-court-registry.2026-11-03/sources.json",
+      "sha256": "55705ae470efb423c612ece5024a0027492bb79ac32c06e73874d3bd1a2b8e5e",
+      "locator": "ACT-S2,ACT-S3,ACT-S4 Coroners editions and ACT-S6 Magistrates Act source references",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S21",
+      "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/visual-review.json",
+      "sha256": "8601fcb6e5c6c6a1c6965b69c53797e5d320934e8bf1d79ce546ad28cc73ab1f",
+      "locator": "Selected pages and temporary-byte hashes; archive limitations",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    },
+    {
+      "id": "G1-S22",
+      "path": "power-map/13-government-positions/act-appointment-rules-acceptance.2026-11-03/next-step.json",
+      "sha256": "6dac394735fa646d8e34ca8ace1477b9551fa155f68c6335f7f2cfa1a5008e97",
+      "locator": "/scope and /handover_basis; inherited task definition",
+      "access": "local_file_read",
+      "observed_on": "2026-11-03"
+    }
+  ],
+  "inherited_primary_references": [
+    {
+      "id": "ACT-S2",
+      "title": "Coroners Act 1997 R51",
+      "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/current/PDF/1997-57.PDF",
+      "inspected_locators": "Cover; ss 5-11 printed pp8-10 (PDF pp16-18); dictionary registrar, printed p82 (PDF p90)",
+      "edition_effective_from": "2026-09-05",
+      "edition_effective_to": null
+    },
+    {
+      "id": "ACT-S3",
+      "title": "Coroners Act 1997 R50",
+      "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/20251103-88511/PDF/1997-57.PDF",
+      "inspected_locators": "ss 5-11 printed pp8-10 (PDF pp16-18)",
+      "edition_effective_from": "2025-11-03",
+      "edition_effective_to": "2026-09-04"
+    },
+    {
+      "id": "ACT-S4",
+      "title": "Coroners Act 1997 R49",
+      "url": "https://www.legislation.act.gov.au/DownloadFile/a/1997-57/20220926-79693/PDF/1997-57.PDF",
+      "inspected_locators": "ss 5-11 printed pp8-10 (PDF pp16-18)",
+      "edition_effective_from": "2022-09-26",
+      "edition_effective_to": "2025-11-02"
+    },
+    {
+      "id": "ACT-S6",
+      "title": "Magistrates Court Act 1930 R105",
+      "url": "https://www.legislation.act.gov.au/a/1930-21/current/pdf/1930-21.pdf",
+      "inspected_locators": "ss 7, 7AA printed p5 (PDF p23); ss 9, 9B printed p10 (PDF p28)",
+      "edition_effective_from": "2026-04-16",
+      "edition_effective_to": null
+    }
+  ],
+  "legal_evidence_scope": "Reuse of previously accepted bounded ACT research and its pinned source/visual receipts; no new legal retrieval, currentness claim, historical law audit or public exercise search.",
+  "archive_status": "Local project files are hash-pinned. Public URLs and temporary PDF review copies are not durable governed source archives."
+}

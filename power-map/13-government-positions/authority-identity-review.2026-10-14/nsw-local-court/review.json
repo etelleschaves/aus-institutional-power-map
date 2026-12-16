@@ -1,0 +1,224 @@
+{
+  "document_type": "nsw_local_court_P_row_review",
+  "recorded_on": "2026-10-14",
+  "reviewer": "assistant_as_P",
+  "status": "review_complete_with_missing_instruments_pending_user_decisions",
+  "independent_human_review_claimed": false,
+  "source_references": [
+    {
+      "id": "LC-OLD-FINDINGS",
+      "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nsw-local-court/findings.json",
+      "sha256": "17e3830e0c9d56ceb7508a13c4199ca92b8ec471c0bf33aee995f94ece23e38e",
+      "pointer": "",
+      "role": "frozen_review_input",
+      "decision_pointers": {"LC1": "/recommendations/0", "LC2": "/recommendations/1", "LC3": "/recommendations/2", "LC4": "/recommendations/3", "LC5": "/recommendations/4"}
+    },
+    {
+      "id": "LC-OLD-README",
+      "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nsw-local-court/README.md",
+      "sha256": "a4acd1b06e69207c1f05ccfe002aa2d752e6e6bfde39039855b67c47cf03272e",
+      "pointer": null,
+      "role": "frozen_narrative_review_input"
+    },
+    {
+      "id": "LC-OLD-S05",
+      "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nsw-local-court/findings.json",
+      "sha256": "17e3830e0c9d56ceb7508a13c4199ca92b8ec471c0bf33aee995f94ece23e38e",
+      "pointer": "/sources/4",
+      "record_id": "LC-S05",
+      "role": "reused_passed_bill_observation_not_fresh_enacted_text",
+      "associated_finding_pointer": "/findings/2"
+    },
+    {
+      "id": "LC-OLD-S09",
+      "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nsw-local-court/findings.json",
+      "sha256": "17e3830e0c9d56ceb7508a13c4199ca92b8ec471c0bf33aee995f94ece23e38e",
+      "pointer": "/sources/8",
+      "record_id": "LC-S09",
+      "role": "reused_unverified_proclamation_acquisition_lead_only"
+    },
+    {
+      "id": "LC-OLD-POSITION",
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "pointer": "/positions/317",
+      "record_id": "gpo-0318",
+      "role": "existing_description_only_not_identity_approval"
+    }
+  ],
+  "sources": [
+    {
+      "id": "LC-RS01", "url": "https://www.parliament.nsw.gov.au/parliamentary-business/bills/bill-details?billId=18804",
+      "title": "Local Court and Bail Legislation Amendment Bill 2025: Bill Details",
+      "observed_on": "2026-10-14", "edition": "Parliament HTML record",
+      "access_status": "fresh_html_read", "visual_status": "not_required_html",
+      "limits": "Assent and Act-number metadata verified; linked text is labelled passed Bill, not the enacted Act. Sitting-calendar widgets ignored."
+    },
+    {
+      "id": "LC-RS02", "url": "https://localcourt.nsw.gov.au/about-us/history.html",
+      "title": "History of the Local Court", "observed_on": "2026-10-14", "edition": "Court HTML observation",
+      "access_status": "fresh_html_read", "visual_status": "not_required_html",
+      "limits": "Only public transition narrative retained; no legal commencement certification, holder names or roster counts."
+    },
+    {
+      "id": "LC-RS03", "url": "https://localcourt.nsw.gov.au/about-us/the-judiciary.html",
+      "title": "The Judiciary", "observed_on": "2026-10-14", "edition": "HTML last updated 2026-09-29",
+      "access_status": "fresh_html_read_via_history_page_link_after_direct_route_failed", "visual_status": "not_required_html",
+      "limits": "Selected role labels and administrative/judicial distinction only. Update date is not office validity. Names and counts excluded."
+    },
+    {
+      "id": "LC-RS04", "url": "https://localcourt.nsw.gov.au/about-us/local-court-registries.html",
+      "title": "Local Court Registries", "observed_on": "2026-10-14", "edition": "Court HTML observation",
+      "access_status": "fresh_html_read", "visual_status": "not_required_html",
+      "limits": "Service description only; does not settle statutory powers, staffing or location-specific office identity."
+    },
+    {
+      "id": "LC-RS05", "url": "https://www.nsw.gov.au/ministerial-releases/new-title-for-local-court-judicial-officers-comes-into-effect",
+      "title": "New title for Local Court judicial officers comes into effect", "observed_on": "2026-10-14", "edition": "Published 2026-03-27",
+      "access_status": "fresh_html_read", "visual_status": "not_required_html",
+      "limits": "Government explanation of functional continuity, not legal-office identity or enacted clauses."
+    },
+    {
+      "id": "LC-RS06", "url": "https://www.legislation.gov.au/C2026A00004/asmade/2026-03-05/text/1/pdf",
+      "title": "Law and Justice Legislation Amendment (New South Wales Local Court) Act 2026 No 4",
+      "observed_on": "2026-10-14", "edition": "As-made Act; PDF marked Replaced Authorised Version registered 26/03/2026; 15 PDF pages",
+      "access_status": "fresh_pdf_text_read_after_html_route_failed", "visual_status": "screenshots_of_pdf_indices_5_and_12_failed",
+      "limits": "Actual Commonwealth enactment, not NSW enactment. No visual verification; version label retained. Not a current consolidated authority certification or proof of a particular arrangement."
+    },
+    {
+      "id": "LC-RS07", "url": "https://legislation.nsw.gov.au/view/html/asmade/act-2025-061",
+      "alternate_urls": ["https://legislation.nsw.gov.au/view/pdf/asmade/act-2025-061", "https://legislation.nsw.gov.au/view/xml/asmade/act-2025-061"],
+      "title": "Local Court and Bail Legislation Amendment Act 2025 No 61: requested as-made text",
+      "observed_on": "2026-10-14", "edition": "Retrieval target only",
+      "access_status": "fresh_html_pdf_xml_attempts_inaccessible; selected_browser_session_unavailable", "visual_status": "not_available",
+      "limits": "No NSW enacted provision obtained. No substantive clause claim derived from unread URLs."
+    },
+    {
+      "id": "LC-RS08", "url": "https://legislation.nsw.gov.au/view/html/asmade/sl-2026-0082",
+      "alternate_urls": ["https://legislation.nsw.gov.au/view/pdf/asmade/sl-2026-0082"],
+      "title": "Candidate NSW commencement proclamation 2026 No 82",
+      "observed_on": "2026-10-14", "edition": "Unverified acquisition lead carried from frozen LC-S09",
+      "access_status": "fresh_html_pdf_attempts_inaccessible", "visual_status": "not_available",
+      "limits": "Identifier, instrument title and scope not primary-text verified. Search leads did not supply an official readable instrument. No assumption that every Schedule 2 provision commenced together."
+    },
+    {
+      "id": "LC-RS09", "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2026-03-27/act-2007-093",
+      "title": "Local Court Act 2007: requested immediately-before text",
+      "observed_on": "2026-10-14", "edition": "Requested point in time 2026-03-27; returned edition not verified",
+      "access_status": "fresh_html_attempt_inaccessible", "visual_status": "not_available",
+      "limits": "No historical consolidated provisions obtained. Date in target URL is not proof of version coverage."
+    },
+    {
+      "id": "LC-RS10", "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2026-03-28/act-2007-093",
+      "title": "Local Court Act 2007: requested immediately-after text",
+      "observed_on": "2026-10-14", "edition": "Requested point in time 2026-03-28; returned edition not verified",
+      "access_status": "fresh_html_attempt_inaccessible", "visual_status": "not_available",
+      "limits": "No post-transition consolidated provisions obtained. No valid_from or accepted successor conclusion."
+    },
+    {
+      "id": "LC-RS11", "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2007-093/lh",
+      "title": "Local Court Act 2007: requested legislative history",
+      "observed_on": "2026-10-14", "edition": "Requested current legislative-history page",
+      "access_status": "fresh_html_attempt_inaccessible", "visual_status": "not_available",
+      "limits": "Intervening amendments not verified. Do not equate current compilation with first commenced wording."
+    }
+  ],
+  "rows": [
+    {
+      "decision_id": "LC1", "input_ref": "LC-OLD-FINDINGS", "input_pointer": "/recommendations/0",
+      "p_recommendation": "accept_bounded_operating_title_description",
+      "proposed_scope": "Court-reported 28 March 2026 public title event; reuse gpo-0318 without new record or legal validity dates.",
+      "rationale": "Independent official descriptions agree on the reported event; an operating label is separable from LC2's unresolved legal identity.",
+      "evidence": [{"source_id": "LC-RS02", "locator": "Change of Title - 2026"}, {"source_id": "LC-RS05", "locator": "Published 27 March 2026; opening paragraph's following-day title event"}, {"source_id": "LC-OLD-POSITION", "locator": "/positions/317"}],
+      "unresolved": ["Legal start and end dates and legal-office identity remain held under LC2."],
+      "user_decision": null, "applied": false
+    },
+    {
+      "decision_id": "LC2", "input_ref": "LC-OLD-FINDINGS", "input_pointer": "/recommendations/1",
+      "p_recommendation": "retain_identity_unresolved_with_related_successor_hypothesis",
+      "proposed_scope": "Do not accept same_as, a successor edge or legal validity dates; preserve the distinction between office identity, functional continuity and generic holder-transition design.",
+      "rationale": "Passed text favours abolition and replacement with savings; operational continuity does not establish an unchanged legal office. Assent metadata is not enacted text. Fresh acquisition attempts did not satisfy the legal evidence gate.",
+      "evidence": [{"source_id": "LC-OLD-S05", "locator": "Frozen source LC-S05 and finding LC-F3; Schedule 1 item 20, proposed clauses 22–30, printed pages 5–7"}, {"source_id": "LC-RS01", "locator": "Key details and Assent information: 28 October 2025; Act 61 of 2025"}, {"source_id": "LC-RS05", "locator": "Paragraph stating powers, functions and protections are unaffected"}, {"source_id": "LC-RS06", "locator": "Section 2; printed page 2 / PDF index 5"}, {"source_id": "LC-RS07", "locator": "Access result only; no provisions read"}, {"source_id": "LC-RS08", "locator": "Access result only; instrument not verified"}, {"source_id": "LC-RS09", "locator": "Access result only"}, {"source_id": "LC-RS10", "locator": "Access result only"}, {"source_id": "LC-RS11", "locator": "Access result only"}],
+      "alternatives": [{"outcome": "same_office_renamed", "assessment": "Not supported by title and functional-continuity narratives alone."}, {"outcome": "related_successor_office", "assessment": "Leading hypothesis, not accepted; requires enacted and commencement evidence."}, {"outcome": "unrelated_new_office", "assessment": "Poor fit with functional continuity and proposed savings."}],
+      "revised_substantive_disposition": null,
+      "unresolved": ["Enacted section 2 and Schedule 1 item 20.", "Actual proclamation and exceptions.", "Immediate pre/post section 14 and Schedule 4 Part 12, with version and amendment history."],
+      "user_decision": null, "applied": false
+    },
+    {
+      "decision_id": "LC3", "input_ref": "LC-OLD-FINDINGS", "input_pointer": "/recommendations/2",
+      "p_recommendation": "accept_bounded_administrative_judicial_distinction",
+      "proposed_scope": "Source-described administrative support and chamber assistance; no generic controls edge or completed statutory power chain.",
+      "rationale": "Judiciary and registry descriptions distinguish administrative service from adjudication; neither heading nor organisational direction proves a particular legal power.",
+      "evidence": [{"source_id": "LC-RS03", "locator": "Local Court Executive Office; Complaints about Judges"}, {"source_id": "LC-RS04", "locator": "Services Available; Chamber Service"}],
+      "unresolved": ["Operative law, rules and any authorisation for a selected registry decision-making function.", "Do not infer that registrars never have judicial or delegated functions."],
+      "user_decision": null, "applied": false
+    },
+    {
+      "decision_id": "LC4", "input_ref": "LC-OLD-FINDINGS", "input_pointer": "/recommendations/3",
+      "p_recommendation": "retain_seven_research_candidates_without_admission",
+      "proposed_scope": "Five role classes, one acting capacity, one staff pool. Existing Chief Judge description reused; no new IDs or seats.",
+      "rationale": "Selected labels justify research depth without making holder counts or an organisational unit into permanent offices.",
+      "evidence": [{"source_id": "LC-RS03", "locator": "Deputy Chief Judges, Judges, Acting Judges, Assessors and Executive Office sections"}, {"source_id": "LC-RS04", "locator": "Chamber Service"}, {"source_id": "LC-OLD-FINDINGS", "locator": "/position_candidates and /coverage"}],
+      "candidate_checks": [{"candidate_id": "LC-PC1", "label": "Deputy Chief Judge", "treatment": "role_class_no_seat_count"}, {"candidate_id": "LC-PC2", "label": "Judge of the Local Court", "treatment": "role_class_no_holder_count"}, {"candidate_id": "LC-PC3", "label": "Acting Judge", "treatment": "acting_capacity_not_permanent_seat"}, {"candidate_id": "LC-PC4", "label": "Assessor", "treatment": "separate_role_label_not_judge_merge"}, {"candidate_id": "LC-PC5", "label": "Registrar", "treatment": "role_class_no_location_multiplication"}, {"candidate_id": "LC-PC6", "label": "Deputy Registrar", "treatment": "role_class_substitution_unresolved"}, {"candidate_id": "LC-PC7", "label": "Local Court Executive Office staff", "treatment": "staff_pool_not_officeholder_or_job_census"}],
+      "unresolved": ["Legal characterisation, deduplication and catalogue admission require separate review.", "Selected passage coverage is not complete court staffing coverage."],
+      "user_decision": null, "applied": false
+    },
+    {
+      "decision_id": "LC5", "input_ref": "LC-OLD-FINDINGS", "input_pointer": "/recommendations/4",
+      "p_recommendation": "accept_conditional_commonwealth_mechanism_only",
+      "proposed_scope": "Enacted mechanism, with item 30(4) validity saving; no particular federal power assignment or exercise certified.",
+      "rationale": "Items 3 and 5 provide the Bankruptcy Act route; item 30 separates enabling transition, qualifying prior arrangements and validity protection. The legal mechanism alone does not prove that a particular arrangement or function applies.",
+      "evidence": [{"source_id": "LC-RS06", "locator": "Schedule 1 items 3 and 5, printed page 3 / PDF index 6; item 30(1)–(11), printed pages 9–11 / PDF indices 12–14"}],
+      "unresolved": ["Specific transitional arrangement text, qualifying prior arrangement and continuing applicability.", "Underlying function and relevant conditions; no actual exercise evidence.", "Replaced authorised PDF is sufficient for the scoped enacted-mechanism account, not current consolidated-power certification; visual page verification failed."],
+      "user_decision": null, "applied": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "LC-RG1", "question": "What did NSW actually enact and commence for the scoped office transition?",
+      "next_evidence": ["LC-RS07: enacted section 2 and Schedule 1 item 20", "LC-RS08: verify proclamation identifier/title, enabling Act, date, provision coverage and exceptions", "LC-RS09 and LC-RS10: immediate pre/post provisions and edition metadata", "LC-RS11: relevant intervening amendments"],
+      "reopening_trigger": "Readable official documents or user-supplied public downloads, verified as enactment/proclamation and appropriate historical versions.",
+      "disposition": "retain_LC2_hold"
+    },
+    {
+      "id": "LC-RG2", "question": "Which specific registry function should become a verified authority chain?",
+      "next_evidence": ["Selected operative provision and rules", "Required delegation or authorisation and conditions"],
+      "reopening_trigger": "Bounded function selected and legal instruments obtained.",
+      "disposition": "LC3_remains_description_only"
+    },
+    {
+      "id": "LC-RG3", "question": "Which particular Commonwealth arrangement and function apply?",
+      "next_evidence": ["Item 30(2) arrangement", "Qualifying prior arrangement where continuation is relied on", "Underlying function and continuing applicability"],
+      "reopening_trigger": "Relevant instruments read with dates, conditions and any repeal or replacement checked.",
+      "disposition": "LC5_remains_mechanism_only"
+    },
+    {
+      "id": "LC-RG4", "question": "Which candidate descriptions merit admission as offices, capacities or staff roles?",
+      "next_evidence": ["Role-specific establishment and identity evidence", "Public job descriptions for Executive Office staffing", "Duplicate and context checks"],
+      "reopening_trigger": "Separate admission proposal and user decision.",
+      "disposition": "LC4_research_candidates_only"
+    }
+  ],
+  "acquisition_limits": {
+    "bounded_attempts_complete": true,
+    "ordinary_routes": ["Official register HTML and PDF", "Official XML enactment route", "Official requested pre/post consolidated Act and legislative history", "Parliament enactment metadata", "Browser session attempt", "Narrow local PDF/HTML/TXT filename discovery under AUS"],
+    "local_check_result": "No filename matching Local Court, act-2025-061, sl-2026-0082, act-2007-093, bail legislation or commencement was found by the scoped check; not a claim that the files cannot exist under other names.",
+    "no_access_bypass": true,
+    "source_bytes_saved": false
+  },
+  "boundaries": {
+    "user_approval_inferred": false,
+    "all_user_decisions_pending": true,
+    "old_files_modified": false,
+    "catalogue_changes": false,
+    "canonical_changes": false,
+    "schema_changes": false,
+    "database_changes": false,
+    "mcp_deployed": false,
+    "holders_collected": false,
+    "appointment_instances_created": false,
+    "source_archives_created": false,
+    "outreach_or_email": false,
+    "complete_court_coverage_claimed": false
+  }
+}

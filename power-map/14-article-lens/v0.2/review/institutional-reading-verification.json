@@ -1,0 +1,82 @@
+{
+  "change": "Institutional Reading added to the local Lens 0.2 reader",
+  "verified_on": "2026-10-20",
+  "status": "bounded_local_checks_passed",
+  "scope": "Presentation-only follow-up: default narrative view, source-preserving projection, section navigation and related-claim dialogs. No new research, packet annotations or canonical changes.",
+  "summary": {
+    "reader_views": 9,
+    "reader_cases": 3,
+    "grattan_main_sections": 3,
+    "grattan_workstreams": 7,
+    "grattan_citation_occurrences": 39,
+    "lens02_python_tests": 93,
+    "legacy_python_tests": 39,
+    "reader_node_tests": 18,
+    "total_tests_passed": 150,
+    "frozen_files_preserved": 36
+  },
+  "executed_checks": [
+    {"command": "power-map/system/.venv/bin/python -B -m unittest discover -s power-map/14-article-lens/v0.2/tests -p 'test_*.py'", "result": "93 tests passed; the 12 projection tests also reran successfully after a test-only readability edit"},
+    {"command": "power-map/system/.venv/bin/python -B -m unittest discover -s power-map/14-article-lens/tests -p 'test_*.py'", "result": "39 tests passed"},
+    {"command": "node --test power-map/apps/article-lens/reader.test.cjs", "result": "18 tests passed using the bundled Node runtime, including all nine views for all three cases, exact narrative text and anchor reset regression"},
+    {"command": "node --check power-map/apps/article-lens/reader.js", "result": "passed using the bundled Node runtime"},
+    {"command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/build_reader.py --check", "result": "bundle and three derived reports match deterministic output"},
+    {"command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/build_reader.py --preservation", "result": "all 36 frozen files match"},
+    {"command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/lens_v02.py validate", "result": "all three versioned packets valid"},
+    {"command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/prepare_derivatives.py --check", "result": "three derivatives match; no writes"},
+    {"command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/tools/lens.py render --check", "result": "all three original reports match; no writes"},
+    {"command": "shasum -a 256 -c power-map/14-article-lens/preservation.sha256", "result": "all nine legacy baseline checks passed"}
+  ],
+  "fidelity_review": "power-map/14-article-lens/v0.2/review/institutional-reading-review.json",
+  "browser": {
+    "surface": "Codex in-app browser, temporary loopback-only app-folder preview at 127.0.0.1:8768",
+    "readiness_http_status": 200,
+    "checked": [
+      "Initial view is Grattan Institutional Reading, with the previous eight navigation views retained.",
+      "Three requested sections, model-boundary subheading and seven numbered workstreams are present in the rendered page.",
+      "Desktop screenshots of introductory layout, full-width central finding prose and workstream 2.7 inspected for readability.",
+      "Central finding and workstream 2.7 jump links move to their headings.",
+      "Related c-purpose button opens the existing exact-text, qualification, date and evidence dialog; Close receives focus and Escape dismisses it.",
+      "BBC and Regis case selection opens labelled claim-assembled institutional readings, retaining qualifications.",
+      "A stale section fragment found during case-switch testing was fixed; repeat browser check confirmed the fragment clears and the case returns to the top.",
+      "No captured browser warnings or errors after these interactions."
+    ],
+    "limits": [
+      "Direct file:// navigation was not retested after its earlier tool-policy rejection; the delivered build remains a buildless local-file app.",
+      "Local source links were checked by filesystem existence/hash and link tests, not opened through the deliberately app-folder-only preview server.",
+      "Remote citation availability was not rechecked; no new external source inspection is implied.",
+      "No mobile viewport, print-layout or full keyboard/screen-reader audit in this follow-up.",
+      "Screenshots were visually inspected in tool output; no saved screenshot artifact is claimed."
+    ],
+    "temporary_server_pid": 46182,
+    "temporary_server_stopped": true,
+    "listener_absent_after_stop": true,
+    "temporary_qa_tab_closed": true
+  },
+  "artifacts": [
+    {"path": "power-map/apps/article-lens/reader.js", "sha256": "7398624bb5bac8df7ee58de4bcee2884f3adcb3f4832331c1addabb6c0b53c99"},
+    {"path": "power-map/apps/article-lens/styles.css", "sha256": "5dae2fc66b6994381b86d19ba4d6a311087a3753867c8dfa19622256832753a3"},
+    {"path": "power-map/apps/article-lens/data.js", "sha256": "4e3430bc735897c2db964cac47fd1dc4b1405c5b1bdbb96eaccbe21c0de1be2f"},
+    {"path": "power-map/apps/article-lens/reader.test.cjs", "sha256": "8c0558a941090fc31b3e6046fc04576182cd479e7d7cb7add1b99d5c6e24cba5"},
+    {"path": "power-map/14-article-lens/v0.2/tools/institutional_reading.py", "sha256": "15b3aa7cc0bc041d7c14f34a4dc6163e70fa4e9b21d6851f7032b07834f35e7f"},
+    {"path": "power-map/14-article-lens/v0.2/tools/build_reader.py", "sha256": "c96c5fb90adeee29a00888eb0057df72a37b0f92460f95190c5f31aad91c098e"},
+    {"path": "power-map/14-article-lens/v0.2/tests/test_institutional_reading.py", "sha256": "c273e0909580c729c33d48b9c9e2abdd8be2abe27ccf4ed82df5880324d8edbb"}
+  ],
+  "historical_release_receipt": {
+    "path": "power-map/14-article-lens/v0.2/release-verification.json",
+    "sha256": "6494514da5fc0dbe9097a30dfe5f692101512dfe10f751eccb9a76a2ffbb8fdb",
+    "note": "Retained unchanged as a record of the earlier release, not reused as approval of this follow-up."
+  },
+  "limits": [
+    "Presentation fidelity is not a fresh factual, legal or source-truth review.",
+    "Related claims provide navigation context; they are not exhaustive sentence-level mappings for the narrative.",
+    "Claim filters do not hide narrative passages. The reading explicitly includes labelled later enrichment.",
+    "BBC and Regis readings use saved claims and qualifications, not newly authored narrative studies."
+  ],
+  "original_reviewed_packets_modified": false,
+  "original_study_modified": false,
+  "human_approval_of_new_material_claimed": false,
+  "canonical_writes": false,
+  "published": false,
+  "mcp_activated": false
+}

@@ -1,0 +1,210 @@
+{
+  "scope_version": "0.1.0",
+  "status": "proposed_pending_scope_approval",
+  "prepared_on": "2026-10-03",
+  "authorization_basis": "User requested the source-feasibility report and exact scope packet. This proposal does not record approval of its new decisions.",
+  "case": {
+    "label": "Waterloo South historical rezoning",
+    "planning_proposal_id": "PP-2021-3265",
+    "jurisdiction": "NSW",
+    "council_area": "City of Sydney",
+    "legal_endpoint": "Sydney Local Environmental Plan 2012 (Amendment No 83), 2022 No 679",
+    "agreement_id": "SVPA2023-4",
+    "agreement_reference": "VPA2020/14"
+  },
+  "period": {
+    "start": "2020-05-12",
+    "end": "2023-02-28",
+    "bounds": "inclusive",
+    "start_basis": "Lodgement date reported in Independent Advisory Group report, PDF page8; original lodgement record not independently verified in this audit.",
+    "end_basis": "Amendment No83 clause2 commencement date.",
+    "antecedent_rule": "Selected earlier documents may explain an in-scope event; label antecedent context. Do not expand the core event interval.",
+    "later_sources_rule": "Selected retrospective pages provide discovery/context, not evidence of knowledge available at an earlier date."
+  },
+  "geography_rule": "Keep proposal boundary, LEP Area 1/Area 2, agreement subject land and local government area distinct. No polygon or area equivalence is approved until documentary reconciliation. Retain cross-boundary references only as needed to interpret a South obligation or condition; neighbouring development cases and later outcomes remain excluded.",
+  "source_inventory": "source-inventory.proposed.json",
+  "primary_source_ids": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W05",
+    "W06",
+    "W07",
+    "W08",
+    "W09",
+    "W10",
+    "W11",
+    "W12",
+    "W13",
+    "W14",
+    "W15",
+    "W18",
+    "W20",
+    "W22",
+    "W23",
+    "W65",
+    "W72",
+    "W73",
+    "W74",
+    "W75",
+    "W76",
+    "W77",
+    "W114",
+    "W115",
+    "W116",
+    "W117",
+    "W118",
+    "W119",
+    "X01",
+    "X02",
+    "X03",
+    "X04",
+    "X05",
+    "X06",
+    "X07",
+    "X08",
+    "X09",
+    "X10"
+  ],
+  "context_reference_ids": [
+    "X11",
+    "X12",
+    "X13",
+    "X14"
+  ],
+  "alternate_reference_ids": [
+    "X15",
+    "X16"
+  ],
+  "issue_components": [
+    {
+      "id": "HP-C1",
+      "label": "Housing mix and affordability",
+      "boundary": "Proposed and adopted housing allocation and affordability requirements; not delivered home counts."
+    },
+    {
+      "id": "HP-C2",
+      "label": "Built form and amenity",
+      "boundary": "Height, density, design-guide status, sunlight/open-space provisions and documented technical reasons."
+    },
+    {
+      "id": "HP-C3",
+      "label": "Infrastructure obligations and commencement",
+      "boundary": "Agreement and planning conditions relevant to public infrastructure and legal commencement; not proof of expenditure or completed works."
+    },
+    {
+      "id": "HP-C4",
+      "label": "Resident safeguards and participation",
+      "boundary": "Documented protections, consultation channels, positions and responses within the selected case; not demographic inference, representation scores or later relocation outcomes."
+    }
+  ],
+  "population": {
+    "document_unit": "One inventoried URL/version until content/version reconciliation identifies exact duplicates; not necessarily one publication.",
+    "submission_unit": "Manually segmented source-local published submission item with explicit attachment, joint, supplementary, duplicate and proforma rules.",
+    "received_vs_published": "Keep official reported receipt totals separate from validated published-item totals and encoded-item totals.",
+    "full_bundle_rule": "Account for all 554 pages in W65, including covers, wrappers, attachments and non-submission material; do not label 554 as an item count. New capture must recheck byte/page drift.",
+    "coding_rule": "Complete item inventory first. Encode issue claims only for the four approved components; preserve off-scope-item dispositions without selecting only supportive or opposing submissions.",
+    "no_complete_participation_claim": true,
+    "no_unique_person_denominator": true
+  },
+  "privacy": {
+    "resident_identity": "Source-local document key by default; no canonical resident-person profiles.",
+    "raw_originals": "After approval and source-specific rights/privacy checks, retain necessary originals only in a restricted local evidence area excluded from app assets and generated exports; files 0600 and directory 0700 or verified equivalent.",
+    "views": "Exclude contact details, private addresses, signatures and unnecessary sensitive material. No raw resident bundle download in applications.",
+    "sensitive_attributes": "Do not infer from names, locations or affiliations.",
+    "minimum_fields": [
+      "document_key",
+      "document_date_if_supported",
+      "source_stated_role_if_necessary",
+      "issue_request",
+      "response_locator",
+      "review_state"
+    ]
+  },
+  "model_trial": {
+    "size_min": 8,
+    "size_max": 12,
+    "status": "not_started",
+    "examples": [
+      "Council resolution and conditional referral",
+      "Documented legal authority or report-attributed authority gap",
+      "Exhibited proposal versus adopted provision",
+      "Documented institutional submission",
+      "Anonymous/source-local resident submission",
+      "Proforma group and count reconciliation",
+      "Explicit amendment explanation",
+      "Rejected or unfulfilled request where evidenced",
+      "Executed infrastructure obligation",
+      "Conflicting exhibition-date assertions",
+      "Scanned-document anchor",
+      "Geographic scope distinction"
+    ],
+    "baseline_rules": "Existing 0.3.0 semantics only when they fit. No automatic inheritance of appointments endpoint exception; missing terms/identity mechanisms need separately approved changes."
+  },
+  "holds": [
+    {
+      "id": "H1",
+      "subject": "Original appointment and delegation instruments",
+      "rule": "Report-attributed authority only until original operative instruments are found/reviewed; no fully verified authority-chain claim."
+    },
+    {
+      "id": "H2",
+      "subject": "Exhibition date conflict",
+      "rule": "3 March–29 April 2022 is the research recommendation based on contemporaneous sources, not a silent correction of conflicting pages; retain all assertions and seek original notice."
+    },
+    {
+      "id": "H3",
+      "subject": "Submission population reconciliation",
+      "rule": "Do not treat report totals, proforma emails, parser matches or bundle contents as an established unique-person or complete-participation denominator."
+    },
+    {
+      "id": "H4",
+      "subject": "Scanned evidence",
+      "rule": "OCR derivative plus visual anchors needed for agreement/gateway-letter semantics; searchable text alone is not authority."
+    },
+    {
+      "id": "H5",
+      "subject": "Geographic and legal extents",
+      "rule": "Proposal area, LEP subareas and agreement land must not be collapsed."
+    },
+    {
+      "id": "H6",
+      "subject": "Rights and personal information",
+      "rule": "Capture each source only after its archive policy/privacy handling is recorded; no republication implied."
+    }
+  ],
+  "drift_rule": "Revalidate approved URLs, titles, source versions and page counts at capture. Preserve exact hrefs. Different version, added source family, materially changed population, geography, issue scope or privacy exposure returns to scope review. No silent fallback or new case.",
+  "approval": {
+    "decisions": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "D8"
+    ],
+    "all_pending": true,
+    "reviewer": null,
+    "approved_at": null,
+    "authorizes_if_approved": [
+      "Scoped local archival capture subject to source-specific rights/privacy gates",
+      "An 8–12-example non-canonical model trial",
+      "Source and population reconciliation registers"
+    ],
+    "does_not_authorize": [
+      "Full production extraction before model-fit review",
+      "Ontology release or broad identity exception",
+      "Canonical writes or merges",
+      "Application release",
+      "Public or hosted publication",
+      "MCP/HTTP activation",
+      "Recurring monitoring",
+      "Additional housing case"
+    ]
+  },
+  "canonical_writes_performed": false,
+  "archival_capture_performed": false
+}

@@ -1,0 +1,373 @@
+{
+  "schema_version": "0.2.0",
+  "packet_id": "sydney-metro-opening-2024-08-19-forward-lens02",
+  "created_on": "2026-10-20",
+  "parent": null,
+  "case": {
+    "schema_version": "0.1.0",
+    "packet_id": "sydney-metro-opening-2024-08-19-forward",
+    "title": "Sydney Metro city opening: operations and network coordination",
+    "created_on": "2026-10-20",
+    "inventory_manifest": "power-map/14-article-lens/inventory.json",
+    "inventory_sha256": "6f8275f7ccdc51e7621fd4ee3bdcbdb2e52489db6a3366288907ecab3d7fae85",
+    "article": {
+      "source_id": "smft-source-opening",
+      "cutoff": "2024-08-19",
+      "cutoff_basis": "Displayed publication day of the supplied ministerial release. This is a publication-date screen; no historical capture proves these live pages had identical text then."
+    },
+    "scope": {
+      "summary": "Bounded fresh-authoring test: five claims concerning opening of the Chatswood–Sydenham city extension, announced weekday services, network coordination, and one unnamed operator lead. The event-specific OCC reference warrants adding Metro Trains Sydney from an earlier official project article.",
+      "jurisdictions": ["New South Wales, Australia"],
+      "research_as_of": "2026-10-20",
+      "limitations": [
+        "Two live official article bodies were inspected. No archived source bytes, historical page captures, operational logs, contracts or legislation were inspected.",
+        "Actor selection is limited to the rail system, Sydney Metro, Transport for NSW and one additional operator. Quoted people and offices, former governments, builders, budgets, later Bankstown conversion, other metro projects and approvals are not exhaustively analysed.",
+        "The pinned canonical export is dated 2026-10-01 and the separate research spine 2026-10-12. Neither is a 2024 institutional snapshot. Searches cover only their name/alias and body/position/jurisdiction labels.",
+        "Official accounts remain attributed reporting. No claim of statutory authority, exact ownership structure, contractual liability, opening-day operator performance or legal approval is made."
+      ]
+    },
+    "sources": [
+      {
+        "id": "smft-source-opening",
+        "title": "Historic day for Sydney as Metro comes alive under the city",
+        "url": "https://www.nsw.gov.au/media-releases/historic-day-for-sydney-as-metro-comes-alive-under-city",
+        "kind": "official",
+        "publication_date": {"value": "2024-08-19", "precision": "day"},
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Read the live article body from opening paragraph through Peter Regan's closing quotation, plus title, date and release attribution. No visible update date; current footer/navigation is not treated as 2024 content. No local archive.",
+        "availability_at_cutoff": "before_or_on"
+      },
+      {
+        "id": "smft-source-occ",
+        "title": "Sydney Metro operations centre doubles in size to support City services",
+        "url": "https://www.sydneymetro.info/article/sydney-metro-operations-centre-doubles-size-support-city-services",
+        "kind": "official",
+        "publication_date": {"value": "2024-07-02", "precision": "day"},
+        "retrieved_on": "2026-10-20",
+        "access": "full_text",
+        "inspection_note": "Read the live article body from OCC unveiling through the closing city-service forecast, including the Metro Trains Sydney paragraph and OCC functions. Date displayed as 02.07.2024. No archive or independently verified update history.",
+        "availability_at_cutoff": "before_or_on"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "smft-e-opening",
+        "source_id": "smft-source-opening",
+        "locator": "Opening paragraph and paragraph beginning 'This transformative new section'; browser text lines 98 and 106; displayed date lines 89–92.",
+        "paraphrase": "The release reports that the city extension to Sydenham opens that day and identifies it as part of the M1 Northwest & Bankstown Line.",
+        "role": "support"
+      },
+      {
+        "id": "smft-e-services",
+        "source_id": "smft-source-opening",
+        "locator": "Paragraph beginning 'A total of 445 new metro services'; browser text line 105.",
+        "paraphrase": "The release announces 445 new services through the city per weekday.",
+        "role": "support"
+      },
+      {
+        "id": "smft-e-coordination",
+        "source_id": "smft-source-opening",
+        "locator": "Howard Collins quotation, first paragraph; browser text lines 142–143.",
+        "paraphrase": "TfNSW's Coordinator General says a joint operations centre has been established to watch the road and public transport network during the introduction.",
+        "role": "support"
+      },
+      {
+        "id": "smft-e-staff",
+        "source_id": "smft-source-opening",
+        "locator": "OCC help-points paragraph and Peter Regan quotation; browser text lines 112 and 146–148.",
+        "paraphrase": "The article mentions OCC help staff without naming an operator; Sydney Metro's chief executive separately reports additional passenger-help teams.",
+        "role": "context"
+      },
+      {
+        "id": "smft-e-operator",
+        "source_id": "smft-source-occ",
+        "locator": "Paragraph beginning 'A cohort' and following OCC functions list; browser text lines 91–100; displayed date line 82.",
+        "paraphrase": "Sydney Metro identifies Metro Trains Sydney as the network operator and maintainer, with its OCC staff monitoring and controlling operations. The article precedes the city opening.",
+        "role": "support"
+      },
+      {
+        "id": "smft-e-expansion",
+        "source_id": "smft-source-occ",
+        "locator": "Opening paragraph and following bullet; browser text lines 86–88.",
+        "paraphrase": "The enlarged OCC at Tallawong is described as preparation for services extending beyond Chatswood to Sydenham.",
+        "role": "context"
+      }
+    ],
+    "entities": [
+      {
+        "id": "smft-entity-line",
+        "label": "M1 Northwest & Bankstown Line",
+        "kind": "system",
+        "discovery": "explicit",
+        "rationale": "The release names the line containing the selected city extension. This is the railway system, not a separate organisation.",
+        "evidence_refs": ["smft-e-opening"],
+        "inventory": {
+          "status": "no_match",
+          "queries": ["M1 Northwest & Bankstown Line", "M1"],
+          "matches": [],
+          "note": "Neither checked query returned a candidate in either pinned inventory. This says nothing about wider project presence."
+        }
+      },
+      {
+        "id": "smft-entity-tfnsw",
+        "label": "Transport for NSW",
+        "kind": "body",
+        "discovery": "explicit",
+        "rationale": "The article attributes whole-network coordination to its Coordinator General. The body is kept separate from the quoted holder and organisational job.",
+        "evidence_refs": ["smft-e-coordination"],
+        "inventory": {
+          "status": "research_only",
+          "queries": ["Transport for NSW", "TfNSW"],
+          "matches": [{"inventory_id": "spine", "pointer": "/bodies/199", "record_id": "gpb-0200", "label": "Transport for NSW"}],
+          "note": "Inspected /bodies/199: NSW institutional context, provisional, canonical_entity_id null. Exact name and NSW jurisdiction support only a descriptive reference. Rejected /positions/387 Secretary, Transport for NSW as a different organisational layer. TfNSW returned no candidates. No canonical or historical legal identity assignment."
+        }
+      },
+      {
+        "id": "smft-entity-sydney-metro",
+        "label": "Sydney Metro",
+        "kind": "organisation",
+        "discovery": "explicit",
+        "rationale": "The article names its chief executive and teams. This organisation label is distinct from the similarly branded rail system; statutory form is unassessed.",
+        "evidence_refs": ["smft-e-staff"],
+        "inventory": {
+          "status": "no_match",
+          "queries": ["Sydney Metro"],
+          "matches": [],
+          "note": "Checked full name returned no candidates in either pinned inventory. No wider absence inference."
+        }
+      },
+      {
+        "id": "smft-entity-mts",
+        "label": "Metro Trains Sydney",
+        "kind": "organisation",
+        "discovery": "external_documented",
+        "rationale": "The opening release mentions an OCC and staff but does not name the operator. An earlier event-specific official article links the OCC's preparation for the same extension to named operator MTS. Added as an externally documented participant, not an exact resolution of every opening-day staff reference.",
+        "evidence_refs": ["smft-e-staff", "smft-e-operator", "smft-e-expansion"],
+        "inventory": {
+          "status": "no_match",
+          "queries": ["Metro Trains Sydney", "MTS"],
+          "matches": [],
+          "note": "Both checked queries returned no candidates. Legal entity suffix, corporate structure and contractual counterparty were not investigated in this bounded test."
+        }
+      }
+    ],
+    "claims": [
+      {
+        "id": "smft-claim-opening",
+        "text": "The ministerial release reports the Chatswood–Sydenham city extension open on 19 August 2024.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": ["smft-entity-line"],
+        "evidence_refs": ["smft-e-opening"],
+        "attribution": "NSW Government ministerial release, 19 August 2024",
+        "event_date": {"value": "2024-08-19", "precision": "day"},
+        "limits": ["Opening is an official account; the release's separately future-tense first-train departure is not independently confirmed here."]
+      },
+      {
+        "id": "smft-claim-services",
+        "text": "The release announces 445 new city services per weekday.",
+        "kind": "announcement",
+        "status": "source_reported",
+        "entity_ids": ["smft-entity-line"],
+        "evidence_refs": ["smft-e-services"],
+        "attribution": "NSW Government ministerial release, 19 August 2024",
+        "event_date": {"value": "2024-08-19", "precision": "day"},
+        "limits": ["This is announced service provision, not a measured count of trains that ran."]
+      },
+      {
+        "id": "smft-claim-coordination",
+        "text": "TfNSW's Coordinator General says a joint operations centre was established for network oversight as the city section entered service.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": ["smft-entity-tfnsw", "smft-entity-line"],
+        "evidence_refs": ["smft-e-coordination"],
+        "attribution": "Howard Collins, TfNSW Coordinator General, quoted in the opening release",
+        "event_date": {"value": null, "precision": "unknown"},
+        "limits": ["The quotation reports completion by publication, but gives no establishment day or operational record."]
+      },
+      {
+        "id": "smft-claim-operator",
+        "text": "A 2 July 2024 official project article identifies Metro Trains Sydney as operating and maintaining the network and staffing its control centre.",
+        "kind": "reported_action",
+        "status": "source_reported",
+        "entity_ids": ["smft-entity-mts"],
+        "evidence_refs": ["smft-e-operator", "smft-e-expansion"],
+        "attribution": "Sydney Metro project article, 2 July 2024",
+        "event_date": {"value": null, "precision": "unknown"},
+        "limits": ["The article describes an ongoing pre-opening role; it does not establish the start date, legal power, or actual city-extension performance on opening day."]
+      },
+      {
+        "id": "smft-claim-interpretation",
+        "text": "The two official accounts describe distinct functions: MTS runs metro operations while TfNSW coordinates oversight across the wider transport network.",
+        "kind": "analysis",
+        "status": "supported",
+        "entity_ids": ["smft-entity-mts", "smft-entity-tfnsw", "smft-entity-sydney-metro"],
+        "evidence_refs": ["smft-e-operator", "smft-e-coordination", "smft-e-staff", "smft-e-expansion"],
+        "attribution": "Analyst interpretation of the two attributed accounts",
+        "event_date": {"value": null, "precision": "unknown"},
+        "limits": ["Functional distinction is not a finding about legal control, an employer for every staff member, or an opening-day contractual chain."]
+      }
+    ],
+    "connections": [
+      {
+        "id": "smft-connection-coordination",
+        "from": "smft-entity-tfnsw",
+        "to": "smft-entity-line",
+        "predicate": "reports establishing network oversight during introduction of city services",
+        "kind": "action",
+        "claim_ids": ["smft-claim-coordination"]
+      },
+      {
+        "id": "smft-connection-functions",
+        "from": "smft-entity-mts",
+        "to": "smft-entity-tfnsw",
+        "predicate": "has a distinct operational function from wider network coordination in the inspected accounts",
+        "kind": "context",
+        "claim_ids": ["smft-claim-interpretation"]
+      }
+    ],
+    "report": [
+      {"heading": "Situation and institutional interpretation", "claim_ids": ["smft-claim-opening", "smft-claim-interpretation"]},
+      {"heading": "Announcements and attributed actions", "claim_ids": ["smft-claim-services", "smft-claim-coordination", "smft-claim-operator"]}
+    ],
+    "gaps": [
+      {
+        "id": "smft-gap-performance",
+        "question": "Which announced city services actually ran on opening day, and what was MTS's documented performance?",
+        "entity_ids": ["smft-entity-line", "smft-entity-mts"],
+        "evidence_refs": ["smft-e-services", "smft-e-operator"],
+        "reason": "The selected opening announcement and pre-opening operator account do not provide a service log. No evidence of non-action is inferred.",
+        "next_evidence": "If reopened, inspect dated operational performance records covering 19 August 2024; label later publications as enrichment."
+      },
+      {
+        "id": "smft-gap-legal",
+        "question": "What exact legal and contractual allocation governed Sydney Metro, TfNSW and MTS at the opening?",
+        "entity_ids": ["smft-entity-sydney-metro", "smft-entity-tfnsw", "smft-entity-mts"],
+        "evidence_refs": ["smft-e-operator", "smft-e-coordination"],
+        "reason": "Two communications sources establish attributed roles but are insufficient to adjudicate corporate identity, legal powers or contractual responsibility. These were outside the selected operational question.",
+        "next_evidence": "If a legal mechanism claim is requested, inspect the operative historical legislation and dated operations contract/official contract summary."
+      }
+    ],
+    "review": {
+      "status": "draft",
+      "reviewer": null,
+      "reviewed_on": null,
+      "note": "Fresh bounded forward-test authoring. Author checks and successful validation, if recorded in the receipt, are not an independent review.",
+      "human_approved": false
+    },
+    "controls": {"canonical_record": false, "canonical_writes": false, "published": false, "mcp_activated": false}
+  },
+  "claim_details": [
+    {
+      "claim_id": "smft-claim-opening",
+      "mode": "reported_action",
+      "jurisdictions": ["New South Wales"],
+      "conditions": [],
+      "qualifiers": ["Official account only; actual first-train departure not independently checked."],
+      "dates": [
+        {"kind": "publication", "date": {"value": "2024-08-19", "precision": "day"}, "evidence_refs": ["smft-e-opening"], "note": "Displayed release date."},
+        {"kind": "reported_event", "date": {"value": "2024-08-19", "precision": "day"}, "evidence_refs": ["smft-e-opening"], "note": "Opening paragraph says the extension opens today."}
+      ],
+      "assessment_note": "Report of opening is kept separate from forecast train departures."
+    },
+    {
+      "claim_id": "smft-claim-services",
+      "mode": "announcement",
+      "jurisdictions": ["New South Wales"],
+      "conditions": ["Weekday city service plan as described in the release."],
+      "qualifiers": ["Announced quantity, not observed service delivery."],
+      "dates": [
+        {"kind": "announcement", "date": {"value": "2024-08-19", "precision": "day"}, "evidence_refs": ["smft-e-services"], "note": "Announcement in the dated release."},
+        {"kind": "exercise", "date": {"value": null, "precision": "unknown"}, "evidence_refs": [], "note": "Actual delivery of this announced service count was not established."}
+      ],
+      "assessment_note": "No promotion from service announcement to performed action."
+    },
+    {
+      "claim_id": "smft-claim-coordination",
+      "mode": "reported_action",
+      "jurisdictions": ["New South Wales"],
+      "conditions": [],
+      "qualifiers": ["Establishment reported by the Coordinator General; precise act date and operational record uninspected."],
+      "dates": [
+        {"kind": "publication", "date": {"value": "2024-08-19", "precision": "day"}, "evidence_refs": ["smft-e-coordination"], "note": "Publication date of the attributed quotation."},
+        {"kind": "exercise", "date": {"value": null, "precision": "unknown"}, "evidence_refs": [], "note": "Exact establishment date is absent from the selected quotation."}
+      ],
+      "assessment_note": "The account supports a reported action; no statutory power is inferred."
+    },
+    {
+      "claim_id": "smft-claim-operator",
+      "mode": "reported_action",
+      "jurisdictions": ["New South Wales"],
+      "conditions": ["Pre-opening network operation and preparation described by the project source."],
+      "qualifiers": ["Ongoing role reported before the city opening; opening-day performance and legal identity remain unverified."],
+      "dates": [
+        {"kind": "publication", "date": {"value": "2024-07-02", "precision": "day"}, "evidence_refs": ["smft-e-operator"], "note": "Displayed source date, not operator commencement."},
+        {"kind": "exercise", "date": {"value": null, "precision": "unknown"}, "evidence_refs": [], "note": "No precise operational act date is asserted."}
+      ],
+      "assessment_note": "Event-specific official evidence justifies the single additional actor without assigning all unnamed staff to it."
+    },
+    {
+      "claim_id": "smft-claim-interpretation",
+      "mode": "analysis",
+      "jurisdictions": ["New South Wales"],
+      "conditions": [],
+      "qualifiers": ["Functional distinction only; no legal control, employment or contractual chain inferred."],
+      "dates": [],
+      "assessment_note": "Interpretation compares attributed roles; it does not combine them into a new performed-action claim."
+    }
+  ],
+  "source_details": [
+    {
+      "source_id": "smft-source-opening",
+      "edition": "Live ministerial article carrying publication date 19 August 2024",
+      "content_date": {"value": null, "precision": "unknown"},
+      "inspection_note": "Full live article body inspected on 20 October 2026. No version/update timestamp or historical capture established the text's content date; displayed publication remains separate.",
+      "artifact": null
+    },
+    {
+      "source_id": "smft-source-occ",
+      "edition": "Live Sydney Metro article carrying publication date 2 July 2024",
+      "content_date": {"value": null, "precision": "unknown"},
+      "inspection_note": "Full live article body inspected on 20 October 2026. Its present text was not proven unchanged since publication; no historical archive or content-version date was obtained.",
+      "artifact": null
+    }
+  ],
+  "local_evidence": [],
+  "connection_details": [
+    {"connection_id": "smft-connection-coordination", "mode": "reported_action", "note": "Reported establishment of oversight; not an independent operational or legal finding."},
+    {"connection_id": "smft-connection-functions", "mode": "analysis", "note": "Compares functions without asserting control or attributing an opening-day act."}
+  ],
+  "coverage": {
+    "status": "not_applicable",
+    "basis": "Short ministerial release with no bounded recommendation list; five claims are deliberately selected, not an exhaustive extraction.",
+    "source_id": "smft-source-opening",
+    "expected_sections": [],
+    "rows": []
+  },
+  "quantities": [
+    {
+      "id": "smft-quantity-weekday-services",
+      "claim_id": "smft-claim-services",
+      "evidence_refs": ["smft-e-services"],
+      "subject": "Announced new metro services through the city",
+      "value": 445,
+      "unit": "services/weekday",
+      "period": "Each weekday under the announced opening service plan",
+      "scenario": "Announced provision, not measured actual operations",
+      "edition": "NSW ministerial release dated 19 August 2024; live text inspected 20 October 2026",
+      "note": "Printed count preserved without calculation or extrapolation."
+    }
+  ],
+  "calculations": [],
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_on": null,
+    "content_sha256": null,
+    "scope": ["Fresh five-claim forward test of the 0.2 authoring contract and explicit-path validation; no independent annotation review claimed."],
+    "limitations": ["Authoring and structural checks do not establish source truth, legal powers, exhaustive entity coverage, historical page contents or human approval."],
+    "human_approved": false
+  },
+  "controls": {"canonical_record": false, "canonical_writes": false, "published": false, "mcp_activated": false}
+}

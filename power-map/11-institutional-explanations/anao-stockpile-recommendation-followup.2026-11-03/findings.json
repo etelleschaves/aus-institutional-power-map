@@ -1,0 +1,140 @@
+{
+  "scope": {
+    "question": "What does one documented audit recommendation/follow-up chain establish about agreement, activity and implementation?",
+    "handover_priority": "Audit, accounting and professional power: evidenced audit and review mechanisms.",
+    "included": "2014 deployment-testing recommendation4; 2021 explicit retrospective reference, selected drill assessment and renewed recommendation2.",
+    "excluded": [
+      "Historical statutory authority audit",
+      "Procurement legality or contract compliance adjudication",
+      "Whole-report re-audit",
+      "Current implementation or health outcomes",
+      "Named-person conclusions"
+    ],
+    "cutoff": "Report published27May2021; no post-report implementation claim.",
+    "source_dates_are_not_proven_tabling_dates": true
+  },
+  "actors": [
+    {
+      "label": "ANAO / Auditor-General reporting role",
+      "role": "Publishes audit findings and recommendations; exact historical legal powers not assessed here."
+    },
+    {
+      "label": "Department of Health",
+      "role": "Audited entity and recorded respondent; implementation agency."
+    },
+    {
+      "label": "State and territory health authorities",
+      "role": "Consultation participants envisaged in2014 recommendation; actual participation not inferred."
+    },
+    {
+      "label": "Prime vendor and external drill assessor",
+      "role": "Operational/assessment roles reported by2021 audit; legal identities and original contractual terms not adjudicated."
+    }
+  ],
+  "rows": [
+    {
+      "id": "NMS-F1",
+      "assertion_type": "declared",
+      "claim": "In2014 ANAO recommended planning to test stockpile deployment with jurisdictional consultation; the report records Health agreeing.",
+      "source_ids": [
+        "NMS-S1"
+      ],
+      "anchor_ids": [
+        "NMS-A1"
+      ],
+      "qualification": "Published recommendation and recorded agreement, not a legally binding direction, completed tests or implementation."
+    },
+    {
+      "id": "NMS-F2",
+      "assertion_type": "observed",
+      "claim": "The2021 audit explicitly revisits that recommendation and describes its deployment-planning assessment.",
+      "source_ids": [
+        "NMS-S2"
+      ],
+      "anchor_ids": [
+        "NMS-A2"
+      ],
+      "qualification": "Observed documentary linkage; no causal claim that the earlier audit produced later actions."
+    },
+    {
+      "id": "NMS-F3",
+      "assertion_type": "declared",
+      "claim": "ANAO reports eight2017\u20132019 drills, three assessed failures, and material coverage/KPI limitations. TableA.1 excludes desktop drills and records a December2019 pass despite a critical-KPI failure.",
+      "source_ids": [
+        "NMS-S2"
+      ],
+      "anchor_ids": [
+        "NMS-A3"
+      ],
+      "qualification": "Attributed audit account, not independently inspected drill execution or a complete implementation verdict. Preserve the reported overall rating and adverse qualification together."
+    },
+    {
+      "id": "NMS-F4",
+      "assertion_type": "declared",
+      "claim": "The2021 report recommends regular, broader scenario drills; Health again agrees and describes intended continuation.",
+      "source_ids": [
+        "NMS-S2"
+      ],
+      "anchor_ids": [
+        "NMS-A4"
+      ],
+      "qualification": "Neither renewed agreement nor future-tense response demonstrates subsequent completion or effectiveness."
+    }
+  ],
+  "drill_table_check": {
+    "source_id": "NMS-S2",
+    "anchor_id": "NMS-A3",
+    "dates_and_reported_ratings": [
+      {
+        "date": "2017-03-29",
+        "reported_rating": "fail"
+      },
+      {
+        "date": "2017-06-30",
+        "reported_rating": "pass"
+      },
+      {
+        "date": "2017-07-26",
+        "reported_rating": "pass"
+      },
+      {
+        "date": "2017-10-03",
+        "reported_rating": "fail"
+      },
+      {
+        "date": "2018-08-25",
+        "reported_rating": "pass"
+      },
+      {
+        "date": "2018-10-15",
+        "reported_rating": "fail"
+      },
+      {
+        "date": "2019-06-20",
+        "reported_rating": "pass"
+      },
+      {
+        "date": "2019-12-04",
+        "reported_rating": "pass"
+      }
+    ],
+    "reported_rows": 8,
+    "reported_failures": 3,
+    "reported_passes": 5,
+    "excludes_desktop_drills": true,
+    "december2019_critical_kpi_failure_preserved": true,
+    "original_drill_records_verified": false,
+    "limit": "Manual transcription/count consistency only; does not re-grade drills or independently establish the underlying events."
+  },
+  "analyst_recommendation": {
+    "status": "research_recommendation_only",
+    "text": "Represent recommendation, recorded response, attributed assessment and later reported activity as separate research statements. Do not collapse them into an implemented boolean or infer an audit-caused outcome.",
+    "schema_or_predicate_change_proposed": false
+  },
+  "gaps": [
+    "Applicable historical statutory/reporting framework and legal force not established.",
+    "Original drill files and contractor assessments absent; no independent re-performance.",
+    "Complete implementation of2014 recommendation not adjudicated;2021 response delivery and current status unknown.",
+    "No downstream health effectiveness, actual tabling or personal culpability established."
+  ]
+}

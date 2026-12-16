@@ -1,0 +1,731 @@
+{
+  "document_type": "joint_arrangement_design_examples",
+  "recorded_on": "2026-10-12",
+  "status": "illustrative_design_only",
+  "approval_actor": null,
+  "applied": false,
+  "base_catalogue": {
+    "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+    "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+    "pointer": ""
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "schema_changed": false,
+    "canonical_changed": false,
+    "coverage_cells_changed": 0,
+    "new_position_ids_allocated": false,
+    "new_context_ids_allocated": false,
+    "new_jurisdiction_nodes": 0,
+    "holders_included": false,
+    "accepted_underlying_office_links": 0,
+    "actual_appointments_asserted": 0,
+    "authority_edges_added": 0,
+    "identity_cases_decided": 0,
+    "aliases_approved": 0,
+    "current_law_certified": false,
+    "new_source_reads_claimed": 0,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "holds_released": []
+  },
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "source_basis": "Frozen local research only; no fresh retrieval or remote-edition archival claim. These are design examples, not a populated sidecar registry.",
+  "arrangements": [
+    {
+      "id": "design-arrangement-1",
+      "research_context_id": "ji-context-national-cabinet",
+      "label": "National Cabinet",
+      "arrangement_kind": "intergovernmental_forum",
+      "status": "illustrative_not_admitted",
+      "sovereign_jurisdiction_id": null,
+      "catalogue_body_id": null,
+      "canonical_entity_id": null,
+      "identity_status": "provisional",
+      "legal_identity_status": "not_assessed",
+      "source_context_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+        "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+        "pointer": "/contexts/0"
+      },
+      "participant_scope": {
+        "government_scope_ids": [
+          "AU",
+          "NSW",
+          "VIC",
+          "QLD",
+          "WA",
+          "SA",
+          "TAS",
+          "ACT",
+          "NT"
+        ],
+        "basis_kind": "analyst_mapping_of_office_classes",
+        "basis": "Analyst mapping of paragraph 1's first-minister office classes to their home jurisdictions; not a source-enumerated government list or individual membership edges",
+        "current_roster_claimed": false,
+        "government_identity_links": [],
+        "counting_unit": "source_edition_scope_assertion_not_seats",
+        "national_denominator": false
+      },
+      "evidence": [
+        {
+          "source_id": "ji-s01",
+          "origin_ref": {
+            "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+            "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+            "pointer": "/observations/0"
+          },
+          "locator": "Paragraph 1 (selected fragments); paragraphs 3, 5 and 8–11 (controls)",
+          "date_observations": [],
+          "source_updated_date": null,
+          "limits": "Mutable HTML; no edition date displayed. No automatic home-office duplication, legal-status or independent headcount inference."
+        },
+        {
+          "source_id": "ji-s02",
+          "origin_ref": {
+            "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+            "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+            "pointer": "/observations/1"
+          },
+          "locator": "Opening paragraphs",
+          "date_observations": [
+            {
+              "kind": "forum_establishment_event",
+              "value": "2020-03-13",
+              "precision": "day",
+              "subject": "National Cabinet",
+              "locator": "Opening establishment paragraph",
+              "role_validity_inferred": false
+            }
+          ],
+          "source_updated_date": null,
+          "limits": "Forum establishment is not individual role validity; Commonwealth website hosting is not whole-body Commonwealth jurisdiction."
+        }
+      ],
+      "rule_edition_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/source-universes.json",
+        "sha256": "a4f19b7c9a3e12f3dc280406725d97239446c893f0f155f5441fe4950172379a",
+        "pointer": "/universes/0"
+      },
+      "lifecycle_validity_inferred": false
+    },
+    {
+      "id": "design-arrangement-2",
+      "research_context_id": "ji-context-basin-council",
+      "label": "Murray–Darling Basin Ministerial Council",
+      "arrangement_kind": "intergovernmental_council",
+      "status": "illustrative_not_admitted",
+      "sovereign_jurisdiction_id": null,
+      "catalogue_body_id": null,
+      "canonical_entity_id": null,
+      "identity_status": "provisional",
+      "legal_identity_status": "not_assessed",
+      "source_context_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+        "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+        "pointer": "/contexts/1"
+      },
+      "participant_scope": {
+        "government_scope_ids": [
+          "AU",
+          "NSW",
+          "VIC",
+          "QLD",
+          "SA",
+          "ACT"
+        ],
+        "basis_kind": "source_enumerated_contracting_governments_in_dated_edition",
+        "basis": "Contracting government list in inspected 2025 compilation; not a current participation finding",
+        "current_roster_claimed": false,
+        "government_identity_links": [],
+        "counting_unit": "source_edition_scope_assertion_not_seats",
+        "national_denominator": false
+      },
+      "evidence": [
+        {
+          "source_id": "ji-s03",
+          "origin_ref": {
+            "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+            "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+            "pointer": "/observations/2"
+          },
+          "locator": "Compilation cover; Schedule 1 opening parties; clauses 8(1), 13(7); clauses 8(2)–(3), 13(3)–(5), 16(2), 17 and 29 as controls",
+          "date_observations": [
+            {
+              "kind": "legislation_compilation_date",
+              "value": "2025-07-01",
+              "precision": "day",
+              "subject": "Water Act 2007 compilation 34",
+              "locator": "Cover: Compilation date",
+              "role_validity_inferred": false
+            }
+          ],
+          "source_updated_date": null,
+          "limits": "Dated compilation, not a current-law certification or verification of any individual appointment. No ex-officio water-portfolio assumption, fixed seat count or powers graph."
+        },
+        {
+          "source_id": "ji-s08",
+          "origin_ref": {
+            "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+            "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+            "pointer": "/observations/7"
+          },
+          "locator": "Opening description; Creation Date; Last updated",
+          "date_observations": [
+            {
+              "kind": "directory_body_creation_claim",
+              "value": "1993-09-29",
+              "precision": "day",
+              "subject": "Directory Council context",
+              "locator": "Creation Date",
+              "role_validity_inferred": false
+            },
+            {
+              "kind": "source_updated",
+              "value": "2024-06-26",
+              "precision": "day",
+              "subject": "Directory page",
+              "locator": "Last updated",
+              "role_validity_inferred": false
+            }
+          ],
+          "source_updated_date": "2024-06-26",
+          "limits": "Directory's clause 8 establishment reference is retained against compilation clause 7 establishment / clause 8 membership. No historical continuity, ABN identity, hierarchy, exhaustive composition or office date inferred."
+        }
+      ],
+      "rule_edition_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/source-universes.json",
+        "sha256": "a4f19b7c9a3e12f3dc280406725d97239446c893f0f155f5441fe4950172379a",
+        "pointer": "/universes/1"
+      },
+      "lifecycle_validity_inferred": false
+    }
+  ],
+  "role_examples": [
+    {
+      "id": "design-role-1",
+      "decision_id": "JI1",
+      "source_label": "Prime Minister (Chair)",
+      "arrangement_ref": "design-arrangement-1",
+      "role_capacity_kind": "chair",
+      "record_layer": "role_class_observation",
+      "source_selection_unit": "one_selected_role_class_fragment",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+        "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+        "pointer": "/proposals/0"
+      },
+      "occurrence_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/source-universes.json",
+        "sha256": "a4f19b7c9a3e12f3dc280406725d97239446c893f0f155f5441fe4950172379a",
+        "pointer": "/occurrences/0"
+      },
+      "primary_source_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+        "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+        "pointer": "/observations/0"
+      },
+      "locator": "Paragraph 1: Prime Minister (Chair) fragment",
+      "underlying_office": {
+        "eligibility_expression": "Prime Minister of the Commonwealth, as an office class.",
+        "candidate_references": [],
+        "accepted_reference": null,
+        "resolution_status": "not_reviewed"
+      },
+      "selection_rule": {
+        "kind": "office_linked_rule",
+        "description": "The selected source describes the Prime Minister as chair. No separate chair office or current assignment is asserted.",
+        "depends_on_example": null,
+        "dependency_kind": null,
+        "actual_assignment_asserted": false,
+        "qualifying_assignment_evidence": []
+      },
+      "overlap": {
+        "may_overlap_other_capacity": true,
+        "chair_excluded_from_membership": false,
+        "independent_post_count": null,
+        "qualification": "The JI2 fragment excludes the Prime Minister text by selection, not by a legal nonmembership finding; the two fragments do not establish additive jobs."
+      },
+      "current_status": "not_assessed",
+      "valid_from": null,
+      "valid_to": null,
+      "numeric_capacity": null,
+      "catalogue_position_id": null,
+      "admission_status": "held",
+      "hold_id": "JI1",
+      "approval_actor": null,
+      "applied": false
+    },
+    {
+      "id": "design-role-2",
+      "decision_id": "JI2",
+      "source_label": "State Premiers and the Territory Chief Ministers",
+      "arrangement_ref": "design-arrangement-1",
+      "role_capacity_kind": "member",
+      "record_layer": "role_class_observation",
+      "source_selection_unit": "one_selected_role_class_fragment",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+        "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+        "pointer": "/proposals/1"
+      },
+      "occurrence_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/source-universes.json",
+        "sha256": "a4f19b7c9a3e12f3dc280406725d97239446c893f0f155f5441fe4950172379a",
+        "pointer": "/occurrences/1"
+      },
+      "primary_source_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+        "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+        "pointer": "/observations/0"
+      },
+      "locator": "Paragraph 1: state/territory first-minister fragment",
+      "underlying_office": {
+        "eligibility_expression": "State Premiers and Territory Chief Ministers as one plural source-class description.",
+        "candidate_references": [],
+        "accepted_reference": null,
+        "resolution_status": "not_reviewed"
+      },
+      "selection_rule": {
+        "kind": "office_class_participation_rule",
+        "description": "The selected source describes state and territory first-minister participation. The fragment is not a complete member roster and is not expanded into jurisdiction-specific offices.",
+        "depends_on_example": null,
+        "dependency_kind": null,
+        "actual_assignment_asserted": false,
+        "qualifying_assignment_evidence": []
+      },
+      "overlap": {
+        "may_overlap_other_capacity": true,
+        "chair_excluded_from_membership": false,
+        "independent_post_count": null,
+        "qualification": "The JI2 fragment excludes the Prime Minister text by selection, not by a legal nonmembership finding; the two fragments do not establish additive jobs."
+      },
+      "current_status": "not_assessed",
+      "valid_from": null,
+      "valid_to": null,
+      "numeric_capacity": null,
+      "catalogue_position_id": null,
+      "admission_status": "held",
+      "hold_id": "JI2",
+      "approval_actor": null,
+      "applied": false
+    },
+    {
+      "id": "design-role-3",
+      "decision_id": "JI3",
+      "source_label": "Chair of the Ministerial Council",
+      "arrangement_ref": "design-arrangement-2",
+      "role_capacity_kind": "chair",
+      "record_layer": "role_class_observation",
+      "source_selection_unit": "one_selected_role_class_fragment",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+        "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+        "pointer": "/proposals/2"
+      },
+      "occurrence_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/source-universes.json",
+        "sha256": "a4f19b7c9a3e12f3dc280406725d97239446c893f0f155f5441fe4950172379a",
+        "pointer": "/occurrences/2"
+      },
+      "primary_source_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+        "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+        "pointer": "/observations/2"
+      },
+      "locator": "Schedule 1 clause 13(7): chair fragment",
+      "underlying_office": {
+        "eligibility_expression": "The Commonwealth minister appointed under the clause 8 membership rule, not any presumed water-portfolio holder.",
+        "candidate_references": [],
+        "accepted_reference": null,
+        "resolution_status": "not_reviewed"
+      },
+      "selection_rule": {
+        "kind": "dependent_chair_rule",
+        "description": "The dated source assigns chairing to the Commonwealth minister appointed under clause 8. This depends on the membership appointment rule, not portfolio-title matching.",
+        "depends_on_example": "design-role-4",
+        "dependency_kind": "source_rule_dependency_not_actual_office_link",
+        "actual_assignment_asserted": false,
+        "qualifying_assignment_evidence": []
+      },
+      "overlap": {
+        "may_overlap_other_capacity": true,
+        "chair_excluded_from_membership": false,
+        "independent_post_count": null,
+        "qualification": "Chairing is attached to the appointed Commonwealth minister under the dated rule; no person or current membership relation is asserted."
+      },
+      "current_status": "not_assessed",
+      "valid_from": null,
+      "valid_to": null,
+      "numeric_capacity": null,
+      "catalogue_position_id": null,
+      "admission_status": "held",
+      "hold_id": "JI3",
+      "approval_actor": null,
+      "applied": false
+    },
+    {
+      "id": "design-role-4",
+      "decision_id": "JI4",
+      "source_label": "Minister of each of the Contracting Governments",
+      "arrangement_ref": "design-arrangement-2",
+      "role_capacity_kind": "member",
+      "record_layer": "role_class_observation",
+      "source_selection_unit": "one_selected_role_class_fragment",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/recommendations.json",
+        "sha256": "ba07c3d1da1edfdad83e7b43ee0fce045b9df8274a2989b033aed47fdf464263",
+        "pointer": "/proposals/3"
+      },
+      "occurrence_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/source-universes.json",
+        "sha256": "a4f19b7c9a3e12f3dc280406725d97239446c893f0f155f5441fe4950172379a",
+        "pointer": "/occurrences/3"
+      },
+      "primary_source_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/sources.json",
+        "sha256": "29cc7ce0d2cadd7d33c830640dfad75d3d90a6e92ccd1385aa509d23bd9be55c",
+        "pointer": "/observations/2"
+      },
+      "locator": "Schedule 1 clause 8(1): ministerial class fragment",
+      "underlying_office": {
+        "eligibility_expression": "A minister of each contracting government appointed in writing under the inspected clause 8(1).",
+        "candidate_references": [],
+        "accepted_reference": null,
+        "resolution_status": "not_reviewed"
+      },
+      "selection_rule": {
+        "kind": "written_government_appointment_rule",
+        "description": "The dated source requires governmental written appointment of a minister. A rule establishing that prerequisite does not prove any appointment occurred.",
+        "depends_on_example": null,
+        "dependency_kind": null,
+        "actual_assignment_asserted": false,
+        "qualifying_assignment_evidence": []
+      },
+      "overlap": {
+        "may_overlap_other_capacity": true,
+        "chair_excluded_from_membership": false,
+        "independent_post_count": null,
+        "qualification": "Chairing is attached to the appointed Commonwealth minister under the dated rule; no person or current membership relation is asserted."
+      },
+      "current_status": "not_assessed",
+      "valid_from": null,
+      "valid_to": null,
+      "numeric_capacity": null,
+      "catalogue_position_id": null,
+      "admission_status": "held",
+      "hold_id": "JI4",
+      "approval_actor": null,
+      "applied": false
+    }
+  ],
+  "actual_assignments": [],
+  "accepted_underlying_office_links": [],
+  "government_membership_edges": [],
+  "query_acceptance_examples": [
+    {
+      "id": "Q1",
+      "question": "Does National Cabinet create a second Prime Minister office?",
+      "expected": "No such inference. The example separates the home-office eligibility expression from chairing in the arrangement; no accepted office link or new position exists.",
+      "example_ids": [
+        "design-role-1"
+      ],
+      "counting_unit": "role-class observation",
+      "must_not_return": [
+        "new Prime Minister office",
+        "accepted gpo identity link"
+      ]
+    },
+    {
+      "id": "Q2",
+      "question": "Does the first-minister fragment establish eight occupied member posts?",
+      "expected": "No. It remains one plural class fragment. The participant-government scope is analyst-mapped, not a roster, headcount or fixed seat inventory.",
+      "example_ids": [
+        "design-role-2"
+      ],
+      "counting_unit": "selected source-class fragment",
+      "must_not_return": [
+        "8 new positions",
+        "complete current membership"
+      ]
+    },
+    {
+      "id": "Q3",
+      "question": "Is every water minister automatically a Basin Council member?",
+      "expected": "The inspected 2025 rule requires written governmental appointment. A portfolio title does not establish an appointment.",
+      "example_ids": [
+        "design-role-4"
+      ],
+      "counting_unit": "dated selection-rule description",
+      "must_not_return": [
+        "automatic membership by portfolio",
+        "verified current appointment"
+      ]
+    },
+    {
+      "id": "Q4",
+      "question": "Should the Basin chair be counted in addition to all members as another independently occupied post?",
+      "expected": "No additive inference. Chairing depends on the Commonwealth minister's appointment under the membership rule in the inspected edition.",
+      "example_ids": [
+        "design-role-3",
+        "design-role-4"
+      ],
+      "counting_unit": "overlapping role-class descriptions",
+      "must_not_return": [
+        "one extra independent post",
+        "chair categorically not a member"
+      ]
+    },
+    {
+      "id": "Q5",
+      "question": "Which government owns the whole joint arrangement?",
+      "expected": "Unresolved/not asserted by this model. Government participation, chairing, secretariat support and web hosting do not establish sovereign ownership.",
+      "example_ids": [
+        "design-role-1",
+        "design-role-3"
+      ],
+      "counting_unit": "source-scoped arrangement",
+      "must_not_return": [
+        "AU ownership inferred from chair",
+        "AUS is an office-bearing government"
+      ]
+    },
+    {
+      "id": "Q6",
+      "question": "What can we say is current today?",
+      "expected": "Current participation, actual appointments, office validity and current law are not certified. Return each frozen source edition and its limits, not a promoted current assertion.",
+      "example_ids": [
+        "design-role-1",
+        "design-role-2",
+        "design-role-3",
+        "design-role-4"
+      ],
+      "counting_unit": "dated source claim",
+      "must_not_return": [
+        "current-law certificate",
+        "current officeholder",
+        "automatic rule effectiveness"
+      ]
+    }
+  ],
+  "negative_acceptance_cases": [
+    {
+      "id": "N1",
+      "mutation": "Whole arrangement assigned to AU",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Chair, hosting and secretariat do not establish ownership.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N2",
+      "mutation": "AUS or a synthetic joint-government jurisdiction introduced",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Country scope is not an office-bearing government; no new jurisdiction is approved.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N3",
+      "mutation": "Participant scopes expanded into individual seats",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Government scope is not a roster, seat count or establishment.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N4",
+      "mutation": "JI2 exploded into eight new positions",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "One plural source fragment stays one role-class observation.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N5",
+      "mutation": "Chair creates a duplicate underlying office",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Home office and arrangement capacity are different layers.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N6",
+      "mutation": "Chair categorically excluded from membership",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Overlapping roles must not become additive or mutually exclusive.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N7",
+      "mutation": "Water portfolio establishes Basin membership",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Written-appointment rule and actual assignment evidence are separate.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N8",
+      "mutation": "Rule evidence treated as an actual appointment",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "A qualifying assignment must be independently evidenced and reviewed.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N9",
+      "mutation": "Invitation acting attendance or support treated as standing membership",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "These claim types must remain distinct; no detailed new rule is inferred.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N10",
+      "mutation": "Source dates or arrangement events copied into role validity",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Observation, edition, events and validity are separate.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N11",
+      "mutation": "Dated compilation presented as current law",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Currentness is outside the frozen edition's evidentiary scope.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N12",
+      "mutation": "Office linked by matching title alone",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "References remain unresolved pending claim-specific identity/evidence review.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N13",
+      "mutation": "Directory discrepancy or continuity silently resolved",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Preserve both source claims and the unresolved discrepancy.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N14",
+      "mutation": "Design approval releases JI1–JI4",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Hold release requires separate case/application approval.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N15",
+      "mutation": "Sidecar counts added to catalogue totals or coverage",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Different layers and units are non-additive; current matrix is unchanged.",
+      "prototype_requirement": true
+    },
+    {
+      "id": "N16",
+      "mutation": "Existing continuity queue or scope silently expanded",
+      "expected": "reject_or_preserve_unknown",
+      "reason": "Its approved target layers and purpose rules remain unchanged.",
+      "prototype_requirement": true
+    }
+  ],
+  "counts": {
+    "illustrative_arrangement_descriptions": 2,
+    "participant_scope_assertions": 2,
+    "held_role_class_examples": 4,
+    "selected_occurrences_reused": 4,
+    "actual_assignments": 0,
+    "accepted_office_links": 0,
+    "new_catalogue_records": 0,
+    "new_coverage_cells": 0,
+    "independently_occupied_posts": null
+  },
+  "gap_statuses": [
+    {
+      "id": "JI-G1",
+      "frozen_status": "model_review_required",
+      "closure_claimed": false,
+      "design_disposition": "design_proposed_not_approved_or_closed",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+        "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+        "pointer": "/gaps/0"
+      }
+    },
+    {
+      "id": "JI-G2",
+      "frozen_status": "unresolved",
+      "closure_claimed": false,
+      "design_disposition": "retained_outside_this_design_resolution",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+        "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+        "pointer": "/gaps/1"
+      }
+    },
+    {
+      "id": "JI-G3",
+      "frozen_status": "not_assessed",
+      "closure_claimed": false,
+      "design_disposition": "retained_outside_this_design_resolution",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+        "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+        "pointer": "/gaps/2"
+      }
+    },
+    {
+      "id": "JI-G4",
+      "frozen_status": "not_assessed",
+      "closure_claimed": false,
+      "design_disposition": "retained_outside_this_design_resolution",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+        "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+        "pointer": "/gaps/3"
+      }
+    },
+    {
+      "id": "JI-G5",
+      "frozen_status": "outside_selected_scope",
+      "closure_claimed": false,
+      "design_disposition": "retained_outside_this_design_resolution",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+        "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+        "pointer": "/gaps/4"
+      }
+    },
+    {
+      "id": "JI-G6",
+      "frozen_status": "not_surveyed",
+      "closure_claimed": false,
+      "design_disposition": "retained_outside_this_design_resolution",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+        "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+        "pointer": "/gaps/5"
+      }
+    },
+    {
+      "id": "JI-G7",
+      "frozen_status": "not_assessed",
+      "closure_claimed": false,
+      "design_disposition": "retained_outside_this_design_resolution",
+      "origin_ref": {
+        "path": "power-map/13-government-positions/joint-inquiry-review.2026-10-12/gaps.json",
+        "sha256": "c5c0f17e7027aacc3fa852ecc9d6d6168d0f88037c704f1fc8d6ea77f679bca2",
+        "pointer": "/gaps/6"
+      }
+    }
+  ]
+}

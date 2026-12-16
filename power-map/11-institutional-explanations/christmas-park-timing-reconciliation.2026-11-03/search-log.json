@@ -1,0 +1,31 @@
+{
+  "web_queries": [
+    "site:legislation.gov.au \"Legislative Instruments Act 2003\" \"2014\" \"12\"",
+    "site:legislation.gov.au \"F2014L00168\""
+  ],
+  "navigation": "Followed original instrument\u2019s s50 link; inspected Register versions, filtered before21 February2014, selected C29. Inspected C39 current series and EPBC C62 landing for2024.",
+  "technical_failures": [
+    {
+      "url": "https://www.legislation.gov.au/C2004A01224/2013-07-01/text",
+      "outcome": "Web reader unavailable; official UI confirmed edition and network-enabled curl succeeded."
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A00485/2023-12-15/text",
+      "outcome": "Web reader timed out; official UI confirmed edition and network-enabled curl succeeded."
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A01224/2013-07-01/2013-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "outcome": "Web reader unavailable; directly observed document URL downloaded successfully."
+    }
+  ],
+  "local_screen": "Reused registered-plan extraction screened for February, commencement, termination and expiry terms; located clause2.2, no additional controlling date identified in that bounded screen. Not an exhaustive direction/amendment search.",
+  "unperformed": [
+    "No exhaustive search for separate ministerial date direction, amendments, exemptions, deferral/continuation instruments or full historical tabling/disallowance record.",
+    "No department PDF retry, denied-source request, outreach or implementation research."
+  ],
+  "prior_denied_sources_requested": false,
+  "failed_department_downloads_repeated": false,
+  "new_denied_actions": [],
+  "pending_or_uncertain_writes": false,
+  "outreach_upload_publication": false
+}

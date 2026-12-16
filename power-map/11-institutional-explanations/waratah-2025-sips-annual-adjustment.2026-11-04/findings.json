@@ -1,0 +1,109 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11",
+    "25",
+    "26.3"
+  ],
+  "bounded_question": "Does a separate original public annual-adjustment record establish a regulatory exercise, and which parameters remain distinct from operating events or cash?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/waratah-original-aer-sips-determination.2026-11-04/findings.json",
+    "sha256": "e2f3fc763e2a912a848bd13de8df4763a7f4431c5864080b69cc6f09ae3f5dc6"
+  },
+  "rows": [
+    {
+      "id": "WA1",
+      "finding": "AER records Transgrid\u2019s submission on 28 March 2025 and acceptance on 12 May 2025.",
+      "anchor_ids": [
+        "decision-period",
+        "acceptance-date"
+      ],
+      "qualification": "Submission, displayed period/start metadata and decision date are separate events. Current register status does not prove unchanged current contractual terms or historical publication timestamps.",
+      "claim_type": "dated_regulatory_decision_account"
+    },
+    {
+      "id": "WA2",
+      "finding": "AER states the delay trigger occurred, the proposed calculation was accurate and compliant with its guideline/contracts, and it reduced the amount payable.",
+      "anchor_ids": [
+        "decision-exercise"
+      ],
+      "qualification": "Accept the regulator\u2019s own published assessment as such, not an independent legal/prerequisite or operational-performance audit. An amount payable is not an actual cash payment.",
+      "claim_type": "regulator_reported_adjustment_exercise"
+    },
+    {
+      "id": "WA3",
+      "finding": "AER withheld the revised payment schedule and intended later aggregated publication.",
+      "anchor_ids": [
+        "decision-exercise"
+      ],
+      "qualification": "No exact reduction, confidential dates, individual quarterly amount, actual receipt or later publication inferred. Public redactions remain intact.",
+      "claim_type": "publication_and_quantification_limit"
+    },
+    {
+      "id": "WA4",
+      "finding": "Transgrid\u2019s proposal used 28 March as both milestone dates for adjustment calculations because estimates could change; it reports agreement with AER staff.",
+      "anchor_ids": [
+        "parameter-date",
+        "proposal-identity"
+      ],
+      "qualification": "This is the applicant\u2019s methodological account, not actual interim/commercial operation on that date or a separate independently verified staff approval record. The original first-delay date and milestone estimates are redacted.",
+      "claim_type": "proposal_parameter_not_operating_event"
+    },
+    {
+      "id": "WA5",
+      "finding": "Keep the 2025 Adjustment event 11 label separate from the selected 2022 determination\u2019s section 7.4.1 list item 2 for delay.",
+      "anchor_ids": [
+        "inherited-numbering"
+      ],
+      "qualification": "Numbering appears in different document contexts. Original Appendix D was not fully reviewed; no automatic identifier crosswalk, legal inconsistency or erroneous decision is concluded. Preserve labels and the mapping gap.",
+      "claim_type": "unresolved_identifier_context"
+    },
+    {
+      "id": "WA6",
+      "finding": "The reviewed evidence does not establish executed financing, legal ownership/control, actual payments, operational compliance or customer/causal outcomes.",
+      "anchor_ids": [
+        "decision-exercise",
+        "proposal-limits"
+      ],
+      "qualification": "Published regulator decision, applicant calculations, contract references, signed instruments, settlement and measured performance have distinct evidence requirements. A referenced contract is not an inspected contract; unread attachments remain unread.",
+      "claim_type": "evidence_coverage_limit"
+    },
+    {
+      "id": "WA7",
+      "finding": "Recommendation: record this as a dated public regulator adjustment decision, with separate applicant parameters and unresolved cash/performance links.",
+      "anchor_ids": [
+        "acceptance-date",
+        "decision-exercise",
+        "parameter-date"
+      ],
+      "qualification": "Assistant modelling recommendation under mode 2, not ontology/schema adoption or canonical application. Preserve prior original-Gazette, redaction, authority, finance and performance gaps; integrate and stop.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "proposal_submission_date": "2025-03-28",
+    "AER_recorded_acceptance_date": "2025-05-12",
+    "applicant_calculation_milestone_date": "2025-03-28",
+    "calculation_date_is_verified_operating_date": false,
+    "regulator_public_decision_read": true,
+    "separate_signed_decision_read": false,
+    "updated_schedule_published_on_reviewed_decision_page": false,
+    "original_Gazette_requested_or_read": false,
+    "public_redactions_preserved": true,
+    "numbering_crosswalk_verified": false
+  },
+  "stage_boundaries": {
+    "historical_law_or_actual_delegation_verified": false,
+    "financing_execution_or_cash_disbursement_verified": false,
+    "ownership_or_control_verified": false,
+    "exact_reduction_or_actual_payment_verified": false,
+    "actual_milestone_day_or_dispatch_compliance_verified": false,
+    "causal_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

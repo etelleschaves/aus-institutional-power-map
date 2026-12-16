@@ -1,0 +1,9 @@
+# BI-631: independent ACMA release check
+
+The [distinct release](https://www.acma.gov.au/articles/2022-12/abc-four-corners-breaches-code-practice) was independently linked by the captured ABC replay page and previously recorded as unrequested. It is an article, not an alternate route to the stopped ACMA PDF or investigation index. The exact-target precheck and provenance are in [sources](sources.json).
+
+One web request returned **HTTP503 Service Unavailable**. The target was stopped. No direct recapture, alternate route or linked-document request followed. This is a technical availability failure; no explicit403, robots or authentication denial was reported, and its cause is unknown. No release text, source bytes, headers, extraction or visual evidence was obtained. The recorded timestamp describes saving the local account, not an invented retrieval time.
+
+The single [accepted outcome](findings.json) is process-only, recorded by the assistant under delegated mode2 with no individual user or independent review. It adds no substantive institutional finding. The release cannot establish a requested action, formal recommendation or completed correction without its contents. [Coverage](coverage.json) preserves the earlier2.2/5.1 breaches and no-breach findings on2.1/4.1/4.5/5.2/5.3/5.8. In particular, impartiality remains no-breach; ABC’s announced response and current disclosure links remain distinct from corrective implementation.
+
+[Decisions](decisions.json), [search log](search-log.json), [anchors and prior references](anchors.json) and [verification](verification.json) retain all11holds and seven unsatisfied NSW gates. The scoped baseline is1,746files; this is not a full workspace/live database audit. No canonical/catalogue/schema/queue changes. [Next step](next-step.json) is handover integration; stop unchanged source research pending a new legitimate lead or materially changed access basis. No crucial user decision is required now.

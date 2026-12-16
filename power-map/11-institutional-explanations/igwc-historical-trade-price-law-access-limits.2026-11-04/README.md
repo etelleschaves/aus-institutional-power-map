@@ -1,0 +1,13 @@
+# IGWC historical trade-price law: verification blocked
+
+The bounded verification reached a major source-access roadblock. [Four findings](findings.json) and [five failure locators](anchors.json) record limits and process decisions only; **no substantive legal conclusion is accepted**.
+
+Original requests to the [Water Act series](https://www.legislation.gov.au/series/c2007a00137), [Basin Plan series](https://www.legislation.gov.au/Series/F2012L02240) and [as-made amending Act](https://www.legislation.gov.au/C2023A00111/asmade/text) returned tool 400 timeout errors. The [historical Water Act compilation](https://www.legislation.gov.au/C2021C00539) and [historical Basin Plan compilation](https://www.legislation.gov.au/F2021C01067) were inaccessible through the tool. These responses do not authenticate an origin HTTP status, an edition interval or a legislative body. Each target was attempted once and stopped. No alternate date,case,format,volume,host,cache,archive,mirror or copy recovery.
+
+The nine discovery queries suggested candidate compilations and amendments, but search snippets and index extracts were not accepted as original legal verification after the explicit requests failed. Historical provisions, complete 2021/22 coverage, relevant enactment and amendment commencement remain unverified. A Bill, explanatory memorandum, later compilation or publication date does not close that gap. No network request followed the failures.
+
+[Sources](sources.json) and the [search log](search-log.json) record nine queries/four calls and five exact-preflighted failed requests: three tool 400timeouts and two tool-inaccessible responses. Zero original bodies read; no new HTTP403/access-denial claim, source bytes, visual request, private water account or external action. The frozen investigation remains a qualified sample finding, not market-wide compliance, data accuracy or implemented reform.
+
+[Assistant dispositions](decisions.json) use mode 2 for source/process limitations, not substantive legal findings or individual user/independent review. [Controls](process.json) preserve all 11 holds and seven NSW gates. [Verification](verification.json) checks 3,926 scoped files and 1,106 predecessor links, reproducing the safe predecessor without excluded RSL artifact/validator access. These are scoped hashes/links, not whole-workspace/live-database or independent legal assurance.
+
+[Next step](next-step.json): stop this chain and report the major roadblock. All 116 stops,four aliases,three unavailable-visual records and inherited gaps/restrictions remain. No catalogue/canonical/schema/queue/hold changes,adoptedpolicy,additionaltask orpendingaction. A discretionary legal inference cannot resolve missing original-source access.

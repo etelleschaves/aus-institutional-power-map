@@ -1,0 +1,111 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "Bonza air operator certificate suspension cancellation 2024",
+      "domains": [
+        "casa.gov.au"
+      ]
+    },
+    {
+      "q": "site:casa.gov.au Bonza air operator certificate January 2023"
+    },
+    {
+      "q": "site:casa.gov.au Bonza 2024 suspended"
+    },
+    {
+      "q": "Kmax Leader banned twelve months",
+      "domains": [
+        "amsa.gov.au"
+      ]
+    },
+    {
+      "q": "Kmax Leader refusal access February 2024",
+      "domains": [
+        "amsa.gov.au"
+      ]
+    },
+    {
+      "q": "\"Universal Shipping Alliance\" \"KMAX\"",
+      "domains": [
+        "courts.qld.gov.au",
+        "queenslandjudgments.com.au"
+      ]
+    },
+    {
+      "q": "\"Universal Shipping Alliance\" \"KMAX\"",
+      "domains": [
+        "cdpp.gov.au"
+      ]
+    }
+  ],
+  "query_calls": 4,
+  "unique_opened_primary_targets": 3,
+  "guarded_source_operations": 3,
+  "substantive_agency_records_read": 2,
+  "original_court_judgments_read": 0,
+  "failed_source_requests": [
+    {
+      "url": "https://www.amsa.gov.au/vessels-operators/port-state-control/refusal-access-list-and-letters-warning-list",
+      "attempts": 1,
+      "failure": "Failed to fetch: (403) Forbidden.",
+      "outcome": "HTTP403_denied_stopped_without_retry"
+    }
+  ],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 1,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nopsema-barossa-historical-framework-limits.2026-11-04/next-step.json",
+      "sha256": "0b1ebcc7abd426e41c8f2718f4d8c5497007cc0806607bbb7330b6c04b683584"
+    },
+    "stops_checked": 78,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open independently published official KMAX Leader enforcement account or refusal-of-access list",
+        "url": "https://media.amsa.gov.au/media-release/liberian-bulk-carrier-banned-australian-ports",
+        "preflight_passed": true,
+        "stops_at_preflight": 78
+      },
+      {
+        "operation": "open independently published official KMAX Leader enforcement account or refusal-of-access list",
+        "url": "https://www.amsa.gov.au/vessels-operators/port-state-control/refusal-access-list-and-letters-warning-list",
+        "preflight_passed": true,
+        "stops_at_preflight": 78
+      },
+      {
+        "operation": "open independently published official KMAX Leader enforcement account or refusal-of-access list",
+        "url": "https://media.amsa.gov.au/media-release/thousands-dollars-fines-shipping-company-not-complying-amsa-safety-direction",
+        "preflight_passed": true,
+        "stops_at_preflight": 78
+      }
+    ],
+    "new_failures": [
+      "https://www.amsa.gov.au/vessels-operators/port-state-control/refusal-access-list-and-letters-warning-list"
+    ]
+  },
+  "coverage": "Sevenquerystrings/fourcalls. Firstthree were CASA/Bonzafeasibility only and did not establish specificenforcementrecord; noCASAsourceopened orcasefinding. TwoAMSAqueries locatedthis distinctcase. ThreeexplicitAMSAopens yieldedtworeleases andone403list. TwotargetedCourt/CDPPqueries thenreturnednoresults; coverageincomplete andnoabsenceinference.",
+  "not_opened": [
+    "All78 inherited stops, twoaliases, ABCBdomain, Barossacompilation/eSafetyappeal/BOSE and deniedACCCregister; restrictedannexures/privatecasefiles untouched.",
+    "DeniedAMSAaccesslist not recovered through Safelinks, alternateURL/format/browser/cache/archive or othercopy. Searchmetadata not substitute forbody.",
+    "Originaldirections/service/refusalinstrument, historicNavigationAct/delegation, sealedcourtorders/casefile/appealstay, bankreceipts and portlogs not obtained.",
+    "CASAannualreport/homepage searchleads, AM S Amediaindex/updatepage/images and allcontact/subscription/outreach/upload/publication routes not opened.",
+    "No sourcebytes/download/extraction/visualreview or excludedRSLartifact/validator."
+  ],
+  "result": "Eightqualifieddirection/access/penalty/identity/sourcegap findings. One newHTTP403stop makes79; no retry or bypass. Actualinstrument/judgment/payment/performance unresolved."
+}

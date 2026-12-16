@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="{{CSP}}">
+  <title>Decision Case Workbench · MAW-AUS</title>
+  <style>{{STYLE}}</style>
+</head>
+<body>
+  <div class="screen-app">
+    <a class="skip" href="#case-content">Skip to the case</a>
+    <header class="masthead"><a class="brand" href="../institutional-profiles/index.html">MAW–AUS <span>Institutional research</span></a><span class="offline">Offline · read-only · local research</span></header>
+    <main>
+      <div class="toolbar"><div class="case-picker"><label for="case-select">Decision case</label><select id="case-select"><option value="yfys-2021">2021 superannuation performance test</option><option value="ndis-therapy-2024">2024 NDIS therapy pricing</option></select></div><div class="print-action"><button type="button" id="print-button" class="primary" aria-describedby="print-scope-note">Print full case and evidence appendix</button><p id="print-scope-note" class="small">Prints all records for the selected case, regardless of timeline filters or inspector selection. This is not a short summary.</p></div></div>
+      <p id="case-status" class="small" role="status" aria-live="polite"></p>
+      <p id="selection-error" class="notice" role="alert" hidden></p>
+      <div id="case-content" tabindex="-1" hidden>
+        <section class="intro"><div><p class="eyebrow">Decision Case Workbench / local reader 0.1.0</p><h1 id="case-title"></h1><p class="lede" id="case-subject"></p></div><div class="scope-stamp"><span>Decision window</span><strong id="case-window"></strong><p id="case-asof"></p><a href="#scope">Read the scope and exclusions</a></div></section>
+        <p class="notice">This is a bounded explanation, not a finding of influence. Requests, recommendations, enacted rules, announcements and reported actions remain different kinds of evidence. Missing evidence remains visible.</p>
+        <nav class="section-nav" aria-label="Case sections"><a href="#questions-section">Six questions</a><a href="#timeline-section">Timeline</a><a href="#comparisons-section">Requests and outcomes</a><a href="#actors-section">Actors and mechanisms</a><a href="#evidence-section">Sources and gaps</a></nav>
+        <div class="workspace">
+          <div class="case-sections">
+            <section id="questions-section" class="panel"><p class="eyebrow">01 / Explanation</p><h2>Six questions, bounded answers</h2><p class="section-note">“Supported” applies to the stated scope, not to completeness or canonical approval.</p><div id="questions" class="question-grid"></div></section>
+            <section id="timeline-section" class="panel"><p class="eyebrow">02 / Sequence without causal inference</p><h2>Dates and stages</h2><p class="section-note">A document date is not a receipt date. A deadline or publication date is not an action date. Partial dates are not exact positions on a time scale; undated records stay in the case.</p><div class="filter-row"><label for="timeline-kind">Record kind</label><select id="timeline-kind"><option value="all">All record kinds</option></select><p id="timeline-status" class="small" role="status" aria-live="polite"></p></div><div id="timeline"></div></section>
+            <section id="comparisons-section" class="panel"><p class="eyebrow">03 / Component requests</p><h2>Requests and documented outcomes</h2><p class="section-note">Comparisons are analyst interpretations. A matching or different outcome is not an individual government response, a universal rejection or proof of causation.</p><div id="comparisons"></div></section>
+            <section id="actors-section" class="panel"><p class="eyebrow">04 / Distinct institutional roles</p><h2>Actors and mechanisms</h2><p class="section-note">Names are case-local source labels unless an existing canonical reference is explicitly shown. An organisation, its body, its office and an unnamed collective are not interchangeable.</p><div id="actors-list" class="actor-grid"></div><h3 class="subheading">Institutional mechanisms</h3><div id="mechanisms-list"></div></section>
+            <section id="evidence-section" class="panel"><p class="eyebrow">05 / Inspect the basis</p><h2>Evidence and unresolved gaps</h2><h3>Sources</h3><div id="sources-list" class="source-list"></div><h3 class="subheading">Open research gaps</h3><div id="gaps-list"></div><h3 class="subheading">All records</h3><p class="small">Every record remains available here, regardless of the timeline filter.</p><div id="records-list" class="record-index"></div></section>
+            <section id="scope" class="panel"><p class="eyebrow">06 / Research boundaries</p><h2>Scope and provenance</h2><div id="scope-content"></div><p class="notice">No canonical or staging writes, identity merges, external enquiries or new source archives. MCP deployment remains paused. Independent human coding and Phase 4 exit remain open.</p><p><a href="README.md">Reader guide</a> · <a href="../../11-institutional-explanations/case-format.2026-10-05/README.md">Shared format and research limits</a></p></section>
+          </div>
+          <aside id="inspector" class="inspector" data-inspector-type="empty" aria-labelledby="inspector-title"><div class="inspector-tools"><span class="eyebrow">Evidence inspector</span><div><button type="button" id="inspector-back" hidden>Back</button><button type="button" id="inspector-clear" disabled>Return to reading</button></div></div><h2 id="inspector-title" tabindex="-1">Choose something to inspect</h2><div id="inspector-body"><p>Choose a record, source, actor or gap. Its exact evidence, dates and limits will appear here.</p></div></aside>
+        </div>
+      </div>
+    </main>
+    <footer><span>MAW–AUS · Decision Case Workbench 0.1.0</span><span>Historical research, not current legal or service-access advice.</span></footer>
+    <noscript>JavaScript is needed for this offline reader. Read the source briefs in power-map/11-institutional-explanations/evidence-sprint.2026-10-05 instead.</noscript>
+  </div>
+  <article id="print-brief" aria-label="Complete selected case brief"></article>
+  <script type="application/json" id="case-data">{{DATA}}</script>
+  <script>{{CORE}}</script>
+  <script>{{UI}}</script>
+</body>
+</html>

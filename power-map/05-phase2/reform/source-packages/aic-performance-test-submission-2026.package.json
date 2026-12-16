@@ -1,0 +1,240 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "aic-performance-test-submission-2026",
+  "title": "Submission: Consultation on Strengthening the Superannuation Performance Test",
+  "catalog_source_id": "src-aic-performance-test-submission-2026",
+  "canonical_url": "https://investmentcouncil.com.au/Common/Uploaded%20files/Smart%20Suite/Smart%20Library/50d15502-515f-4fab-9a1d-608fe6f44a96/Strengthening%20the%20Superannuation%20Performance%20Test%20-%20June%202026.pdf",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-19",
+  "expected_sha256": "3db157900c0a0c60aea7cc675750632de14d1a485be61e8557709732aabc0c51",
+  "records": [
+    {
+      "source_external_key": "organisation:aic",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, institutional identification",
+        "required_terms": [
+          "Australian Investment Council",
+          "national peak body for private capital investment"
+        ],
+        "paraphrase": "The submission identifies Australian Investment Council as its institutional author."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": [
+          "industry_peak_body"
+        ],
+        "canonical_name": "Australian Investment Council",
+        "aliases": [
+          {
+            "name": "AIC",
+            "alias_type": "acronym",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://investmentcouncil.com.au",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "tags": [
+          "CAP",
+          "CONS",
+          "INFO"
+        ],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:aic:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, title and opening",
+        "required_terms": [
+          "Strengthening the superannuation performance test consultation",
+          "welcomes the opportunity"
+        ],
+        "paraphrase": "Australian Investment Council identifies the document as a response to the Treasury consultation."
+      },
+      "payload": {
+        "event_id": "evt-e1974b35c38e58ddb20c47519b77fb42",
+        "event_type": "submission_made",
+        "name": "Australian Investment Council submission on the 2026 performance-test consultation",
+        "description": "Public institutional submission responding to Treasury's 2026 performance-test options.",
+        "event_date": "2026-06-19",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "consultation",
+        "participant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://investmentcouncil.com.au",
+            "role": "submitter"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {
+          "document_sha256": "3db157900c0a0c60aea7cc675750632de14d1a485be61e8557709732aabc0c51"
+        }
+      }
+    },
+    {
+      "source_external_key": "relationship:aic:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, title and opening",
+        "required_terms": [
+          "Strengthening the superannuation performance test consultation",
+          "welcomes the opportunity"
+        ],
+        "paraphrase": "Australian Investment Council declares that the document responds to the Treasury consultation."
+      },
+      "payload": {
+        "subject_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://investmentcouncil.com.au"
+          }
+        ],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": [
+          "CONSULTATIVE"
+        ],
+        "decision_stages": [
+          "consultation"
+        ],
+        "qualifiers": {
+          "document": "public submission"
+        },
+        "basis_event_ids": [
+          "evt-e1974b35c38e58ddb20c47519b77fb42"
+        ]
+      }
+    },
+    {
+      "source_external_key": "claim:aic:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 3,
+        "locator": "PDF p. 3, executive summary and recommendations",
+        "required_terms": [
+          "held the broadest support",
+          "workable alternative to listed passive indices"
+        ],
+        "paraphrase": "The Council reports broad support for a carefully designed Option 1.1 CPI+X benchmark."
+      },
+      "payload": {
+        "claim_id": "clm-ee8e9e1dc2765bc4bd854cf556d3d3ad",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://investmentcouncil.com.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-e1974b35c38e58ddb20c47519b77fb42",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Prefer Option 1.1, a CPI+X emerging covered asset class, subject to careful calibration and design.",
+        "reasons": [
+          "Broadest consulted-member support",
+          "Potential to unlock PEVC investment",
+          "Lower implementation risk than the alternatives considered"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:aic:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 4,
+        "locator": "PDF p. 4, Option 2 discussion",
+        "required_terms": [
+          "Only one PEVC superannuation portfolio manager",
+          "the majority felt it would be a big change"
+        ],
+        "paraphrase": "The Council records predominantly negative member feedback on the proposed SRP approach."
+      },
+      "payload": {
+        "claim_id": "clm-446bb03da72b5075b492bf78a66f6e4e",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://investmentcouncil.com.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-e1974b35c38e58ddb20c47519b77fb42",
+        "claim_kind": "position",
+        "stance": "opposes",
+        "statement": "Do not prefer the proposed SRP option; most consulted members expected major complexity and cost for limited benefit.",
+        "reasons": [
+          "Large implementation change",
+          "Possible additional benchmark hugging",
+          "Costs and risks ultimately borne by members"
+        ],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

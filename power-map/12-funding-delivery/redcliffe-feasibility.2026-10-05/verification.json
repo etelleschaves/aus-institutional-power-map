@@ -1,0 +1,59 @@
+{
+  "recorded_on": "2026-10-05",
+  "package_status": "feasibility_complete_with_limits",
+  "automated_validation": {
+    "command": "power-map/system/.venv/bin/python -B power-map/12-funding-delivery/redcliffe-feasibility.2026-10-05/verify.py",
+    "result": "pass",
+    "source_references": 19,
+    "findings": 11,
+    "gaps": 10,
+    "institutional_questions": 6,
+    "negative_guards": 10,
+    "protected_predecessor_files": 6,
+    "local_links_checked": 5,
+    "scope": "Structure, references, date and amount guards, controls and selected predecessor hashes; not source truth or a database audit",
+    "development_correction": "The first run caught a transcription error in one baseline hash. It was corrected against the original read-only hash output; the predecessor file itself was unchanged."
+  },
+  "source_inspection": {
+    "html_and_selected_pdf_text_read": true,
+    "all_documents_read_in_full": false,
+    "pdf_visual_verification_completed": false,
+    "pdf_visual_limit": "Web screenshot calls returned no inspectable image. A temporary in-app PDF tab displayed a blank viewport and was closed.",
+    "bilateral_instrument_substantively_read": false,
+    "search_snippets_used_as_substantive_proof": false,
+    "source_bytes_retained_in_workspace": 0,
+    "external_contacts_made": false
+  },
+  "review": {
+    "research_subtasks": ["Separate assistant funding feasibility review", "Separate assistant delivery and participation review"],
+    "package_review_status": "reviewed_with_two_minor_provenance_corrections_applied",
+    "package_reviewer": "Separate assistant big_picture_research",
+    "package_review_scope": "Local artifacts and read-only checker; no independent re-verification of external sources",
+    "package_review_result": "No blocking scope or interpretation issue; suitable as bounded reference-only feasibility package",
+    "corrections_applied": [
+      "Removed untested byte-inequivalence assertion for the alternate award publication",
+      "Changed unopened tender aggregator to discovery date with null access date and added a negative guard"
+    ],
+    "post_correction_validation": "Root reran all checks successfully with ten negative guards; reviewer had inspected the preceding nine-guard version",
+    "independent_human_review": false,
+    "blind_double_coding": false,
+    "p_signoff": false,
+    "phase_4_exit": false
+  },
+  "artifact_quality": {
+    "markdown_read_back": true,
+    "rendered_layout_certified": false,
+    "writing_method": "Separate source-supported findings, proposed scope, interpretation limits and next actions; use the existing local Markdown research format.",
+    "pdf_review_method": "Attempt visual source-table inspection; preserve the failure rather than certifying extracted text as visually checked."
+  },
+  "changes": {
+    "new_research_area": "power-map/12-funding-delivery",
+    "canonical_changes": false,
+    "staging_changes": false,
+    "ontology_changes": false,
+    "application_changes": false,
+    "source_hold_releases": false,
+    "mcp_activation": false,
+    "publication": false
+  }
+}

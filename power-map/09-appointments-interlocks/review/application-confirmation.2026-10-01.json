@@ -1,0 +1,34 @@
+{
+  "version": "0.1.0",
+  "status": "exact_application_confirmation_received",
+  "recorded_at": "2026-10-01T20:34:31Z",
+  "authorization_origin": "explicit_user_exact_hash_confirmation",
+  "authorization_source": "Conversation user message following the approved-successor confirmation request",
+  "user_instruction": "APPLY man-8df9e805ba6759c88eba0bf05fdf35a4 c16d4adada417d9008f667c6e3baecbd77f32196a8feec04624cd3ae7c54a281",
+  "manifest_id": "man-8df9e805ba6759c88eba0bf05fdf35a4",
+  "manifest_sha256": "c16d4adada417d9008f667c6e3baecbd77f32196a8feec04624cd3ae7c54a281",
+  "approved_manifest_path": "power-map/09-appointments-interlocks/review/outputs/appointments-approval.2026-10-01/appointments-application-manifest.approved.json",
+  "reviewer_codename": "P",
+  "approval_and_agent_review_are_separate": true,
+  "independent_human_review_asserted": false,
+  "scope": {
+    "canonical_apply": true,
+    "receipt_migration_if_missing": "0007_canonical_manifest_receipts in the same transaction",
+    "person_creates": 33,
+    "body_creates": 5,
+    "appointment_events": 36,
+    "memberships": 36,
+    "resolved_source_queue_pairs": 113,
+    "held_source_queue_pairs_preserved": 18,
+    "held_appointments_preserved": 6
+  },
+  "not_authorized": {
+    "release_held_items": true,
+    "edit_locked_artifacts": true,
+    "projection_refresh": true,
+    "mcp_deploy": true,
+    "http_deploy": true,
+    "site_deploy": true
+  },
+  "notes": "recorded_at is local processing time, not the transport timestamp. This records authority, not a claim of successful application; the committed database receipt and post-application verification establish the outcome."
+}

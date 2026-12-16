@@ -1,0 +1,79 @@
+{
+  "scope": "In-memory field-contract checks; no complete canonical candidates, legal truth or admissibility claim. Valid APPOINTS token and open qualifiers do not establish semantic fitness.",
+  "probes": [
+    {
+      "probe": "catalogue_null_capacity",
+      "expected_schema_valid": true,
+      "actual_schema_valid": true,
+      "passed": true
+    },
+    {
+      "probe": "catalogue_capacity_text",
+      "expected_schema_valid": false,
+      "actual_schema_valid": false,
+      "passed": true
+    },
+    {
+      "probe": "catalogue_office_form",
+      "expected_schema_valid": true,
+      "actual_schema_valid": true,
+      "passed": true
+    },
+    {
+      "probe": "catalogue_capacity_form",
+      "expected_schema_valid": false,
+      "actual_schema_valid": false,
+      "passed": true
+    },
+    {
+      "probe": "entity_null_start",
+      "expected_schema_valid": true,
+      "actual_schema_valid": true,
+      "passed": true
+    },
+    {
+      "probe": "relationship_null_start",
+      "expected_schema_valid": true,
+      "actual_schema_valid": true,
+      "passed": true
+    },
+    {
+      "probe": "unreviewed_hypothesis_state",
+      "expected_schema_valid": true,
+      "actual_schema_valid": true,
+      "passed": true
+    },
+    {
+      "probe": "accepted_hypothesis_state",
+      "expected_schema_valid": false,
+      "actual_schema_valid": false,
+      "passed": true
+    },
+    {
+      "probe": "nonexistent_capacity_predicate",
+      "expected_schema_valid": false,
+      "actual_schema_valid": false,
+      "passed": true
+    },
+    {
+      "probe": "existing_appoints_token",
+      "expected_schema_valid": true,
+      "actual_schema_valid": true,
+      "passed": true
+    },
+    {
+      "probe": "open_qualifiers",
+      "expected_schema_valid": true,
+      "actual_schema_valid": true,
+      "passed": true
+    }
+  ],
+  "entity_types": 9,
+  "predicates": 34,
+  "office_to_office_predicates": [
+    "APPOINTS",
+    "REVIEWS_DECISION_OF",
+    "SUCCEEDS"
+  ],
+  "ok": true
+}

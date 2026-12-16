@@ -1,0 +1,129 @@
+{
+  "research_only": true,
+  "original_agenda_section": "13",
+  "bounded_question": "How do publicIPPcount/value/supplier and reporting-period conventions qualify the2024-25award totals?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/supply-nation-verification-ipp-transition-procurement.2026-11-04/findings.json",
+    "sha256": "327d6bd1faa6dcb90ff4982716f8116b7cbf642a9a3dafb493bcfab9643c51ad"
+  },
+  "rows": [
+    {
+      "id": "IM1",
+      "finding": "The page distinguishes 13,144 new contracts from 15,676 counted against targets for 2024\u201325.",
+      "anchor_ids": [
+        "headline-table",
+        "exact-result"
+      ],
+      "qualification": "Multiyear inclusion is documented;no exact record-level bridge or assertion all difference is multiyear. Rounded headlinevalue not automatically assigned the exacttable cohort.",
+      "claim_type": "distinct_contract_measures"
+    },
+    {
+      "id": "IM2",
+      "finding": "The unique-business series is described by ABN,not contract count.",
+      "anchor_ids": [
+        "suppliers"
+      ],
+      "qualification": "Over1,200is a rounded headline;chartvalues,deduplication and legal-group/person/owner counts not verified.",
+      "claim_type": "supplier_unit_limit"
+    },
+    {
+      "id": "IM3",
+      "finding": "Both dated policies distinguish multiyear annual-volume counting in revenue years from total-value counting at execution,with increases in variation years.",
+      "anchor_ids": [
+        "old-rules",
+        "new-rules"
+      ],
+      "qualification": "Published counting rules,not actual yearly cash receipts or a complete verified historical amendment chain.",
+      "claim_type": "dated_counting_rules"
+    },
+    {
+      "id": "IM4",
+      "finding": "IPPRS combines registry-matched AusTender data and eligible manual reports;direct/subcontract/panel procurement can count.",
+      "anchor_ids": [
+        "old-rules",
+        "reporting-sources",
+        "new-rules"
+      ],
+      "qualification": "Not anAusTender-onlyuniverse or independently checked completeness/doublecounting;no private system accessed.",
+      "claim_type": "data_coverage_limit"
+    },
+    {
+      "id": "IM5",
+      "finding": "Target denominators use prior-three-year eligible procurement averages and exclusions.",
+      "anchor_ids": [
+        "old-rules",
+        "new-rules"
+      ],
+      "qualification": "A target is not an unfiltered same-year share of all spending.2024-25value2.25%is distinct from later2025-26reform3%;no retrospective substitution.",
+      "claim_type": "target_denominator_and_period"
+    },
+    {
+      "id": "IM6",
+      "finding": "The 2025\u201326 report gives 100% target-b achievement using 2024\u201325 data and a portfolio yes/no assessment.",
+      "anchor_ids": [
+        "report-year-lag",
+        "exact-result"
+      ],
+      "qualification": "Not100%ofcontracts/spend,not necessarily2025-26awards,and not an independently established policy effect.",
+      "claim_type": "reporting_lag_and_measure_scope"
+    },
+    {
+      "id": "IM7",
+      "finding": "The report describes portfolio Secretary certification, NIAA assurance and residual reporting variability.",
+      "anchor_ids": [
+        "assurance"
+      ],
+      "qualification": "Agency-account assurance,not independent audit of every contract;variation/publication timing and manual-return/identitymatching gaps remain.",
+      "claim_type": "reported_assurance_limits"
+    },
+    {
+      "id": "IM8",
+      "finding": "Recommendation: retain cohort,unit,period,as-atdate,counting rule and assurance limits beside eachIPPmetric.",
+      "anchor_ids": [
+        "headline-table",
+        "suppliers",
+        "old-rules",
+        "report-year-lag",
+        "assurance"
+      ],
+      "qualification": "Assistant mode2research recommendation. No contract-levelreproduction,cashsettlement,delivery,outcome,individual identity inference,policy adoption or canonical application.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "data_financial_year": "2024-25",
+    "web_results_as_at": "2025-09",
+    "headline_new_contract_count": 13144,
+    "headline_business_count_exclusive_lower_bound": 1200,
+    "headline_rounded_contract_value_AUD": 1600000000,
+    "target_counted_contracts": 15676,
+    "target_count": 1866,
+    "target_counted_value_AUD": 1614511290,
+    "value_target_AUD": 593238679,
+    "unique_business_graph_unit": "ABN",
+    "chart_values_extracted": false,
+    "old_policy_edition": "December2020",
+    "new_policy_edition": "May2026",
+    "old_policy_PDF_pages": 37,
+    "new_policy_PDF_pages": 34,
+    "annual_report_PDF_pages": 250,
+    "AR_performance_year": "2025-26",
+    "AR_target_b_data_year": "2024-25",
+    "AR_target_b_achievement_percent": 100,
+    "volume_multiyear_revenue_year_and_value_execution_variation_rules_distinct": true,
+    "target_base_three_full_years_eligible_average": true,
+    "data_coverage_includes_manual_reports": true
+  },
+  "stage_boundaries": {
+    "complete_historical_applicability_or_original_CPR_PGPA_verified": false,
+    "exact_headline_targettable_record_bridge_or_raw_dedup_reproduced": false,
+    "unique_supplier_chart_values_or_person_identity_inferred": false,
+    "all_contracts_independently_audited": false,
+    "cash_payment_delivery_or_causal_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

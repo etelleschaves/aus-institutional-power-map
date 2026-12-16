@@ -1,0 +1,44 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:40:00Z",
+    "authorization_note": "Approved for the governed 2026 submission pilot.",
+    "reviewer": "MAW-AUS project owner"
+  },
+  "batch_id": "rbt-bb2b09fb095f5623a9f5492266ac1572",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-0e7dcca664fc564daa36851173cc5201",
+      "expected_candidate_sha256": "8c490368ae35b84434de2aad0cf0fb9646a49a9b3788001457b17b4facf19a55",
+      "participants": [
+        {
+          "entity_id": "ent-2cd32aef58bf5ad4931471e4a02f4320",
+          "role": "submitter"
+        }
+      ],
+      "queue_item_id": "rev-8b1d5d4ecb4050adbd1d4ac2f87268c8",
+      "rationale": "Create the event stated by the public institutional submission.",
+      "reform_ids": [
+        "ent-20a594711c355c6fa0f906f7dc8d25d0"
+      ],
+      "source_external_key": "submission:smc:performance-test-2026",
+      "source_record_id": "srec-b1ffe82e57865b6f8337365fc24a513b"
+    }
+  ],
+  "generated_at": "2026-09-14T16:40:00Z",
+  "ingest_run_id": "run-e0c4c025a6435a8ebd4b95a90a5531cd",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "smc-performance-test-submission-2026",
+  "status": "approved"
+}

@@ -1,0 +1,120 @@
+{
+  "extension_id": "clinical-operational-leadership-batch-15",
+  "observed_on": "2026-10-07",
+  "status": "local_research_unreviewed",
+  "canonical_ontology_version": "0.3.0",
+  "canonical_ontology_changed": false,
+  "schema_version": "0.1.1",
+  "inherited_template_count": 213,
+  "added_template_count": 1,
+  "combined_template_count": 214,
+  "templates": [
+    {
+      "id": "emergency_operational_leader",
+      "label": "Emergency-service operational leader",
+      "family_id": "defence_security",
+      "status": "analytical_template",
+      "existence_rule": "Requires institution-specific public evidence for an operational-leadership role in an emergency service, retaining the exact title and any separately published portfolio. This analytical grouping is not an agency-chief, military-rank or statutory-command equivalence; it implies no station or incident-command authority, permanent capacity or universal applicability."
+    }
+  ],
+  "mapping_decisions": [
+    {
+      "id": "cld-0001",
+      "position_key": "act_canberra_hospital_general_manager",
+      "role_type_id": "service_institution_manager",
+      "template_action": "reuse",
+      "observation_id": "cro-0001",
+      "source_ids": [
+        "b15-health-chs-structure"
+      ],
+      "decision": "bounded_analytical_mapping",
+      "same_as_role_type_ids": [],
+      "hierarchy_asserted": false,
+      "universal_applicability_asserted": false,
+      "rationale": "Hospital-site management, not the CHS Chief Executive Officer or North Canberra Hospital general manager. The inherited service_institution_manager template fits institutional management without adding a hospital-specific synonym or CEO equivalence.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "cld-0002",
+      "position_key": "act_canberra_hospital_director_medical_services",
+      "role_type_id": "health_clinical_director",
+      "template_action": "reuse",
+      "observation_id": "cro-0002",
+      "source_ids": [
+        "b15-health-chs-structure"
+      ],
+      "decision": "bounded_analytical_mapping",
+      "same_as_role_type_ids": [],
+      "hierarchy_asserted": false,
+      "universal_applicability_asserted": false,
+      "rationale": "Hospital-site scope is supplied by the parent block, not added to the published title. Distinct from North Canberra Hospital's same short title and the provider-wide Executive Director Medical Services. The clinical-director mapping is analytical grouping, not equivalent legal powers or clinical establishment.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "cld-0003",
+      "position_key": "qld_cairns_hhs_chief_medical_officer",
+      "role_type_id": "health_clinical_director",
+      "template_action": "reuse",
+      "observation_id": "cro-0003",
+      "source_ids": [
+        "b15-health-cairns-structure"
+      ],
+      "decision": "bounded_analytical_mapping",
+      "same_as_role_type_ids": [],
+      "hierarchy_asserted": false,
+      "universal_applicability_asserted": false,
+      "rationale": "Provider-wide clinical leadership, not a Cairns Hospital site position, jurisdiction-wide health officer or provider chief executive. The displayed vacancy marker is not retained as status. Clinical-director mapping does not imply equal authority with other clinical leadership titles.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "cld-0004",
+      "position_key": "vic_rch_executive_director_nursing_chief_nursing_officer",
+      "role_type_id": "health_clinical_director",
+      "template_action": "reuse",
+      "observation_id": "cro-0004",
+      "source_ids": [
+        "b15-health-rch-executive"
+      ],
+      "decision": "bounded_analytical_mapping",
+      "same_as_role_type_ids": [],
+      "hierarchy_asserted": false,
+      "universal_applicability_asserted": false,
+      "rationale": "One published compound description, not two inferred posts. Older biography wording adding Allied Health is excluded. Hospital-institution scope, not foundation, campus-partner or private-building-company leadership. Broad analytical clinical-leadership grouping does not equate medical and nursing powers.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "cld-0005",
+      "position_key": "act_fire_rescue_operations_superintendent",
+      "role_type_id": "emergency_operational_leader",
+      "template_action": "add",
+      "observation_id": "cro-0005",
+      "source_ids": [
+        "b15-emergency-act-structure"
+      ],
+      "decision": "bounded_analytical_mapping",
+      "same_as_role_type_ids": [],
+      "hierarchy_asserted": false,
+      "universal_applicability_asserted": false,
+      "rationale": "Exact title Superintendent is retained; Operations is a separately displayed portfolio recorded in the linked role observation. Other same-titled portfolios are not combined or counted. This is not the Chief Officer, an ESA-wide post, a station commander or an incident-command assignment. Structure dated 23 September 2026 is not a role-validity date.",
+      "review_status": "unreviewed"
+    },
+    {
+      "id": "cld-0006",
+      "position_key": "qld_qas_north_rural_remote_operations_deputy",
+      "role_type_id": "emergency_operational_leader",
+      "template_action": "add",
+      "observation_id": "cro-0006",
+      "source_ids": [
+        "b15-emergency-qas-structure"
+      ],
+      "decision": "bounded_analytical_mapping",
+      "same_as_role_type_ids": [],
+      "hierarchy_asserted": false,
+      "universal_applicability_asserted": false,
+      "rationale": "Whole heading retained without importing the neighbouring southern position's acting prefix. This is a multi-region operational portfolio, not a single region, geographic jurisdiction, agency head or station role. The portfolio substring is analytical extraction from the exact heading, not a separately published unit or new organisational body.",
+      "review_status": "unreviewed"
+    }
+  ],
+  "inherited_templates_changed": false,
+  "limits": "One local analytical vocabulary addition; existing institution-manager and clinical-director templates are reused unchanged. Clinical mapping does not equate medical and nursing titles or powers. Civilian emergency classification within defence_security does not imply military status. No canonical release, schema change or statutory classification."
+}

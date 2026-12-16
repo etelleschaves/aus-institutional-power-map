@@ -1,0 +1,72 @@
+{
+  "document_type": "assembly_exercise_bounded_research_acceptance",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-15",
+  "approval_actor": "user",
+  "user_instruction": "approved",
+  "approval_context": "The user approved the immediately preceding recommendation to accept PE1, PE2 and PO1 within their stated research limits.",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approved_decision_ids": [
+    "PE1",
+    "PE2",
+    "PO1"
+  ],
+  "approved_review_index": {
+    "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/recommendations.json",
+    "sha256": "432c5587bcd4018316e0a01d4ca427e353dfe8a2b73be9564958b551172f09a9"
+  },
+  "approved_decision_sheet": {
+    "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/README.md",
+    "sha256": "ea7ba5a816ffe133563bc0744d2abfcc4ddc0caadb9adccdc88501d8de7d0f67"
+  },
+  "retained_global_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "scope": "Record three exact bounded research acceptances and separately narrow prior Assembly research dispositions without rewriting frozen evidence or applying operational authority.",
+  "not_authorized": [
+    "Catalogue, canonical, schema, database or continuity-queue changes",
+    "Holder/appointment records, operational authority intervals or current-law certification",
+    "Release of global/catalogue-admission holds or closure of substantive remaining gaps",
+    "New research, source archives, outreach/emails, access-control workarounds or MCP deployment"
+  ],
+  "preservation": {
+    "baseline_ref": {
+      "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/preservation-baseline.json",
+      "sha256": "4f00d17e606c93808e4afe70866e463a2d7ba2942f000ffee9ec8a58730345bd"
+    },
+    "review_receipt_ref": {
+      "path": "power-map/13-government-positions/assembly-exercise-followup.2026-10-15/verification.json",
+      "sha256": "c29f3c4c0ed3ed42941e4d18f59824dbc332399f6cacc31874a8f264bf8bdfaf"
+    },
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "3a5485dcc879686482a8821929b540fc70f872144fbf35aac14e28644d4d74f4"
+    },
+    "navigation_after_sha256": "74c6972bf55c1795a7bcac783b9001ec835ee7bfaf8426dc3445b77e91909e02"
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_identity_changed": false,
+    "continuity_queue_changed": false,
+    "database_writes": false,
+    "holder_records_added": 0,
+    "source_archive_added": false,
+    "outreach": false,
+    "mcp_deployed": false,
+    "global_holds_released": []
+  }
+}

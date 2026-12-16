@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:12:55Z",
+    "authorization_note": "Coworker reviewer M greenlit the consolidated 2026 submission entity identity review, as confirmed by the project owner on 16 September 2026.",
+    "reviewer": "M"
+  },
+  "batch_id": "rbt-e15aafc4460a5ff195390794c90c05b5",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "match": 1
+  },
+  "decisions": [
+    {
+      "action": "match",
+      "candidate": {
+        "canonical_name": "Rest Super",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "https://rest.com.au",
+            "system": "official_website",
+            "value": "https://rest.com.au"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "9e06706670bdba7cfb0a4c2faaa25b06ab00413e86da6ac7ed29fb1ac3b7ee02",
+      "queue_item_id": "rev-5ffe38da275e51b6ac87432bbdcc3f22",
+      "rationale": "Match the submission actor to the existing verified APRA RSE Retail Employees Superannuation Trust (ABN 62 653 671 394; RSE registration R1000016). The submission identifies Rest Super as a superannuation fund, and the canonical RSE is already linked as the offeror of the distinct REST Super MySuper product. This avoids creating a duplicate organisation while preserving the product as a separate entity.",
+      "source_external_key": "organisation:rest",
+      "source_record_id": "srec-effec8e3554a5ae28dc5c4e6c9796c99",
+      "target_entity_id": "ent-2e3ae33250035cd29e06ab418b25b589"
+    }
+  ],
+  "generated_at": "2026-09-16T14:10:00Z",
+  "ingest_run_id": "run-8e87a6e5d8b55d749280e47917ea1e95",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "rest-performance-test-submission-2026",
+  "status": "approved"
+}

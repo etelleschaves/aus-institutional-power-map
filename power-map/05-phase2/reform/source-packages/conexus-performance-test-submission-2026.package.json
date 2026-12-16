@@ -1,0 +1,317 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "conexus-performance-test-submission-2026",
+  "title": "Treasury consultation: Strengthening the superannuation performance test",
+  "catalog_source_id": "src-conexus-performance-test-submission-2026",
+  "canonical_url": "https://theconexusinstitute.org.au/wp-content/uploads/2026/06/Strengthening-the-superannuation-performance-test-Conexus-Institute-sunbmission-26-June-2026-FINAL-updated.pdf",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-26",
+  "expected_sha256": "55d58ca6b6929e872de665218539ab954f49d73f82f27c390d502a6d2c1c4d36",
+  "records": [
+    {
+      "source_external_key": "organisation:conexus",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, institutional identification",
+        "required_terms": [
+          "The Conexus Institute is an independent",
+          "research institution focused on"
+        ],
+        "paraphrase": "The submission identifies The Conexus Institute as its institutional author."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": [
+          "research_institute"
+        ],
+        "canonical_name": "The Conexus Institute",
+        "aliases": [],
+        "external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://theconexusinstitute.org.au",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "tags": [
+          "CAP",
+          "CONS",
+          "INFO"
+        ],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:conexus:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "Strengthening the superannuation performance test",
+          "Submission by The Conexus Institute"
+        ],
+        "paraphrase": "The Conexus Institute identifies the document as a response to the Treasury consultation."
+      },
+      "payload": {
+        "event_id": "evt-8236fdab1c0056f590cbfd5065b3eff9",
+        "event_type": "submission_made",
+        "name": "The Conexus Institute submission on the 2026 performance-test consultation",
+        "description": "Public institutional submission responding to Treasury's 2026 performance-test options.",
+        "event_date": "2026-06-26",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "consultation",
+        "participant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://theconexusinstitute.org.au",
+            "role": "submitter"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {
+          "document_sha256": "55d58ca6b6929e872de665218539ab954f49d73f82f27c390d502a6d2c1c4d36"
+        }
+      }
+    },
+    {
+      "source_external_key": "relationship:conexus:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "Strengthening the superannuation performance test",
+          "Submission by The Conexus Institute"
+        ],
+        "paraphrase": "The Conexus Institute declares that the document responds to the Treasury consultation."
+      },
+      "payload": {
+        "subject_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://theconexusinstitute.org.au"
+          }
+        ],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "valid_from": "2026-06-26",
+        "valid_to": null,
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": [
+          "CONSULTATIVE"
+        ],
+        "decision_stages": [
+          "consultation"
+        ],
+        "qualifiers": {
+          "document": "public submission"
+        },
+        "basis_event_ids": [
+          "evt-8236fdab1c0056f590cbfd5065b3eff9"
+        ]
+      }
+    },
+    {
+      "source_external_key": "claim:conexus:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, main recommendation 2",
+        "required_terms": [
+          "We are not against either",
+          "we doubt either would spur"
+        ],
+        "paraphrase": "Conexus is conditionally open to Option 1 while doubting its likely investment impact."
+      },
+      "payload": {
+        "claim_id": "clm-2dddeb39daa953d48f942afffacd3c46",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://theconexusinstitute.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-8236fdab1c0056f590cbfd5065b3eff9",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Do not oppose either Option 1.1 or 1.2, but expect only modest effects on emerging and alternative investment.",
+        "reasons": [
+          "Either option may add flexibility",
+          "Other constraints on investment persist",
+          "The two approaches carry different design trade-offs"
+        ],
+        "valid_from": "2026-06-26",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:conexus:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, main recommendation 3",
+        "required_terms": [
+          "support the intent",
+          "recommend against moving to a metric based solely"
+        ],
+        "paraphrase": "Conexus supports the intent of risk adjustment but rejects a single SRP metric."
+      },
+      "payload": {
+        "claim_id": "clm-13bb20e6683958c2b95d168e99096d35",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://theconexusinstitute.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-8236fdab1c0056f590cbfd5065b3eff9",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Assess risk-adjusted returns only within a multi-metric regime; do not replace the test with a single SRP metric.",
+        "reasons": [
+          "Single metrics create new unintended consequences",
+          "Reference-portfolio design is highly consequential",
+          "A multi-metric test better accommodates multiple risk measures"
+        ],
+        "valid_from": "2026-06-26",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:conexus:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, main recommendation 4",
+        "required_terms": [
+          "We support the proposal to establish",
+          "structurally independent"
+        ],
+        "paraphrase": "Conexus supports independent routine review of the benchmarks."
+      },
+      "payload": {
+        "claim_id": "clm-f8734abd1c2651f0bab6dc6f1c8ea301",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://theconexusinstitute.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-8236fdab1c0056f590cbfd5065b3eff9",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support routine benchmark review conducted by a body structurally independent from politics and the superannuation industry.",
+        "reasons": [
+          "Address evident index shortcomings",
+          "Keep the test aligned with evolving practice",
+          "Reduce politicisation"
+        ],
+        "valid_from": "2026-06-26",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:conexus:externally-directed-products",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, main recommendation 5",
+        "required_terms": [
+          "Here we are hesitant to make strong recommendations",
+          "are equivocal over testing EDPs"
+        ],
+        "paraphrase": "Conexus records an equivocal position on extending the test to EDPs."
+      },
+      "payload": {
+        "claim_id": "clm-2d8d0c6021cb556eb7c8443dfb814317",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://theconexusinstitute.org.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-8236fdab1c0056f590cbfd5065b3eff9",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Treat extension to externally directed products cautiously: a case exists, but it is not sufficiently compelling for an affirmative recommendation.",
+        "reasons": [
+          "Existing research and governance mechanisms already provide scrutiny",
+          "Product mandates may fit the current test poorly",
+          "Testing could impose costs and disrupt consumer portfolios"
+        ],
+        "valid_from": "2026-06-26",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

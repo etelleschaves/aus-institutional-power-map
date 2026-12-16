@@ -1,0 +1,30 @@
+{
+  "schema_version": "0.1.0",
+  "created_on": "2026-10-20",
+  "lookup_scope": "Bounded normalized exact and substring candidate search across canonical entity names and aliases, and separate research-spine body, position and jurisdiction labels. Candidates are not identity decisions. No live database, source acquisition or project-wide absence claim.",
+  "inventories": [
+    {
+      "id": "canonical",
+      "kind": "canonical_snapshot",
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/canonical-snapshot.json",
+      "sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483",
+      "snapshot_date": "2026-10-01",
+      "counts": {
+        "entities": 535,
+        "entity_aliases": 834
+      }
+    },
+    {
+      "id": "spine",
+      "kind": "research_spine",
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "snapshot_date": "2026-10-12",
+      "counts": {
+        "bodies": 279,
+        "positions": 675,
+        "jurisdictions": 41
+      }
+    }
+  ]
+}

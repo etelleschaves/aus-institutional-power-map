@@ -1,0 +1,51 @@
+{
+  "rows": [
+    {
+      "id": "CR-F1",
+      "assertion_type": "observed",
+      "statement": "The official C376melb register detail, observed on 3 November 2026, displayed Approval Under Consideration, outcome Pending, last updated 15 August 2025, and an unpopulated Gazettal section.",
+      "source_ids": [
+        "register"
+      ],
+      "qualification": "An attributed register-state observation. No approval date or operative date established; possible update lag and underlying date semantics not verified."
+    },
+    {
+      "id": "CR-F2",
+      "assertion_type": "observed",
+      "statement": "Official General Gazette G9, dated 2 March 2023, printed pages 324\u2013325, contains the C376melb preparation notice and a 17 April 2023 submissions deadline.",
+      "source_ids": [
+        "G9"
+      ],
+      "qualification": "Preparation notice, not approval. Verified PDF cover controls over search-engine metadata suggesting 16 March. Gazette publication gap is narrowed, but any extension and actual lapse remain unresolved."
+    },
+    {
+      "id": "CR-F3",
+      "assertion_type": "observed",
+      "statement": "Register display dates differ from inherited Council reporting for adoption and from the Gazette for the submission deadline.",
+      "source_ids": [
+        "register",
+        "G9"
+      ],
+      "qualification": "Preserve 28/29 July 2025 and 16/17 April 2023 differences; do not silently normalize, assume a timezone explanation, or infer invalidity. The exhibition-start/publication dates may describe different events."
+    },
+    {
+      "id": "CR-F4",
+      "assertion_type": "observed",
+      "statement": "This bounded search did not establish a C376melb approval notice or operative date. Exact Gazette search returned G9 preparation; broad search included irrelevant VEET and other-scheme results.",
+      "source_ids": [
+        "gazette-search",
+        "G9",
+        "S548",
+        "S514"
+      ],
+      "qualification": "Not a finding of non-approval or non-commencement. Broad search page two and most source PDFs were unread; G22 timed out. Index completeness, publication lag and alternate identifiers untested."
+    }
+  ],
+  "approval_date": null,
+  "operative_date": null,
+  "nonapproval_proven": false,
+  "noncommencement_proven": false,
+  "lapse_or_invalidity_found": false,
+  "actual_implementation_verified": false,
+  "date_conflicts_resolved": false
+}

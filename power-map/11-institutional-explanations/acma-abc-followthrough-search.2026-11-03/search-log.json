@@ -1,0 +1,167 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "query": "site.abc.net.au \"BI-631\"",
+      "domains": []
+    },
+    {
+      "query": "site.abc.net.au \"annual report\" \"2022-23\" \"Fox\"",
+      "domains": []
+    },
+    {
+      "query": "site.abc.net.au \"Fox and the Big Lie\" \"ACMA\" \"action\"",
+      "domains": []
+    },
+    {
+      "query": "\"Australian Broadcasting Corporation\" \"2022-23\" \"ACMA\"",
+      "domains": [
+        "abc.net.au",
+        "transparency.gov.au"
+      ]
+    },
+    {
+      "query": "\"Fox and the Big Lie\" \"correction\"",
+      "domains": [
+        "abc.net.au"
+      ]
+    },
+    {
+      "query": "\"Fox and the Big Lie\" \"recommendation\"",
+      "domains": [
+        "abc.net.au"
+      ]
+    },
+    {
+      "query": "ABC Annual Report2022 2023 pdf",
+      "domains": [
+        "abc.net.au"
+      ]
+    },
+    {
+      "query": "\"Fox and the Big Lie\" \"complaints\" \"2022–23\"",
+      "domains": [
+        "transparency.gov.au",
+        "abc.net.au"
+      ]
+    },
+    {
+      "query": "\"Fox and the Big Lie\" \"remedial\"",
+      "domains": [
+        "abc.net.au"
+      ]
+    }
+  ],
+  "coverage": "Nine discovery queries; ABC programme/replay page, annual-report page/PDF, legacy Ombudsman redirect and three current navigation/list pages. Three Transparency Portal opens returned only title/no readable body. Search snippets and unrelated results are discovery only; no complete archive or later-report review.",
+  "unreadable_portal_pages": [
+    "https://www.transparency.gov.au/publications/communications-and-the-arts/australian-broadcasting-corporation/australian-broadcasting-corporation-annual-report-2022-23/accountability/content-complaints-management-",
+    "https://www.transparency.gov.au/publications/communications-and-the-arts/australian-broadcasting-corporation/australian-broadcasting-corporation-annual-report-2023-24/accountability/abc-ombudsman---content-complaints-",
+    "https://www.transparency.gov.au/publications/communications-and-the-arts/australian-broadcasting-corporation/australian-broadcasting-corporation-annual-report-2022-23/inside-the-abc-/editorial-quality"
+  ],
+  "web_reader_failures": [
+    {
+      "url": "https://live-production.wcms.abc-cdn.net.au/cfc2f5c6b4c17089619383b9af6b6c19",
+      "result": "400 Content length is too large:27740905",
+      "followup": "First direct official CDN capture succeeded; tool size limit, not access denial."
+    },
+    {
+      "url": "https://about.abc.net.au/ombudsman",
+      "result": "Generic internal error URL inaccessible via this tool",
+      "followup": "First direct capture succeeded and recorded redirect to About homepage."
+    }
+  ],
+  "download_attempts": [
+    {
+      "id": "annual-page",
+      "url": "https://www.abc.net.au/about/plans-reports-and-submissions/annual-reports/abc-annual-report-2022-23/103718776",
+      "started_at": "2026-11-03T13:49:49.750208+00:00",
+      "final_url": "https://www.abc.net.au/about/plans-reports-and-submissions/annual-reports/abc-annual-report-2022-23/103718776",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-acma-followthrough-20261103/annual-page.html",
+      "bytes": 152340,
+      "sha256": "54720dc9497443d71e017b55309500c15dfc9e90b6063bf8f19df6f9a6681f01",
+      "completed_at": "2026-11-03T13:49:51.478279+00:00"
+    },
+    {
+      "id": "annual-pdf",
+      "url": "https://live-production.wcms.abc-cdn.net.au/cfc2f5c6b4c17089619383b9af6b6c19",
+      "started_at": "2026-11-03T13:49:49.750457+00:00",
+      "final_url": "https://live-production.wcms.abc-cdn.net.au/cfc2f5c6b4c17089619383b9af6b6c19",
+      "status": 200,
+      "content_type": "application/pdf",
+      "extraction_stderr": "Syntax Warning: Invalid Font Weight\n",
+      "path": "/tmp/maw-acma-followthrough-20261103/annual-pdf.pdf",
+      "bytes": 27740905,
+      "sha256": "d0ae651c9a28dcb94de7728047e289ed8be02c6f48cb6fe6e8714c4b5ba8f0ba",
+      "completed_at": "2026-11-03T13:49:56.215287+00:00"
+    },
+    {
+      "id": "replay-page",
+      "url": "https://www.abc.net.au/news/2023-04-24/fox-and-the-big-lie---part-two/102262050",
+      "started_at": "2026-11-03T13:49:49.750598+00:00",
+      "final_url": "https://www.abc.net.au/news/2023-04-24/fox-and-the-big-lie---part-two/102262050",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-acma-followthrough-20261103/replay-page.html",
+      "bytes": 384009,
+      "sha256": "c6d7d856ea34eb4f7b89f11035b2c042428741340ccf42e9dd58a0058e4306b5",
+      "completed_at": "2026-11-03T13:49:51.478000+00:00"
+    },
+    {
+      "id": "ombudsman",
+      "url": "https://about.abc.net.au/ombudsman",
+      "started_at": "2026-11-03T13:50:42.143038+00:00",
+      "final_url": "https://www.abc.net.au/about",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-acma-followthrough-20261103/ombudsman.html",
+      "bytes": 278486,
+      "sha256": "66351ce9089f27b5bf2a35bac615ee1a68b3062e54a9af5c325bdaf0a0647371",
+      "completed_at": "2026-11-03T13:50:44.795506+00:00"
+    },
+    {
+      "id": "ombudsman-current",
+      "url": "https://www.abc.net.au/about/ombudsman",
+      "started_at": "2026-11-03T13:51:38.972944+00:00",
+      "final_url": "https://www.abc.net.au/about/ombudsman",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-acma-followthrough-20261103/ombudsman-current.html",
+      "bytes": 179469,
+      "sha256": "eac8f9a2e234a155d2f7a35ef61e1db3498b386f68a8dc1e3bc34900126f34f8",
+      "completed_at": "2026-11-03T13:51:40.536480+00:00"
+    },
+    {
+      "id": "complaints-current",
+      "url": "https://www.abc.net.au/about/ombudsman/recent-complaints-and-reports",
+      "started_at": "2026-11-03T13:51:38.973189+00:00",
+      "final_url": "https://www.abc.net.au/about/ombudsman/recent-complaints-and-reports",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-acma-followthrough-20261103/complaints-current.html",
+      "bytes": 138046,
+      "sha256": "c84278071e6d36d4e6ea129add1a9816c68f739c1d06a0334be2836158f876b7",
+      "completed_at": "2026-11-03T13:51:40.409537+00:00"
+    },
+    {
+      "id": "corrections-current",
+      "url": "https://www.abc.net.au/news/corrections",
+      "started_at": "2026-11-03T13:51:38.973332+00:00",
+      "final_url": "https://www.abc.net.au/news/corrections",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-acma-followthrough-20261103/corrections-current.html",
+      "bytes": 340776,
+      "sha256": "05ede5c030bd6958a106d6933071306b878ca85355b54f45e9b64cc8bd93eb51",
+      "completed_at": "2026-11-03T13:51:42.029396+00:00"
+    }
+  ],
+  "new_access_denials": 0,
+  "denied_or_timed_out_ACMA_sources_retried": false,
+  "ACMA_release_link_followed": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "inherited_stops_preserved": true
+}

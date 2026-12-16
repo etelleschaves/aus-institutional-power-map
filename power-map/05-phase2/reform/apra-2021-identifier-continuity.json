@@ -1,0 +1,2618 @@
+{
+  "contemporaneous_register_source": {
+    "as_of": "2021-08-30",
+    "duplicate_identifier_rows": 6,
+    "durable_product_identifier": "Product Unique Identifier",
+    "row_count": 93,
+    "rse_registration_count": 71,
+    "sha256": "ddc017281d1785fd2ff3dded6383aae621db1bab83afa03f90c94ba1b619de48",
+    "unique_product_identifier_count": 87,
+    "worksheet": "MySuper Products"
+  },
+  "continuity_version": "0.1.0",
+  "controls": {
+    "canonical_links_created": 0,
+    "exact_name_identifier_candidates": 74,
+    "historical_fail": 13,
+    "historical_pass": 67,
+    "historical_products": 80,
+    "identifier_candidates_requiring_review": 80,
+    "identifier_confirmed": 0,
+    "not_in_current_register": 39,
+    "same_identifier_current": 41,
+    "unique_typed_fund_candidates": 6,
+    "unresolved": 0
+  },
+  "current_register_source": {
+    "duplicate_identifier_rows": 0,
+    "durable_product_identifier": "Product Unique Identifier",
+    "row_count": 50,
+    "rse_registration_count": 37,
+    "sha256": "f6370e6781be9b8d1e9c31feb77d0aaf31af2f28242f7efa06ae5067609e5740",
+    "unique_product_identifier_count": 50,
+    "worksheet": "MySuper Products"
+  },
+  "generated_at": "2026-09-17T18:30:00Z",
+  "historical_results_source": {
+    "durable_product_identifiers": false,
+    "published_at": "2021-08-31",
+    "rows": 80,
+    "sha256": "19d93509ac962bbda8ea499add073c44512f9894a1d99dc8eeefbdfa7f555a27",
+    "worksheet": "Performance test results"
+  },
+  "identity_policy": {
+    "current_absence_interpretation": "Not listed in the current register; this alone does not identify the closure, transfer or successor event.",
+    "exact_fund_and_product_name_join": "Held for review even when the contemporaneous register resolves the pair to exactly one deduplicated Product Unique Identifier; names are supporting evidence, not authoritative identifiers.",
+    "product_unique_identifier_is_authoritative": true,
+    "renamed_product_join": "Held for review when an exact fund has exactly one product of the same APRA product type but the published product names differ."
+  },
+  "products": [
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "68569795856",
+        "fund_name": "Incitec Pivot Employees Superannuation Fund",
+        "product_name": "Active Balanced",
+        "product_type": "Generic",
+        "product_unique_identifier": "68569795856660",
+        "rse_registration": "R1069631",
+        "source_rows": [
+          89
+        ],
+        "trustee_abn": "56098527256",
+        "trustee_name": "Towers Watson Superannuation Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Active Balanced",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Incitec Pivot Employees Superannuation Fund",
+      "historical_rse_licensee": "Towers Watson Superannuation Pty Ltd",
+      "historical_source_row": 5,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "90302247344",
+        "fund_name": "Australian Defence Force Superannuation Scheme",
+        "product_name": "ADF MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "90302247344958",
+        "rse_registration": "R1077063",
+        "source_rows": [
+          29
+        ],
+        "trustee_abn": "48882817243",
+        "trustee_name": "Commonwealth Superannuation Corporation"
+      },
+      "current_continuity": {
+        "current_product_name": "ADF MySuper",
+        "current_rse_registration": "R1077063",
+        "current_source_row": 15,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "ADF MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Australian Defence Force Superannuation Scheme",
+      "historical_rse_licensee": "Commonwealth Superannuation Corporation",
+      "historical_source_row": 6,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "78421957449",
+        "fund_name": "Super Directions Fund",
+        "product_name": "AFLPA & AFL Industry MySuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "78421957449083",
+        "rse_registration": "R1056433",
+        "source_rows": [
+          62
+        ],
+        "trustee_abn": "31008428322",
+        "trustee_name": "N. M. Superannuation Proprietary Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "AFLPA & AFL Industry MySuper",
+        "current_rse_registration": "R1056433",
+        "current_source_row": 32,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "AFLPA & AFL Industry MySuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass",
+      "historical_rse": "Super Directions Fund",
+      "historical_rse_licensee": "N. M. Superannuation Proprietary Limited",
+      "historical_source_row": 7,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "28342064803",
+        "fund_name": "Australian Meat Industry Superannuation Trust",
+        "product_name": "AMIST MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "28342064803589",
+        "rse_registration": "R1001778",
+        "source_rows": [
+          5
+        ],
+        "trustee_abn": "25002981919",
+        "trustee_name": "Australian Meat Industry Superannuation Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "AMIST MySuper",
+        "current_rse_registration": "R1001778",
+        "current_source_row": 4,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "AMIST MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Australian Meat Industry Superannuation Trust",
+      "historical_rse_licensee": "Australian Meat Industry Superannuation Pty Ltd",
+      "historical_source_row": 8,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "78421957449",
+        "fund_name": "Super Directions Fund",
+        "product_name": "AMP MySuper No.3",
+        "product_type": "Generic",
+        "product_unique_identifier": "78421957449538",
+        "rse_registration": "R1056433",
+        "source_rows": [
+          60
+        ],
+        "trustee_abn": "31008428322",
+        "trustee_name": "N. M. Superannuation Proprietary Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "AMP MySuper No.3",
+        "current_rse_registration": "R1056433",
+        "current_source_row": 33,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "AMP MySuper No.3",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Super Directions Fund",
+      "historical_rse_licensee": "N. M. Superannuation Proprietary Limited",
+      "historical_source_row": 9,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "61808189263",
+        "fund_name": "Retirement Portfolio Service",
+        "product_name": "ANZ Smart Choice Super for employers and their employees",
+        "product_type": "Generic",
+        "product_unique_identifier": "61808189263840",
+        "rse_registration": "R1000986",
+        "source_rows": [
+          70
+        ],
+        "trustee_abn": "12008508496",
+        "trustee_name": "OnePath Custodians Pty Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "ANZ Smart Choice Super for employers and their employees",
+        "current_rse_registration": "R1000986",
+        "current_source_row": 39,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "ANZ Smart Choice Super",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Retirement Portfolio Service",
+      "historical_rse_licensee": "OnePath Custodians Pty Limited",
+      "historical_source_row": 10,
+      "identity_status": "identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "unique_product_type_within_exact_fund"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "61808189263",
+        "fund_name": "Retirement Portfolio Service",
+        "product_name": "ANZ Smart Choice Super for QBE Management Services Pty Ltd and their employees",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "61808189263065",
+        "rse_registration": "R1000986",
+        "source_rows": [
+          69
+        ],
+        "trustee_abn": "12008508496",
+        "trustee_name": "OnePath Custodians Pty Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "ANZ Smart Choice Super for QBE Management Services Pty Ltd and their employees",
+        "current_rse_registration": "R1000986",
+        "current_source_row": 38,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "ANZ Smart Choice Super for QBE Management Services Pty Ltd and their employees",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass",
+      "historical_rse": "Retirement Portfolio Service",
+      "historical_rse_licensee": "OnePath Custodians Pty Limited",
+      "historical_source_row": 11,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "83810127567",
+        "fund_name": "ANZ Australian Staff Superannuation Scheme",
+        "product_name": "ANZ Staff MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "83810127567770",
+        "rse_registration": "R1000863",
+        "source_rows": [
+          2
+        ],
+        "trustee_abn": "92006680664",
+        "trustee_name": "ANZ Staff Superannuation (Australia) Pty. Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "ANZ Staff MySuper",
+        "current_rse_registration": "R1000863",
+        "current_source_row": 2,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "ANZ Staff MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "ANZ Australian Staff Superannuation Scheme",
+      "historical_rse_licensee": "ANZ Staff Superannuation (Australia) Pty. Limited",
+      "historical_source_row": 12,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "65714394898",
+        "fund_name": "AustralianSuper",
+        "product_name": "AustralianSuper MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "65714394898856",
+        "rse_registration": "R1001693",
+        "source_rows": [
+          6
+        ],
+        "trustee_abn": "94006457987",
+        "trustee_name": "AustralianSuper Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "AustralianSuper MySuper",
+        "current_rse_registration": "R1001693",
+        "current_source_row": 7,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "AustralianSuper MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "AustralianSuper",
+      "historical_rse_licensee": "AustralianSuper Pty Ltd",
+      "historical_source_row": 13,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "42045077895",
+        "fund_name": "Australia Post Superannuation Scheme",
+        "product_name": "BALANCED",
+        "product_type": "Generic",
+        "product_unique_identifier": "42045077895987",
+        "rse_registration": "R1056549",
+        "source_rows": [
+          71
+        ],
+        "trustee_abn": "85064225841",
+        "trustee_name": "PostSuper Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "BALANCED",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass*",
+      "historical_rse": "Australia Post Superannuation Scheme",
+      "historical_rse_licensee": "PostSuper Pty Ltd",
+      "historical_source_row": 14,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "76641658449",
+        "fund_name": "Rei Super",
+        "product_name": "Balanced",
+        "product_type": "Generic",
+        "product_unique_identifier": "76641658449129",
+        "rse_registration": "R1000412",
+        "source_rows": [
+          75
+        ],
+        "trustee_abn": "68056044770",
+        "trustee_name": "Rei Superannuation Fund Pty Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "Balanced",
+        "current_rse_registration": "R1000412",
+        "current_source_row": 41,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Balanced",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Rei Super",
+      "historical_rse_licensee": "Rei Superannuation Fund Pty Limited",
+      "historical_source_row": 15,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "49633667743",
+        "fund_name": "Australian Ethical Retail Superannuation Fund",
+        "product_name": "Balanced (accumulation)",
+        "product_type": "Generic",
+        "product_unique_identifier": "49633667743656",
+        "rse_registration": "R1004731",
+        "source_rows": [
+          4
+        ],
+        "trustee_abn": "43079259733",
+        "trustee_name": "Australian Ethical Superannuation Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "Balanced (accumulation)",
+        "current_rse_registration": "R1004731",
+        "current_source_row": 3,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Balanced (accumulation)",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Australian Ethical Retail Superannuation Fund",
+      "historical_rse_licensee": "Australian Ethical Superannuation Pty Ltd",
+      "historical_source_row": 16,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "77343563307",
+        "fund_name": "TWU Superannuation Fund",
+        "product_name": "Balanced (MySuper)",
+        "product_type": "Generic",
+        "product_unique_identifier": "77343563307717",
+        "rse_registration": "R1000283",
+        "source_rows": [
+          82
+        ],
+        "trustee_abn": "67002835412",
+        "trustee_name": "T W U Nominees Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Balanced (MySuper)",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "TWU Superannuation Fund",
+      "historical_rse_licensee": "T W U Nominees Pty Ltd",
+      "historical_source_row": 17,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "74559365913",
+        "fund_name": "Spirit Super",
+        "product_name": "Balanced (MySuper)",
+        "product_type": "Generic",
+        "product_unique_identifier": "74559365913178",
+        "rse_registration": "R1004373",
+        "source_rows": [
+          57
+        ],
+        "trustee_abn": "14008650628",
+        "trustee_name": "Motor Trades Association of Australia Superannuation Fund Pty. Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "Balanced (MySuper)",
+        "current_rse_registration": "R1004373",
+        "current_source_row": 14,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Balanced (MySuper)",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Spirit Super",
+      "historical_rse_licensee": "Motor Trades Association of Australia Superannuation Fund Pty. Limited",
+      "historical_source_row": 18,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "64971749321",
+        "fund_name": "Health Employees Superannuation Trust Australia",
+        "product_name": "Balanced Growth",
+        "product_type": "Generic",
+        "product_unique_identifier": "64971749321585",
+        "rse_registration": "R1004489",
+        "source_rows": [
+          39
+        ],
+        "trustee_abn": "66006818695",
+        "trustee_name": "H.E.S.T. Australia Ltd."
+      },
+      "current_continuity": {
+        "current_product_name": "HESTA MySuper",
+        "current_rse_registration": "R1004489",
+        "current_source_row": 20,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Balanced Growth",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Health Employees Superannuation Trust Australia",
+      "historical_rse_licensee": "H.E.S.T. Australia Ltd.",
+      "historical_source_row": 19,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "42574421650",
+        "fund_name": "Media Super",
+        "product_name": "Balanced investment option (accumulation)",
+        "product_type": "Generic",
+        "product_unique_identifier": "42574421650098",
+        "rse_registration": "R1000399",
+        "source_rows": [
+          50
+        ],
+        "trustee_abn": "30059502948",
+        "trustee_name": "Media Super Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Balanced investment option (accumulation)",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Media Super",
+      "historical_rse_licensee": "Media Super Limited",
+      "historical_source_row": 20,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "68657495890",
+        "fund_name": "HOSTPLUS Superannuation Fund",
+        "product_name": "Balanced option",
+        "product_type": "Generic",
+        "product_unique_identifier": "68657495890198",
+        "rse_registration": "R1000054",
+        "source_rows": [
+          40
+        ],
+        "trustee_abn": "79008634704",
+        "trustee_name": "Host-Plus Pty. Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "Balanced option",
+        "current_rse_registration": "R1000054",
+        "current_source_row": 21,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Balanced option",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "HOSTPLUS Superannuation Fund",
+      "historical_rse_licensee": "Host-Plus Pty. Limited",
+      "historical_source_row": 21,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "93371348387",
+        "fund_name": "Lutheran Super",
+        "product_name": "Balanced Option_MySuper Compliant",
+        "product_type": "Generic",
+        "product_unique_identifier": "93371348387621",
+        "rse_registration": "R1005707",
+        "source_rows": [
+          44
+        ],
+        "trustee_abn": "61008204939",
+        "trustee_name": "LCA NOMINEES PTY. LTD."
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Balanced Option_MySuper Compliant",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Lutheran Super",
+      "historical_rse_licensee": "LCA NOMINEES PTY. LTD.",
+      "historical_source_row": 22,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "57526653420",
+        "fund_name": "The Bendigo Superannuation Plan",
+        "product_name": "Bendigo MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "57526653420532",
+        "rse_registration": "R1000139",
+        "source_rows": [
+          77
+        ],
+        "trustee_abn": "16004030737",
+        "trustee_name": "Sandhurst Trustees Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Bendigo MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "The Bendigo Superannuation Plan",
+      "historical_rse_licensee": "Sandhurst Trustees Limited",
+      "historical_source_row": 23,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "78421957449",
+        "fund_name": "Super Directions Fund",
+        "product_name": "Brookfield Australia MySuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "78421957449869",
+        "rse_registration": "R1056433",
+        "source_rows": [
+          63
+        ],
+        "trustee_abn": "31008428322",
+        "trustee_name": "N. M. Superannuation Proprietary Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Brookfield Australia MySuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass",
+      "historical_rse": "Super Directions Fund",
+      "historical_rse_licensee": "N. M. Superannuation Proprietary Limited",
+      "historical_source_row": 24,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "85571332201",
+        "fund_name": "Building Unions Superannuation Scheme (Queensland)",
+        "product_name": "BUSSQ MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "85571332201413",
+        "rse_registration": "R1055870",
+        "source_rows": [
+          21
+        ],
+        "trustee_abn": "15065081281",
+        "trustee_name": "BUSS (Queensland) Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "BUSSQ MySuper",
+        "current_rse_registration": "R1055870",
+        "current_source_row": 13,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "BUSSQ MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Building Unions Superannuation Scheme (Queensland)",
+      "historical_rse_licensee": "BUSS (Queensland) Pty Ltd",
+      "historical_source_row": 25,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "98172275725",
+        "fund_name": "Care Super",
+        "product_name": "CareSuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "98172275725867",
+        "rse_registration": "R1004120",
+        "source_rows": [
+          22
+        ],
+        "trustee_abn": "91006670060",
+        "trustee_name": "CARE Super Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "CareSuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Care Super",
+      "historical_rse_licensee": "CARE Super Pty Ltd",
+      "historical_source_row": 26,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "95275115088",
+        "fund_name": "Club Plus Superannuation Scheme",
+        "product_name": "Club Plus Super _ MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "95275115088045",
+        "rse_registration": "R1000757",
+        "source_rows": [
+          24
+        ],
+        "trustee_abn": "26003217990",
+        "trustee_name": "Club Plus Superannuation Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Club Plus Super _ MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Club Plus Superannuation Scheme",
+      "historical_rse_licensee": "Club Plus Superannuation Pty Ltd",
+      "historical_source_row": 27,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "16457520308",
+        "fund_name": "Mine Superannuation Fund",
+        "product_name": "Default Lifecycle",
+        "product_type": "Generic",
+        "product_unique_identifier": "16457520308485",
+        "rse_registration": "R1056563",
+        "source_rows": [
+          3
+        ],
+        "trustee_abn": "70003566989",
+        "trustee_name": "AUSCOAL Superannuation Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "Default Lifecycle",
+        "current_rse_registration": "R1056563",
+        "current_source_row": 43,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Default Lifecycle",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Mine Superannuation Fund",
+      "historical_rse_licensee": "AUSCOAL Superannuation Pty Ltd",
+      "historical_source_row": 28,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "73549180515",
+        "fund_name": "NGS Super",
+        "product_name": "Diversified (MySuper)",
+        "product_type": "Generic",
+        "product_unique_identifier": "73549180515789",
+        "rse_registration": "R1000818",
+        "source_rows": [
+          66
+        ],
+        "trustee_abn": "46003491487",
+        "trustee_name": "NGS Super Pty Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "Diversified (MySuper)",
+        "current_rse_registration": "R1000818",
+        "current_source_row": 35,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Diversified (MySuper)",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "NGS Super",
+      "historical_rse_licensee": "NGS Super Pty Limited",
+      "historical_source_row": 29,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "33813823017",
+        "fund_name": "equipsuper",
+        "product_name": "Equipsuper MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "33813823017672",
+        "rse_registration": "R1000177",
+        "source_rows": [
+          85
+        ],
+        "trustee_abn": "64006964049",
+        "trustee_name": "Togethr Trustees Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "Equipsuper MySuper",
+        "current_rse_registration": "R1000177",
+        "current_source_row": 44,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Equipsuper MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "equipsuper",
+      "historical_rse_licensee": "Togethr Trustees Pty Ltd",
+      "historical_source_row": 30,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "56601925435",
+        "fund_name": "Commonwealth Essential Super",
+        "product_name": "Commonwealth Essential Super",
+        "product_type": "Generic",
+        "product_unique_identifier": "56601925435909",
+        "rse_registration": "R1075199",
+        "source_rows": [
+          26
+        ],
+        "trustee_abn": "98002348352",
+        "trustee_name": "Colonial First State Investments Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Essential Super",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Commonwealth Essential Super",
+      "historical_rse_licensee": "Colonial First State Investments Limited",
+      "historical_source_row": 31,
+      "identity_status": "identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "unique_product_type_within_exact_fund"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "56286625181",
+        "fund_name": "First Super",
+        "product_name": "First Super MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "56286625181006",
+        "rse_registration": "R1067385",
+        "source_rows": [
+          37
+        ],
+        "trustee_abn": "42053498472",
+        "trustee_name": "First Super Pty Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "First Super MySuper",
+        "current_rse_registration": "R1067385",
+        "current_source_row": 19,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "First Super MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "First Super",
+      "historical_rse_licensee": "First Super Pty Limited",
+      "historical_source_row": 32,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "41272198829",
+        "fund_name": "Qantas Superannuation Plan",
+        "product_name": "Glidepath",
+        "product_type": "Generic",
+        "product_unique_identifier": "41272198829376",
+        "rse_registration": "R1005486",
+        "source_rows": [
+          73
+        ],
+        "trustee_abn": "47003806960",
+        "trustee_name": "Qantas Superannuation Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Glidepath",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Qantas Superannuation Plan",
+      "historical_rse_licensee": "Qantas Superannuation Limited",
+      "historical_source_row": 33,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "89384753567",
+        "fund_name": "Russell Investments Master Trust",
+        "product_name": "General Division",
+        "product_type": "Generic",
+        "product_unique_identifier": "89384753567742",
+        "rse_registration": "R1000351",
+        "source_rows": [
+          88
+        ],
+        "trustee_abn": "62008644353",
+        "trustee_name": "Total Risk Management Pty Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "GoalTracker",
+        "current_rse_registration": "R1000351",
+        "current_source_row": 46,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "GoalTracker",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Russell Investments Master Trust",
+      "historical_rse_licensee": "Total Risk Management Pty Limited",
+      "historical_source_row": 34,
+      "identity_status": "identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "unique_product_type_within_exact_fund"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "55697537183",
+        "fund_name": "Goldman Sachs & JBWere Superannuation Fund",
+        "product_name": "Goldman Sachs & JBWere Superannuation Fund_MySuper Product",
+        "product_type": "Generic",
+        "product_unique_identifier": "55697537183245",
+        "rse_registration": "R1005271",
+        "source_rows": [
+          10
+        ],
+        "trustee_abn": "57070732008",
+        "trustee_name": "BEST Superannuation Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Goldman Sachs & JBWere Superannuation Fund_MySuper Product",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Goldman Sachs & JBWere Superannuation Fund",
+      "historical_rse_licensee": "BEST Superannuation Pty Ltd",
+      "historical_source_row": 35,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "75493363262",
+        "fund_name": "CONSTRUCTION AND BUILDING UNIONS SUPERANNUATION FUND",
+        "product_name": "Growth (Cbus MySuper)",
+        "product_type": "Generic",
+        "product_unique_identifier": "75493363262473",
+        "rse_registration": "R1000979",
+        "source_rows": [
+          91
+        ],
+        "trustee_abn": "46006261623",
+        "trustee_name": "United Super Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "Growth (Cbus MySuper)",
+        "current_rse_registration": "R1000979",
+        "current_source_row": 48,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Growth (Cbus MySuper)",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "CONSTRUCTION AND BUILDING UNIONS SUPERANNUATION FUND",
+      "historical_rse_licensee": "United Super Pty Ltd",
+      "historical_source_row": 36,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "22599554834",
+        "fund_name": "Guild Retirement Fund",
+        "product_name": "Guild Retirement Fund (MySuper)",
+        "product_type": "Generic",
+        "product_unique_identifier": "22599554834526",
+        "rse_registration": "R1000030",
+        "source_rows": [
+          38
+        ],
+        "trustee_abn": "84068826728",
+        "trustee_name": "Guild Trustee Services Pty. Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Guild Retirement Fund (MySuper)",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Guild Retirement Fund",
+      "historical_rse_licensee": "Guild Trustee Services Pty. Limited",
+      "historical_source_row": 37,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "65704511371",
+        "fund_name": "Intrust Super Fund",
+        "product_name": "Intrust MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "65704511371601",
+        "rse_registration": "R1004397",
+        "source_rows": [
+          42
+        ],
+        "trustee_abn": "45010814623",
+        "trustee_name": "IS INDUSTRY FUND PTY LTD"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Intrust MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Intrust Super Fund",
+      "historical_rse_licensee": "IS INDUSTRY FUND PTY LTD",
+      "historical_source_row": 38,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "70815369818",
+        "fund_name": "IOOF Portfolio Service Superannuation Fund",
+        "product_name": "IOOF MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "70815369818036",
+        "rse_registration": "R1000627",
+        "source_rows": [
+          41
+        ],
+        "trustee_abn": "53006695021",
+        "trustee_name": "I.O.O.F. Investment Management Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "IOOF MySuper",
+        "current_rse_registration": "R1000627",
+        "current_source_row": 22,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "IOOF MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "IOOF Portfolio Service Superannuation Fund",
+      "historical_rse_licensee": "I.O.O.F. Investment Management Limited",
+      "historical_source_row": 39,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "23053121564",
+        "fund_name": "LGIAsuper",
+        "product_name": "LGIASuper MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "23053121564638",
+        "rse_registration": "R1000160",
+        "source_rows": [
+          46
+        ],
+        "trustee_abn": "94085088484",
+        "trustee_name": "LGIAsuper Trustee"
+      },
+      "current_continuity": {
+        "current_product_name": "LGIASuper MySuper",
+        "current_rse_registration": "R1000160",
+        "current_source_row": 12,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "LGIASuper MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "LGIAsuper",
+      "historical_rse_licensee": "LGIAsuper Trustee",
+      "historical_source_row": 40,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "78421957449",
+        "fund_name": "Super Directions Fund",
+        "product_name": "Macquarie Group MySuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "78421957449564",
+        "rse_registration": "R1056433",
+        "source_rows": [
+          58
+        ],
+        "trustee_abn": "31008428322",
+        "trustee_name": "N. M. Superannuation Proprietary Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Macquarie Group MySuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass",
+      "historical_rse": "Super Directions Fund",
+      "historical_rse_licensee": "N. M. Superannuation Proprietary Limited",
+      "historical_source_row": 41,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "19905422981",
+        "fund_name": "Mercer Super Trust",
+        "product_name": "Mercer Santos MySuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "19905422981977",
+        "rse_registration": "R1067088",
+        "source_rows": [
+          55
+        ],
+        "trustee_abn": "79004717533",
+        "trustee_name": "Mercer Superannuation (Australia) Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "Mercer Santos MySuper",
+        "current_rse_registration": "R1067088",
+        "current_source_row": 28,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Mercer Santos MySuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass",
+      "historical_rse": "Mercer Super Trust",
+      "historical_rse_licensee": "Mercer Superannuation (Australia) Limited",
+      "historical_source_row": 42,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "19905422981",
+        "fund_name": "Mercer Super Trust",
+        "product_name": "Mercer SmartPath",
+        "product_type": "Generic",
+        "product_unique_identifier": "19905422981252",
+        "rse_registration": "R1067088",
+        "source_rows": [
+          54
+        ],
+        "trustee_abn": "79004717533",
+        "trustee_name": "Mercer Superannuation (Australia) Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "Mercer SmartPath",
+        "current_rse_registration": "R1067088",
+        "current_source_row": 25,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Mercer SmartPath",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Mercer Super Trust",
+      "historical_rse_licensee": "Mercer Superannuation (Australia) Limited",
+      "historical_source_row": 43,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "19905422981",
+        "fund_name": "Mercer Super Trust",
+        "product_name": "Mercer Tailored (CRG) MySuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "19905422981236",
+        "rse_registration": "R1067088",
+        "source_rows": [
+          53
+        ],
+        "trustee_abn": "79004717533",
+        "trustee_name": "Mercer Superannuation (Australia) Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "Mercer Tailored (CRG) MySuper",
+        "current_rse_registration": "R1067088",
+        "current_source_row": 24,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Mercer Tailored (CRG) MySuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass*",
+      "historical_rse": "Mercer Super Trust",
+      "historical_rse_licensee": "Mercer Superannuation (Australia) Limited",
+      "historical_source_row": 44,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "19905422981",
+        "fund_name": "Mercer Super Trust",
+        "product_name": "Mercer WGSP MySuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "19905422981588",
+        "rse_registration": "R1067088",
+        "source_rows": [
+          51
+        ],
+        "trustee_abn": "79004717533",
+        "trustee_name": "Mercer Superannuation (Australia) Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "Mercer WGSP MySuper",
+        "current_rse_registration": "R1067088",
+        "current_source_row": 29,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Mercer WGSP MySuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass",
+      "historical_rse": "Mercer Super Trust",
+      "historical_rse_licensee": "Mercer Superannuation (Australia) Limited",
+      "historical_source_row": 45,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "17317520544",
+        "fund_name": "Meat Industry Employees Superannuation Fund",
+        "product_name": "MIESF MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "17317520544110",
+        "rse_registration": "R1004946",
+        "source_rows": [
+          49
+        ],
+        "trustee_abn": "58005793199",
+        "trustee_name": "Meat Industry Employees Superannuation Fund Pty. Ltd."
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "MIESF MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Meat Industry Employees Superannuation Fund",
+      "historical_rse_licensee": "Meat Industry Employees Superannuation Fund Pty. Ltd.",
+      "historical_source_row": 46,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "33813823017",
+        "fund_name": "equipsuper",
+        "product_name": "MyCatholicSuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "33813823017752",
+        "rse_registration": "R1000177",
+        "source_rows": [
+          84
+        ],
+        "trustee_abn": "64006964049",
+        "trustee_name": "Togethr Trustees Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "MyCatholicSuper",
+        "current_rse_registration": "R1000177",
+        "current_source_row": 45,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "MyCatholicSuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass",
+      "historical_rse": "equipsuper",
+      "historical_rse_licensee": "Togethr Trustees Pty Ltd",
+      "historical_source_row": 47,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "70732426024",
+        "fund_name": "MLC Super Fund",
+        "product_name": "MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "70732426024883",
+        "rse_registration": "R1077223",
+        "source_rows": [
+          68
+        ],
+        "trustee_abn": "80008515633",
+        "trustee_name": "Nulis Nominees (Australia) Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "MySuper",
+        "current_rse_registration": "R1077223",
+        "current_source_row": 36,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "MLC Super Fund",
+      "historical_rse_licensee": "Nulis Nominees (Australia) Limited",
+      "historical_source_row": 48,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "60562335823",
+        "fund_name": "Prime Super",
+        "product_name": "MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "60562335823668",
+        "rse_registration": "R1000276",
+        "source_rows": [
+          72
+        ],
+        "trustee_abn": "81067241016",
+        "trustee_name": "Prime Super Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "MySuper",
+        "current_rse_registration": "R1000276",
+        "current_source_row": 40,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Prime Super",
+      "historical_rse_licensee": "Prime Super Pty Ltd",
+      "historical_source_row": 49,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "28901371321",
+        "fund_name": "Local Government Super",
+        "product_name": "MySuper Age Based Investment Strategy",
+        "product_type": "Generic",
+        "product_unique_identifier": "28901371321258",
+        "rse_registration": "R1004663",
+        "source_rows": [
+          47
+        ],
+        "trustee_abn": "68078003497",
+        "trustee_name": "LGSS Pty Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "MySuper Age Based Investment Strategy",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Local Government Super",
+      "historical_rse_licensee": "LGSS Pty Limited",
+      "historical_source_row": 50,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "60346078879",
+        "fund_name": "legalsuper",
+        "product_name": "MySuper Balanced",
+        "product_type": "Generic",
+        "product_unique_identifier": "60346078879190",
+        "rse_registration": "R1056501",
+        "source_rows": [
+          45
+        ],
+        "trustee_abn": "37004455789",
+        "trustee_name": "Legal Super Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "MySuper Balanced",
+        "current_rse_registration": "R1056501",
+        "current_source_row": 23,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "MySuper Balanced",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "legalsuper",
+      "historical_rse_licensee": "Legal Super Pty Ltd",
+      "historical_source_row": 51,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "11789425178",
+        "fund_name": "Mercy Super",
+        "product_name": "MySuper Balanced",
+        "product_type": "Generic",
+        "product_unique_identifier": "11789425178832",
+        "rse_registration": "R1004311",
+        "source_rows": [
+          56
+        ],
+        "trustee_abn": "98056047324",
+        "trustee_name": "Mercy Super Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "MySuper Balanced",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Mercy Super",
+      "historical_rse_licensee": "Mercy Super Pty Ltd",
+      "historical_source_row": 52,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "53226460365",
+        "fund_name": "Aware Super",
+        "product_name": "MySuper Lifecycle",
+        "product_type": "Generic",
+        "product_unique_identifier": "53226460365073",
+        "rse_registration": "R1005134",
+        "source_rows": [
+          9
+        ],
+        "trustee_abn": "11118202672",
+        "trustee_name": "Aware Super Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "MySuper Lifecycle",
+        "current_rse_registration": "R1005134",
+        "current_source_row": 10,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "MySuper Lifecycle",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Aware Super",
+      "historical_rse_licensee": "Aware Super Pty Ltd",
+      "historical_source_row": 53,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "43905581638",
+        "fund_name": "OneSuper",
+        "product_name": "MySuper Passive Balanced",
+        "product_type": "Generic",
+        "product_unique_identifier": "43905581638357",
+        "rse_registration": "R1001341",
+        "source_rows": [
+          32
+        ],
+        "trustee_abn": "49006421638",
+        "trustee_name": "Diversa Trustees Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "MySuper Passive Balanced",
+        "current_rse_registration": "R1001341",
+        "current_source_row": 17,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "MySuper Passive Balanced",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "OneSuper",
+      "historical_rse_licensee": "Diversa Trustees Limited",
+      "historical_source_row": 54,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "70732426024",
+        "fund_name": "MLC Super Fund",
+        "product_name": "NAB Staff MySuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "70732426024770",
+        "rse_registration": "R1077223",
+        "source_rows": [
+          67
+        ],
+        "trustee_abn": "80008515633",
+        "trustee_name": "Nulis Nominees (Australia) Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "NAB Staff MySuper",
+        "current_rse_registration": "R1077223",
+        "current_source_row": 37,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "NAB Staff MySuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass",
+      "historical_rse": "MLC Super Fund",
+      "historical_rse_licensee": "Nulis Nominees (Australia) Limited",
+      "historical_source_row": 55,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "72229227691",
+        "fund_name": "NESS Super",
+        "product_name": "NESS MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "72229227691044",
+        "rse_registration": "R1000115",
+        "source_rows": [
+          65
+        ],
+        "trustee_abn": "28003156812",
+        "trustee_name": "NESS Super Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "NESS MySuper",
+        "current_rse_registration": "R1000115",
+        "current_source_row": 34,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "NESS MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "NESS Super",
+      "historical_rse_licensee": "NESS Super Pty Ltd",
+      "historical_source_row": 56,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "65127917725",
+        "fund_name": "Public Sector Superannuation Accumulation Plan",
+        "product_name": "PSSap MySuper Balanced",
+        "product_type": "Generic",
+        "product_unique_identifier": "65127917725842",
+        "rse_registration": "R1004601",
+        "source_rows": [
+          30
+        ],
+        "trustee_abn": "48882817243",
+        "trustee_name": "Commonwealth Superannuation Corporation"
+      },
+      "current_continuity": {
+        "current_product_name": "PSSap MySuper Balanced",
+        "current_rse_registration": "R1004601",
+        "current_source_row": 16,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "PSSap MySuper Balanced",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Public Sector Superannuation Accumulation Plan",
+      "historical_rse_licensee": "Commonwealth Superannuation Corporation",
+      "historical_source_row": 57,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "60905115063",
+        "fund_name": "QSuper",
+        "product_name": "QSuper Lifetime",
+        "product_type": "Generic",
+        "product_unique_identifier": "60905115063329",
+        "rse_registration": "R1073034",
+        "source_rows": [
+          74
+        ],
+        "trustee_abn": "32125059006",
+        "trustee_name": "QSuper Board"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "QSuper Lifetime",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "QSuper",
+      "historical_rse_licensee": "QSuper Board",
+      "historical_source_row": 58,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "62653671394",
+        "fund_name": "Retail Employees Superannuation Trust",
+        "product_name": "REST Super",
+        "product_type": "Generic",
+        "product_unique_identifier": "62653671394831",
+        "rse_registration": "R1000016",
+        "source_rows": [
+          76
+        ],
+        "trustee_abn": "39001987739",
+        "trustee_name": "Retail Employees Superannuation Pty. Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "REST Super",
+        "current_rse_registration": "R1000016",
+        "current_source_row": 42,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "REST Super",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Retail Employees Superannuation Trust",
+      "historical_rse_licensee": "Retail Employees Superannuation Pty. Limited",
+      "historical_source_row": 59,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "68964712340",
+        "fund_name": "AON Master Trust",
+        "product_name": "Aon MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "68964712340051",
+        "rse_registration": "R1000566",
+        "source_rows": [
+          36
+        ],
+        "trustee_abn": "50055641757",
+        "trustee_name": "Equity Trustees Superannuation Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "smartMonday Lifecycle",
+        "current_rse_registration": "R1000566",
+        "current_source_row": 18,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "smartMonday Aon MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "AON Master Trust",
+      "historical_rse_licensee": "Equity Trustees Superannuation Limited",
+      "historical_source_row": 60,
+      "identity_status": "identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "unique_product_type_within_exact_fund"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "54145196298",
+        "fund_name": "Statewide Superannuation Trust",
+        "product_name": "Statewide MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "54145196298820",
+        "rse_registration": "R1000610",
+        "source_rows": [
+          79
+        ],
+        "trustee_abn": "62008099223",
+        "trustee_name": "Statewide Superannuation Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Statewide MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Statewide Superannuation Trust",
+      "historical_rse_licensee": "Statewide Superannuation Pty Ltd",
+      "historical_source_row": 61,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "98350952022",
+        "fund_name": "Suncorp Master Trust",
+        "product_name": "Suncorp Lifestage Funds",
+        "product_type": "Generic",
+        "product_unique_identifier": "98350952022938",
+        "rse_registration": "R1056655",
+        "source_rows": [
+          80
+        ],
+        "trustee_abn": "61063427958",
+        "trustee_name": "Suncorp Portfolio Services Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Suncorp Lifestage Funds",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Suncorp Master Trust",
+      "historical_rse_licensee": "Suncorp Portfolio Services Limited",
+      "historical_source_row": 62,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "98503137921",
+        "fund_name": "Sunsuper Superannuation Fund",
+        "product_name": "Sunsuper for Life",
+        "product_type": "Generic",
+        "product_unique_identifier": "98503137921996",
+        "rse_registration": "R1000337",
+        "source_rows": [
+          81
+        ],
+        "trustee_abn": "88010720840",
+        "trustee_name": "Sunsuper Pty. Ltd."
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Sunsuper for Life",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Sunsuper Superannuation Fund",
+      "historical_rse_licensee": "Sunsuper Pty. Ltd.",
+      "historical_source_row": 63,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "85502108833",
+        "fund_name": "Telstra Superannuation Scheme",
+        "product_name": "Telstra Super MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "85502108833326",
+        "rse_registration": "R1004441",
+        "source_rows": [
+          83
+        ],
+        "trustee_abn": "86007422522",
+        "trustee_name": "Telstra Super Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Telstra Super MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Telstra Superannuation Scheme",
+      "historical_rse_licensee": "Telstra Super Pty Ltd",
+      "historical_source_row": 64,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "91385943850",
+        "fund_name": "Unisuper",
+        "product_name": "UniSuper Balanced",
+        "product_type": "Generic",
+        "product_unique_identifier": "91385943850448",
+        "rse_registration": "R1001716",
+        "source_rows": [
+          90
+        ],
+        "trustee_abn": "54006027121",
+        "trustee_name": "Unisuper Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "UniSuper Balanced",
+        "current_rse_registration": "R1001716",
+        "current_source_row": 47,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "UniSuper Balanced",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Unisuper",
+      "historical_rse_licensee": "Unisuper Limited",
+      "historical_source_row": 65,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "53226460365",
+        "fund_name": "Aware Super",
+        "product_name": "Growth (MySuper)",
+        "product_type": "Material Goodwill",
+        "product_unique_identifier": "53226460365954",
+        "rse_registration": "R1005134",
+        "source_rows": [
+          8
+        ],
+        "trustee_abn": "11118202672",
+        "trustee_name": "Aware Super Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "VicSuper Growth (MySuper)",
+      "historical_product_type": "Material goodwill",
+      "historical_result": "Pass",
+      "historical_rse": "Aware Super",
+      "historical_rse_licensee": "Aware Super Pty Ltd",
+      "historical_source_row": 66,
+      "identity_status": "identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "unique_product_type_within_exact_fund"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "19905422981",
+        "fund_name": "Mercer Super Trust",
+        "product_name": "Virgin Money MySuper",
+        "product_type": "Material Goodwill",
+        "product_unique_identifier": "19905422981031",
+        "rse_registration": "R1067088",
+        "source_rows": [
+          52
+        ],
+        "trustee_abn": "79004717533",
+        "trustee_name": "Mercer Superannuation (Australia) Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "Virgin Money MySuper",
+        "current_rse_registration": "R1067088",
+        "current_source_row": 30,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Virgin Money MySuper",
+      "historical_product_type": "Material goodwill",
+      "historical_result": "Pass*",
+      "historical_rse": "Mercer Super Trust",
+      "historical_rse_licensee": "Mercer Superannuation (Australia) Limited",
+      "historical_source_row": 67,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "24496637884",
+        "fund_name": "Local Authorities Superannuation Fund",
+        "product_name": "Vision MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "24496637884417",
+        "rse_registration": "R1000603",
+        "source_rows": [
+          93
+        ],
+        "trustee_abn": "50082924561",
+        "trustee_name": "Vision Super Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": "Vision MySuper",
+        "current_rse_registration": "R1000603",
+        "current_source_row": 50,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Vision MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Pass",
+      "historical_rse": "Local Authorities Superannuation Fund",
+      "historical_rse_licensee": "Vision Super Pty Ltd",
+      "historical_source_row": 68,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "78421957449",
+        "fund_name": "Super Directions Fund",
+        "product_name": "Water Corporation MySuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "78421957449725",
+        "rse_registration": "R1056433",
+        "source_rows": [
+          61
+        ],
+        "trustee_abn": "31008428322",
+        "trustee_name": "N. M. Superannuation Proprietary Limited"
+      },
+      "current_continuity": {
+        "current_product_name": "Water Corporation MySuper",
+        "current_rse_registration": "R1056433",
+        "current_source_row": 31,
+        "status": "same_identifier_current"
+      },
+      "historical_product_name": "Water Corporation MySuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass*",
+      "historical_rse": "Super Directions Fund",
+      "historical_rse_licensee": "N. M. Superannuation Proprietary Limited",
+      "historical_source_row": 69,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "39827542991",
+        "fund_name": "Retirement Wrap",
+        "product_name": "Westpac Group Plan MySuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "39827542991329",
+        "rse_registration": "R1001327",
+        "source_rows": [
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20
+        ],
+        "trustee_abn": "63002916458",
+        "trustee_name": "BT Funds Management Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Westpac Group Plan MySuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass",
+      "historical_rse": "Retirement Wrap",
+      "historical_rse_licensee": "BT Funds Management Limited",
+      "historical_source_row": 70,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "78421957449",
+        "fund_name": "Super Directions Fund",
+        "product_name": "Woolworths Group MySuper",
+        "product_type": "Large Employer",
+        "product_unique_identifier": "78421957449799",
+        "rse_registration": "R1056433",
+        "source_rows": [
+          59
+        ],
+        "trustee_abn": "31008428322",
+        "trustee_name": "N. M. Superannuation Proprietary Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Woolworths Group MySuper",
+      "historical_product_type": "Large employer",
+      "historical_result": "Pass",
+      "historical_rse": "Super Directions Fund",
+      "historical_rse_licensee": "N. M. Superannuation Proprietary Limited",
+      "historical_source_row": 71,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "24248426878",
+        "fund_name": "Commonwealth Bank Group Super",
+        "product_name": "Accumulate Plus Balanced",
+        "product_type": "Generic",
+        "product_unique_identifier": "24248426878648",
+        "rse_registration": "R1056877",
+        "source_rows": [
+          28
+        ],
+        "trustee_abn": "76074519798",
+        "trustee_name": "Commonwealth Bank Officers Superannuation Corporation Pty Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Accumulate Plus Balanced",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "Commonwealth Bank Group Super",
+      "historical_rse_licensee": "Commonwealth Bank Officers Superannuation Corporation Pty Limited",
+      "historical_source_row": 72,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "30099320583",
+        "fund_name": "AMG Super",
+        "product_name": "AMG MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "30099320583624",
+        "rse_registration": "R1001006",
+        "source_rows": [
+          35
+        ],
+        "trustee_abn": "50055641757",
+        "trustee_name": "Equity Trustees Superannuation Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "AMG MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "AMG Super",
+      "historical_rse_licensee": "Equity Trustees Superannuation Limited",
+      "historical_source_row": 73,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "90194410365",
+        "fund_name": "ASGARD Independence Plan Division Two",
+        "product_name": "Asgard Employee MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "90194410365092",
+        "rse_registration": "R1055580",
+        "source_rows": [
+          12
+        ],
+        "trustee_abn": "63002916458",
+        "trustee_name": "BT Funds Management Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Asgard Employee MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "ASGARD Independence Plan Division Two",
+      "historical_rse_licensee": "BT Funds Management Limited",
+      "historical_source_row": 74,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "84421446069",
+        "fund_name": "AvSuper Fund",
+        "product_name": "AvSuper Growth (MySuper)",
+        "product_type": "Generic",
+        "product_unique_identifier": "84421446069940",
+        "rse_registration": "R1000153",
+        "source_rows": [
+          7
+        ],
+        "trustee_abn": "46050431797",
+        "trustee_name": "AvSuper Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "AvSuper Growth (MySuper)",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "AvSuper Fund",
+      "historical_rse_licensee": "AvSuper Pty Ltd",
+      "historical_source_row": 75,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "22277243559",
+        "fund_name": "Energy Industries Superannuation Scheme-Pool A",
+        "product_name": "Balanced (MySuper)",
+        "product_type": "Generic",
+        "product_unique_identifier": "22277243559311",
+        "rse_registration": "R1004861",
+        "source_rows": [
+          34
+        ],
+        "trustee_abn": "72077947285",
+        "trustee_name": "Energy Industries Superannuation Scheme Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "Balanced (MySuper)",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "Energy Industries Superannuation Scheme-Pool A",
+      "historical_rse_licensee": "Energy Industries Superannuation Scheme Pty Ltd",
+      "historical_source_row": 76,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "49620344668",
+        "fund_name": "Boc Gases Superannuation Fund",
+        "product_name": "BOC MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "49620344668116",
+        "rse_registration": "R1000832",
+        "source_rows": [
+          11
+        ],
+        "trustee_abn": "83080598821",
+        "trustee_name": "BOC Superannuation Pty Ltd"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "BOC MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "Boc Gases Superannuation Fund",
+      "historical_rse_licensee": "BOC Superannuation Pty Ltd",
+      "historical_source_row": 77,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "39827542991",
+        "fund_name": "Retirement Wrap",
+        "product_name": "BT Super MySuper",
+        "product_type": "Generic",
+        "product_unique_identifier": "39827542991267",
+        "rse_registration": "R1001327",
+        "source_rows": [
+          17
+        ],
+        "trustee_abn": "63002916458",
+        "trustee_name": "BT Funds Management Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "BT Super MySuper",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "Retirement Wrap",
+      "historical_rse_licensee": "BT Funds Management Limited",
+      "historical_source_row": 78,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "26458298557",
+        "fund_name": "Colonial First State FirstChoice Superannuation Trust",
+        "product_name": "Colonial First State FirstChoice Superannuation Trust",
+        "product_type": "Generic",
+        "product_unique_identifier": "26458298557923",
+        "rse_registration": "R1056150",
+        "source_rows": [
+          25
+        ],
+        "trustee_abn": "98002348352",
+        "trustee_name": "Colonial First State Investments Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "FirstChoice Employer Super",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "Colonial First State FirstChoice Superannuation Trust",
+      "historical_rse_licensee": "Colonial First State Investments Limited",
+      "historical_source_row": 79,
+      "identity_status": "identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "unique_product_type_within_exact_fund"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "24680629023",
+        "fund_name": "Australian Catholic Superannuation and Retirement Fund",
+        "product_name": "LifetimeOne",
+        "product_type": "Generic",
+        "product_unique_identifier": "24680629023451",
+        "rse_registration": "R1055436",
+        "source_rows": [
+          78
+        ],
+        "trustee_abn": "74064712607",
+        "trustee_name": "SCS Super Pty. Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "LifetimeOne",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "Australian Catholic Superannuation and Retirement Fund",
+      "historical_rse_licensee": "SCS Super Pty. Limited",
+      "historical_source_row": 80,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "66628776348",
+        "fund_name": "Christian Super",
+        "product_name": "My Ethical Super",
+        "product_type": "Generic",
+        "product_unique_identifier": "66628776348908",
+        "rse_registration": "R1004137",
+        "source_rows": [
+          23
+        ],
+        "trustee_abn": "68065040619",
+        "trustee_name": "Christian Super Pty Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "My Ethical Super",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "Christian Super",
+      "historical_rse_licensee": "Christian Super Pty Limited",
+      "historical_source_row": 81,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "26382680883",
+        "fund_name": "Labour Union Co-Operative Retirement Fund",
+        "product_name": "MySuper Balanced",
+        "product_type": "Generic",
+        "product_unique_identifier": "26382680883067",
+        "rse_registration": "R1067521",
+        "source_rows": [
+          43
+        ],
+        "trustee_abn": "18005502090",
+        "trustee_name": "L.U.C.R.F. Pty. Ltd."
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "MySuper Balanced",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "Labour Union Co-Operative Retirement Fund",
+      "historical_rse_licensee": "L.U.C.R.F. Pty. Ltd.",
+      "historical_source_row": 82,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "77455663441",
+        "fund_name": "Maritime Super",
+        "product_name": "MYSUPER INVESTMENT OPTION",
+        "product_type": "Generic",
+        "product_unique_identifier": "77455663441220",
+        "rse_registration": "R1001747",
+        "source_rows": [
+          48
+        ],
+        "trustee_abn": "43058013773",
+        "trustee_name": "Maritime Super Pty Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "MYSUPER INVESTMENT OPTION",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "Maritime Super",
+      "historical_rse_licensee": "Maritime Super Pty Limited",
+      "historical_source_row": 83,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    },
+    {
+      "canonical_link_created": false,
+      "contemporaneous_product": {
+        "fund_abn": "37024873660",
+        "fund_name": "The Victorian Independent Schools Superannuation Fund",
+        "product_name": "VISSF Balanced Option (MySuper Product)",
+        "product_type": "Generic",
+        "product_unique_identifier": "37024873660599",
+        "rse_registration": "R1000436",
+        "source_rows": [
+          92
+        ],
+        "trustee_abn": "11006586367",
+        "trustee_name": "V.I.S. Nominees Pty. Limited"
+      },
+      "current_continuity": {
+        "current_product_name": null,
+        "current_rse_registration": null,
+        "current_source_row": null,
+        "status": "not_in_current_register"
+      },
+      "historical_product_name": "VISSF Balanced Option (MySuper Product)",
+      "historical_product_type": "Generic",
+      "historical_result": "Fail",
+      "historical_rse": "The Victorian Independent Schools Superannuation Fund",
+      "historical_rse_licensee": "V.I.S. Nominees Pty. Limited",
+      "historical_source_row": 84,
+      "identity_status": "exact_name_identifier_candidate_requires_review",
+      "manual_review_required": true,
+      "match_count": 1,
+      "match_method": "exact_fund_and_product_name"
+    }
+  ],
+  "purpose": "Resolve APRA's August 2021 result rows to the Product Unique Identifiers in the immediately preceding official register, then assess current continuity by identifier rather than name."
+}

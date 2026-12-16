@@ -1,0 +1,162 @@
+{
+  "research_only": true,
+  "original_report_date": "2022-06-28",
+  "acceptance_context": "Original accepted packet proves a published report-acceptance letter and promised active consideration, not blanket adoption or implementation.",
+  "observations": [
+    {
+      "observation_number": 1,
+      "title": "Address Register",
+      "paraphrase": "Continue improvements, especially missing dwellings; examine Census/PES systemic gaps.",
+      "original_anchor": "obs1",
+      "closure_verified": false,
+      "status": "not_individually_followed_in_this_bounded_comparison",
+      "limit": "No conclusion of absence or non-implementation. General planned activity is insufficient to close this observation."
+    },
+    {
+      "observation_number": 2,
+      "title": "Regional and remote response",
+      "paraphrase": "Investigate response improvements and enumeration innovations.",
+      "original_anchor": "obs2",
+      "closure_verified": false,
+      "status": "not_individually_followed_in_this_bounded_comparison",
+      "limit": "No conclusion of absence or non-implementation. General planned activity is insufficient to close this observation."
+    },
+    {
+      "observation_number": 3,
+      "title": "Indigenous undercount",
+      "paraphrase": "Investigate persistent undercount and reliable administrative data for missing Indigenous-status responses, in partnership with Aboriginal and Torres Strait Islander peoples.",
+      "original_anchor": "obs3",
+      "closure_verified": false,
+      "status": "explicit_attributed_link_to_reported_exploration",
+      "evidence": [
+        "counts-link",
+        "counts-dates"
+      ],
+      "limit": "No verified missing-status implementation, partnership process or reduction in undercount. Existing analysis is not shown to have originated with the Panel; dates/update history unresolved."
+    },
+    {
+      "observation_number": 4,
+      "title": "Occupancy and imputation",
+      "paraphrase": "Refine administrative-data methods and investigate imputation for other missing people.",
+      "original_anchor": "obs4",
+      "closure_verified": false,
+      "status": "retrospective_2021_action_and_reported_future_plan",
+      "evidence": [
+        "retrospective-context",
+        "occupancy",
+        "reported-comparison",
+        "data-version",
+        "electricity-plan"
+      ],
+      "limit": "2021 actions predate 2022 observations. Later publication is not later implementation. Comparative figures are ABS reports, not independently replicated or isolated effects of electricity/the Panel."
+    },
+    {
+      "observation_number": 5,
+      "title": "Household electricity data",
+      "paraphrase": "Analyse household-level gains before expanding 2026 use, subject to a new privacy assessment informed by 2021.",
+      "original_anchor": "obs5",
+      "closure_verified": false,
+      "status": "published_household_data_plan_and_reported_PIA_engagement",
+      "evidence": [
+        "electricity-plan",
+        "pia-account"
+      ],
+      "limit": "Counterfactual avoided visits are not actual savings; underlying household analysis and electricity-specific PIA/response not reviewed. No verified 2026 operation, impact or full closure."
+    },
+    {
+      "observation_number": 6,
+      "title": "User experience",
+      "paraphrase": "Develop response innovations, including No-Census Number.",
+      "original_anchor": "obs6",
+      "closure_verified": false,
+      "status": "not_individually_followed_in_this_bounded_comparison",
+      "limit": "No conclusion of absence or non-implementation. General planned activity is insufficient to close this observation."
+    },
+    {
+      "observation_number": 7,
+      "title": "New topics",
+      "paraphrase": "Evaluate ADF service and long-term health topics before 2026 content consultation.",
+      "original_anchor": "obs7",
+      "closure_verified": false,
+      "status": "documented_question_design_outcomes",
+      "evidence": [
+        "health-design",
+        "adf-design",
+        "topic-review",
+        "topics-updates"
+      ],
+      "limit": "Health retained with liver-disease category and mental-health instruction; ADF retained without change. No evaluation established before February 2023 consultation, no proven Panel causation or actual collection/impact. Current page includes later updates."
+    },
+    {
+      "observation_number": 8,
+      "title": "Future assurance",
+      "paraphrase": "Continue independent Panel assurance for later censuses.",
+      "original_anchor": "obs8",
+      "closure_verified": false,
+      "status": "activity_listed_in_program_assurance_plan_only",
+      "evidence": [
+        "anao-plan",
+        "anao-scope"
+      ],
+      "limit": "Plan listing does not establish appointments, operational Panel, completed review or report. Different table label retained; cyber audit did not assess statistical quality/privacy. Reference-only evidence."
+    }
+  ],
+  "dated_claims": [
+    {
+      "source_id": "observations",
+      "publication_label": "28 June 2022, 10:00am AEST"
+    },
+    {
+      "source_id": "efficiency",
+      "publication_label": "3 December 2025, 11:30am AEDT"
+    },
+    {
+      "source_id": "topics",
+      "publication_label": "25 November 2025, 11:30am AEDT; current text also refers to July 2026 publications as released; passage-level update chronology unknown"
+    },
+    {
+      "source_id": "counts",
+      "publication_label": "Released 4/04/2023; separate release-date-and-time field 17/04/2024 11:30am AEST; current text also plans first-half-2026 analysis. Unreconciled fields and update chronology"
+    },
+    {
+      "source_id": "admin2021",
+      "publication_label": "20 January 2023, 11:30am AEDT"
+    },
+    {
+      "source_id": "admin2026",
+      "publication_label": "3 December 2025, 11:30am AEDT"
+    },
+    {
+      "source_id": "anao",
+      "publication_label": "27 May 2026; Auditor-General Report 34 of 2025\u201326"
+    }
+  ],
+  "reported_quantities": [
+    {
+      "value": 200000,
+      "unit": "empty-house visits",
+      "type": "2021 counterfactual using proposed approach",
+      "actual_savings": false,
+      "anchor": "electricity-plan"
+    },
+    {
+      "values": [
+        320000,
+        230000
+      ],
+      "years": [
+        2016,
+        2021
+      ],
+      "unit": "excess imputed people due to occupancy errors, approximately",
+      "source_reported_percent": [
+        1.4,
+        0.9
+      ],
+      "type": "ABS retrospective PES comparison; not independent reanalysis or isolated causal effect",
+      "anchor": "reported-comparison"
+    }
+  ],
+  "canonical_edges_proposed": [],
+  "causal_effect_or_full_implementation_verified": false
+}

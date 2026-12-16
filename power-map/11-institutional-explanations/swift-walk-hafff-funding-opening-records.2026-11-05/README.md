@@ -1,0 +1,7 @@
+# Swift Walk: named funding and opening accounts
+
+The [government release](https://ministers.treasury.gov.au/ministers/clare-oneil-2025/media-releases/housing-australia-future-fund-completes-largest-project) and [HESTA participant statement](https://www.hesta.com.au/about-us/media-centre/assemble-housing-choices-australia-and-hesta-open-swift-walk-in-melbourne) identify Swift Walk in Kensington. [Six findings](findings.json) and [ten locators](anchors.json) distinguish reported HAFFF award, financing roles and opening from original instruments, cash settlement and all-unit occupancy.
+
+A [Treasury public briefing pack](https://treasury.gov.au/sites/default/files/2025-08/foi-3957_0.pdf) recounts an unnamed Round One contract tranche. It does not establish a named Swift Walk contract match within the inspected text. A public funding-announcement pointer failed before its destination could be authenticated and is stopped without recovery.
+
+[Sources](sources.json), [coverage](search-log.json), [assistant mode2 decisions](decisions.json), [process](process.json), [verification](verification.json) and [next step](next-step.json) preserve the exact scope. Formal Round One project-row matching, signed terms and payments remain open. The 272 social/affordable homes are a subset of 362 total homes; H196 aggregate cohorts remain unmatched. No private records, source archive, visual or OS-denial retry, canonical changes or hold release.

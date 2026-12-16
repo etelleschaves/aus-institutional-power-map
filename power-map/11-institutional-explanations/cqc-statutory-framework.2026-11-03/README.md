@@ -1,0 +1,17 @@
+# Central Queensland Coal: historical statutory framework
+
+Selected statutory authority is now verified independently of the stopped project sources. Nine qualified findings were accepted by the assistant under mode 2; no individual user or independent review or case-compliance certification.
+
+The official [Queensland point-in-time Act](https://www.legislation.qld.gov.au/view/whole/html/2021-04-28/act-1994-062) links a PDF current as at 23 April 2021, covering the requested 28 April 2021 point. Federal Register metadata identifies EPBC compilations [51 for December 2017](https://www.legislation.gov.au/C2004A00485/2017-12-15/text), [56 for April 2021](https://www.legislation.gov.au/C2004A00485/2021-04-28/text) and [59 for February 2023](https://www.legislation.gov.au/C2004A00485/2023-02-08/text). Exact intervals, linked text volumes and comparisons are in the [framework](framework.json).
+
+Queensland ss57–60 distinguish report preparation, recommendations and completion of the EIS process from the separate site-specific approval/refusal in s172. Section139 provides a conditional information-stage exception. Sections515–517 provide delegation mechanisms, without establishing the report signatory’s original grant.
+
+EPBC ss47/83 distinguish accredited assessment from Part9 approval. The s130 clock runs from ministerial receipt, with written extensions and excluded periods; the report’s publication date does not establish the deadline. Sections131/131AA require specified invitations, whereas public invitation at the s131A decision stage is discretionary. This qualifies the earlier interview account without alleging noncompliance.
+
+IESC establishment/functions and the conditional duty to obtain and consider advice remain distinct from ministerial decision power. Section133(7) requires notice of refusal; the original notice and reasons remain missing. Selected considerations and precautionary requirements were checked under ss136–139 and391. Section515 permits specified federal delegations by signed instrument; no actual grant is inferred.
+
+The 13 selected 2021/2023 federal ranges are identical after normalized extraction; two IESC ranges also match 2017/2021. This is not whole-law equivalence. The original bilateral agreement, Queensland declared-state instrument, complete controlling-provision mapping, later scientific advice, delegation, receipt/extensions, service, compliance and review history remain unverified. The inherited **2016/7851 versus2017/8007** conflict remains unresolved; no unsupported project identity is chosen. No delivery or environmental improvement follows from statutory authority.
+
+[Sources](sources.json), [32range anchors and four PDF pages](anchors.json), [findings](findings.json), [decisions](decisions.json), [search limits](search-log.json) and [verification](verification.json) are saved. Eleven successful captures comprise ten HTML files and one 790-page PDF; four PDF pages were visually reviewed. Captures are current temporary working inputs, not governed archives. No stopped project source was requested. Preservation covers 1,696 scoped files and v27’s 216 links, not the complete workspace/live database. All 11 holds and seven NSW gates remain.
+
+The [case packet](../cqc-environmental-assessment.2026-11-03/README.md) is unchanged. [Next step](next-step.json): integrate the statutory findings; original event evidence requires a new permissible lead. No canonical, catalogue, schema or queue changes.

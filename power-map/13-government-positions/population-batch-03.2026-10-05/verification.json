@@ -1,0 +1,115 @@
+{
+  "verified_on": "2026-10-05",
+  "batch_id": "government-positions-batch-03",
+  "status": "passed",
+  "validator_ok": true,
+  "tests": {
+    "original_spine": 27,
+    "batch_two": 20,
+    "batch_three": 62,
+    "total": 109,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ]
+  },
+  "parent_snapshots": {
+    "original_spine_checked_files": 9,
+    "batch_two_checked_files": 14,
+    "all_recorded_hashes_unchanged": true
+  },
+  "canonical_hashes_unchanged": true,
+  "review": {
+    "type": "assistant_checks_not_human_approval",
+    "result": "No blocking integration defect found.",
+    "scope": [
+      "One-to-one mapping of all 53 research seeds to new position records",
+      "All 11 institution dispositions and selected body-index links",
+      "13 regulator seeds and six source observations compared against researcher output",
+      "Earlier catalogue rows and taxonomy preserved; five manifest parent hashes match",
+      "No duplicate keys or same-context titles"
+    ],
+    "caveats": [
+      "Inherited oversight domain/facets are coarse for drafting and prosecution; they do not assert oversight powers.",
+      "Not an independent re-fetch or source-byte audit of every source.",
+      "No P or coworker approval is claimed."
+    ]
+  },
+  "counts": {
+    "new_position_records": 53,
+    "new_identifiable_positions": 43,
+    "new_pools": 10,
+    "identifiable_positions": 130,
+    "position_pools": 19,
+    "role_templates": 211,
+    "institutional_contexts": 89,
+    "new_source_observations": 19,
+    "selected_institutions": 11,
+    "directory_rows": 197,
+    "directory_rows_linked_to_sampled_contexts": 35,
+    "directory_rows_awaiting_position_research": 162
+  },
+  "readable_register_checks": {
+    "new_position_rows": 53,
+    "directory_rows": 197,
+    "markdown_read_back": true,
+    "rendered_layout_verified": false
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/catalog.json",
+      "sha256": "5be6f3114ee7e51721373c920bd94d2cca89d60c84b0c911f2303df5e919584c"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/body-universe.json",
+      "sha256": "059e704e00c2233dcc780ca51607819d22a71ed50679e1a6c0ab281f916a1151"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/batch-manifest.json",
+      "sha256": "d1d63bc296395cf59db2a50162021bfaaaae60630a3fa9260febf7e80289048d"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/research-services.json",
+      "sha256": "5ef60693974ab529f4402e08003fe49ec3c968a7b1d9fa254590de5a9cd332ce"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/research-regulators.json",
+      "sha256": "b720ff835f427f299b51d2041d8831b9286e4ff9ef724294348aa490513cd68f"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/research-justice.json",
+      "sha256": "1d100901c1de45e666187ab054aa38f599e64c055ef5baa9cf92547a72d1cedd"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/validate_batch.py",
+      "sha256": "a3df520a1690c9279a7f6ef2ff2d1d99b6f8d23a102221812416b01a75e39dab"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/test_batch.py",
+      "sha256": "049805a51b033f0bee84a0b10d44e209361c7c325cd70fc0fc300cdca1f4c8b8"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/README.md",
+      "sha256": "cf84c07a1cdd0864eb38be1371d2eb26dc1aee72a36860844fc3c36ca93b1d97"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/Position_register.md",
+      "sha256": "7dd81e00701967af04be6c5879970e91588cb11f1bea18ced73fd6aa0757591f"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/Sources_and_gaps.md",
+      "sha256": "808090ac872c3dbf64a886d61a2a58e51900bf38a0e8b9a2acabc0145c492ed4"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-03.2026-10-05/Body_research_ledger.md",
+      "sha256": "f2b6dede24167e603c2ebac6390f5059dd905eae094d7070ae3cfb1bfb77b485"
+    }
+  ],
+  "limits": [
+    "Validation checks structure and accounting, not legal currency, source meaning, canonical identity or national completeness.",
+    "ATO Directory freshness requires further reconciliation; published role labels are not a certified current chart.",
+    "Source references only; webpage bytes and linked charts not archived.",
+    "No holders, canonical import, outreach or MCP deployment."
+  ]
+}

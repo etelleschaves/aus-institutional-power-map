@@ -1,0 +1,95 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "\"52865\" \"Luvium\" site:training.gov.au"
+    },
+    {
+      "q": "\"Luvium\" \"qualification\" \"cancel\" \"training.gov.au\""
+    }
+  ],
+  "query_calls": 1,
+  "unique_primary_provider_resources": 1,
+  "observed_public_URLs": [
+    "https://training.gov.au/Organisation/Details/52865",
+    "https://training.gov.au/Organisation/Details/52865/summary"
+  ],
+  "guarded_source_operations": 3,
+  "public_views_read": [
+    "summary",
+    "RD0006184_details",
+    "RD0005066_details"
+  ],
+  "original_decisions_or_private_records_read": 0,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "browser_notes": {
+    "created_tab": "23",
+    "closed": true,
+    "public_AX_only": true,
+    "normal_public_UI_details": true,
+    "private_student_records_or_USI_accessed": false,
+    "underlying_API_exports_or_downloads_used": false,
+    "screenshots_or_source_bytes_saved": false,
+    "requested_url": "https://training.gov.au/Organisation/Details/52865",
+    "resolved_view": "https://training.gov.au/Organisation/Details/52865/summary",
+    "show_history_switch": "no",
+    "selected_decision_views": [
+      "RD0006184",
+      "RD0005066"
+    ],
+    "publication_timestamp_seen": false
+  },
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/asqa-luvium-registration-qualification-stages.2026-11-04/next-step.json",
+      "sha256": "a087dbc135bf893621e67df55ed3fd5d5d18caa7640b46bd17373771b836f7f1"
+    },
+    "stops_checked": 87,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open public National Register provider record in browser for visible summary/history/decision navigation, no login/private records/API",
+        "url": "https://training.gov.au/Organisation/Details/52865",
+        "preflight_passed": true,
+        "stops_at_preflight": 87
+      },
+      {
+        "operation": "open public Details for RD0006184 within successful provider summary using visible button; no private student record",
+        "url": "https://training.gov.au/Organisation/Details/52865/summary",
+        "preflight_passed": true,
+        "stops_at_preflight": 87
+      },
+      {
+        "operation": "open public Details for provider cancellation RD0005066 within successful summary, no personal records",
+        "url": "https://training.gov.au/Organisation/Details/52865/summary",
+        "preflight_passed": true,
+        "stops_at_preflight": 87
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Two query strings in one call identified the official provider record. One initial public browser navigation automatically resolved to Summary; two visible Details controls opened public dialogs. AX reads after normal load completion were used, not hidden APIs or private records. Show history no; no other tabs/contacts/addresses/scope/private USI validation explored. Tab23 closed and empty task-tab inventory verified.",
+  "not_opened": [
+    "All87 inherited stops/two aliases/ABCB remain untouched.",
+    "No ABR/ASIC link, student/USI Transcript Service, private portal, regulator contact, tribunal case file, download/export/API or original signed decision accessed.",
+    "No current qualifications/units tables or other providers were explored; generic qualification-product status is not this certificate decision. Global training-package banner is not provider-publication metadata.",
+    "Search-only ASQA FAQ/news/social/other training pages not reopened or used as independent register evidence. No source archive, screenshot/visual review, upload/publication or excluded RSL artifact/validator access."
+  ],
+  "result": "Nine qualified findings from one successful public provider resource and two decision details. First-publication metadata and original law/decision/delegation/review/individual outcomes remain gaps. No source failure or new stop."
+}

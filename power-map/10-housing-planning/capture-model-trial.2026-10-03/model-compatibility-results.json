@@ -1,0 +1,439 @@
+{
+  "kind": "waterloo_offline_synthetic_model_compatibility_probe",
+  "generated_at": "2026-10-03T19:30:10.759638+00:00",
+  "script_sha256": "1721c74530137726e7a9bc88376ca9252c3eba7125febcc8ba9ec43dcc044c13",
+  "ontology_release": {
+    "version": "0.3.0",
+    "path_relative_to_power_map": "01-ontology/releases/ontology-release.v0.3.0.json",
+    "sha256": "18c5b4364d2516e27fc694655b7d6a314cece64f02be0f56aae48fa9ab2d3d8e"
+  },
+  "runtime": {
+    "python": "3.14.7",
+    "jsonschema": "4.26.0"
+  },
+  "controls": {
+    "offline": true,
+    "synthetic_in_memory_ids_only": true,
+    "database_opened": false,
+    "canonical_writes": 0,
+    "source_evidence_claims_tested": 0,
+    "ontology_changes": 0,
+    "import_readiness_established": false
+  },
+  "not_tested": [
+    "Runtime corpus QA or database integrity",
+    "Canonical identity resolution or endpoint approval",
+    "Evidence accuracy, availability, rights or privacy",
+    "Historical or legal interpretation of any Waterloo source"
+  ],
+  "input_files": {
+    "event_schema": {
+      "path_relative_to_power_map": "01-ontology/schemas/event.schema.v0.1.0.json",
+      "sha256": "530e0b0426944f0601392a1cb39d1970286bbc1c8b088edae200c721243af0d1",
+      "frozen_release_sha256": "530e0b0426944f0601392a1cb39d1970286bbc1c8b088edae200c721243af0d1",
+      "matches_frozen_release": true
+    },
+    "claim_schema": {
+      "path_relative_to_power_map": "01-ontology/schemas/claim.schema.v0.1.0.json",
+      "sha256": "090a4a895aaf542507f29aba425a76fa63fc248d5579ea8c3cf0f8e37fedbe8e",
+      "frozen_release_sha256": "090a4a895aaf542507f29aba425a76fa63fc248d5579ea8c3cf0f8e37fedbe8e",
+      "matches_frozen_release": true
+    },
+    "vocabulary": {
+      "path_relative_to_power_map": "01-ontology/controlled-vocabulary.v0.2.0.json",
+      "sha256": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609",
+      "frozen_release_sha256": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609",
+      "matches_frozen_release": true
+    }
+  },
+  "vocabulary_predicate_names": [
+    "ADMINISTERS",
+    "AMENDS",
+    "APPOINTS",
+    "AUDITS",
+    "CAN_VETO_BY",
+    "CONSULTS",
+    "DELIVERS_SERVICE_FOR",
+    "ESTABLISHES",
+    "FORMER_ROLE_AT",
+    "FUNDS_GRANT",
+    "HAS_DEFAULT_FLOW_TO",
+    "HOLDS_OFFICE",
+    "IMPLEMENTS",
+    "INVESTS_IN",
+    "LOBBIES_FOR",
+    "MEMBER_OF",
+    "NOMINATES_DIRECTOR_TO",
+    "NOTIFIES",
+    "OFFERS",
+    "OPERATES",
+    "OPPOSES_REFORM",
+    "OWNS",
+    "PROCURES_FROM",
+    "PROPOSES_CHANGE_TO",
+    "PUBLISHES",
+    "REGULATES",
+    "REPRESENTS",
+    "RESPONSIBLE_FOR",
+    "REVIEWS_DECISION_OF",
+    "SHARES_DIRECTOR_WITH",
+    "SITS_ON_ADVISORY_BODY",
+    "SUBMITS_TO",
+    "SUCCEEDS",
+    "SUPPORTS_REFORM"
+  ],
+  "checks": [
+    {
+      "check_id": "frozen_hash_event_schema",
+      "expected": "530e0b0426944f0601392a1cb39d1970286bbc1c8b088edae200c721243af0d1",
+      "actual": "530e0b0426944f0601392a1cb39d1970286bbc1c8b088edae200c721243af0d1",
+      "expectation_met": true
+    },
+    {
+      "check_id": "frozen_hash_claim_schema",
+      "expected": "090a4a895aaf542507f29aba425a76fa63fc248d5579ea8c3cf0f8e37fedbe8e",
+      "actual": "090a4a895aaf542507f29aba425a76fa63fc248d5579ea8c3cf0f8e37fedbe8e",
+      "expectation_met": true
+    },
+    {
+      "check_id": "frozen_hash_vocabulary",
+      "expected": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609",
+      "actual": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609",
+      "expectation_met": true
+    },
+    {
+      "check_id": "event_type_decision",
+      "schema": "event_schema",
+      "expected": "valid",
+      "actual": "valid",
+      "expectation_met": true,
+      "fixture_is_synthetic": true,
+      "fixture": {
+        "schema_version": "0.1.0",
+        "record_type": "event",
+        "event_id": "evt-synthetic-waterloo-model-probe",
+        "event_type": "decision",
+        "name": "Synthetic model compatibility fixture, not a historical event",
+        "event_date": "2000-01-01",
+        "date_precision": "day",
+        "decision_stage": "authorization",
+        "participants": [
+          {
+            "entity_id": "ent-synthetic-fixture-actor",
+            "role": "fixture_actor"
+          }
+        ],
+        "reform_ids": [
+          "ent-synthetic-fixture-reform"
+        ],
+        "jurisdictions": [
+          "synthetic_fixture_only"
+        ],
+        "outcome_status": "unknown",
+        "review_status": "proposed",
+        "confidence": "low",
+        "source_ids": [
+          "src-synthetic-fixture-source"
+        ],
+        "created_at": "2000-01-01T00:00:00Z",
+        "updated_at": "2000-01-01T00:00:00Z"
+      },
+      "validation_errors": [],
+      "interpretation_limit": "Only schema compatibility; IDs do not resolve to real entities or evidence."
+    },
+    {
+      "check_id": "event_type_publication",
+      "schema": "event_schema",
+      "expected": "valid",
+      "actual": "valid",
+      "expectation_met": true,
+      "fixture_is_synthetic": true,
+      "fixture": {
+        "schema_version": "0.1.0",
+        "record_type": "event",
+        "event_id": "evt-synthetic-waterloo-model-probe",
+        "event_type": "publication",
+        "name": "Synthetic model compatibility fixture, not a historical event",
+        "event_date": "2000-01-01",
+        "date_precision": "day",
+        "decision_stage": "rulemaking",
+        "participants": [
+          {
+            "entity_id": "ent-synthetic-fixture-actor",
+            "role": "fixture_actor"
+          }
+        ],
+        "reform_ids": [
+          "ent-synthetic-fixture-reform"
+        ],
+        "jurisdictions": [
+          "synthetic_fixture_only"
+        ],
+        "outcome_status": "unknown",
+        "review_status": "proposed",
+        "confidence": "low",
+        "source_ids": [
+          "src-synthetic-fixture-source"
+        ],
+        "created_at": "2000-01-01T00:00:00Z",
+        "updated_at": "2000-01-01T00:00:00Z"
+      },
+      "validation_errors": [],
+      "interpretation_limit": "Only schema compatibility; IDs do not resolve to real entities or evidence."
+    },
+    {
+      "check_id": "event_type_commencement",
+      "schema": "event_schema",
+      "expected": "valid",
+      "actual": "valid",
+      "expectation_met": true,
+      "fixture_is_synthetic": true,
+      "fixture": {
+        "schema_version": "0.1.0",
+        "record_type": "event",
+        "event_id": "evt-synthetic-waterloo-model-probe",
+        "event_type": "commencement",
+        "name": "Synthetic model compatibility fixture, not a historical event",
+        "event_date": "2000-01-01",
+        "date_precision": "day",
+        "decision_stage": "implementation",
+        "participants": [
+          {
+            "entity_id": "ent-synthetic-fixture-actor",
+            "role": "fixture_actor"
+          }
+        ],
+        "reform_ids": [
+          "ent-synthetic-fixture-reform"
+        ],
+        "jurisdictions": [
+          "synthetic_fixture_only"
+        ],
+        "outcome_status": "commenced",
+        "review_status": "proposed",
+        "confidence": "low",
+        "source_ids": [
+          "src-synthetic-fixture-source"
+        ],
+        "created_at": "2000-01-01T00:00:00Z",
+        "updated_at": "2000-01-01T00:00:00Z"
+      },
+      "validation_errors": [],
+      "interpretation_limit": "Only schema compatibility; IDs do not resolve to real entities or evidence."
+    },
+    {
+      "check_id": "event_type_submission_made",
+      "schema": "event_schema",
+      "expected": "valid",
+      "actual": "valid",
+      "expectation_met": true,
+      "fixture_is_synthetic": true,
+      "fixture": {
+        "schema_version": "0.1.0",
+        "record_type": "event",
+        "event_id": "evt-synthetic-waterloo-model-probe",
+        "event_type": "submission_made",
+        "name": "Synthetic model compatibility fixture, not a historical event",
+        "event_date": "2000-01-01",
+        "date_precision": "day",
+        "decision_stage": "consultation",
+        "participants": [
+          {
+            "entity_id": "ent-synthetic-fixture-actor",
+            "role": "fixture_actor"
+          }
+        ],
+        "reform_ids": [
+          "ent-synthetic-fixture-reform"
+        ],
+        "jurisdictions": [
+          "synthetic_fixture_only"
+        ],
+        "outcome_status": "completed",
+        "review_status": "proposed",
+        "confidence": "low",
+        "source_ids": [
+          "src-synthetic-fixture-source"
+        ],
+        "created_at": "2000-01-01T00:00:00Z",
+        "updated_at": "2000-01-01T00:00:00Z"
+      },
+      "validation_errors": [],
+      "interpretation_limit": "Only schema compatibility; IDs do not resolve to real entities or evidence."
+    },
+    {
+      "check_id": "conditional_outcome_not_in_event_enum",
+      "schema": "event_schema",
+      "expected": "invalid",
+      "actual": "invalid",
+      "expectation_met": true,
+      "fixture_is_synthetic": true,
+      "fixture": {
+        "schema_version": "0.1.0",
+        "record_type": "event",
+        "event_id": "evt-synthetic-waterloo-model-probe",
+        "event_type": "decision",
+        "name": "Synthetic model compatibility fixture, not a historical event",
+        "event_date": "2000-01-01",
+        "date_precision": "day",
+        "decision_stage": "authorization",
+        "participants": [
+          {
+            "entity_id": "ent-synthetic-fixture-actor",
+            "role": "fixture_actor"
+          }
+        ],
+        "reform_ids": [
+          "ent-synthetic-fixture-reform"
+        ],
+        "jurisdictions": [
+          "synthetic_fixture_only"
+        ],
+        "outcome_status": "conditional",
+        "review_status": "proposed",
+        "confidence": "low",
+        "source_ids": [
+          "src-synthetic-fixture-source"
+        ],
+        "created_at": "2000-01-01T00:00:00Z",
+        "updated_at": "2000-01-01T00:00:00Z"
+      },
+      "validation_errors": [
+        {
+          "instance_path": [
+            "outcome_status"
+          ],
+          "message": "'conditional' is not one of ['announced', 'proposed', 'consulting', 'introduced', 'enacted', 'commenced', 'implemented', 'completed', 'withdrawn', 'unknown']"
+        }
+      ],
+      "interpretation_limit": "Conditional meaning needs an accurate allowed state and separately preserved detail; no enum change is approved."
+    },
+    {
+      "check_id": "source_local_participant_not_canonical_id",
+      "schema": "event_schema",
+      "expected": "invalid",
+      "actual": "invalid",
+      "expectation_met": true,
+      "fixture_is_synthetic": true,
+      "fixture": {
+        "schema_version": "0.1.0",
+        "record_type": "event",
+        "event_id": "evt-synthetic-waterloo-model-probe",
+        "event_type": "decision",
+        "name": "Synthetic model compatibility fixture, not a historical event",
+        "event_date": "2000-01-01",
+        "date_precision": "day",
+        "decision_stage": "authorization",
+        "participants": [
+          {
+            "entity_id": "waterloo-local:resident-document-001",
+            "role": "fixture_actor"
+          }
+        ],
+        "reform_ids": [
+          "ent-synthetic-fixture-reform"
+        ],
+        "jurisdictions": [
+          "synthetic_fixture_only"
+        ],
+        "outcome_status": "unknown",
+        "review_status": "proposed",
+        "confidence": "low",
+        "source_ids": [
+          "src-synthetic-fixture-source"
+        ],
+        "created_at": "2000-01-01T00:00:00Z",
+        "updated_at": "2000-01-01T00:00:00Z"
+      },
+      "validation_errors": [
+        {
+          "instance_path": [
+            "participants",
+            0,
+            "entity_id"
+          ],
+          "message": "'waterloo-local:resident-document-001' does not match '^ent-[a-z0-9][a-z0-9-]*$'"
+        }
+      ],
+      "interpretation_limit": "A source-local key is not a canonical person. A conforming ent- prefix alone would still not prove identity."
+    },
+    {
+      "check_id": "claim_schema_allows_null_submission_event",
+      "schema": "claim_schema",
+      "expected": "valid",
+      "actual": "valid",
+      "expectation_met": true,
+      "fixture_is_synthetic": true,
+      "fixture": {
+        "schema_version": "0.1.0",
+        "record_type": "claim",
+        "claim_id": "clm-00000000000000000000000000000001",
+        "claimant_id": "ent-synthetic-fixture-actor",
+        "reform_id": "ent-synthetic-fixture-reform",
+        "component_id": "cmp-00000000000000000000000000000001",
+        "submission_event_id": null,
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Synthetic schema fixture, not a Waterloo source assertion.",
+        "reasons": [],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "review_status": "proposed",
+        "confidence": "low",
+        "source_anchor_ids": [
+          "anc-synthetic-fixture-anchor"
+        ],
+        "created_at": "2000-01-01T00:00:00Z",
+        "updated_at": "2000-01-01T00:00:00Z"
+      },
+      "validation_errors": [],
+      "interpretation_limit": "NOT runtime QA acceptance: corpus_qa.py:207 requires a submission event for position claims. No runtime or DB check was performed."
+    },
+    {
+      "check_id": "no_explicit_delegation_predicates",
+      "candidate_names_checked": [
+        "DELEGATES_TO",
+        "DELEGATES_AUTHORITY_TO",
+        "REQUESTS_AUTHORITY_FROM"
+      ],
+      "expected": [],
+      "actual": [],
+      "expectation_met": true,
+      "interpretation_limit": "Exact-name absence check only. Broader semantic limitations are documented in Model_semantics_findings.md; no existing predicate may be repurposed by this probe."
+    },
+    {
+      "check_id": "no_explicit_obligation_predicates",
+      "candidate_names_checked": [
+        "OBLIGATES",
+        "OBLIGED_TO",
+        "REQUIRES",
+        "REQUIRES_DELIVERY_OF"
+      ],
+      "expected": [],
+      "actual": [],
+      "expectation_met": true,
+      "interpretation_limit": "Exact-name absence check only. Broader semantic limitations are documented in Model_semantics_findings.md; no existing predicate may be repurposed by this probe."
+    },
+    {
+      "check_id": "no_explicit_spatial_predicates",
+      "candidate_names_checked": [
+        "WITHIN",
+        "CONTAINS",
+        "OVERLAPS",
+        "COVERS",
+        "LOCATED_IN"
+      ],
+      "expected": [],
+      "actual": [],
+      "expectation_met": true,
+      "interpretation_limit": "Exact-name absence check only. Broader semantic limitations are documented in Model_semantics_findings.md; no existing predicate may be repurposed by this probe."
+    }
+  ],
+  "summary": {
+    "checks": 13,
+    "expectations_met": 13,
+    "unexpected_results": [],
+    "passed": true
+  }
+}

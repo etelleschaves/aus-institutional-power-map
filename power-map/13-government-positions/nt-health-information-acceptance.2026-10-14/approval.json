@@ -1,0 +1,73 @@
+{
+  "document_type": "nt_commissioner_office_research_acceptance",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-14",
+  "approval_actor": "user",
+  "user_instruction": "approved",
+  "approval_context": "Approval in response to the two pending recommendations NTH1 and NTI1, explicitly presented as research acceptance without catalogue/canonical application.",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approved_decision_ids": [
+    "NTH1",
+    "NTI1"
+  ],
+  "approved_review_index": {
+    "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/recommendations.json",
+    "sha256": "e2f441d73e460313a96730dab870148ded9666fd625f661c0ece55c91628c1be"
+  },
+  "approved_decision_sheet": {
+    "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/README.md",
+    "sha256": "71ee1c663b4549d91f1f9ec635a68829d7febf1f85e39fdff9c0cdca4612e217"
+  },
+  "scope": "Accept both exact bounded office-continuity research conclusions across 1 June 2026. Resolve those two research questions through this additive record, retaining substantive gaps and reconsideration triggers.",
+  "authorized_recording": "Separate approval and acceptance ledger with current navigation update; preserve frozen studies and earlier NT4 acceptance.",
+  "retained_global_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "not_authorized": [
+    "Catalogue admission, canonical identity relation or merge, or continuity-queue application",
+    "Holder or appointment records, authority edges or actual-matter findings",
+    "Release of the eleven global holds or catalogue-admission holds",
+    "Schema, application UI, database or source-archive changes",
+    "New research, outreach, emails or MCP deployment"
+  ],
+  "preservation": {
+    "review_receipt_ref": {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/verification.json",
+      "sha256": "221edfb766c5d104c6a7400a067f968131023eb41dd7c4191c9ec410f5060b8e"
+    },
+    "baseline_ref": {
+      "path": "power-map/13-government-positions/nt-health-information-identity.2026-10-14/preservation-baseline.json",
+      "sha256": "f68f10fec66a7b09fb13e688e2250d7060de28fa9e5e01ccf0ed9b4b06314505"
+    },
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "2d86483f9cad5e321a11cdbe2578bf91b34898bc8df6b96c174ea79907eed121"
+    },
+    "navigation_after_sha256": "8125fcf5a190c9787efc073652661a2dcbf12aeaf7d859ec758e71dd7d9f8fc7"
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_identity_changed": false,
+    "continuity_queue_changed": false,
+    "database_writes": false,
+    "holder_records_added": 0,
+    "source_archive_added": false,
+    "outreach": false,
+    "mcp_deployed": false,
+    "global_holds_released": []
+  }
+}

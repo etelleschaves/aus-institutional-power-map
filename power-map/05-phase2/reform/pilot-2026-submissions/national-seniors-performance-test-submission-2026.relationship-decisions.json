@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:53:00Z",
+    "authorization_note": "Approved for the governed 2026 submission pilot.",
+    "reviewer": "MAW-AUS project owner"
+  },
+  "batch_id": "rbt-31549011b0b3564488c4081120ad4e75",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "d3fd8cd457ea8939d22e5f58e6003cf82805501994a675de2878c38b3c3c95cf",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "SUBMITS_TO",
+      "qualifiers": {
+        "document": "public submission"
+      },
+      "queue_item_id": "rev-1104ea267ebf5e45a3dc0cec5018e64b",
+      "rationale": "Create the declared public institutional submission source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-647a2635b7e15b69b4cfa6c8a4231af1",
+      "source_external_key": "relationship:national-seniors:submits-to:c2026-763205",
+      "source_record_id": "srec-2b708154e0c95113a1cc77e7924ff110",
+      "subject_id": "ent-f19af54f174256f7927b03c88cfc46bd"
+    }
+  ],
+  "generated_at": "2026-09-14T16:53:00Z",
+  "ingest_run_id": "run-2de0fcd14fd4505fae6ab1a0895cc466",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "national-seniors-performance-test-submission-2026",
+  "status": "approved"
+}

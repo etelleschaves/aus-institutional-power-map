@@ -1,0 +1,297 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:ewon.com.au Constitution Charter 2007 clause 6 ombudsman",
+    "site:ewon.com.au \"Constitution\" \"2006\"",
+    "site:ewon.com.au \"Our Constitution and Charter\"",
+    "site:ewon.com.au \"Constitution\" \"2007\" \"6.1\"",
+    "site:ewon.com.au \"Charter\" \"2007\" \"2004\"",
+    "site:ewon.com.au \"Constitution\" \"2007\" filetype:pdf -Determination -Submission -Annual",
+    "site:ewon.com.au \"Constitution\" \"2004\" \"6.\"",
+    "site:ewon.com.au \"Constitution\" \"2007\" -Determination -binding -Insights -Charter -independent -AnnualReport2026",
+    "site:ewon.com.au \"Constitution\" \"6.1\" \"2005\"",
+    "site:legislation.nsw.gov.au \"Electricity Supply Act 1995\" \"2007\" \"96B\""
+  ],
+  "query_calls": 4,
+  "unique_primary_targets": 6,
+  "readable_primary_publications": 4,
+  "selected_substantive_text_publications": 4,
+  "guarded_source_operations": 11,
+  "exact_destination_preflighted_operations": 9,
+  "publisher_identity_link_preflighted_operations": 2,
+  "failed_source_requests": [
+    {
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2007-05-21/act-1995-094",
+      "status": "tool_not_accessible",
+      "observed_HTTP_status": null,
+      "attempts": 1,
+      "substantive_content_read": false,
+      "retry_or_alternate_route_used": false,
+      "tool_response": "URL is not accessible via this tool.",
+      "outcome": "Stopped exact requested historical resource;no other date/format/host/copy recovery or statutory-body inference."
+    },
+    {
+      "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2007-05-21/sl-2001-0468",
+      "status": "tool_not_accessible",
+      "observed_HTTP_status": null,
+      "attempts": 1,
+      "substantive_content_read": false,
+      "retry_or_alternate_route_used": false,
+      "tool_response": "URL is not accessible via this tool.",
+      "outcome": "Stopped exact requested historical resource;no other date/format/host/copy recovery or statutory-body inference."
+    }
+  ],
+  "new_access_denials": 0,
+  "technical_failed_request_attempts": 2,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/ewon-binding-decisions-resolution-performance-boundaries.2026-11-04/next-step.json",
+      "sha256": "6e70e663dda114f9b4ff1e74db276879861d67aa6625b7d891d795385ddcdeb8"
+    },
+    "stops_checked": 109,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      },
+      {
+        "url": "https://www.psc.gov.au/sites/default/files/2025-08/The%20CPA%20Australia%20Professional%20Standards%20Scheme%20%282025-2030%29.pdf",
+        "pdf_zero_based_pages_requested": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "physical_pages_requested": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshots or claim visual review. Scheme PDF text was readable; this is a rendering/inspection limit, not an unread PDF or observed HTTP denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.ewon.com.au/page/about-us/our-constitution-and-charter",
+        "action": "Read official public EWON historical governing-edition evidence; no private complaint/customer records or stopped-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:43:32.153175+00:00",
+        "inherited_stops_at_preflight": 109,
+        "outcome": "Readable official governing page/document or selected-text follow-up; no original 2007 edition or case performance inferred.",
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.ewon.com.au/page/about-us/our-history",
+        "action": "Read official public EWON historical governing-edition evidence; no private complaint/customer records or stopped-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:43:32.153278+00:00",
+        "inherited_stops_at_preflight": 109,
+        "outcome": "Readable official governing page/document or selected-text follow-up; no original 2007 edition or case performance inferred.",
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.ewon.com.au/content/Document/About%20us/EWON%20Constitution.pdf",
+        "action": "Inspect official publisher-labelled Constitution for internal edition/date evidence; no assumption it applied in2007.",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:43:44.850626+00:00",
+        "publisher_link_source_url": "https://www.ewon.com.au/page/about-us/our-constitution-and-charter",
+        "publisher_link_id": 59,
+        "exact_destination_exposed_before_request": false,
+        "preflight_method": "Official governing-page source identity and labelled Constitution link checked against all stops/restrictions; no known stopped identity overlap.",
+        "resolved_destination_checked_against_stops_after_request": true,
+        "outcome": "Readable official governing document; edition applicability not yet assumed.",
+        "inherited_stops_at_preflight": 109,
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.ewon.com.au/content/Document/About%20us/EWON%20-%20Charter%20as%20at%201%20November%202024.pdf",
+        "action": "Inspect official publisher-labelled Charter for internal edition/date evidence; no assumption it applied in2007.",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:43:44.850724+00:00",
+        "publisher_link_source_url": "https://www.ewon.com.au/page/about-us/our-constitution-and-charter",
+        "publisher_link_id": 60,
+        "exact_destination_exposed_before_request": false,
+        "preflight_method": "Official governing-page source identity and labelled Charter link checked against all stops/restrictions; no known stopped identity overlap.",
+        "resolved_destination_checked_against_stops_after_request": true,
+        "outcome": "Readable official governing document; edition applicability not yet assumed.",
+        "inherited_stops_at_preflight": 109,
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.ewon.com.au/content/Document/About%20us/EWON%20Constitution.pdf",
+        "action": "Read Constitution cover and edition date",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:44:02.484249+00:00",
+        "inherited_stops_at_preflight": 109,
+        "outcome": "Readable official governing page/document or selected-text follow-up; no original 2007 edition or case performance inferred.",
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.ewon.com.au/content/Document/About%20us/EWON%20Constitution.pdf",
+        "action": "Find amend in Constitution",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:44:02.484337+00:00",
+        "inherited_stops_at_preflight": 109,
+        "outcome": "Readable official governing page/document or selected-text follow-up; no original 2007 edition or case performance inferred.",
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.ewon.com.au/content/Document/About%20us/EWON%20-%20Charter%20as%20at%201%20November%202024.pdf",
+        "action": "Find accept in Charter",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:44:02.484377+00:00",
+        "inherited_stops_at_preflight": 109,
+        "outcome": "Readable official governing page/document or selected-text follow-up; no original 2007 edition or case performance inferred.",
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2007-05-21/act-1995-094",
+        "action": "Read official public EWON historical governing-edition evidence; no private complaint/customer records or stopped-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:44:36.663198+00:00",
+        "outcome": "Tool reports URL not accessible;no body/edition metadata/HTTP status read. Stopped once without retry or alternate route.",
+        "inherited_stops_at_preflight": 109,
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2007-05-21/sl-2001-0468",
+        "action": "Read official public EWON historical governing-edition evidence; no private complaint/customer records or stopped-source recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 109,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:44:36.663298+00:00",
+        "outcome": "Tool reports URL not accessible;no body/edition metadata/HTTP status read. Stopped once without retry or alternate route.",
+        "inherited_stops_at_preflight": 109,
+        "new_failure_targets_also_checked": 0
+      },
+      {
+        "url": "https://www.ewon.com.au/content/Document/About%20us/EWON%20-%20Charter%20as%20at%201%20November%202024.pdf",
+        "action": "Read Charter cover, definitions and temporal clause1.3",
+        "preflight_passed": true,
+        "stops_at_preflight": 111,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:44:58.497211+00:00",
+        "inherited_stops_at_preflight": 109,
+        "outcome": "Readable official governing page/document or selected-text follow-up; no original 2007 edition or case performance inferred.",
+        "new_failure_targets_also_checked": 2
+      },
+      {
+        "url": "https://www.ewon.com.au/content/Document/About%20us/EWON%20Constitution.pdf",
+        "action": "Find6.1 in Constitution; read fees, membership obligations and later authority passages",
+        "preflight_passed": true,
+        "stops_at_preflight": 111,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T10:44:58.497303+00:00",
+        "inherited_stops_at_preflight": 109,
+        "outcome": "Readable official governing page/document or selected-text follow-up; no original 2007 edition or case performance inferred.",
+        "new_failure_targets_also_checked": 2
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2007-05-21/act-1995-094",
+        "status": "tool_not_accessible",
+        "observed_HTTP_status": null,
+        "attempts": 1,
+        "substantive_content_read": false,
+        "retry_or_alternate_route_used": false,
+        "tool_response": "URL is not accessible via this tool.",
+        "outcome": "Stopped exact requested historical resource;no other date/format/host/copy recovery or statutory-body inference."
+      },
+      {
+        "url": "https://legislation.nsw.gov.au/view/whole/html/inforce/2007-05-21/sl-2001-0468",
+        "status": "tool_not_accessible",
+        "observed_HTTP_status": null,
+        "attempts": 1,
+        "substantive_content_read": false,
+        "retry_or_alternate_route_used": false,
+        "tool_response": "URL is not accessible via this tool.",
+        "outcome": "Stopped exact requested historical resource;no other date/format/host/copy recovery or statutory-body inference."
+      }
+    ]
+  },
+  "coverage": "Ten queries/four calls, six resources/eleven guarded operations. Two initial PDF clicks checked official publisher/label identity then exact destination immediately on resolution. Nine exact destinations preflighted. After two failures, later readable-document operations checked111stops. Statutory date routes constructed from observed official URL patterns;request dates were not authenticated editions. No other dates/formats/hosts/copies requested to recover failures.",
+  "not_opened": [
+    "Search-only older determinations,annual reports,2011submission,independent review and other Constitution URLs not original evidence here. Search not exhaustive;no absence claim.",
+    "No archive/mirror/cache,private portal/customer record,signed adoption/approval,actual delegation,bank payment,appeal/enforcement,sourcebytes/visual audit,outreach/upload/publication or externalaction. Frozen D60/FY25findings used with pinned provenance,not new network rereads."
+  ],
+  "result": "Later editions and explicit temporal boundary verified;exact2007rules/statutory chain unresolved. Two inaccessible resources stopped once without retry/recovery;no HTTP status inferred."
+}

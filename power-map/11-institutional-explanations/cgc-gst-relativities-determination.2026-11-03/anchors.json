@@ -1,0 +1,132 @@
+{
+  "pdf_extraction": "pdftotext -layout; one-based physical pages; form-feed splitting including whitespace.",
+  "pages": [
+    {
+      "id": "determination-p1",
+      "source_id": "determination",
+      "physical_page_1based": 1,
+      "sha256": "61ad8349c3756b69712939c8d3acc0e1e06f67de06fb6dbff9a1d781e0d72391"
+    },
+    {
+      "id": "determination-p5",
+      "source_id": "determination",
+      "physical_page_1based": 5,
+      "sha256": "fddaf13968ee727ab7e0dcb355ddf9e74b13ed6200025e2321abcc8959ab64c2"
+    },
+    {
+      "id": "determination-p6",
+      "source_id": "determination",
+      "physical_page_1based": 6,
+      "sha256": "e47afcb663a100393a8ba1a55753c90e715098dcfb37c03322d5a343f8ca01e1"
+    },
+    {
+      "id": "explanation-p1",
+      "source_id": "explanation",
+      "physical_page_1based": 1,
+      "sha256": "b0200f436241718d770b3b3d8951709d927accbeb4a62ddf0c2fd5a91ec4d3f7"
+    },
+    {
+      "id": "explanation-p2",
+      "source_id": "explanation",
+      "physical_page_1based": 2,
+      "sha256": "840e7a0f1b13aebde780b784747e0bca152d84784e6abf6b2250678931e02b3b"
+    },
+    {
+      "id": "explanation-p3",
+      "source_id": "explanation",
+      "physical_page_1based": 3,
+      "sha256": "b1e964c8d0467b08cbda7e62f170afaddd690ec6a668ca681f551b4eaca26501"
+    }
+  ],
+  "ranges": [
+    {
+      "id": "metadata-dates",
+      "source_id": "details",
+      "start_marker": "Details Title ID",
+      "end_marker": "Any available explanatory",
+      "start": 1116,
+      "end_exclusive": 1251,
+      "sha256": "2cbb4f2199c5a74a0ae05626c1466a9e70827df7c6cec709b3c34d4b9b1ea93a"
+    },
+    {
+      "id": "metadata-tabling",
+      "source_id": "details",
+      "start_marker": "Sunsetting Most legislative",
+      "end_marker": "We acknowledge",
+      "start": 1340,
+      "end_exclusive": 2106,
+      "sha256": "4a92b36dc9bee2434659264d6e6bde3e55db9e361c05b353a73f386d41297c7f"
+    }
+  ],
+  "reference_only_locators": [
+    {
+      "id": "publication-date",
+      "source_id": "publication",
+      "locator": "reader lines3\u201317",
+      "subject": "14 March2025 release label and report link."
+    },
+    {
+      "id": "index-link",
+      "source_id": "index",
+      "locator": "reader lines4\u201315",
+      "subject": "Recommendation description and signed-determination link to Register."
+    },
+    {
+      "id": "terms-supplement",
+      "source_id": "terms",
+      "locator": "physical pages4\u20135; reader lines0\u201335",
+      "subject": "Supplementary terms dated21February2025; description of original9February2023 request; selected payment treatment directions. Initial scanned terms not read."
+    },
+    {
+      "id": "report-table",
+      "source_id": "report",
+      "locator": "printed/physical p18 Table1-1, reader lines446\u2013486",
+      "subject": "Eight recommended relativities, forecast distribution and final-outcome dependency."
+    },
+    {
+      "id": "report-scope",
+      "source_id": "report",
+      "locator": "printed/physical pp13\u201316 and20\u201321; reader lines264\u2013394,559\u2013600",
+      "subject": "Assessment years2021\u201322 through2023\u201324; transition/floor and no-worse-off quantities are separate; estimates not actual payments."
+    }
+  ],
+  "visual_review": [
+    {
+      "source_id": "determination",
+      "physical_page_1based": 1,
+      "image": {
+        "path": "/tmp/maw-cgc-20261103/determination-p1.png",
+        "sha256": "604d8b78d054098d6c637efe5175a1876b60a9944b5ffcd876e994c4ce1a2158"
+      },
+      "method": "Local pdftoppm scale1500 PNG inspected via view_image"
+    },
+    {
+      "source_id": "determination",
+      "physical_page_1based": 5,
+      "image": {
+        "path": "/tmp/maw-cgc-20261103/determination-p5.png",
+        "sha256": "2ad38896705fb98c0e753ce3ae6f7188749c911b698803721bfff62293b57357"
+      },
+      "method": "Local pdftoppm scale1500 PNG inspected via view_image"
+    },
+    {
+      "source_id": "determination",
+      "physical_page_1based": 6,
+      "image": {
+        "path": "/tmp/maw-cgc-20261103/determination-p6.png",
+        "sha256": "d2f6cd30a64448b491e99c2715be8bf17175e2cd6973e0d6537570650a9fc743"
+      },
+      "method": "Local pdftoppm scale1500 PNG inspected via view_image"
+    },
+    {
+      "source_id": "explanation",
+      "physical_page_1based": 2,
+      "image": {
+        "path": "/tmp/maw-cgc-20261103/explanation-p2.png",
+        "sha256": "0424f84ad327c167bf1798c0b29f4ea992162efffb9095b062263eb0476f558f"
+      },
+      "method": "Local pdftoppm scale1500 PNG inspected via view_image"
+    }
+  ],
+  "limit": "Manual CGC locators cannot be byte-reproduced offline; local images cover Register documents only."
+}

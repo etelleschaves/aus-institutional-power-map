@@ -1,0 +1,109 @@
+{
+  "manual_rows": [
+    {
+      "id": "publication-version",
+      "source_id": "report-page",
+      "pdf_pages": [],
+      "locator": "Publication date and version/corrigendum paragraphs",
+      "analyst_observation": "Page states first publication 7 July 2023 and updated report 11 July 2023; current source is not a historical snapshot.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "correction-scope",
+      "source_id": "corrigendum",
+      "pdf_pages": [
+        1
+      ],
+      "locator": "Entire one-page corrigendum",
+      "analyst_observation": "Lists 11 July changes plus page369 naming correction; filename includes 28 July. Does not independently establish which edition of unread volume 2 is currently served.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "order-parties-dates",
+      "source_id": "order",
+      "pdf_pages": [
+        1
+      ],
+      "locator": "Heading and Items1–4, PWC.1007.1001.0167",
+      "analyst_observation": "Official Order D281020851 dated14 February 2017, commencement15 February, completion30 June, discretionary further six months. Deed127074-139 / SON1700081; Commonwealth represented by DHS and PwC ABN52780433757.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "order-deliverables",
+      "source_id": "order",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "locator": "Item5 sections1.1–1.3, PWC.1007.1001.0167–0168",
+      "analyst_observation": "Current-state/business-rule/customer-experience work; maps after Phase 2, improvement report and high-level plan afterPhase 4. Approximate eight-week review timing is separate from formal completion date.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "order-fees",
+      "source_id": "order",
+      "pdf_pages": [
+        3
+      ],
+      "locator": "Items7–8, PWC.1007.1001.0169",
+      "analyst_observation": "Two stated gross milestones469622.45; total939244.90. Extracted net/GST fields do not reconcile; not silently corrected. Invoices due to be sent by30June 2017.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "order-execution",
+      "source_id": "order",
+      "pdf_pages": [
+        4
+      ],
+      "locator": "Execution blocks, PWC.1007.1001.0170",
+      "analyst_observation": "Text contains execution template and authorised-officer wording. No readable signature/date verification; filename Final is not execution proof.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "april-invoice",
+      "source_id": "invoice-april",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "locator": "Invoice37033779, PWC.1007.0002.0038–0039",
+      "analyst_observation": "28April 2017; interim50%, maps/current state/customer experience; net426929.50,GST42692.95,gross469622.45; due28May; reference 8200022536. Invoice is not remittance.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "june-invoice",
+      "source_id": "invoice-june",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "locator": "Invoice37047704, PWC.1007.1001.1826–1827",
+      "analyst_observation": "7June 2017; final50% Phase 4 implementation strategy/roadmap; same net/GST/gross and reference; due7July. Invoice description is not customer acceptance or cleared payment.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "draft-status",
+      "source_id": "draft",
+      "pdf_pages": [
+        1,
+        3
+      ],
+      "locator": "Cover and executive-summary opening, PWC.1007.1003.3896/3898",
+      "analyst_observation": "Cover says DRAFT, April 2017. Landing filename says170502 andv0.22. Executive summary contains instruction for refinement; no finalisation/transmission date inferred.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "draft-content",
+      "source_id": "draft",
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "locator": "Executive-summary recommendations",
+      "analyst_observation": "Draft proposes implementation redesign and savings-profile revision with phased roadmap. These are consultant proposals, not adopted policy, lawful-authority findings or delivered effects.",
+      "source_hash_bound": false
+    }
+  ],
+  "visual_review": [],
+  "scope": "Ten manual locators across six sources; selected text only. PDF indices are one-based physical reader pages. Four screenshot attempts returned references without inspectable images; no visual/signature verification. Reader artefacts and redactions preserved."
+}

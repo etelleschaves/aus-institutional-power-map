@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/maw-aus/article-lens/0.1.0",
+  "title": "Noncanonical Article Lens packet",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "packet_id", "title", "created_on", "inventory_manifest", "inventory_sha256", "article", "scope", "sources", "evidence", "entities", "claims", "connections", "report", "gaps", "review", "controls"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "packet_id": {"$ref": "#/$defs/id"},
+    "title": {"$ref": "#/$defs/text"},
+    "created_on": {"$ref": "#/$defs/day"},
+    "inventory_manifest": {"$ref": "#/$defs/text"},
+    "inventory_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "article": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "cutoff", "cutoff_basis"],
+      "properties": {"source_id": {"$ref": "#/$defs/id"}, "cutoff": {"$ref": "#/$defs/day"}, "cutoff_basis": {"$ref": "#/$defs/text"}}
+    },
+    "scope": {
+      "type": "object", "additionalProperties": false,
+      "required": ["summary", "jurisdictions", "research_as_of", "limitations"],
+      "properties": {
+        "summary": {"$ref": "#/$defs/text"}, "jurisdictions": {"$ref": "#/$defs/nonemptyTexts"},
+        "research_as_of": {"$ref": "#/$defs/day"}, "limitations": {"$ref": "#/$defs/nonemptyTexts"}
+      }
+    },
+    "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}},
+    "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/evidence"}},
+    "entities": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/entity"}},
+    "claims": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/claim"}},
+    "connections": {"type": "array", "items": {"$ref": "#/$defs/connection"}},
+    "report": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["heading", "claim_ids"],
+        "properties": {"heading": {"$ref": "#/$defs/text"}, "claim_ids": {"$ref": "#/$defs/nonemptyRefs"}}
+      }
+    },
+    "gaps": {"type": "array", "items": {"$ref": "#/$defs/gap"}},
+    "review": {
+      "type": "object", "additionalProperties": false,
+      "required": ["status", "reviewer", "reviewed_on", "note", "human_approved"],
+      "properties": {
+        "status": {"enum": ["draft", "assistant_reviewed"]},
+        "reviewer": {"anyOf": [{"$ref": "#/$defs/text"}, {"type": "null"}]},
+        "reviewed_on": {"anyOf": [{"$ref": "#/$defs/day"}, {"type": "null"}]},
+        "note": {"$ref": "#/$defs/text"}, "human_approved": {"const": false}
+      }
+    },
+    "controls": {
+      "type": "object", "additionalProperties": false,
+      "required": ["canonical_record", "canonical_writes", "published", "mcp_activated"],
+      "properties": {"canonical_record": {"const": false}, "canonical_writes": {"const": false}, "published": {"const": false}, "mcp_activated": {"const": false}}
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9_-]{0,99}$"},
+    "text": {"type": "string", "minLength": 1},
+    "day": {"type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+    "refs": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "nonemptyRefs": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+    "texts": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "nonemptyTexts": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "date": {
+      "type": "object", "additionalProperties": false, "required": ["value", "precision"],
+      "properties": {
+        "value": {"type": ["string", "null"]}, "precision": {"enum": ["day", "month", "year", "unknown"]}
+      },
+      "allOf": [
+        {"if": {"properties": {"precision": {"const": "unknown"}}}, "then": {"properties": {"value": {"type": "null"}}}, "else": {"properties": {"value": {"type": "string"}}}}
+      ]
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "title", "url", "kind", "publication_date", "retrieved_on", "access", "inspection_note", "availability_at_cutoff"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "title": {"$ref": "#/$defs/text"},
+        "url": {"type": "string", "format": "uri", "pattern": "^https://"},
+        "kind": {"enum": ["news", "official", "company", "research", "other"]},
+        "publication_date": {"$ref": "#/$defs/date"}, "retrieved_on": {"$ref": "#/$defs/day"},
+        "access": {"enum": ["full_text", "partial", "search_only", "blocked"]},
+        "inspection_note": {"$ref": "#/$defs/text"}, "availability_at_cutoff": {"enum": ["before_or_on", "after", "unknown"]}
+      }
+    },
+    "evidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "source_id", "locator", "paraphrase", "role"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "source_id": {"$ref": "#/$defs/id"}, "locator": {"$ref": "#/$defs/text"},
+        "paraphrase": {"$ref": "#/$defs/text"}, "role": {"enum": ["support", "counter", "context", "metadata"]}
+      }
+    },
+    "inventory": {
+      "type": "object", "additionalProperties": false, "required": ["status", "queries", "matches", "note"],
+      "properties": {
+        "status": {"enum": ["canonical_match", "research_only", "no_match", "ambiguous", "not_checked"]},
+        "queries": {"$ref": "#/$defs/texts"}, "note": {"$ref": "#/$defs/text"},
+        "matches": {
+          "type": "array", "uniqueItems": true,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["inventory_id", "pointer", "record_id", "label"],
+            "properties": {
+              "inventory_id": {"$ref": "#/$defs/id"}, "pointer": {"type": "string", "pattern": "^/"},
+              "record_id": {"$ref": "#/$defs/text"}, "label": {"$ref": "#/$defs/text"}
+            }
+          }
+        }
+      }
+    },
+    "entity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "label", "kind", "discovery", "rationale", "evidence_refs", "inventory"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "label": {"$ref": "#/$defs/text"},
+        "kind": {"enum": ["organisation", "body", "office", "person", "programme", "system", "project", "place", "event", "collective", "arrangement", "product", "asset", "reform", "unresolved"]},
+        "discovery": {"enum": ["explicit", "resolved_reference", "external_documented", "jurisdictional_lead", "context_only"]},
+        "rationale": {"$ref": "#/$defs/text"}, "evidence_refs": {"$ref": "#/$defs/nonemptyRefs"}, "inventory": {"$ref": "#/$defs/inventory"}
+      }
+    },
+    "claim": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "text", "kind", "status", "entity_ids", "evidence_refs", "attribution", "event_date", "limits"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "text": {"$ref": "#/$defs/text"},
+        "kind": {"enum": ["reported_action", "documented_action", "authority", "announcement", "jurisdiction", "identity", "analysis", "negative_finding", "unknown"]},
+        "status": {"enum": ["source_reported", "supported", "unresolved"]},
+        "entity_ids": {"$ref": "#/$defs/refs"}, "evidence_refs": {"$ref": "#/$defs/refs"},
+        "attribution": {"anyOf": [{"$ref": "#/$defs/text"}, {"type": "null"}]},
+        "event_date": {"$ref": "#/$defs/date"}, "limits": {"$ref": "#/$defs/nonemptyTexts"}
+      }
+    },
+    "connection": {
+      "type": "object", "additionalProperties": false, "required": ["id", "from", "to", "predicate", "kind", "claim_ids"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "from": {"$ref": "#/$defs/id"}, "to": {"$ref": "#/$defs/id"},
+        "predicate": {"$ref": "#/$defs/text"}, "kind": {"enum": ["action", "authority", "context", "hypothesis"]},
+        "claim_ids": {"$ref": "#/$defs/nonemptyRefs"}
+      }
+    },
+    "gap": {
+      "type": "object", "additionalProperties": false, "required": ["id", "question", "entity_ids", "evidence_refs", "reason", "next_evidence"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "question": {"$ref": "#/$defs/text"}, "entity_ids": {"$ref": "#/$defs/refs"},
+        "evidence_refs": {"$ref": "#/$defs/refs"}, "reason": {"$ref": "#/$defs/text"}, "next_evidence": {"$ref": "#/$defs/text"}
+      }
+    }
+  }
+}

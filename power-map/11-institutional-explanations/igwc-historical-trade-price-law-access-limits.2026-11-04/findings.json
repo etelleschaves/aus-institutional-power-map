@@ -1,0 +1,86 @@
+{
+  "research_only": true,
+  "original_agenda_section": "61",
+  "bounded_question": "Can applicable original historical water trade-price provisions and amendment commencement be verified through permissible primary sources?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/igwc-macquarie-trade-price-investigation-boundaries.2026-11-04/findings.json",
+    "sha256": "93ab8a512843f6a6a8b2ebf681e105d6d3b29b974685b378560fb72231ae472e"
+  },
+  "rows": [
+    {
+      "id": "WL1",
+      "finding": "The requested historical Water Act and Basin Plan compilations were inaccessible through the tool.",
+      "anchor_ids": [
+        "WaterAct-historical-failure",
+        "BasinPlan-historical-failure"
+      ],
+      "qualification": "No original provisions or complete2021/22edition intervals were independently verified. Prior report quotations remain attributed;no replacement,current-text or legal-continuity inference.",
+      "claim_type": "historical_verification_blocked"
+    },
+    {
+      "id": "WL2",
+      "finding": "Both requested series pages timed out,preventing an independently verified complete temporal inventory.",
+      "anchor_ids": [
+        "WaterAct-series-failure",
+        "BasinPlan-series-failure"
+      ],
+      "qualification": "Search discovery is not original-body verification or complete coverage of the water year. No inferred beginning/end applicability,absence of amendments or law invalidity.",
+      "claim_type": "metadata_coverage_blocked"
+    },
+    {
+      "id": "WL3",
+      "finding": "The requested as-made amending Act timed out,so relevant enactment and commencement remain unverified in this packet.",
+      "anchor_ids": [
+        "AmendingAct-failure"
+      ],
+      "qualification": "A Bill/explanatory memorandum,search result,later compilation or publication date does not substitute for verified enacted provisions and commencement machinery. No retrospective application or implementation claim.",
+      "claim_type": "amendment_commencement_blocked"
+    },
+    {
+      "id": "WL4",
+      "finding": "Recommendation: stop this legal-verification chain and report the source-access roadblock.",
+      "anchor_ids": [
+        "WaterAct-series-failure",
+        "BasinPlan-series-failure",
+        "WaterAct-historical-failure",
+        "BasinPlan-historical-failure",
+        "AmendingAct-failure"
+      ],
+      "qualification": "Assistantmode2process disposition only;not accepted legal conclusions or individual user/independent review. No alternate recovery,repeated request,private trade access,policy adoption,canonical application or hold release. Existing sample/market/outcome boundaries preserved.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "intended_water_year": "2021-22",
+    "historical_compilation_candidates_search_only": [
+      "C2021C00539",
+      "F2021C01067"
+    ],
+    "amending_Act_candidate_search_only": "C2023A00111",
+    "original_source_requests": 5,
+    "original_bodies_read": 0,
+    "tool_timeouts_reporting_400": 3,
+    "tool_not_accessible_responses": 2,
+    "independently_verified_origin_HTTP_statuses": 0,
+    "historical_provision_verification_complete": false,
+    "amendment_commencement_verification_complete": false,
+    "search_discovery_not_original_legal_verification": true,
+    "major_roadblock": true,
+    "network_verification_stopped": true
+  },
+  "stage_boundaries": {
+    "applicable_historical_Act_BasinPlan_provisions_independently_verified": false,
+    "complete_water_year_temporal_inventory_verified": false,
+    "relevant_amendment_enactment_or_commencement_independently_verified": false,
+    "current_or_retrospective_legal_application_established": false,
+    "original_report_sample_reassessed_as_population_compliance": false,
+    "market_data_accuracy_or_actual_reform_implementation_verified": false,
+    "private_water_account_accessed": false,
+    "canonical_application_or_hold_release": false,
+    "policy_or_schema_adopted": false
+  }
+}

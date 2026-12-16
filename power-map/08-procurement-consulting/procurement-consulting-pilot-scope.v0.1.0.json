@@ -1,0 +1,109 @@
+{
+  "scope_version": "0.1.0",
+  "scope_id": "commonwealth-mas-panel-contract-notices-fy2025-26",
+  "status": "approved_for_adapter_build",
+  "as_of": "2026-09-21",
+  "purpose": "Test whether the shared ontology and review pipeline can represent a complete, bounded set of Commonwealth management-advisory contract notices without treating procurement as proof of policy influence.",
+  "source": {
+    "catalog_source_id": "src-austender",
+    "publisher": "Australian Government Department of Finance",
+    "canonical_url": "https://www.tenders.gov.au/",
+    "standing_offer_notice_id": "SON3751667",
+    "supporting_guidance": [
+      {
+        "title": "Management Advisory Services Panel",
+        "url": "https://www.finance.gov.au/government/procurement/whole-australian-government-procurement/management-advisory-services-panel",
+        "role": "Defines the coordinated procurement and identifies SON3751667."
+      },
+      {
+        "title": "Procurement Publishing and Reporting Obligations (RMG 423)",
+        "url": "https://www.finance.gov.au/publications/resource-management-guides/procurement-publishing-and-reporting-obligations-rmg-423",
+        "role": "Defines the reporting context, including that contract notices are point-in-time records and reported value is not actual expenditure."
+      },
+      {
+        "title": "Statistics on Australian Government Procurement Contracts",
+        "url": "https://www.finance.gov.au/government/procurement/statistics-australian-government-procurement-contracts-",
+        "role": "Documents year-level caveats, the reporting window and later amendments."
+      }
+    ]
+  },
+  "population": {
+    "unit": "AusTender contract notice",
+    "selection_rule": "Include every contract notice returned for standing offer SON3751667 whose original publish date falls from 1 July 2025 through 30 June 2026, retaining all amendments visible at the capture timestamp.",
+    "financial_year": {
+      "start": "2025-07-01",
+      "end": "2026-06-30"
+    },
+    "capture_rule": "Archive the exported report unchanged, record retrieval time and SHA-256, retain source rows exactly, and produce a deterministic row-level diff on recapture.",
+    "exclusions": [
+      "Management-advisory engagements not reported to AusTender.",
+      "Contracts below applicable reporting thresholds.",
+      "Panel membership without an in-scope contract notice.",
+      "Notices linked only by text similarity rather than SON3751667.",
+      "Actual payments or expenditure not stated by the contract notice.",
+      "Influence, access, quality, value for money, or policy effect not directly established by the notice."
+    ]
+  },
+  "canonical_mapping": {
+    "entities": [
+      {
+        "source_role": "contracting_entity",
+        "entity_type": "organisation",
+        "preferred_identifier_order": ["AGOR_identifier", "ABN", "source agency identifier"],
+        "review_rule": "Exact authoritative identifier matches may be proposed for automatic acceptance; name-only matches require review."
+      },
+      {
+        "source_role": "supplier",
+        "entity_type": "organisation",
+        "preferred_identifier_order": ["ABN", "ACN", "source supplier identifier"],
+        "review_rule": "ABN identity may be proposed for automatic acceptance; trading-name, partnership and subsidiary matches require review."
+      }
+    ],
+    "events": [
+      {
+        "event_type": "contract_award",
+        "stable_source_identifier": "CN_ID",
+        "event_date_field": "contract_start_date",
+        "attributes": ["CN_ID", "SON_ID", "publish_date", "start_date", "end_date", "reported_value_aud", "description", "UNSPSC", "procurement_method", "consultancy_flag", "amendment_state"]
+      }
+    ],
+    "relationships": [
+      {
+        "predicate": "PROCURES_FROM",
+        "subject": "contracting_entity",
+        "object": "supplier",
+        "event_basis": "contract_award",
+        "qualifiers": ["CN_ID", "SON_ID", "reported_value_aud", "start_date", "end_date", "consultancy_flag"]
+      }
+    ],
+    "evidence": {
+      "record_anchor": "one exact exported report row per contract event and relationship",
+      "source_tier": 1,
+      "required_trace": ["source snapshot ID", "CN_ID", "row locator", "content hash", "canonical URL", "retrieval timestamp"]
+    }
+  },
+  "identity_rules": [
+    "Never use a supplier name as a substitute for an ABN when the source supplies an ABN.",
+    "Keep contracting entity, portfolio and parent department as separate identities unless an authoritative registry establishes equivalence.",
+    "Do not collapse related companies, member firms or brands into a parent consulting network without evidence.",
+    "Retain source names as dated aliases after an identifier-backed match.",
+    "Route missing, malformed or shared identifiers to the review queue."
+  ],
+  "interpretation_controls": [
+    "PROCURES_FROM records a reported contractual relationship; it does not establish lobbying, policy influence, endorsement or capture.",
+    "Reported contract value is the notice value or maximum value, not actual expenditure or profit.",
+    "Absence from the scoped extract is not evidence that no contract exists.",
+    "Panel membership means eligibility to supply within listed categories, not an award or engagement.",
+    "Machinery-of-government changes and contract amendments must remain dated rather than silently rewriting history.",
+    "Consultancy classification must come from the notice or applicable official reporting rule, not keyword inference alone."
+  ],
+  "exit_criteria": [
+    "The raw FY2025-26 SON3751667 extract is archived and hash-locked.",
+    "Every source row is accounted for as proposed, matched, rejected or held for review.",
+    "All accepted agency and supplier identities have evidence-backed identifiers or explicit human decisions.",
+    "Every canonical contract event and PROCURES_FROM relationship traces to an exact source row.",
+    "Amendments and duplicate CN IDs are resolved without double-counting contract value.",
+    "A coverage report states reporting-threshold, non-reporting and point-in-time limitations.",
+    "The adapter passes fixed-fixture tests on SQLite and PostgreSQL before canonical ingest."
+  ]
+}

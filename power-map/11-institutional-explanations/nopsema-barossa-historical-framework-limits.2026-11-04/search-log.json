@@ -1,0 +1,118 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "\"Offshore Petroleum and Greenhouse Gas Storage (Environment) Regulations 2009\" \"2023\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"Offshore Petroleum and Greenhouse Gas Storage Act 2006\" \"2023\" \"delegation\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"Offshore Petroleum and Greenhouse Gas Storage (Environment) Regulations 2009\" Federal Register"
+    },
+    {
+      "q": "\"Offshore Petroleum and Greenhouse Gas Storage Act 2006\" \"2023-12\""
+    },
+    {
+      "q": "\"Offshore Petroleum\" \"Environment\" \"2009\" \"F2009L\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "\"Offshore Petroleum and Greenhouse Gas Storage Act 2006\" \"latest\"",
+      "domains": [
+        "legislation.gov.au"
+      ]
+    },
+    {
+      "q": "OPGGS Environment Regulations 2009 F2009L00850"
+    },
+    {
+      "q": "legislation.gov.au Offshore Petroleum Environment Regulations 2009 compilation 2023 2024"
+    },
+    {
+      "q": "\"Environment Regulations 2009\" \"legislation.gov.au\""
+    },
+    {
+      "q": "\"Greenhouse Gas Storage Act 2006\" \"C2006A\""
+    },
+    {
+      "q": "\"Environment Regulations 2023\" \"legislation.gov.au\""
+    }
+  ],
+  "query_calls": 5,
+  "unique_opened_primary_targets": 3,
+  "guarded_source_operations": 3,
+  "substantive_agency_records_read": 2,
+  "substantive_legislative_text_records_read": 0,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/F2023C00107",
+      "attempts": 1,
+      "failure": "URL is not accessible via this tool; no HTTP status, compilation metadata or text.",
+      "outcome": "technical_unavailable_stopped_without_retry"
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nopsema-barossa-plan-consultation-acceptance.2026-11-04/next-step.json",
+      "sha256": "9d43c24135f28623f4e6a0b30809c478dcd677564cde5bfa93a868cc462a47c5"
+    },
+    "stops_checked": 77,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open independent official primary framework or contemporaneous transition account",
+        "url": "https://www.nopsema.gov.au/blogs/opggs-environment-regulations-remake-coming-january",
+        "preflight_passed": true,
+        "stops_at_preflight": 77
+      },
+      {
+        "operation": "open independent official primary framework or contemporaneous transition account",
+        "url": "https://www.nopsema.gov.au/offshore-industry/environmental-management/nopsema-epbc-act-program",
+        "preflight_passed": true,
+        "stops_at_preflight": 77
+      },
+      {
+        "operation": "open exact 2023 compilation identified by search lead; official Register record",
+        "url": "https://www.legislation.gov.au/F2023C00107",
+        "preflight_passed": true,
+        "stops_at_preflight": 77
+      }
+    ],
+    "new_failures": [
+      "https://www.legislation.gov.au/F2023C00107"
+    ]
+  },
+  "coverage": "Elevenquerystrings/fivecalls, including official-domain filters and broader discovery; F2009L00850 and C2006A querytokens were exploratory, not verifiedidentifiers or openedtargets. Two officialagencyrecords read and one candidate2023Registercompilation request unavailable. No originalAct/Regulations provisionbody or actualdelegationinstrument read.",
+  "not_opened": [
+    "All77 inherited stops, twoaliases, ABCBdomain, deniedACCCregister and restrictedeSafetyannexures/privatecasefiles.",
+    "Failedcandidatecompilation not recovered through alternateURL/format/host/browser/cache/archive/copy. No olderFAO2019text, thirdpartyAustLII/Wikisource/commentary or currentlegislation used to fill historicalgap.",
+    "Othersearch-only amendmentinstruments, unrelatedstatutes, FOIbriefings, originalMinisterialprograminstruments, concordancetable and SafelinksExplanatoryStatement not opened.",
+    "EarlierBarossareasons not re-requested; preservedlocalpacketonly. No subscriptions/contact/outreach/upload/publication/download/extraction/visualreview or excludedRSLartifact/validator."
+  ],
+  "result": "Partialframeworkverification: sixqualifiedagency/limit/recommendation findings. Historicalstatutorytext/actualdelegation remainunverified; one new technicalstop makes78. No failedrequestrepeated."
+}

@@ -1,0 +1,129 @@
+{
+  "period_rows": [
+    {
+      "source_id": "december",
+      "anchor_id": "december-locator",
+      "reporting_period_label": "December quarter 2025",
+      "exact_session_or_week_boundaries_verified": null,
+      "children_CRN_cohort": 1437520,
+      "families_CRN_cohort": 1011600,
+      "broader_service_children_reported": 1502040,
+      "broader_service_families_reported": 1073120,
+      "active_approved_services": 15271,
+      "average_weekly_charged_hours_per_child": 27.6,
+      "average_hourly_fee_AUD": 13.75,
+      "estimated_CCS_plus_ACCS_AUD_billion": 3.98,
+      "reported_children_change_vs_same_quarter_previous_year_percent": -0.7,
+      "recalculated_from_unrounded_data": false
+    },
+    {
+      "source_id": "march",
+      "anchor_id": "march-locator",
+      "reporting_period_label": "March quarter 2026",
+      "exact_session_or_week_boundaries_verified": null,
+      "children_CRN_cohort": 1413870,
+      "families_CRN_cohort": 998500,
+      "broader_service_children_reported": 1479580,
+      "broader_service_families_reported": 1060720,
+      "active_approved_services": 15393,
+      "average_weekly_charged_hours_per_child": 27.8,
+      "average_hourly_fee_AUD": 13.75,
+      "estimated_CCS_plus_ACCS_AUD_billion": 3.59,
+      "reported_children_change_vs_same_quarter_previous_year_percent": -2.1,
+      "recalculated_from_unrounded_data": false
+    },
+    {
+      "source_id": "june",
+      "anchor_id": "june-locator",
+      "reporting_period_label": "June quarter 2026",
+      "exact_session_or_week_boundaries_verified": null,
+      "children_CRN_cohort": 1393620,
+      "families_CRN_cohort": 989100,
+      "broader_service_children_reported": 1456930,
+      "broader_service_families_reported": 1049450,
+      "active_approved_services": 15438,
+      "average_weekly_charged_hours_per_child": 26.8,
+      "average_hourly_fee_AUD": 13.9,
+      "estimated_CCS_plus_ACCS_AUD_billion": 3.88,
+      "reported_children_change_vs_same_quarter_previous_year_percent": -2.1,
+      "recalculated_from_unrounded_data": false
+    }
+  ],
+  "publication_and_version_dates": [
+    {
+      "period": "December quarter 2025",
+      "metadata_source": "december-metadata",
+      "document_creation_date": "2026-03-19",
+      "document_modified_date": "2026-04-22",
+      "metadata_page_modified_date": "2026-04-28",
+      "publication_announcement_date": null,
+      "report_page_modified_date": "2026-09-18"
+    },
+    {
+      "period": "March quarter 2026",
+      "metadata_source": "march-metadata",
+      "document_creation_date": "2026-06-30",
+      "document_modified_date": null,
+      "metadata_page_modified_date": "2026-07-03",
+      "publication_announcement_date": "2026-07-03",
+      "announcement_source": "march-announcement",
+      "report_page_modified_date": "2026-09-18"
+    },
+    {
+      "period": "June quarter 2026",
+      "metadata_source": "june-metadata",
+      "document_creation_date": "2026-09-18",
+      "document_modified_date": null,
+      "metadata_page_modified_date": "2026-09-18",
+      "publication_announcement_date": "2026-09-21",
+      "announcement_source": "june-announcement",
+      "report_page_modified_date": "2026-09-18"
+    }
+  ],
+  "metric_suitability": [
+    {
+      "metric": "minimum_entitlement_rollout",
+      "status": "Not established",
+      "analyst_assessment": "Need counts of entitlement determinations at 72/100 hours and eligible denominator; absent from inspected HTML, workbook coverage unverified."
+    },
+    {
+      "metric": "newly_benefiting_cohort",
+      "status": "Not established",
+      "analyst_assessment": "Need transitions from previous entitlement levels, new claims and reasons; overall CRN counts do not isolate beneficiaries."
+    },
+    {
+      "metric": "use_of_approved_care",
+      "status": "Aggregate descriptive indicator",
+      "analyst_assessment": "Published child/family counts use administrative inclusion/counting rules, not a matched longitudinal beneficiary panel."
+    },
+    {
+      "metric": "hours",
+      "status": "Aggregate charged-use indicator",
+      "analyst_assessment": "Charged weekly average cannot establish actual attendance, hours subsidised or whether a fortnight entitlement floor was correctly applied."
+    },
+    {
+      "metric": "available_places",
+      "status": "Not established",
+      "analyst_assessment": "Active service counts do not measure capacity, vacancies, waiting lists or guaranteed places."
+    },
+    {
+      "metric": "subsidy_spending",
+      "status": "Provisional aggregate indicator",
+      "analyst_assessment": "CCS plus ACCS is not incremental Three Day Guarantee expenditure or final balanced entitlement; no individual disbursement audit."
+    },
+    {
+      "metric": "family_affordability",
+      "status": "Not established by gross fee",
+      "analyst_assessment": "Average hourly fee is not net gap fee or household saving; income, subsidy rate, caps and usage needed."
+    },
+    {
+      "metric": "causal_effects",
+      "status": "Not established",
+      "analyst_assessment": "Need defined exposure, counterfactual and adjustments for seasonality, composition, policy changes and revisions; aggregate pre/post differences cannot establish effect."
+    }
+  ],
+  "comparability_assessment": "Descriptive series only, provisionally aligned by linked definitions. December precedes stated January rollout; March and June overlap/follow rollout but exact session/week cutoffs unavailable. Same-quarter prior-year comparisons reduce a seasonal mismatch but are not seasonally adjusted or causal. Original2025 comparator bytes, revision history and workbooks unverified. No percentage reconstructed from rounded totals.",
+  "specific_rollout_beneficiary_count_verified": false,
+  "causal_estimates_produced": false,
+  "guaranteed_place_or_attendance_verified": false
+}

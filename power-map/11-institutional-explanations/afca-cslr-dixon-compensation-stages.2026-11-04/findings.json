@@ -1,0 +1,152 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11",
+    "25"
+  ],
+  "bounded_question": "How do AFCA determination, CSLR eligibility/offer and reported Dixon-related compensation payments differ, and what public evidence establishes each stage?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/luvium-historical-nvr-edition-access-limits.2026-11-04/findings.json",
+    "sha256": "e9bae059fc03e4192a8d4f10e47f914eef95b7a97eda34a1c03da0e81d4b488b"
+  },
+  "rows": [
+    {
+      "id": "DC1",
+      "finding": "AFCA merits determination and CSLR assessment/payment are separate institutional stages.",
+      "anchor_ids": [
+        "eligibility",
+        "award-offer-payment"
+      ],
+      "qualification": "Current CSLR guidance describes AFCA deciding merits/award independently and CSLR checking a distinct application. It cannot alter AFCA merits or awarded compensation. This is operator guidance, not independently read AFCA rules, historical statute or an original Dixon determination.",
+      "claim_type": "attributed_institutional_roles"
+    },
+    {
+      "id": "DC2",
+      "finding": "An award or failed-firm connection does not automatically confer scheme eligibility.",
+      "anchor_ids": [
+        "eligibility",
+        "dass-background"
+      ],
+      "qualification": "Unpaid eligible determination, covered licensed product/service, appropriate recovery steps, no other statutory compensation and reasonable belief of nonpayment are stated conditions. Personal-advice losses and managed-investment-product exposure must not be conflated; no all-Dixon-investor eligibility inferred. The background says may be eligible.",
+      "claim_type": "conditional_operator_process"
+    },
+    {
+      "id": "DC3",
+      "finding": "Determination, scheme offer, acceptance and payment differ in amount and time.",
+      "anchor_ids": [
+        "award-offer-payment",
+        "rights-and-review"
+      ],
+      "qualification": "Guidance describes deductions, a150000scheme limit,90day offer acceptance and funding-dependent timing. AFCA awards may exceed the limit. These general fields are not proof of a claimant offer, acceptance, bank settlement, timeliness, full redress or improved wellbeing.",
+      "claim_type": "award_offer_payment_boundary"
+    },
+    {
+      "id": "DC4",
+      "finding": "The operator reports Dixon-related compensation paid, within a dated aggregate snapshot.",
+      "anchor_ids": [
+        "reported-dixon"
+      ],
+      "qualification": "As at30September2026, the operator table reports1461claims paid and198982855dollars for the Dixon row. Claims are not assumed unique people, all determinations or all affected clients. Subsidiary/name labels are not independent corporate identity/current ownership evidence; no IDs or group liability inferred.",
+      "claim_type": "attributed_reported_exercise"
+    },
+    {
+      "id": "DC5",
+      "finding": "Selected payment fields contain two unresolved one-dollar discrepancies.",
+      "anchor_ids": [
+        "reported-dixon",
+        "reported-total",
+        "arithmetic"
+      ],
+      "qualification": "Dixon components169415299+29567557=198982856, versus stated198982855. All-firm components206981289+31004866=237986155, versus stated237986156. Preserve all values, not a silently corrected amount or invented rounding/transcription cause. No full table sum, cross-row reconciliation or source-rendering audit claimed.",
+      "claim_type": "derived_arithmetic_with_conflict"
+    },
+    {
+      "id": "DC6",
+      "finding": "Estimates and assigned funding/collection roles do not prove levy collection or compensation payment.",
+      "anchor_ids": [
+        "funding-estimates"
+      ],
+      "qualification": "The18March2024 publication reports first4.8mgovernment-period estimate, second24.1mindustry-period estimate and a separate241mpre-CSLR estimate involving ten banking/insurance groups. Do not add them as Dixon payments or compare their scope directly to the September2026 cumulative payment row. ASIC collection and legislative/disallowance steps are the operator account, not original instruments or actual receipts.",
+      "claim_type": "dated_forecast_not_cash"
+    },
+    {
+      "id": "DC7",
+      "finding": "Recovery, review and private outcomes remain unverified.",
+      "anchor_ids": [
+        "rights-and-review",
+        "dass-background",
+        "reported-dixon"
+      ],
+      "qualification": "Operator describes rights transfer/recovery and possible limited court review; no actual recovery, stay, review disposition, individual settlement, restored savings or conduct/health outcome is established. Background2020 allegations/2022administration and suspension are attributed only, not court findings or current licence status.",
+      "claim_type": "legal_and_outcome_limits"
+    },
+    {
+      "id": "DC8",
+      "finding": "Two AFCA pages were denied and no original AFCA case conclusions are accepted from snippets.",
+      "anchor_ids": [
+        "eligibility",
+        "dass-background"
+      ],
+      "qualification": "AFCA current-matter and CSLR pages each returned403 once. Both stopped; no copy/cache/browser/alternate recovery. Do not adopt search-only expulsion dates, complaint numbers, original determinations, acceptance or current membership status. Independent CSLR publications document its own process/reports, not recovery of the denied AFCA pages.",
+      "claim_type": "source_access_boundary"
+    },
+    {
+      "id": "DC9",
+      "finding": "Recommendation: retain an evidence-layer chain with a payment-report node and explicit original-decision/statutory gaps.",
+      "anchor_ids": [
+        "eligibility",
+        "reported-dixon",
+        "arithmetic",
+        "funding-estimates"
+      ],
+      "qualification": "Assistant recommendation under mode2. This distinct original-agenda3/11/25 mechanism connects a complaints body, separate last-resort operator and prospective levy collector/funders without merging award, eligibility, estimate and paid-report evidence. Later bounded official historical legislative verification could test powers, conditions and cap while preserving the denied AFCA sources and private/current outcome gaps. No policy adoption, canonical application or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "payment_as_at": "2026-09-30",
+    "dixon": {
+      "claims_paid": 1461,
+      "compensation_paid": 198982855,
+      "FY2024_FY2026": 169415299,
+      "FY2027": 29567557,
+      "stated_minus_component_sum": -1
+    },
+    "all_firms": {
+      "claims_paid": 1861,
+      "compensation_paid": 237986156,
+      "FY2024_FY2026": 206981289,
+      "FY2027": 31004866,
+      "stated_minus_component_sum": 1
+    },
+    "scheme_guidance_cap": 150000,
+    "offer_acceptance_days_as_guided": 90,
+    "estimates_publication_date": "2024-03-18",
+    "first_levy_estimate": 4800000,
+    "first_levy_coverage": [
+      "2024-04-02",
+      "2024-06-30"
+    ],
+    "second_levy_estimate": 24100000,
+    "second_levy_coverage": [
+      "2024-07-01",
+      "2025-06-30"
+    ],
+    "separate_pre_CSLR_estimate": 241000000,
+    "pre_CSLR_funder_groups_as_reported": 10
+  },
+  "stage_boundaries": {
+    "original_AFCA_rules_determination_acceptance_or_expulsion_verified": false,
+    "historical_statute_levy_instruments_or_actual_delegation_verified": false,
+    "individual_eligibility_offer_bank_settlement_or_recovery_verified": false,
+    "unique_person_count_full_redress_or_causal_outcomes_verified": false,
+    "independent_corporate_identity_or_group_liability_verified": false,
+    "payment_table_discrepancy_reconciled_or_whole_table_audited": false,
+    "canonical_application_or_hold_release": false
+  }
+}

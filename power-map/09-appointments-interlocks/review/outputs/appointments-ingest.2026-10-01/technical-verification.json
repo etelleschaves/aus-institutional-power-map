@@ -1,0 +1,281 @@
+{
+  "version": "0.1.0",
+  "status": "staged_and_technically_validated_not_applied",
+  "tests": {
+    "started_at": "2026-10-01T18:32:01.305437+00:00",
+    "completed_at": "2026-10-01T18:32:33.054096+00:00",
+    "duration_seconds": 31.749,
+    "tests_run": 155,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "successful": true,
+    "postgresql_database": "maw_aus_phase1_verify",
+    "postgresql_schema_scope": "isolated per-test schemas",
+    "command": "POWER_MAP_TEST_DATABASE_URL=postgresql:///maw_aus_phase1_verify .venv/bin/python -m unittest discover -s tests",
+    "new_staging_scenarios_per_backend": 11,
+    "new_staging_test_cases": 22
+  },
+  "database_audit": {
+    "before": {
+      "captured_at": "2026-10-01T18:27:53.701849+00:00",
+      "read_only": true,
+      "table_fingerprints": {
+        "entities": {
+          "count": 497,
+          "sha256": "f56e1b7ddfb79cf5c2e84bda107042aeb03ad0028fe73b83daefd29b0f4ed487"
+        },
+        "entity_aliases": {
+          "count": 834,
+          "sha256": "a118b6e968ddc89f3e83261d6432a03cd18a9b4781b100e7ccd38695b01a2831"
+        },
+        "external_identifiers": {
+          "count": 570,
+          "sha256": "14bac38a0d9496a58b2da793ba9f10575d385266d89f52fe5bdb77ec8bf895d6"
+        },
+        "events": {
+          "count": 1126,
+          "sha256": "f29d879a170e9a4d8c45597fd964a4b4ecfff0a5dcb8f7349efcc248b9878dbb"
+        },
+        "event_participants": {
+          "count": 2153,
+          "sha256": "96802ee14d48654829026359f76a8a8e5a564ec7878d126779d4c80dbca053ac"
+        },
+        "event_reforms": {
+          "count": 103,
+          "sha256": "9f89f98e8106aeee584a5ba88120f9532c5cbe86d4aec76e72cb0ac7da78aa03"
+        },
+        "relationships": {
+          "count": 1124,
+          "sha256": "7ffa04e0e2648bf18006514170c29b6506a4ffd26e926f0275ed8cda11754bfe"
+        },
+        "relationship_events": {
+          "count": 1040,
+          "sha256": "ed857a362179d8ad008d5b012aaa6390fa6f9ce052e3988a2a382c50df0d61e5"
+        },
+        "claims": {
+          "count": 51,
+          "sha256": "fef7e3c6f446e6cb6e8b3c20a5e18c7e6075ee5e14173a8fe0b1f5dcec257f79"
+        },
+        "claim_evidence": {
+          "count": 57,
+          "sha256": "a84ea3563d6fd3e1a80ff877daee4c237bb93ccf34c21d2885ee1771d7a237ca"
+        },
+        "claim_corrections": {
+          "count": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "reform_components": {
+          "count": 4,
+          "sha256": "a7f2b27a9666e869c71e729376196e08ac1f7466b5363a5177633b401da6ff3b"
+        },
+        "record_evidence": {
+          "count": 4861,
+          "sha256": "a9f6cb5bfecfa063900a48fc7b18aab64084511ccc983282da5e6f392445f7d3"
+        },
+        "evidence_sources": {
+          "count": 247,
+          "sha256": "4dfc204d7b6b9ab5e23c347d89acca1e74a1f762ac04386e631caacbb2d1933b"
+        },
+        "evidence_anchors": {
+          "count": 1782,
+          "sha256": "b0e187a2848af611da3c6960296650af38f36fe2ac37a8a546a3185e8645753d"
+        },
+        "source_snapshots": {
+          "count": 27,
+          "sha256": "0e0aeb7698b420fb7cf02cbb05a37f2b2f675e2440700588d1dd370ef4ef1ce4"
+        },
+        "source_catalog": {
+          "count": 34,
+          "sha256": "df7193d2524b0cd7ac93c7100c8d6b4e04e45f625fb067468bcba1dcf3906fcd"
+        },
+        "source_records": {
+          "count": 2882,
+          "sha256": "c235c0ff615ef5f1c1cba3852431e7e96b72dd20bc05c98c62a694f37fa87096"
+        },
+        "review_queue": {
+          "count": 462,
+          "sha256": "8389b6afe6b1d130753cd3c55f2732d6369a5f994868e184b56cfc7bb220f66d"
+        },
+        "identity_resolutions": {
+          "count": 549,
+          "sha256": "df9829c4af6c88f7a614a58a6c4fa14853b0d3b424bb7225a33045c65a1c63a9"
+        },
+        "ingest_runs": {
+          "count": 30,
+          "sha256": "4f991e9e61ce81d4e5a7e98f10b7c162d823f76207621723fe33bbd0c2f34b58"
+        }
+      }
+    },
+    "after": {
+      "captured_at": "2026-10-01T18:31:39.804493+00:00",
+      "read_only": true,
+      "table_fingerprints": {
+        "entities": {
+          "count": 497,
+          "sha256": "f56e1b7ddfb79cf5c2e84bda107042aeb03ad0028fe73b83daefd29b0f4ed487"
+        },
+        "entity_aliases": {
+          "count": 834,
+          "sha256": "a118b6e968ddc89f3e83261d6432a03cd18a9b4781b100e7ccd38695b01a2831"
+        },
+        "external_identifiers": {
+          "count": 570,
+          "sha256": "14bac38a0d9496a58b2da793ba9f10575d385266d89f52fe5bdb77ec8bf895d6"
+        },
+        "events": {
+          "count": 1126,
+          "sha256": "f29d879a170e9a4d8c45597fd964a4b4ecfff0a5dcb8f7349efcc248b9878dbb"
+        },
+        "event_participants": {
+          "count": 2153,
+          "sha256": "96802ee14d48654829026359f76a8a8e5a564ec7878d126779d4c80dbca053ac"
+        },
+        "event_reforms": {
+          "count": 103,
+          "sha256": "9f89f98e8106aeee584a5ba88120f9532c5cbe86d4aec76e72cb0ac7da78aa03"
+        },
+        "relationships": {
+          "count": 1124,
+          "sha256": "7ffa04e0e2648bf18006514170c29b6506a4ffd26e926f0275ed8cda11754bfe"
+        },
+        "relationship_events": {
+          "count": 1040,
+          "sha256": "ed857a362179d8ad008d5b012aaa6390fa6f9ce052e3988a2a382c50df0d61e5"
+        },
+        "claims": {
+          "count": 51,
+          "sha256": "fef7e3c6f446e6cb6e8b3c20a5e18c7e6075ee5e14173a8fe0b1f5dcec257f79"
+        },
+        "claim_evidence": {
+          "count": 57,
+          "sha256": "a84ea3563d6fd3e1a80ff877daee4c237bb93ccf34c21d2885ee1771d7a237ca"
+        },
+        "claim_corrections": {
+          "count": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "reform_components": {
+          "count": 4,
+          "sha256": "a7f2b27a9666e869c71e729376196e08ac1f7466b5363a5177633b401da6ff3b"
+        },
+        "record_evidence": {
+          "count": 4861,
+          "sha256": "a9f6cb5bfecfa063900a48fc7b18aab64084511ccc983282da5e6f392445f7d3"
+        },
+        "evidence_sources": {
+          "count": 271,
+          "sha256": "8fefae478ec42a1ef51617bc3db7391a76c0e8b6921ca050238d9ef84078eb47"
+        },
+        "evidence_anchors": {
+          "count": 1895,
+          "sha256": "761cd3cb358ba3ae9020f998af1e9b5362cb36fdc3e31241ba25069443f75826"
+        },
+        "source_snapshots": {
+          "count": 32,
+          "sha256": "2d7a24e92b283e7113ca11c19f9ca6504ebc9ae76ac4367eac182abd68c9d025"
+        },
+        "source_catalog": {
+          "count": 34,
+          "sha256": "df7193d2524b0cd7ac93c7100c8d6b4e04e45f625fb067468bcba1dcf3906fcd"
+        },
+        "source_records": {
+          "count": 3013,
+          "sha256": "fab6b337a252a5c79d339bb9aad269ed0ff4f00a8d9df7dd45383d8fc353369c"
+        },
+        "review_queue": {
+          "count": 593,
+          "sha256": "a2eb5ff2bd0e92687f21a8ac0ac0b70322b7718ab1efb8fea0e027eeae85b446"
+        },
+        "identity_resolutions": {
+          "count": 549,
+          "sha256": "df9829c4af6c88f7a614a58a6c4fa14853b0d3b424bb7225a33045c65a1c63a9"
+        },
+        "ingest_runs": {
+          "count": 35,
+          "sha256": "dc8cd6e5df8b84a6eab4d04dd1c226bf315d1ecb772eeefab986f4f2327ea0b8"
+        }
+      }
+    },
+    "changed_tables": [
+      {
+        "table": "evidence_sources",
+        "before": 247,
+        "after": 271,
+        "added": 24
+      },
+      {
+        "table": "evidence_anchors",
+        "before": 1782,
+        "after": 1895,
+        "added": 113
+      },
+      {
+        "table": "source_snapshots",
+        "before": 27,
+        "after": 32,
+        "added": 5
+      },
+      {
+        "table": "source_records",
+        "before": 2882,
+        "after": 3013,
+        "added": 131
+      },
+      {
+        "table": "review_queue",
+        "before": 462,
+        "after": 593,
+        "added": 131
+      },
+      {
+        "table": "ingest_runs",
+        "before": 30,
+        "after": 35,
+        "added": 5
+      }
+    ],
+    "protected_tables_unchanged": 15,
+    "canonical_graph_unchanged": true,
+    "note": "Full-table before/after fingerprints use the frozen research audit's normalization. Staging and manifest fingerprints separately preserve retrieval-time subsecond precision."
+  },
+  "stage": {
+    "status": "staged",
+    "staged_at": "2026-10-01T18:27:59Z",
+    "source_records": 131,
+    "review_items": 131,
+    "eligible_items": 113,
+    "held_items": 18,
+    "held_appointment_rows": 6,
+    "staged_state_sha256": "bb5ba02ba9f8d3897293cc12d2349bc236d22594101cb5255646fe613a177c43",
+    "bundle_sha256": "6288df4187cd512427db041de37cc534ecf1a912144e1112070a8fea5bc0d252"
+  },
+  "manifest": {
+    "status": "technical_checks_pass_application_gated",
+    "application_ready": false,
+    "manifest_id": "man-2e2ba04698e957b8ab6496ae3efba1e0",
+    "manifest_sha256": "1825c166ddd65d406323726aeb2dd15bf2287080eaf236863953011e7dcd8dd7",
+    "payloads_validated": 110,
+    "planned_people": 33,
+    "planned_bodies": 5,
+    "planned_events": 36,
+    "planned_relationships": 36,
+    "canonical_writes": 0,
+    "approval": null,
+    "endpoint_policy_approved": false,
+    "apply_api_implemented": false
+  },
+  "deployment": {
+    "mcp": false,
+    "http": false,
+    "site": false
+  },
+  "projections_refreshed": false,
+  "notes": [
+    "Research acceptance records the conversation user, not a named coworker signature.",
+    "Six held appointments and their 18 source/review items remain open.",
+    "The original capture and research packages were preserved and verified.",
+    "PostgreSQL tests exposed a subsecond timestamp mismatch before live staging; the new module was corrected and a one-millisecond drift test passes on both backends.",
+    "No external identifiers were fabricated. The current relationship endpoint policy remains in force; the scoped exception is a draft only."
+  ]
+}

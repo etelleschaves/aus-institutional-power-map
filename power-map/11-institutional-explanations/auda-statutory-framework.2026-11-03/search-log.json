@@ -1,0 +1,78 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    "site.legislation.gov.au \"Telecommunications Act 1997\" \"domain name\" \"474\"",
+    "site.legislation.gov.au \"Australian Communications and Media Authority Act 2005\" \"electronic addressing\"",
+    "site:legislation.gov.au \"Telecommunications Act 1997\" \"2025-02\"",
+    "site:legislation.gov.au \"Australian Communications and Media Authority Act 2005\" \"2025\"",
+    "site:legislation.gov.au \"Telecommunications Act 1997\" \"C2025C\" \"474\"",
+    "site:legislation.gov.au \"Australian Communications and Media Authority Act 2005\" \"C2025C\"",
+    "Australian Communications and Media Authority Act 2005 [domains:legislation.gov.au]",
+    "\"C2005A00044\" \"2024\"",
+    "\"C2005A00044\" \"2025\" \"Compilation\""
+  ],
+  "coverage": "Nine discovery queries (first two had a malformed site operator), thirteen distinct successful primary targets. Official departmental links supplied legislation/Minister leads; section links supplied exact text. ACMA latest/versions exposed actual applicable compilation38 after several non-resolving metadata routes; technical failures were not denials and no failed URL was re-requested. C112 Volume2 section link is distinct from inherited stopped Volume3 URL, which was not requested. No exhaustive search for exercise.",
+  "opened_primary_sources": 13,
+  "reader_technical_errors": [
+    {
+      "url": "https://www.legislation.gov.au/C2005A00044/versions",
+      "outcome": "technical: not accessible via web tool; not HTTP denial"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A05145/2025-03-05",
+      "outcome": "technical:400 timeout; not access denial"
+    },
+    {
+      "url": "https://www.legislation.gov.au/Series/C2005A00044",
+      "outcome": "technical: not accessible via web tool; not HTTP denial"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2005A00044/2025-03-04",
+      "outcome": "technical: not accessible via web tool; arbitrary date route did not resolve"
+    }
+  ],
+  "capture_attempts": 0,
+  "successful_captures": 0,
+  "failed_captures": 0,
+  "screenshot_attempts": 2,
+  "visual_pages": 0,
+  "new_access_denials": 0,
+  "previously_stopped_direct_requests": 0,
+  "denied_source_retries": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "outreach_upload_publication": false,
+  "bypass_attempted": false,
+  "pending_or_uncertain_actions": false,
+  "not_relied_upon": [
+    "Unopened third-party snippets",
+    "Old compilation33 or later39 as applicable March2025 law",
+    "C113 substantive law or unchanged-text assumption",
+    "Unread Minister PDF as contents/signature/receipt proof",
+    "Endorsement as Gazette declaration, instruction or statutory delegation",
+    "Available powers as actual intervention",
+    "Contract enforceability or outcomes from statutory authority"
+  ],
+  "cached_reference_followups_after_find_errors": 0,
+  "restriction_scope": "No inherited denied/stopped target accessed, including APRA register. Four new non-resolving technical routes recorded and stopped.",
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2005A00044/versions",
+      "outcome": "technical: not accessible via web tool; not HTTP denial"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A05145/2025-03-05",
+      "outcome": "technical:400 timeout; not access denial"
+    },
+    {
+      "url": "https://www.legislation.gov.au/Series/C2005A00044",
+      "outcome": "technical: not accessible via web tool; not HTTP denial"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2005A00044/2025-03-04",
+      "outcome": "technical: not accessible via web tool; arbitrary date route did not resolve"
+    }
+  ],
+  "screenshot_limitations": [
+    "Two web screenshot requests for Minister PDF returned citation-only results with no inspectable image; no completed visual review claimed."
+  ]
+}

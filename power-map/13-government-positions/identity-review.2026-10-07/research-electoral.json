@@ -1,0 +1,281 @@
+{
+  "version": "0.1.0",
+  "observed_on": "2026-10-07",
+  "status": "analyst_review_recommendations_pending_user_decision",
+  "proposal_ids": ["b16-ip-03", "b16-ip-04"],
+  "scope": {
+    "description": "Review of House membership/geography separation and redistribution continuity; selection of a dated source universe for possible later population.",
+    "holders_included": false,
+    "inventory_populated": false,
+    "geometry_downloaded": false,
+    "new_templates_added": false,
+    "continuity_decisions_applied": false,
+    "canonical_import_authorized": false,
+    "outreach": "prohibited",
+    "mcp_deployed": false,
+    "limits": "Source findings inform a project model, not a legal identity determination. This review changes neither catalogue records nor inherited approvals. No individual elector data, occupant names, contacts, election results or party affiliations are retained."
+  },
+  "local_material_reviewed": [
+    {
+      "path": "../population-batch-16.2026-10-07/identity-review.json",
+      "locator": "proposals b16-ip-03 and b16-ip-04",
+      "finding": "Both proposals remain pending; they call for versioned division context and explicit continuity review rather than name-based merging."
+    },
+    {
+      "path": "../coverage-foundations.2026-10-07/protocol.json",
+      "locator": "IR1, IR3, IR5, IR7, IR8; universe_rule; continuity_decision_fields; continuity_relations",
+      "finding": "Preserve immutable local IDs and the aggregate; separate classes, places and people; keep before/after evidence and purpose-scoped dates. Existing continuity relation labels mix office and scope concepts, so an electoral sidecar must name its target layer."
+    },
+    {
+      "path": "../population-batch-16.2026-10-07/catalog.json",
+      "locator": "positions[id=gpo-0005]",
+      "finding": "The House membership seed is a position_pool/aggregate, observed 5 October 2026, with null capacity and validity. Its recorded boundary explicitly excludes a current division inventory. Preserve it byte-for-byte; a future decomposition is a separate mapping, not a replacement or additional seat."
+    },
+    {
+      "path": "../population-batch-16.2026-10-07/schema.json",
+      "locator": "properties.positions.items; properties.bodies.items; schema_version 0.1.1",
+      "finding": "The strict catalogue schema has no electoral-boundary version, external-code namespace, election-scope or decomposition fields. Keep the reviewed design in a versioned sidecar until a specific schema migration is tested and authorised; do not disguise geography as an institutional employer."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ir-electoral-s01",
+      "url": "https://www.aec.gov.au/footer/Glossary.htm",
+      "title": "Glossary",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Division; House of Representatives; Seat; By-election; header Updated: 24 August 2026",
+      "scope": "Geographic division versus parliamentary representation and the single-vacancy purpose of a House by-election.",
+      "limits": "Explanatory definitions, not a dated inventory or an office-identity rule. No whole-glossary correctness claim or present membership count is adopted."
+    },
+    {
+      "id": "ir-electoral-s02",
+      "url": "https://www.aec.gov.au/faqs/Redistributions.htm",
+      "title": "Redistributions – Frequently Asked Questions",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "When do the new and/or changed electorates come into effect?; What if a federal election is held before the redistribution process is completed?; Updated: 16 September 2026",
+      "scope": "Different effects for enrolment, a general election and an intervening by-election; incomplete-redistribution contingency.",
+      "limits": "General AEC guidance; the selected instruments and election-specific arrangements must still be read before assigning an actual effective event. No legal-instrument verification is claimed."
+    },
+    {
+      "id": "ir-electoral-s03",
+      "url": "https://www.aec.gov.au/Electorates/Redistributions/guidelines.htm",
+      "title": "Guidelines for naming federal electoral divisions",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Opening non-binding qualification; Other criteria; Updated: 24 February 2022",
+      "scope": "Name retention, transfer and combination are matters considered during redistributions.",
+      "limits": "Expressly non-binding naming guidance; not a rule for persistent project identity or a spatial-overlap threshold."
+    },
+    {
+      "id": "ir-electoral-s04",
+      "url": "https://www.aec.gov.au/media/2026/07-08.htm",
+      "title": "ACT federal redistribution: Electorate changes for the ACT",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Updated: 8 July 2026; boundary/name and next-election paragraphs; Editor’s notes on 8 October 2026 formal determination",
+      "scope": "Concrete announced boundary changes despite retained division names, and a formal determination still scheduled after this observation date.",
+      "limits": "Announcement is not the completed determination. Linked maps, report and determination were not inspected; no changed-division records or current boundaries are certified."
+    },
+    {
+      "id": "ir-electoral-s05",
+      "url": "https://www.aec.gov.au/electorates/gis/gis_datadownload.htm",
+      "title": "Federal electoral boundary GIS data for free download",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Datasets for download: Status, Redistribution that created this boundary, Federal election boundary applied; National 2025 and 2022 rows; Northern Territory 2020 row; Updated: 4 March 2025",
+      "scope": "Dataset editions, redistribution history and election application are separate metadata, including an edition never applied at a federal election.",
+      "limits": "Index only. No archive, feature ID, geometry or dataset metadata file was downloaded. The displayed Current label is not an independently verified October 2026 boundary status."
+    },
+    {
+      "id": "ir-electoral-s06",
+      "url": "https://www.aec.gov.au/Enrolling_to_vote/Enrolment_stats/national/2025-fe.htm",
+      "title": "2025 federal election enrolment statistics",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Updated: 10 April 2025; Voters on the certified list for the 2025 federal election by electoral division; State and Division columns, eight state/territory blocks",
+      "scope": "Candidate dated, publicly readable HTML universe of division labels and state/territory context for the 2025 federal election.",
+      "limits": "Population is not performed. Enrolment values and the underlying electoral roll are out of scope. This is a historical event-scoped label universe, not a current seat, vacancy, establishment or continuity register."
+    },
+    {
+      "id": "ir-electoral-s07",
+      "url": "https://www.aec.gov.au/Electorates/maps.htm",
+      "title": "Maps and spatial data",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Electoral divisions by ABS statistical geography (SA1s), note on divisions current as at 4 March 2025 and used for the 2025 federal election; Updated: 15 June 2026",
+      "scope": "Supports separating the page-update date from a linked data edition and its specified election use.",
+      "limits": "Index text only; linked spreadsheets and maps were not opened. ABS statistical geography is not itself a legal boundary determination or a membership-place identity."
+    },
+    {
+      "id": "ir-electoral-s08",
+      "url": "https://results.aec.gov.au/31496/Website/HouseDivisionalResults-31496.htm",
+      "title": "Divisional results – 2025 Federal Election",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "2025 Federal Election header; Divisional results; Updated: Tue, 10 Jun 2025 10:49:32 AM AEST; table Division and State headings",
+      "scope": "An event-specific official HTML cross-check route for a later division-label reconciliation.",
+      "limits": "Only page scope, update label, headings and the beginning of the table inspected. No full-table equality or row-count reconciliation claimed; results and party columns are excluded. The numeric URL component is not adopted as a documented external identifier."
+    }
+  ],
+  "source_time_observations": [
+    {"source_id": "ir-electoral-s01", "page_updated_on": "2026-08-24", "locator": "Header Updated label", "position_validity_inferred": false},
+    {"source_id": "ir-electoral-s02", "page_updated_on": "2026-09-16", "locator": "Footer Updated label", "position_validity_inferred": false},
+    {"source_id": "ir-electoral-s03", "page_updated_on": "2022-02-24", "locator": "Footer Updated label", "position_validity_inferred": false},
+    {"source_id": "ir-electoral-s04", "page_updated_on": "2026-07-08", "planned_determination_on": "2026-10-08", "determination_completed_on": null, "electoral_use_on": null, "electoral_use_event": "next federal election", "locator": "Updated label; next-election paragraph; Editor’s notes", "position_validity_inferred": false},
+    {"source_id": "ir-electoral-s05", "page_updated_on": "2025-03-04", "source_edition": "National GIS boundary bundle labelled for the 2025 federal election", "locator": "Header; National Current row", "position_validity_inferred": false},
+    {"source_id": "ir-electoral-s06", "page_updated_on": "2025-04-10", "source_edition": "Certified-list statistics for the 2025 federal election", "locator": "Header; table caption", "position_validity_inferred": false},
+    {"source_id": "ir-electoral-s07", "page_updated_on": "2026-06-15", "linked_data_as_at": "2025-03-04", "electoral_use_event": "2025 federal election", "locator": "Footer; Electoral divisions by ABS statistical geography notes", "position_validity_inferred": false},
+    {"source_id": "ir-electoral-s08", "page_updated_on": "2025-06-10", "displayed_update_time": "10:49:32 AM AEST", "source_edition": "2025 Federal Election", "locator": "Page header", "position_validity_inferred": false}
+  ],
+  "findings": [
+    {
+      "id": "ir-ef-01",
+      "kind": "source_finding",
+      "source_ids": ["ir-electoral-s01"],
+      "finding": "A division is electoral geography, while House representation is one elected member for each division. Seat is also used as an informal label for a division; that terminology alone does not define the project's enduring office identity."
+    },
+    {
+      "id": "ir-ef-02",
+      "kind": "source_finding",
+      "source_ids": ["ir-electoral-s02"],
+      "finding": "Determination affects enrolment before the redistributed boundaries are used at a general election. An intervening by-election uses the existing electoral divisions. Incomplete redistributions also require event-specific handling rather than a blanket newest-map rule."
+    },
+    {
+      "id": "ir-ef-03",
+      "kind": "source_finding",
+      "source_ids": ["ir-electoral-s03", "ir-electoral-s04"],
+      "finding": "Names can persist while boundaries change, and naming guidance allows changes and transfers. The ACT announcement is a concrete retained-name example, but does not itself complete the later formal determination."
+    },
+    {
+      "id": "ir-ef-04",
+      "kind": "source_finding",
+      "source_ids": ["ir-electoral-s05", "ir-electoral-s07"],
+      "finding": "The official indices distinguish geography editions from election use. One boundary edition may apply across elections; another may never be used at an election. A later index update is not a new boundary edition."
+    },
+    {
+      "id": "ir-ef-05",
+      "kind": "analyst_source_selection",
+      "source_ids": ["ir-electoral-s06", "ir-electoral-s08"],
+      "finding": "Use the dated certified-list HTML as the primary label-universe candidate and the archived election-results HTML only as a later label cross-check. The former supplies an event-specific table without holder names; extract only state/territory and exact division labels."
+    },
+    {
+      "id": "ir-ef-06",
+      "kind": "analyst_model_refinement",
+      "source_ids": ["ir-electoral-s01", "ir-electoral-s02", "ir-electoral-s05"],
+      "finding": "Three identities must be distinguished: a chamber membership role, a dated boundary/context edition, and a division-linked membership description observed for an election or Parliament. A boundary change must not automatically create or abolish a parliamentary office; an election must not automatically establish either permanent continuity or a new office."
+    }
+  ],
+  "candidate_universe": {
+    "status": "recommended_source_selection_not_population_approval",
+    "primary_source_id": "ir-electoral-s06",
+    "cross_check_source_id": "ir-electoral-s08",
+    "source_unit": "electoral_division_context",
+    "proposed_derived_universe_kind": "office_or_membership_classes",
+    "direct_use_in_foundation_universe_ledgers": false,
+    "unit_mapping_limit": "A division-label row is geographic source context, not itself an office or membership class. A reviewed derivation is needed before it supports the foundations' office_or_membership_classes universe; do not silently add a fifth foundation universe kind.",
+    "extraction_unit": "One distinct state/territory plus division-label row in the selected 2025 election source; not an occupant, office-tenure or current seat count.",
+    "source_scope": "House electoral-division labels for the 2025 federal election, as published on the certified-list statistics page updated 10 April 2025.",
+    "source_edition": {"event_label": "2025 federal election", "dataset_label": "Voters on the certified list for the 2025 federal election by electoral division", "page_updated_on": "2025-04-10", "retrieved_on": "2026-10-07", "edition_identifier": null, "publication_date": null, "limits": "The page supplies a historical event label and update date, not an immutable edition ID or a separately verified publication date."},
+    "inspection_row_count": 150,
+    "inspection_counts_by_state_territory": {"NSW": 46, "VIC": 38, "QLD": 30, "WA": 16, "SA": 10, "TAS": 5, "ACT": 3, "NT": 2},
+    "count_basis": "Counted the inspected HTML table's 150 data rows across its eight state/territory blocks, then independently parsed the fresh web-tool HTML text using State | Division | numeric-value table rows: 150 rows and 150 unique State/Division pairs, with the same eight block totals. Only counts are retained; no division inventory or count of currently occupied places has been saved.",
+    "columns_to_extract_later": ["State", "Division"],
+    "columns_to_exclude": ["Electors on 2025 Certified list"],
+    "external_division_code_available_in_selected_table": false,
+    "external_identifier_policy": "No code is invented from a row number, name slug or URL. If later evidence supplies one, retain publisher namespace, identifier scheme, code, source edition and locator together. Without one, an immutable project ID is not an AEC ID.",
+    "geometry_basis": "The 2025 national GIS bundle is a candidate separate boundary edition, not yet inspected or linked row-by-row.",
+    "parliament_or_term_basis": "No numbered Parliament, tenure start or term-end date has been verified here. Keep those fields null or separately pending, rather than deriving them from the election year or page update.",
+    "territorial_scope_gate": "The State column is an electoral reporting grouping, not proof that all constituent geography lies within the same governmental jurisdiction. ACT-linked, Norfolk Island, Jervis Bay Territory and other external-territory allocation cases require separate official boundary/enrolment evidence before adding jurisdiction containment or division-scope links. The ACT announcement mentions a Norfolk Island transfer proposal that was not adopted; this does not establish a comprehensive current territory allocation rule. No Jervis Bay allocation evidence was inspected here.",
+    "coverage_denominator_promoted": false,
+    "inventory": [],
+    "remaining_gates": [
+      "Approve this historical event-scoped universe and counting unit before population.",
+      "Re-read and reconcile every selected row with exact labels and explicit add/reuse/defer/exclude dispositions; inspect the full cross-check table before claiming equality.",
+      "Research chamber and Parliament/election scope independently; leave uncertain validity null.",
+      "If geographic editions or external codes are populated, inspect the actual authoritative dataset metadata, not merely the index.",
+      "Specify a separate decomposition mapping from gpo-0005 and non-additive counting semantics.",
+      "Do not promote these 150 historical rows into a national completeness denominator or present capacity claim."
+    ]
+  },
+  "recommendations": [
+    {
+      "proposal_id": "b16-ip-03",
+      "recommendation": "endorse_direction_with_refinements",
+      "decision_status": "pending_user_decision",
+      "reviewer_approval": null,
+      "source_ids": ["ir-electoral-s01", "ir-electoral-s02", "ir-electoral-s05", "ir-electoral-s06", "ir-electoral-s07", "ir-electoral-s08"],
+      "recommended_rule": "Keep House membership, electoral geography and event/Parliament scope separate. Use a reviewed historical election universe to describe division-linked membership places provisionally; use separate immutable boundary-edition records. Do not call these permanent seats or infer office identity across elections. Preserve gpo-0005 and map, rather than overwrite, any later decomposition.",
+      "refinements": [
+        "The label Member for a division is an analyst-generated description unless that exact role wording is separately sourced; preserve source division labels independently.",
+        "A Parliament is a chamber context, a general election is an event, a by-election is a distinct event, and an occupant's tenure is a later layer. These are not interchangeable keys or dates.",
+        "One immutable local boundary-version ID represents one evidenced edition, even if unchanged geometry or names recur; shared geometry may be separately linked without collapsing editions.",
+        "Store external identifiers as scheme/namespace + code + source edition. Matching codes across editions are a comparison candidate, not a project-ID merge.",
+        "Keep the legacy aggregate in descriptive history. Present aggregate and components separately; never add one pool to its component count or treat their sum as people or seats.",
+        "Do not apply this one-member House rule to Senate places, multi-member districts or local wards."
+      ],
+      "proposed_sidecar_fields": ["membership_description_id", "chamber_context_id", "boundary_version_id", "election_scope_ref", "parliament_scope_ref", "source_universe_id", "exact_division_label", "external_identifiers", "decomposition_mapping_ref", "validity_claims", "review_status"],
+      "migration_gate": "A distinct, tested sidecar/schema proposal is required before these fields are populated; the existing catalogue schema is unchanged.",
+      "limits": "Endorsement is an analyst recommendation only. It does not approve population, legal office continuity, current capacity, holder records or canonical release."
+    },
+    {
+      "proposal_id": "b16-ip-04",
+      "recommendation": "endorse_direction_with_layer_specific_review",
+      "decision_status": "pending_user_decision",
+      "reviewer_approval": null,
+      "source_ids": ["ir-electoral-s02", "ir-electoral-s03", "ir-electoral-s04", "ir-electoral-s05"],
+      "recommended_rule": "Every redistribution comparison must identify what is being compared: boundary editions, division naming/history, or membership-place identity. Preserve before and after editions regardless of any continuity finding. Use names, code matches, documented transformations and spatial overlaps as evidence, never an automatic verdict.",
+      "refinements": [
+        "Record distinct finding dimensions: name change, scope/boundary change, source-declared creation/abolition, and proposed membership continuity. A boundary split or transfer need not be an office split or transfer.",
+        "Require both before and after authoritative editions, exact locators, event stage and claim-specific dates. An announced after-state is a proposal/announcement until completion is separately evidenced.",
+        "Allow one-to-many and many-to-one comparison evidence without forcing a bijective identity map. Retain unresolved alternatives.",
+        "Do not define numerical spatial-overlap thresholds as identity rules, and do not interpret the AEC's non-binding naming guidance as a mandatory continuity formula.",
+        "For membership continuity distinguish continue, distinct, related-successor and unresolved; for boundary versions retain distinct edition IDs under every outcome.",
+        "A reviewed continuity assertion is not permission to merge IDs. Any later apply operation remains separately gated and must preserve historical observations."
+      ],
+      "proposed_review_fields": ["local_decision_id", "target_layer", "before_record_refs", "after_candidate_refs", "before_source_edition", "after_source_edition", "event_stage", "observed_name_change", "observed_boundary_change", "official_creation_abolition_statement", "proposed_membership_relation", "evidence_locators", "purpose_scoped_effective_events", "alternatives", "reviewer_decision", "apply_authorization"],
+      "act_example": {
+        "source_id": "ir-electoral-s04",
+        "observation_date": "2026-10-07",
+        "after_state_evidence_stage": "announced",
+        "formal_determination_planned_for": "2026-10-08",
+        "formal_determination_verified_on": null,
+        "next_general_election_date": null,
+        "membership_continuity_outcome": "unresolved",
+        "action": "Do not populate the announced after-state as operative, relabel an existing place, schedule a merge or substitute it into an intervening by-election. No automatic follow-up is created."
+      },
+      "limits": "No named division continuity decision, boundary inventory, local-ID merge or substantive approval has been performed."
+    }
+  ],
+  "test_scenarios": [
+    {"id": "ir-et-01", "case": "gpo-0005 is decomposed into a later event-scoped inventory", "expected": "Preserve the aggregate and all historical fields; create a separate mapping and reject aggregate-plus-components seat counts."},
+    {"id": "ir-et-02", "case": "Two boundary editions have the same division name", "expected": "Keep distinct edition IDs; membership continuity remains a separate evidence-backed decision."},
+    {"id": "ir-et-03", "case": "Same external code appears under different publishers or schemes", "expected": "No identifier match without namespace and scheme; do not merge."},
+    {"id": "ir-et-04", "case": "Same documented external code recurs in different editions", "expected": "Retain edition-scoped identifiers and queue comparison, not automatic local-ID reuse."},
+    {"id": "ir-et-05", "case": "Name changes with large geographic overlap", "expected": "Record name and geography evidence separately; no numerical overlap threshold decides office continuity."},
+    {"id": "ir-et-06", "case": "An old name is transferred or reused elsewhere", "expected": "Keep records distinct pending a layer-specific before/after review; exact-name equality is insufficient."},
+    {"id": "ir-et-07", "case": "A redistribution moves areas between several divisions", "expected": "Permit many-to-many geographic comparison without inventing office splits, mergers or holder transfers."},
+    {"id": "ir-et-08", "case": "Determination precedes next general election", "expected": "Store determination/enrolment and electoral-use claims separately; do not overwrite the membership description's validity."},
+    {"id": "ir-et-09", "case": "A House by-election occurs after determination but before the next general election", "expected": "Select the boundary basis supported for that by-election; generic new-map recency cannot override the AEC's existing-division rule."},
+    {"id": "ir-et-10", "case": "On 7 October 2026 an announcement specifies formal determination on 8 October", "expected": "Completed determination stays null; no elapsed-date automation, approval or merge is inferred."},
+    {"id": "ir-et-11", "case": "A general election occurs while a redistribution is incomplete", "expected": "Require election-specific evidence, including any mini-redistribution contingency; no blanket current/proposed edition assumption."},
+    {"id": "ir-et-12", "case": "An unchanged boundary edition is used at more than one election", "expected": "Re-use the evidenced boundary-edition reference as appropriate but keep election observations separate; do not automatically create new permanent offices."},
+    {"id": "ir-et-13", "case": "A boundary dataset was never used at a federal election", "expected": "Permit a geographic edition with no election-use assertion; it creates no implied membership record."},
+    {"id": "ir-et-14", "case": "The source table has 150 rows and gpo-0005 is present", "expected": "The bounded extraction count is 150, not 151; it is not current occupancy, capacity or national spine completeness."},
+    {"id": "ir-et-15", "case": "Page-update date or election year is copied to an office's valid_from", "expected": "Reject the unsupported validity claim and retain null until reviewed role-specific evidence exists."},
+    {"id": "ir-et-16", "case": "Row number, name slug or numeric URL component is labelled an AEC division identifier", "expected": "Reject external-identifier attribution without documented scheme and source evidence."},
+    {"id": "ir-et-17", "case": "A House one-member-per-division mapping is reused for a Senate or multi-member constituency", "expected": "Reject the inherited assumption; require chamber- and jurisdiction-specific membership rules."},
+    {"id": "ir-et-18", "case": "The analyst's recommended design is recorded as user or P approval", "expected": "Reject approval escalation; decision remains pending and apply_authorization stays absent."},
+    {"id": "ir-et-19", "case": "An ACT or other State reporting label is treated as complete territorial containment", "expected": "Require separately evidenced division scope, including any Norfolk Island, Jervis Bay Territory or external-territory allocation; do not infer governmental-jurisdiction identity."},
+    {"id": "ir-et-20", "case": "A geographic division row is directly inserted as an office-class denominator", "expected": "Require a reviewed chamber-membership derivation and explicit unit mapping; retain source-unit counts separately."}
+  ]
+}

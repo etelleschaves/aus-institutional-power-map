@@ -1,0 +1,100 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:swimming.org.au \"Complaints, Disputes\" \"2024\" policy",
+    "site:swimming.org.au \"Complaints, Disputes\" \"15 June 2022\"",
+    "Swimming Australia \"Complaints Disputes and Discipline Policy\" \"2024\" pdf",
+    "site:swimming.org.au \"Board\" \"minutes\" \"integrity\"",
+    "site:swimming.org.au \"National Integrity Framework\" \"resolution\""
+  ],
+  "query_calls": 3,
+  "unique_primary_targets": 2,
+  "readable_primary_publications": 1,
+  "guarded_source_operations": 3,
+  "failed_source_requests": [
+    {
+      "url": "https://swimmingausprd.wpengine.com/wp-content/uploads/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved-1.pdf",
+      "kind": "technical_reader_unavailable",
+      "reason": "Reader reports URL not accessible via this tool; no HTTP/authentication status observed. One request; no browser/alternate format/copy recovery."
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/swimming-integrity-adoption-complaint-routes.2026-11-04/next-step.json",
+      "sha256": "c9358945025fe0539e02741bd07a482f3fd2841459ed434214ff8a326e30df88"
+    },
+    "stops_checked": 94,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.swimming.org.au/swimming-australia-integrity-hub",
+        "operation": "open_public_national_integrity_hub_for_original_policy_href",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_public_hub_AX_tab26"
+      },
+      {
+        "url": "https://www.swimming.org.au/swimming-australia-integrity-hub",
+        "operation": "expand_public_reporting_accordion_for_CDDP_href",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "public_hub_AX147_original_CDDP_href_discovered"
+      },
+      {
+        "url": "https://swimmingausprd.wpengine.com/wp-content/uploads/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved-1.pdf",
+        "operation": "open_original_policy_linked_by_national_integrity_hub",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "technical_reader_unavailable_no_HTTP_status"
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://swimmingausprd.wpengine.com/wp-content/uploads/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved-1.pdf",
+        "kind": "technical_reader_unavailable",
+        "reason": "Reader reports URL not accessible via this tool; no HTTP/authentication status observed. One request; no browser/alternate format/copy recovery."
+      }
+    ]
+  },
+  "browser": {
+    "created_tab": "26",
+    "public_accordion_index": 64,
+    "policy_link_AX_index": 147,
+    "purpose": "Public hub AX link discovery; no complaint form, video playback, underlying API or PDF download.",
+    "closed": true,
+    "empty_task_tab_inventory_verified": true
+  },
+  "related_unrequested_policy_copy_route": {
+    "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+    "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+    "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+  },
+  "coverage": "Five queries in three calls. Public national hub creation/AX inspection and reporting-accordion expansion revealed the exact linked CDDP PDF. One preflighted reader request failed; stopped immediately, tab closed and empty task-tab inventory verified. Two separate Board-resolution queries returned no identified original national adoption resolution; search coverage is incomplete.",
+  "not_opened": [
+    "Search-only local-club CDDP copy and state-body slides, policies/charters/webinars were not opened; no same-policy recovery or inferred byte/version equivalence.",
+    "Original policy PDF was not loaded in the browser or downloaded after failure. No alternative path/host/format, cache/archive, copied policy or underlying API used.",
+    "No confidential report/participant/complaint files, private portal, Board-only records, original constitution, enforcement/tribunal records, complaint submission, contact or upload."
+  ],
+  "result": "Five bounded process findings accepted, no substantive policy/adoption acceptance. One new technical source stop, no observed denial or retry; policy/resolution and inherited substantive gaps remain."
+}

@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T02:58:00Z",
+    "authorization_note": "User instructed Codex on 13 September 2026 to proceed with the recommended implementation steps; assertions were checked against the cited official source anchors.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-9933a465aa3754e48a7597288a96d7fe",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Prudential Regulation Authority",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "https://www.apra.gov.au",
+            "system": "official_website",
+            "value": "https://www.apra.gov.au"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "d19536d12e4b937a9a6bc0d62bc27e8e5759c8094aa8c4804a11e1dedc3fc089",
+      "queue_item_id": "rev-45d45a8e874c5b1aa4cb6f55a23c8426",
+      "rationale": "Create a canonical source-backed entity from the Australian Parliament explanatory memorandum candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "organisation:apra",
+      "source_record_id": "srec-d30e2d5a8b1752d68f29e7c2579b2e83",
+      "target_entity_id": "ent-2fce6be6cb3557e0b5e94ebe91d9c61c"
+    }
+  ],
+  "generated_at": "2026-09-14T02:58:00Z",
+  "ingest_run_id": "run-06d5f7647f9f524fa8c8dc770e14680b",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "yfys-explanatory-memorandum-2021",
+  "status": "approved"
+}

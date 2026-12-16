@@ -1,0 +1,495 @@
+{
+  "observed_on": "2026-10-07",
+  "research_status": "analyst_proposed_unreviewed",
+  "research_scope": "Bounded Commonwealth committee sample: three named parliamentary contexts; chair, deputy chair and explicitly published committee-secretary labels only. Offices first; no holders, contacts, member pools, headcounts or authority graph.",
+  "access_method_note": "Seven official HTML pages were freshly read via the ordinary in-app browser after seven web-fetch attempts returned 403. Browser content was not exported or retained. URLs, title observations, locators and limits are retained; search snippets are discovery only.",
+  "sources": [
+    {
+      "id": "b16-committee-house-home",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/House/Economics",
+      "title": "Standing Committee on Economics",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "House of Representatives Committees breadcrumb; Committee Secretariat contact block explicitly headed Committee Secretary; About this committee paragraph.",
+      "scope": "Exact institutional label, House context and explicit secretarial role label.",
+      "limits": "Read as rendered HTML through the ordinary in-app browser. No holder names, party affiliations, electorate labels, contact details, current occupancy, vacancy, capacity, legal powers, reporting relationships or role-validity dates are retained. No page-effective date was established. The stated 23 July 2025 committee appointment is contextual, not the role's establishment or appointment date. Linked standing order was not inspected."
+    },
+    {
+      "id": "b16-committee-house-membership",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/House/Economics/Committee_Membership",
+      "title": "Committee Membership — Standing Committee on Economics",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Committee Members section, Chair and Deputy Chair headings; House committee breadcrumb; secretariat contact block.",
+      "scope": "Direct label evidence for two committee leadership roles; corroborates explicit Committee Secretary label.",
+      "limits": "Read as rendered HTML through the ordinary in-app browser. No holder names, party affiliations, electorate labels, contact details, current occupancy, vacancy, capacity, legal powers, reporting relationships or role-validity dates are retained. No page-effective date was established. Membership labels distinguish roles within this committee, not separate people or permanent seats."
+    },
+    {
+      "id": "b16-committee-senate-membership",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Economics/References_Committee_Membership",
+      "title": "References Committee Membership — Senate Standing Committees on Economics",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "References Committee Membership subsection, Chair and Deputy Chair headings; Senate Committees breadcrumb.",
+      "scope": "Direct label evidence for the References committee leadership, distinct from the Legislation committee.",
+      "limits": "Read as rendered HTML through the ordinary in-app browser. No holder names, party affiliations, electorate labels, contact details, current occupancy, vacancy, capacity, legal powers, reporting relationships or role-validity dates are retained. No page-effective date was established. Ordinary, substitute and participating membership entries are excluded. Shared subject-matter or personnel would not merge the References and Legislation committees."
+    },
+    {
+      "id": "b16-committee-senate-home",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Economics",
+      "title": "Senate Standing Committees on Economics",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Current Inquiries separately names Economics Legislation Committee and Economics References Committee; Committee Secretariat contact block names the paired standing committees without an explicit secretary title.",
+      "scope": "References committee name and distinct paired-context evidence; documents why generic secretariat contact is insufficient to instantiate the selected secretary role.",
+      "limits": "Read as rendered HTML through the ordinary in-app browser. No holder names, party affiliations, electorate labels, contact details, current occupancy, vacancy, capacity, legal powers, reporting relationships or role-validity dates are retained. No page-effective date was established. Secretariat is a collective support label, not direct evidence of an individual Secretary post. No absence of such a role is inferred. Inquiry dates and deadlines are excluded."
+    },
+    {
+      "id": "b16-committee-senate-role",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Economics/Role_of_the_Committee",
+      "title": "Role of the Committee — Senate Standing Committees on Economics",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Opening explanatory paragraphs distinguish the Legislation and References committees and discuss the 13 May 2009 Senate order.",
+      "scope": "Supplementary disambiguation of References versus Legislation contexts.",
+      "limits": "Read as rendered HTML through the ordinary in-app browser. No holder names, party affiliations, electorate labels, contact details, current occupancy, vacancy, capacity, legal powers, reporting relationships or role-validity dates are retained. No page-effective date was established. Historical institutional narrative is not current role establishment evidence; linked standing order was not inspected or imported as an authority edge."
+    },
+    {
+      "id": "b16-committee-jcpaa-home",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Public_Accounts_and_Audit",
+      "title": "Joint Committee of Public Accounts and Audit",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Joint Committees breadcrumb and heading; Committee Secretariat contact block explicitly headed Committee Secretary; About this committee paragraph.",
+      "scope": "Exact joint-committee name, parliamentary context and explicit secretary role label.",
+      "limits": "Read as rendered HTML through the ordinary in-app browser. No holder names, party affiliations, electorate labels, contact details, current occupancy, vacancy, capacity, legal powers, reporting relationships or role-validity dates are retained. No page-effective date was established. The named 1951 statute is contextual; legislation itself was not inspected. No powers, legal-identity certification or continuity across parliamentary terms is inferred."
+    },
+    {
+      "id": "b16-committee-jcpaa-membership",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Public_Accounts_and_Audit/Committee_Membership",
+      "title": "Committee Membership — Joint Committee of Public Accounts and Audit",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Committee Members section, Chair and Deputy Chair headings; joint committee breadcrumb; secretariat contact block.",
+      "scope": "Direct committee chair/deputy labels and corroborating explicit Secretary label.",
+      "limits": "Read as rendered HTML through the ordinary in-app browser. No holder names, party affiliations, electorate labels, contact details, current occupancy, vacancy, capacity, legal powers, reporting relationships or role-validity dates are retained. No page-effective date was established. Membership entries are not a current headcount or legal capacity; no ordinary-member pool is created."
+    },
+    {
+      "id": "b16-committee-attempt-house-alias",
+      "url": "https://www.aph.gov.au/economics",
+      "title": "House Economics short route — failed web retrieval",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Web retrieval returned HTTP 403 Forbidden before the separate successful browser reading.",
+      "scope": "Failed retrieval observation only.",
+      "limits": "No page content, role absence or institutional absence is inferred from this failure. Separate HTML-read observations record ordinary-browser access; they do not retrospectively change this failed-attempt access state. Search results were used only for discovery."
+    },
+    {
+      "id": "b16-committee-attempt-senate-membership",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Senate/Economics/References_Committee_Membership",
+      "title": "Senate References membership route — failed web retrieval",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Web retrieval returned HTTP 403 Forbidden before the separate successful browser reading.",
+      "scope": "Failed retrieval observation only.",
+      "limits": "No page content, role absence or institutional absence is inferred from this failure. Separate HTML-read observations record ordinary-browser access; they do not retrospectively change this failed-attempt access state. Search results were used only for discovery."
+    },
+    {
+      "id": "b16-committee-attempt-jcpaa-home",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Public_Accounts_and_Audit",
+      "title": "Joint Public Accounts and Audit home route — failed web retrieval",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Web retrieval returned HTTP 403 Forbidden before the separate successful browser reading.",
+      "scope": "Failed retrieval observation only.",
+      "limits": "No page content, role absence or institutional absence is inferred from this failure. Separate HTML-read observations record ordinary-browser access; they do not retrospectively change this failed-attempt access state. Search results were used only for discovery."
+    },
+    {
+      "id": "b16-committee-attempt-house-home",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/House/Economics",
+      "title": "House Economics home route — failed web retrieval",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Web retrieval returned HTTP 403 Forbidden before the separate successful browser reading.",
+      "scope": "Failed retrieval observation only.",
+      "limits": "No page content, role absence or institutional absence is inferred from this failure. Separate HTML-read observations record ordinary-browser access; they do not retrospectively change this failed-attempt access state. Search results were used only for discovery."
+    },
+    {
+      "id": "b16-committee-attempt-house-membership",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/House/Economics/Committee_Membership",
+      "title": "House Economics membership route — failed web retrieval",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Web retrieval returned HTTP 403 Forbidden before the separate successful browser reading.",
+      "scope": "Failed retrieval observation only.",
+      "limits": "No page content, role absence or institutional absence is inferred from this failure. Separate HTML-read observations record ordinary-browser access; they do not retrospectively change this failed-attempt access state. Search results were used only for discovery."
+    },
+    {
+      "id": "b16-committee-attempt-jcpaa-membership",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Public_Accounts_and_Audit/Committee_Membership",
+      "title": "Joint Public Accounts and Audit membership route — failed web retrieval",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Web retrieval returned HTTP 403 Forbidden before the separate successful browser reading.",
+      "scope": "Failed retrieval observation only.",
+      "limits": "No page content, role absence or institutional absence is inferred from this failure. Separate HTML-read observations record ordinary-browser access; they do not retrospectively change this failed-attempt access state. Search results were used only for discovery."
+    },
+    {
+      "id": "b16-committee-attempt-senate-alias",
+      "url": "https://www.aph.gov.au/senate_economics/",
+      "title": "Senate Economics short route — failed web retrieval",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Web retrieval returned HTTP 403 Forbidden before the separate successful browser reading.",
+      "scope": "Failed retrieval observation only.",
+      "limits": "No page content, role absence or institutional absence is inferred from this failure. Separate HTML-read observations record ordinary-browser access; they do not retrospectively change this failed-attempt access state. Search results were used only for discovery."
+    }
+  ],
+  "institution_contexts": [
+    {
+      "key": "au_house_economics_committee",
+      "label": "Standing Committee on Economics",
+      "chamber_context": "House of Representatives",
+      "jurisdiction": "AU",
+      "source_ids": [
+        "b16-committee-house-home",
+        "b16-committee-house-membership"
+      ],
+      "identity_limit": "Committee context is not the House itself, the Senate Economics committees, an inquiry, a portfolio department or a certified legal entity. Chamber context is separate from the exact published committee label. The July 2025 appointment statement does not authorize cross-term identity continuity."
+    },
+    {
+      "key": "au_senate_economics_references_committee",
+      "label": "Economics References Committee",
+      "chamber_context": "Senate",
+      "jurisdiction": "AU",
+      "source_ids": [
+        "b16-committee-senate-home",
+        "b16-committee-senate-membership",
+        "b16-committee-senate-role"
+      ],
+      "identity_limit": "References committee is not the paired Economics Legislation Committee or the plural Senate Standing Committees on Economics umbrella. Chamber context is separate from the exact home-page subsection label. The shared secretariat does not establish one or multiple dedicated staff posts. No cross-term identity continuity is certified."
+    },
+    {
+      "key": "au_joint_public_accounts_audit_committee",
+      "label": "Joint Committee of Public Accounts and Audit",
+      "chamber_context": "Joint parliamentary committee",
+      "jurisdiction": "AU",
+      "source_ids": [
+        "b16-committee-jcpaa-home",
+        "b16-committee-jcpaa-membership"
+      ],
+      "identity_limit": "Joint parliamentary context is not an executive agency, the Auditor-General, or either chamber alone. Official institutional description is not a fresh statutory identity audit. No cross-term identity continuity is certified."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "au_house_economics_chair",
+      "title": "Chair",
+      "body": "Standing Committee on Economics",
+      "body_key": "au_house_economics_committee",
+      "chamber_context": "House of Representatives",
+      "jurisdiction": "AU",
+      "family_key": "parliament_committees",
+      "role_type_ids": [
+        "parliament_committee_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b16-committee-house-membership"
+      ],
+      "locator": "Committee Members section, exact Chair heading within the selected committee membership page.",
+      "limit": "One bounded office-first analytical description, not one proven distinct person or permanent seat. Published short title is disambiguated by committee and chamber context; no title is synthesized from a holder's name. Provisional classification only. Current status and vacancy remain not_assessed; capacity and validity dates remain null. No holders, contacts, legal powers, appointment edges or reporting edges are retained. This committee role remains separate from a parliamentary membership place or chamber presiding office; it does not add a person to a membership headcount.",
+      "role_kind": "parliamentary_committee_chair",
+      "pool_boundary": null,
+      "source_title_exact": "Chair"
+    },
+    {
+      "key": "au_house_economics_deputy_chair",
+      "title": "Deputy Chair",
+      "body": "Standing Committee on Economics",
+      "body_key": "au_house_economics_committee",
+      "chamber_context": "House of Representatives",
+      "jurisdiction": "AU",
+      "family_key": "parliament_committees",
+      "role_type_ids": [
+        "parliament_committee_deputy"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b16-committee-house-membership"
+      ],
+      "locator": "Committee Members section, exact Deputy Chair heading within the selected committee membership page.",
+      "limit": "One bounded office-first analytical description, not one proven distinct person or permanent seat. Published short title is disambiguated by committee and chamber context; no title is synthesized from a holder's name. Provisional classification only. Current status and vacancy remain not_assessed; capacity and validity dates remain null. No holders, contacts, legal powers, appointment edges or reporting edges are retained. This committee role remains separate from a parliamentary membership place or chamber presiding office; it does not add a person to a membership headcount.",
+      "role_kind": "parliamentary_committee_deputy_chair",
+      "pool_boundary": null,
+      "source_title_exact": "Deputy Chair"
+    },
+    {
+      "key": "au_house_economics_secretary",
+      "title": "Committee Secretary",
+      "body": "Standing Committee on Economics",
+      "body_key": "au_house_economics_committee",
+      "chamber_context": "House of Representatives",
+      "jurisdiction": "AU",
+      "family_key": "parliament_committees",
+      "role_type_ids": [
+        "parliament_committee_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b16-committee-house-home"
+      ],
+      "locator": "Committee Secretariat contact block explicitly labels Committee Secretary; only the role label and committee context are retained.",
+      "limit": "One bounded office-first analytical description, not one proven distinct person or permanent seat. Published short title is disambiguated by committee and chamber context; no title is synthesized from a holder's name. Provisional classification only. Current status and vacancy remain not_assessed; capacity and validity dates remain null. No holders, contacts, legal powers, appointment edges or reporting edges are retained. A committee-linked secretarial description does not establish that its staff member is unique to this committee or that it is a statutory office.",
+      "role_kind": "parliamentary_committee_secretary",
+      "pool_boundary": null,
+      "source_title_exact": "Committee Secretary"
+    },
+    {
+      "key": "au_senate_economics_references_chair",
+      "title": "Chair",
+      "body": "Economics References Committee",
+      "body_key": "au_senate_economics_references_committee",
+      "chamber_context": "Senate",
+      "jurisdiction": "AU",
+      "family_key": "parliament_committees",
+      "role_type_ids": [
+        "parliament_committee_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b16-committee-senate-membership"
+      ],
+      "locator": "Committee Members section, exact Chair heading within the selected committee membership page.",
+      "limit": "One bounded office-first analytical description, not one proven distinct person or permanent seat. Published short title is disambiguated by committee and chamber context; no title is synthesized from a holder's name. Provisional classification only. Current status and vacancy remain not_assessed; capacity and validity dates remain null. No holders, contacts, legal powers, appointment edges or reporting edges are retained. This committee role remains separate from a parliamentary membership place or chamber presiding office; it does not add a person to a membership headcount.",
+      "role_kind": "parliamentary_committee_chair",
+      "pool_boundary": null,
+      "source_title_exact": "Chair"
+    },
+    {
+      "key": "au_senate_economics_references_deputy_chair",
+      "title": "Deputy Chair",
+      "body": "Economics References Committee",
+      "body_key": "au_senate_economics_references_committee",
+      "chamber_context": "Senate",
+      "jurisdiction": "AU",
+      "family_key": "parliament_committees",
+      "role_type_ids": [
+        "parliament_committee_deputy"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b16-committee-senate-membership"
+      ],
+      "locator": "Committee Members section, exact Deputy Chair heading within the selected committee membership page.",
+      "limit": "One bounded office-first analytical description, not one proven distinct person or permanent seat. Published short title is disambiguated by committee and chamber context; no title is synthesized from a holder's name. Provisional classification only. Current status and vacancy remain not_assessed; capacity and validity dates remain null. No holders, contacts, legal powers, appointment edges or reporting edges are retained. This committee role remains separate from a parliamentary membership place or chamber presiding office; it does not add a person to a membership headcount.",
+      "role_kind": "parliamentary_committee_deputy_chair",
+      "pool_boundary": null,
+      "source_title_exact": "Deputy Chair"
+    },
+    {
+      "key": "au_joint_public_accounts_audit_chair",
+      "title": "Chair",
+      "body": "Joint Committee of Public Accounts and Audit",
+      "body_key": "au_joint_public_accounts_audit_committee",
+      "chamber_context": "Joint parliamentary committee",
+      "jurisdiction": "AU",
+      "family_key": "parliament_committees",
+      "role_type_ids": [
+        "parliament_committee_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b16-committee-jcpaa-membership"
+      ],
+      "locator": "Committee Members section, exact Chair heading within the selected committee membership page.",
+      "limit": "One bounded office-first analytical description, not one proven distinct person or permanent seat. Published short title is disambiguated by committee and chamber context; no title is synthesized from a holder's name. Provisional classification only. Current status and vacancy remain not_assessed; capacity and validity dates remain null. No holders, contacts, legal powers, appointment edges or reporting edges are retained. This committee role remains separate from a parliamentary membership place or chamber presiding office; it does not add a person to a membership headcount.",
+      "role_kind": "parliamentary_committee_chair",
+      "pool_boundary": null,
+      "source_title_exact": "Chair"
+    },
+    {
+      "key": "au_joint_public_accounts_audit_deputy_chair",
+      "title": "Deputy Chair",
+      "body": "Joint Committee of Public Accounts and Audit",
+      "body_key": "au_joint_public_accounts_audit_committee",
+      "chamber_context": "Joint parliamentary committee",
+      "jurisdiction": "AU",
+      "family_key": "parliament_committees",
+      "role_type_ids": [
+        "parliament_committee_deputy"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "office",
+      "source_ids": [
+        "b16-committee-jcpaa-membership"
+      ],
+      "locator": "Committee Members section, exact Deputy Chair heading within the selected committee membership page.",
+      "limit": "One bounded office-first analytical description, not one proven distinct person or permanent seat. Published short title is disambiguated by committee and chamber context; no title is synthesized from a holder's name. Provisional classification only. Current status and vacancy remain not_assessed; capacity and validity dates remain null. No holders, contacts, legal powers, appointment edges or reporting edges are retained. This committee role remains separate from a parliamentary membership place or chamber presiding office; it does not add a person to a membership headcount.",
+      "role_kind": "parliamentary_committee_deputy_chair",
+      "pool_boundary": null,
+      "source_title_exact": "Deputy Chair"
+    },
+    {
+      "key": "au_joint_public_accounts_audit_secretary",
+      "title": "Committee Secretary",
+      "body": "Joint Committee of Public Accounts and Audit",
+      "body_key": "au_joint_public_accounts_audit_committee",
+      "chamber_context": "Joint parliamentary committee",
+      "jurisdiction": "AU",
+      "family_key": "parliament_committees",
+      "role_type_ids": [
+        "parliament_committee_secretary"
+      ],
+      "cardinality_kind": "singleton",
+      "position_form": "organisational_job",
+      "source_ids": [
+        "b16-committee-jcpaa-home"
+      ],
+      "locator": "Committee Secretariat contact block explicitly labels Committee Secretary; only the role label and committee context are retained.",
+      "limit": "One bounded office-first analytical description, not one proven distinct person or permanent seat. Published short title is disambiguated by committee and chamber context; no title is synthesized from a holder's name. Provisional classification only. Current status and vacancy remain not_assessed; capacity and validity dates remain null. No holders, contacts, legal powers, appointment edges or reporting edges are retained. A committee-linked secretarial description does not establish that its staff member is unique to this committee or that it is a statutory office.",
+      "role_kind": "parliamentary_committee_secretary",
+      "pool_boundary": null,
+      "source_title_exact": "Committee Secretary"
+    }
+  ],
+  "selections": [
+    {
+      "selection_key": "au_house_economics_committee",
+      "selected_context": "Standing Committee on Economics",
+      "chamber_context": "House of Representatives",
+      "jurisdiction": "AU",
+      "disposition": "sampled_all_three_selected_role_types",
+      "target_role_types": [
+        "parliament_committee_chair",
+        "parliament_committee_deputy",
+        "parliament_committee_secretary"
+      ],
+      "position_keys": [
+        "au_house_economics_chair",
+        "au_house_economics_deputy_chair",
+        "au_house_economics_secretary"
+      ],
+      "deferred_roles": [],
+      "source_ids": [
+        "b16-committee-house-home",
+        "b16-committee-house-membership"
+      ],
+      "limits": "Committee context is not the House itself, the Senate Economics committees, an inquiry, a portfolio department or a certified legal entity. Chamber context is separate from the exact published committee label. The July 2025 appointment statement does not authorize cross-term identity continuity."
+    },
+    {
+      "selection_key": "au_senate_economics_references_committee",
+      "selected_context": "Economics References Committee",
+      "chamber_context": "Senate",
+      "jurisdiction": "AU",
+      "disposition": "sampled_two_selected_role_types_secretary_deferred",
+      "target_role_types": [
+        "parliament_committee_chair",
+        "parliament_committee_deputy",
+        "parliament_committee_secretary"
+      ],
+      "position_keys": [
+        "au_senate_economics_references_chair",
+        "au_senate_economics_references_deputy_chair"
+      ],
+      "deferred_roles": [
+        {
+          "role_type_id": "parliament_committee_secretary",
+          "status": "deferred",
+          "reason": "The current home page publishes a generic Committee Secretariat contact block for the paired standing committees, not an explicit Secretary title. References membership supplies chair/deputy labels only.",
+          "source_ids": [
+            "b16-committee-senate-home",
+            "b16-committee-senate-membership"
+          ],
+          "next_action": "Inspect a recent official References committee report's front matter or an explicit staffing statement, keeping report date separate from current role validity and checking shared-secretariat identity before population.",
+          "absence_inferred": false
+        }
+      ],
+      "source_ids": [
+        "b16-committee-senate-home",
+        "b16-committee-senate-membership",
+        "b16-committee-senate-role"
+      ],
+      "limits": "References committee is not the paired Economics Legislation Committee or the plural Senate Standing Committees on Economics umbrella. Chamber context is separate from the exact home-page subsection label. The shared secretariat does not establish one or multiple dedicated staff posts. No cross-term identity continuity is certified."
+    },
+    {
+      "selection_key": "au_joint_public_accounts_audit_committee",
+      "selected_context": "Joint Committee of Public Accounts and Audit",
+      "chamber_context": "Joint parliamentary committee",
+      "jurisdiction": "AU",
+      "disposition": "sampled_all_three_selected_role_types",
+      "target_role_types": [
+        "parliament_committee_chair",
+        "parliament_committee_deputy",
+        "parliament_committee_secretary"
+      ],
+      "position_keys": [
+        "au_joint_public_accounts_audit_chair",
+        "au_joint_public_accounts_audit_deputy_chair",
+        "au_joint_public_accounts_audit_secretary"
+      ],
+      "deferred_roles": [],
+      "source_ids": [
+        "b16-committee-jcpaa-home",
+        "b16-committee-jcpaa-membership"
+      ],
+      "limits": "Joint parliamentary context is not an executive agency, the Auditor-General, or either chamber alone. Official institutional description is not a fresh statutory identity audit. No cross-term identity continuity is certified."
+    }
+  ],
+  "source_date_observations": [
+    {
+      "source_id": "b16-committee-house-home",
+      "date_text": "23 July 2025",
+      "date_kind": "committee_appointment_statement",
+      "adopted_as_role_validity": false,
+      "limit": "Date belongs to the page's committee narrative, not the chair, deputy or secretary descriptions; no continuity across subsequent terms inferred."
+    },
+    {
+      "source_id": "b16-committee-senate-role",
+      "date_text": "13 May 2009",
+      "date_kind": "historical_senate_order_mentioned",
+      "adopted_as_role_validity": false,
+      "limit": "Historical paired-committee narrative; not a new reading of the order or evidence of a role's current appointment."
+    }
+  ],
+  "counts": {
+    "selected_institution_contexts": 3,
+    "position_descriptions": 8,
+    "identifiable_descriptions": 8,
+    "pools": 0,
+    "selected_role_slots": 9,
+    "deferred_role_slots": 1,
+    "successful_html_observations": 7,
+    "failed_web_observations": 7,
+    "distinct_people": null,
+    "national_completeness": null
+  },
+  "exclusions": [
+    "All ordinary, substitute and participating member pools.",
+    "The paired Senate Economics Legislation Committee roles.",
+    "Historical report secretary labels found through search discovery but not read as direct evidence.",
+    "Current membership, political parties, electorates, personal names and contact data.",
+    "Committee powers, appointment relationships, reporting edges and quantified establishment."
+  ],
+  "taxonomy_note": "All eight descriptions use three inherited analytical templates without taxonomy extension; committee Secretary is grouped separately from governing-board committee_secretariat."
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maw-aus.local/schemas/evidence.schema.v0.1.0.json",
+  "title": "MAW-AUS evidence record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_type",
+    "source_id",
+    "source_type",
+    "authority_tier",
+    "publisher",
+    "title",
+    "canonical_url",
+    "published_at",
+    "retrieved_at",
+    "snapshot_status",
+    "content_hash",
+    "archived_location",
+    "jurisdictions",
+    "anchors",
+    "review_status",
+    "created_at",
+    "updated_at"
+  ],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "record_type": {"const": "evidence"},
+    "source_id": {"type": "string", "pattern": "^src-[a-z0-9][a-z0-9-]*$"},
+    "source_catalog_id": {"type": ["string", "null"], "pattern": "^src-[a-z0-9][a-z0-9-]*$"},
+    "source_type": {
+      "enum": [
+        "legislation", "regulation", "explanatory_material", "official_register", "parliamentary_record",
+        "court_or_tribunal_record", "procurement_record", "grant_record", "statutory_disclosure", "annual_report",
+        "consultation_page", "consultation_submission", "official_publication", "official_statement",
+        "organisation_governance_page", "foi_release", "academic_research", "credible_journalism",
+        "specialist_dataset", "archived_webpage"
+      ]
+    },
+    "authority_tier": {"type": "integer", "minimum": 1, "maximum": 3},
+    "publisher": {"type": "string", "minLength": 1},
+    "title": {"type": "string", "minLength": 1},
+    "canonical_url": {"type": "string", "format": "uri"},
+    "published_at": {"type": ["string", "null"], "format": "date"},
+    "retrieved_at": {"type": "string", "format": "date-time"},
+    "snapshot_status": {"enum": ["archived", "reference_only", "pending_rights_review", "unavailable"]},
+    "content_hash": {"type": ["string", "null"], "pattern": "^sha256:[a-f0-9]{64}$"},
+    "archived_location": {"type": ["string", "null"]},
+    "jurisdictions": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "anchors": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["anchor_id", "anchor_type", "locator", "paraphrase", "supports_record_ids"],
+        "properties": {
+          "anchor_id": {"type": "string", "pattern": "^anc-[a-z0-9][a-z0-9-]*$"},
+          "anchor_type": {"enum": ["page", "line", "section", "paragraph", "table", "row", "register_entry", "url_fragment", "whole_document"]},
+          "locator": {"type": "string", "minLength": 1},
+          "paraphrase": {"type": "string", "minLength": 1},
+          "verbatim_quote": {"type": ["string", "null"]},
+          "supports_record_ids": {
+            "type": "array",
+            "items": {"type": "string", "pattern": "^(ent|evt|rel)-[a-z0-9][a-z0-9-]*$"},
+            "uniqueItems": true
+          }
+        }
+      }
+    },
+    "licence_or_use_notes": {"type": ["string", "null"]},
+    "review_status": {"enum": ["proposed", "verified", "disputed", "rejected", "superseded"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "notes": {"type": ["string", "null"]}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"snapshot_status": {"const": "archived"}}, "required": ["snapshot_status"]},
+      "then": {
+        "properties": {
+          "content_hash": {"type": "string", "pattern": "^sha256:[a-f0-9]{64}$"},
+          "archived_location": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  ]
+}

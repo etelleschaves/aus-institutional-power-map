@@ -1,0 +1,141 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:legislation.vic.gov.au \"Guardianship and Administration Act 2019\" \"commencement\"",
+    "site:legislation.vic.gov.au \"Ombudsman Act 1973\" \"2018\" \"2019\"",
+    "site:legislation.vic.gov.au \"Guardianship and Administration Act 1986\" \"2019\""
+  ],
+  "query_calls": 1,
+  "unique_requested_primary_targets": 11,
+  "metadata_pages_read": 7,
+  "selected_statutory_text_sources_read": 1,
+  "source_operation_groups": 12,
+  "failed_source_requests": [
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/21f2deaf-f68c-3176-9197-3dbad19ecfc2_73-8414aa106%20authorised.pdf",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTP status or PDF body returned.",
+      "attempts": 1,
+      "outcome": "technical_unavailable_stopped_without_retry"
+    },
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/aa872319-8097-352e-8e3c-6f3670ec8d57_86-58aa087%20authorised.pdf",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTP status or PDF body returned.",
+      "attempts": 1,
+      "outcome": "technical_unavailable_stopped_without_retry"
+    },
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/2020-02/19-13aa002%20authorised.PDF",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTP status or PDF body returned.",
+      "attempts": 1,
+      "outcome": "technical_unavailable_stopped_without_retry"
+    }
+  ],
+  "technical_failed_request_attempts": 3,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "successful_browser_downloads": 1,
+  "failed_browser_downloads": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_outreach_upload_publication": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/state-trustees-governance-funding-recommendations.2026-11-04/next-step.json",
+      "sha256": "326de23375dcf6452b2c1fd61c4688b8be78524fab2217e9db663af9a9586e49"
+    },
+    "stops_checked": 67,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open official Act version history",
+        "url": "https://www.legislation.vic.gov.au/in-force/acts/ombudsman-act-1973",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open official Act version history",
+        "url": "https://www.legislation.vic.gov.au/repealed-revoked/acts/guardianship-and-administration-act-1986",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open official Act version history",
+        "url": "https://www.legislation.vic.gov.au/in-force/acts/guardianship-and-administration-act-2019",
+        "preflight_passed": true
+      },
+      {
+        "operation": "browser selected historical Act edition metadata",
+        "url": "https://www.legislation.vic.gov.au/in-force/acts/ombudsman-act-1973/105",
+        "preflight_passed": true,
+        "status": "completed"
+      },
+      {
+        "operation": "browser selected historical Act edition metadata",
+        "url": "https://www.legislation.vic.gov.au/in-force/acts/ombudsman-act-1973/106",
+        "preflight_passed": true,
+        "status": "completed"
+      },
+      {
+        "operation": "browser selected historical Act edition metadata",
+        "url": "https://www.legislation.vic.gov.au/repealed-revoked/acts/guardianship-and-administration-act-1986/087",
+        "preflight_passed": true,
+        "status": "completed"
+      },
+      {
+        "operation": "browser selected historical Act edition metadata",
+        "url": "https://www.legislation.vic.gov.au/in-force/acts/guardianship-and-administration-act-2019/002",
+        "preflight_passed": true,
+        "status": "completed"
+      },
+      {
+        "operation": "browser first-request download of original Ombudsman105 PDF",
+        "url": "https://content.legislation.vic.gov.au/sites/default/files/8f86201a-604e-3581-bab6-5d4acc40f4f0_73-8414aa105%20authorised.pdf",
+        "preflight_passed": true,
+        "status": "completed",
+        "outcome": "local working PDF downloaded; unusually long tool delay"
+      },
+      {
+        "operation": "first-request reader open of distinct original historical PDF",
+        "url": "https://content.legislation.vic.gov.au/sites/default/files/21f2deaf-f68c-3176-9197-3dbad19ecfc2_73-8414aa106%20authorised.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "first-request reader open of distinct original historical PDF",
+        "url": "https://content.legislation.vic.gov.au/sites/default/files/aa872319-8097-352e-8e3c-6f3670ec8d57_86-58aa087%20authorised.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "first-request reader open of distinct original historical PDF",
+        "url": "https://content.legislation.vic.gov.au/sites/default/files/2020-02/19-13aa002%20authorised.PDF",
+        "preflight_passed": true
+      },
+      {
+        "operation": "browser inspect visible repeal metadata omitted by text reader",
+        "url": "https://www.legislation.vic.gov.au/repealed-revoked/acts/guardianship-and-administration-act-1986",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": [
+      "https://content.legislation.vic.gov.au/sites/default/files/21f2deaf-f68c-3176-9197-3dbad19ecfc2_73-8414aa106%20authorised.pdf",
+      "https://content.legislation.vic.gov.au/sites/default/files/aa872319-8097-352e-8e3c-6f3670ec8d57_86-58aa087%20authorised.pdf",
+      "https://content.legislation.vic.gov.au/sites/default/files/2020-02/19-13aa002%20authorised.PDF"
+    ]
+  },
+  "coverage": "Three queries/one call. Three root histories, four selected edition pages, four original PDFtargets. One original105first-request browser download succeeded; three distinct originals had one unavailable reader request each. A successful root was inspected again in browser for omitted metadata, without accepted repeal-note/body. No failed-source recovery or repetition. Unused preflight-only entries were checked against actual completed navigations before saving.",
+  "browser_limit": "First successful download tool took941.896reportedseconds despite requested20secondtimeout; no further browser download. A wrong PDFlabel selector for newAct002timedout before any PDFrequest, resolved by reading current visible label19-13aa002. This was a locator mismatch, not a failed HTTPtarget. Three later reader failures were not retried through browser. Temporary tab closed.",
+  "provenance_limits": "First observed post-download UTCclock02:40:01, not exact HTTPretrievaltime. Download/tmpcopy/text working bytes/hash verified, no governed archival or visual review.",
+  "not_opened": [
+    "All67inherited stops, equivalent Hortalias and ABCBdomain; earlier stopped-source restrictions preserved",
+    "Alternative formats/encoded aliases/hosts/copies/cache/archive or browser download of the three failed original PDFs",
+    "1986Act086body,2019Act001body/as-made text, original commencement/proclamation/repeal/savings instruments and complete ancillary law",
+    "Original orders, appointments, delegation/shareholding/ministerial allocation instruments, actual report receipt/tabling, bank transactions or implementation records",
+    "ExcludedRSLartifact/validator, client files, private portals, contact/subscription/upload/publication"
+  ],
+  "result": "Eight qualified findings; one selected2018text supports conditional authority/reporting framework. Three new technical stops make70; later-text and guardianship transition verification incomplete, no pending action."
+}

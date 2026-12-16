@@ -1,0 +1,210 @@
+{
+  "schema_version": "0.1.0",
+  "packet_id": "sydney-metro-opening-forward-test-20261020",
+  "title": "Sydney Metro City opening and the separate safety approval process",
+  "created_on": "2026-10-20",
+  "inventory_manifest": "power-map/14-article-lens/inventory.json",
+  "inventory_sha256": "6f8275f7ccdc51e7621fd4ee3bdcbdb2e52489db6a3366288907ecab3d7fae85",
+  "article": {
+    "source_id": "s-release",
+    "cutoff": "2024-08-19",
+    "cutoff_basis": "The official release's displayed publication day is the article-date boundary. Its prospective first-service wording is preserved; publication date is not proof that the first journey had already happened. Both live pages were inspected later, not as archived 2024 captures."
+  },
+  "scope": {
+    "summary": "A bounded explanation of the 19 August 2024 Sydney Metro City opening announcement, network coordination and the rail safety regulator's preceding approval account. Political credits, other metro projects, patronage forecasts and station-development construction are outside the selected event.",
+    "jurisdictions": ["New South Wales", "Australian national rail safety regulation as applied to the selected NSW project"],
+    "research_as_of": "2026-10-20",
+    "limitations": [
+      "Four selected entities and five claims are not an exhaustive extraction of the article's people, offices, places or organisations.",
+      "The primary release and regulator statement are institutional accounts, not an independent operational audit or the underlying approval instrument.",
+      "The 2026-10-20 inventory manifest pins canonical data dated 2026-10-01 and research-spine data dated 2026-10-12. These are lookup boundaries, not evidence of 2024 institutional continuity.",
+      "Neither live source was captured at the historical cutoff; displayed statement dates do not establish that today's wording was publicly available then.",
+      "This isolated forward test creates no project packet, canonical admission, Atlas update or human approval."
+    ]
+  },
+  "sources": [
+    {
+      "id": "s-release",
+      "title": "Historic day for Sydney as Metro comes alive under the city",
+      "url": "https://www.nsw.gov.au/media-releases/historic-day-for-sydney-as-metro-comes-alive-under-city",
+      "kind": "official",
+      "publication_date": {"value": "2024-08-19", "precision": "day"},
+      "retrieved_on": "2026-10-20",
+      "access": "full_text",
+      "inspection_note": "Complete release body and publication/releasing-office metadata read. Related-article cards and current navigation excluded. The first passenger departure is written prospectively as due at 4:54am; not converted into a completed journey. No historical snapshot inspected.",
+      "availability_at_cutoff": "before_or_on"
+    },
+    {
+      "id": "s-regulator",
+      "title": "ONRSR Media Statements 2024, Sydney Metro update of 15 August 2024",
+      "url": "https://www.onrsr.com.au/publications/media",
+      "kind": "official",
+      "publication_date": {"value": "2024-08-15", "precision": "day"},
+      "retrieved_on": "2026-10-20",
+      "access": "partial",
+      "inspection_note": "The complete Sydney Metro section, including the dated 15 August, 9 August and July 2024 entries, was read in the actual page text. The source record's date identifies the selected 15 August update, not the publication date of the whole mutable collection. Other incidents on the collection were excluded. Historical availability of current wording is unverified.",
+      "availability_at_cutoff": "before_or_on"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-opening",
+      "source_id": "s-release",
+      "locator": "Publication and Released by metadata; opening paragraphs before the weekday timetable",
+      "paraphrase": "The Premier and Transport Minister's dated release announces city-section services opening on 19 August; the inaugural departure is still described prospectively.",
+      "role": "support"
+    },
+    {
+      "id": "ev-coordination",
+      "source_id": "s-release",
+      "locator": "Transport for NSW Coordinator General quotation, paragraph beginning We have stood up",
+      "paraphrase": "Transport for NSW's Coordinator General reports activation of a joint operations centre to oversee the road and public transport network as city metro services begin.",
+      "role": "support"
+    },
+    {
+      "id": "ev-regulator-approval",
+      "source_id": "s-regulator",
+      "locator": "Media Statements 2024 > Sydney Metro > Update 15 August 2024, first paragraph",
+      "paraphrase": "ONRSR says it finished assessing the city section's operational safety case and granted the required approvals.",
+      "role": "support"
+    },
+    {
+      "id": "ev-date-separation",
+      "source_id": "s-regulator",
+      "locator": "Media Statements 2024 > Sydney Metro > Update 15 August 2024, second paragraph",
+      "paraphrase": "ONRSR assigns the passenger-service commencement date to the NSW Government through its relevant agencies.",
+      "role": "support"
+    }
+  ],
+  "entities": [
+    {
+      "id": "ent-city-section",
+      "label": "Sydney Metro City section from Chatswood to Sydenham",
+      "kind": "project",
+      "discovery": "explicit",
+      "rationale": "The railway section is the subject of the release. It is modelled as the bounded infrastructure project/section, not the Sydney Metro organisation or a separate legal corporation.",
+      "evidence_refs": ["ev-opening"],
+      "inventory": {
+        "status": "no_match",
+        "queries": ["Sydney Metro City", "Sydney Metro"],
+        "matches": [],
+        "note": "No canonical or research-spine candidates returned for the recorded name queries. This is not a project-wide absence claim."
+      }
+    },
+    {
+      "id": "ent-transport-minister",
+      "label": "NSW Minister for Transport",
+      "kind": "office",
+      "discovery": "explicit",
+      "rationale": "The release identifies the Transport Minister as a releasing office. The selected entity is the office, not its named holder, the department or the operator. No statutory power is inferred from releasing a statement.",
+      "evidence_refs": ["ev-opening"],
+      "inventory": {
+        "status": "no_match",
+        "queries": ["Minister for Transport", "NSW Minister for Transport"],
+        "matches": [],
+        "note": "No candidates returned in the pinned name/alias and spine-label search. This does not mean the office is absent from government."
+      }
+    },
+    {
+      "id": "ent-tfnsw",
+      "label": "Transport for NSW",
+      "kind": "organisation",
+      "discovery": "explicit",
+      "rationale": "The article attributes network-coordination comments to Transport for NSW's Coordinator General. This identifies an organisation-level account; the quoted officer's existence does not itself supply an organisational delegation or power.",
+      "evidence_refs": ["ev-coordination"],
+      "inventory": {
+        "status": "research_only",
+        "queries": ["Transport for NSW", "TfNSW"],
+        "matches": [{"inventory_id": "spine", "pointer": "/bodies/199", "record_id": "gpb-0200", "label": "Transport for NSW"}],
+        "note": "The exact NSW institutional-context row is provisional and has no canonical entity ID. The separate Secretary position returned by the first query was inspected as a different organisational layer and not assigned. The 2026 research row is only a label/context match, not proof of a continuous 2024 legal identity."
+      }
+    },
+    {
+      "id": "ent-onrsr",
+      "label": "Office of the National Rail Safety Regulator",
+      "kind": "organisation",
+      "discovery": "external_documented",
+      "rationale": "The opening article does not name ONRSR. The same railway section and the four-day-preceding dated regulator statement link it to this event through a reported safety-case approval, not merely generic rail jurisdiction.",
+      "evidence_refs": ["ev-regulator-approval", "ev-date-separation"],
+      "inventory": {
+        "status": "no_match",
+        "queries": ["Office of the National Rail Safety Regulator", "ONRSR"],
+        "matches": [],
+        "note": "No candidates returned in the pinned lookup universe. The institution is retained as a case-local externally documented participant without a canonical ID."
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "cl-opening",
+      "text": "The 19 August 2024 ministerial release announces opening of the Sydney Metro City section; it describes the first passenger departure prospectively, rather than supplying a completed-trip record.",
+      "kind": "announcement",
+      "status": "source_reported",
+      "entity_ids": ["ent-transport-minister", "ent-city-section"],
+      "evidence_refs": ["ev-opening"],
+      "attribution": "NSW Government release issued by the Premier and Minister for Transport",
+      "event_date": {"value": "2024-08-19", "precision": "day"},
+      "limits": ["The selected office is a co-issuer, not asserted to be the sole decision-maker or rail operator."]
+    },
+    {
+      "id": "cl-coordination",
+      "text": "Transport for NSW's Coordinator General reports that a joint operations centre had been activated to oversee network conditions during the city-section launch.",
+      "kind": "reported_action",
+      "status": "source_reported",
+      "entity_ids": ["ent-tfnsw", "ent-city-section"],
+      "evidence_refs": ["ev-coordination"],
+      "attribution": "Transport for NSW Coordinator General, quoted in the ministerial release",
+      "event_date": {"value": null, "precision": "unknown"},
+      "limits": ["Reported as already activated by the release date; its actual activation date, membership and decision-making powers are not established."]
+    },
+    {
+      "id": "cl-approval",
+      "text": "In its 15 August 2024 update, ONRSR reports completion of the city section's operational safety-case assessment and grant of the necessary approvals.",
+      "kind": "reported_action",
+      "status": "source_reported",
+      "entity_ids": ["ent-onrsr", "ent-city-section"],
+      "evidence_refs": ["ev-regulator-approval"],
+      "attribution": "ONRSR's dated Sydney Metro media statement",
+      "event_date": {"value": null, "precision": "unknown"},
+      "limits": ["The update establishes when ONRSR reported completion, not the exact grant date or terms of the unread approval instrument."]
+    },
+    {
+      "id": "cl-interpretation",
+      "text": "The evidence separates rail safety approval from the public launch announcement: ONRSR describes its safety-case assessment while assigning the service commencement date to the NSW Government's relevant agencies. Treating the announcement as the safety approval would collapse distinct institutional steps.",
+      "kind": "analysis",
+      "status": "supported",
+      "entity_ids": ["ent-onrsr", "ent-city-section", "ent-transport-minister"],
+      "evidence_refs": ["ev-regulator-approval", "ev-date-separation", "ev-opening"],
+      "attribution": "Analyst inference from the two institutional accounts",
+      "event_date": {"value": null, "precision": "unknown"},
+      "limits": ["The statement does not identify which NSW agency or person exercised the final commencement-date decision; no exclusive ministerial power is inferred."]
+    },
+    {
+      "id": "cl-approval-terms",
+      "text": "The approval instrument, legal provision, recipient and any conditions governing the city-section approvals remain unverified in this bounded run.",
+      "kind": "unknown",
+      "status": "unresolved",
+      "entity_ids": ["ent-onrsr", "ent-city-section"],
+      "evidence_refs": ["ev-regulator-approval"],
+      "attribution": null,
+      "event_date": {"value": null, "precision": "unknown"},
+      "limits": ["Unexamined authority is not evidence that approval was missing, ineffective or unlawfully exercised."]
+    }
+  ],
+  "connections": [
+    {"id": "edge-announcement", "from": "ent-transport-minister", "to": "ent-city-section", "predicate": "co-issued the dated opening announcement", "kind": "action", "claim_ids": ["cl-opening"]},
+    {"id": "edge-coordination", "from": "ent-tfnsw", "to": "ent-city-section", "predicate": "reported network monitoring arrangements for the launch", "kind": "action", "claim_ids": ["cl-coordination"]},
+    {"id": "edge-regulator", "from": "ent-onrsr", "to": "ent-city-section", "predicate": "reported safety-case assessment and approvals", "kind": "action", "claim_ids": ["cl-approval"]}
+  ],
+  "report": [
+    {"heading": "What was announced and why the institutional distinction matters", "claim_ids": ["cl-opening", "cl-interpretation"]},
+    {"heading": "Reported coordination and regulatory action", "claim_ids": ["cl-coordination", "cl-approval"]},
+    {"heading": "Authority questions left open", "claim_ids": ["cl-approval-terms"]}
+  ],
+  "gaps": [
+    {"id": "gap-approval", "question": "What instrument and conditions authorised the relevant railway operations?", "entity_ids": ["ent-onrsr", "ent-city-section"], "evidence_refs": ["ev-regulator-approval"], "reason": "The media statement reports approvals but does not reproduce the instrument, recipient, conditions or statutory basis.", "next_evidence": "Public dated accreditation or variation record and the operative legal provisions; no private document request or contact is authorised."},
+    {"id": "gap-start-date", "question": "Which government body made the final service commencement decision?", "entity_ids": ["ent-transport-minister", "ent-tfnsw", "ent-city-section"], "evidence_refs": ["ev-date-separation", "ev-opening"], "reason": "A generic reference to relevant agencies does not identify the decision-maker, and issuing the release is not proof of exclusive authority.", "next_evidence": "A dated public opening-direction or decision record identifying the competent body and capacity."}
+  ],
+  "review": {"status": "draft", "reviewer": null, "reviewed_on": null, "note": "Independent skill forward-test authored by an assistant. Structural validation and self-check are not a separate assistant review or human P approval.", "human_approved": false},
+  "controls": {"canonical_record": false, "canonical_writes": false, "published": false, "mcp_activated": false}
+}

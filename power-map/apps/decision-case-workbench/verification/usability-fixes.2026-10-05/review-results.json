@@ -1,0 +1,190 @@
+{
+  "record_kind": "decision_case_workbench_usability_fix_verification",
+  "recorded_on": "2026-10-05",
+  "status": "passed_bounded_software_acceptance",
+  "actual_actor": "assistant",
+  "reviewer_codename": "P",
+  "independent_human_signoff": false,
+  "human_usability_trial_complete": false,
+  "independent_blind_coding_complete": false,
+  "index_sha256": "c6482e551e6b4e793e64d699f66858dc7c1e7c41d06b64b015d66c6d0de6d274",
+  "findings": [
+    {
+      "id": "P-UX01",
+      "status": "implemented_and_software_verified",
+      "human_trial": "pending"
+    },
+    {
+      "id": "P-UX02",
+      "status": "implemented_and_software_verified",
+      "human_trial": "pending"
+    },
+    {
+      "id": "P-UX03",
+      "status": "implemented_and_software_verified",
+      "human_trial": "pending"
+    },
+    {
+      "id": "P-UX04",
+      "status": "implemented_and_software_verified",
+      "human_trial": "pending"
+    }
+  ],
+  "automated_tests": {
+    "core_node": 17,
+    "builder_python": 9,
+    "case_format_python": 31,
+    "research_packet_python": 15,
+    "total": 72,
+    "failed": 0,
+    "deterministic_build": "passed"
+  },
+  "browser": {
+    "method": "project software acceptance harness in isolated offline headless Chrome with temporary profile",
+    "browser": "154.0.8037.93",
+    "scenario_groups": 13,
+    "widths": [
+      1440,
+      375,
+      320
+    ],
+    "records": 29,
+    "sources": 18,
+    "gaps": 17,
+    "actors": 15,
+    "evidence_transitions": 39,
+    "js_errors": 0,
+    "console_errors": 0,
+    "automatic_http_requests": 0,
+    "storage_api_calls": 0,
+    "return_to_reading": "direct and nested source/actor/gap plus Back preserve focus and visible external opener",
+    "fallback": "case selector only after actual timeline-filter removal of original external control",
+    "in_app_browser_manual_trial": false
+  },
+  "print": {
+    "method": "temporary Chrome PDFs, Poppler renders, page-contact sheets, representative changed full pages and content/bounds checks",
+    "pages": {
+      "yfys": 18,
+      "ndis": 15
+    },
+    "passages_checked": 154,
+    "missing_checked_passages": 0,
+    "out_of_page_characters": 0,
+    "nonblack_characters": 0,
+    "all_33_pages_visually_inspected": true,
+    "representative_pages": [
+      "yfys-2021 page 3",
+      "ndis-therapy-2024 page 3"
+    ],
+    "pdfs_delivered": false,
+    "new_research_archives": false,
+    "pagination_qualification": "Tested A4/Chrome/fonts only; user settings may vary",
+    "extraction_adjustment": "Normalised Unicode compatibility forms and existing-hyphen line breaks; research text unchanged"
+  },
+  "semantic_review": {
+    "separate_assistant_read_only_review": true,
+    "blocking_findings": 0,
+    "scope": "P-UX01, P-UX03, P-UX04; P-UX02 separately covered by helper tests and integrated browser acceptance"
+  },
+  "artifacts": [
+    {
+      "path": "browser/browser-acceptance.json",
+      "sha256": "8deae1b253863ae8dcc36facd80c751514744bbf87131f557b16669256769167"
+    },
+    {
+      "path": "print/print-content-check.json",
+      "sha256": "bd3bac5fd1323a137f72f58aa66f960945e63ce7dcd1b504fa67e199a23063b3"
+    }
+  ],
+  "changed_application_files": [
+    {
+      "path": "power-map/apps/decision-case-workbench/index.html",
+      "sha256": "c6482e551e6b4e793e64d699f66858dc7c1e7c41d06b64b015d66c6d0de6d274"
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/template.html",
+      "sha256": "8c8c1496a7ba9cf27c2254fa25f80842ef122a620ec77b668ec98592197bb8b3"
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/style.css",
+      "sha256": "95e2f53d81dd9503e1a7b2099c5b7f921a48c0037e653c86aba604d7c9a05499"
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/core.js",
+      "sha256": "58239c515b07c670306cb39b185d968ea70b9a78b6a82149757e34095ec57120"
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/browser.js",
+      "sha256": "c0a118e2724b9fa6ad20e3a3def54971b244aa2eb75728636ffc02091a8500c3"
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/README.md",
+      "sha256": "a41eaaba2cb3ef52584e9a8a11501a831359adb6456bbc1f7837d8cea140b53d"
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/build-verification.json",
+      "sha256": "aa18704028bd3d50173c71fbe5a8ed37843e220fffc44b386ea1387f802ed188"
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/tests/browser.cjs",
+      "sha256": "bf05c3b2642a0326766fdc928c807a5994be7508cf572df82fa00ff88d8e7973"
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/tests/core.test.cjs",
+      "sha256": "6df56c45b63faeb41cdd11b2489b0cdc51afe4808af051ed714958f4789fb9aa"
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/tests/check_print.py",
+      "sha256": "99e7bfc395a9f796861fa5acb6a2ffbe3df9a33b9b2331fed8bb339387c57e8a"
+    }
+  ],
+  "preserved_inputs": [
+    {
+      "path": "power-map/apps/decision-case-workbench/verification/browser/browser-acceptance.json",
+      "sha256": "989c59a10173d89fd527fec73db312086330d36603bb37b7119412f10a750b19"
+    },
+    {
+      "path": "power-map/apps/decision-case-workbench/verification/review-results.json",
+      "sha256": "9a65eb0c49a5cfdc580c983dec716c58617463543b344eae3f2c745a7a99ad51"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/case-format.2026-10-05/cases/yfys-2021.case.json",
+      "sha256": "61ad483f288d797e7f7b76981f7421c43bbdc99aa99a8951fa17c033cab862bc"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/case-format.2026-10-05/cases/ndis-therapy-2024.case.json",
+      "sha256": "adbef5ec0ac4a33bc3ab7cfee78ab67fed26ffeb9790138738b5dc9b692d0c8e"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/research-exercise.2026-10-05/packet-lock.json",
+      "sha256": "8497e7c6964fdc7844f9f5ec36215aa9a70a72f9d6d9abcadd96452b2eed6ff9"
+    }
+  ],
+  "prior_review_snapshot": [
+    {
+      "path": "power-map/11-institutional-explanations/p-usability-review.2026-10-05/P_usability_review.md",
+      "sha256": "0e55b698758142809de40c92fbbff780c6e34c479c6e80169b05d1201801d177"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/p-usability-review.2026-10-05/review-results.json",
+      "sha256": "0d5047000e435c63d0e6584f925176673270e1ebb209739fc41b8bb9feab7c5e"
+    }
+  ],
+  "boundaries": {
+    "canonical_writes": 0,
+    "staging_writes": 0,
+    "database_connections": 0,
+    "source_acquisitions": 0,
+    "external_contacts": 0,
+    "identity_merges": 0,
+    "reuse_clearance_granted": false,
+    "mcp_deployment": false,
+    "hosted_deployment": false,
+    "phase4_exit_passed": false
+  },
+  "remaining": [
+    "Unassisted coworker usability trial",
+    "Genuinely independent research coding",
+    "Underlying historical research and source-inspection gaps"
+  ]
+}

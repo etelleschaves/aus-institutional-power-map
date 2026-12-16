@@ -1,0 +1,226 @@
+{
+  "sources": [
+    {
+      "id": "b5-territories-act-central",
+      "url": "https://www.act.gov.au/directorates-and-agencies/chief-minister-treasury-and-economic-development-directorate",
+      "title": "Chief Minister, Treasury and Economic Development Directorate",
+      "publisher": "ACT Government",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Our structure / Leadership team and Business areas",
+      "scope": "Combined central directorate label, head title and Treasury business-area context",
+      "limits": "Only published descriptions retained. Combined Head of Service and Director-General title is one provisional description, not a legal-office equivalence finding. Linked Chief Minister and Treasury chart PDFs not inspected; ministerial names and portfolios not imported."
+    },
+    {
+      "id": "b5-territories-act-disclosure",
+      "url": "https://www.integrity.act.gov.au/reporting/disclosure-officers",
+      "title": "Disclosure Officers",
+      "publisher": "ACT Integrity Commission",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Chief Minister, Treasury and Economic Development Directorate table / Job Title column",
+      "scope": "Under Treasurer and Executive Group Manager, Corporate role labels",
+      "limits": "Only the two job labels in the specified institutional section are adopted; names, emails, phone numbers and disclosure powers are excluded. Acting prefix is occupancy information, not part of enduring job identity. A disclosure contact list is not a reconciled organisational chart."
+    },
+    {
+      "id": "b5-territories-act-treasury-context",
+      "url": "https://www.treasury.act.gov.au/home",
+      "title": "Treasury",
+      "publisher": "ACT Treasury",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening Treasury description and Annual Report link",
+      "scope": "Context for Treasury within the combined directorate",
+      "limits": "Context only, not role-label evidence. Does not establish a separate legal department or an appointment, authority or reporting relationship."
+    },
+    {
+      "id": "b5-territories-nt-central",
+      "url": "https://cmc.nt.gov.au/about-us",
+      "title": "About us",
+      "publisher": "Department of the Chief Minister and Cabinet",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Our management / Chief Executive Officer; opening department description",
+      "scope": "Department name and chief executive label",
+      "limits": "Head-only sample. Linked organisational chart and administrative arrangement instruments not inspected; no deputy labels inferred. Shared-services prose is not imported as organisational control or an extra finance-office position."
+    },
+    {
+      "id": "b5-territories-nt-treasury-route",
+      "url": "https://treasury.nt.gov.au/about-us",
+      "title": "About us",
+      "publisher": "Department of Treasury and Finance",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening department description and organisational-chart download route",
+      "scope": "Department context and route for deeper research",
+      "limits": "Landing page cites a 1 July 2019 Administrative Arrangements Order; not a current-law certification. Linked chart not inspected, and no deputies are inferred from search previews."
+    },
+    {
+      "id": "b5-territories-nt-treasury-divisions",
+      "url": "https://treasury.nt.gov.au/about-us/treasury-divisions",
+      "title": "DTF divisions",
+      "publisher": "Department of Treasury and Finance",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Financial Management Group, Economic Group and Treasury Services Group headings",
+      "scope": "Context and gaps for deeper Treasury enumeration",
+      "limits": "Unit names do not establish individual positions. No unit heads, subsidiary/legal identities, statutory powers or reporting edges inferred."
+    },
+    {
+      "id": "b5-territories-nt-treasury-label",
+      "url": "https://treasury.nt.gov.au/dtf/nttc/about-nttc",
+      "title": "About NTTC",
+      "publisher": "Department of Treasury and Finance",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Corporate governance / Under Treasurer of the Department of Treasury and Finance",
+      "scope": "Departmental Under Treasurer role label",
+      "limits": "Only role label and its explicitly named department adopted. Corporation-sole status, statutory powers, board membership, capacity and control claims are not imported. Linked 2023–24 annual-report chart not inspected; agency-head template is an analytical classification."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "act_cmtedd_head_service_dg",
+      "title": "Head of Service and Director-General",
+      "body": "Chief Minister, Treasury and Economic Development Directorate",
+      "jurisdiction": "ACT",
+      "family_key": "administration",
+      "role_type_ids": [
+        "director_general"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b5-territories-act-central"
+      ],
+      "locator": "Our structure / Leadership team",
+      "limit": "One published combined leadership description. Director-general mapping is analytical; Head of Service is retained in the title, not split into an invented additional office. No holder, powers, appointments, legal unity or continuing identity asserted."
+    },
+    {
+      "key": "act_cmtedd_under_treasurer",
+      "title": "Under Treasurer",
+      "body": "Chief Minister, Treasury and Economic Development Directorate",
+      "jurisdiction": "ACT",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b5-territories-act-disclosure"
+      ],
+      "locator": "Chief Minister, Treasury and Economic Development Directorate table / Under Treasurer",
+      "limit": "Analytical division-head mapping for the Treasury stream within the combined directorate, not a claim of a separate department or a formal grade. The title is not the political Treasurer. No holder, powers, reporting or appointment assertion."
+    },
+    {
+      "key": "act_cmtedd_corporate_manager",
+      "title": "Executive Group Manager, Corporate",
+      "body": "Chief Minister, Treasury and Economic Development Directorate",
+      "jurisdiction": "ACT",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b5-territories-act-disclosure"
+      ],
+      "locator": "Chief Minister, Treasury and Economic Development Directorate table / Acting Executive Group Manager, Corporate",
+      "limit": "Acting prefix omitted because it concerns occupancy. Scoped executive-group job mapped analytically to division head, not a formal grade or legal rank. No holder, reporting, disclosure authority or powers retained."
+    },
+    {
+      "key": "nt_cmc_chief_executive",
+      "title": "Chief Executive Officer",
+      "body": "Department of the Chief Minister and Cabinet",
+      "jurisdiction": "NT",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b5-territories-nt-central"
+      ],
+      "locator": "Our management / Chief Executive Officer",
+      "limit": "Department leadership label only, not the elected Chief Minister. No holder, appointment, Cabinet Secretary function, powers or reporting relationship imported."
+    },
+    {
+      "key": "nt_dtf_under_treasurer",
+      "title": "Under Treasurer",
+      "body": "Department of Treasury and Finance",
+      "jurisdiction": "NT",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b5-territories-nt-treasury-label"
+      ],
+      "locator": "Corporate governance / Under Treasurer of the Department of Treasury and Finance",
+      "limit": "Analytical administrative agency-head mapping, not the elected Treasurer or a company director. NTTC corporation-sole, board and statutory functions remain separate unmodelled issues. No holder, powers, current status or appointments imported."
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "institution_key": "act_cmtedd",
+      "label": "Chief Minister, Treasury and Economic Development Directorate",
+      "jurisdiction": "ACT",
+      "status": "sampled",
+      "source_ids": [
+        "b5-territories-act-central",
+        "b5-territories-act-disclosure",
+        "b5-territories-act-treasury-context"
+      ],
+      "seed_keys": [
+        "act_cmtedd_head_service_dg",
+        "act_cmtedd_under_treasurer",
+        "act_cmtedd_corporate_manager"
+      ],
+      "selection_basis": "Combined central coordinating and treasury administration",
+      "gaps": [
+        "Treasury is sampled inside the combined directorate, not fabricated as a second standalone department. Formal stream-head classification needs review.",
+        "Head of Service and Director-General title is retained once; legal separation or combination of appointments requires instrument review.",
+        "Senior deputies and other executive jobs in the linked chart PDFs remain unenumerated. Disclosure-list labels require structure and freshness reconciliation.",
+        "No parallel ACT municipal government layer or complete territory agency universe is inferred."
+      ]
+    },
+    {
+      "institution_key": "nt_cmc",
+      "label": "Department of the Chief Minister and Cabinet",
+      "jurisdiction": "NT",
+      "status": "sampled",
+      "source_ids": [
+        "b5-territories-nt-central"
+      ],
+      "seed_keys": [
+        "nt_cmc_chief_executive"
+      ],
+      "selection_basis": "Central coordinating administration",
+      "gaps": [
+        "Only the chief executive is sampled. Deputies, regional leadership, Cabinet administration and shared-services jobs require chart and office-level research.",
+        "The Chief Minister, Chief Executive Officer and Cabinet Secretary functions are not silently merged. No new ministerial office or Cabinet Secretary record is created."
+      ]
+    },
+    {
+      "institution_key": "nt_dtf",
+      "label": "Department of Treasury and Finance",
+      "jurisdiction": "NT",
+      "status": "sampled",
+      "source_ids": [
+        "b5-territories-nt-treasury-route",
+        "b5-territories-nt-treasury-divisions",
+        "b5-territories-nt-treasury-label"
+      ],
+      "seed_keys": [
+        "nt_dtf_under_treasurer"
+      ],
+      "selection_basis": "Treasury and finance administration",
+      "gaps": [
+        "Deputy Under Treasurer and other executives remain unenumerated because the linked chart was not inspected; unit headings alone do not prove positions.",
+        "About page's 2019 administrative-arrangement reference and 2023–24 chart link require freshness reconciliation before current-structure or legal conclusions.",
+        "Northern Territory Treasury Corporation, Territory Revenue Office and superannuation functions are not separately instantiated in this bounded department sample."
+      ]
+    }
+  ]
+}
+

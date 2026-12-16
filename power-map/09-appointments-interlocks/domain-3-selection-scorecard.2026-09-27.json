@@ -1,0 +1,119 @@
+{
+  "version": "0.1.0",
+  "status": "proposed_pending_coworker_approval",
+  "scored_at": "2026-09-27",
+  "rating_scale": {
+    "minimum": 1,
+    "maximum": 5,
+    "meaning": "1 is weak and 5 is strong for the named criterion. Weighted score equals weight multiplied by rating divided by 5."
+  },
+  "criteria": [
+    {
+      "id": "mission_fit",
+      "label": "Mission fit",
+      "weight": 20,
+      "question": "Does the domain expose a concrete institutional-power mechanism without relying on speculative influence claims?"
+    },
+    {
+      "id": "architecture_coverage",
+      "label": "Architecture coverage",
+      "weight": 20,
+      "question": "Does it exercise data types, identities and time structures not already tested by superannuation and procurement?"
+    },
+    {
+      "id": "source_authority",
+      "label": "Source authority",
+      "weight": 15,
+      "question": "Are the core sources authoritative public records for the facts being represented?"
+    },
+    {
+      "id": "population_boundary_completeness",
+      "label": "Population boundary and completeness",
+      "weight": 15,
+      "question": "Can the included and excluded universe be stated and reconciled without reputation-based selection?"
+    },
+    {
+      "id": "machine_readability",
+      "label": "Machine readability",
+      "weight": 10,
+      "question": "Can the source be captured and parsed deterministically?"
+    },
+    {
+      "id": "identity_feasibility",
+      "label": "Identity feasibility",
+      "weight": 10,
+      "question": "Can entities be resolved with bounded, reviewable ambiguity?"
+    },
+    {
+      "id": "temporal_quality",
+      "label": "Temporal quality",
+      "weight": 5,
+      "question": "Does the source support dated and versioned assertions?"
+    },
+    {
+      "id": "safety_manageability",
+      "label": "Safety manageability",
+      "weight": 5,
+      "question": "Can person-level and interpretive risks be controlled through evidence and review?"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "treasury_portfolio_current_appointments",
+      "label": "Treasury-portfolio current appointments",
+      "ratings": {
+        "mission_fit": 5,
+        "architecture_coverage": 5,
+        "source_authority": 5,
+        "population_boundary_completeness": 4,
+        "machine_readability": 3,
+        "identity_feasibility": 2,
+        "temporal_quality": 5,
+        "safety_manageability": 3
+      },
+      "weighted_score": 85.0,
+      "principal_strength": "Tests person, office, body and dated-appointment modeling from an official register in a bounded 42-row feasibility population.",
+      "principal_limitation": "Person identities lack a stable public identifier and every cross-body match requires human review."
+    },
+    {
+      "id": "federal_political_finance",
+      "label": "Federal political finance disclosures",
+      "ratings": {
+        "mission_fit": 4,
+        "architecture_coverage": 4,
+        "source_authority": 5,
+        "population_boundary_completeness": 3,
+        "machine_readability": 5,
+        "identity_feasibility": 3,
+        "temporal_quality": 3,
+        "safety_manageability": 3
+      },
+      "weighted_score": 78.0,
+      "principal_strength": "AEC provides official bulk ZIP exports with CSV files for annual, election and referendum disclosure lists.",
+      "principal_limitation": "Disclosure thresholds, publication lag and the transition to a materially different scheme from 1 January 2027 complicate a stable first contract."
+    },
+    {
+      "id": "federal_lobbyist_register",
+      "label": "Federal third-party lobbyist register",
+      "ratings": {
+        "mission_fit": 5,
+        "architecture_coverage": 4,
+        "source_authority": 5,
+        "population_boundary_completeness": 2,
+        "machine_readability": 2,
+        "identity_feasibility": 3,
+        "temporal_quality": 4,
+        "safety_manageability": 3
+      },
+      "weighted_score": 74.0,
+      "principal_strength": "Directly represents declared third-party lobbying relationships and documented former-government roles.",
+      "principal_limitation": "The Code excludes in-house lobbyists and several organisation classes, and the official audit did not identify an advertised bulk export from the dynamic register."
+    }
+  ],
+  "recommendation": {
+    "candidate_id": "treasury_portfolio_current_appointments",
+    "decision": "Recommend as Domain 3, subject to coworker approval of the exact five-page scope and semantic controls.",
+    "not_recommended": "A broad interlocks crawl is not recommended. Interlocks must be derived only from verified, overlapping appointment records within an approved population."
+  },
+  "weight_total": 100
+}

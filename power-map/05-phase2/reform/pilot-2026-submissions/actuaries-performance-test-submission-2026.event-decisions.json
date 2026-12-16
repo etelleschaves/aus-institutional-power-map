@@ -1,0 +1,44 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:41:00Z",
+    "authorization_note": "Approved for the governed 2026 submission pilot.",
+    "reviewer": "MAW-AUS project owner"
+  },
+  "batch_id": "rbt-811d2a97fae452eda9367c92aa019b81",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-b89917a02f575ddd80bc213abf254f4a",
+      "expected_candidate_sha256": "6f197f332a05e02ede84543cc06143c03c0bd08d98dc88a38a1ecadadd22ca7a",
+      "participants": [
+        {
+          "entity_id": "ent-cb9e21dce9fd5b5b8d803213f9cb1d74",
+          "role": "submitter"
+        }
+      ],
+      "queue_item_id": "rev-81984e76e58d517fa4a36bc9cbb64676",
+      "rationale": "Create the event stated by the public institutional submission.",
+      "reform_ids": [
+        "ent-20a594711c355c6fa0f906f7dc8d25d0"
+      ],
+      "source_external_key": "submission:actuaries-institute:performance-test-2026",
+      "source_record_id": "srec-a9bb3064b9ad5b6a94526f4a2d338bc3"
+    }
+  ],
+  "generated_at": "2026-09-14T16:41:00Z",
+  "ingest_run_id": "run-a44d4edcf62b5d28809f21b9b0ed0bea",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "actuaries-performance-test-submission-2026",
+  "status": "approved"
+}

@@ -1,0 +1,33 @@
+{
+  "version": "0.1.0",
+  "date": "2026-10-01",
+  "package_revision": "0.1.1",
+  "package_lock_sha256": "5fc5864e6b35bbec218213a2c6fa96c71bada8debeef504c600247cb35608077",
+  "status": "pass",
+  "checks": {
+    "original_selection_files_unchanged": true,
+    "package_files_hash_verified": 22,
+    "archived_pages_reparsed": 5,
+    "source_rows_reconciled": 44,
+    "occupied_rows_with_exact_evidence": 42,
+    "vacancies_without_canonical_proposals": 2,
+    "schema_valid_proposed_records": 131,
+    "duplicate_proposal_ids": 0,
+    "source_catalogue_binding": "src-australian-government-directory",
+    "browser_observation_transfer_length": 16186,
+    "browser_observation_transfer_fnv1a32": "5429dbc6"
+  },
+  "tests": {
+    "targeted_tests_passed": 14,
+    "full_suite_command": ".venv/bin/python -m unittest discover -s tests -q",
+    "full_suite_tests_run": 122,
+    "full_suite_tests_passed": 119,
+    "full_suite_tests_skipped": 3,
+    "full_suite_tests_failed": 0,
+    "skip_reason": "PostgreSQL-specific tests require POWER_MAP_TEST_DATABASE_URL; no test database was configured for this run."
+  },
+  "canonical_database_connected_by_pilot": false,
+  "canonical_application_performed": false,
+  "site_deployment_performed": false,
+  "mcp_deployment_performed": false
+}

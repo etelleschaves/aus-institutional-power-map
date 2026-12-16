@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:maw-aus:appointments-declared-overlap:0.1.0",
+  "title": "Bounded non-canonical declared-term overlap inventory or query response",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "kind", "result_kind", "canonical_record", "provenance", "basis", "limits"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "kind": {"enum": ["appointments_declared_overlap_inventory", "appointments_declared_overlap_response"]},
+    "result_kind": {"const": "computed_declared_term_overlap"}, "canonical_record": {"const": false},
+    "provenance": {"$ref": "#/$defs/provenance"},
+    "basis": {"$ref": "urn:maw-aus:appointments-browser:0.1.0"},
+    "limits": {"type": "array", "minItems": 13, "items": {"type": "string"}},
+    "witnesses": {"type": "array", "maxItems": 630, "uniqueItems": true, "items": {"allOf": [{"$ref": "#/$defs/witness"}, {"not": {"required": ["effective_overlap"]}}]}},
+    "query": {"$ref": "#/$defs/query"},
+    "groups": {"type": "array", "maxItems": 630, "items": {"$ref": "#/$defs/group"}},
+    "result_counts": {"type": "object", "additionalProperties": false, "required": ["distinct_people", "distinct_body_pairs", "person_body_pair_results", "witness_row_pairs"],
+      "properties": {"distinct_people": {"type": "integer", "minimum": 0, "maximum": 33}, "distinct_body_pairs": {"type": "integer", "minimum": 0, "maximum": 10}, "person_body_pair_results": {"type": "integer", "minimum": 0, "maximum": 330}, "witness_row_pairs": {"type": "integer", "minimum": 0, "maximum": 630}}}
+  },
+  "oneOf": [
+    {"properties": {"kind": {"const": "appointments_declared_overlap_inventory"}}, "required": ["witnesses"], "not": {"anyOf": [{"required": ["query"]}, {"required": ["groups"]}, {"required": ["result_counts"]}]}},
+    {"properties": {"kind": {"const": "appointments_declared_overlap_response"}}, "required": ["query", "groups", "result_counts"], "not": {"required": ["witnesses"]}}
+  ],
+  "$defs": {
+    "date": {"$ref": "urn:maw-aus:appointments-browser:0.1.0#/$defs/date"},
+    "hash": {"$ref": "urn:maw-aus:appointments-browser:0.1.0#/$defs/hash"},
+    "entityId": {"$ref": "urn:maw-aus:appointments-browser:0.1.0#/$defs/entityId"},
+    "rowId": {"$ref": "urn:maw-aus:appointments-browser:0.1.0#/$defs/rowId"},
+    "interval": {"$ref": "urn:maw-aus:appointments-browser:0.1.0#/$defs/interval"},
+    "bodyPair": {"type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true, "items": {"$ref": "#/$defs/entityId"}},
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["snapshot_date", "snapshot_sha256", "manifest_id", "manifest_sha256", "input_model_sha256", "specification_sha256", "approval_sha256"],
+      "properties": {"snapshot_date": {"$ref": "#/$defs/date"}, "snapshot_sha256": {"$ref": "#/$defs/hash"}, "manifest_id": {"type": "string", "pattern": "^man-[a-f0-9]{32}$"}, "manifest_sha256": {"$ref": "#/$defs/hash"}, "input_model_sha256": {"$ref": "#/$defs/hash"}, "specification_sha256": {"$ref": "#/$defs/hash"}, "approval_sha256": {"$ref": "#/$defs/hash"}}
+    },
+    "query": {
+      "type": "object", "additionalProperties": false, "required": ["mode", "from", "to", "body_ids", "search"],
+      "properties": {"mode": {"enum": ["on_date", "within_window"]}, "from": {"$ref": "#/$defs/date"}, "to": {"$ref": "#/$defs/date"}, "body_ids": {"type": "array", "maxItems": 2, "uniqueItems": true, "items": {"$ref": "#/$defs/entityId"}}, "search": {"type": "string", "maxLength": 200}}
+    },
+    "recordEvidence": {
+      "type": "object", "additionalProperties": false, "required": ["purpose", "record_kind", "record_id", "anchor_ids"],
+      "properties": {"purpose": {"enum": ["person_identity", "appointment", "membership", "body_context"]}, "record_kind": {"enum": ["entity", "event", "relationship"]}, "record_id": {"type": "string", "pattern": "^(ent|evt|rel)-[a-f0-9]{32}$"}, "anchor_ids": {"$ref": "urn:maw-aus:appointments-browser:0.1.0#/$defs/anchorIds"}}
+    },
+    "backing": {
+      "type": "object", "additionalProperties": false,
+      "required": ["row_id", "person_id", "body_id", "event_id", "membership_id", "role", "reviewed_term", "source", "input_review_status", "input_confidence", "review_assessment", "research_rationale", "identity_rationale", "identity_group_assessment", "record_specific_evidence"],
+      "properties": {
+        "row_id": {"$ref": "#/$defs/rowId"}, "person_id": {"$ref": "#/$defs/entityId"}, "body_id": {"$ref": "#/$defs/entityId"},
+        "event_id": {"type": "string", "pattern": "^evt-[a-f0-9]{32}$"}, "membership_id": {"type": "string", "pattern": "^rel-[a-f0-9]{32}$"},
+        "role": {"type": "string", "minLength": 1}, "reviewed_term": {"$ref": "#/$defs/interval"}, "source": {"$ref": "urn:maw-aus:appointments-browser:0.1.0#/$defs/source"},
+        "input_review_status": {"const": "verified"}, "input_confidence": {"const": "medium"},
+        "review_assessment": {"type": "string"}, "research_rationale": {"type": "string"}, "identity_rationale": {"type": "string"}, "identity_group_assessment": {"type": "string"},
+        "record_specific_evidence": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"$ref": "#/$defs/recordEvidence"}}
+      }
+    },
+    "witness": {
+      "type": "object", "additionalProperties": false, "required": ["witness_key", "person_id", "person_name", "body_ids", "full_overlap", "backing_rows"],
+      "properties": {"witness_key": {"type": "string", "pattern": "^arow-[a-f0-9]{32}\\|arow-[a-f0-9]{32}$"}, "person_id": {"$ref": "#/$defs/entityId"}, "person_name": {"type": "string"}, "body_ids": {"$ref": "#/$defs/bodyPair"}, "full_overlap": {"$ref": "#/$defs/interval"}, "effective_overlap": {"$ref": "#/$defs/interval"}, "backing_rows": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/backing"}}}
+    },
+    "group": {
+      "type": "object", "additionalProperties": false, "required": ["group_key", "person_id", "person_name", "body_ids", "witnesses", "coverage_intervals"],
+      "properties": {"group_key": {"type": "string", "pattern": "^ent-[a-f0-9]{32}\\|ent-[a-f0-9]{32}\\|ent-[a-f0-9]{32}$"}, "person_id": {"$ref": "#/$defs/entityId"}, "person_name": {"type": "string"}, "body_ids": {"$ref": "#/$defs/bodyPair"}, "witnesses": {"type": "array", "minItems": 1, "maxItems": 630, "items": {"allOf": [{"$ref": "#/$defs/witness"}, {"required": ["effective_overlap"]}]}}, "coverage_intervals": {"type": "array", "minItems": 1, "maxItems": 630, "items": {"$ref": "#/$defs/interval"}}}
+    }
+  }
+}

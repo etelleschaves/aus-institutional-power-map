@@ -1,0 +1,44 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:42:00Z",
+    "authorization_note": "Approved for the governed 2026 submission pilot.",
+    "reviewer": "MAW-AUS project owner"
+  },
+  "batch_id": "rbt-c72d7b471583552a8b57e3b40112c4cf",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-c43847985e92557aa5443c2ade390214",
+      "expected_candidate_sha256": "e782d44b9316c465053403ebaf8d292f1e34e6656479cbe6a9bafb59a647906c",
+      "participants": [
+        {
+          "entity_id": "ent-dbc0506d193c5e0e843fa36c6b4c4e52",
+          "role": "submitter"
+        }
+      ],
+      "queue_item_id": "rev-2cbf102609945a3a86f0f90964bd0785",
+      "rationale": "Create the event stated by the public institutional submission.",
+      "reform_ids": [
+        "ent-20a594711c355c6fa0f906f7dc8d25d0"
+      ],
+      "source_external_key": "submission:climate-capital-forum:performance-test-2026",
+      "source_record_id": "srec-92a1487a77ed51abad82214e21b8e617"
+    }
+  ],
+  "generated_at": "2026-09-14T16:42:00Z",
+  "ingest_run_id": "run-2d0015a34c0558fbb5a48879630e03cb",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "climate-capital-forum-performance-test-submission-2026",
+  "status": "approved"
+}

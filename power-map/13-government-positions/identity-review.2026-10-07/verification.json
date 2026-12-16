@@ -1,0 +1,248 @@
+{
+  "verified_on": "2026-10-07",
+  "status": "passed_review_packet_checks",
+  "scope": "Substantive assistant review recommendations, not approval or implementation",
+  "recommendations": {
+    "reviewed": 5,
+    "recommend_adopt": 1,
+    "recommend_adopt_with_refinements": 3,
+    "recommend_adopt_with_corrections": 1,
+    "user_decisions_pending": 5,
+    "user_decisions_approved": 0
+  },
+  "catalogue_unchanged": {
+    "positions": 587,
+    "identifiable_positions": 530,
+    "position_pools": 57,
+    "role_templates": 214,
+    "contexts": 268,
+    "sources": 648
+  },
+  "review_additions": {
+    "positions": 0,
+    "templates": 0,
+    "division_inventory_records": 0,
+    "continuity_decisions": 0,
+    "position_validity_changes": 0
+  },
+  "fresh_checks": {
+    "review_validator": {
+      "exit_code": 0,
+      "result": {
+        "ok": true,
+        "errors": [],
+        "checks": {
+          "frozen_receipts_checked": 18,
+          "frozen_files_checked": 291,
+          "canonical_files_checked": 5,
+          "input_files_checked": 13,
+          "loaded_document_comparisons": 7,
+          "decisions": 5,
+          "decisions_pending": 5,
+          "new_positions_checked": 83,
+          "affected_attempt_rows": 9
+        },
+        "limits": "Mechanical packet consistency and file preservation only; not source truth, human approval, legal currency or production-schema validation. With check_files=True, loaded sealed documents must equal the sealed original JSON contents; decisions remain semantically checked, not whole-file sealed. check_files=False is a semantic-only test helper and makes no file-preservation claim."
+      }
+    },
+    "review_tests": {
+      "test_count": 85,
+      "exit_code": 0,
+      "output": ".....................................................................................\n----------------------------------------------------------------------\nRan 85 tests in 1.290s\n\nOK\n",
+      "limits": "Packet consistency, safeguards and hash-drift tests; not execution of the proposed temporal or membership models."
+    },
+    "existing_batch16_validator": {
+      "exit_code": 0,
+      "result": {
+        "ok": true,
+        "errors": [],
+        "summary": {
+          "families": 20,
+          "role_templates": 214,
+          "identifiable_positions": 530,
+          "position_pools": 57,
+          "institutional_contexts": 268,
+          "sources_by_access": {
+            "html_read": 518,
+            "discovery_only": 16,
+            "unavailable": 111,
+            "pdf_read": 3
+          },
+          "coverage_by_state": {
+            "sampled": 100,
+            "not_surveyed": 372,
+            "route_only": 8
+          },
+          "seed_records_by_jurisdiction": {
+            "AU": 257,
+            "NSW": 34,
+            "VIC": 32,
+            "QLD": 37,
+            "WA": 36,
+            "SA": 38,
+            "TAS": 33,
+            "ACT": 25,
+            "NT": 23,
+            "NSW-ALBURY": 5,
+            "NSW-SYDNEY": 3,
+            "NSW-NEWCASTLE": 3,
+            "VIC-MELBOURNE": 3,
+            "VIC-GEELONG": 3,
+            "QLD-BRISBANE": 3,
+            "QLD-TOOWOOMBA": 3,
+            "WA-PERTH": 3,
+            "WA-GERALDTON": 3,
+            "SA-ADELAIDE": 3,
+            "SA-MOUNT-GAMBIER": 3,
+            "TAS-HOBART": 3,
+            "TAS-LAUNCESTON": 3,
+            "NT-DARWIN": 3,
+            "NT-ALICE-SPRINGS": 3,
+            "NSW-BOURKE": 3,
+            "VIC-BULOKE": 2,
+            "QLD-AURUKUN": 3,
+            "TAS-CENTRAL-HIGHLANDS": 3,
+            "WA-HALLS-CREEK": 3,
+            "SA-COOBER-PEDY": 3,
+            "NT-TIWI": 4,
+            "NT-CENTRAL-DESERT": 4
+          },
+          "national_completeness": "unknown; no denominator",
+          "added_descriptions": 83,
+          "ministry_additions": 75,
+          "committee_additions": 8,
+          "added_templates": 0,
+          "added_contexts": 3,
+          "reused_ministry_context": "gpb-0002",
+          "ministry_source_occurrences": 83,
+          "ministry_reuses": 2,
+          "ministry_deferrals": 6,
+          "committee_selected_slots": 9,
+          "committee_deferrals": 1,
+          "identity_proposals_pending": 5,
+          "applicability_proposals_pending": 2,
+          "coverage_status_and_actions_unchanged": true,
+          "all_eleven_inherited_indexes_and_schema_byte_preserved": true,
+          "actual_parent15_and_inherited_pdf_receipts_validated": true,
+          "approval": "unreviewed; internal validation is not human approval"
+        }
+      }
+    },
+    "source_reference_scan": {
+      "new_research_source_observations": 12,
+      "html_read": 11,
+      "unavailable": 1,
+      "adopted_unread_or_unknown_source_references": 0,
+      "new_pdfs_read": 0
+    },
+    "loaded_source_substitution_regression": {
+      "exit_code": 0,
+      "output": "{'altered_loaded_source_rejected': True, 'errors': ['loaded-document-content:research-electoral.json']}\n"
+    }
+  },
+  "research_review": {
+    "type": "assistant_research_and_independent_review_not_P_or_coworker_approval",
+    "primary_source_verification": "Shadow and electoral researchers read 11 successful HTML observations; root separately read the same 11 adopted pages, including later March counterevidence. The one failed Parliament route is retained as unavailable and supports no substantive finding.",
+    "independent_proposal_review": "Two independent reviewers checked proposals 1–2 and 3–5 respectively; original proposal IDs, evidence pointers, input hashes, scope boundaries and pending/not_applied states passed.",
+    "important_findings": [
+      "Nine unavailable-source rows use observed_on despite a read-date definition. The review records exact row pointers and recommends append-only access-attempt clarification, not historical rewrite.",
+      "Source-level date summaries need claim-level subject, purpose and evidence locators before general reuse.",
+      "Change category and identity outcome need separate fields; legacy vocabulary and null reviewer decisions remain preserved."
+    ],
+    "impact": "All 83 batch16 additions use readable HTML evidence and retain null validity dates. No unavailable source supports a new position.",
+    "future_acceptance_scenarios": {
+      "shadow": 14,
+      "electoral": 20,
+      "model": 16,
+      "total": 50,
+      "implemented_production_test_cases": false
+    },
+    "current_establishment_certified": false,
+    "geographic_universe": "150 inspected labels for the 2025 election are a proposed historical geographic source universe, not populated positions or a national denominator.",
+    "code_review": "Independent review found a loaded-document binding defect in the packet checker. It was fixed before finalisation: full validation now binds all seven loaded sealed JSON objects to their sealed originals. Root reproduced rejection of altered research and reran all 85 tests. No research or inherited data changed."
+  },
+  "preservation": {
+    "baseline": "preservation-baseline.json",
+    "frozen_receipts_unchanged": 18,
+    "recorded_package_files_unchanged": 291,
+    "canonical_files_unchanged": 5,
+    "findings": [],
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "012e8bcaeabd50ef7077e0766da2a7853149fe9705e6caa7745dc18e695ea825"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "977429c504d56506d154dc5b6f84c689da3d6dd1dd42fa81dfb86e4becbc255b",
+      "bytes": 9228
+    },
+    "navigation_limit": "Area README intentionally updated as mutable navigation. Earlier receipts and their frozen package artifacts are unchanged; old navigation hashes are not silently refreshed."
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/README.md",
+      "sha256": "a5152280ff5095d6abc42bfffbed4ff1fd64602d7ad15ec6c48ca5df91b23164",
+      "bytes": 12381
+    },
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/decisions.json",
+      "sha256": "ac118f0dbe61107c9bc5b78cc154a8675f1a034beeb3c9d3bf3e328c14270949",
+      "bytes": 18357
+    },
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/preservation-baseline.json",
+      "sha256": "220244532ac600c337bff53d0841376dc0ff7f203e5ce80fa8e090a3bf69e736",
+      "bytes": 6183
+    },
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/research-electoral.json",
+      "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa",
+      "bytes": 27344
+    },
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/research-model.json",
+      "sha256": "377b24880ce434635f8012f955c21324eec56fc51f535c7daee5c46a511a4f24",
+      "bytes": 24171
+    },
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/research-shadow.json",
+      "sha256": "ae45c13216dee6f16951c3cc192fdc98980127f48ad8c68e38be662c87bb8577",
+      "bytes": 20901
+    },
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/test_review.py",
+      "sha256": "be743ded8b07724d5acf30c584c24f67fb5525b8d1ba62448b19a959d14ee208",
+      "bytes": 15753
+    },
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/validate_review.py",
+      "sha256": "949de41c802443bad61b437a0b12277b42163a831aecade33ca59886608b0f31",
+      "bytes": 19758
+    }
+  ],
+  "boundaries": {
+    "holders_included": false,
+    "private_contact_data_collected": false,
+    "outreach_performed": false,
+    "database_import_performed": false,
+    "canonical_ontology_changed": false,
+    "existing_snapshots_rewritten": false,
+    "source_bytes_archived": false,
+    "mcp_deployed": false
+  },
+  "limits": [
+    "Internal validation cannot grant substantive approval or establish source truth, statutory character, currentness or office continuity.",
+    "The proposed retrieval/date model, membership model and continuity structures have not been implemented; only the review packet checker is implemented.",
+    "Historical population test suites were not rerun in this turn; the existing batch16 validator ran fresh and recursively validates its parent chain.",
+    "Markdown content was read; rendered layout was not visually certified.",
+    "File hashes exclude this receipt and Python bytecode caches."
+  ],
+  "final_artifact_and_link_check": {
+    "ok": true,
+    "artifact_hashes_checked": 8,
+    "hash_mismatches": [],
+    "markdown_documents_checked": 2,
+    "local_links_checked": 52,
+    "missing_links": []
+  }
+}

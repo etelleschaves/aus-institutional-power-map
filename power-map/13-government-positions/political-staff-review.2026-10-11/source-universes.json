@@ -1,0 +1,217 @@
+{
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-11",
+  "status": "research_reconciliation_not_population",
+  "selection_basis": "Purposive evidence-availability sample. Retrospective opposition evidence and vacancy ads differ in period and type; not representative.",
+  "universes": [
+    {
+      "id": "ps-u-min",
+      "context_id": "ps-context-ministerial",
+      "source_ids": [
+        "ps-s01"
+      ],
+      "date_observations": [
+        {
+          "source_id": "ps-s01",
+          "kind": "advertisement_closing",
+          "value": "2026-07-26"
+        }
+      ],
+      "extraction_scope": "Position Title role/classification excerpt and repeated role phrase in opening Job Description paragraph. Personal suffix removed. Heading, contacts, conditions and attachment excluded.",
+      "expected_occurrences": 2,
+      "source_publication_date": null,
+      "kind": "publicly_enumerated_positions",
+      "jurisdiction_id": "AU",
+      "edition": "Selected web-delivered HTML read 2026-10-11; not a binary-archived page edition",
+      "observed_on": "2026-10-11",
+      "counting_unit": "Selected role-title occurrence, not an enduring office, occupied job or person",
+      "inclusion_rule": "Only the source-specific locators named in extraction_scope.",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    },
+    {
+      "id": "ps-u-opp",
+      "context_id": "ps-context-opposition",
+      "source_ids": [
+        "ps-s02"
+      ],
+      "date_observations": [
+        {
+          "source_id": "ps-s02",
+          "kind": "publication_date",
+          "value": "2008-10-10"
+        }
+      ],
+      "extraction_scope": "Compound opposition-role phrase in first substantive paragraph under Chief of Staff only. Heading, other paragraphs, PM roles, party history and other appointments excluded.",
+      "expected_occurrences": 1,
+      "source_publication_date": "2008-10-10",
+      "kind": "publicly_enumerated_positions",
+      "jurisdiction_id": "AU",
+      "edition": "Selected web-delivered HTML read 2026-10-11; not a binary-archived page edition",
+      "observed_on": "2026-10-11",
+      "counting_unit": "Selected role-title occurrence, not an enduring office, occupied job or person",
+      "inclusion_rule": "Only the source-specific locators named in extraction_scope.",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    },
+    {
+      "id": "ps-u-elect-policy",
+      "context_id": "ps-context-electorate",
+      "source_ids": [
+        "ps-s03"
+      ],
+      "date_observations": [
+        {
+          "source_id": "ps-s03",
+          "kind": "advertisement_closing",
+          "value": "2026-10-04"
+        }
+      ],
+      "extraction_scope": "Position Title and repeated role phrase in opening paragraph of PWSS node 577 only. Heading, contacts, conditions, attachment and other offices excluded.",
+      "expected_occurrences": 2,
+      "source_publication_date": null,
+      "kind": "publicly_enumerated_positions",
+      "jurisdiction_id": "AU",
+      "edition": "Selected web-delivered HTML read 2026-10-11; not a binary-archived page edition",
+      "observed_on": "2026-10-11",
+      "counting_unit": "Selected role-title occurrence, not an enduring office, occupied job or person",
+      "inclusion_rule": "Only the source-specific locators named in extraction_scope.",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    },
+    {
+      "id": "ps-u-elect-assistant",
+      "context_id": "ps-context-electorate",
+      "source_ids": [
+        "ps-s04"
+      ],
+      "date_observations": [
+        {
+          "source_id": "ps-s04",
+          "kind": "advertisement_closing",
+          "value": "2026-10-22"
+        }
+      ],
+      "extraction_scope": "Position Title and repeated role phrase in opening paragraph of PWSS node 594 only. Heading, contacts, conditions, attachment and other offices excluded.",
+      "expected_occurrences": 2,
+      "source_publication_date": null,
+      "kind": "publicly_enumerated_positions",
+      "jurisdiction_id": "AU",
+      "edition": "Selected web-delivered HTML read 2026-10-11; not a binary-archived page edition",
+      "observed_on": "2026-10-11",
+      "counting_unit": "Selected role-title occurrence, not an enduring office, occupied job or person",
+      "inclusion_rule": "Only the source-specific locators named in extraction_scope.",
+      "scope_complete_transcription": true,
+      "institutional_completeness": "unknown",
+      "national_denominator": false
+    }
+  ],
+  "occurrences": [
+    {
+      "id": "ps-occ-01",
+      "universe_id": "ps-u-min",
+      "source_id": "ps-s01",
+      "locator": "Position Title, role and classification excerpt",
+      "text": "Media and Digital Adviser - Adviser 3",
+      "disposition": "proposed_addition",
+      "proposal_id": "PS1",
+      "duplicate_of": null
+    },
+    {
+      "id": "ps-occ-02",
+      "universe_id": "ps-u-min",
+      "source_id": "ps-s01",
+      "locator": "Opening Job Description paragraph, role phrase",
+      "text": "Media and Digital Adviser",
+      "disposition": "duplicate",
+      "proposal_id": "PS1",
+      "duplicate_of": "ps-occ-01"
+    },
+    {
+      "id": "ps-occ-03",
+      "universe_id": "ps-u-opp",
+      "source_id": "ps-s02",
+      "locator": "Chief of Staff, first substantive paragraph, opposition-role phrase",
+      "text": "Chief of Staff and Principal Adviser",
+      "disposition": "proposed_addition",
+      "proposal_id": "PS2",
+      "duplicate_of": null
+    },
+    {
+      "id": "ps-occ-04",
+      "universe_id": "ps-u-elect-policy",
+      "source_id": "ps-s03",
+      "locator": "Position Title",
+      "text": "Electorate Officer - Policy and Engagement Support",
+      "disposition": "proposed_addition",
+      "proposal_id": "PS3",
+      "duplicate_of": null
+    },
+    {
+      "id": "ps-occ-05",
+      "universe_id": "ps-u-elect-policy",
+      "source_id": "ps-s03",
+      "locator": "Opening body paragraph, role phrase",
+      "text": "Electorate Officer - Policy and Engagement Support",
+      "disposition": "duplicate",
+      "proposal_id": "PS3",
+      "duplicate_of": "ps-occ-04"
+    },
+    {
+      "id": "ps-occ-06",
+      "universe_id": "ps-u-elect-assistant",
+      "source_id": "ps-s04",
+      "locator": "Position Title",
+      "text": "Executive Assistant",
+      "disposition": "proposed_addition",
+      "proposal_id": "PS4",
+      "duplicate_of": null
+    },
+    {
+      "id": "ps-occ-07",
+      "universe_id": "ps-u-elect-assistant",
+      "source_id": "ps-s04",
+      "locator": "Opening body paragraph, role phrase",
+      "text": "Executive Assistant",
+      "disposition": "duplicate",
+      "proposal_id": "PS4",
+      "duplicate_of": "ps-occ-06"
+    }
+  ],
+  "classification_observations": [
+    {
+      "source_id": "ps-s01",
+      "label": "Adviser 3",
+      "locator": "Position Title",
+      "treatment": "qualifier_only_no_additional_position",
+      "proposal_id": "PS1"
+    },
+    {
+      "source_id": "ps-s03",
+      "label": "EOA",
+      "locator": "Page heading",
+      "treatment": "qualifier_only_no_additional_position",
+      "proposal_id": "PS3"
+    },
+    {
+      "source_id": "ps-s04",
+      "label": "EOB",
+      "locator": "Page heading",
+      "treatment": "qualifier_only_no_additional_position",
+      "proposal_id": "PS4"
+    }
+  ],
+  "reconciliation": {
+    "selected_title_occurrences": 7,
+    "proposed_additions": 4,
+    "duplicates": 3,
+    "reuse": 0,
+    "defer": 0,
+    "exclude": 0,
+    "applied_additions": 0
+  },
+  "denominator_limits": "Seven counts selected title occurrences only. Three qualifier observations are a separate non-additive unit. Unselected sections and generic control pages lie outside this denominator."
+}

@@ -1,0 +1,13 @@
+# Luvium: historical NVR Act edition and text-access limit
+
+The [Federal Register series](https://www.legislation.gov.au/Series/C2011A00012) identifies C25/C2024C00461 from14October2024, following C24/C2024C00284 ending13October. All six dates recorded in the frozen public Register packet—18/19October,15/22November and19/27December2024—fall within that displayed C25 period. This is a primary metadata match and analyst temporal comparison, not verification of original notices or special application/transitional rules.
+
+The [identified compilation](https://www.legislation.gov.au/C2024C00461) was requested once. The reader returned “URL is not accessible via this tool.” No HTTP/authentication status or403 was observed. It is newly stopped; no alternate path, format, host, browser, copy, cache or archive was tried. Sections39 and56, their conditions, notice/effect rules, delegation and reconsideration/ART powers remain unverified. Earlier registry statutory labels cannot substitute for historical text.
+
+Series metadata lists C2024A00039 schedule15items17,18,33. That ART-related amendment title/item list does not prove exact changes, commencement/transitional operation or any actual Luvium review/stay. The existing public ART review ongoing/In effect/N/A fields, first/last credential dates and original-decision/publication/private-record gaps remain distinct and unchanged.
+
+Five qualified [findings](findings.json) were [accepted as bounded research](decisions.json) by the assistant under mode2, without individual user or independent review. [Sources](sources.json), [anchors](anchors.json), [search coverage](search-log.json) and [process](process.json) document one readable metadata record, one failed body and two preflighted source operations. Two queries in one call; no source bytes, browser, private student/USI records, downloads, visual review, contact or external action.
+
+[Verification](verification.json) checks3,352 scoped protected files, reproduces the safe predecessor receipt and checks all778 revision111 links without excluded RSL artifact/validator access. All11 holds, seven NSW gates, two aliases, ABCB restriction and prior gaps remain; the primary stop count becomes88. No canonical/catalogue/schema/queue/hold change. Scoped integrity is not whole-workspace/live-database or independent legal/individual-outcome assurance.
+
+[Next step](next-step.json): integrate and stop. The exact source-specific blocker is the unread C2024C00461 body; the metadata result is complete, but historical s39/s56 verification is incomplete. No user decision is required to preserve that uncertainty. No further task or pending action.

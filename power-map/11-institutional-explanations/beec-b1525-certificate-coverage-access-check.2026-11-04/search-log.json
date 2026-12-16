@@ -1,0 +1,119 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [],
+  "query_calls": 0,
+  "public_address_queries": 1,
+  "unique_primary_resources": 2,
+  "readable_resources": 1,
+  "certificate_button_actions": 1,
+  "guarded_source_operations": 2,
+  "new_access_denials": 0,
+  "technical_uninspectable_certificate_actions": 1,
+  "HTTP_failed_response_proven": false,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "pending_actions": false,
+  "certificate_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nabers-beec-rating-registration-disclosure.2026-11-04/next-step.json",
+      "sha256": "28d589cbe28cf6a0f849e05958810874cf08fe1fb36f53591894b370699d88e7"
+    },
+    "stops_checked": 97,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://cbdportal.cbd.gov.au/RatedBuildingSearch/",
+        "action": "Open public register/query B1525-2026/17 via address 1 Bligh",
+        "preflight_pass": true,
+        "stops_at_preflight": 97,
+        "recorded_at_utc": "2026-11-04T07:40:18.165582+00:00",
+        "outcome": "Public address query completed once:17 rows, exact B1525-2026/17 row and certificate button110 observed.",
+        "preflight_passed": true,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2
+      },
+      {
+        "url": "https://cbdportal.cbd.gov.au/RatedBuildingSearch/",
+        "resource_identity": "B1525-2026/17 BEEC certificate button110 in verified row96\u2013110",
+        "action": "Open exact public certificate",
+        "preflight_pass": true,
+        "stops_at_preflight": 97,
+        "recorded_at_utc": "2026-11-04T07:40:46.634982+00:00",
+        "outcome": "Clicked public certificate button110 once; Loading appeared then cleared. Same register page, no new tab. AX/DOM do not expose certificate body. Observed-resource inventory identifies the generated download URL; no direct request or alternate recovery made.",
+        "observed_generated_resource_url": "https://cbdportal.cbd.gov.au/api/publicdata/downloadcertificate/cbdd6629-8660-f111-a826-0022489707ef/2df37036-a060-f111-a826-00224897010a",
+        "preflight_passed": true,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2
+      }
+    ]
+  },
+  "browser": {
+    "created_tab": "28",
+    "public_register_url": "https://cbdportal.cbd.gov.au/RatedBuildingSearch/",
+    "completed_public_searches": 1,
+    "address_query": "1 Bligh",
+    "visible_BEEC_rows": 17,
+    "exact_certificate_button_index_at_click": 110,
+    "certificate_button_actions": 1,
+    "Loading_appeared_then_cleared": true,
+    "new_certificate_tab_observed": false,
+    "documented_DOM_and_pageAssets_inventory_used": true,
+    "pageAssets_bundle_or_direct_API_call": false,
+    "user_Downloads_metadata_checked": true,
+    "new_file_in_user_Downloads_observed": false,
+    "other_download_location_completeness_established": false,
+    "private_portal_or_login_accessed": false,
+    "history_export_or_other_certificate_opened": false,
+    "closed": true,
+    "empty_task_tab_inventory_verified": true
+  },
+  "coverage": "One public address query and one exact certificate action. AX/DOM, tab inventory and already-observed resource inventory checked without replay. User Downloads recent file metadata checked; no new file there, no filesystem-wide or browser-internal search. No direct API, login, history/export, alternate-source recovery, source bytes/archive, visual audit or external action.",
+  "result": "Register metadata confirmed. Coverage/expiry-body question unresolved because certificate output was not inspectable; successful transfer vs no transfer remains uncertain. UI has no pending action; exact resource stopped without treating uncertainty as HTTP denial or non-download proof."
+}

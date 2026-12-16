@@ -1,0 +1,44 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:26:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission event review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-3d0339a5dc995a94887cb9af82aad12d",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-c152748061205c01a6108798ec8618b7",
+      "expected_candidate_sha256": "f95f7696340f0084ed21927b91fdf6b526435b0abe595b7df5d1ee89fe70f5d0",
+      "participants": [
+        {
+          "entity_id": "ent-3987d1702e27584bb62699e870eb1202",
+          "role": "submitter"
+        }
+      ],
+      "queue_item_id": "rev-42e82a3d16815971a090b86ef17f2b0c",
+      "rationale": "Create the event stated by the official institutional submission.",
+      "reform_ids": [
+        "ent-20a594711c355c6fa0f906f7dc8d25d0"
+      ],
+      "source_external_key": "submission:australiansuper:performance-test-2026",
+      "source_record_id": "srec-061b001f8f3957dfbbc1b8cee48745a9"
+    }
+  ],
+  "generated_at": "2026-09-16T18:20:00Z",
+  "ingest_run_id": "run-fee95702727c51349fc9c65fe818ebdf",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "australiansuper-performance-test-submission-2026",
+  "status": "approved"
+}

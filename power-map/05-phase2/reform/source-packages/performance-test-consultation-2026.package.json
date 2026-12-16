@@ -1,0 +1,146 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "performance-test-consultation-paper-2026",
+  "title": "Strengthening the superannuation performance test — consultation paper",
+  "catalog_source_id": "src-performance-test-consultation-2026",
+  "canonical_url": "https://storage.googleapis.com/files-au-treasury/treasury/p/prj3c72f5b5cad8e0a007f12/page/c2026_763205_consultation.pdf",
+  "source_type": "consultation_paper",
+  "published_at": "2026-05-07",
+  "expected_sha256": "1532f468144ba1bace13c9cac8a09d10170b87f65861af4f4596f3758cf54b9c",
+  "records": [
+    {
+      "source_external_key": "organisation:australian-treasury",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 5,
+        "locator": "PDF p. 5 (consultation-process p. 2)",
+        "required_terms": ["Treasury approved AI products", "Retirement Income and Superannuation Division"],
+        "paraphrase": "Treasury identifies itself as the department collecting feedback and directs enquiries to its Retirement Income and Superannuation Division."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": ["department"],
+        "canonical_name": "Australian Treasury",
+        "aliases": [{"name": "Treasury", "alias_type": "common_name", "valid_from": null, "valid_to": null}],
+        "external_ids": [{"system": "official_website", "value": "https://treasury.gov.au", "valid_from": null, "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["EXEC", "FISC", "INFO"],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "consultation:c2026-763205",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 6,
+        "locator": "PDF p. 6 (paper p. 3), introduction and Box 1",
+        "required_terms": ["The Government is considering responsible changes", "Option 4: Test externally directed accumulation products"],
+        "paraphrase": "The paper defines a 2026 policy process considering four categories of change to the existing test."
+      },
+      "payload": {
+        "entity_type": "reform",
+        "entity_subtypes": [],
+        "canonical_name": "Strengthening the Annual Superannuation Performance Test — 2026 process",
+        "aliases": [],
+        "external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205", "valid_from": "2026-05-07", "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["REG", "CAP", "CONS"],
+        "status": "proposed",
+        "valid_from": "2026-05-07",
+        "valid_to": null,
+        "attributes": {
+          "components": [
+            "adjust for emerging and alternative asset classes",
+            "introduce an assessment of risk-adjusted returns",
+            "introduce routine review of benchmarks",
+            "test externally directed accumulation products"
+          ],
+          "government_approval_observed": false,
+          "law_observed": false
+        }
+      }
+    },
+    {
+      "source_external_key": "scheme:C2021A00046:Part6A",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 7,
+        "locator": "PDF p. 7 (paper p. 4), section 1.1",
+        "required_terms": ["administers the test annually", "A product fails the test"],
+        "paraphrase": "The 2026 paper describes the annual performance test as an existing recurring scheme administered by APRA."
+      },
+      "payload": {
+        "entity_type": "scheme",
+        "entity_subtypes": [],
+        "canonical_name": "Annual Superannuation Performance Test",
+        "aliases": [{"name": "Annual performance test", "alias_type": "common_name", "valid_from": "2021-07-01", "valid_to": null}],
+        "external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Part6A", "valid_from": "2021-07-01", "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["REG", "VETO", "INFO"],
+        "status": "current",
+        "valid_from": "2021-07-01",
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "relationship:treasury:responsible-for:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 4,
+        "locator": "PDF p. 4 (consultation-process p. 1)",
+        "required_terms": ["The Treasury collects your personal information to seek your views", "Interested parties are invited to provide responses"],
+        "paraphrase": "Treasury owns and operates the consultation process for the 2026 proposed reform."
+      },
+      "payload": {
+        "subject_external_ids": [{"system": "official_website", "value": "https://treasury.gov.au"}],
+        "predicate": "RESPONSIBLE_FOR",
+        "object_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "valid_from": "2026-05-07",
+        "valid_to": null,
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": ["EXECUTIVE", "CONSULTATIVE"],
+        "decision_stages": ["policy_design", "consultation"],
+        "qualifiers": {"function": "consultation owner and policy department"},
+        "basis_event_ids": ["evt-7d48e3227b08523e81c0aad946969801"]
+      }
+    },
+    {
+      "source_external_key": "relationship:c2026-763205:proposes-change-to:Part6A",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 6,
+        "locator": "PDF p. 6 (paper p. 3), introduction and Box 1",
+        "required_terms": ["options under consultation", "Option 2: Introduce an assessment of risk-adjusted returns"],
+        "paraphrase": "The 2026 reform process proposes possible changes to the existing performance-test scheme without establishing adoption."
+      },
+      "payload": {
+        "subject_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "predicate": "PROPOSES_CHANGE_TO",
+        "object_external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Part6A"}],
+        "valid_from": "2026-05-07",
+        "valid_to": null,
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": ["EXECUTIVE", "REGULATORY", "CAPITAL", "CONSULTATIVE"],
+        "decision_stages": ["policy_design", "consultation"],
+        "qualifiers": {
+          "components": [
+            "benchmark treatment for emerging and alternative assets",
+            "risk-adjusted returns",
+            "regular benchmark review",
+            "possible expansion to additional products"
+          ],
+          "adopted": false
+        },
+        "basis_event_ids": ["evt-7d48e3227b08523e81c0aad946969801"]
+      }
+    }
+  ]
+}

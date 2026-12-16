@@ -1,0 +1,58 @@
+{
+  "version": "0.1.0",
+  "checked_on": "2026-10-01",
+  "research_lock_sha256": "c8980dfc1b951e4cf0745a450ed93c7175b1cfa52b8218d38815bba31d5a92dc",
+  "original_capture_lock_sha256": "5fc5864e6b35bbec218213a2c6fa96c71bada8debeef504c600247cb35608077",
+  "checks": {
+    "research_package": {
+      "status": "pass",
+      "locked_files_verified": 9,
+      "reproducible_plan": true,
+      "reproducible_report": true
+    },
+    "appointments_tests": {
+      "run": 25,
+      "passed": 25
+    },
+    "full_suite": {
+      "run": 133,
+      "passed": 130,
+      "skipped": 3,
+      "failures": 0,
+      "note": "PostgreSQL integration tests skipped: opt-in test database setting absent. Separate live canonical read-only fingerprint checks succeeded."
+    },
+    "canonical_database": {
+      "checked_at": "2026-10-01T18:01:54.623328+00:00",
+      "tables_checked": 21,
+      "changed_tables": [],
+      "canonical_unchanged": true
+    },
+    "pdf_visual_checks": [
+      {
+        "source": "ACCC and AER Annual Report 2024–25",
+        "pdf_pages": [
+          165
+        ],
+        "printed_pages": [
+          158
+        ],
+        "result": "Table 4.1 headings, associate category, named rows, expiry dates and footnote checked visually."
+      },
+      {
+        "source": "Board of Taxation Annual Report 2024–25",
+        "pdf_pages": [
+          10,
+          25
+        ],
+        "printed_pages": [
+          7,
+          22
+        ],
+        "result": "Reappointments, membership table, ex officio labels and footnotes checked visually."
+      }
+    ]
+  },
+  "canonical_apply": false,
+  "site_deploy": false,
+  "mcp_deploy": false
+}

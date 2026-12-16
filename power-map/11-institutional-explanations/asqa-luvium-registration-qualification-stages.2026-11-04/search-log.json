@@ -1,0 +1,110 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "cancelled qualifications registration Luvium decision",
+      "domains": [
+        "asqa.gov.au"
+      ]
+    },
+    {
+      "q": "\"Luvium\" \"31 January 2025\" site:asqa.gov.au"
+    },
+    {
+      "q": "\"Luvium\" \"15 November 2024\" site:asqa.gov.au"
+    }
+  ],
+  "query_calls": 2,
+  "unique_opened_primary_targets": 5,
+  "guarded_source_operations": 7,
+  "substantive_regulator_publications_read": 5,
+  "original_individual_decisions_or_private_records_read": 0,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "browser_notes": {
+    "created_tab": "22",
+    "closed": true,
+    "public_AX_only": true,
+    "exact_pdf_hrefs_from_official_page": true,
+    "private_portals_or_student_records_accessed": false,
+    "underlying_API_or_exports_used": false,
+    "UI_or_PDF_screenshots_inspected": false,
+    "source_files_downloaded": false
+  },
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/wing-historical-aviation-edition-limits.2026-11-04/next-step.json",
+      "sha256": "e9cdea5686393c2d1199c1bff1e0b69bc62c2e68388c36d7e7434a4099c8b44c"
+    },
+    "stops_checked": 87,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open public regulator statement, provider-specific guidance or historical FAQ; no student portal or records",
+        "url": "https://www.asqa.gov.au/sites/default/files/2026-03/6%20November%202024%20-%20Statement%20of%20Regulatory%20Action.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 87
+      },
+      {
+        "operation": "open public regulator statement, provider-specific guidance or historical FAQ; no student portal or records",
+        "url": "https://www.asqa.gov.au/for-students/qualification-integrity-regulatory-action/cancelling-of-qualifications-luvium-52865",
+        "preflight_passed": true,
+        "stops_at_preflight": 87
+      },
+      {
+        "operation": "open public regulator statement, provider-specific guidance or historical FAQ; no student portal or records",
+        "url": "https://www.asqa.gov.au/sites/default/files/2024-11/Luvium%20FAQs-%20Former%20students%20employers%20and%20public.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 87
+      },
+      {
+        "operation": "browser read of already successful public provider page to resolve exact statement hrefs; ASQA host has no inherited stop and stop set unchanged; tab22 subsequently closed",
+        "url": "https://www.asqa.gov.au/for-students/qualification-integrity-regulatory-action/cancelling-of-qualifications-luvium-52865",
+        "preflight_passed": true,
+        "stops_at_preflight": 87
+      },
+      {
+        "operation": "open dated public regulatory statement using href observed on official page",
+        "url": "https://www.asqa.gov.au/sites/default/files/2026-03/31%20January%202025%20-%20Statement%20of%20regulatory%20action_1.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 87
+      },
+      {
+        "operation": "open dated public regulatory statement using href observed on official page",
+        "url": "https://www.asqa.gov.au/sites/default/files/2026-03/15%20November%202024%20-%20Updated%20Statement%20of%20Regulatory%20Action.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 87
+      },
+      {
+        "operation": "read public provider guidance on decision/review/publication, without portal or personal records",
+        "url": "https://www.asqa.gov.au/for-students/qualification-integrity-regulatory-action/cancelling-of-qualifications-luvium-52865",
+        "preflight_passed": true,
+        "stops_at_preflight": 87
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Three query strings in two calls; five primary targets and seven preflighted operations. Reader opens of initial statement/current page/historical FAQ, public browser AX read of successful current page to resolve exact dated-statement hrefs, two dated PDF opens and focused current-page read. All readable; no failure/retry/new stop.",
+  "not_opened": [
+    "All87 inherited stops/two aliases/ABCB untouched, including Wing exemption/historical bodies, NRFC and DLI stops.",
+    "No ASQA Portal/asqanet, response upload, tip-off/contact/subscription, personal notice/USI/student record, tribunal case file or original signed decision accessed.",
+    "National Register entries, actual review/stay/current provider register, historical NVR Act/delegations, employment/visa/licensing files, DEWR linked current FAQ and other provider cases not inspected.",
+    "No bytes/archive/download/export, screenshot/PDF visual review, upload/publication or excluded RSL artifact/validator access. Public portal-outage banner was not an access attempt or source failure."
+  ],
+  "result": "Nine qualified stage/quantity/process findings. No individual adjudication, verified statutory framework or downstream outcome; no new source failure/stop."
+}

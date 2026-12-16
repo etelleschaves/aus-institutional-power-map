@@ -1,0 +1,196 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:cbd.gov.au \"Building Energy Efficiency Certificate\" \"NABERS\"",
+    "site:nabers.gov.au \"certificate\" \"1 Bligh\""
+  ],
+  "query_calls": 1,
+  "unique_primary_targets": 4,
+  "readable_primary_publications": 4,
+  "guarded_source_operations": 8,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/dungowan-commissioning-handover-source-search.2026-11-04/next-step.json",
+      "sha256": "7f8659387ca094881422f8adabaa622c07f22e30443d419ebd37aab2f35ae1dd"
+    },
+    "stops_checked": 97,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.cbd.gov.au/how-get-certified/nabers-energy-offices-ratings/nabers-energy-offices-rating",
+        "operation": "open_official_NABERS_to_BEEC_component_rules",
+        "stops_at_preflight": 97,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_official_programme_HTML"
+      },
+      {
+        "url": "https://www.cbd.gov.au/how-get-certified/building-energy-efficiency-certificates-beecs/building-energy-efficiency-certificate",
+        "operation": "open_official_BEEC_issuance_and_validity_account",
+        "stops_at_preflight": 97,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_official_programme_HTML"
+      },
+      {
+        "url": "https://www.cbd.gov.au/which-buildings-are-affected/find-rated-building/find-rated-building",
+        "operation": "open_official_public_register_scope_and_search_entry",
+        "stops_at_preflight": 97,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_official_programme_HTML"
+      },
+      {
+        "url": "https://www.cbd.gov.au/which-buildings-are-affected/find-rated-building/find-rated-building",
+        "operation": "public_register_entry_AX_link_discovery",
+        "stops_at_preflight": 97,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "public_entry_AX_tab27_embedded_register_initially_blank"
+      },
+      {
+        "url": "https://www.cbd.gov.au/which-buildings-are-affected/find-rated-building/find-rated-building",
+        "operation": "read_public_embedded_register_AX_after_initial_page_load",
+        "stops_at_preflight": 97,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "public_embedded_register_controls_readable"
+      },
+      {
+        "url": "https://cbdportal.cbd.gov.au/RatedBuildingSearch/",
+        "operation": "public_register_building_address_search_1_Bligh",
+        "stops_at_preflight": 97,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "address_entered_search_not_executed_embedded_UI_actions_stale"
+      },
+      {
+        "url": "https://cbdportal.cbd.gov.au/RatedBuildingSearch/",
+        "operation": "open_same_observed_public_register_as_top_level_page_after_iframe_control_errors",
+        "stops_at_preflight": 97,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "same_public_register_readable_as_top_level_page_no_login"
+      },
+      {
+        "url": "https://cbdportal.cbd.gov.au/RatedBuildingSearch/",
+        "operation": "top_level_public_register_address_query_1_Bligh",
+        "stops_at_preflight": 97,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "one_successful_public_address_query_current_and_expired_rows_visible"
+      }
+    ],
+    "new_failures": []
+  },
+  "browser": {
+    "created_tab": "27",
+    "closed": true,
+    "empty_task_tab_inventory_verified": true,
+    "public_entry_url": "https://www.cbd.gov.au/which-buildings-are-affected/find-rated-building/find-rated-building",
+    "public_register_url": "https://cbdportal.cbd.gov.au/RatedBuildingSearch/",
+    "assessor_application_portal_accessed": false,
+    "underlying_API_called": false,
+    "documented_DOM_used": true,
+    "embedded_search_submitted": false,
+    "top_level_search_submitted": true,
+    "completed_public_searches": 1,
+    "building_address_query": "1 Bligh",
+    "visible_BEEC_rows": 17,
+    "current_row": {
+      "certificate_no": "B1525-2026/17",
+      "address": "1 Bligh Street Sydney NSW 2000",
+      "current_from": "2026-06-25",
+      "current_to": "2027-06-14",
+      "assessor_display": "Madhav Dhakal CBDA0514",
+      "stars": 5
+    },
+    "certificate_button_clicked": false,
+    "history_button_clicked": false,
+    "certificate_body_read": false,
+    "export_download": false,
+    "ui_error_recovery": "Three embedded accessibility/DOM control errors; state checked, same observed public resource opened top-level; search succeeded. No HTTP/authentication denial or source-failure recovery."
+  },
+  "ui_interaction_errors": [
+    {
+      "action": "AX Search click",
+      "result": "target no longer available; input was set"
+    },
+    {
+      "action": "AX Return",
+      "result": "keyboard focus root unavailable"
+    },
+    {
+      "action": "documented DOM iframe Search click",
+      "result": "target no longer available; diagnostics show one visible enabled submit button"
+    }
+  ],
+  "coverage": "Two queries in one call; three programme HTML pages plus one public register resource. Eight guarded source-level operations include public entry/embedded state and address-query work. Three embedded AX/DOM control errors occurred before submission; state was checked and the same observed public search URL opened top-level, where one completed query succeeded. These were UI-control errors, not failed source/access requests or bypass. Initial unsubmitted No BEECs found was not treated as an empty-search result.",
+  "not_opened": [
+    "Assessor-only application portal/root login, payments, private application, certificate/history buttons, PDF certificate, CSV/all-data export, underlying private API, maps/third-party assets and assessor credentials not accessed.",
+    "Search-only NABERS waste case/ratings, sustainable-finance criteria, advertising/penalty pages, statutory/technical rules and other building sources not accepted as additional evidence.",
+    "No private bills/meters/leases/TLA, original approval/accreditation, notices/sanctions, actual advertisements/transactions, government source stop/recovery, source bytes/archive, visual request, contact, subscribe or upload."
+  ],
+  "result": "Eight qualified research conclusions for a distinct professional-rating/disclosure mechanism, with one observed public-register example. No new source failure/denial/stop. UI errors resolved; no private portal, actual-compliance or underlying-measurement inference."
+}

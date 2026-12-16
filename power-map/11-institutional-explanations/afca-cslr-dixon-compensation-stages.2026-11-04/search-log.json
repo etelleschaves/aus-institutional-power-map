@@ -1,0 +1,121 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:afca.org.au Dixon Advisory membership ceased 2024 CSLR determination",
+    "site:cslr.org.au Dixon Advisory first payments compensation 2024 2025",
+    "site:cslr.org.au \"Dixon\" \"AFCA\" \"determination\" \"claim\"",
+    "site:asic.gov.au \"Dixon Advisory\" \"AFCA\" \"2024\" \"licence\"",
+    "site:cslr.org.au \"Dixon \u2013 DASS\" \"June\" \"2024\"",
+    "site:cslr.org.au/dixon \"DASS\""
+  ],
+  "query_calls": 3,
+  "unique_primary_targets": 7,
+  "readable_primary_records": 5,
+  "guarded_source_operations": 7,
+  "failed_source_requests": [
+    {
+      "url": "https://www.afca.org.au/news/current-matters/dixon-advisory-and-superannuation-services-pty-ltd-subject-to-deed-of-company-arrangement",
+      "kind": "http_403_denial",
+      "reason": "Public reader returned403 Forbidden; one request. No retry or recovery."
+    },
+    {
+      "url": "https://www.afca.org.au/cslr",
+      "kind": "http_403_denial",
+      "reason": "Public reader returned403 Forbidden; one request. No retry or recovery."
+    }
+  ],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 2,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/luvium-historical-nvr-edition-access-limits.2026-11-04/next-step.json",
+      "sha256": "9eefb4412454d63b589857ecbb850d915469f484af6237a69c9d03e0abac6c7d"
+    },
+    "stops_checked": 88,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.afca.org.au/news/current-matters/dixon-advisory-and-superannuation-services-pty-ltd-subject-to-deed-of-company-arrangement",
+        "operation": "open_public_HTML",
+        "stops_at_preflight": 88,
+        "preflight_passed": true,
+        "outcome": "http_403_denial"
+      },
+      {
+        "url": "https://www.afca.org.au/cslr",
+        "operation": "open_public_HTML",
+        "stops_at_preflight": 88,
+        "preflight_passed": true,
+        "outcome": "http_403_denial"
+      },
+      {
+        "url": "https://cslr.org.au/firms-the-cslr-has-made-compensation-payments-against/",
+        "operation": "open_public_HTML",
+        "stops_at_preflight": 88,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      },
+      {
+        "url": "https://cslr.org.au/claims-process-faqs/",
+        "operation": "open_independent_operator_process_HTML",
+        "stops_at_preflight": 90,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      },
+      {
+        "url": "https://cslr.org.au/who-can-make-a-claim/",
+        "operation": "open_independent_operator_process_HTML",
+        "stops_at_preflight": 90,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      },
+      {
+        "url": "https://cslr.org.au/dixon-advisory-and-superannuation-services-dass/",
+        "operation": "open_distinct_operator_background_or_funding_record",
+        "stops_at_preflight": 90,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      },
+      {
+        "url": "https://cslr.org.au/cslr-announces-1st-and-2nd-levy-period-estimates/",
+        "operation": "open_distinct_operator_background_or_funding_record",
+        "stops_at_preflight": 90,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://www.afca.org.au/news/current-matters/dixon-advisory-and-superannuation-services-pty-ltd-subject-to-deed-of-company-arrangement",
+        "kind": "http_403_denial",
+        "reason": "Public reader returned403 Forbidden; one request. No retry or recovery."
+      },
+      {
+        "url": "https://www.afca.org.au/cslr",
+        "kind": "http_403_denial",
+        "reason": "Public reader returned403 Forbidden; one request. No retry or recovery."
+      }
+    ]
+  },
+  "coverage": "Six queries in three calls; seven unique preflighted targets. First three operations preflighted against88stops; after two403s, four separate CSLR process/background/funding records preflighted against90. Five readable operator publications, two denied AFCA pages. Independent CSLR records document its own process/payment report, not an alternate route/copy of denied AFCA records. No repeated failed request.",
+  "not_opened": [
+    "Search-only ASIC releases/submissions/judgments, AFCA original lead determination/rules/annual reports, actuary reports, current levy pages or other-firm records not inspected or accepted as facts.",
+    "No denied AFCA page through other path/format/host/browser/copy/cache/archive; all earlier88stops/two aliases/ABCB restriction untouched.",
+    "No claims portal, IDVerse, private claimant/bank/USI records, contacts, subscriptions, download/export/API, original instrument, source archive or excluded RSL artifact/validator."
+  ],
+  "result": "Nine qualified findings; reported Dixon compensation is an operator aggregate, not independent bank settlement or individual outcome. Two403targets added to stops; selected dollar discrepancies retained."
+}

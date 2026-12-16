@@ -1,0 +1,584 @@
+{
+  "sources": [
+    {
+      "id": "b4-enterprise-post-board",
+      "url": "https://auspost.com.au/about-us/corporate-information/board-of-directors",
+      "title": "Board of Directors",
+      "publisher": "Australia Post",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Our board members: Chair, Deputy Chair and Director (non-executive) labels",
+      "scope": "Board role labels",
+      "limits": "HTML labels only. Board page truncates the combined executive title; the complete leadership-page title is used for that single record. Names, capacities, appointments and committee seats excluded."
+    },
+    {
+      "id": "b4-enterprise-post-executive",
+      "url": "https://auspost.com.au/about-us/corporate-information/leadership-team",
+      "title": "Leadership Team",
+      "publisher": "Australia Post",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Group Chief Executive Officer and Managing Director; Group Chief Financial Officer",
+      "scope": "Two published executive role labels",
+      "limits": "Repeated desktop/mobile entries are deduplicated. This is a sample, not all executive or lower-level jobs. No people, reporting links, delegated powers or legal equivalence claim."
+    },
+    {
+      "id": "b4-enterprise-post-context",
+      "url": "https://www.legislation.gov.au/C2004A03812/2025-01-09/2025-01-09/text/original/epub/OEBPS/document_1/document_1.html",
+      "title": "Australian Postal Corporation Act 1989, compilation 50",
+      "publisher": "Federal Register of Legislation",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Sections 3, 12–13 and 20–22",
+      "scope": "Context for the Australia Post/Australian Postal Corporation label and statutory-corporation versus company distinction",
+      "limits": "Compilation dated 9 January 2025; not certified as the current compilation. Used only as classification context and historical published labels, not a legal-currentness, capacity, appointment or power assertion."
+    },
+    {
+      "id": "b4-enterprise-nbn-board",
+      "url": "https://www.nbnco.com.au/corporate-information/about-nbn-co/our-people/board-member-biographies",
+      "title": "Board member biographies",
+      "publisher": "NBN Co",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Chair / Non-Executive Director and Non-Executive Director labels",
+      "scope": "Board role labels",
+      "limits": "Other directors are one unindividuated pool, not invented numbered seats. Combined CEO/Managing Director appears once in the executive context. No people, terms, legal powers or current occupancy retained."
+    },
+    {
+      "id": "b4-enterprise-nbn-executive",
+      "url": "https://www.nbnco.com.au/corporate-information/media-centre/image-gallery/executive-committee",
+      "title": "nbn Executive Committee",
+      "publisher": "NBN Co",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Chief Executive Officer / Managing Director; finance, operations, people/culture and information headings",
+      "scope": "Five selected published executive labels",
+      "limits": "Official media-gallery HTML contains role headings, not an independently reconciled organisational chart. Lower-level and other executive roles omitted. No images or biographies retained."
+    },
+    {
+      "id": "b4-enterprise-nbn-context",
+      "url": "https://www.finance.gov.au/government/government-business-enterprises/nbn-co-limited-nbn",
+      "title": "NBN Co Limited (nbn)",
+      "publisher": "Department of Finance",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Corporate form",
+      "scope": "Context for analytical government-company director classification",
+      "limits": "Role labels come from NBN Co pages. Finance page contains dated portfolio and financial descriptions; generated print date is not a content freshness guarantee. No shareholding, control, financial, legal or ministerial edges imported."
+    },
+    {
+      "id": "b4-enterprise-artc-board",
+      "url": "https://www.artc.com.au/about/directors/",
+      "title": "Our Directors",
+      "publisher": "Australian Rail Track Corporation",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Chair, Non-Executive Director and Non-Executive Director headings",
+      "scope": "Chair and other director-pool labels",
+      "limits": "Deputy Chair profile heading conflicts with body text describing a June 2026 resignation. That deputy role is excluded pending reconciliation; no vacancy or current-office conclusion is made. Biographies and other organisations mentioned there excluded."
+    },
+    {
+      "id": "b4-enterprise-artc-executive",
+      "url": "https://www.artc.com.au/about/executive/",
+      "title": "Our Executive",
+      "publisher": "Australian Rail Track Corporation",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Chief Executive Officer and Managing Director; Chief Financial Officer",
+      "scope": "Two selected published executive labels",
+      "limits": "Combined CEO/Managing Director retained once. Other executive jobs, company secretary and subsidiary positions remain unenumerated. No reporting, appointment or power edges."
+    },
+    {
+      "id": "b4-enterprise-artc-context",
+      "url": "https://www.finance.gov.au/government/government-business-enterprises/australian-rail-track-corporation-artc",
+      "title": "Australian Rail Track Corporation (ARTC)",
+      "publisher": "Department of Finance",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Corporate form",
+      "scope": "Context for analytical government-company director classification",
+      "limits": "Not a statutory-corporation inference from the word Corporation. Generated print date is not a content freshness guarantee. No current legal-status certification, shareholding, control, subsidiary or ministerial relationship imported."
+    },
+    {
+      "id": "b4-enterprise-snowy-leadership",
+      "url": "https://www.snowyhydro.com.au/about/leadership/",
+      "title": "Leadership",
+      "publisher": "Snowy Hydro",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Board of Directors and Executive lists: Chair and Non-Executive Director, Managing Director and CEO, finance, operations, people and information roles",
+      "scope": "Seven selected board and executive role descriptions",
+      "limits": "Board and executive renderings of Managing Director and CEO are deduplicated. Dates, people and biographies omitted. Other executive, committee and subsidiary roles remain unenumerated."
+    },
+    {
+      "id": "b4-enterprise-snowy-context",
+      "url": "https://www.snowyhydro.com.au/about/corporate-governance/",
+      "title": "Corporate Governance",
+      "publisher": "Snowy Hydro",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Government business enterprise description and Board Charter overview",
+      "scope": "Context for analytical government-company director classification",
+      "limits": "Only HTML overview inspected, not linked charters or constitutional documents. No legal powers, director capacity, shareholder control or committee offices imported."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "au_australia_post_board_chair",
+      "title": "Chair (non-executive)",
+      "body": "Australian Postal Corporation Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-post-board"
+      ],
+      "locator": "Our board members: Chair (non-executive) label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim."
+    },
+    {
+      "key": "au_australia_post_board_deputy_chair",
+      "title": "Deputy Chair (non-executive)",
+      "body": "Australian Postal Corporation Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_deputy_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-post-board"
+      ],
+      "locator": "Our board members: Deputy Chair (non-executive) label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim."
+    },
+    {
+      "key": "au_australia_post_other_director_pool",
+      "title": "Other Director (non-executive) roles",
+      "body": "Australian Postal Corporation Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b4-enterprise-post-board"
+      ],
+      "locator": "Our board members: repeated Director (non-executive) labels",
+      "limit": "Unindividuated non-executive director pool excluding Chair, Deputy Chair and combined chief executive/managing director. No numbered seats, capacity or legal-currentness assertion. Analytical board-member classification preserves the statutory-corporation/company distinction; context source b4-enterprise-post-context is not a canonical legal-status determination."
+    },
+    {
+      "key": "au_australia_post_ceo_md",
+      "title": "Group Chief Executive Officer and Managing Director",
+      "body": "Australian Postal Corporation",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "public_enterprise_ceo"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-post-executive"
+      ],
+      "locator": "Group Chief Executive Officer and Managing Director label",
+      "limit": "One combined published role, not separate CEO and managing-director posts or an extra record for the board rendering. Analytical public-enterprise classification only; no person, current occupancy, powers or legal equivalence assertion."
+    },
+    {
+      "key": "au_australia_post_cfo",
+      "title": "Group Chief Financial Officer",
+      "body": "Australian Postal Corporation",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_finance_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-post-executive"
+      ],
+      "locator": "Group Chief Financial Officer label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim."
+    },
+    {
+      "key": "au_nbn_board_chair",
+      "title": "Chair / Non-Executive Director",
+      "body": "NBN Co Limited Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-nbn-board"
+      ],
+      "locator": "Board list: Chair / Non-Executive Director label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim. Chair and non-executive-director wording is one role, not two posts."
+    },
+    {
+      "key": "au_nbn_other_director_pool",
+      "title": "Other Non-Executive Director roles",
+      "body": "NBN Co Limited Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "public_company_director"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b4-enterprise-nbn-board"
+      ],
+      "locator": "Board list: Non-Executive Director labels",
+      "limit": "Unindividuated non-executive director pool excluding the Chair and combined CEO/Managing Director. No invented seat identifiers, capacity or current occupancy. Analytical company-director classification uses context source b4-enterprise-nbn-context; no ownership, control or legal-status edge imported."
+    },
+    {
+      "key": "au_nbn_ceo_md",
+      "title": "Chief Executive Officer / Managing Director",
+      "body": "NBN Co Limited",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "public_enterprise_ceo"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-nbn-executive"
+      ],
+      "locator": "Executive list: Chief Executive Officer / Managing Director label",
+      "limit": "One combined published role across board and executive renderings; no duplicated CEO/managing-director record. No holder, current occupancy, appointment method or power claim."
+    },
+    {
+      "key": "au_nbn_cfo",
+      "title": "Chief Financial Officer",
+      "body": "NBN Co Limited",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_finance_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-nbn-executive"
+      ],
+      "locator": "Executive list: Chief Financial Officer label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim."
+    },
+    {
+      "key": "au_nbn_coo",
+      "title": "Chief Operations Officer",
+      "body": "NBN Co Limited",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_operating_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-nbn-executive"
+      ],
+      "locator": "Executive list: Chief Operations Officer label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim. Analytical operating-officer mapping; published title retained."
+    },
+    {
+      "key": "au_nbn_people",
+      "title": "Chief People and Culture Officer",
+      "body": "NBN Co Limited",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_people_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-nbn-executive"
+      ],
+      "locator": "Executive list: Chief People and Culture Officer label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim."
+    },
+    {
+      "key": "au_nbn_cio",
+      "title": "Chief Information Officer",
+      "body": "NBN Co Limited",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_information_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-nbn-executive"
+      ],
+      "locator": "Executive list: Chief Information Officer label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim."
+    },
+    {
+      "key": "au_snowy_hydro_board_chair",
+      "title": "Chair and Non-Executive Director",
+      "body": "Snowy Hydro Ltd Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-snowy-leadership"
+      ],
+      "locator": "Board list: Chair and Non-Executive Director label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim. Chair and non-executive-director wording is one role, not two posts."
+    },
+    {
+      "key": "au_snowy_hydro_other_director_pool",
+      "title": "Other Non-Executive Director roles",
+      "body": "Snowy Hydro Ltd Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "public_company_director"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b4-enterprise-snowy-leadership"
+      ],
+      "locator": "Board list: Non-Executive Director labels",
+      "limit": "Unindividuated non-executive director pool excluding the Chair and combined CEO/Managing Director. No invented seat identifiers, capacity or current occupancy. Analytical company-director classification uses context source b4-enterprise-snowy-context; no ownership, control or legal-status edge imported."
+    },
+    {
+      "key": "au_snowy_hydro_ceo_md",
+      "title": "Managing Director and CEO",
+      "body": "Snowy Hydro Ltd",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "public_enterprise_ceo"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-snowy-leadership"
+      ],
+      "locator": "Executive list: Managing Director and CEO label",
+      "limit": "One combined published role across board and executive renderings; no duplicated CEO/managing-director record. No holder, current occupancy, appointment method or power claim."
+    },
+    {
+      "key": "au_snowy_hydro_cfo",
+      "title": "Chief Financial Officer",
+      "body": "Snowy Hydro Ltd",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_finance_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-snowy-leadership"
+      ],
+      "locator": "Executive list: Chief Financial Officer label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim."
+    },
+    {
+      "key": "au_snowy_hydro_coo",
+      "title": "Chief Operating Officer",
+      "body": "Snowy Hydro Ltd",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_operating_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-snowy-leadership"
+      ],
+      "locator": "Executive list: Chief Operating Officer label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim. Analytical operating-officer mapping; published title retained."
+    },
+    {
+      "key": "au_snowy_hydro_people",
+      "title": "Chief People Officer",
+      "body": "Snowy Hydro Ltd",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_people_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-snowy-leadership"
+      ],
+      "locator": "Executive list: Chief People Officer label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim."
+    },
+    {
+      "key": "au_snowy_hydro_cio",
+      "title": "Chief Information Officer",
+      "body": "Snowy Hydro Ltd",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_information_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-snowy-leadership"
+      ],
+      "locator": "Executive list: Chief Information Officer label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim."
+    },
+    {
+      "key": "au_artc_board_chair",
+      "title": "Chair, Non-Executive Director",
+      "body": "Australian Rail Track Corporation Limited Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-artc-board"
+      ],
+      "locator": "Our Directors: Chair, Non-Executive Director heading",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim. One combined chair/director label."
+    },
+    {
+      "key": "au_artc_other_director_pool",
+      "title": "Other Non-Executive Director roles",
+      "body": "Australian Rail Track Corporation Limited Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "public_company_director"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b4-enterprise-artc-board"
+      ],
+      "locator": "Our Directors: Non-Executive Director headings",
+      "limit": "Unindividuated non-executive director pool excluding Chair, Deputy Chair and the combined CEO/Managing Director. Deputy Chair source inconsistency remains unresolved outside this pool. No numbered seats or capacity. Analytical company-director classification uses b4-enterprise-artc-context; no ownership or control edge."
+    },
+    {
+      "key": "au_artc_ceo_md",
+      "title": "Chief Executive Officer and Managing Director",
+      "body": "Australian Rail Track Corporation Limited",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "public_enterprise_ceo"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-artc-executive"
+      ],
+      "locator": "Our Executive: Chief Executive Officer and Managing Director label",
+      "limit": "One combined role, not two offices. No holder, current occupancy, board-membership edge, appointment or delegated-power claim."
+    },
+    {
+      "key": "au_artc_cfo",
+      "title": "Chief Financial Officer",
+      "body": "Australian Rail Track Corporation Limited",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_finance_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-enterprise-artc-executive"
+      ],
+      "locator": "Our Executive: Chief Financial Officer label",
+      "limit": "Published role label only. No holder, current occupancy, reporting relationship, delegated power or office-continuity claim."
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "directory_label": "Australian Postal Corporation",
+      "status": "sampled",
+      "source_ids": [
+        "b4-enterprise-post-board",
+        "b4-enterprise-post-executive",
+        "b4-enterprise-post-context"
+      ],
+      "seed_keys": [
+        "au_australia_post_board_chair",
+        "au_australia_post_board_deputy_chair",
+        "au_australia_post_other_director_pool",
+        "au_australia_post_ceo_md",
+        "au_australia_post_cfo"
+      ],
+      "gaps": [
+        "Statutory-corporation context is not a government-company classification or canonical legal-status determination. The inspected Act compilation is dated 9 January 2025 and requires current-law review before legal assertions.",
+        "Stakeholder Council, board committees, other executives, subsidiary and lower-level positions remain unenumerated.",
+        "Official Board page truncates the combined chief executive/managing director label; the separate leadership page supplies its complete wording."
+      ]
+    },
+    {
+      "directory_label": "NBN Co Limited",
+      "status": "sampled",
+      "source_ids": [
+        "b4-enterprise-nbn-board",
+        "b4-enterprise-nbn-executive",
+        "b4-enterprise-nbn-context"
+      ],
+      "seed_keys": [
+        "au_nbn_board_chair",
+        "au_nbn_other_director_pool",
+        "au_nbn_ceo_md",
+        "au_nbn_cfo",
+        "au_nbn_coo",
+        "au_nbn_people",
+        "au_nbn_cio"
+      ],
+      "gaps": [
+        "Other executives, committee positions, subsidiary and lower-level roles remain unenumerated.",
+        "Company context is analyst-proposed; Finance context contains dated portfolio/financial descriptions and is not a current-law or ownership certification.",
+        "Official executive media gallery is a role-label source, not a reconciled organisation chart."
+      ]
+    },
+    {
+      "directory_label": "Australian Rail Track Corporation Limited",
+      "status": "sampled",
+      "source_ids": [
+        "b4-enterprise-artc-board",
+        "b4-enterprise-artc-executive",
+        "b4-enterprise-artc-context"
+      ],
+      "seed_keys": [
+        "au_artc_board_chair",
+        "au_artc_other_director_pool",
+        "au_artc_ceo_md",
+        "au_artc_cfo"
+      ],
+      "gaps": [
+        "Deputy Chair heading and body-text resignation statement conflict; deputy record deferred pending source reconciliation. No vacancy inference.",
+        "Other executives, company secretary, committees, lower levels and Inland Rail subsidiary positions remain unenumerated.",
+        "Finance corporate-form description supports analytical company classification only; no statutory-corporation assumption from the institution name."
+      ]
+    },
+    {
+      "directory_label": "Snowy Hydro Ltd",
+      "status": "sampled",
+      "source_ids": [
+        "b4-enterprise-snowy-leadership",
+        "b4-enterprise-snowy-context"
+      ],
+      "seed_keys": [
+        "au_snowy_hydro_board_chair",
+        "au_snowy_hydro_other_director_pool",
+        "au_snowy_hydro_ceo_md",
+        "au_snowy_hydro_cfo",
+        "au_snowy_hydro_coo",
+        "au_snowy_hydro_people",
+        "au_snowy_hydro_cio"
+      ],
+      "gaps": [
+        "Other executives, four board committees, subsidiary and lower-level positions remain unenumerated.",
+        "HTML governance overview was read; linked charters and constitutional documents were not inspected.",
+        "Board and executive listings of the combined managing director/CEO are deduplicated. Company classification remains analytical, not a shareholder-control assertion."
+      ]
+    }
+  ]
+}
+

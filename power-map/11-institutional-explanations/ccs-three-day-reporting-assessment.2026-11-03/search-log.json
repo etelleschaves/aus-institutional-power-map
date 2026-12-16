@@ -1,0 +1,47 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "q": "site:education.gov.au \"Child Care Subsidy\" \"March quarter 2026\""
+    },
+    {
+      "q": "site:education.gov.au \"3 Day Guarantee\" \"data\" \"2026\""
+    },
+    {
+      "q": "\"3 Day Guarantee\" \"72\" \"families\" \"data\" 2026",
+      "domains": [
+        "education.gov.au",
+        "ministers.education.gov.au"
+      ]
+    },
+    {
+      "q": "\"Three Day Guarantee\" \"benefited\" 2026",
+      "domains": [
+        "education.gov.au",
+        "ministers.education.gov.au",
+        "pm.gov.au"
+      ]
+    }
+  ],
+  "coverage": "Ten official HTML references: index, methods, three reports, three table-metadata pages, two publication announcements. Selected national figures manually transcribed; no workbook cell audit, old-vintage comparisons, population microdata or external evaluation census. Unrelated interview numbers and policy forecasts were not accepted.",
+  "web_reader_failure": {
+    "url": "https://www.education.gov.au/download/20433/march-quarter-2026-data-tables/44997/document/xlsx",
+    "reason": "400 unsupported XLSX content type; technical tool limitation, not access denial."
+  },
+  "download_attempts": [
+    {
+      "url": "https://www.education.gov.au/download/20433/march-quarter-2026-data-tables/44997/document/xlsx",
+      "started_at": "2026-11-03T10:28:34.123615+00:00",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "completed_at": "2026-11-03T10:28:34.223443+00:00"
+    }
+  ],
+  "successful_downloads": 0,
+  "failed_downloads": 1,
+  "failure_classification": "One new official workbook request returned DNS error, no HTTP status or source bytes. Completed, not retried. Other direct requests to this host deferred after DNS failure; prior failed targets untouched.",
+  "new_access_denials": [],
+  "denied_sources_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

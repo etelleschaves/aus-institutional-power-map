@@ -1,0 +1,66 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T02:51:00Z",
+    "authorization_note": "User instructed Codex on 13 September 2026 to proceed with the recommended implementation steps; assertions were checked against the cited official source anchors.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-a5db1ae23e845a1e8144725d8203dbdb",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 2
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Your Future, Your Super — annual performance-test reform",
+        "entity_type": "reform",
+        "external_identifiers": [
+          {
+            "normalized_value": "c2021a00046:schedule2",
+            "system": "legislation_measure",
+            "value": "C2021A00046:Schedule2"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "073f97d6b6d1ea4af3cda366d79be3c8975027c5411883fd2a56a1b78da352f3",
+      "queue_item_id": "rev-a50420724f1f5104a02a3837668c6b49",
+      "rationale": "Create a canonical source-backed entity from the Federal Register of Legislation candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "reform:C2021A00046:Schedule2",
+      "source_record_id": "srec-2b46232f860556bfa4e5e36496950ffc",
+      "target_entity_id": "ent-dad0fdc1ef2857a283d2f39b671e6b75"
+    },
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Annual Superannuation Performance Test",
+        "entity_type": "scheme",
+        "external_identifiers": [
+          {
+            "normalized_value": "c2021a00046:part6a",
+            "system": "legislation_measure",
+            "value": "C2021A00046:Part6A"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "b9a026470395514b48fc8d0a9b0851f5e6165e8479c817668b2b14eb7eadccb5",
+      "queue_item_id": "rev-bc365f3a9f455ce1b0268c33843fe888",
+      "rationale": "Create a canonical source-backed entity from the Federal Register of Legislation candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "scheme:C2021A00046:Part6A",
+      "source_record_id": "srec-789dc5ed240b56108352d9ce5b5ca8e0",
+      "target_entity_id": "ent-2e153f69643e5b7fb74d3003ae151f5b"
+    }
+  ],
+  "generated_at": "2026-09-14T02:51:00Z",
+  "ingest_run_id": "run-4ac28f483c795add9e0aad2fac830930",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 2,
+    "held_decision_count": 0
+  },
+  "scope_id": "yfys-act-2021",
+  "status": "approved"
+}

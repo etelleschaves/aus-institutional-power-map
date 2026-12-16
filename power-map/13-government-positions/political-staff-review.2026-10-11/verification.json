@@ -1,0 +1,143 @@
+{
+  "verified_on": "2026-10-11",
+  "status": "research_verified_pending_user_approval",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "applied": false,
+  "gate": {
+    "ok": true,
+    "errors": [],
+    "checks": {
+      "prior_package_files": 431,
+      "canonical_files": 5,
+      "receipts": 28,
+      "receipt_file_references": 403
+    }
+  },
+  "tests": {
+    "exit_code": 0,
+    "output": "..................................................\n----------------------------------------------------------------------\nRan 50 tests in 1.115s\n\nOK\n",
+    "wall_seconds": 1.213
+  },
+  "independent_review": {
+    "actor": "assistant_subagent",
+    "human_review_claimed": false,
+    "result": "Four source admissions and preserved-file hashes passed; electorate universe separation corrected. URL and date-meaning validation gaps hardened with mutation tests.",
+    "universe_split_verified": true,
+    "source_mapping_review": "passed"
+  },
+  "counts": {
+    "catalogue_descriptions_unchanged": 661,
+    "proposals": 4,
+    "source_scoped_contexts": 3,
+    "source_universes": 4,
+    "selected_title_occurrences": 7,
+    "repeated_mentions": 3,
+    "qualifier_observations_non_additive": 3,
+    "selected_html_sources": 10
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 661,
+    "new_position_ids_allocated": false,
+    "population_applied": false,
+    "holders_retained": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": false,
+    "authority_edges_added": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false
+  },
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652"
+  ],
+  "files": [
+    {
+      "path": "power-map/13-government-positions/political-staff-review.2026-10-11/README.md",
+      "sha256": "c7ca69350a7abeedc3339dfba9f9c32f37ddc22b40ed7cb83808df0cad4eba23",
+      "bytes": 8033
+    },
+    {
+      "path": "power-map/13-government-positions/political-staff-review.2026-10-11/gaps.json",
+      "sha256": "5452daac74dc38d9e20aa8c992254d7d5ff0c0a5a2123b26235460127132422f",
+      "bytes": 3000
+    },
+    {
+      "path": "power-map/13-government-positions/political-staff-review.2026-10-11/preservation-baseline.json",
+      "sha256": "fa64c337be0a87f453c137ba663e99810432b87ebc1618c142d9e7efdc2a2af2",
+      "bytes": 92070
+    },
+    {
+      "path": "power-map/13-government-positions/political-staff-review.2026-10-11/recommendations.json",
+      "sha256": "98603751af21b6905adbc8057a116a5bc6735f8652c487d6678570c94b4a9098",
+      "bytes": 8781
+    },
+    {
+      "path": "power-map/13-government-positions/political-staff-review.2026-10-11/scope.json",
+      "sha256": "886f3fe27d4039661185e2d996f97a8c879efa5cd1e1a81e364cadfcf86d069b",
+      "bytes": 2514
+    },
+    {
+      "path": "power-map/13-government-positions/political-staff-review.2026-10-11/source-universes.json",
+      "sha256": "4557de846de7dfe63430114507377202a3a603d17b4d84e3754a5d0de76f3a3c",
+      "bytes": 7922
+    },
+    {
+      "path": "power-map/13-government-positions/political-staff-review.2026-10-11/sources.json",
+      "sha256": "5b51ca2fb8e49f73c1585fa94cbb174ec59f85231c3247e0c540921cfa3070e5",
+      "bytes": 9351
+    },
+    {
+      "path": "power-map/13-government-positions/political-staff-review.2026-10-11/test_research.py",
+      "sha256": "25d505bf09ca1b4f0dad65b68a360a1a729798e4e0af6283ae2570e1d23dc18d",
+      "bytes": 8114
+    },
+    {
+      "path": "power-map/13-government-positions/political-staff-review.2026-10-11/validate_research.py",
+      "sha256": "ca0536749af869e5574b7a5faae8422007506513ccd40de61a08e3190dc7822f",
+      "bytes": 15059
+    }
+  ],
+  "preservation": {
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "b7ea111e0597e92f29292257433b34c12eb6a73a870fed167c474c5a95024187"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "c5e055dfc40c61ea582a387a65709931f9dcd7fd995d5b890e84f8cb203ececd",
+      "bytes": 13485
+    },
+    "prior_package_files": 431,
+    "receipts": 28,
+    "recorded_receipt_file_references": 403,
+    "canonical_files": 5
+  },
+  "final_artifact_and_link_check": {
+    "ok": true,
+    "artifact_hashes_checked": 9,
+    "navigation_hash_checked": true,
+    "hash_mismatches": [],
+    "markdown_documents_checked": 2,
+    "local_links_checked": 61,
+    "missing_links": []
+  },
+  "limitations": [
+    "Four proposed descriptions are not an office establishment, simultaneous occupancy count or national denominator.",
+    "Assistant review and user approval are separate; no catalogue admission is applied.",
+    "Source hashes here protect local research files, not unarchived external HTML bytes.",
+    "Receipt and Python caches excluded from this package's artifact hash list."
+  ]
+}

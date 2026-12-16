@@ -1,0 +1,97 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:tga.gov.au MDMA psilocybin \"authorised\" \"patients\" \"2024\" \"data\"",
+    "site:tga.gov.au \"MDMA\" \"Authorised Prescriber\" \"approvals\" \"2025\""
+  ],
+  "query_calls": 1,
+  "unique_primary_targets": 3,
+  "readable_primary_publications": 3,
+  "guarded_source_operations": 5,
+  "reader_commands": {
+    "open": 3,
+    "find": 2
+  },
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "selected_PDF_text_pages": {
+    "aggregate": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "performance": [
+      18
+    ]
+  },
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/tga-psychedelic-scheduling-access-stages.2026-11-04/next-step.json",
+      "sha256": "acd97ac4484a3b198313519d91cdcec6b3d3f8ebb9af286e0cdb2985431aa187"
+    },
+    "stops_checked": 93,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.tga.gov.au/sites/default/files/2026-09/FOI%2027-3566%20-%20Documents.pdf",
+        "operation": "open_public_aggregate_data_or_release_metadata",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_public_primary_record"
+      },
+      {
+        "url": "https://www.tga.gov.au/sites/default/files/2025-03/tga-performance-report-2023-24.pdf",
+        "operation": "open_public_aggregate_data_or_release_metadata",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_public_primary_record"
+      },
+      {
+        "url": "https://www.tga.gov.au/about-us/freedom-information-foi/foi-disclosure-log",
+        "operation": "open_public_aggregate_data_or_release_metadata",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_public_primary_record"
+      },
+      {
+        "url": "https://www.tga.gov.au/sites/default/files/2025-03/tga-performance-report-2023-24.pdf",
+        "operation": "find_12_applications_in_successful_report",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "selected_section_readable"
+      },
+      {
+        "url": "https://www.tga.gov.au/sites/default/files/2025-03/tga-performance-report-2023-24.pdf",
+        "operation": "find_psychedelic_in_same_successful_report_and_same_preflighted_call",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "same_selected_section_readable"
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Two queries in one call identified public aggregate FOI, performance report and release log. Three open commands and two find commands on the same already-preflighted successful performance URL in one find call. Five guarded commands, three unique records. FOI5pages text and selected performancepage18 read; no full140page audit, source bytes or visual table review. No browser/private/API/download/source failure.",
+  "not_opened": [
+    "Other FOI releases with prescriber details, patient/clinical records, private SAS/AP portal and sponsor identities not accessed.",
+    "Search-only2025Document1_0PDF,2024FOI releases, guidance/2026consultation statements and other report sections not used as additional data.",
+    "No currentARTG/HREC/state/importauthorisation, originalgrant, outcomesstudy, contacts/subscription/upload. All93stops/twoaliases/ABCBrestriction and excludedRSLartifact/validator boundaries preserved."
+  ],
+  "result": "Nine qualified findings from three same-regulator public records. Bounded reported grants/treatment/supply/event counts, temporal/denominator limits and first-year12versus10conflict retained. No failures/new stops."
+}

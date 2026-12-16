@@ -1,0 +1,13 @@
+# QCE external evaluation: governance recommendation and evidence limits
+
+Completed3November2026 under delegated mode2. This bounded §67 task asks what governance changes the external evaluation recommends and whether the available evidence establishes committee effectiveness or subsequent implementation. Five qualified research findings are recorded in [findings.json](findings.json); acceptance is by the assistant, not individual user or independent review.
+
+The [official-hosted evaluation](https://www.qcaa.qld.edu.au/downloads/about/aerc_qce_evaluation_report.pdf) was independently accessible. Selected passages support the findings and their explicit limits. The [QCAA webpage](https://www.qcaa.qld.edu.au/about/initiatives-reviews/evaluation-new-qce-system) provides the issuer's response and links to the report. Neither is treated as an independent audit performed by this project. Recommendations, commitments, implementation and effects remain separate evidence categories. Original publication and issue dates are not inferred from a search label, a webpage update or an inaccessible document snippet.
+
+[Sources](sources.json), [manual anchors](anchors.json) and [process boundaries](process.json) identify the inspected scope. The full220pages were not reviewed; no raw data or causal model was replicated. A distinct initial-responsePDF returned one technical web-reader error and was stopped. The readable landing page was already open independently; no alternate failed-PDF route was used. No local capture, extraction or visual review was attempted, and no source archive is claimed. [Search log](search-log.json) records exact coverage and the failed target.
+
+The [successor handover46](../../Project_handover_overnight_v46.2026-11-03.md) integrates the preceding three QCAA packets, with [319-link validation](../../handover-overnight-v46.2026-11-03/verification.json). This evaluation packet follows that frozen handover and is not yet integrated into it. [Prior listing packet](../qcaa-recognised-course-listings.2026-11-03/README.md), original records and historical-listing stops remain preserved.
+
+[Delegated decisions](decisions.json), [preservation baseline](preservation-baseline.json) and [verification](verification.json) record2,208protected-file checks, predecessor reproduction and unchanged eleven holds/seven NSW gates. This is a scoped integrity check, not a whole-workspace/live-database audit or offline revalidation of unsaved sources. No canonical/catalogue/schema/queue changes, outreach or publication.
+
+The [next boundary](next-step.json) permits a separate official-record check of implementation only if a legitimate primary lead is available. This task stops with the qualified evaluation and response comparison.

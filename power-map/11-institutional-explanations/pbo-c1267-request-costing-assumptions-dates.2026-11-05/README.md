@@ -1,0 +1,7 @@
+# PBO C1267: public request, costing and stage boundaries
+
+This bounded check follows handover171. The [official index](https://www.parliament.nsw.gov.au/about-parliament/corporate/parliamentary-budget-office/2023-election/2023-coalition-election-policy-costings) pairs the [original public request](https://www.parliament.nsw.gov.au/_media/documents/about/parliamentary-budget-office/2023-coalition/c1267-request.pdf) with the [original costing](https://www.parliament.nsw.gov.au/_media/documents/about/parliamentary-budget-office/2023-coalition/c1267-costing.pdf). Selected dates establish reported input/publication stages; they do not establish internal delivery or implementation.
+
+[Six findings](findings.json) retain timing and numerical discrepancies, different estimate horizons, input qualifications and outcome limits. [Seven text locators](anchors.json) are not visual verification: all three screenshot attempts returned citations without inspectable images. No retry, source archive or confidential material.
+
+[Sources](sources.json), [search coverage](search-log.json), [assistant mode2 dispositions](decisions.json), [process](process.json), [verification](verification.json) and [next step](next-step.json) preserve research scope. No individual user or independent review is claimed. All source stops, holds and NSW gates remain; canonical/catalogue/schema/queue records are unchanged.

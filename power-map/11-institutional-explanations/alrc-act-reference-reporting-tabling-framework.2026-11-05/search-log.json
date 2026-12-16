@@ -1,0 +1,96 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site.legislation.gov.au Australian Law Reform Commission Act 1996 2022 2023 section 25"
+  ],
+  "query_calls": 1,
+  "unique_network_tool_calls": 3,
+  "source_operations": [
+    {
+      "url": "https://www.legislation.gov.au/Details/C2014C00375",
+      "at_utc": "2026-11-05T17:53:39.572537+00:00",
+      "preflight_passed": true,
+      "stops_checked": 141,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable129lineindex;latestC2014C00375dated1July2014;Document55.",
+      "tool_ref": "turn1743view0"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2004A05069/2014-07-01/2014-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "at_utc": "2026-11-05T17:53:48.018086+00:00",
+      "preflight_passed": true,
+      "stops_checked": 141,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable744lineofficialbody; selected20\u201326 and38; latestindex2014compilation,not fullversionhistory/actualcasecompliance.",
+      "tool_ref": "turn1744view1",
+      "known_link_identity": "ObservedDocument55onofficialC2014C00375index",
+      "link_id": 55,
+      "preflight_identity": "https://www.legislation.gov.au/Details/C2014C00375#link55",
+      "resolved_url_postcheck_required": true
+    },
+    {
+      "url": "https://www.legislation.gov.au/Series/C2004A05069",
+      "at_utc": "2026-11-05T17:53:48.018293+00:00",
+      "preflight_passed": true,
+      "stops_checked": 141,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Toolinaccessible/InternalError; no substantivebody,no originHTTPstatus established. Stopped; no retry or alternate route.",
+      "tool_ref": "turn1744view0"
+    }
+  ],
+  "source_operations_count": 3,
+  "unique_original_targets": 3,
+  "readable_primary_publications": 1,
+  "readable_source_views": 2,
+  "substantive_primary_documents": 1,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/Series/C2004A05069",
+      "tool_ref": "turn1744view0",
+      "category": "technical_inaccessibility",
+      "reason": "Internal Error: URL is not accessible via this tool.",
+      "origin_HTTP_status": null,
+      "body_received": false,
+      "retried": false,
+      "stop": true,
+      "scope": "Do not retry this history target or recover its failed content via alternate URL,case,format,host or copy. Already observed index/body were requested independently in same call before the failure was confirmed."
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 1,
+  "requests_after_confirmed_failure": 0,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "process_status_command_retried": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/alrc-report142-reference-recommendations-tabling.2026-11-05/next-step.json",
+      "sha256": "0ddd85778727263865e44d1b67fec2fdc3292189bee409bbf33f7bde67339421"
+    },
+    "stops_checked": 141,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 7,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": "H192 141stops,5aliases,7extras,domain/copy restrictions checked; no ALRC Act target; no recovery of any held Act. OS process-status denial retained; no ps request."
+  },
+  "coverage": "Onequery/onecall;indexopenthenobservedDocument55clickandindependentlyrequestedserieshistory inonecall. Threeoperations/two sourcecalls,threewebcalls total. Bodyandhistoryrequestedbeforefailureconfirmed; no subsequent network request. Selected20\u201326/38only,not complete history,amending/transitional audit,original instruments,Housejournals or compliance check. No stoppedsource recovery,OSstatusretry,archive,visual,private/form/external access or further topic."
+}

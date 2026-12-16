@@ -1,0 +1,79 @@
+{
+  "rows": [
+    {
+      "id": "EI-F1",
+      "assertion_type": "existing_primary_identity",
+      "statement": "The retained APRA register row 34 identifies Balanced (MySuper), PUI 22277243559311, offered by Energy Industries Superannuation Scheme-Pool A, ABN 22277243559, RSE R1004861. The trustee is Energy Industries Superannuation Scheme Pty Ltd, ABN 72077947285.",
+      "source_ids": [
+        "register2021"
+      ],
+      "anchor_ids": [
+        "register-row34"
+      ],
+      "qualification": "The queued item is one of 39 products not present in the later snapshot. Its 2021 fail result and later absence are retained observations, not proof of closure, successor identity or a cause of merger."
+    },
+    {
+      "id": "EI-F2",
+      "assertion_type": "attributed_trustee_report",
+      "statement": "Cbus\u2019s 15 May 2023 announcement reports completion of the merger, about 17,000 incoming members and closure/automatic transfer of all EISS member accounts to new Cbus accounts. It also mentions developing defined-benefit products and a limited-service interval beginning 28 April and planned through 31 May.",
+      "source_ids": [
+        "merger"
+      ],
+      "anchor_ids": [
+        "merger-report"
+      ],
+      "qualification": "These are trustee-reported fund/account events, not proof of a specific receiving MySuper PUI, individual member destination or realised fee/retirement benefits. A media-release date, service limitation and transfer date are distinct."
+    },
+    {
+      "id": "EI-F3",
+      "assertion_type": "attributed_trustee_report",
+      "statement": "The trustee\u2019s 2022\u201323 modern slavery statement, signed and dated 24 October 2023, reports a successor-fund transfer on 12 May 2023. Its executive summary says EISS members, funds, powers/duties, activities, suppliers and operations transferred or ceased, and limits its EISS reporting to 12 May\u201330 June 2023.",
+      "source_ids": [
+        "statement"
+      ],
+      "anchor_ids": [
+        "statement-p2",
+        "statement-p3"
+      ],
+      "qualification": "Preserve the disjunction transferred or ceased: it does not identify the disposition of each legal item or map the historical product. Neither a performance-test-driven causal account nor individual member outcomes are established."
+    },
+    {
+      "id": "EI-F4",
+      "assertion_type": "source_scope_and_identity_distinction",
+      "statement": "The current Cbus deed\u2019s amendment table lists deed 33 executed 11 May 2023/effective 12 May and deed 34 executed 20 November 2025/effective 1 December. Its Defined Benefits Section Rules as at 1 December 2025 identify Pool B, ABN 64322090181, RSE R1004878, and former Pool B membership.",
+      "source_ids": [
+        "trust-deed",
+        "register2021"
+      ],
+      "anchor_ids": [
+        "trust-deed-p54",
+        "trust-deed-p55",
+        "trust-deed-p56",
+        "register-row34"
+      ],
+      "qualification": "This later compilation and its historical table are not the original executed 2023 deed or transfer agreement. Pool B is not the target Pool A MySuper product; shared EISS trustee or brand cannot justify a merge. No historical applicability or full deed validity audit."
+    },
+    {
+      "id": "EI-F5",
+      "assertion_type": "bounded_research_disposition",
+      "statement": "Accept the bounded account-transfer evidence and Pool A/Pool B distinction, while leaving the product-specific receiving PUI, APRA cancellation date and original transfer mapping unresolved.",
+      "source_ids": [
+        "register2021",
+        "merger",
+        "statement",
+        "trust-deed"
+      ],
+      "anchor_ids": [
+        "register-row34",
+        "merger-report",
+        "statement-p3",
+        "trust-deed-p56"
+      ],
+      "qualification": "Fifteen discovery queries did not supply a verified product crosswalk or cancellation instrument. This is incomplete search, not evidence of absence. No canonical successor/cessation event is proposed, and the original 39-item research register remains unchanged."
+    }
+  ],
+  "receiving_product_identified": false,
+  "APRA_cancellation_date_verified": false,
+  "original_transfer_deed_verified": false,
+  "member_outcomes_or_causation_verified": false
+}

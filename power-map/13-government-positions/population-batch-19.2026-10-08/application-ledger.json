@@ -1,0 +1,956 @@
+{
+  "recorded_on": "2026-10-08",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": "user",
+  "approval_ref": "approval.json",
+  "decisions": [
+    {
+      "decision_id": "R1",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": "gpo-0634",
+      "catalogue_record_created": true,
+      "title": "Vice-President of the Executive Council",
+      "title_kind": "exact_published_label",
+      "origin_id": "b16-ministry-observation-004",
+      "origin_ref": {
+        "file": "../population-batch-16.2026-10-07/research-ministry.json",
+        "sha256": "97d9fae9fa14eb5a5ba654dd7e9f3a3b6a22b70d71a78e35e35803fa5b11871f",
+        "pointer": "/observations/3"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/0"
+      },
+      "body_id": "gpb-0270",
+      "role_type_id": "executive_council_vice_president",
+      "accepted_scope": "published_label_and_bounded_analytical_classification",
+      "justification": "The dated ministry label and Parliament's institutional explanation distinguish the vice-presidency from ordinary Executive Councillor membership. Propose a dedicated narrow template and Federal Executive Council context, not the portfolio or Cabinet.",
+      "remaining_limits": "The context/template is a modelling proposal, not legal certification. No Governor-General powers, appointment edges or membership equivalence; the handbook was text-read only.",
+      "evidence": [
+        {
+          "source_id": "dr-s01",
+          "claim_scope": "exact_dated_label",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/0"
+          },
+          "catalogue_source_id": "b19-dr-s01",
+          "role": "label_evidence",
+          "locator": "Title column: Prime Minister and Cabinet row 3; Foreign Affairs and Trade rows 1–2; Home Affairs row 3; Health, Disability and Ageing row 2. Headers excluded.",
+          "limits": "Label and context only; no holder, currentness, capacity, tenure or permanent-identity conclusion."
+        },
+        {
+          "source_id": "dr-s02",
+          "claim_scope": "distinct_context_and_role_classification",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/1"
+          },
+          "catalogue_source_id": "b19-dr-s02",
+          "role": "context_or_hold_evidence",
+          "locator": "Main Federal Executive Council section: introductory body distinction and paragraph on meetings presided over by a deputy, references 220–222.",
+          "limits": "Edition-specific institutional explanation, not a present appointment instrument. Adopted for distinct context and classification, not a new authority edge."
+        },
+        {
+          "source_id": "dr-s03",
+          "claim_scope": "supplementary_edition_specific_description",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/2"
+          },
+          "catalogue_source_id": null,
+          "role": "supplementary_text_only",
+          "locator": "Physical PDF pages 9 and 11 (zero-based 8 and 10), printed pages 3 and 5; paragraphs 16 and 24–26.",
+          "limits": "Selected-page extracted text read. Visual screenshots did not yield inspectable pages; local retrieval returned an HTML challenge, not a PDF. No layout claim, complete-PDF inspection, new legal determination or PDF binary archive is claimed. Supporting only; dr-s01 and dr-s02 provide HTML title/context evidence."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": null
+    },
+    {
+      "decision_id": "R2",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": "gpo-0635",
+      "catalogue_record_created": true,
+      "title": "Manager of Government Business in the Senate",
+      "title_kind": "exact_published_label",
+      "origin_id": "b16-ministry-observation-005",
+      "origin_ref": {
+        "file": "../population-batch-16.2026-10-07/research-ministry.json",
+        "sha256": "97d9fae9fa14eb5a5ba654dd7e9f3a3b6a22b70d71a78e35e35803fa5b11871f",
+        "pointer": "/observations/4"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/1"
+      },
+      "body_id": "gpb-0003",
+      "role_type_id": "house_leader",
+      "accepted_scope": "published_label_and_bounded_analytical_classification",
+      "justification": "The Senate-specific business role is separately published and independently explained. Reuse the existing business-leadership template within the Senate context.",
+      "remaining_limits": "Keep separate from gpo-0506 and all adjacent ministerial responsibilities. Later label corroboration does not establish 2025–2026 identity continuity.",
+      "evidence": [
+        {
+          "source_id": "dr-s01",
+          "claim_scope": "exact_dated_label",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/0"
+          },
+          "catalogue_source_id": "b19-dr-s01",
+          "role": "label_evidence",
+          "locator": "Title column: Prime Minister and Cabinet row 3; Foreign Affairs and Trade rows 1–2; Home Affairs row 3; Health, Disability and Ageing row 2. Headers excluded.",
+          "limits": "Label and context only; no holder, currentness, capacity, tenure or permanent-identity conclusion."
+        },
+        {
+          "source_id": "dr-s04",
+          "claim_scope": "chamber_business_classification",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/3"
+          },
+          "catalogue_source_id": "b19-dr-s04",
+          "role": "context_or_hold_evidence",
+          "locator": "Leader of the House subsection: government-business paragraph and final comparison with Senate business manager.",
+          "limits": "Edition-specific classification only; neither a 2026 roster nor evidence that government leader and manager are identical offices."
+        },
+        {
+          "source_id": "dr-s06",
+          "claim_scope": "later_label_and_chamber_corroboration",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/5"
+          },
+          "catalogue_source_id": "b19-dr-s06",
+          "role": "label_evidence",
+          "locator": "State/Territory contact information table, Senator column, one-based data rows 27 (manager), 76 (leader), 25 (deputy leader).",
+          "limits": "Only title labels and Senate context retained. Person, party and contact content excluded. Later wording corroboration does not decide continuity from the 2025 ministry list."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": null
+    },
+    {
+      "decision_id": "R3",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": "gpo-0636",
+      "catalogue_record_created": true,
+      "title": "Leader of the Government in the Senate",
+      "title_kind": "exact_published_label",
+      "origin_id": "b16-ministry-observation-018",
+      "origin_ref": {
+        "file": "../population-batch-16.2026-10-07/research-ministry.json",
+        "sha256": "97d9fae9fa14eb5a5ba654dd7e9f3a3b6a22b70d71a78e35e35803fa5b11871f",
+        "pointer": "/observations/17"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/2"
+      },
+      "body_id": "gpb-0003",
+      "role_type_id": "house_leader",
+      "accepted_scope": "published_label_and_bounded_analytical_classification",
+      "justification": "Two dated official lists support the title and chamber. Propose broad parliamentary-government-leadership mapping to house_leader with exact title retained.",
+      "remaining_limits": "This is an analytical grouping, not a source assertion of equivalence with the business manager. Separate from R2, party leadership, presiding offices and gpo-0517.",
+      "evidence": [
+        {
+          "source_id": "dr-s01",
+          "claim_scope": "exact_dated_label",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/0"
+          },
+          "catalogue_source_id": "b19-dr-s01",
+          "role": "label_evidence",
+          "locator": "Title column: Prime Minister and Cabinet row 3; Foreign Affairs and Trade rows 1–2; Home Affairs row 3; Health, Disability and Ageing row 2. Headers excluded.",
+          "limits": "Label and context only; no holder, currentness, capacity, tenure or permanent-identity conclusion."
+        },
+        {
+          "source_id": "dr-s06",
+          "claim_scope": "later_label_and_chamber_corroboration",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/5"
+          },
+          "catalogue_source_id": "b19-dr-s06",
+          "role": "label_evidence",
+          "locator": "State/Territory contact information table, Senator column, one-based data rows 27 (manager), 76 (leader), 25 (deputy leader).",
+          "limits": "Only title labels and Senate context retained. Person, party and contact content excluded. Later wording corroboration does not decide continuity from the 2025 ministry list."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": null
+    },
+    {
+      "decision_id": "R4",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": "gpo-0637",
+      "catalogue_record_created": true,
+      "title": "Deputy Leader of the Government in the Senate",
+      "title_kind": "exact_published_label",
+      "origin_id": "b16-ministry-observation-020",
+      "origin_ref": {
+        "file": "../population-batch-16.2026-10-07/research-ministry.json",
+        "sha256": "97d9fae9fa14eb5a5ba654dd7e9f3a3b6a22b70d71a78e35e35803fa5b11871f",
+        "pointer": "/observations/19"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/3"
+      },
+      "body_id": "gpb-0003",
+      "role_type_id": "deputy_house_leader",
+      "accepted_scope": "published_label_and_bounded_analytical_classification",
+      "justification": "The sources expressly distinguish a deputy. Propose a narrow deputy template instead of silently stretching the principal template.",
+      "remaining_limits": "Separate from R3 and gpo-0518. No acting substitution, legal independence, reporting edge or cross-time continuity inferred.",
+      "evidence": [
+        {
+          "source_id": "dr-s01",
+          "claim_scope": "exact_dated_deputy_label",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/0"
+          },
+          "catalogue_source_id": "b19-dr-s01",
+          "role": "label_evidence",
+          "locator": "Title column: Prime Minister and Cabinet row 3; Foreign Affairs and Trade rows 1–2; Home Affairs row 3; Health, Disability and Ageing row 2. Headers excluded.",
+          "limits": "Label and context only; no holder, currentness, capacity, tenure or permanent-identity conclusion."
+        },
+        {
+          "source_id": "dr-s06",
+          "claim_scope": "later_deputy_label_and_chamber_corroboration",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/5"
+          },
+          "catalogue_source_id": "b19-dr-s06",
+          "role": "label_evidence",
+          "locator": "State/Territory contact information table, Senator column, one-based data rows 27 (manager), 76 (leader), 25 (deputy leader).",
+          "limits": "Only title labels and Senate context retained. Person, party and contact content excluded. Later wording corroboration does not decide continuity from the 2025 ministry list."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": null
+    },
+    {
+      "decision_id": "R5",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": "gpo-0638",
+      "catalogue_record_created": true,
+      "title": "Leader of the House",
+      "title_kind": "exact_published_label",
+      "origin_id": "b16-ministry-observation-040",
+      "origin_ref": {
+        "file": "../population-batch-16.2026-10-07/research-ministry.json",
+        "sha256": "97d9fae9fa14eb5a5ba654dd7e9f3a3b6a22b70d71a78e35e35803fa5b11871f",
+        "pointer": "/observations/39"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/4"
+      },
+      "body_id": "gpb-0004",
+      "role_type_id": "house_leader",
+      "accepted_scope": "published_label_and_bounded_analytical_classification",
+      "justification": "The dated ministry label and dedicated House Practice explanation support a separate chamber-business description.",
+      "remaining_limits": "Separate from gpo-0537. Shared person or publication cell does not merge parliamentary and ministerial roles.",
+      "evidence": [
+        {
+          "source_id": "dr-s01",
+          "claim_scope": "exact_dated_label",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/0"
+          },
+          "catalogue_source_id": "b19-dr-s01",
+          "role": "label_evidence",
+          "locator": "Title column: Prime Minister and Cabinet row 3; Foreign Affairs and Trade rows 1–2; Home Affairs row 3; Health, Disability and Ageing row 2. Headers excluded.",
+          "limits": "Label and context only; no holder, currentness, capacity, tenure or permanent-identity conclusion."
+        },
+        {
+          "source_id": "dr-s04",
+          "claim_scope": "house_business_classification",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/3"
+          },
+          "catalogue_source_id": "b19-dr-s04",
+          "role": "context_or_hold_evidence",
+          "locator": "Leader of the House subsection: government-business paragraph and final comparison with Senate business manager.",
+          "limits": "Edition-specific classification only; neither a 2026 roster nor evidence that government leader and manager are identical offices."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": null
+    },
+    {
+      "decision_id": "R6",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": "gpo-0639",
+      "catalogue_record_created": true,
+      "title": "Deputy Leader of the House",
+      "title_kind": "exact_published_label",
+      "origin_id": "b16-ministry-observation-048",
+      "origin_ref": {
+        "file": "../population-batch-16.2026-10-07/research-ministry.json",
+        "sha256": "97d9fae9fa14eb5a5ba654dd7e9f3a3b6a22b70d71a78e35e35803fa5b11871f",
+        "pointer": "/observations/47"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/5"
+      },
+      "body_id": "gpb-0004",
+      "role_type_id": "deputy_house_leader",
+      "accepted_scope": "published_label_and_bounded_analytical_classification",
+      "justification": "The title is expressly published; the House Practice footnote supports the deputy distinction. Use the proposed deputy template shared with R4.",
+      "remaining_limits": "Separate from R5 and gpo-0544. The common template does not make House and Senate roles identical.",
+      "evidence": [
+        {
+          "source_id": "dr-s01",
+          "claim_scope": "exact_dated_deputy_label",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/0"
+          },
+          "catalogue_source_id": "b19-dr-s01",
+          "role": "label_evidence",
+          "locator": "Title column: Prime Minister and Cabinet row 3; Foreign Affairs and Trade rows 1–2; Home Affairs row 3; Health, Disability and Ageing row 2. Headers excluded.",
+          "limits": "Label and context only; no holder, currentness, capacity, tenure or permanent-identity conclusion."
+        },
+        {
+          "source_id": "dr-s05",
+          "claim_scope": "deputy_assistance_classification",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/4"
+          },
+          "catalogue_source_id": "b19-dr-s05",
+          "role": "context_or_hold_evidence",
+          "locator": "Footnote 111 linked from Leader of the House subsection.",
+          "limits": "Supports deputy distinction only. Remuneration, historical origin and powers are outside the adopted scope."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": null
+    },
+    {
+      "decision_id": "R7",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": "gpo-0640",
+      "catalogue_record_created": true,
+      "title": "Shadow Minister for Defence Industry",
+      "title_kind": "exact_published_label",
+      "origin_id": "b17-st-058",
+      "origin_ref": {
+        "file": "../population-batch-17.2026-10-07/shadow-research.json",
+        "sha256": "fc45151ddcc80282cbea75bced94364a44ebbbf7fe2a5c92ac7544a03a193f3a",
+        "pointer": "/table_occurrences/57"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/6"
+      },
+      "body_id": "gpb-0269",
+      "role_type_id": "shadow_minister",
+      "accepted_scope": "published_label_and_bounded_analytical_classification",
+      "justification": "A separate Government Directory detail heading corroborates the exact table description beyond the compound February prose. Propose releasing the label-level hold only.",
+      "remaining_limits": "The compound observation remains. No permanent split, separate legal office, independently filled post, person count or alias decision. Requires a scoped exception to the frozen template's variant-deferral wording.",
+      "evidence": [
+        {
+          "source_id": "dr-s14",
+          "claim_scope": "frozen_variant_reconciliation_recheck",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/13"
+          },
+          "catalogue_source_id": "b19-dr-s14",
+          "role": "label_evidence",
+          "locator": "Defence and childcare substantive paragraphs; table occurrences b17-st-035,058,059,081 in frozen reconciliation.",
+          "limits": "Mutable HTML seen in October, not an authenticated unchanged February snapshot. All six historical variant groups remain unchanged."
+        },
+        {
+          "source_id": "dr-s07",
+          "claim_scope": "exact_separate_description",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/6"
+          },
+          "catalogue_source_id": "b19-dr-s07",
+          "role": "label_evidence",
+          "locator": "Main heading and Last updated field.",
+          "limits": "Independent publication of a description, not proof of a distinct legal office, appointment, person or dedicated position."
+        },
+        {
+          "source_id": "dr-s09",
+          "claim_scope": "correlated_index_structure",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/8"
+          },
+          "catalogue_source_id": "b19-dr-s09",
+          "role": "context_or_hold_evidence",
+          "locator": "Key People: separately linked Defence Industry and Defence Personnel headings.",
+          "limits": "Same publisher as the detail pages, so these are correlated observations, not independent corroboration."
+        },
+        {
+          "source_id": "dr-s15",
+          "claim_scope": "parliamentary_opposition_context",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/14"
+          },
+          "catalogue_source_id": "b19-dr-s15",
+          "role": "context_or_hold_evidence",
+          "locator": "What is a shadow minister? section.",
+          "limits": "General context only; not a specialist title-tier or establishment inventory."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": {
+        "template_id": "shadow_minister",
+        "only_this_description": true,
+        "identity_outcome": null,
+        "alias_approved": false,
+        "frozen_variant_observations_unchanged": true
+      }
+    },
+    {
+      "decision_id": "R8",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": "gpo-0641",
+      "catalogue_record_created": true,
+      "title": "Shadow Minister for Defence Personnel",
+      "title_kind": "exact_published_label",
+      "origin_id": "b17-st-059",
+      "origin_ref": {
+        "file": "../population-batch-17.2026-10-07/shadow-research.json",
+        "sha256": "fc45151ddcc80282cbea75bced94364a44ebbbf7fe2a5c92ac7544a03a193f3a",
+        "pointer": "/table_occurrences/58"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/7"
+      },
+      "body_id": "gpb-0269",
+      "role_type_id": "shadow_minister",
+      "accepted_scope": "published_label_and_bounded_analytical_classification",
+      "justification": "Its separately published Directory heading supports the exact Personnel description. Propose releasing this label-level hold alongside R7.",
+      "remaining_limits": "Two descriptions are not evidence of two independently occupied offices. Preserve the combined source observation and unresolved compound identity; scoped variant exception required.",
+      "evidence": [
+        {
+          "source_id": "dr-s14",
+          "claim_scope": "frozen_variant_reconciliation_recheck",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/13"
+          },
+          "catalogue_source_id": "b19-dr-s14",
+          "role": "label_evidence",
+          "locator": "Defence and childcare substantive paragraphs; table occurrences b17-st-035,058,059,081 in frozen reconciliation.",
+          "limits": "Mutable HTML seen in October, not an authenticated unchanged February snapshot. All six historical variant groups remain unchanged."
+        },
+        {
+          "source_id": "dr-s08",
+          "claim_scope": "exact_separate_description",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/7"
+          },
+          "catalogue_source_id": "b19-dr-s08",
+          "role": "label_evidence",
+          "locator": "Main heading and Last updated field.",
+          "limits": "Separate source heading, not a permanent split of the compound Defence responsibility."
+        },
+        {
+          "source_id": "dr-s09",
+          "claim_scope": "correlated_index_structure",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/8"
+          },
+          "catalogue_source_id": "b19-dr-s09",
+          "role": "context_or_hold_evidence",
+          "locator": "Key People: separately linked Defence Industry and Defence Personnel headings.",
+          "limits": "Same publisher as the detail pages, so these are correlated observations, not independent corroboration."
+        },
+        {
+          "source_id": "dr-s15",
+          "claim_scope": "parliamentary_opposition_context",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/14"
+          },
+          "catalogue_source_id": "b19-dr-s15",
+          "role": "context_or_hold_evidence",
+          "locator": "What is a shadow minister? section.",
+          "limits": "General context only; not a specialist title-tier or establishment inventory."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": {
+        "template_id": "shadow_minister",
+        "only_this_description": true,
+        "identity_outcome": null,
+        "alias_approved": false,
+        "frozen_variant_observations_unchanged": true
+      }
+    },
+    {
+      "decision_id": "R9",
+      "decision": "admit_source_description",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": "gpo-0642",
+      "catalogue_record_created": true,
+      "title": "Shadow Minister for Choice in Childcare and Early Learning",
+      "title_kind": "exact_published_label",
+      "origin_id": "b17-st-081",
+      "origin_ref": {
+        "file": "../population-batch-17.2026-10-07/shadow-research.json",
+        "sha256": "fc45151ddcc80282cbea75bced94364a44ebbbf7fe2a5c92ac7544a03a193f3a",
+        "pointer": "/table_occurrences/80"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/8"
+      },
+      "body_id": "gpb-0269",
+      "role_type_id": "shadow_minister",
+      "accepted_scope": "published_label_and_bounded_analytical_classification",
+      "justification": "The 23 September media release repeats the exact Learning wording in its substantive role block, supplying further primary title evidence.",
+      "remaining_limits": "Retain Childhood as a distinct unresolved observation, not an approved alias or historical correction. No continuity or date-derived validity. Scoped variant exception required.",
+      "evidence": [
+        {
+          "source_id": "dr-s14",
+          "claim_scope": "historical_conflicting_wording",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/13"
+          },
+          "catalogue_source_id": "b19-dr-s14",
+          "role": "label_evidence",
+          "locator": "Defence and childcare substantive paragraphs; table occurrences b17-st-035,058,059,081 in frozen reconciliation.",
+          "limits": "Mutable HTML seen in October, not an authenticated unchanged February snapshot. All six historical variant groups remain unchanged."
+        },
+        {
+          "source_id": "dr-s10",
+          "claim_scope": "exact_dated_learning_label",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/9"
+          },
+          "catalogue_source_id": "b19-dr-s10",
+          "role": "label_evidence",
+          "locator": "Substantive media-release role block directly before Media Release and 23 September 2026 date.",
+          "limits": "Political-office primary publication supports its own published responsibility label. It does not resolve the February Childhood wording into an alias or permanent identity; policy arguments and statistics excluded."
+        },
+        {
+          "source_id": "dr-s15",
+          "claim_scope": "parliamentary_opposition_context",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/14"
+          },
+          "catalogue_source_id": "b19-dr-s15",
+          "role": "context_or_hold_evidence",
+          "locator": "What is a shadow minister? section.",
+          "limits": "General context only; not a specialist title-tier or establishment inventory."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": {
+        "template_id": "shadow_minister",
+        "only_this_description": true,
+        "identity_outcome": null,
+        "alias_approved": false,
+        "frozen_variant_observations_unchanged": true
+      }
+    },
+    {
+      "decision_id": "R10",
+      "decision": "retain_hold",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": null,
+      "catalogue_record_created": false,
+      "title": "Shadow Assistant Treasurer",
+      "title_kind": "exact_published_label",
+      "origin_id": "b17-st-035",
+      "origin_ref": {
+        "file": "../population-batch-17.2026-10-07/shadow-research.json",
+        "sha256": "fc45151ddcc80282cbea75bced94364a44ebbbf7fe2a5c92ac7544a03a193f3a",
+        "pointer": "/table_occurrences/34"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/9"
+      },
+      "body_id": "gpb-0269",
+      "role_type_id": null,
+      "accepted_scope": null,
+      "justification": "The title's existence is clear, but the Directory's mixed category and temporally inconsistent index/detail cannot resolve eligibility for the narrow shadow_minister template.",
+      "remaining_limits": "Do not infer tier from the Assistant substring or Directory breadcrumb alone. Next step is a separately reviewed conventional-specialist-title rule or an explicit tier statement.",
+      "evidence": [
+        {
+          "source_id": "dr-s14",
+          "claim_scope": "exact_published_label",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/13"
+          },
+          "catalogue_source_id": "b19-dr-s14",
+          "role": "context_or_hold_evidence",
+          "locator": "Defence and childcare substantive paragraphs; table occurrences b17-st-035,058,059,081 in frozen reconciliation.",
+          "limits": "Mutable HTML seen in October, not an authenticated unchanged February snapshot. All six historical variant groups remain unchanged."
+        },
+        {
+          "source_id": "dr-s13",
+          "claim_scope": "later_label_corroboration",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/12"
+          },
+          "catalogue_source_id": null,
+          "role": "context_or_hold_evidence",
+          "locator": "Substantive paragraph moving from mining and Northern Australia to Treasury and financial responsibilities.",
+          "limits": "Existence corroboration, not specialist tier classification or authority to change the frozen February record."
+        },
+        {
+          "source_id": "dr-s11",
+          "claim_scope": "mixed_directory_category",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/10"
+          },
+          "catalogue_source_id": null,
+          "role": "context_or_hold_evidence",
+          "locator": "Key People heading: Assistant Treasurer entry; surrounding secretary and scrutiny-of-waste entries.",
+          "limits": "Directory placement is classification evidence to weigh, not a clean project taxonomy or conclusive title-tier rule."
+        },
+        {
+          "source_id": "dr-s12",
+          "claim_scope": "older_detail_observation",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/11"
+          },
+          "catalogue_source_id": null,
+          "role": "context_or_hold_evidence",
+          "locator": "Breadcrumb, exact main heading and Last updated field.",
+          "limits": "Index and detail observations are temporally inconsistent in person content; no person values retained and no current tier or tenure conclusion."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": null
+    },
+    {
+      "decision_id": "R11",
+      "decision": "retain_hold",
+      "decision_applied": true,
+      "approved_by": "user",
+      "approved_on": "2026-10-08",
+      "new_position_id": null,
+      "catalogue_record_created": false,
+      "title": "Secretary role associated with the Economics References Committee",
+      "title_kind": "research_category",
+      "origin_id": "au_senate_economics_references_committee",
+      "origin_ref": {
+        "file": "../population-batch-16.2026-10-07/research-committees.json",
+        "sha256": "da44d6a6007290a3639b8441e95692f643ebf7cd73e7598170fbfc9236d0070f",
+        "pointer": "/selections/1"
+      },
+      "recommendation_ref": {
+        "file": "../deferred-role-review.2026-10-07/recommendations.json",
+        "sha256": "c49c6554bb5cb6c4b1b7c7defcbfa5c9067234ae9268fcd662d47bcaa3e241f9",
+        "pointer": "/proposals/10"
+      },
+      "body_id": "gpb-0267",
+      "role_type_id": "parliament_committee_secretary",
+      "accepted_scope": null,
+      "justification": "The older report proves historical use of a Secretary label, but current pages retain shared committee contact wording. A recent References report was located; its front matter was not verified.",
+      "remaining_limits": "Keep the selected category deferred until an explicit recent role label and the shared-secretariat allocation are checked. No nonexistence, current staffing, dedicated post, cross-term identity or separate staff count inferred.",
+      "evidence": [
+        {
+          "source_id": "dr-s16",
+          "claim_scope": "shared_contact_context_only",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/15"
+          },
+          "catalogue_source_id": null,
+          "role": "context_or_hold_evidence",
+          "locator": "References and Legislation subsections; Committee Secretariat contact block.",
+          "limits": "No inference of absence. Paired committee support does not establish one or multiple dedicated secretary posts."
+        },
+        {
+          "source_id": "dr-s17",
+          "claim_scope": "shared_contact_context_only",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/16"
+          },
+          "catalogue_source_id": null,
+          "role": "context_or_hold_evidence",
+          "locator": "Committee identity and Committee Secretariat contact block.",
+          "limits": "Inquiry date is not a role establishment or staffing date; only context/contact-block structure adopted."
+        },
+        {
+          "source_id": "dr-s18",
+          "claim_scope": "historical_secretary_label_only",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/17"
+          },
+          "catalogue_source_id": null,
+          "role": "context_or_hold_evidence",
+          "locator": "Committee heading; membership contextual date 6 December 2018; Secretariat section, Secretary label.",
+          "limits": "Report publication date not established in this read. Historical evidence is not a present staffing inventory, dedicated-post allocation or cross-term continuity decision. Names and contact details excluded."
+        },
+        {
+          "source_id": "dr-s19",
+          "claim_scope": "recent_report_discovery_only",
+          "origin_ref": {
+            "file": "../deferred-role-review.2026-10-07/sources.json",
+            "sha256": "6b97d9e990022e2baf892876a27fa5f0c73a6222da6578aaf5e4f13098e5aaf9",
+            "pointer": "/observations/18"
+          },
+          "catalogue_source_id": null,
+          "role": "context_or_hold_evidence",
+          "locator": "Author and Committee fields; Senate tabling date; Parliament number.",
+          "limits": "Discovery metadata only. A download action was attempted, but a usable PDF/front-matter read was not verified. This source cannot establish a Secretary role."
+        }
+      ],
+      "record_guards": {
+        "identity_status": "provisional",
+        "current_status": "not_assessed",
+        "vacancy_status": "not_assessed",
+        "valid_from": null,
+        "valid_to": null,
+        "capacity": null,
+        "holder": null,
+        "canonical_entity_id": null,
+        "aliases_approved": [],
+        "identity_cases_approved": 0
+      },
+      "variant_deferral_exception": null
+    }
+  ],
+  "template_admissions": [
+    {
+      "template_id": "executive_council_vice_president",
+      "approved_under": [
+        "R1"
+      ],
+      "scope": "analytical_template_only"
+    },
+    {
+      "template_id": "deputy_house_leader",
+      "approved_under": [
+        "R4",
+        "R6"
+      ],
+      "scope": "analytical_template_only"
+    }
+  ],
+  "context_admission": {
+    "proposed_id": "proposed_federal_executive_council",
+    "body_id": "gpb-0270",
+    "approved_under": [
+      "R1"
+    ],
+    "limits": "Not Cabinet, the Prime Minister and Cabinet portfolio, a department, the Governor-General or a certified legal identity."
+  },
+  "continuing_holds": [
+    "R10",
+    "R11"
+  ],
+  "aliases_approved": [],
+  "identity_cases_decided": 0,
+  "authority_edges_added": 0,
+  "new_source_reads_claimed": 0,
+  "historical_ledgers_unchanged": true,
+  "supersession_scope": "Only the nine identified admission dispositions are superseded. Historical recommendations, observations, variant groups and all other P1–P9 decisions remain unchanged."
+}

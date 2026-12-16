@@ -1,0 +1,277 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:greenpower.gov.au \"11.1\" \"11.2\" \"1 July 2025\"",
+    "site:greenpower.gov.au \"Program Rules\" \"11.1\"",
+    "site:greenpower.gov.au \"11.2\" \"June\" \"2025\" rules",
+    "site:greenpower.gov.au \"11.2\" \"from 1 July 2025\"",
+    "site:greenpower.gov.au \"11.2\" \"published\" \"2025\"",
+    "site:greenpower.gov.au \"June 2025\" \"rules\" -\"Annual Compliance\""
+  ],
+  "query_calls": 3,
+  "unique_network_tool_calls": 7,
+  "guarded_source_operations": 14,
+  "source_open_or_click_operations": 10,
+  "find_operations": 4,
+  "exact_destination_preflighted_operations": 11,
+  "publisher_identity_link_preflighted_operations": 3,
+  "unique_original_targets": 7,
+  "readable_primary_publications": 7,
+  "selected_substantive_text_publications": 6,
+  "metadata_only_publications": 1,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "new_technical_failures": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "new_unavailable_visual_requests": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_registry_or_workpapers_accessed": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/greenpower-accreditation-surrender-audit-boundaries.2026-11-04/next-step.json",
+      "sha256": "696484904e5f6863ee200293e76df528089d2a2cdfdac84dcd4ac46aad06a9e1"
+    },
+    "stops_checked": 118,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://www.greenpower.gov.au/news-and-events/news/greenpower-has-updated-its-program-rules-april-2024",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:33:23.834667+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original public HTML selected text",
+        "outcome": "Original page readable. Current archive index and dated2024publication account,not immutable historical capture."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/greenpower-renewable-electricity-program-rules",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:33:23.834831+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original public HTML selected text",
+        "outcome": "Original page readable. Current archive index and dated2024publication account,not immutable historical capture."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/documents/greenpower-program-rules-v111-archived",
+        "action": "Official publisher archive-link identity preflight",
+        "publisher_page": "https://www.greenpower.gov.au/greenpower-renewable-electricity-program-rules",
+        "link_id": 25,
+        "expected_label": "Archived V11.1 of the National GreenPower Accreditation Renewable Electricity Rules",
+        "expected_identity": "Original GreenPower11.1rule archive,not a recovery of any failed source",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T15:34:00.192556+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Official11.1archive HTML metadata page resolved,not yet PDF body."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2025-06/GreenPower%20Renewable%20Electricity%20Program%20Rules%20v11.2.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:34:00.240815+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original v11.2 PDF selected text",
+        "outcome": "Original45pagePDF cover and selected text readable;previoussource remains reference-only."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/documents/greenpower-program-rules-v111-archived",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:34:18.771532+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Selected archive HTML metadata",
+        "outcome": "Archive11.1label,Published1Jan2019,Lastupdated29Apr2024 and original download link read;metadata not commencement."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2024-04/GreenPower%20Program%20Rules%20v11.1.pdf",
+        "action": "Official publisher original-PDF identity preflight",
+        "publisher_page": "https://www.greenpower.gov.au/documents/greenpower-program-rules-v111-archived",
+        "link_id": 22,
+        "expected_label": "GreenPower Program Rules v11.1",
+        "expected_identity": "Original archived11.1rules PDF;no stopped rule resource or denied-source recovery",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T15:34:47.889450+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Original v11.1 PDF resolved,42pages;cover/body selected reads next."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/news-and-events/news/greenpower-program-rules-version-113-whats-changed-and-why",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:34:47.935194+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original v11.3 dated publisher explanation",
+        "outcome": "15Apr2026publisher account of v11.3 publication and reversal of planned ACTrestriction readable;not originalv11.3rulebody."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2024-10/Draft-for-Consultation-GreenPower-Program-Rules-v12.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:34:47.935357+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original draft v12 selected cover/proposal text",
+        "outcome": "51pagePDF explicitly DRAFT Version12ForPublicConsultation,October2024;not adopted finalrules."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2024-04/GreenPower%20Program%20Rules%20v11.1.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:35:22.803674+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Original11.1cover selected text",
+        "outcome": "Selected original text readable. Draftsplit remains proposal;final11.2section6.2does not contain that block."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2024-04/GreenPower%20Program%20Rules%20v11.1.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:35:22.803852+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find11.1own-use rule",
+        "outcome": "Selected original text readable. Draftsplit remains proposal;final11.2section6.2does not contain that block."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2024-10/Draft-for-Consultation-GreenPower-Program-Rules-v12.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:35:22.803918+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Finddraft2025split",
+        "outcome": "Selected original text readable. Draftsplit remains proposal;final11.2section6.2does not contain that block."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2025-06/GreenPower%20Renewable%20Electricity%20Program%20Rules%20v11.2.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:35:22.803984+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Findfinal11.2annual reporting",
+        "outcome": "Selected original text readable. Draftsplit remains proposal;final11.2section6.2does not contain that block."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2025-06/GreenPower%20Renewable%20Electricity%20Program%20Rules%20v11.2.pdf",
+        "action": "Official publisher archived11.2metadata identity preflight",
+        "publisher_page": "https://www.greenpower.gov.au/greenpower-renewable-electricity-program-rules",
+        "link_id": 24,
+        "expected_label": "Archived V11.2 of the National GreenPower Accreditation Renewable Electricity Rules",
+        "expected_identity": "Official archived11.2metadata;no stopped-source recovery",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T15:35:51.906343+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Archive11.2link resolves directly to the same previously readable45pagefinalPDF,not a separate metadata page. No extra historical publication/commencement metadata obtained."
+      },
+      {
+        "url": "https://www.greenpower.gov.au/sites/default/files/2025-06/GreenPower%20Renewable%20Electricity%20Program%20Rules%20v11.2.pdf",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:35:51.956463+00:00",
+        "stops_checked": 118,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Findfinal11.2own-use rule",
+        "outcome": "Section3.12bodyreadable;selected requirement corresponds to11.1section3.10,with guideline reference clarified. No complete semantic identity or retrospective continuity claimed."
+      }
+    ]
+  },
+  "coverage": "Six official-domain discovery queries/three calls. Seven unique original resources: four HTML pages and three PDFs. Fourteen guarded operations include10opens/clicks and4finds;7unique network tool calls because search/open/find batches overlap. Three archive-link identities preflighted before click, then exact resolved URLs checked. v11.2 archive link resolved directly to same readable final PDF, not separate date metadata. Selected clauses only; no complete version inventory/redline, signed adoption/provider notices or registry audit.",
+  "not_opened": [
+    "Search-only2024/2025audit snippets not reread or promoted beyond frozen predecessor evidence. Other-year audits and consultation slides not accepted as final applicability records.",
+    "Originalv11.3PDF,underlying consultation submissions,adoption minutes,private provider agreements,notification emails and actual registry/implementation records not accessed. No screenshot or stopped-source recovery."
+  ],
+  "result": "Original11.1identity and selected own-use correspondence verified. Draft2025half-year schedule is not verified final11.2transition; specificRPPproposal not adopted per publisher. LaterACTrestriction reversal recorded as attributed2026publisher account. Exact general final transition remains qualified. No source failures/newstops or visual requests."
+}

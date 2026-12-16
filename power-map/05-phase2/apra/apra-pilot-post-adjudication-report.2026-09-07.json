@@ -1,0 +1,60 @@
+{
+  "coverage": {
+    "all_licensees": 53,
+    "all_mysuper_products": 50,
+    "all_rses": 646,
+    "excluded_rses": 609,
+    "selected_rses": 37,
+    "selected_trustees": 35
+  },
+  "generated_at": "2026-09-12T16:16:18Z",
+  "identity_checks": {
+    "alias_candidate_count": 0,
+    "alias_candidates": [],
+    "alias_rule": "Only exact normalized-name collisions with existing canonical names or aliases are surfaced; names never auto-resolve identity.",
+    "duplicate_group_count": 0,
+    "duplicate_groups": {
+      "abn": [],
+      "apra_rse_registration": [],
+      "normalized_name": []
+    }
+  },
+  "ingest": {
+    "adapter_name": "apra_rse_register",
+    "adapter_version": "0.2.0",
+    "canonical_entities_created_from_run": 37,
+    "current_resolution_counts": {
+      "created": 37
+    },
+    "declared_counts": {
+      "created": 0,
+      "error": 0,
+      "matched": 0,
+      "parsed": 37,
+      "rejected": 0,
+      "unmatched": 37
+    },
+    "ingest_run_id": "run-61632444d0825fb699dff40012f99d55",
+    "open_review_items": 0,
+    "status": "completed"
+  },
+  "interpretation": {
+    "note": "Ingest stages source candidates and never creates canonical entities without a recorded review decision.",
+    "status": "resolved"
+  },
+  "report_id": "apra-pilot-identity-review-2026-09-07",
+  "report_version": "0.1.0",
+  "scope_id": "apra-mysuper-rses-2026-09-07",
+  "scope_rule": "Select each RSE whose registration number appears in the MySuper Products worksheet.",
+  "source_evidence": {
+    "register_page_url": "https://www.apra.gov.au/registers/list-superannuation-institutions",
+    "rse_snapshot_id": "snap-8b48cf27da1e0255f944cf139cb77b2b",
+    "rse_snapshot_sha256": "8b48cf27da1e0255f944cf139cb77b2b03edfd5bccf348250008961a0a658417",
+    "rse_snapshot_storage_path": "raw/src-apra-super-register/2026/09/8b/8b48cf27da1e0255f944cf139cb77b2b03edfd5bccf348250008961a0a658417.zip",
+    "workbook_sha256": "f6370e6781be9b8d1e9c31feb77d0aaf31af2f28242f7efa06ae5067609e5740",
+    "workbook_snapshot_id": "snap-f6370e6781be9b8d1e9c31feb77d0aaf",
+    "workbook_storage_path": "raw/src-apra-super-register/2026/09/f6/f6370e6781be9b8d1e9c31feb77d0aaf31af2f28242f7efa06ae5067609e5740.xlsx",
+    "workbook_url": "https://www.apra.gov.au/system/files/2026-09/List%20of%20RSES%20and%20RSE%20Licensees%20and%20MySuper%20Authorised%20products%207%20September%202026.xlsx"
+  },
+  "unmatched_records": []
+}

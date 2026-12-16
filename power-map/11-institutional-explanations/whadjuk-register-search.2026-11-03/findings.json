@@ -1,0 +1,74 @@
+{
+  "rows": [
+    {
+      "id": "WR-F1",
+      "assertion_type": "observed_register_record",
+      "statement": "The official live search returned one Whadjuk result, WI2017/015, an Area Agreement. Its detail page displays a registration date of 16 October 2018.",
+      "source_ids": [
+        "register-search",
+        "register-detail"
+      ],
+      "anchor_ids": [
+        "register-result",
+        "register-detail-fields"
+      ],
+      "qualification": "File number verified as displayed agreement reference only; no canonical ID allocation, current legal-status adjudication or performance inference. Browser fields have no saved raw source bytes."
+    },
+    {
+      "id": "WR-F2",
+      "assertion_type": "unresolved_source_discrepancy",
+      "statement": "The displayed register date, 16 October 2018, differs from WA\u2019s account of registration on 17 October 2018.",
+      "source_ids": [
+        "register-detail",
+        "ilua-overview"
+      ],
+      "anchor_ids": [
+        "register-detail-fields",
+        "WA-registration"
+      ],
+      "qualification": "Preserve both with attribution. No explanation such as time-zone conversion, data migration or legal correction has been established; blocked extract prevents comparison."
+    },
+    {
+      "id": "WR-F3",
+      "assertion_type": "bounded_negative_observation",
+      "statement": "No public novation entry or notice was visible on the inspected detail page. Its party display did not include Whadjuk Aboriginal Corporation; the linked extract could not be read.",
+      "source_ids": [
+        "register-detail"
+      ],
+      "anchor_ids": [
+        "register-detail-fields"
+      ],
+      "qualification": "This is not proof that no amendment/novation exists, that notification was omitted or that the corporation is not a legal party. Only one live detail display was inspected; historical and document coverage is incomplete."
+    },
+    {
+      "id": "WR-F4",
+      "assertion_type": "attributed_notice_chronology",
+      "statement": "WA\u2019s notice dated 9 December 2022 reports a meeting to sign six deeds on 6 December and maps Whadjuk Aboriginal Corporation to Whadjuk. Its 13 December notice reports the corporations became parties on 9 December.",
+      "source_ids": [
+        "news"
+      ],
+      "anchor_ids": [
+        "WA-signing-notice",
+        "WA-party-transition"
+      ],
+      "qualification": "Signing meeting, publication and reported party-transition dates are different events. No executed Whadjuk deed, exact contractual effective-date clause, register amendment, all conditions or performance independently verified."
+    },
+    {
+      "id": "WR-F5",
+      "assertion_type": "procedural_context",
+      "statement": "NNTT\u2019s current guidance describes agreed updates identifying a party after assignment or transfer, with written requests to the Registrar.",
+      "source_ids": [
+        "amendment-guidance"
+      ],
+      "anchor_ids": [
+        "amendment-guidance"
+      ],
+      "qualification": "General current administrative guidance, not independently verified historical legislation or evidence that an amendment was requested, required or completed in this case."
+    }
+  ],
+  "executed_deed_verified": false,
+  "register_extract_read": false,
+  "absence_of_novation_or_amendment_proven": false,
+  "performance_or_compliance_verified": false,
+  "registration_date_conflict_resolved": false
+}

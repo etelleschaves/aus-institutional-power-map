@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "id": "AV-S1",
+      "title": "APRA historical MySuper register, 30 August 2021, retained workbook",
+      "format": "xlsx",
+      "evidence_mode": "existing_local_primary_source",
+      "local_path": "power-map/system/data/raw/src-apra-mysuper-register-2021/2026/09/dd/ddc017281d1785fd2ff3dded6383aae621db1bab83afa03f90c94ba1b619de48.xlsx",
+      "sha256": "ddc017281d1785fd2ff3dded6383aae621db1bab83afa03f90c94ba1b619de48",
+      "bytes": 169421,
+      "historical_as_of": "2021-08-30",
+      "inspected_on": "2026-11-03",
+      "original_retrieval_time_reestablished": false,
+      "source_origin": "Existing archived source identified by earlier continuity record and matching expected SHA256; no new retrieval or archive created."
+    },
+    {
+      "id": "AV-S2",
+      "title": "ART 2024 Consolidated Annual Financial Report",
+      "url": "https://cdne.australianretirementtrust.com.au/media/project/art/publicweb/pdfs/annual-reports/art-consolidated-annual-financial-report-2024.pdf",
+      "final_url": "https://cdne.australianretirementtrust.com.au/media/project/art/publicweb/pdfs/annual-reports/art-consolidated-annual-financial-report-2024.pdf",
+      "format": "pdf",
+      "evidence_mode": "temporary_bytes_and_derived_text",
+      "local_path": "/tmp/maw-avsuper-20261103/financial-2024.pdf",
+      "sha256": "706991b744e49b8986ae39617d38a194d038c8d818f04cac9ae1a327e165851f",
+      "bytes": 1549684,
+      "text_path": "/tmp/maw-avsuper-20261103/financial-2024.txt",
+      "text_sha256": "d9321788f17f03eb0d6557031168b3fbc93a9e01c7e3cc57b24c1c9646011f31",
+      "pdf_pages": 105,
+      "response_completed_at": "2026-11-03T07:42:33.746536+00:00",
+      "governed_archive": false,
+      "limit": "Selected pages and table review; not full audit or independent transaction verification."
+    },
+    {
+      "id": "AV-S3",
+      "title": "ART completion announcement, dated 7 May 2024",
+      "url": "https://www.australianretirementtrust.com.au/media-releases/art-and-avsuper-successfully-complete-merger",
+      "format": "html",
+      "evidence_mode": "web_reader_reference_before_download_block",
+      "retrieved_on": "2026-11-03",
+      "local_source_bytes": null,
+      "sha256": null,
+      "governed_archive": false,
+      "limit": "Web text read before independent byte request returned a blocking page; that response is not the source content."
+    },
+    {
+      "id": "AV-S4",
+      "title": "ART annual reports index",
+      "url": "https://www.australianretirementtrust.com.au/about/annual-reports",
+      "format": "html",
+      "evidence_mode": "web_reader_reference_before_download_block",
+      "retrieved_on": "2026-11-03",
+      "local_source_bytes": null,
+      "sha256": null,
+      "governed_archive": false,
+      "limit": "2023\u201324 section links the selected consolidated financial report; later byte response was blocked, not source content."
+    }
+  ],
+  "retrieval_log": {
+    "path": "/tmp/maw-avsuper-20261103/retrieval-log.json",
+    "sha256": "97510c930d7d7eadbf7c6c0ae2465f665ab313c3f34e70a4bff016c2ed224114"
+  },
+  "limits": [
+    "HTTP200 alone did not validate HTML: two responses contained Request unsuccessful/Incapsula and are classified as blocked.",
+    "No governed new archival; existing workbook source remains unchanged.",
+    "Financial report publication date not inferred from PDF creation metadata."
+  ]
+}

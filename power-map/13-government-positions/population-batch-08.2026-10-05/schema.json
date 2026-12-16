@@ -1,0 +1,713 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:maw-aus:government-position-spine:0.1.0",
+  "title": "Government position spine — local offices-first research proposal",
+  "description": "Validates an illustrative local seed catalogue, not canonical import or national completeness. Version 0.1.0 deliberately excludes people, tenures, capacity claims, current-status claims and authority relationships.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "0.1.1"
+    },
+    "created_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "release_status": {
+      "const": "local_research_proposal"
+    },
+    "canonical_ontology_version": {
+      "const": "0.3.0"
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "position_first": {
+          "const": true
+        },
+        "holders_included": {
+          "const": false
+        },
+        "canonical_import_authorized": {
+          "const": false
+        },
+        "national_completeness_claim": {
+          "const": false
+        },
+        "source_storage": {
+          "const": "reference_only"
+        },
+        "outreach": {
+          "const": "prohibited"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "position_first",
+        "holders_included",
+        "canonical_import_authorized",
+        "national_completeness_claim",
+        "source_storage",
+        "outreach",
+        "description"
+      ]
+    },
+    "protected_files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "required": [
+          "path",
+          "sha256"
+        ]
+      },
+      "minItems": 5,
+      "uniqueItems": true
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "crown",
+          "legislature",
+          "political_executive",
+          "public_administration",
+          "courts",
+          "tribunals",
+          "oversight",
+          "boards",
+          "defence_security",
+          "diplomacy",
+          "service_delivery",
+          "local_government"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "families": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "domain": {
+            "enum": [
+              "crown",
+              "legislature",
+              "political_executive",
+              "public_administration",
+              "courts",
+              "tribunals",
+              "oversight",
+              "boards",
+              "defence_security",
+              "diplomacy",
+              "service_delivery",
+              "local_government"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "limits": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "domain",
+          "source_ids",
+          "limits"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "role_types": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "family_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "const": "analytical_template"
+          },
+          "existence_rule": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "family_id",
+          "status",
+          "existence_rule"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "jurisdictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "level": {
+            "enum": [
+              "commonwealth",
+              "state",
+              "territory",
+              "local",
+              "external_territory",
+              "country"
+            ]
+          },
+          "parent_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "parent_relation": {
+            "enum": [
+              "scope_containment_not_authority",
+              null
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "level",
+          "parent_id",
+          "notes",
+          "source_ids",
+          "parent_relation"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "bodies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^gpb-[0-9]{4,}$"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "jurisdiction_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "context_kind": {
+            "enum": [
+              "institutional_context",
+              "arrangement"
+            ]
+          },
+          "canonical_entity_id": {
+            "type": "null"
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "identity_status": {
+            "const": "provisional"
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "jurisdiction_id",
+          "context_kind",
+          "canonical_entity_id",
+          "source_ids",
+          "identity_status"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "publisher": {
+            "type": "string",
+            "minLength": 1
+          },
+          "accessed_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "access_state": {
+            "enum": [
+              "html_read",
+              "discovery_only",
+              "unavailable",
+              "pdf_read"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limits": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "url",
+          "title",
+          "publisher",
+          "accessed_on",
+          "access_state",
+          "locator",
+          "scope",
+          "limits"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "positions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^gpo-[0-9]{4,}$"
+          },
+          "key": {
+            "type": "string",
+            "pattern": "^[a-z0-9_-]+$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "record_kind": {
+            "enum": [
+              "identifiable_position",
+              "position_pool"
+            ]
+          },
+          "position_form": {
+            "enum": [
+              "office",
+              "organisational_job",
+              "aggregate"
+            ]
+          },
+          "body_id": {
+            "type": "string",
+            "pattern": "^gpb-[0-9]{4,}$"
+          },
+          "jurisdiction_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "government_level": {
+            "enum": [
+              "commonwealth",
+              "state",
+              "territory",
+              "local",
+              "external_territory"
+            ]
+          },
+          "role_type_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "function_facets": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "constitutional",
+                "parliamentary",
+                "political_executive",
+                "administration",
+                "judicial",
+                "court_administration",
+                "tribunal",
+                "oversight",
+                "defence",
+                "local_government",
+                "diplomatic",
+                "advisory",
+                "service_delivery",
+                "unknown"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "classification_status": {
+            "const": "analyst_proposed"
+          },
+          "identity_status": {
+            "const": "provisional"
+          },
+          "canonical_entity_id": {
+            "type": "null"
+          },
+          "existence_basis": {
+            "enum": [
+              "public_source_description",
+              "conditional_description"
+            ]
+          },
+          "current_status": {
+            "const": "not_assessed"
+          },
+          "vacancy_status": {
+            "const": "not_assessed"
+          },
+          "observed_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "valid_from": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "valid_to": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "capacity": {
+            "type": "null"
+          },
+          "pool_boundary": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "claim_scope": {
+                  "const": "existence_and_label_only"
+                }
+              },
+              "required": [
+                "source_id",
+                "locator",
+                "claim_scope"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1
+          },
+          "review_status": {
+            "const": "unreviewed"
+          }
+        },
+        "required": [
+          "id",
+          "key",
+          "title",
+          "record_kind",
+          "position_form",
+          "body_id",
+          "jurisdiction_id",
+          "government_level",
+          "role_type_ids",
+          "function_facets",
+          "classification_status",
+          "identity_status",
+          "canonical_entity_id",
+          "existence_basis",
+          "current_status",
+          "vacancy_status",
+          "observed_on",
+          "valid_from",
+          "valid_to",
+          "capacity",
+          "pool_boundary",
+          "evidence",
+          "limitations",
+          "review_status"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "record_kind": {
+                  "const": "position_pool"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "position_form": {
+                  "const": "aggregate"
+                },
+                "pool_boundary": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "position_form": {
+                  "enum": [
+                    "office",
+                    "organisational_job"
+                  ]
+                },
+                "pool_boundary": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "coverage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "jurisdiction_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "domain": {
+            "enum": [
+              "crown",
+              "legislature",
+              "political_executive",
+              "public_administration",
+              "courts",
+              "tribunals",
+              "oversight",
+              "boards",
+              "defence_security",
+              "diplomacy",
+              "service_delivery",
+              "local_government"
+            ]
+          },
+          "status": {
+            "enum": [
+              "sampled",
+              "route_only",
+              "not_surveyed"
+            ]
+          },
+          "record_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "denominator": {
+            "type": "null"
+          },
+          "completion_percentage": {
+            "type": "null"
+          },
+          "next_action": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "jurisdiction_id",
+          "domain",
+          "status",
+          "record_ids",
+          "source_ids",
+          "denominator",
+          "completion_percentage",
+          "next_action"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "created_on",
+    "release_status",
+    "canonical_ontology_version",
+    "scope",
+    "protected_files",
+    "domains",
+    "families",
+    "role_types",
+    "jurisdictions",
+    "bodies",
+    "sources",
+    "positions",
+    "coverage"
+  ]
+}

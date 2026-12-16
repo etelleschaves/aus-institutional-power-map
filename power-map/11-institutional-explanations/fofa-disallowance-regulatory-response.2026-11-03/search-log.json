@@ -1,0 +1,106 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "q": "Corporations Amendment Streamlining Future of Financial Advice Regulation 2014 disallowed 19 November 2014",
+      "domains": [
+        "legislation.gov.au"
+      ],
+      "result": "Unrelated/current Act and AustraliaPost result; not relied upon"
+    },
+    {
+      "q": "\"Streamlining Future of Financial Advice\" \"2014\"",
+      "domains": [
+        "legislation.gov.au"
+      ],
+      "result": "No operative original text established"
+    },
+    {
+      "q": "\"Future of Financial Advice\" \"disallowed\" \"2014\"",
+      "domains": [
+        "aph.gov.au",
+        "asic.gov.au"
+      ],
+      "result": "ASIC sources accessible; APH domain robots block returned; no further APH requests"
+    },
+    {
+      "q": "\"Corporations Amendment (Streamlining Future of Financial Advice) Regulation 2014\" \"F2014\"",
+      "result": "Treasury and other discovery results"
+    },
+    {
+      "q": "\"Corporations Amendment (Revising Future of Financial Advice) Regulation 2014\" \"F2014\"",
+      "result": "Treasury, ASIC and ATO lead; non-primary results not relied upon"
+    }
+  ],
+  "coverage": "Read two ASIC pages and Treasury account; followed Treasury original instrument links for identification; read only Revising Register metadata. No parliamentary page/vote or substantive instrument text obtained. No licensee case or enforcement-outcome search.",
+  "access_stops": [
+    {
+      "target": "aph.gov.au",
+      "action": "Domain-filtered parliamentary discovery query",
+      "outcome": "Blocked by robots.txt, non-retryable domain error; no specific target URL supplied by tool",
+      "classification": "robots_restriction",
+      "afterward": "No further APH request, browser, mirror or alternate endpoint"
+    },
+    {
+      "target": "https://www.ato.gov.au/law/view/pdf/reg/r20140208.pdf",
+      "action": "Open official ATO discovery PDF",
+      "outcome": "HTTP403 Forbidden",
+      "classification": "access_denial",
+      "afterward": "Stopped; no retry or alternative ATO route. No substantive replacement copy read."
+    },
+    {
+      "target": "https://www.comlaw.gov.au/Details/F2014L00891",
+      "redirect_target": "https://www.legislation.gov.au/Details/F2014L00891",
+      "action": "Follow Treasury link to original Streamlining Regulation",
+      "outcome": "500 redirect target inaccessible via web tool, marked non-retryable; no operative text",
+      "classification": "tool_redirect_failure",
+      "afterward": "Not retried through direct modern path or browser"
+    }
+  ],
+  "independent_Register_metadata": "Treasury’s separate Revising Regulation link redirected successfully to F2014L01707 metadata; no document-body request or ATO-denied PDF content accessed.",
+  "download_attempts": [
+    {
+      "url": "https://www.asic.gov.au/regulatory-resources/financial-services/regulatory-reforms/future-of-financial-advice-fofa-reforms",
+      "started_at": "2026-11-03T12:07:04.768001+00:00",
+      "status": 200,
+      "final_url": "https://www.asic.gov.au/regulatory-resources/financial-services/regulatory-reforms/future-of-financial-advice-fofa-reforms",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-fofa-response-20261103/asic-overview.html",
+      "bytes": 81839,
+      "sha256": "53f1850d52e6a767242febfd62fff4d5ff36a3d7fb91ff3ae96e4a2d8038b33d",
+      "completed_at": "2026-11-03T12:07:06.759740+00:00"
+    },
+    {
+      "url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2014-releases/14-307mr-disallowance-of-fofa-regulations",
+      "started_at": "2026-11-03T12:07:04.768258+00:00",
+      "status": 200,
+      "final_url": "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2014-releases/14-307mr-disallowance-of-fofa-regulations",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-fofa-response-20261103/asic-release.html",
+      "bytes": 15308,
+      "sha256": "6fa55dc17af4e61ee47a6d2d9950a57906d2655dd52e7b78f313fd3599cc7aa3",
+      "completed_at": "2026-11-03T12:07:06.522373+00:00"
+    },
+    {
+      "url": "https://treasury.gov.au/future-financial-advice",
+      "started_at": "2026-11-03T12:07:04.768411+00:00",
+      "status": 200,
+      "final_url": "https://treasury.gov.au/future-financial-advice",
+      "content_type": "text/html; charset=UTF-8",
+      "path": "/tmp/maw-fofa-response-20261103/treasury.html",
+      "bytes": 23571,
+      "sha256": "460fc6ae241bbbca8bc1071343daf5aecfb65a40255fc5d8321bb1cd0d83317d",
+      "completed_at": "2026-11-03T12:07:06.525976+00:00"
+    }
+  ],
+  "successful_captures": 3,
+  "failed_captures": 0,
+  "new_access_denials": 2,
+  "tool_redirect_failures": 1,
+  "failed_downloads_retried": false,
+  "denied_targets_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "inherited_scope": "The earlier JAG APH robots gap remains. This distinct parliamentary discovery query returned a domain-level stop; no attempt was made to evade that restriction."
+}

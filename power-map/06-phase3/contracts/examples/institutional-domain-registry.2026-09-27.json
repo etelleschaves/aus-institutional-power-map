@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "0.1.0",
+  "snapshotDate": "2026-09-27",
+  "registryStatus": "approved",
+  "domains": [
+    {
+      "id": "reform",
+      "name": "2026 reform positions",
+      "shortName": "Reform positions",
+      "route": "/",
+      "status": "approved",
+      "mechanism": "Declared policy position",
+      "question": "Who wants the superannuation performance test changed—and how?",
+      "population": "Reviewed public submissions mapped to four approved reform components.",
+      "snapshotDate": "2026-09-17",
+      "entityRoles": [
+        "Super funds",
+        "industry peaks",
+        "professional bodies",
+        "consumer advocates",
+        "research institutes"
+      ],
+      "recordTypes": [
+        "submission event",
+        "claim",
+        "claim evidence"
+      ],
+      "filters": [
+        "actor",
+        "actor type",
+        "stance",
+        "claim kind",
+        "confidence"
+      ],
+      "metrics": [
+        { "value": "14", "label": "actors" },
+        { "value": "51", "label": "claims" },
+        { "value": "4", "label": "reform components" },
+        { "value": "57", "label": "evidence anchors" }
+      ],
+      "interpretationBoundary": "A declared position is evidence of what an actor said, not proof of influence, coordination or eventual policy effect."
+    },
+    {
+      "id": "procurement",
+      "name": "Commonwealth procurement landscape",
+      "shortName": "Procurement",
+      "route": "/procurement",
+      "status": "approved",
+      "mechanism": "Reported contractual relationship",
+      "question": "Who contracts with whom under one national advisory panel?",
+      "population": "FY2025–26 AusTender notices linked to standing offer SON3751667.",
+      "snapshotDate": "2026-09-26",
+      "entityRoles": [
+        "Commonwealth agencies",
+        "suppliers"
+      ],
+      "recordTypes": [
+        "contract-award event",
+        "PROCURES_FROM relationship",
+        "record evidence"
+      ],
+      "filters": [
+        "agency",
+        "supplier",
+        "category",
+        "start date",
+        "active date",
+        "reported value"
+      ],
+      "metrics": [
+        { "value": "1,023", "label": "notices" },
+        { "value": "1,019", "label": "relationships" },
+        { "value": "103", "label": "agencies" },
+        { "value": "217", "label": "suppliers" }
+      ],
+      "interpretationBoundary": "A reported contract is not evidence of expenditure, performance, lobbying, policy influence or capture."
+    }
+  ],
+  "architectureLayers": [
+    { "key": "01", "name": "Source", "description": "Archived, hashed public evidence with locators." },
+    { "key": "02", "name": "Identity", "description": "Reviewed canonical entities, aliases and external identifiers." },
+    { "key": "03", "name": "Activity", "description": "Typed events and relationships with dates and roles." },
+    { "key": "04", "name": "Assertion", "description": "Claims or descriptive metrics with explicit semantics." },
+    { "key": "05", "name": "Evidence", "description": "Record-level provenance and review status." },
+    { "key": "06", "name": "Application", "description": "Versioned read models for bounded research questions." }
+  ],
+  "extensionRequirements": [
+    "A source-defined population and explicit exclusion ledger",
+    "Canonical identity rules and human review gates",
+    "Typed events, relationships or claims with interpretation limits",
+    "Record-level evidence coverage and visible missingness",
+    "A versioned read model with deterministic reconciliation checks",
+    "A domain application that consumes the read model without direct database access"
+  ],
+  "controls": {
+    "crossDomainBoundary": "Cross-domain visibility does not collapse distinct institutional mechanisms into one causal story.",
+    "nextDomain": "unassigned",
+    "mcpDeployment": "paused"
+  }
+}

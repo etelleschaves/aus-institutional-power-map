@@ -1,0 +1,387 @@
+{
+  "verified_on": "2026-10-12",
+  "status": "study_verified_recommendations_pending_user_decision",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "descriptive_acceptances_applied": [],
+  "catalogue_admissions_applied": [],
+  "holds_released": [],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "study_review": {
+    "national_cabinet": "Independent assistant research and draft review passed; official paragraphs, dates, nine candidate IDs and acting-chair limitation checked.",
+    "basin_council": "Independent assistant research and draft review passed; C34/C38 passage scope, page locators, Directory discrepancy and assignment boundaries checked. Clause 8(4) wording narrowed to the merely-because condition.",
+    "cross_case": "Independent assistant consistency review passed; recommendation choices, pending statuses, eleven holds, empty links/assignments, source IDs and prototype references agree.",
+    "root": "Read primary passages and source metadata; reran Q1–Q6; verified structured consistency, original hashes, candidate identities as candidates only, and local links.",
+    "interpretive_limits": "These are assistant reviews, not independent human approval or professional legal certification."
+  },
+  "prototype_verification": {
+    "actor": "assistant_review_subagent",
+    "release_gate": {
+      "command": "power-map/system/.venv/bin/python -B power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/validate_sidecar.py",
+      "exit_code": 0,
+      "status": "passed",
+      "errors": [],
+      "scope": "Full prototype gate including frozen parent chain."
+    },
+    "tests": {
+      "command": "PYTHONDONTWRITEBYTECODE=1 power-map/system/.venv/bin/python -B -m unittest discover -s power-map/13-government-positions/joint-arrangement-prototype.2026-10-12 -p 'test_*.py'",
+      "exit_code": 0,
+      "test_count": 82,
+      "reported_seconds": 36.489,
+      "status": "passed"
+    },
+    "root_fast_data_gate": {
+      "passed": true
+    },
+    "root_query_check": [
+      {
+        "question": "Q1",
+        "unit": "role-class observation",
+        "answer": [
+          "The chair role uses this home-office eligibility expression: Prime Minister of the Commonwealth, as an office class.",
+          "Office resolution is not_reviewed; its accepted reference is None. No additional catalogue office is established by this role description.",
+          "The selected source describes the Prime Minister as chair. No separate chair office or current assignment is asserted."
+        ],
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 1,
+          "office_eligibility_descriptions": 1,
+          "selected_selection_rules": 1,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        },
+        "retained_holds": [
+          "C3",
+          "R10",
+          "R11",
+          "gpo-0648",
+          "gpo-0650",
+          "gpo-0651",
+          "gpo-0652",
+          "JI1",
+          "JI2",
+          "JI3",
+          "JI4"
+        ]
+      },
+      {
+        "question": "Q2",
+        "unit": "selected source-class fragment",
+        "answer": [
+          "The selected result contains 1 plural role-class description, not an expansion into occupied posts.",
+          "State Premiers and Territory Chief Ministers as one plural source-class description.",
+          "Participation basis: analyst_mapping_of_office_classes. Analyst mapping of paragraph 1's first-minister office classes to their home jurisdictions; not a source-enumerated government list or individual membership edges",
+          "The JI2 fragment excludes the Prime Minister text by selection, not by a legal nonmembership finding; the two fragments do not establish additive jobs."
+        ],
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 1,
+          "office_eligibility_descriptions": 1,
+          "selected_selection_rules": 1,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        },
+        "retained_holds": [
+          "C3",
+          "R10",
+          "R11",
+          "gpo-0648",
+          "gpo-0650",
+          "gpo-0651",
+          "gpo-0652",
+          "JI1",
+          "JI2",
+          "JI3",
+          "JI4"
+        ]
+      },
+      {
+        "question": "Q3",
+        "unit": "dated selection-rule description",
+        "answer": [
+          "The dated source requires governmental written appointment of a minister. A rule establishing that prerequisite does not prove any appointment occurred.",
+          "A minister of each contracting government appointed in writing under the inspected clause 8(1).",
+          "The written_government_appointment_rule has 0 qualifying assignment evidence items here. A portfolio title does not establish an appointment."
+        ],
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 1,
+          "office_eligibility_descriptions": 1,
+          "selected_selection_rules": 1,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        },
+        "retained_holds": [
+          "C3",
+          "R10",
+          "R11",
+          "gpo-0648",
+          "gpo-0650",
+          "gpo-0651",
+          "gpo-0652",
+          "JI1",
+          "JI2",
+          "JI3",
+          "JI4"
+        ]
+      },
+      {
+        "question": "Q4",
+        "unit": "overlapping role-class descriptions",
+        "answer": [
+          "The dated source assigns chairing to the Commonwealth minister appointed under clause 8. This depends on the membership appointment rule, not portfolio-title matching.",
+          "Its dependency is ja-rule-4: The dated source requires governmental written appointment of a minister. A rule establishing that prerequisite does not prove any appointment occurred.",
+          "Chairing is attached to the appointed Commonwealth minister under the dated rule; no person or current membership relation is asserted.",
+          "These overlapping role descriptions do not establish an extra independently occupied post or exclude chair membership."
+        ],
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 2,
+          "office_eligibility_descriptions": 2,
+          "selected_selection_rules": 2,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        },
+        "retained_holds": [
+          "C3",
+          "R10",
+          "R11",
+          "gpo-0648",
+          "gpo-0650",
+          "gpo-0651",
+          "gpo-0652",
+          "JI1",
+          "JI2",
+          "JI3",
+          "JI4"
+        ]
+      },
+      {
+        "question": "Q5",
+        "unit": "source-scoped arrangement",
+        "answer": [
+          "National Cabinet: sovereign jurisdiction is None; legal identity is not_assessed. Government ownership is not asserted.",
+          "Murray–Darling Basin Ministerial Council: sovereign jurisdiction is None; legal identity is not_assessed. Government ownership is not asserted.",
+          "Participation, chairing, secretariat support and web hosting do not establish ownership; AUS is not treated as an office-bearing government."
+        ],
+        "counts": {
+          "arrangement_descriptions": 2,
+          "participant_scope_assertions": 2,
+          "selected_role_capacity_descriptions": 2,
+          "office_eligibility_descriptions": 2,
+          "selected_selection_rules": 2,
+          "additional_dependency_rules": 1,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        },
+        "retained_holds": [
+          "C3",
+          "R10",
+          "R11",
+          "gpo-0648",
+          "gpo-0650",
+          "gpo-0651",
+          "gpo-0652",
+          "JI1",
+          "JI2",
+          "JI3",
+          "JI4"
+        ]
+      },
+      {
+        "question": "Q6",
+        "unit": "dated source claim",
+        "answer": [
+          "No current participation, appointment, office-validity or current-law finding is certified by this fixture.",
+          "Role current-status fields: JI1=not_assessed; JI2=not_assessed; JI3=not_assessed; JI4=not_assessed.",
+          "The source editions and date observations below retain their original meanings; observation and arrangement-event dates do not become role validity or rule effectiveness."
+        ],
+        "counts": {
+          "arrangement_descriptions": 2,
+          "participant_scope_assertions": 2,
+          "selected_role_capacity_descriptions": 4,
+          "office_eligibility_descriptions": 4,
+          "selected_selection_rules": 4,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        },
+        "retained_holds": [
+          "C3",
+          "R10",
+          "R11",
+          "gpo-0648",
+          "gpo-0650",
+          "gpo-0651",
+          "gpo-0652",
+          "JI1",
+          "JI2",
+          "JI3",
+          "JI4"
+        ]
+      }
+    ]
+  },
+  "preservation": {
+    "prior_package_files": 516,
+    "receipts": 36,
+    "immutable_receipt_references": 480,
+    "canonical_files": 5,
+    "excluded_historical_navigation_reference": [
+      {
+        "receipt": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/verification.json",
+        "reference": {
+          "path": "power-map/13-government-positions/README.md",
+          "sha256": "47faa4c9575398b6d0fadce97b7d996d6ce5956b02e52a0f5ac7b5f426e43814",
+          "bytes": 7584
+        }
+      }
+    ]
+  },
+  "navigation_before": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "de93fee8ba3f48cd537bbbfd83b4d915b9988825025a368b97f3dd3a8ae4c7ad",
+    "bytes": 18571
+  },
+  "navigation_after": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "dd995cd2c93b6c898a38a04064666fdd8eeb8ee7196baadfa997b7bd4033b5d2",
+    "bytes": 19252
+  },
+  "study_checks": {
+    "json_parse": "passed",
+    "recommendation_cases": 4,
+    "source_observations": 6,
+    "source_observation_scope": "Six distinct substantive official source URLs, with selected passages and explicit edition limits; not six archival captures.",
+    "candidate_offices": [
+      {
+        "id": "gpo-0002",
+        "title": "Prime Minister"
+      },
+      {
+        "id": "gpo-0091",
+        "title": "Premier of New South Wales"
+      },
+      {
+        "id": "gpo-0025",
+        "title": "Premier of Victoria"
+      },
+      {
+        "id": "gpo-0027",
+        "title": "Premier of Queensland"
+      },
+      {
+        "id": "gpo-0092",
+        "title": "Premier of Western Australia"
+      },
+      {
+        "id": "gpo-0093",
+        "title": "Premier of South Australia"
+      },
+      {
+        "id": "gpo-0094",
+        "title": "Premier of Tasmania"
+      },
+      {
+        "id": "gpo-0038",
+        "title": "Chief Minister of the Australian Capital Territory"
+      },
+      {
+        "id": "gpo-0095",
+        "title": "Chief Minister of the Northern Territory"
+      }
+    ],
+    "candidate_statuses": "All provisional identity and currentness not_assessed; no candidate references accepted.",
+    "base_references": "Three hashes match frozen catalogue, prototype fixture and prototype receipt.",
+    "new_package_files_hashed": 4,
+    "receipt_excluded_from_own_hashes": true,
+    "local_links": {
+      "status": "passed",
+      "count": 84,
+      "scope": "Study and area navigation Markdown local file links, including this receipt."
+    },
+    "errors": []
+  },
+  "catalogue_counts": {
+    "descriptions": 675,
+    "contexts": 279,
+    "sources": 686,
+    "coverage_cells": 480
+  },
+  "boundaries": {
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "coverage_cells": 480,
+    "new_catalogue_records": 0,
+    "accepted_identity_links": 0,
+    "actual_assignments": 0,
+    "government_membership_edges": 0,
+    "authority_edges": 0,
+    "holders_included": false,
+    "current_law_certified": false,
+    "catalogue_schema_changed": false,
+    "canonical_changed": false,
+    "database_writes": false,
+    "outreach": false,
+    "mcp_deployment": false
+  },
+  "limitations": [
+    "Fresh observations do not overwrite frozen research or the prototype.",
+    "No complete present-day legal applicability, continuous validity or actual appointment finding.",
+    "No descriptive acceptance is applied; user decision remains pending.",
+    "Only navigation changes outside the study package. No outreach or MCP deployment."
+  ],
+  "files": [
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/README.md",
+      "sha256": "983329b39cf629798e80f22ada1f045c75a14ebbb4354c9d32c655ba9183107d",
+      "bytes": 23408
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/preservation-baseline.json",
+      "sha256": "c2ef9014e44cdabd4dd3360dedd06558f8c840ffa501797a10c9a207eb884e1b",
+      "bytes": 110378
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/recommendations.json",
+      "sha256": "95217842190dccdedd6bb8ee7922182d7f2bcb146407902fe54a4262b804a721",
+      "bytes": 12634
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-case-study.2026-10-12/source-observations.json",
+      "sha256": "745ba829822e556466266a637a5a540169c825a518854b0cec4862e35106ba98",
+      "bytes": 9959
+    }
+  ]
+}

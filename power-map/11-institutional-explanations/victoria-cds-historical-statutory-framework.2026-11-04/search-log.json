@@ -1,0 +1,156 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:legislation.vic.gov.au \"Circular Economy (Waste Reduction and Recycling) Act 2021\" \"2023\"",
+    "site:legislation.vic.gov.au \"Container Deposit Scheme\" \"2022\" \"2023\""
+  ],
+  "coverage": "Two queries in one search call. Ten distinct explicit targets: two root histories, four edition pages, four PDFs. Twelve guarded page/source operations: roots each once in web and once in browser; four edition navigations and four PDF opens. Root revisits are successful metadata/link inspection, not repeated failed requests. Edition005/002 navigation output exceeded model context; subsequent current-state check confirmed both destinations and exact links without re-navigation. All four preflighted edition targets were eventually navigated once; no planned-only targets counted as attempted.",
+  "opened_primary_targets": 10,
+  "substantive_statutory_text_sources_read": 0,
+  "metadata_pages_read": 6,
+  "guarded_source_operations": 12,
+  "failed_source_requests": [
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/2023-02/21-55aa005-authorised.pdf",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTP status or PDF body returned.",
+      "outcome": "technical_unavailable_stopped_without_retry",
+      "attempts": 1
+    },
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/2023-02/22-94sra002-authorised.pdf",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTP status or PDF body returned.",
+      "outcome": "technical_unavailable_stopped_without_retry",
+      "attempts": 1
+    },
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/2023-10/21-55aa008-authorised.pdf",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTP status or PDF body returned.",
+      "outcome": "technical_unavailable_stopped_without_retry",
+      "attempts": 1
+    },
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/2023-10/22-94sra005-authorised.pdf",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTP status or PDF body returned.",
+      "outcome": "technical_unavailable_stopped_without_retry",
+      "attempts": 1
+    }
+  ],
+  "technical_failed_request_attempts": 4,
+  "HTTP_access_denials": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/victoria-cds-roles-reported-returns.2026-11-04/next-step.json",
+      "sha256": "2f98fd7b150bf1c7f602995715f186e59923858b233c3174ec993d30ac228f57"
+    },
+    "stops_checked": 63,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open official version register",
+        "url": "https://www.legislation.vic.gov.au/in-force/acts/circular-economy-waste-reduction-and-recycling-act-2021",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open official version register",
+        "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/circular-economy-waste-reduction-and-recycling-container-deposit-scheme",
+        "preflight_passed": true
+      },
+      {
+        "operation": "browser version-link inspection",
+        "url": "https://www.legislation.vic.gov.au/in-force/acts/circular-economy-waste-reduction-and-recycling-act-2021",
+        "preflight_passed": true
+      },
+      {
+        "operation": "browser version-link inspection",
+        "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/circular-economy-waste-reduction-and-recycling-container-deposit-scheme",
+        "preflight_passed": true
+      },
+      {
+        "operation": "browser historical version metadata",
+        "url": "https://www.legislation.vic.gov.au/in-force/acts/circular-economy-waste-reduction-and-recycling-act-2021/005",
+        "preflight_passed": true,
+        "status": "completed"
+      },
+      {
+        "operation": "browser historical version metadata",
+        "url": "https://www.legislation.vic.gov.au/in-force/acts/circular-economy-waste-reduction-and-recycling-act-2021/008",
+        "preflight_passed": true,
+        "status": "completed"
+      },
+      {
+        "operation": "browser historical version metadata",
+        "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/circular-economy-waste-reduction-and-recycling-container-deposit-scheme/002",
+        "preflight_passed": true,
+        "status": "completed"
+      },
+      {
+        "operation": "browser historical version metadata",
+        "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/circular-economy-waste-reduction-and-recycling-container-deposit-scheme/005",
+        "preflight_passed": true,
+        "status": "completed"
+      },
+      {
+        "operation": "open historical authorised PDF",
+        "url": "https://content.legislation.vic.gov.au/sites/default/files/2023-02/21-55aa005-authorised.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open historical authorised PDF",
+        "url": "https://content.legislation.vic.gov.au/sites/default/files/2023-02/22-94sra002-authorised.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open distinct launch-date authorised PDF",
+        "url": "https://content.legislation.vic.gov.au/sites/default/files/2023-10/21-55aa008-authorised.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open distinct launch-date authorised PDF",
+        "url": "https://content.legislation.vic.gov.au/sites/default/files/2023-10/22-94sra005-authorised.pdf",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": [
+      "https://content.legislation.vic.gov.au/sites/default/files/2023-02/21-55aa005-authorised.pdf",
+      "https://content.legislation.vic.gov.au/sites/default/files/2023-02/22-94sra002-authorised.pdf",
+      "https://content.legislation.vic.gov.au/sites/default/files/2023-10/21-55aa008-authorised.pdf",
+      "https://content.legislation.vic.gov.au/sites/default/files/2023-10/22-94sra005-authorised.pdf"
+    ]
+  },
+  "not_opened": [
+    "All63 inherited stops, equivalent Hort alias and ABCBdomain",
+    "Alternative formats/hosts/copies/archives/caches of four unavailable PDFs; browser did not request PDF bodies",
+    "Search-only Hansard, commencement reports, other amendments and explanatory material",
+    "Original contracts/appointments/delegations/refund and recycling datasets/private accounts"
+  ],
+  "result": "Metadata/date selection and four access gaps recorded. No substantive legal-text verification. Temporary browser tabs closed; no uncertain action.",
+  "preflight_ledger_order_not_request_chronology": true,
+  "actual_target_request_order": [
+    "act-history:web",
+    "reg-history:web",
+    "act-history:browser",
+    "reg-history:browser",
+    "act005-metadata:browser",
+    "reg002-metadata:browser",
+    "act005-pdf:web",
+    "reg002-pdf:web",
+    "act008-metadata:browser",
+    "reg005-metadata:browser",
+    "act008-pdf:web",
+    "reg005-pdf:web"
+  ]
+}

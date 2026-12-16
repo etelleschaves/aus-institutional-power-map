@@ -1,0 +1,237 @@
+{
+  "format_version": "0.1.0",
+  "record_kind": "unsent_research_enquiry_preparation",
+  "prepared_on": "2026-10-05",
+  "predecessor": "../redcliffe-agreements.2026-10-05",
+  "scope": "Prepare the recommended Redcliffe document enquiries and intake workflow only. No model trial or new jurisdiction activated.",
+  "controls": {
+    "external_contact_allowed": false,
+    "account_creation_allowed": false,
+    "login_allowed": false,
+    "fees_allowed": false,
+    "formal_information_access_filing_allowed": false,
+    "source_archiving_allowed": false,
+    "canonical_import_allowed": false,
+    "staging_import_allowed": false,
+    "application_changes_allowed": false,
+    "mcp_deployment_allowed": false,
+    "publication_allowed": false,
+    "automatic_followup_allowed": false
+  },
+  "sender": {
+    "name": null,
+    "reply_email": null,
+    "affiliation": null,
+    "phone": null,
+    "suburb": null
+  },
+  "sender_rule": "Only populate with user-approved truthful details; choose disclosed affiliation rather than inferring one. Form requirements must be checked before any authorized submission.",
+  "route_sources": [
+    {
+      "id": "route-phn",
+      "publisher": "Brisbane North PHN",
+      "url": "https://brisbanenorthphn.org.au/contact",
+      "locator": "Contact Form; office contact paragraph",
+      "route_type": "general_contact_form",
+      "email": null,
+      "published_page_date": null,
+      "observed_on": "2026-10-05",
+      "observation": "Official general contact form; no dedicated commissioning mailbox verified in inspected pages.",
+      "limit": "Request routing; record custodian and enquiry-type options unconfirmed.",
+      "access_state": "html_read",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false
+    },
+    {
+      "id": "route-commonwealth",
+      "publisher": "Australian Government Department of Health, Disability and Ageing",
+      "url": "https://www.health.gov.au/topics/about-the-department/contact-us",
+      "locator": "Department National Office general enquiries",
+      "route_type": "general_enquiry_email",
+      "email": "enquiries@health.gov.au",
+      "published_page_date": "2026-09-24",
+      "observed_on": "2026-10-05",
+      "observation": "Official general-enquiry address.",
+      "limit": "Not a confirmed program team or document custodian.",
+      "access_state": "html_read",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false
+    },
+    {
+      "id": "route-queensland",
+      "publisher": "Queensland Health",
+      "url": "https://www.health.qld.gov.au/public-health/topics/mental-health-alcohol-and-other-drugs/what-we-do-at-queensland-health/about-us",
+      "locator": "Mental Health Alcohol and Other Drugs Strategy and Planning Branch",
+      "route_type": "branch_enquiry_email",
+      "email": "MHAOD-SPB-Corro@health.qld.gov.au",
+      "published_page_date": "2026-08-04",
+      "observed_on": "2026-10-05",
+      "observation": "Published branch contact; branch description includes strategy, planning and program implementation.",
+      "limit": "Suggested routing candidate only; Redcliffe records custody unconfirmed.",
+      "access_state": "html_read",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false
+    },
+    {
+      "id": "route-communify",
+      "publisher": "Communify",
+      "url": "https://communify.org.au/contact-us/",
+      "locator": "Or send us a general message; general contact details",
+      "route_type": "general_contact_form",
+      "email": null,
+      "published_page_date": null,
+      "observed_on": "2026-10-05",
+      "observation": "General-message form distinct from referral routes. Form shows required name, email, suburb and message fields.",
+      "limit": "Email masked in retrieved page; do not guess it. Corporate routing and custodian need confirmation.",
+      "access_state": "html_read",
+      "storage_mode": "reference_only",
+      "source_bytes_persisted": 0,
+      "archival_clearance": false
+    }
+  ],
+  "requests": [
+    {
+      "id": "req-phn",
+      "recipient": "Brisbane North PHN",
+      "route_source_id": "route-phn",
+      "draft_file": "requests.md",
+      "draft_heading": "Brisbane North PHN",
+      "proposed_stage": 1,
+      "status": "draft_unsent",
+      "proposed_use_condition": "First enquiry if authorized documents are not already available from the user. Still requires exact-message and recipient approval.",
+      "gap_ids": [
+        "g01",
+        "g02",
+        "g03",
+        "g09"
+      ],
+      "requested_material": [
+        "original tender and addenda",
+        "approval date and delegated role",
+        "executed or publishable provider schedule",
+        "centre funding schedule or identifiers"
+      ],
+      "custodian_confirmed": false,
+      "dispatch_authorization": null,
+      "approved_message_hash": null,
+      "sent_on": null,
+      "response_due_on": null,
+      "reply_received_on": null,
+      "external_reference": null
+    },
+    {
+      "id": "req-commonwealth",
+      "recipient": "Australian Government Department of Health, Disability and Ageing",
+      "route_source_id": "route-commonwealth",
+      "draft_file": "requests.md",
+      "draft_heading": "Australian Government health department",
+      "proposed_stage": 2,
+      "status": "draft_unsent",
+      "proposed_use_condition": "Only unresolved Commonwealth questions after PHN response/referral, or a separately approved parallel approach.",
+      "gap_ids": [
+        "g01",
+        "g09"
+      ],
+      "requested_material": [
+        "Commonwealth funding schedule and recipient",
+        "historically applicable bilateral version",
+        "existing public payment or acquittal record"
+      ],
+      "custodian_confirmed": false,
+      "dispatch_authorization": null,
+      "approved_message_hash": null,
+      "sent_on": null,
+      "response_due_on": null,
+      "reply_received_on": null,
+      "external_reference": null
+    },
+    {
+      "id": "req-queensland",
+      "recipient": "Queensland Health",
+      "route_source_id": "route-queensland",
+      "draft_file": "requests.md",
+      "draft_heading": "Queensland Health",
+      "proposed_stage": 2,
+      "status": "draft_unsent",
+      "proposed_use_condition": "Only unresolved Queensland questions after PHN response/referral, or a separately approved parallel approach.",
+      "gap_ids": [
+        "g01",
+        "g09"
+      ],
+      "requested_material": [
+        "Queensland funding instrument",
+        "implementation and oversight record",
+        "existing public payment or acquittal record"
+      ],
+      "custodian_confirmed": false,
+      "dispatch_authorization": null,
+      "approved_message_hash": null,
+      "sent_on": null,
+      "response_due_on": null,
+      "reply_received_on": null,
+      "external_reference": null
+    },
+    {
+      "id": "req-communify",
+      "recipient": "Communify",
+      "route_source_id": "route-communify",
+      "draft_file": "requests.md",
+      "draft_heading": "Communify",
+      "proposed_stage": 2,
+      "status": "draft_unsent",
+      "proposed_use_condition": "For remaining provider-held contract, delivery or participation questions; remove any answered requests before approval.",
+      "gap_ids": [
+        "g03",
+        "g04",
+        "g05",
+        "g10"
+      ],
+      "requested_material": [
+        "provider agreement summary if still missing",
+        "dated first-service and aggregate activity evidence",
+        "co-design report and decision response",
+        "existing centre-specific evaluation link"
+      ],
+      "custodian_confirmed": false,
+      "dispatch_authorization": null,
+      "approved_message_hash": null,
+      "sent_on": null,
+      "response_due_on": null,
+      "reply_received_on": null,
+      "external_reference": null
+    }
+  ],
+  "intake_gap_ids": [
+    "g06",
+    "g07",
+    "g08"
+  ],
+  "response_log": [],
+  "counts": {
+    "draft_requests": 4,
+    "verified_official_route_pages": 4,
+    "confirmed_record_custodians": 0,
+    "enquiries_sent": 0,
+    "responses_received": 0,
+    "case_gaps_closed": 0,
+    "new_substantive_case_findings": 0,
+    "canonical_records_created": 0,
+    "source_bytes_persisted": 0
+  },
+  "excluded_actions": [
+    "Sending or saving drafts in external email accounts",
+    "Submitting forms",
+    "Creating or logging into a TenderLink account",
+    "Scheduling reminders or monitoring mailboxes",
+    "Making FOI or RTI applications",
+    "Paying fees or accepting confidentiality terms",
+    "Retaining external source copies",
+    "Matching canonical identities",
+    "Starting the Victorian case",
+    "Deploying MCP"
+  ],
+  "next_dispatch_decision": "User chooses whether to send the PHN draft, confirms final text and route, and supplies approved sender details. Other drafts remain contingent; no reply or dispatch is assumed."
+}

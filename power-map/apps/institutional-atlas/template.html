@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="@@CSP@@">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <title>Australian Institutional Atlas — local prototype</title>
+  <style>@@STYLE@@</style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to atlas</a>
+  <div id="app">
+    <header class="masthead">
+      <a class="brand" href="#main" aria-label="Australian Institutional Atlas">
+        <span class="brand-mark" aria-hidden="true">a.</span>
+        <span>Institutional Atlas<small>AUSTRALIA / A WORK IN PROGRESS</small></span>
+      </a>
+      <nav class="view-switch" aria-label="Atlas layer">
+        <button type="button" data-view="model" aria-pressed="true">The model</button>
+        <button type="button" data-view="neighborhood" aria-pressed="false">APRA neighbourhood</button>
+        <button type="button" data-view="research" aria-pressed="false">Research frontier</button>
+      </nav>
+      <div class="header-actions">
+        <button type="button" id="tour-start" class="primary">Take a tour <span aria-hidden="true">↗</span></button>
+        <button type="button" id="theme-toggle" class="quiet" aria-label="Switch to dark appearance">◐</button>
+        <button type="button" id="present-toggle" class="quiet" aria-pressed="false">Present</button>
+      </div>
+    </header>
+    <section class="tour-bar" id="tour-bar" aria-label="Guided tour" hidden>
+      <div class="tour-step" id="tour-step"></div>
+      <div class="tour-copy" aria-live="polite"><h2 id="tour-title"></h2><p id="tour-body"></p></div>
+      <div class="tour-actions">
+        <button type="button" id="tour-prev">← Back</button>
+        <button type="button" id="tour-next" class="primary">Next →</button>
+        <button type="button" id="tour-close" class="quiet" aria-label="Exit guided tour">Exit</button>
+      </div>
+    </section>
+    <div class="workspace">
+      <aside class="rail" aria-label="Explore and filter">
+        <div class="eyebrow" id="rail-kicker">MODEL INDEX</div>
+        <label class="search-label" for="search">Find in this view</label>
+        <input type="search" id="search" placeholder="Types or relationships…" autocomplete="off">
+        <div id="lens-control" hidden>
+          <label class="search-label" for="lens">Relationship lens</label>
+          <select id="lens"><option value="all">All included records</option><option value="historical">Historical reform</option><option value="procurement">Procurement notices</option></select>
+        </div>
+        <p id="rail-count" class="small" role="status"></p>
+        <div id="index-list" class="index-list"></div>
+        <div class="rail-foot">
+          <span class="offline-dot" aria-hidden="true"></span> LOCAL · READ ONLY
+          <p>No live connections.<br>Nothing is uploaded.</p>
+        </div>
+      </aside>
+      <main id="main">
+        <div class="canvas-heading">
+          <div><div class="eyebrow" id="view-kicker"></div><h1 id="view-title"></h1><p id="view-subtitle"></p></div>
+          <button type="button" id="view-reset" class="text-button">Reset view ↺</button>
+        </div>
+        <section id="story-section" class="story-section" aria-labelledby="story-title" hidden></section>
+        <section class="graph-section" id="graph-section" aria-label="Interactive institutional map">
+          <div class="graph-tools">
+            <span id="graph-label"></span>
+            <div class="zoom-controls" role="group" aria-label="Map zoom">
+              <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+              <span id="zoom-label">100%</span>
+              <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+              <button type="button" id="zoom-reset" aria-label="Fit map">Fit</button>
+            </div>
+          </div>
+          <div class="map-viewport" id="map-viewport">
+            <div class="map-content" id="map-content">
+              <svg id="map-links" aria-hidden="true"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z"></path></marker></defs><g id="edge-paths"></g></svg>
+              <div id="map-nodes"></div>
+            </div>
+          </div>
+          <div class="map-legend"><span id="map-boundary"></span><span>Position and size do not measure power.</span></div>
+        </section>
+        <section id="research-section" hidden aria-label="Research coverage"></section>
+        <section class="connection-section" id="connection-section">
+          <div class="section-title"><h2 id="connection-title">Relationship grammar</h2><span id="connection-count"></span></div>
+          <div id="connection-list" class="connection-list"></div>
+        </section>
+      </main>
+      <aside class="inspector" id="inspector" aria-label="Evidence and selection">
+        <div class="inspector-heading"><span class="eyebrow">INSPECTOR</span><button type="button" id="inspector-reset" class="text-button">Overview</button></div>
+        <div id="detail" aria-live="polite"></div>
+      </aside>
+    </div>
+    <footer class="app-footer">
+      <span>Prototype 0.1 · 20 October 2026</span>
+      <span id="snapshot-label"></span>
+      <span>Partial coverage. No currentness or causal claim.</span>
+    </footer>
+  </div>
+  <noscript>This local atlas requires JavaScript. Its source data remains available in data/atlas.v0.1.0.json.</noscript>
+  <script type="application/json" id="atlas-data">@@DATA@@</script>
+  <script>@@CORE@@</script>
+  <script>@@UI@@</script>
+</body>
+</html>

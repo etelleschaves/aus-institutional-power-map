@@ -1,0 +1,145 @@
+{
+  "coverage": {
+    "all_licensees": 53,
+    "all_mysuper_products": 50,
+    "all_rses": 646,
+    "excluded_rses": 609,
+    "selected_rses": 37,
+    "selected_trustees": 35
+  },
+  "data_minimisation": {
+    "excluded_fields": [
+      "register addresses",
+      "postal addresses",
+      "contact persons",
+      "telephone numbers",
+      "facsimile numbers",
+      "employer names and ABNs",
+      "row-level MySuper product names and identifiers"
+    ],
+    "note": "The scope manifest stores registrations and aggregate checks, not contact, address, employer or row-level product data.",
+    "retained_fields": [
+      "selected RSE registration numbers",
+      "aggregate RSE, licensee, trustee and product counts",
+      "aggregate fund, status and MySuper product types",
+      "fund names and product counts only for multi-product RSE diagnostics"
+    ]
+  },
+  "quality_checks": {
+    "all_product_registrations_match_rse_list": true,
+    "all_selected_trustees_match_licensee_list": true,
+    "duplicate_product_identifiers": [],
+    "duplicate_selected_fund_abns": [],
+    "duplicate_selected_normalized_fund_names": [],
+    "missing_licensee_abns": []
+  },
+  "scope_id": "apra-mysuper-rses-2026-09-07",
+  "scope_rule": "Select each RSE whose registration number appears in the MySuper Products worksheet.",
+  "scope_version": "0.1.0",
+  "selection": {
+    "fund_status_counts": {
+      "Complying": 37
+    },
+    "fund_type_counts": {
+      "Non public offer fund": 3,
+      "Public offer fund": 34
+    },
+    "multi_product_rses": [
+      {
+        "fund_name": "equipsuper",
+        "product_count": 2,
+        "registration": "R1000177"
+      },
+      {
+        "fund_name": "Local Authorities Superannuation Fund",
+        "product_count": 2,
+        "registration": "R1000603"
+      },
+      {
+        "fund_name": "Retirement Portfolio Service",
+        "product_count": 2,
+        "registration": "R1000986"
+      },
+      {
+        "fund_name": "AMP Super Fund",
+        "product_count": 3,
+        "registration": "R1056433"
+      },
+      {
+        "fund_name": "Mercer Super Trust",
+        "product_count": 7,
+        "registration": "R1067088"
+      },
+      {
+        "fund_name": "Australian Retirement Trust",
+        "product_count": 2,
+        "registration": "R1073034"
+      },
+      {
+        "fund_name": "MLC Super Fund",
+        "product_count": 2,
+        "registration": "R1077223"
+      }
+    ],
+    "product_type_counts": {
+      "Generic": 37,
+      "Large Employer": 11,
+      "Material Goodwill": 2
+    },
+    "rse_registrations": [
+      "R0001777",
+      "R1000016",
+      "R1000054",
+      "R1000115",
+      "R1000139",
+      "R1000160",
+      "R1000177",
+      "R1000276",
+      "R1000351",
+      "R1000412",
+      "R1000566",
+      "R1000603",
+      "R1000627",
+      "R1000818",
+      "R1000863",
+      "R1000979",
+      "R1000986",
+      "R1001341",
+      "R1001693",
+      "R1001716",
+      "R1001778",
+      "R1004373",
+      "R1004489",
+      "R1004601",
+      "R1004731",
+      "R1005134",
+      "R1055870",
+      "R1056150",
+      "R1056433",
+      "R1056501",
+      "R1056563",
+      "R1067088",
+      "R1067385",
+      "R1073034",
+      "R1075199",
+      "R1077063",
+      "R1077223"
+    ]
+  },
+  "source": {
+    "evidence_source_id": "src-snapshot-f6370e6781be9b8d1e9c31feb77d0aaf",
+    "extract_date": "2026-09-07",
+    "publisher": "Australian Prudential Regulation Authority",
+    "register_page_url": "https://www.apra.gov.au/registers/list-superannuation-institutions",
+    "snapshot_id": "snap-f6370e6781be9b8d1e9c31feb77d0aaf",
+    "storage_path": "raw/src-apra-super-register/2026/09/f6/f6370e6781be9b8d1e9c31feb77d0aaf31af2f28242f7efa06ae5067609e5740.xlsx",
+    "workbook_sha256": "f6370e6781be9b8d1e9c31feb77d0aaf31af2f28242f7efa06ae5067609e5740",
+    "workbook_url": "https://www.apra.gov.au/system/files/2026-09/List%20of%20RSES%20and%20RSE%20Licensees%20and%20MySuper%20Authorised%20products%207%20September%202026.xlsx",
+    "worksheets": {
+      "List of Licensee": "A1:E54",
+      "List of RSE": "A1:N647",
+      "MySuper Products": "A1:K51"
+    }
+  },
+  "title": "APRA current MySuper RSE pilot scope at 2026-09-07"
+}

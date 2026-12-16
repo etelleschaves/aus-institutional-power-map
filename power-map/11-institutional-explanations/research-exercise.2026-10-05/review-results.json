@@ -1,0 +1,101 @@
+{
+  "schema_version": "local-research-review.0.1.0",
+  "recorded_on": "2026-10-05",
+  "status": "passed_for_bounded_research_exercise",
+  "substantive_gaps_remain": true,
+  "phase4_exit_passed": false,
+  "independent_human_signoff": false,
+  "canonical_snapshot_sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483",
+  "evidence_projection_sha256": "84e8acfb488b0f09245227b3633d1ebf84297f791dfde72afd97d9b8217163c2",
+  "automated_checks": {
+    "unittest_command": "power-map/system/.venv/bin/python -B -m unittest discover -s power-map/11-institutional-explanations/research-exercise.2026-10-05/tools -p 'test_*.py' -v",
+    "unittest_exit_code": 0,
+    "test_methods_passed": 15,
+    "test_methods_failed": 0,
+    "assessment_negative_scenarios_rejected": 20,
+    "byte_identical_projection_check": "passed",
+    "assessment_validator": "passed",
+    "retained_source_files_byte_verified": 11,
+    "live_database_check_performed": false,
+    "limits": "Tests verify this fixed evidence projection and explicit assessment boundaries; they do not independently establish historical truth, causal effects or completeness."
+  },
+  "assistant_peer_reviews": [
+    {
+      "reviewer": "separate assistant agent",
+      "scope": "Readable case, assessment boundaries and contrasting-case wording",
+      "blocking_findings_remaining": 0,
+      "resolved_finding": "Changed the contrasting mechanism question from an asserted effect to how each actor could affect the outcome.",
+      "review_kind": "read_only_static_review",
+      "human_P_approval": false
+    },
+    {
+      "reviewer": "separate assistant agent",
+      "scope": "Evidence builder and its tests: record preservation, period separation, source hashes, write-once and seal protections",
+      "blocking_findings_remaining": 0,
+      "review_kind": "read_only_static_review",
+      "tests_rerun_by_reviewer": false,
+      "human_P_approval": false
+    }
+  ],
+  "retained_pdf_inspection": {
+    "inspector": "primary assistant",
+    "method": "pypdf text extraction plus Poppler rendering and full-page visual inspection of the listed pages",
+    "rendered_page_count": 12,
+    "new_pdf_authored": false,
+    "new_source_downloads": 0,
+    "documents": [
+      {
+        "source_id": "src-snapshot-f6ecfd6fc236243c5ab11a1ae717292e",
+        "sha256": "f6ecfd6fc236243c5ab11a1ae717292e7dfba5d9f45bc21562508f0eb075dde5",
+        "text_pages_read": [5, 21, 22, 23, 24, 25, 26, 32],
+        "pages_visually_checked": [5, 21, 24, 25, 26, 32],
+        "checks": ["Enactment and MySuper application", "APRA duties", "Ordinary notice timing and later-day procedure", "Two consecutive fail assessments for the restriction"]
+      },
+      {
+        "source_id": "src-snapshot-761e6e4af54d858ed0677316687a19c3",
+        "sha256": "761e6e4af54d858ed0677316687a19c37cd05dc0f23d11b21a1cd3002595b552",
+        "text_pages_read": [1, 5, 15, 28],
+        "pages_visually_checked": [1, 5, 15, 28],
+        "checks": ["Maker, registration and commencement", "Assessment threshold qualifications", "Notice and reopening rules"]
+      },
+      {
+        "source_id": "src-snapshot-2e71971e5a758b40018d6c4ff66ce040",
+        "sha256": "2e71971e5a758b40018d6c4ff66ce040caf272353d185b666d53e931ae49b1b0",
+        "text_pages_read": [1, 2, 3, 4, 5],
+        "pages_visually_checked": [2],
+        "checks": ["Consultation-date corroboration", "Declared RIS-equivalent use of Productivity Commission research, without a design-causation inference"]
+      },
+      {
+        "source_id": "src-snapshot-40ea997d9d02c6874fb78648b373da81",
+        "sha256": "40ea997d9d02c6874fb78648b373da818198f292b96530aa7810fc042b0872ed",
+        "text_pages_read": [1],
+        "pages_visually_checked": [1],
+        "checks": ["80 total, 67 passes, 13 failures", "Four short-history passes", "Member accounts are not unique people", "Different reporting dates in footnotes"]
+      }
+    ]
+  },
+  "web_evidence_limits": {
+    "treasury_consultation_index": "Read by primary assistant; reference and limited paraphrase only; submissions themselves unread.",
+    "ndis_follow_on": "Six official HTML sources inspected by feasibility assistant; primary assistant independently checked consultation, decision and pricing-arrangements archive pages. Two PDF leads remain unopened.",
+    "aph_chapter": "Discovery only: web cache miss and one ordinary direct public GET returned HTTP 403. No bypass, retained source or substantive finding from search excerpts.",
+    "source_material_reuse_clearance_granted": false,
+    "new_web_source_archives": 0
+  },
+  "unchanged_boundaries": {
+    "canonical_writes": 0,
+    "staging_writes": 0,
+    "identity_merges": 0,
+    "external_contacts": 0,
+    "ontology_changes": false,
+    "application_deployment": false,
+    "mcp_deployment": false,
+    "waterloo_packet_modified": false
+  },
+  "remaining_evidence_work": [
+    "Inspect selected 2021 positions and compare precise requests with final provisions.",
+    "Review the three unapplied connective candidates; do not infer new identities or relationships from this brief.",
+    "Verify actual trustee or product actions before delivery, lifecycle or welfare claims.",
+    "Read the NDIS full review, original July instrument and historical authority before promoting the contrasting scope to an explanation.",
+    "Complete independent blind coding and broader Phase 4 validation separately."
+  ]
+}

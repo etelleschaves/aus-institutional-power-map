@@ -1,0 +1,106 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site:legislation.gov.au \"Strengthening Financial Systems and Other Measures\" \"1707DA\"",
+    "site:legislation.gov.au \"Treasury Laws Amendment (Strengthening Financial Systems and Other Measures) Act 2025\""
+  ],
+  "query_calls": 1,
+  "unique_network_tool_calls": 4,
+  "source_operations": [
+    {
+      "url": "https://www.legislation.gov.au/C2025A00072/asmade",
+      "at_utc": "2026-11-05T15:54:05.682430+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable178lineRegisterindex,No72of2025;Schedule4Part1Division2sustainabilityreportingandsection2links. Indexonly,notinsertedprovisionbody."
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2025A00072/asmade/details",
+      "at_utc": "2026-11-05T15:54:05.682554+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable50lineRegisterdetails:assent4December2025,registered5December2025,genericEffective1July2024notallprovisionscommencement. SpecificSchedule4rulemustberead."
+    },
+    {
+      "source_ref": "turn1660view0",
+      "link_id": 2,
+      "public_identity": "Original C2025A00072 section2 commencement in separate amending Act; not held CorporationsAct copy/history recovery",
+      "at_utc": "2026-11-05T15:54:33.947828+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "resolved_url_postcheck_required": true,
+      "outcome_pending": false,
+      "url": "https://www.legislation.gov.au/C2025A00072/asmade/2024-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "resolved_url_postcheck_passed": true,
+      "outcome": "ReadableoriginalamendingActHTML3623lines;selectedassent4December2025andsection2tableitem4Schedule4Part1dayafterassent5December2025. URL/generic1July2024notthisprovisioncommencement;column3informationalundersection2(2)."
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2025A00072/asmade/2024-07-01/text/original/epub/OEBPS/document_1/document_1.html",
+      "source_ref": "turn1661view0",
+      "action": "find",
+      "pattern": "1707DA",
+      "source_operations": 1,
+      "at_utc": "2026-11-05T15:55:04.928976+00:00",
+      "preflight_passed": true,
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "readable_source_already_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable find result turn1662view0; original Schedule4Part1Division2 item13 inserts1707DA with eligibility, separate declaration and limited incorporated provisions. Cached result inspected after output truncation; no repeated source request. Existing start date definition not reproduced."
+    }
+  ],
+  "source_operations_count": 4,
+  "unique_original_targets": 3,
+  "readable_primary_publications": 1,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "new_technical_failures": 0,
+  "requests_after_confirmed_failure": 0,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/auasb-assa2025-10-voluntary-mandatory-phasing.2026-11-05/next-step.json",
+      "sha256": "b7dcfa37978e617435963460207fc8054e71a2bdd3c6550b3480f0209aba4785"
+    },
+    "stops_checked": 136,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 7,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": {
+      "at_utc": "2026-11-05T15:53:33.120594+00:00",
+      "stops_checked": 136,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domains_checked": [
+        "abcb.gov.au"
+      ],
+      "queries_do_not_target_stopped_sources": true,
+      "scope": "Separate original December2025amendingAct,notrecoveryoftheheldCorporationsActMarch2025versions/historyorASSARegisterroute."
+    }
+  },
+  "coverage": "Two queries in one call; index/details opens in one call; section2 public-link click and find on same readable original body in two calls: four webcalls, four operations, three URL identities, one Act. Find output was truncated in display; cached result was inspected locally without repeating request. No new failed target, alternate held-content recovery, current consolidated Act, existing start-date definition, entity-specific evidence or further research topic."
+}

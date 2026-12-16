@@ -1,0 +1,136 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "yfys-act-2021",
+  "title": "Treasury Laws Amendment (Your Future, Your Super) Act 2021",
+  "catalog_source_id": "src-yfys-act-2021",
+  "canonical_url": "https://www.legislation.gov.au/C2021A00046/asmade/2021-06-22/text/original/pdf",
+  "source_type": "legislation",
+  "published_at": "2021-06-22",
+  "expected_sha256": "f6ecfd6fc236243c5ab11a1ae717292e7dfba5d9f45bc21562508f0eb075dde5",
+  "records": [
+    {
+      "source_external_key": "reform:C2021A00046:Schedule2",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 21,
+        "locator": "PDF p. 21 (Act p. 17), Schedule 2, Part 1, ss 60B–60C",
+        "required_terms": ["60C Regulator to make annual performance assessments", "APRA must determine"],
+        "paraphrase": "Schedule 2 inserts the statutory annual performance-assessment framework administered by APRA."
+      },
+      "payload": {
+        "entity_type": "reform",
+        "entity_subtypes": [],
+        "canonical_name": "Your Future, Your Super — annual performance-test reform",
+        "aliases": [],
+        "external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Schedule2", "valid_from": "2021-06-22", "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["REG", "VETO"],
+        "status": "historical",
+        "valid_from": "2021-06-22",
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "scheme:C2021A00046:Part6A",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 21,
+        "locator": "PDF p. 21 (Act p. 17), Part 6A, s 60C",
+        "required_terms": ["Part 6A product", "Regulator to make annual performance assessments"],
+        "paraphrase": "Part 6A establishes recurring annual performance assessments for covered superannuation products."
+      },
+      "payload": {
+        "entity_type": "scheme",
+        "entity_subtypes": [],
+        "canonical_name": "Annual Superannuation Performance Test",
+        "aliases": [{"name": "Annual performance test", "alias_type": "common_name", "valid_from": "2021-07-01", "valid_to": null}],
+        "external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Part6A", "valid_from": "2021-07-01", "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["REG", "VETO", "INFO"],
+        "status": "current",
+        "valid_from": "2021-07-01",
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "event:C2021A00046:royal-assent",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 5,
+        "locator": "PDF p. 5 (Act p. 1), assent statement",
+        "required_terms": ["Assented to 22 June 2021"],
+        "paraphrase": "The as-made Act records Royal Assent on 22 June 2021."
+      },
+      "payload": {
+        "event_id": "evt-yfys-royal-assent-2021-06-22",
+        "event_type": "royal_assent",
+        "name": "Your Future, Your Super legislation received Royal Assent",
+        "description": "Royal Assent to the 2021 legislative package containing the performance-test measure.",
+        "event_date": "2021-06-22",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "authorization",
+        "participant_external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Schedule2", "role": "reform_authorised"}],
+        "reform_external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Schedule2"}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "outcome_status": "enacted",
+        "confidence": "high",
+        "attributes": {"legislation_register_id": "C2021A00046", "act_number": 46}
+      }
+    },
+    {
+      "source_external_key": "event:C2021A00046:mysuper-application",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 32,
+        "locator": "PDF p. 32 (Act p. 28), Schedule 2, item 10",
+        "required_terms": ["in relation to MySuper products", "on and after 1 July 2021"],
+        "paraphrase": "The Act applies the Schedule 2 amendments to MySuper products on and after 1 July 2021."
+      },
+      "payload": {
+        "event_id": "evt-performance-test-mysuper-application-2021-07-01",
+        "event_type": "commencement",
+        "name": "Annual performance-test provisions applied to MySuper products",
+        "description": "Schedule 2 applies the performance-test amendments to MySuper products on and after 1 July 2021.",
+        "event_date": "2021-07-01",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "implementation",
+        "participant_external_ids": [
+          {"system": "legislation_measure", "value": "C2021A00046:Schedule2", "role": "reform_commenced"},
+          {"system": "legislation_measure", "value": "C2021A00046:Part6A", "role": "scheme_commenced"}
+        ],
+        "reform_external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Schedule2"}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "outcome_status": "commenced",
+        "confidence": "high",
+        "attributes": {"initial_product_scope": "MySuper products"}
+      }
+    },
+    {
+      "source_external_key": "relationship:C2021A00046:Schedule2:establishes:Part6A",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 21,
+        "locator": "PDF p. 21 (Act p. 17), Schedule 2, Part 6A",
+        "required_terms": ["60C Regulator to make annual performance assessments"],
+        "paraphrase": "The enacted Schedule 2 measure establishes the annual performance-test scheme in Part 6A."
+      },
+      "payload": {
+        "subject_external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Schedule2"}],
+        "predicate": "ESTABLISHES",
+        "object_external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Part6A"}],
+        "valid_from": "2021-07-01",
+        "valid_to": null,
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "reform_external_ids": [{"system": "legislation_measure", "value": "C2021A00046:Schedule2"}],
+        "assertion_type": "observed",
+        "confidence": "high",
+        "resistance_channels": ["LEGISLATIVE", "REGULATORY"],
+        "decision_stages": ["authorization", "rulemaking"],
+        "qualifiers": {"scope": "performance-test component only"},
+        "basis_event_ids": ["evt-performance-test-mysuper-application-2021-07-01"]
+      }
+    }
+  ]
+}

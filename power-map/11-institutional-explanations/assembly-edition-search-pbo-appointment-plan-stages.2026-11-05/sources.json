@@ -1,0 +1,74 @@
+{
+  "saved_at_utc": "2026-11-05T14:45:00.735810+00:00",
+  "source_observation_date": "2026-11-04",
+  "recovery_date": "2026-11-05",
+  "timestamp_scope": "Preflighttimestampsnotexactretrieval orhistoricalcapture;knownsuccessfulreadsreconciledwithoutrefetch;plan date notposting/approvaldate.",
+  "sources": [
+    {
+      "id": "index",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/legislative-assembly/votes-proceedings",
+      "title": "Assembly Votes and Proceedings index",
+      "read_scope": "HTML214lines,L151\u2013161:2026filter/42results,No1736August2026link68.Indexmetadata only.",
+      "readable_primary_content": true,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "redirect",
+      "url": "https://search.parliament.nsw.gov.au/s/redirect?auth=6g7vWB8%2BBV5kEn6FUDtczw&collection=pon1~sp-house-papers&index_url=https%3A%2F%2Fponsw%2Fhousepaper%2F31380&profile=la-votes-proceedings&query=%21FunDoesNotExist%3Apadrenull+%7Cyear%3A%22%24%2B%2B+2026+%24%2B%2B%22&rank=13&url=https%3A%2F%2Ffiles.parliament.nsw.gov.au%2Ffileapi%2FParlFiles%2FGetArtifact%3FserverRelativeUrl%3D%252Fhp%252Fhousepaper%252F31380%252F173-VAP-Proof.pdf",
+      "title": "No173currentindexredirect",
+      "read_scope": "Tool403,body/originstatusunread;decodedProofPDFaliasnotrequested.",
+      "readable_primary_content": false,
+      "substantive_content_read": false,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "digest",
+      "url": "https://www.parliament.nsw.gov.au/__data/assets/pdf_file/0020/25067/Procedural-Digest-No.-5-August-2026.pdf",
+      "title": "Assembly Procedural Digest5/2026",
+      "read_scope": "6pages,physical1L0\u20133/13\u201320:4\u20136August2026edition;reports4AugustSpeakerannouncementofjointappointmentfrom18August,citesVotes2037/HansardProof2/s6.",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "PBO-page",
+      "url": "https://www.parliament.nsw.gov.au/about-parliament/corporate/parliamentary-budget-office",
+      "title": "Parliamentary Budget Office page",
+      "read_scope": "HTML282lines,L135\u2013180appointment/genericSeptemberstart,L187\u2013193costinglimits.Biography/incidentalcalendarexcluded.",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "plan",
+      "url": "https://www.parliament.nsw.gov.au/__data/assets/pdf_file/0017/25316/2026-27-pbo-operational-plan.pdf",
+      "title": "PBOOperationalPlan2026\u201327",
+      "read_scope": "28pages,physical1L0\u20134date14September2026;physical2L50\u201367reportedterm/roles;physical3L68\u201381approval/bothHousetablinggate/prospectiveschedule.",
+      "readable_primary_content": true,
+      "substantive_content_read": true,
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    }
+  ],
+  "provenance": {
+    "index_link": 68,
+    "PBO_page_plan_link": 58,
+    "decoded_redirect_target_not_requested": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Fhp%2Fhousepaper%2F31380%2F173-VAP-Proof.pdf"
+  },
+  "limits": [
+    "Index/Proofbasename notcorrectedbody ornonexistenceproof;PE1acceptedproofqualificationremains.",
+    "Digest/plan/page are institutionalaccounts,notdirectHansard,signedappointment,applicableAct/2026specialrule,approvalsignature ortablinginbothHouses.",
+    "Publicplan/schedule notactualrequests,costings,expenditure,policymerits/outcomes.No holders,allegations orconfidentialcostingsresearched.",
+    "Referenceonly;no sourcearchive/visual/privateaccess.FourlegacyAssemblyrestrictionsretained,notnewfailedrequests."
+  ]
+}

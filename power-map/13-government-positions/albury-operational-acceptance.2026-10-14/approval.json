@@ -1,0 +1,73 @@
+{
+  "document_type": "albury_operational_bounded_research_acceptance",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-14",
+  "approval_actor": "user",
+  "user_instruction": "All four approved",
+  "approval_context": "User accepted all four recommendations presented immediately before this request: AS1, AT1, AE1 and AR1, within their exact reviewed research scopes.",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approved_decision_ids": [
+    "AS1",
+    "AT1",
+    "AE1",
+    "AR1"
+  ],
+  "approved_review_index": {
+    "path": "power-map/13-government-positions/albury-operational-followup.2026-10-14/recommendations.json",
+    "sha256": "a97bc1918c598f514a7aab4fba867c04a1ed4db643a0799a4e674b7d22d55e20"
+  },
+  "approved_decision_sheet": {
+    "path": "power-map/13-government-positions/albury-operational-followup.2026-10-14/README.md",
+    "sha256": "a236aa06c7dee736a75a751fbfea75fadc0ac93432719dbf552caabe9ad3e9aa"
+  },
+  "retained_global_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "scope": "Record four exact bounded research acceptances and narrowly update the interpretation of prior Albury research without rewriting frozen evidence or applying operational authority.",
+  "not_authorized": [
+    "Catalogue, canonical, schema, database or continuity-queue changes",
+    "Holder/appointment records, operational authority intervals or current-law certification",
+    "Release of global/catalogue-admission holds or closure of substantive operational gaps",
+    "New research, source archives, outreach/emails or MCP deployment"
+  ],
+  "preservation": {
+    "baseline_ref": {
+      "path": "power-map/13-government-positions/albury-operational-followup.2026-10-14/preservation-baseline.json",
+      "sha256": "6ea3774b2aa9fa1f5e6e14487e35e685b8b548a750a7631606fa72d5c51ff841"
+    },
+    "review_receipt_ref": {
+      "path": "power-map/13-government-positions/albury-operational-followup.2026-10-14/verification.json",
+      "sha256": "6e0faa95a0db0860781a2d76124b18ae70dd1e3c60fd7c4052524edaac9a7766"
+    },
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "e3896c554bb5bfae67fd03073c618f687a5c1d56647817b4ee1d83d776e891dc"
+    },
+    "navigation_after_sha256": "8aa5b6f60ef3a9076e98bde845b84f12386cff1cf1607d014cd237913f793a9b"
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_identity_changed": false,
+    "continuity_queue_changed": false,
+    "database_writes": false,
+    "holder_records_added": 0,
+    "source_archive_added": false,
+    "outreach": false,
+    "mcp_deployed": false,
+    "global_holds_released": []
+  }
+}

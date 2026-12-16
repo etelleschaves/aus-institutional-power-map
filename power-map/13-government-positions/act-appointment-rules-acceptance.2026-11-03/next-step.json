@@ -1,0 +1,55 @@
+{
+  "document_type": "suggested_next_bounded_research_step",
+  "recorded_on": "2026-11-03",
+  "status": "identified_not_started",
+  "title": "ACT-G1 concurrent-capacity representation readiness",
+  "handover_basis": {
+    "path": "power-map/Project_handover_dot_zbr.2026-11-02.md",
+    "sha256": "fc32fb42b5c01bf1b8de0e13878ac38fa1bc0e7cd34ff856987957b72533c692",
+    "locator": "section 7, Then follow this sequence, item 2; section 9 approval gates"
+  },
+  "gap_basis": {
+    "path": "power-map/13-government-positions/act-court-registry.2026-11-03/gaps.json",
+    "sha256": "b1d3b0eef42917ec23531a9b8d67d43dee39dfc5146e15d3a805b9fac558093d",
+    "pointer": "/gaps/0"
+  },
+  "accepted_input": {
+    "path": "power-map/13-government-positions/act-court-registry-acceptance.2026-11-03/acceptance-ledger.json",
+    "sha256": "36b101c969088b01a1a176a8c77a9c11bc7807f126b8c12ed888cbf63a97250e"
+  },
+  "scope": {
+    "jurisdiction": "ACT",
+    "comparisons": [
+      [
+        "gpo-0348",
+        "gpo-0382"
+      ],
+      [
+        "gpo-0349",
+        "gpo-0383"
+      ]
+    ],
+    "question": "Can the two accepted concurrent-capacity conclusions be represented under the existing identity protocol and frozen vocabulary, and which required identity, date or predicate evidence remains missing?",
+    "inputs": [
+      "Accepted ACT1/ACT2 research and existing primary-source bounds",
+      "Current saved catalogue descriptions, identity protocol, canonical glossary, schemas and vocabulary",
+      "Accepted ACT3 and ACT-G2 conditions only as constraints against an unsuitable unconditional authority edge"
+    ],
+    "output": "One local evidence-to-representation matrix and proposed dispositions: supported existing representation, explicitly unresolved mapping, or separate schema question. No executable application manifest, catalogue edits or admission decision.",
+    "stopping_condition": "Each of the two comparisons has a supported readiness disposition or a precise missing-evidence/schema question. Preserve unknown dates; do not infer full lifecycle, holder or operational intervals.",
+    "excluded": [
+      "New exercise or holder search",
+      "Catalogue/canonical writes or schema changes",
+      "Release of any hold",
+      "Unconditional appointment edge or name-based office merge"
+    ]
+  },
+  "selection_reason": "The handover next prioritizes obtainable operational evidence and then a small reconciliation proposal. No new public exercise lead is established; ACT-G1 provides a bounded local follow-on using already accepted research. This identifies a readiness review, not evidence that admission requirements are met.",
+  "authorization_note": "This turn records acceptance and identifies the next step only. The proposed review has not begun, and this note does not authorize application or accept future conclusions.",
+  "retained_gap_triggers": {
+    "G2-A": "A separately selected need for stronger actor interpretation or new applicable direction/authority.",
+    "G2-B_G2-C": "A concrete dated instrument and actor/legal-classification evidence.",
+    "ACT-G3": "New public-record lead; no repeated unchanged broad search.",
+    "ACT-G4": "Governed archive work remains separate; existing hashes and visual review do not substitute for archived source bytes."
+  }
+}

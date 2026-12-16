@@ -1,0 +1,113 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:sportintegrity.gov.au \"Swimming Australia\" \"National Integrity Framework\"",
+    "site:swimming.org.au \"National Integrity Framework\" \"1 June 2022\"",
+    "site:swimming.org.au integrity \"Sport Integrity Australia\" \"complaints\" safeguarding"
+  ],
+  "query_calls": 3,
+  "unique_primary_targets": 5,
+  "readable_primary_publications": 5,
+  "guarded_source_operations": 8,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/waratah-2025-sips-annual-adjustment.2026-11-04/next-step.json",
+      "sha256": "91d6e1e2d4742632330f770accafcaac15376b053336b7ee3f0db5650f397a73"
+    },
+    "stops_checked": 94,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.sportintegrity.gov.au/what-we-do/national-integrity-framework/sports-signed-national-integrity-framework",
+        "operation": "open_SIA_adoption_table",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_primary_HTML"
+      },
+      {
+        "url": "https://www.sportintegrity.gov.au/news/integrity-blog/2024-10/making-splash-integrity-swimming-australias-innovative-approach-safeguarding-members",
+        "operation": "open_dated_SIA_Swimming_adoption_and_delivery_account",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_primary_HTML"
+      },
+      {
+        "url": "https://www.swimming.org.au/resources/2021-independent-panel-report-response",
+        "operation": "open_Swimming_primary_response_adoption_implementation_account",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_primary_HTML"
+      },
+      {
+        "url": "https://www.sportintegrity.gov.au/what-we-do/national-integrity-framework/sports-signed-national-integrity-framework",
+        "operation": "find_Swimming_row_in_successful_SIA_table",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_table_Swimming_row_15June2022"
+      },
+      {
+        "url": "https://www.swimming.org.au/resources/2021-independent-panel-report-response",
+        "operation": "find_adoption_date_in_successful_Swimming_response",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_response_context_selected"
+      },
+      {
+        "url": "https://www.swimming.org.au/resources/2021-independent-panel-report-response",
+        "operation": "read_selected_recommendation1_response",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_recommendation1_implementation_15June2022"
+      },
+      {
+        "url": "https://www.swimming.org.au/resources/swimming-national-integrity-framework",
+        "operation": "open_Swimming_public_policy_routing_and_version_account",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_Swimming_2024_policy_account_and_split_complaint_routes"
+      },
+      {
+        "url": "https://www.sportintegrity.gov.au/news/media-statements/2026-07/national-integrity-updates-enhance-protections-australians-sport",
+        "operation": "open_dated_SIA_2026_template_transition_limit",
+        "stops_at_preflight": 94,
+        "aliases_at_preflight": 4,
+        "preflight_passed": true,
+        "outcome": "readable_dated_SIA_2026_template_transition"
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Three queries in three calls; five unique permitted primary HTML targets and eight guarded source operations, including two finds and one selected-section read on successful sources. Adoption-date conflict prompted comparison with the sport response; the policy page establishes bounded routing and 2026 update limits any current-version inference. No failures, stopped routes or recovery.",
+  "not_opened": [
+    "Search-only state swimming pages, webinar/slides, anti-doping lists, podcasts, law-enforcement conference and other sports were not accepted as additional original evidence.",
+    "National Integrity Framework/CDDP full adopted documents, constitution/resolutions, statutory editions, sanctions/tribunal decisions, original grants, evaluation and confidential independent report were not accessed.",
+    "No report/complaint form, participant material, health/complaint case file, private portal, social/video content, application, contact, download or upload. Every inherited access stop and excluded RSL artifact/validator boundary retained."
+  ],
+  "result": "Eight qualified research decisions for a distinct original-agenda sport-governance mechanism. No new failure, denial, stop, alias or domain restriction; timing, routing, version and exercise gaps preserved."
+}

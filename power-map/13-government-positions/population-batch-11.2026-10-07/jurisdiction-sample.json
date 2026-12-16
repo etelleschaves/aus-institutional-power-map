@@ -1,0 +1,469 @@
+{
+  "sample_id": "state-territory-central-administration-batch-05",
+  "observed_on": "2026-10-05",
+  "universe_status": "bounded_selection_not_exhaustive",
+  "selection_rule": "Analyst-selected central coordinating and treasury/finance administration in six states and two self-governing territories, each supported by official institutional pages. This is a bounded selected-body set, not a government-wide entity census or a comparable departmental-count denominator.",
+  "jurisdiction_ids": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "ACT",
+    "NT"
+  ],
+  "national_completion_percentage": null,
+  "jurisdiction_completeness": "unknown",
+  "rows": [
+    {
+      "row_id": "sts-0001",
+      "institution_key": "nsw_premiers_department",
+      "label": "Premier's Department",
+      "jurisdiction_id": "NSW",
+      "selection_basis": "Central coordinating administration",
+      "source_ids": [
+        "b5-east-nsw-premiers-about",
+        "b5-east-nsw-premiers-secretary",
+        "b5-east-nsw-investment-route",
+        "b5-east-nsw-premiers-executive-job",
+        "b5-east-nsw-premiers-investment"
+      ],
+      "context_ids": [
+        "gpb-0113"
+      ],
+      "position_ids": [
+        "gpo-0216",
+        "gpo-0217"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "The Premier's Department and The Cabinet Office are separate published institutions after the July 2023 split; no legacy Department of Premier and Cabinet identity merge is asserted.",
+        "Only Secretary and the Investment NSW deputy are sampled. Other group heads, corporate services, people/workforce, Aboriginal Affairs, delivery/engagement and lower roles remain unenumerated.",
+        "The linked departmental summary PDF was not inspected; an official executive-job page returned no readable content, so search-preview roles were not adopted.",
+        "The Investment NSW leadership route redirected to a general overview. The deputy label is instead supported by readable official grant-program HTML; no grant power or decision relationship is imported."
+      ]
+    },
+    {
+      "row_id": "sts-0002",
+      "institution_key": "nsw_treasury",
+      "label": "NSW Treasury",
+      "jurisdiction_id": "NSW",
+      "selection_basis": "Treasury and finance administration",
+      "source_ids": [
+        "b5-east-nsw-treasury-executive"
+      ],
+      "context_ids": [
+        "gpb-0114"
+      ],
+      "position_ids": [
+        "gpo-0218",
+        "gpo-0219",
+        "gpo-0220",
+        "gpo-0221"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Secretary and three scoped deputies are sampled; Commercial, Procurement Reform and Banking, General Counsel, other senior executives and lower-level roles remain outside this batch.",
+        "Executive board membership and headcounts are not office capacities. Acting qualifiers are excluded from role identity without inferring current substantive occupancy."
+      ]
+    },
+    {
+      "row_id": "sts-0003",
+      "institution_key": "nsw_cabinet_office",
+      "label": "The Cabinet Office",
+      "jurisdiction_id": "NSW",
+      "selection_basis": "Central coordinating administration",
+      "source_ids": [
+        "b5-east-nsw-premiers-about",
+        "b5-east-nsw-cabinet-route",
+        "b5-east-nsw-cabinet-home",
+        "b5-east-nsw-cabinet-secretary",
+        "b5-east-nsw-cabinet-social-policy"
+      ],
+      "context_ids": [
+        "gpb-0115"
+      ],
+      "position_ids": [
+        "gpo-0222",
+        "gpo-0223"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Kept separate from the Premier's Department. Initial candidate route failed; the official footer link resolved to a readable page.",
+        "Secretary and Social Policy and Intergovernmental Relations deputy only. Linked leadership PPTX was not inspected; General Counsel and other group heads remain unenumerated.",
+        "The deputy label is evidenced on an official council page, not a certified departmental chart. Council membership is not imported.",
+        "Secretary's additional Cabinet Secretary capacity is mentioned on the institutional page but is not separately counted or treated as a resolved office-identity question."
+      ]
+    },
+    {
+      "row_id": "sts-0004",
+      "institution_key": "vic_department_premier_cabinet",
+      "label": "Department of Premier and Cabinet",
+      "jurisdiction_id": "VIC",
+      "selection_basis": "Central coordinating administration",
+      "source_ids": [
+        "b5-east-vic-dpc-home",
+        "b5-east-vic-dpc-structure",
+        "b5-east-vic-dpc-executives"
+      ],
+      "context_ids": [
+        "gpb-0116"
+      ],
+      "position_ids": [
+        "gpo-0224",
+        "gpo-0225",
+        "gpo-0226",
+        "gpo-0227"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Secretary and three scoped deputy roles only; Economic Policy and State Productivity, Children's Portfolio Coordination, Cost of Living Coordination, other executives and lower posts remain unenumerated.",
+        "Structure opening says five groups while the page presents additional coordination headings. No group count, capacity or completeness denominator is adopted.",
+        "Economic Policy and State Productivity profile also describes a Land Coordinator General capacity. Its office identity/combined-title issue is deferred; the omitted role is not split into invented positions.",
+        "An internal DPC board page supplies administrative role labels, not evidence for creating corporate governing-board posts."
+      ]
+    },
+    {
+      "row_id": "sts-0005",
+      "institution_key": "vic_department_treasury_finance",
+      "label": "Department of Treasury and Finance",
+      "jurisdiction_id": "VIC",
+      "selection_basis": "Treasury and finance administration",
+      "source_ids": [
+        "b5-east-vic-dtf-people",
+        "b5-east-vic-dtf-executives"
+      ],
+      "context_ids": [
+        "gpb-0117"
+      ],
+      "position_ids": [
+        "gpo-0228",
+        "gpo-0229",
+        "gpo-0230",
+        "gpo-0231"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Secretary and Economic, Budget and Finance, and Infrastructure deputy roles only; Commercial and Industrial Relations deputies are visible but outside the bounded sample.",
+        "No enterprise oversight, decision powers, executive-board membership, organisational reporting, employees, holders or employment classifications are imported.",
+        "Older Our people context is distinguished from senior-executives HTML updated September 2026. Neither page provides complete position-level or lower-tier coverage."
+      ]
+    },
+    {
+      "row_id": "sts-0006",
+      "institution_key": "qld_department_premier_cabinet",
+      "label": "Department of the Premier and Cabinet",
+      "jurisdiction_id": "QLD",
+      "selection_basis": "Central coordinating administration",
+      "source_ids": [
+        "b5-east-qld-dpc-key-people",
+        "b5-east-qld-dpc-structure"
+      ],
+      "context_ids": [
+        "gpb-0118"
+      ],
+      "position_ids": [
+        "gpo-0232"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Director-General only. Readable structure HTML lists units without identifying their senior titles; no deputy, associate, corporate-head or CFO positions are invented from those units.",
+        "The key-people page is updated December 2024 and the structure page October 2025 with an older review stamp. Readability is not certification of present structure.",
+        "Associates, deputies, corporate and lower-level roles require a subsequent current role-level evidence pass; ministerial/political roles are not duplicated."
+      ]
+    },
+    {
+      "row_id": "sts-0007",
+      "institution_key": "qld_treasury",
+      "label": "Queensland Treasury",
+      "jurisdiction_id": "QLD",
+      "selection_basis": "Treasury and finance administration",
+      "source_ids": [
+        "b5-east-qld-treasury-people"
+      ],
+      "context_ids": [
+        "gpb-0119"
+      ],
+      "position_ids": [
+        "gpo-0233"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Under Treasurer only. The current readable people page does not enumerate scoped deputy, finance, corporate or other senior roles; those remain unenumerated.",
+        "Generic agency-head mapping preserves the jurisdiction-specific Under Treasurer label and is not a finding about statutory powers or employment category.",
+        "Ministers and external board positions named on the same page are outside this administrative sample and are not duplicated."
+      ]
+    },
+    {
+      "row_id": "sts-0008",
+      "institution_key": "wa_premier_cabinet",
+      "label": "Department of the Premier and Cabinet",
+      "jurisdiction_id": "WA",
+      "selection_basis": "Central coordinating administration",
+      "source_ids": [
+        "b5-southwest-wa-dpc-executive"
+      ],
+      "context_ids": [
+        "gpb-0120"
+      ],
+      "position_ids": [
+        "gpo-0234",
+        "gpo-0235",
+        "gpo-0236",
+        "gpo-0237"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Four selected executive roles only; the Head of the Office of Defence Industries and Assistant Director General, State Services are visible but not enumerated in this bounded sample.",
+        "Other directorates, branches, committees and attached bodies remain unenumerated.",
+        "Ministerial and administrative positions are kept separate; no ministerial reporting links were imported."
+      ]
+    },
+    {
+      "row_id": "sts-0009",
+      "institution_key": "wa_treasury_finance",
+      "label": "Department of Treasury and Finance",
+      "jurisdiction_id": "WA",
+      "selection_basis": "Treasury and finance administration",
+      "source_ids": [
+        "b5-southwest-wa-dtf-executive"
+      ],
+      "context_ids": [
+        "gpb-0121"
+      ],
+      "position_ids": [
+        "gpo-0238",
+        "gpo-0239",
+        "gpo-0240",
+        "gpo-0241"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Four selected corporate-executive roles only; other assistant, revenue and corporate roles remain unenumerated.",
+        "The current published Treasury and Finance name is used without asserting continuity or canonical identity with historical Treasury/Finance structures.",
+        "Assistant Under Treasurer maps provisionally to division_head, not to an invented jurisdiction-specific taxonomy or employment grade."
+      ]
+    },
+    {
+      "row_id": "sts-0010",
+      "institution_key": "sa_premier_cabinet",
+      "label": "Department of the Premier and Cabinet",
+      "jurisdiction_id": "SA",
+      "selection_basis": "Central coordinating administration",
+      "source_ids": [
+        "b5-southwest-sa-dpc-about",
+        "b5-southwest-sa-dpc-head",
+        "b5-southwest-sa-dpc-strategy-route",
+        "b5-southwest-sa-dpc-reports-route",
+        "b5-southwest-sa-dpc-report-home",
+        "b5-southwest-sa-dpc-executive-2025"
+      ],
+      "context_ids": [
+        "gpb-0122"
+      ],
+      "position_ids": [
+        "gpo-0242",
+        "gpo-0243",
+        "gpo-0244",
+        "gpo-0245"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Four selected department roles only; other executive, branch and attached-office roles remain unenumerated.",
+        "Deputy, COO and scoped Executive Director labels come from a 30 June 2025 annual-report snapshot; later organisational changes have not been reconciled.",
+        "The current organisational chart is linked as a PDF, but was not inspected in this HTML-only pass.",
+        "Executive Leadership Team chair/deputy-chair suffixes are not converted into governing-board positions."
+      ]
+    },
+    {
+      "row_id": "sts-0011",
+      "institution_key": "sa_treasury_finance",
+      "label": "Department of Treasury and Finance",
+      "jurisdiction_id": "SA",
+      "selection_basis": "Treasury and finance administration",
+      "source_ids": [
+        "b5-southwest-sa-dtf-about-unavailable",
+        "b5-southwest-sa-dtf-about",
+        "b5-southwest-sa-dtf-branches",
+        "b5-southwest-sa-dtf-reports-route",
+        "b5-southwest-sa-dtf-executive-2025"
+      ],
+      "context_ids": [
+        "gpb-0123"
+      ],
+      "position_ids": [
+        "gpo-0246",
+        "gpo-0247",
+        "gpo-0248",
+        "gpo-0249"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Four selected roles; the remaining executive, revenue, service and attached-body positions remain unenumerated.",
+        "All adopted role labels are from the annual report's explicit 30 June 2025 snapshot, not a claim of current organisational completeness.",
+        "Combined Deputy Under Treasurer and Chief Operating Officer description retained once; acting deputy status does not prove permanent merging of offices.",
+        "The linked current organisation chart was not inspected; contemporary structure requires a separate reconciled pass."
+      ]
+    },
+    {
+      "row_id": "sts-0012",
+      "institution_key": "tas_premier_cabinet",
+      "label": "Department of Premier and Cabinet",
+      "jurisdiction_id": "TAS",
+      "selection_basis": "Central coordinating administration",
+      "source_ids": [
+        "b5-southwest-tas-dpac-who"
+      ],
+      "context_ids": [
+        "gpb-0124"
+      ],
+      "position_ids": [
+        "gpo-0250",
+        "gpo-0251",
+        "gpo-0252",
+        "gpo-0253"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Four selected roles only; the other scoped deputies, information/governance/reform leaders and director-level positions visible on the page remain outside this bounded sample.",
+        "The combined Associate Secretary/COO description and Secretary/Head of the State Service description each appear once; legal office separation and powers require separate evidence.",
+        "No lower organisational chart tiers or committees were enumerated."
+      ]
+    },
+    {
+      "row_id": "sts-0013",
+      "institution_key": "tas_treasury_finance",
+      "label": "Department of Treasury and Finance",
+      "jurisdiction_id": "TAS",
+      "selection_basis": "Treasury and finance administration",
+      "source_ids": [
+        "b5-southwest-tas-dtf-about-unavailable",
+        "b5-southwest-tas-dtf-home",
+        "b5-southwest-tas-dtf-who-route",
+        "b5-southwest-tas-dtf-governance-legacy-unavailable",
+        "b5-southwest-tas-dtf-chart-route",
+        "b5-southwest-tas-dtf-governance-route",
+        "b5-southwest-tas-dtf-secretary-html"
+      ],
+      "context_ids": [
+        "gpb-0125"
+      ],
+      "position_ids": [
+        "gpo-0254"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Secretary-only sample from incidental official HTML dated 24 November 2025; no claim of current structural completeness.",
+        "A newer chart is linked as at 21 September 2026, but the image, PDF and DOCX were not inspected in this HTML-only pass. Deputy and other executive labels are explicitly deferred.",
+        "The HTML chart landing page lists divisions including Revenue and Regulatory Services; older search snippets using different scope labels were not adopted.",
+        "Initial about-us and legacy governance routes failed. Alternate official HTML pages were readable; failure is not evidence of absent offices."
+      ]
+    },
+    {
+      "row_id": "sts-0014",
+      "institution_key": "act_cmtedd",
+      "label": "Chief Minister, Treasury and Economic Development Directorate",
+      "jurisdiction_id": "ACT",
+      "selection_basis": "Combined central coordinating and treasury administration",
+      "source_ids": [
+        "b5-territories-act-central",
+        "b5-territories-act-disclosure",
+        "b5-territories-act-treasury-context"
+      ],
+      "context_ids": [
+        "gpb-0126"
+      ],
+      "position_ids": [
+        "gpo-0255",
+        "gpo-0256",
+        "gpo-0257"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Treasury is sampled inside the combined directorate, not fabricated as a second standalone department. Formal stream-head classification needs review.",
+        "Head of Service and Director-General title is retained once; legal separation or combination of appointments requires instrument review.",
+        "Senior deputies and other executive jobs in the linked chart PDFs remain unenumerated. Disclosure-list labels require structure and freshness reconciliation.",
+        "No parallel ACT municipal government layer or complete territory agency universe is inferred."
+      ]
+    },
+    {
+      "row_id": "sts-0015",
+      "institution_key": "nt_cmc",
+      "label": "Department of the Chief Minister and Cabinet",
+      "jurisdiction_id": "NT",
+      "selection_basis": "Central coordinating administration",
+      "source_ids": [
+        "b5-territories-nt-central"
+      ],
+      "context_ids": [
+        "gpb-0127"
+      ],
+      "position_ids": [
+        "gpo-0258"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Only the chief executive is sampled. Deputies, regional leadership, Cabinet administration and shared-services jobs require chart and office-level research.",
+        "The Chief Minister, Chief Executive Officer and Cabinet Secretary functions are not silently merged. No new ministerial office or Cabinet Secretary record is created."
+      ]
+    },
+    {
+      "row_id": "sts-0016",
+      "institution_key": "nt_dtf",
+      "label": "Department of Treasury and Finance",
+      "jurisdiction_id": "NT",
+      "selection_basis": "Treasury and finance administration",
+      "source_ids": [
+        "b5-territories-nt-treasury-route",
+        "b5-territories-nt-treasury-divisions",
+        "b5-territories-nt-treasury-label"
+      ],
+      "context_ids": [
+        "gpb-0128"
+      ],
+      "position_ids": [
+        "gpo-0259"
+      ],
+      "disposition": "sampled",
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation association between the selected official institution description and sampled office labels; not canonical identity, a legal entity equivalence, appointment authority or control.",
+      "gaps": [
+        "Deputy Under Treasurer and other executives remain unenumerated because the linked chart was not inspected; unit headings alone do not prove positions.",
+        "About page's 2019 administrative-arrangement reference and 2023–24 chart link require freshness reconciliation before current-structure or legal conclusions.",
+        "Northern Territory Treasury Corporation, Territory Revenue Office and superannuation functions are not separately instantiated in this bounded department sample."
+      ]
+    }
+  ]
+}
+

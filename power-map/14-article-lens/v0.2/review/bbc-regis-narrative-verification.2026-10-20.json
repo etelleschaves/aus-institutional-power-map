@@ -1,0 +1,194 @@
+{
+  "change": "Full authored BBC and Regis Institutional Readings",
+  "verified_on": "2026-10-20",
+  "status": "bounded_content_and_local_technical_checks_passed",
+  "scope": "Two new seven-section essays and a pinned presentation projection, replacing the earlier claim-list fallbacks. Original research packets, annotations, study and earlier receipts remain unchanged.",
+  "summary": {
+    "authored_studies": 2,
+    "main_sections_each": 7,
+    "source_citation_occurrences_each": 27,
+    "original_claims_linked": {
+      "bbc": 17,
+      "regis": 15
+    },
+    "reader_views": 9,
+    "reader_cases": 3,
+    "lens02_python_tests": 96,
+    "legacy_python_tests": 39,
+    "reader_node_tests": 19,
+    "total_tests_passed": 154,
+    "frozen_files_matched": 36
+  },
+  "executed_checks": [
+    {
+      "command": "power-map/system/.venv/bin/python -B -m unittest discover -s power-map/14-article-lens/v0.2/tests -p 'test_*.py'",
+      "result": "96 tests passed"
+    },
+    {
+      "command": "power-map/system/.venv/bin/python -B -m unittest discover -s power-map/14-article-lens/tests -p 'test_*.py'",
+      "result": "39 tests passed"
+    },
+    {
+      "command": "Bundled node --test power-map/apps/article-lens/reader.test.cjs",
+      "result": "19 tests passed after final rebuild"
+    },
+    {
+      "command": "Bundled node --check power-map/apps/article-lens/reader.js",
+      "result": "passed"
+    },
+    {
+      "command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/build_reader.py --check",
+      "result": "Deterministic data bundle and three generated reports match"
+    },
+    {
+      "command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/build_reader.py --preservation",
+      "result": "36 frozen files match"
+    },
+    {
+      "command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/lens_v02.py validate",
+      "result": "Three versioned packets valid"
+    },
+    {
+      "command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/v0.2/tools/prepare_derivatives.py --check",
+      "result": "Three derivatives unchanged; no writes"
+    },
+    {
+      "command": "power-map/system/.venv/bin/python -B power-map/14-article-lens/tools/lens.py render --check",
+      "result": "Three original reports match; no writes"
+    },
+    {
+      "command": "shasum -a 256 -c power-map/14-article-lens/preservation.sha256",
+      "result": "Nine legacy checks pass"
+    },
+    {
+      "command": "Node SHA-256 comparison against hashes captured before this change",
+      "result": "All seven pre-existing versioned packets and review/release receipts unchanged"
+    }
+  ],
+  "presentation_checks": [
+    "Every main section of both authored studies must occur exactly once in configured order, including the closing research boundary.",
+    "Independent test normalization compares each rendered block and citation label/target with its complete study section.",
+    "Study hashes and safe local paths are checked before build; changed hashes, missing sections, invalid headings and unresolved claim mappings fail closed.",
+    "Every original BBC/Regis claim is reachable through at least one related-claim group. Groups are navigation, not exhaustive sentence-level verification.",
+    "All nine views and dialogs render for three real cases. New study source links are labelled as full local studies, not original reviewed packets.",
+    "Original Grattan selection and all seven workstreams retain their existing text/link fidelity checks; future unconfigured cases retain the explicitly labelled exact-claim fallback."
+  ],
+  "content_review": "power-map/14-article-lens/v0.2/review/bbc-regis-narrative-review.2026-10-20.json",
+  "browser": {
+    "surface": "Temporary app-folder-only loopback preview at 127.0.0.1:8768 in the Codex in-app browser",
+    "readiness_http_status": 200,
+    "checked": [
+      "BBC case opens full seven-section essay with central finding, chronology, operational roles, ministers/review, contested findings, later evidence and research boundary.",
+      "BBC central-finding and contested-section navigation; c-personal-data dialog retains different official accounts and unresolved independent exposure finding; Escape dismissal.",
+      "Regis case opens full seven-section essay with separate local-study link; regulator and community prose visually inspected.",
+      "Regulator section jump target independently checked as #reading-section-3; DWER dialog retains index-only source/access and unverified development-permission scope.",
+      "No captured browser console warnings or errors."
+    ],
+    "limits": [
+      "Direct file:// loading was not retested after the earlier browser-tool policy rejection; browser QA used the local-only HTTP preview.",
+      "Local study/source targets checked by paths/hashes and URL construction, not opened through the deliberately app-folder-only server.",
+      "No new mobile, print-layout or full assistive-technology audit; no screenshot file artifact is claimed.",
+      "Browser UI checks are separate from the source rereads and content judgment recorded by the narrative reviewer."
+    ],
+    "temporary_server_pid": 46761,
+    "temporary_server_stopped": true,
+    "listener_absent_after_stop": true,
+    "temporary_qa_tab_closed": true
+  },
+  "artifacts": [
+    {
+      "path": "power-map/14-article-lens/v0.2/readings/manifest.json",
+      "sha256": "facabd826c5702063933d572bb5933837847cbe0ec8544ee3947670be41a95b4"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/readings/bbc-openai-institutional-study.2026-10-20.md",
+      "sha256": "aca06a9d331f6d3698b32e99d6fe8d6b3babcde2f5c200014d07a21da9487370"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/readings/bbc-openai-author-notes.2026-10-20.json",
+      "sha256": "f10da53a235233d0102241480a29a95cbb2c3ee4517ffebfb7ed3bad90ed4665"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/readings/regis-underground-institutional-study.2026-10-20.md",
+      "sha256": "453c0cd81afd99266b222824e975d503413e8db72763922fdb9f93849e665fca"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/readings/regis-underground-author-notes.2026-10-20.json",
+      "sha256": "3563e2f53f49d53b5eb32d53c3a4784914668806e78ae71c77837dc49ec8ab00"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/review/bbc-regis-narrative-review.2026-10-20.json",
+      "sha256": "6575aedc3beea6fbcb5ca3572ed78be20324f96f4a528250c06c8238882996ec"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/tools/institutional_reading.py",
+      "sha256": "544f0fc035d9d5b6b037c2f14357beee961ac586939aeacddc41196e42d8164c"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/tests/test_institutional_reading.py",
+      "sha256": "39eb078fb5022f8eb20cdaef311f130aae60818d3491bbf8c2abc3ed71504df0"
+    },
+    {
+      "path": "power-map/apps/article-lens/data.js",
+      "sha256": "243905f24024412ab035371642758a727bdf3145819d9c7a0d9c9f8c7f0adcb2"
+    },
+    {
+      "path": "power-map/apps/article-lens/reader.js",
+      "sha256": "9105536b8ece2ec76735602d0fbf17ade74735d70046d6068a770fceee74f446"
+    },
+    {
+      "path": "power-map/apps/article-lens/reader.test.cjs",
+      "sha256": "59ba2d6f88708c1f3dc381ea3faffdd53d38cc0887edfe556a22c3f04fda2795"
+    },
+    {
+      "path": "power-map/apps/article-lens/README.md",
+      "sha256": "d6bad0e78b695f9c3920843faf541c21ea77bb6f780ba2c71a9da6ef3094fd5d"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/README.md",
+      "sha256": "dc416b25f89c9a37c44d4c07323287f91fa33208b93c4b6db074e015458a585b"
+    }
+  ],
+  "preserved_existing_artifacts": [
+    {
+      "path": "power-map/14-article-lens/v0.2/packets/bbc-openai-2026-09-24-lens02.json",
+      "sha256": "97d7da5eb3c403e26f5f6a9c2ddf0d18ea7316ac03ea9ac5fde092d0f47d437a"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/packets/grattan-gas-2026-05-31-lens02.json",
+      "sha256": "34a2f0dcec8893d937f4bc22915ebd598c956e4c92e8ad2181bd457b393fa14c"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/packets/regis-underground-2024-05-07-lens02.json",
+      "sha256": "1966bf1f6513fcc3121da340f5ed7ff15e4e280656ee441a2019fa90e429d436"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/review/annotation-review.json",
+      "sha256": "79c6b78a10d887915f715f71a20976a713fbc3d93d83e34afdca831fa7850171"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/review/institutional-reading-review.json",
+      "sha256": "c926db7c61a20663e730c1407075c720bbf0d582388b8e49664ab1642acff384"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/review/institutional-reading-verification.json",
+      "sha256": "dad7377b1c42a682fe489daeac5f0e5245ae2ec55a2831090f29124109d88725"
+    },
+    {
+      "path": "power-map/14-article-lens/v0.2/release-verification.json",
+      "sha256": "6494514da5fc0dbe9097a30dfe5f692101512dfe10f751eccb9a76a2ffbb8fdb"
+    }
+  ],
+  "boundaries": [
+    "These readings add explanation, not new canonical entities, statutory powers or incident/project outcomes.",
+    "Original packet review does not approve new prose. Separate bounded assistant review applies to pinned essay bytes; it is not human P approval.",
+    "BBC retrieval and DWER direct-access failures remain disclosed. Source rereading does not establish historical page contents, authenticated technical logs or operative licence scope.",
+    "Newly observed FY24 report publication metadata is confined to author/reviewer notes; original unknown-date annotations are untouched.",
+    "Nothing was published, sent to external recipients, imported into the ontology, or used to activate an MCP."
+  ],
+  "original_reviewed_files_modified": false,
+  "canonical_writes": false,
+  "published": false,
+  "mcp_activated": false,
+  "outreach": false
+}

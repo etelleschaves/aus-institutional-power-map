@@ -1,0 +1,185 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "smc-performance-test-submission-2026",
+  "title": "A Stronger Superannuation Performance Test",
+  "catalog_source_id": "src-smc-performance-test-submission-2026",
+  "canonical_url": "https://smcaustralia.com/wp-content/uploads/2026/06/SMC-final-submission-strengthening-the-superannuation-performance-test.pdf",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-26",
+  "expected_sha256": "3b67e32e7d9aa58dc03c341a8b3171b81736b1f5fe27b467e2f5e86c65e575ec",
+  "records": [
+    {
+      "source_external_key": "organisation:super-members-council",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, letterhead and executive summary",
+        "required_terms": ["SUPER MEMBERS COUNCIL OF AUSTRALIA LIMITED", "SMC welcomes the opportunity"],
+        "paraphrase": "The submission identifies Super Members Council of Australia Limited as its author."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": ["industry_peak_body"],
+        "canonical_name": "Super Members Council of Australia",
+        "aliases": [{"name": "SMC", "alias_type": "acronym", "valid_from": null, "valid_to": null}],
+        "external_ids": [{"system": "official_website", "value": "https://smcaustralia.com", "valid_from": null, "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["CAP", "CONS", "INFO"],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:smc:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, opening and executive summary",
+        "required_terms": ["Treasury’s consultation paper", "A Stronger Superannuation Performance Test"],
+        "paraphrase": "SMC states that the document responds to Treasury's consultation."
+      },
+      "payload": {
+        "event_id": "evt-0e7dcca664fc564daa36851173cc5201",
+        "event_type": "submission_made",
+        "name": "Super Members Council submission on the 2026 performance-test consultation",
+        "description": "Public submission responding to Treasury's 2026 performance-test options.",
+        "event_date": null,
+        "event_end_date": null,
+        "date_precision": "unknown",
+        "decision_stage": "consultation",
+        "participant_external_ids": [{"system": "official_website", "value": "https://smcaustralia.com", "role": "submitter"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {"document_sha256": "3b67e32e7d9aa58dc03c341a8b3171b81736b1f5fe27b467e2f5e86c65e575ec"}
+      }
+    },
+    {
+      "source_external_key": "relationship:smc:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, opening paragraph",
+        "required_terms": ["SMC welcomes the opportunity to comment", "Treasury’s consultation paper"],
+        "paraphrase": "SMC declares that it is making a response to the Treasury consultation."
+      },
+      "payload": {
+        "subject_external_ids": [{"system": "official_website", "value": "https://smcaustralia.com"}],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "valid_from": null,
+        "valid_to": null,
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": ["CONSULTATIVE"],
+        "decision_stages": ["consultation"],
+        "qualifiers": {"document": "public submission"},
+        "basis_event_ids": ["evt-0e7dcca664fc564daa36851173cc5201"]
+      }
+    },
+    {
+      "source_external_key": "claim:smc:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 8,
+        "locator": "PDF p. 8, Option 1.1 safeguards and Option 1.2",
+        "required_terms": ["If Government adopts this approach", "strong safeguards", "SMC does not support this option"],
+        "paraphrase": "SMC conditionally accepts Option 1.1 with safeguards and rejects Option 1.2."
+      },
+      "payload": {
+        "claim_id": "clm-cda1f61b00645239b707ce294f50d95b",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://smcaustralia.com"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-0e7dcca664fc564daa36851173cc5201",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Accept Option 1.1 only with tight safeguards; reject the broader Option 1.2 adjustment.",
+        "reasons": ["Protect test integrity", "Deter gaming", "Avoid diluting member returns"],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:smc:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 9,
+        "locator": "PDF p. 9, Option 2 opening",
+        "required_terms": ["SMC does not support this option as a standalone replacement", "SRP frontier"],
+        "paraphrase": "SMC rejects the SRP as the sole test while recognising theoretical advantages."
+      },
+      "payload": {
+        "claim_id": "clm-cc7c4675a4035ad399cb279b56b679ae",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://smcaustralia.com"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-0e7dcca664fc564daa36851173cc5201",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Do not use the simple reference portfolio as a standalone replacement; use it only as one metric in a wider framework.",
+        "reasons": ["Model subjectivity", "Transition risk", "Potential new tracking incentives"],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:smc:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 11,
+        "locator": "PDF p. 11, Option 3",
+        "required_terms": ["SMC supports regular review", "good regulatory practice"],
+        "paraphrase": "SMC supports structured, recurring benchmark review."
+      },
+      "payload": {
+        "claim_id": "clm-61ee576347cf5bec9e73637d0db1fbd3",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://smcaustralia.com"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-0e7dcca664fc564daa36851173cc5201",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support a first review three years after implementation followed by five-yearly reviews.",
+        "reasons": ["Keep benchmarks representative", "Review fee and tax assumptions", "Limit benchmark hugging"],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:smc:externally-directed-products",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 11,
+        "locator": "PDF p. 11, Option 4 opening",
+        "required_terms": ["SMC strongly supports Treasury’s proposal", "externally directed platform products"],
+        "paraphrase": "SMC strongly supports extending the test to externally directed platform products."
+      },
+      "payload": {
+        "claim_id": "clm-c7a657915c2d5d9e9d0d2c79bb48226f",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://smcaustralia.com"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-0e7dcca664fc564daa36851173cc5201",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Strongly support extending the test to externally directed platform products.",
+        "reasons": ["Close the consumer-protection gap", "Increase trustee and provider accountability"],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

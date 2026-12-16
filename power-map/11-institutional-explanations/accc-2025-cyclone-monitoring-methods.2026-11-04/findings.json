@@ -1,0 +1,151 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "bounded_question": "What do the original2025ACCCreport methods define for datasets,pre/postperiods,denominators,risk groups and caveats,without reproducing raw causal or individual outcomes?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/arpc-cyclone-participation-backing-outcome-boundaries.2026-11-04/findings.json",
+    "sha256": "4bf60de0f648b61567bb2a812be274d53a05446835ec7d857228b8543183d7fc"
+  },
+  "rows": [
+    {
+      "id": "CM1",
+      "finding": "The report describes 21 insurers and usual 30 September 2022/2023/2024 policy snapshots,with date/data exceptions.",
+      "anchor_ids": [
+        "identity",
+        "data-dates"
+      ],
+      "qualification": "Reported collection/QA,not independent input verification or 21 fully comparable contributors to every analysis. Policy,aggregate and quote sources remain distinct.",
+      "claim_type": "attributed_data_population_and_dates"
+    },
+    {
+      "id": "CM2",
+      "finding": "Pre/postcomparisons follow insurer/product entry and pricing dates,usually up to 12 months each side;the 2025 method includes new and renewing policies without same-property matching.",
+      "anchor_ids": [
+        "prepost"
+      ],
+      "qualification": "Some unmatched-season preobservations excluded. This is not a fixed common treatment date,paired renewal panel or this study reproducing a causal model.",
+      "claim_type": "staggered_comparison_and_cohort_change"
+    },
+    {
+      "id": "CM3",
+      "finding": "The report estimates in-scope analysis coverage of 92% home, 87% strata and 76% SME,and splits multiple buildings under one policy into analysis units.",
+      "anchor_ids": [
+        "coverage-unit"
+      ],
+      "qualification": "These are report-specific dataset/unit definitions,not population-insurance rates,distinct legal contracts,households or universal retail reach.",
+      "claim_type": "coverage_and_analysis_unit"
+    },
+    {
+      "id": "CM4",
+      "finding": "Premium definitions distinguish paid-policy means and per $100,000 sum insured measures,with tax/fee/coverage and inflation qualifications.",
+      "anchor_ids": [
+        "prices"
+      ],
+      "qualification": "Paid means include GST, stamp duty, levies and embedded commissions, excluding extra broker charges and unaccepted quotes. Building/coverage differences remain. General CPI base 2023\u201324 has nominal exceptions; per-sum-insured inflation treatment is qualified, not exact equivalence. No individual dollar saving.",
+      "claim_type": "denominator_price_and_inflation_limits"
+    },
+    {
+      "id": "CM5",
+      "finding": "Risk groups use ARPC 1 October 2022 wind bands:A=nil,B\u2013N=low,O\u2013W=medium/high.",
+      "anchor_ids": [
+        "risk-geography"
+      ],
+      "qualification": "A cyclone-risk proxy,not precise current property risk. Northern-region,SA3 and CRESTA geographies have different scopes and cannot silently substitute for each other.",
+      "claim_type": "dated_risk_proxy_and_geography"
+    },
+    {
+      "id": "CM6",
+      "finding": "Hypothetical quote data has an April 2023 profile break/scaling and reflects initial automated responses;Finity review is not validation.",
+      "anchor_ids": [
+        "quotes-QA"
+      ],
+      "qualification": "Indicative quotes are not actual premiums bought,negotiated outcomes or all-risk/customer availability. Reported QA does not mean this study validated microdata.",
+      "claim_type": "quote_series_and_validation_boundary"
+    },
+    {
+      "id": "CM7",
+      "finding": "Anonymous insurer numbers are not consistent identity keys across report sections.",
+      "anchor_ids": [
+        "anonymous-labels"
+      ],
+      "qualification": "Do not merge Insurer 1 across charts,identify a company,allocate canonical IDs or infer a continuing actor solely from a reused label.",
+      "claim_type": "identity_false_merge_control"
+    },
+    {
+      "id": "CM8",
+      "finding": "Recommendation: attach dataset,pricing window,cohort,unit,risk edition and caveats to each report claim.",
+      "anchor_ids": [
+        "data-dates",
+        "prepost",
+        "coverage-unit",
+        "prices",
+        "risk-geography",
+        "quotes-QA",
+        "anonymous-labels"
+      ],
+      "qualification": "Assistant mode 2 recommendation only. Definitions now sourced in selected original methods,but no raw replication,individual saving/receipt,universal retail outcome or expanded causal claim. Prior ARPC 37% comparison remains unresolved.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "publication_date": "2025-07-22",
+    "report_ordinal": 4,
+    "PDF_pages": 132,
+    "full_report_available": true,
+    "all_pages_reviewed": false,
+    "selected_methods_text_read": true,
+    "reported_insurers_collected": 21,
+    "usual_policy_snapshot_dates": [
+      "2022-09-30",
+      "2023-09-30",
+      "2024-09-30"
+    ],
+    "snapshot_exceptions_reported": true,
+    "usual_pre_post_windows_months_each": 12,
+    "same_property_matching_in_2025": false,
+    "new_and_renewing_policies_included": true,
+    "reported_in_scope_dataset_percent": {
+      "home": 92,
+      "strata": 87,
+      "SME": 76
+    },
+    "multiple_buildings_split_into_analysis_units": true,
+    "normalised_premium_denominator": "per AUD100000suminsured",
+    "general_CPI_index_base": "2023-24",
+    "nominal_exceptions_and_per_sum_insured_inflation_qualification": true,
+    "risk_band_edition_date": "2022-10-01",
+    "risk_groups": {
+      "nil": "A",
+      "low": "B-N",
+      "medium_high": "O-W"
+    },
+    "risk_is_proxy": true,
+    "quote_profile_break_month": "2023-04",
+    "quote_initial_automated_responses": true,
+    "Finity_review_not_validation": true,
+    "insurer_number_keys_persistent_across_sections": false,
+    "paid_premium_includes": [
+      "GST",
+      "stamp duty",
+      "applicable levies",
+      "embedded commissions"
+    ],
+    "paid_premium_excludes": [
+      "additional broker fees or commissions",
+      "quotes not taken up"
+    ],
+    "building_characteristics_and_policy_coverage_not_fully_controlled": true
+  },
+  "stage_boundaries": {
+    "private_policy_microdata_accessed": false,
+    "raw_calculation_or_causal_identification_reproduced": false,
+    "individual_savings_receipts_or_current_universal_retail_outcomes_verified": false,
+    "ARPC2026_measure_comparability_resolved": false,
+    "original_legal_collection_direction_or_notice_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

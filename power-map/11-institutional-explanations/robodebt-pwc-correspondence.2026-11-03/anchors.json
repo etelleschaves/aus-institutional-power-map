@@ -1,0 +1,66 @@
+{
+  "manual_rows": [
+    {
+      "id": "signature-request",
+      "source_id": "order-transmittal",
+      "pdf_pages": [
+        1
+      ],
+      "locator": "Attachment header and body, PWC.1007.1001.0166",
+      "analyst_observation": "14February2017 transmittal names Official Order D281020851 Final.pdf and requests supplier signature/return before arranging departmental delegate signature.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "reported-signed-return",
+      "source_id": "order-response",
+      "pdf_pages": [
+        1
+      ],
+      "locator": "Quoted supplier reply, PWC.1007.1001.0178",
+      "analyst_observation": "Supplier states that an attached copy is signed; this is a contemporaneous sender report, not inspection of the attached signed instrument.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "procurement-forwarding",
+      "source_id": "order-response",
+      "pdf_pages": [
+        1
+      ],
+      "locator": "Top response, PWC.1007.1001.0178",
+      "analyst_observation": "DHS says it has forwarded the material to procurement. Receipt/forwarding is distinct from Commonwealth countersignature or acceptance of delivered work.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "attachment-boundary",
+      "source_id": "order-response",
+      "pdf_pages": [
+        2
+      ],
+      "locator": "Attachment-deleted marker, PWC.1007.1001.0179",
+      "analyst_observation": "Reader includes a deleted-attachment marker for the named Official Order PDF. No separate signed-copy bytes or signatures were inspected; no inference about motive or destruction of the original record.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "invoice-attachment",
+      "source_id": "invoice-email",
+      "pdf_pages": [
+        1
+      ],
+      "locator": "Header and body, PWC.1007.1001.1825",
+      "analyst_observation": "7June2017 email names Tax Invoice Number NAT37047704_DHS_20170607.pdf and calls it the second invoice for BPI Phase1 work. No customer reply, acceptance certification or remittance appears in this one-page exhibit.",
+      "source_hash_bound": false
+    },
+    {
+      "id": "sender-label",
+      "source_id": "invoice-email",
+      "pdf_pages": [
+        1
+      ],
+      "locator": "Corporate signature block, PWC.1007.1001.1825",
+      "analyst_observation": "Signature uses PricewaterhouseCoopers Consulting (Australia) Pty Limited; predecessor invoice/order label PricewaterhouseCoopers ABN52780433757 is not silently merged with that company.",
+      "source_hash_bound": false
+    }
+  ],
+  "visual_review": [],
+  "scope": "Six manual text locators across four distinct PDF source-pages. Full reader text of the three small exhibits inspected; OCR/extraction and redaction limits remain. No hashes/fresh extraction or image verification."
+}

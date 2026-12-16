@@ -1,0 +1,156 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "query": "site.dcceew.gov.au central queensland coal project 2016 7851 refusal decision 2023 EPBC notice",
+      "domains": []
+    },
+    {
+      "query": "\"Central Queensland Coal\" \"refuse\" \"2023\"",
+      "domains": [
+        "dcceew.gov.au",
+        "minister.dcceew.gov.au",
+        "epbcpublicportal.environment.gov.au"
+      ]
+    },
+    {
+      "query": "\"2016/7851\" \"decision\"",
+      "domains": [
+        "epbcpublicportal.environment.gov.au",
+        "dcceew.gov.au"
+      ]
+    },
+    {
+      "query": "\"Central Queensland Coal\" \"2016/7851\" \"refusal\"",
+      "domains": [
+        "dcceew.gov.au",
+        "environment.gov.au",
+        "qld.gov.au"
+      ]
+    },
+    {
+      "query": "\"Central Queensland Coal\" \"8 February 2023\"",
+      "domains": [
+        "minister.dcceew.gov.au",
+        "dcceew.gov.au"
+      ]
+    },
+    {
+      "query": "\"Central Queensland Coal\" \"decision\" \"refused\" \"2023\"",
+      "domains": [
+        "epbcpublicportal.environment.gov.au"
+      ]
+    },
+    {
+      "query": "\"Styx\" \"2016/7851\"",
+      "domains": [
+        "epbcpublicportal.environment.gov.au"
+      ]
+    }
+  ],
+  "coverage": "Seven queries, five selected official sources and three observed link clicks. Only selected report/advice portions examined; other projects and large unrelated FOI results not opened. Not a full EPBC register/history or court search.",
+  "legacy_link_failure": {
+    "target": "https://epbcnotices.environment.gov.au/referralslist",
+    "source": "Observed QLD page link13",
+    "result": "web reader400 Timeout fetching",
+    "retry": false
+  },
+  "download_attempts": [
+    {
+      "id": "qld-project",
+      "url": "https://www.qld.gov.au/environment/management/environmental/eis-process/projects/completed/central-qld-coal-project",
+      "started_at": "2026-11-03T13:19:41.480943+00:00",
+      "completed_at": "2026-11-03T13:19:42.302568+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "status": "failed; no retry"
+    },
+    {
+      "id": "minister",
+      "url": "https://minister.dcceew.gov.au/plibersek/transcripts/sky-news-interview-minister-environment-and-water-tanya-plibersek-10",
+      "started_at": "2026-11-03T13:19:42.305070+00:00",
+      "completed_at": "2026-11-03T13:20:23.312831+00:00",
+      "error": "The read operation timed out",
+      "status": "failed; no retry"
+    },
+    {
+      "id": "iesc-index",
+      "url": "https://www.iesc.gov.au/projectadvice/central-qld-project-advice-2017-091",
+      "started_at": "2026-11-03T13:20:23.315451+00:00",
+      "completed_at": "2026-11-03T13:21:04.213248+00:00",
+      "error": "The read operation timed out",
+      "status": "failed; no retry"
+    },
+    {
+      "id": "qld-report",
+      "url": "https://www.qld.gov.au/__data/assets/pdf_file/0030/163875/central-queensland-coal-eis-assessment-report.pdf",
+      "started_at": "2026-11-03T13:21:04.215626+00:00",
+      "completed_at": "2026-11-03T13:21:05.004518+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "status": "failed; no retry"
+    },
+    {
+      "id": "iesc-advice",
+      "url": "https://www.iesc.gov.au/sites/default/files/2022-07/iesc-advice-central-qld-2017-091.pdf",
+      "started_at": "2026-11-03T13:21:05.007109+00:00",
+      "completed_at": "2026-11-03T13:21:45.611979+00:00",
+      "error": "The read operation timed out",
+      "status": "failed; no retry"
+    }
+  ],
+  "new_denials": [
+    {
+      "id": "qld-project",
+      "url": "https://www.qld.gov.au/environment/management/environmental/eis-process/projects/completed/central-qld-coal-project",
+      "started_at": "2026-11-03T13:19:41.480943+00:00",
+      "completed_at": "2026-11-03T13:19:42.302568+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "status": "failed; no retry"
+    },
+    {
+      "id": "qld-report",
+      "url": "https://www.qld.gov.au/__data/assets/pdf_file/0030/163875/central-queensland-coal-eis-assessment-report.pdf",
+      "started_at": "2026-11-03T13:21:04.215626+00:00",
+      "completed_at": "2026-11-03T13:21:05.004518+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "status": "failed; no retry"
+    }
+  ],
+  "technical_failures": [
+    {
+      "id": "minister",
+      "url": "https://minister.dcceew.gov.au/plibersek/transcripts/sky-news-interview-minister-environment-and-water-tanya-plibersek-10",
+      "started_at": "2026-11-03T13:19:42.305070+00:00",
+      "completed_at": "2026-11-03T13:20:23.312831+00:00",
+      "error": "The read operation timed out",
+      "status": "failed; no retry"
+    },
+    {
+      "id": "iesc-index",
+      "url": "https://www.iesc.gov.au/projectadvice/central-qld-project-advice-2017-091",
+      "started_at": "2026-11-03T13:20:23.315451+00:00",
+      "completed_at": "2026-11-03T13:21:04.213248+00:00",
+      "error": "The read operation timed out",
+      "status": "failed; no retry"
+    },
+    {
+      "id": "iesc-advice",
+      "url": "https://www.iesc.gov.au/sites/default/files/2022-07/iesc-advice-central-qld-2017-091.pdf",
+      "started_at": "2026-11-03T13:21:05.007109+00:00",
+      "completed_at": "2026-11-03T13:21:45.611979+00:00",
+      "error": "The read operation timed out",
+      "status": "failed; no retry"
+    }
+  ],
+  "denied_targets_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "inherited_stops_preserved": true,
+  "scope_basis": "Original checkpoint sections7–8: contrasting state executive/regulatory operational chain; agenda environment and reef institutions. Case distinguishes assessment, advice and approval rather than adding titles.",
+  "limitations": [
+    "Original federal refusal instrument not found in bounded search.",
+    "No current legal status or complete appeal history checked.",
+    "No exhaustive original project EIS/proponent submission, later IESC advice or ministerial decision-file review.",
+    "No retry of inherited NT/ACT or other denied sources; fresh direct failures recorded and stopped."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "release": "Institutional Article Lens 0.1",
+  "verified_on": "2026-10-20",
+  "status": "local_release_checks_passed_with_research_limits",
+  "verification_scope": "Technical consistency, separate bounded assistant reviews of two pilot packets, and one isolated new-article workflow test. Not a factual, legal or security certification.",
+  "checks": [
+    {"name": "unit_and_regression_tests", "result": "passed", "count": 39, "runner": "power-map/system/.venv/bin/python -B -m unittest discover -s power-map/14-article-lens/tests -p 'test_*.py' -v"},
+    {"name": "pilot_packet_validation", "result": "passed", "count": 2},
+    {"name": "pilot_render_generation_and_check", "result": "passed", "count": 2, "note": "Explicit render --write followed by nonwriting render --check."},
+    {"name": "preservation_hashes", "result": "passed", "count": 9, "note": "Only the files listed in preservation.sha256 are covered; not a whole-vault comparison."},
+    {"name": "skill_quick_validate", "result": "passed", "runner": "System Python with skill-creator/scripts/quick_validate.py"},
+    {"name": "skill_installation", "result": "symlink_verified", "path": "<local-codex>/skills/institutional-article-lens", "target": "power-map/14-article-lens/skills/institutional-article-lens", "limit": "Disk installation verified; UI picker discovery was not tested."},
+    {"name": "new_article_forward_test", "result": "passed_with_limits", "record": "review/forward-test.json", "preserved_input_validation": "Root CLI validation passed for one draft packet."}
+  ],
+  "pilot_reconciliation": [
+    {
+      "packet": "packets/bbc-openai-2026-09-24.json",
+      "review": "review/bbc-independent-review.json",
+      "separately_reconciled_sha256": "52c938967ac27c1232cb1798e315b6dba9fd9ade5b566a8371e06f4375bf3275",
+      "final_sha256": "40e708058982abf4178dc5de4e72588103803806340126a52b20b64bf9e8694a",
+      "changes_after_separate_reconciliation": "Only review metadata: assistant-reviewed state, reviewer, date and bounded review note. No claim, source, identity or graph changes.",
+      "remaining_limits": "The separate reviewer could not reproduce BBC full-body/header/absence-of-name inspection. Five primary sources and eight central claims were checked; no independent forensic, legal or identity adjudication.",
+      "human_approved": false
+    },
+    {
+      "packet": "packets/regis-underground-2024-05-07.json",
+      "review": "review/regis-independent-review.json",
+      "separately_reviewed_sha256": "3286d6015ff7ada129aa492fa6d273a11c8f41f7ad9c5938195e48d37f6366e0",
+      "final_sha256": "666bc14bd56925a27b05f1b6016e146baff4a8034c9a174048d09cfb755c6c25",
+      "changes_after_separate_review": "Review metadata updated. Root also narrowed c-board's limit wording: the report covers a quarter ending after the cutoff, but its exact publication date is unverified. This aligns the prose with the already-unknown source publication date; no new fact, source or edge was added.",
+      "remaining_limits": "DWER core association partly reproduced from index-only material, not a full operative instrument or cover-detail audit. A newly found scope lead remains only in the independent review and is not silently promoted into the packet.",
+      "human_approved": false
+    }
+  ],
+  "file_hashes": {
+    "tools/lens.py": "58d009aa7105dda680a146318f6c1dc5a213cf68dfe1a899feb99e75e0b56b45",
+    "schema.json": "aa484998bf087e76cb108bbb89873a1e174b7c44743635d0603fa2ed259b135b",
+    "tests/test_lens.py": "bf0dd1690ca8d4bc6acd7f8183bfd314e4bf6aeb77c740cf1425d312ef81cf8a",
+    "inventory.json": "6f8275f7ccdc51e7621fd4ee3bdcbdb2e52489db6a3366288907ecab3d7fae85",
+    "preservation.sha256": "1c7ee729921938a6c48d92b67b7368cf3a422890f7a7d561df4413c3ade2fed0",
+    "skills/institutional-article-lens/SKILL.md": "c7d828c0206ee4f2dc96e2fa8caa3302d99804c926e26c00271ca6f369daa083",
+    "skills/institutional-article-lens/references/packet-format.md": "b47d777ac00ce2793360d3558491e3e38bdb50eb17fdea7c06309128ef5ca1db",
+    "skills/institutional-article-lens/agents/openai.yaml": "82aca0b88afbefed22f955168fa1f1dff1c5eca6a4c658ca70dce541ba6c97a9",
+    "reports/bbc-openai-2026-09-24.md": "cc3b28f639efb25b436732bba51097fa3864405f7eee22720e9ef33400408d90",
+    "reports/regis-underground-2024-05-07.md": "2e60569c50de09e3f50d6d0d4c339e9d6173c8f6054d2282b4b2c680e548aaa3",
+    "review/bbc-independent-review.json": "c21fac5585da7c90902943469af0e527b02bb1ccd5a3e2b97eb0bde808384a1a",
+    "review/regis-independent-review.json": "221ec523347735232acf165f47a98b90d0278131cc379b7232cacf53ed36eef7",
+    "review/forward-test-transport.packet.json": "cc56ff1ac3af98bf8328f603c6dc36c9c5782993e051ff8598ffc3091f621082"
+  },
+  "remaining_work": [
+    "A concise local reader/Atlas adapter is separate; static Atlas URL ingestion has not been implemented.",
+    "Structured intervals and selected updates within mutable sources need a separate schema design before implementation.",
+    "Authority, identity and missing-document gaps in individual packets remain open.",
+    "Broader evaluation across article types, adversarial text, ambiguous identities and inaccessible sources is still needed."
+  ],
+  "boundaries": {
+    "canonical_admission": false,
+    "database_mutation": false,
+    "atlas_modified": false,
+    "email_or_outreach": false,
+    "published": false,
+    "mcp_activated": false,
+    "human_approval_claimed": false
+  }
+}

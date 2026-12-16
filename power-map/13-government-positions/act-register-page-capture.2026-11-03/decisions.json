@@ -1,0 +1,61 @@
+{
+  "recorded_on": "2026-11-03",
+  "approval_actor": "assistant_acting_under_delegated_authority",
+  "authority_ref": {
+    "path": "power-map/00-governance/delegated-research-auto-approval.2026-11-03.json",
+    "sha256": "8cbddf319b47788b9d2c8956fea2ee32a94a5c8a817fbb6c7aa15ed542972ec4"
+  },
+  "individual_user_review": false,
+  "independent_review": false,
+  "prior_policy_decision_ref": {
+    "path": "power-map/13-government-positions/act-local-archive.2026-11-03/policy-decision.json",
+    "sha256": "3ebd69c5076f8e1a0b4e92ed2e4374eb868985751d62095b73ea72406cbf9f0c"
+  },
+  "rows": [
+    {
+      "id": "ACT-PAGE1",
+      "status": "accepted_bounded_research",
+      "statement": "Preserve the five current Register metadata responses and Register copyright response unaltered, with their actual network retrieval times and precise semantic anchors.",
+      "rationale": "All six successful responses contain the relevant substantive text. The current Register page confirms its JACS referral; earlier inspected JACS terms and exceptions support this bounded unaltered local use.",
+      "scope_ids": [
+        "ACT-S1",
+        "ACT-S5",
+        "ACT-S9",
+        "ACT-S11",
+        "ACT-G2-INDEX",
+        "POLICY-REGISTER"
+      ]
+    },
+    {
+      "id": "ACT-PAGE2",
+      "status": "accepted_bounded_research",
+      "statement": "Retain NI2019-766’s informational-status note alongside its generic notification statement, without treating this capture as a legal resolution or new exercise finding.",
+      "rationale": "Both statements occur in the same saved response. The distinction was already unresolved in accepted research."
+    },
+    {
+      "id": "ACT-PAGE3",
+      "status": "accepted_bounded_research",
+      "statement": "Leave the JACS policy as reference-only after HTTP 403 on direct retrieval; do not retry the denied route or describe its bytes as archived.",
+      "rationale": "The five metadata targets and Register policy referral completed independently. The failed response was not stored."
+    }
+  ],
+  "policy_scope": "Only six named Register HTML responses, not third-party scripts/assets or all website content. No source-specific alternate copying terms were identified in the targeted response inspection; previously recorded licence exceptions remain.",
+  "copyright_attribution": "© Australian Capital Territory",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "holds_released": [],
+  "uploads_authorized": false,
+  "catalogue_or_canonical_application": false
+}

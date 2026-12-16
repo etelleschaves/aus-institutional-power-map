@@ -1,0 +1,55 @@
+{
+  "target_pui": "84421446069940",
+  "existing_entity_id": "ent-9526c7778e605bc8958ec2014812df2a",
+  "rows": [
+    {
+      "id": "AVP-F1",
+      "assertion_type": "observed",
+      "source_ids": [
+        "AVP-S1"
+      ],
+      "claim": "The independently accessible undated legacy APRA workbook lists the exact PUI as AvSuper Growth (MySuper), MySuper Products row18.",
+      "qualification": "Identity/listing observation only. Extract date unverified; no new current status, commencement, cancellation or destination claim."
+    },
+    {
+      "id": "AVP-F2",
+      "assertion_type": "observed",
+      "source_ids": [
+        "AVP-S2",
+        "AVP-S3"
+      ],
+      "claim": "The workbook labelled 2 November 2026 contains 50 MySuper data rows and no exact target-PUI match.",
+      "qualification": "Absence in this specific listing is not cancellation, transfer or successor evidence; no event date inferred."
+    },
+    {
+      "id": "AVP-F3",
+      "assertion_type": "search_observation",
+      "source_ids": [
+        "AVP-S1",
+        "AVP-S2",
+        "AVP-S3"
+      ],
+      "claim": "The bounded search did not establish an official product-specific transfer schedule or authorisation record linking this PUI to a destination.",
+      "qualification": "Not proof no such record or event exists. Historical register coverage and product allocation remain incomplete."
+    }
+  ],
+  "product_specific_transfer_date": null,
+  "product_authorisation_cancellation_date": null,
+  "receiving_product_pui": null,
+  "accepted_product_lineage_events": [],
+  "conflicting_amounts_preserved": [
+    {
+      "source": "Original ART financial report note7/p78",
+      "amount": 2343,
+      "unit": "AUD million"
+    },
+    {
+      "source": "Original ART completion announcement dated7May2024",
+      "amount": 2.43,
+      "unit": "AUD billion FUM"
+    }
+  ],
+  "amount_reconciliation": "unresolved",
+  "original_register_pending_count": 39,
+  "fund_transfer_implies_product_continuity": false
+}

@@ -1,0 +1,87 @@
+{
+  "target_event": "AER approval recorded 21 May 2025",
+  "target_date": "2025-05-21",
+  "NER_version": 227,
+  "NER_interval": [
+    "2025-03-27",
+    "2025-05-21"
+  ],
+  "NEL_authorised_edition_interval": [
+    "2025-04-10",
+    "2025-12-17"
+  ],
+  "NEL_substantive_verification": "blocked_after_download_403; only prior edition/contents observations retained",
+  "case_control_period": [
+    "2025-07-01",
+    "2030-06-30"
+  ],
+  "pricing_year": [
+    "2025-07-01",
+    "2026-06-30"
+  ],
+  "case_classification": "initial_pricing_proposal_inference_from_inherited_period_dates",
+  "inherited_event_rows": [
+    {
+      "event": "Multi-year determination released",
+      "date": "2025-04-30",
+      "evidence": "Inherited revenue-decision packet",
+      "period": "2025\u201330"
+    },
+    {
+      "event": "Annual proposal stage",
+      "date": "2025-05-07",
+      "evidence": "Decision page process navigation; no proposal-model assessment",
+      "period": "2025\u201326"
+    },
+    {
+      "event": "Annual approval",
+      "date": "2025-05-21",
+      "source_id": "decision",
+      "anchor_id": "approval"
+    },
+    {
+      "event": "Tariffs due to commence",
+      "date": "2025-07-01",
+      "source_id": "reasons",
+      "anchor_id": "reasons-approval"
+    },
+    {
+      "event": "Annual period ends",
+      "date": "2026-06-30",
+      "source_id": "decision",
+      "anchor_id": "approval"
+    }
+  ],
+  "inherited_unresolved_discrepancies": [
+    {
+      "id": "first-year-label",
+      "value": 930.9,
+      "table_year": "2025-26",
+      "narrative_year": "2024-25",
+      "resolved": false
+    },
+    {
+      "id": "revised-proposal-date",
+      "register_date": "2024-12-02",
+      "overview_footnote_label": "December2025",
+      "resolved": false
+    },
+    {
+      "id": "unsmoothed-change-rounding",
+      "displayed_values_difference": 38.3,
+      "source_stated_difference": 38.2,
+      "possible_explanation": "Unrounded model inputs, not checked",
+      "resolved": false
+    }
+  ],
+  "inherited_conflicts_ref": {
+    "path": "power-map/11-institutional-explanations/aer-sapn-revenue-decision.2026-11-03/measures.json",
+    "sha256": "dc7ec4c3a814dac3490dbe36942c5c767a11a5e33f4fa20f6857be6ff3907c17"
+  },
+  "prior_packet_ref": {
+    "path": "power-map/11-institutional-explanations/aer-sapn-annual-pricing.2026-11-03/comparison.json",
+    "sha256": "9db6e9c2c1e0d4075ffa7aaf7a4665079359137934d3f0cf634b8b08a21dd07b"
+  },
+  "canonical_edges_proposed": [],
+  "research_only": true
+}

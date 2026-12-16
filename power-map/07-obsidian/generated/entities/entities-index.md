@@ -1,0 +1,547 @@
+---
+maw_generated: true
+record_kind: "entities_index"
+record_id: "entities-index"
+title: "Entities index"
+snapshot_date: "2026-10-01"
+snapshot_sha256: "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483"
+---
+<!-- MAW-AUS GENERATED VIEW — DO NOT EDIT -->
+
+# Entities index
+
+- [[ent-906d77ddc18f5a3b91e86f6d056d7e47|1 AND ONE PTY LTD]] — organisation
+- [[ent-42e8a064180b55199bd95d54392b2adb|1LM PTY LTD]] — organisation
+- [[ent-055a181f11af59a3b2c7867bbb3bdffa|35 SOUTH ADVISORS PTY LTD]] — organisation
+- [[ent-78ff3bc539d85121a0f057f13d8deb00|4D INVESTMENTS PTY LIMITED & BUJARI PTY LTD & GUTHRIE & LEE (AUSTRALIA) PTY. LTD. & KNJG PTY LTD & MSOW PTY LTD & ROSEKIRK PTY LTD & R.C SCOTT & TGRA PTY LTD]] — organisation
+- [[ent-a8a6a23399bc55638a739606877a4fa1|89 DEGREES EAST PTY. LTD.]] — organisation
+- [[ent-4d354a72bf8b55208c74d344719f8a7d|AALTO PTY LTD]] — organisation
+- [[ent-ddfd0c8d0cea50c090f8c2b789b58dec|ABT ASSOCIATES PTY LTD]] — organisation
+- [[ent-a18cc45239c55f06863bd18f441af86c|ACCC Commission (decision-making body)]] — arrangement
+- [[ent-ffa2c06a4a405462b40aa9e181a398cc|ACCENTURE AUSTRALIA PTY LIMITED]] — organisation
+- [[ent-acc7bf47c8fd58d4b89f683f59772f11|ACIL ALLEN PTY LIMITED]] — organisation
+- [[ent-ece6c0e9ac1351d8b424fcb63fee69ea|ACUMENTIS PTY LTD]] — organisation
+- [[ent-3cfcc4d627765200b951ecded3d47756|ADF MySuper]] — product
+- [[ent-c8c83ae2fdc75e5c8885504471433e26|AECOM AUSTRALIA PTY LTD]] — organisation
+- [[ent-0dc5080478b75040983e8c875e0de99f|AFLPA & AFL Industry MySuper]] — product
+- [[ent-e145b76f36405e74a7b4bc7ff071ccf3|AGORA CONSULTING PTY LTD]] — organisation
+- [[ent-8e52679f738455ae9f1f95d99a976b00|AHA PTY LTD]] — organisation
+- [[ent-5a192b951cbf5f7b8dda2789c8abd02e|AITHER PTY LTD]] — organisation
+- [[ent-c7f66954c52d514bbcaf33488969ab09|ALDERMANE PTY LTD]] — organisation
+- [[ent-5ae3edfafd2256c4bfad937bbb3894d4|ALLEN AND CLARKE CONSULTING PTY LTD]] — organisation
+- [[ent-66da440ca4625c0cbd341801d12a16b7|ALLUVIUM CONSULTING PTY LTD]] — organisation
+- [[ent-7f9c49c21bd2511f96038ea0811cc194|AMG MySuper]] — product
+- [[ent-250dde6c09ec5dc1aa7874ef9f741aa2|AMIST MySuper]] — product
+- [[ent-65ded6930c1353c397f743f73f244bdb|AMP MySuper No.3]] — product
+- [[ent-cf7b33c2600355fb949aa90a841ffc86|AMP Super Fund]] — organisation
+- [[ent-58f281d01e675b0aa93f79ecb6c0d0ad|ANZ Australian Staff Superannuation Scheme]] — organisation
+- [[ent-b0617ec9ab535d3bbee360158a2138de|ANZ Smart Choice Super for QBE Management Services Pty Ltd and their employees]] — product
+- [[ent-e696063b5a1e5288ae6fbc48a5e3b561|ANZ Smart Choice Super for employers and their employees]] — product
+- [[ent-4db720e7fda15881b0d476804ffe7730|ANZ Staff MySuper]] — product
+- [[ent-453a491049ee584abb85fbe762d667be|ANZ Staff Superannuation (Australia) Pty. Limited]] — organisation
+- [[ent-c8c185f2313b5cc5b6af6c3d5c7d3be1|APRA Executive Board]] — arrangement
+- [[ent-d1f5d3d6e73e5012b6e7a18f02ab1469|ARCADIA SOCIAL RESEARCH PTY LTD]] — organisation
+- [[ent-f61b779959215d24818caf761e8dbfd9|ARTD PTY. LTD.]] — organisation
+- [[ent-b5a11f7aedda5e86b60d8d71f3cff145|ARTEMIS PARTNERS PTY LTD]] — organisation
+- [[ent-21782a3063705d30887e666306be7952|AUSTRALIAN CATHOLIC UNIVERSITY LIMITED]] — organisation
+- [[ent-0d5bf128c1925941b5cc54952c4c4ffb|AUSTRALIAN INSTITUTE OF HEALTH AND WELFARE]] — organisation
+- [[ent-81d8834ecf395f96a3fe925a6b1a94c7|AUSTRALIAN NATIONAL UNIVERSITY]] — organisation
+- [[ent-73800848e1135357b63bed2abd6c31e4|AUXIOM PTY LTD]] — organisation
+- [[ent-94bba74c4bb856728ec1ad5175ccbd49|AXIOM ASSOCIATES (AUST) PTY LTD]] — organisation
+- [[ent-67ff4eae294a5ee08a73e4ca9cdb5d39|Accumulate Plus Balanced]] — product
+- [[ent-ecd1c98d38ba54edbb912599dd897819|Active Balanced]] — product
+- [[ent-2ec92c0696225dab8e7e9c1059eedf44|Active Super Lifestage Product]] — product
+- [[ent-cb9e21dce9fd5b5b8d803213f9cb1d74|Actuaries Institute]] — organisation
+- [[ent-19035efaabf652ac8a6cd61bdfa2eaee|Adam Suckling]] — person
+- [[ent-5e4ea52641b75f168910529045604b37|Administrative Review Tribunal]] — organisation
+- [[ent-73b8e2956ed8548d9af8bc74406b17c1|Aged Care Quality and Safety Commission]] — organisation
+- [[ent-5ec1cd9865d253c8a8d574dbb0e22eea|Agilient Pty Limited]] — organisation
+- [[ent-f29f9f2e88aa5cb7bf9f338034ade201|Andrea Laing]] — person
+- [[ent-c97d11a6c9215d92a472dba4df2e4ff6|Andrew Mills]] — person
+- [[ent-b8345badd23256fd92424a907563ed7f|Anna Brakey]] — person
+- [[ent-2e153f69643e5b7fb74d3003ae151f5b|Annual Superannuation Performance Test]] — scheme
+- [[ent-12fc4eb515185708b0acc4444fadd413|Asbestos and Silica Safety and Eradication Agency]] — organisation
+- [[ent-e28794f8b99b5e2dbd306f78329810cc|Asgard Employee MySuper]] — product
+- [[ent-acb68361bfd35645bbc3a5e72b4d2d58|Aspex Consulting Pty. Ltd.]] — organisation
+- [[ent-f6ced489a66456c29d578c0264050143|Association of Superannuation Funds of Australia]] — organisation
+- [[ent-70634f7522b65a0ba50c56d769b110b3|Attorney-General's Department]] — organisation
+- [[ent-96563bd0807e51ee953deb31383182f0|Australian Bureau of Statistics]] — organisation
+- [[ent-7fdfeb74c4ff5573a95340d556ebecc0|Australian Centre for Disease Control]] — organisation
+- [[ent-ccd7bd3cd91b5696b583f532dd0e1378|Australian Centre for International Agricultural Research]] — organisation
+- [[ent-c2a113d8fb3e5ea2843736d25cdf833e|Australian Communications and Media Authority]] — organisation
+- [[ent-6c4ca66180de59919755e0b34b3c695b|Australian Competition and Consumer Commission]] — organisation
+- [[ent-74379e9bbd265345b447839ba4d675c1|Australian Criminal Intelligence Commission]] — organisation
+- [[ent-93544203ff195e3f863222796aa00a5b|Australian Defence Force Superannuation Scheme]] — organisation
+- [[ent-0c4919172b2b5314ad1a916aa8093c9a|Australian Digital Health Agency]] — organisation
+- [[ent-e0835c28ae295f7aafa52641e7eb8688|Australian Electoral Commission]] — organisation
+- [[ent-5c4f2fa416e553d085d3805ecfa246f5|Australian Energy Regulator]] — organisation
+- [[ent-cf34eee0d1405cd3a0ebe64ce24418ec|Australian Ethical Retail Superannuation Fund]] — organisation
+- [[ent-cf1739383f5f53e6ad0ed47f526eb088|Australian Ethical Superannuation Pty Ltd]] — organisation
+- [[ent-699a807873025d44a7e6563343ae7d6b|Australian Federal Police]] — organisation
+- [[ent-cc7ff7c4eba55f9b9adb30e1b251febd|Australian Financial Security Authority]] — organisation
+- [[ent-c3a839eaa34d5edca05f1988372f4b98|Australian Fisheries Management Authority]] — organisation
+- [[ent-bbb4652fc23356aa852b18d5c624ec0b|Australian Human Rights Commission]] — organisation
+- [[ent-86df2d1be2a757cfbff308fe51746099|Australian Institute of Criminology]] — organisation
+- [[ent-cf0a84c8c3b756de812f4966933c6bca|Australian Institute of Family Studies]] — organisation
+- [[ent-eb7c045e72215735a1e4e4734ed254be|Australian Investment Council]] — organisation
+- [[ent-8b94d5b48d4253ea91df62aea77c25c5|Australian Meat Industry Superannuation Pty Ltd]] — organisation
+- [[ent-44727679308d5b5c851b8d47a6b6f362|Australian Meat Industry Superannuation Trust]] — organisation
+- [[ent-e8c97e26c82953f29f46859840b870f2|Australian National Audit Office]] — organisation
+- [[ent-c8e991ca8c9c54f4932be543e3812d06|Australian Naval Nuclear Power Safety Regulator]] — organisation
+- [[ent-bf3a1e051944551eba29cceddffddaff|Australian Office of Financial Management]] — organisation
+- [[ent-2fce6be6cb3557e0b5e94ebe91d9c61c|Australian Prudential Regulation Authority]] — organisation
+- [[ent-2e6ef3e96175534f81ba1498e8925879|Australian Public Service Commission]] — organisation
+- [[ent-2e166fd66caf560a8e89b4ac6b4e5ffa|Australian Research Council]] — organisation
+- [[ent-7367fdb907b453e1aa276e9fdf2c4b6c|Australian Retirement Trust]] — organisation
+- [[ent-85189a4fe7405549aa5ef9bd630d9650|Australian Retirement Trust Pty Ltd]] — organisation
+- [[ent-e75c933c223d56ea8ce86eb1cbc57bbf|Australian Securities and Investments Commission]] — organisation
+- [[ent-835a6f01081d59f7a99e0560985c2439|Australian Signals Directorate]] — organisation
+- [[ent-fe6495ec21355737a4fd715660f604f2|Australian Skills Quality Authority (National Vocational Education and Training Regulator)]] — organisation
+- [[ent-5f0628c9cd555b08a43d0a6ea313d475|Australian Submarine Agency]] — organisation
+- [[ent-e6637db620c253e8b7796072864ecb2d|Australian Survey Research Group Pty Ltd]] — organisation
+- [[ent-adfa8ff7654655668f51c03d24c66100|Australian Sustainable Finance Institute]] — organisation
+- [[ent-df2e73fd54375874aacac921f8371375|Australian Taxation Office]] — organisation
+- [[ent-f4f86e2db05b50d3b48208965a675e73|Australian Trade and Investment Commission (Austrade)]] — organisation
+- [[ent-2ee201b69d1c5d788c28b2741b34e034|Australian Transaction Reports and Analysis Centre (AUSTRAC)]] — organisation
+- [[ent-37c7c849beb65709aaf82f2ecafade71|Australian Transport Safety Bureau]] — organisation
+- [[ent-04b6dca104c55fa6bf53b31b82115529|Australian Treasury]] — organisation
+- [[ent-3987d1702e27584bb62699e870eb1202|AustralianSuper]] — organisation
+- [[ent-f96c64fad99e5fd7a073d8ca0ebfdf13|AustralianSuper MySuper]] — product
+- [[ent-846e081ee48a5b34bff8dd4ffcd1f547|AustralianSuper Pty Ltd]] — organisation
+- [[ent-9526c7778e605bc8958ec2014812df2a|AvSuper Growth (MySuper)]] — product
+- [[ent-291b23ea2f235e8eab2ee8e2ae9926a4|Avanteos Investments Limited]] — organisation
+- [[ent-bcd7f0dfed685aeebd414847b870615c|Aware Super]] — organisation
+- [[ent-ac35122566d654c4a583bec733afb82a|Aware Super Pty Ltd]] — organisation
+- [[ent-81a1d82491b05027bca69f613c42996a|BALANCED]] — product
+- [[ent-4d035405f92155d8bcea66652641f6ca|BARDACH PTY LTD]] — organisation
+- [[ent-d95a56c56c43557d86e8789d6f94ca44|BASTION INSIGHTS PTY LTD]] — organisation
+- [[ent-f17c89ccf37b5346a0b994f2256a507f|BAYLEY FAMILY TRUST]] — organisation
+- [[ent-1dd1223074f2550d8f7f4854545ac452|BDO SERVICES PTY LTD]] — organisation
+- [[ent-d5f5780705a9543e892cca98ef7316a0|BEACON STRATEGIES PTY LTD]] — organisation
+- [[ent-bff3b17660b956b780ec973343749c52|BEHAVIOURAL INSIGHTS (AUSTRALIA) PTY LTD]] — organisation
+- [[ent-0ba0ccb09fcd5671b31ed23d425d04df|BELLGROVE ADVISORY PTY LTD]] — organisation
+- [[ent-4abcc3507416589098cabec2cd6a6332|BENDELTA PTY LTD]] — organisation
+- [[ent-250387d5bc275375aae5ce0cf2ea852e|BEVINGTON CONSULTING PTY. LTD.]] — organisation
+- [[ent-d08b56fa658c586a9431fa5c18981045|BLUEBIRD ADVISORY PTY LTD]] — organisation
+- [[ent-4b9e0982d2f75b0e9178dfd15124b699|BOC MySuper]] — product
+- [[ent-18dbe8001c7e5ba4b45111a3441c664a|BT Super MySuper]] — product
+- [[ent-bf320d854e50579b9861f893ffdc45b1|BUDHBHATTI & ASSOCIATES PTY LTD]] — organisation
+- [[ent-7589569240bb55bb8c8d94469a015e00|BUSS (Queensland) Pty Ltd]] — organisation
+- [[ent-edbf06a4507b5d819748d91586433c92|BUSSQ MySuper]] — product
+- [[ent-159933eed0765cb3b719f4d9d093829e|Balanced]] — product
+- [[ent-1719c3ba9bf75aa99ec6bea918e47d45|Balanced (MySuper)]] — product
+- [[ent-1a96eec404395c68a44e8f12fac9189f|Balanced (MySuper)]] — product
+- [[ent-fad24168fe8c5ca8a27ff15cd2205a24|Balanced (MySuper)]] — product
+- [[ent-b5318182de0f5042a08bea73c3d2fac7|Balanced (accumulation)]] — product
+- [[ent-2cd698ae76d955a787f1a845142fc6e8|Balanced Option_MySuper Compliant]] — product
+- [[ent-0fa9f45966a05299943c23d74c4f8f84|Balanced investment option (accumulation)]] — product
+- [[ent-cd08d821d5035ebaa4c422264d9575a3|Balanced option]] — product
+- [[ent-ab89961efd285c188f18b6f4c8562d37|Baringa Partners LLP]] — organisation
+- [[ent-1c4d60371e305393acb400614c410c3e|Bendigo MySuper]] — product
+- [[ent-f125fa0e6478590b93710f492bcef037|Bendigo MySuper]] — product
+- [[ent-ea97f73d229d5584984858bce1155a53|Bendigo Superannuation Pty Ltd]] — organisation
+- [[ent-d5f2dce36c3958929f9ebf73e413019d|Bluebird Consultants Pty Ltd]] — organisation
+- [[ent-bbde1b0f027859059ccfb0067ad89da0|Board of Taxation]] — arrangement
+- [[ent-67df8b645ca35fdfa4d87d578a7fe70d|Brighter Super Fund]] — organisation
+- [[ent-263af968e23553b58fb6a209a77eff64|Brighter Super Trustee]] — organisation
+- [[ent-57e583a303f95f3bbd15ace1ac6b605f|Brookfield Australia MySuper]] — product
+- [[ent-29808de3ba285989be3534d1ee441583|Bruce Preston]] — person
+- [[ent-55e61ceb8c585d2eaff4ff7d525c9369|Building Unions Superannuation Scheme (Queensland)]] — organisation
+- [[ent-b8506d85e05a5faebaabfd4ffc3832f6|Bureau of Meteorology]] — organisation
+- [[ent-2cbd56a9116e5c2da5657edb322efbd6|CAMBRIDGE ECONOMIC POLICY ASSOCIATES PTY LTD]] — organisation
+- [[ent-bb857b648ace55d7a75f5fcbf753e234|CAPDA PTY LTD]] — organisation
+- [[ent-7d45faf70b8656fdb534fc34a5d48d6a|CBRE VALUATIONS PTY LIMITED]] — organisation
+- [[ent-d50e4fc923a0580fbba4f3c0ae4a4257|CE WILKINSON & AS WHITE & OTHERS]] — organisation
+- [[ent-ed36fd92cf9552ea91cf173a3d081356|CENTIUM PTY LTD]] — organisation
+- [[ent-561f3071c3485b49a2f623ee519cb7f8|CFA Society Australia]] — organisation
+- [[ent-3a4aeae4530756d8868de6fbc9545792|CHARLES KENDALL AUSTRALIA PTY LTD]] — organisation
+- [[ent-3418a66d2c8254ce852ccd5e2cf68547|CHARTERPOINT PTY LTD]] — organisation
+- [[ent-a795305f016c5236b476604406a1c1e3|CIVAS (NSW) PTY LTD]] — organisation
+- [[ent-cc52c20c59ac5c80ab995c581dea4b44|CLAYTON UTZ]] — organisation
+- [[ent-b942ee6bbf14567a9c2448b9e142e207|CLEAR HORIZON CONSULTING PTY. LTD.]] — organisation
+- [[ent-d3355846c02255949c19cb67ddbc5b29|CLONALVY NOMINEES PTY LTD & Others]] — organisation
+- [[ent-79241de1daa8593d9dea47a75e411611|COBALT CONSULTING SERVICES PTY LIMITED]] — organisation
+- [[ent-6865458e991058a49ec4b1c0751fcc3b|COMMON CAPITAL PTY LTD]] — organisation
+- [[ent-77997c4ff0775796b7e3dc64c81c039a|CONSTRUCTION AND BUILDING UNIONS SUPERANNUATION FUND]] — organisation
+- [[ent-d07d111c622f598babef09e9a04b6bbe|CORAS SOLUTIONS PTY. LTD.]] — organisation
+- [[ent-5bc610edbe04585899b8fafe64d30941|CORDELTA PTY. LTD.]] — organisation
+- [[ent-0173bc3b146d58a0a498621ee9f0bcb1|COXSWAIN ALLIANCE PTY LIMITED]] — organisation
+- [[ent-2be49e3250295c53bc60a5e4e9a750b2|CPA Australia and CA ANZ joint 2026 performance-test position]] — arrangement
+- [[ent-81098f62a3ef58adb50ebf10af05a8c8|CUBE GROUP MANAGEMENT CONSULTING (AUSTRALIA) PTY LTD]] — organisation
+- [[ent-a0073a286a035d1ea3d58ec3c3b8e081|CURBYMCLINTOCK PTY LIMITED]] — organisation
+- [[ent-8b66f5f35ce05506946b70f04505bf8d|Callida Pty Ltd]] — organisation
+- [[ent-af6d2b8e883558dbb3093a14fc421962|Cancer Australia]] — organisation
+- [[ent-400b9388c0ab5bd68d10051aef70dc53|CareSuper]] — organisation
+- [[ent-6153a10f12715ff8bfae9aa2b070b150|CareSuper]] — product
+- [[ent-6b72be2292af50f99fecb4d50480843c|CareSuper Pty Ltd]] — organisation
+- [[ent-0a57a87cc5f65caba0e78e7fcb2f56aa|Carolyn Hewson]] — person
+- [[ent-249fc2cba0455d30835985b50fdeefa2|Catriona Lowe]] — person
+- [[ent-b42588c51bc45f80913ac35d5ad2e3aa|Clare Savage]] — person
+- [[ent-8d7ee6e8cf095546adbf1747dc0cab06|Clean Energy Investor Group]] — organisation
+- [[ent-675fb57adb2b56bab3b074741b04db3f|Clean Energy Regulator]] — organisation
+- [[ent-dbc0506d193c5e0e843fa36c6b4c4e52|Climate Capital Forum]] — organisation
+- [[ent-70d41e599d17575cba2da15a2a910b97|Climate Change Authority]] — organisation
+- [[ent-048eb0513d5e5fa788ad2e0b031da4c6|Club Plus Super _ MySuper]] — product
+- [[ent-5705361f1a845096839b2679034b1a48|Colonial First State FirstChoice Superannuation Trust]] — product
+- [[ent-678f44b0e3c95effb9681ccfb129910b|Colonial First State FirstChoice Superannuation Trust]] — organisation
+- [[ent-b36f8d051250537f80783505c43d449b|Commonwealth Essential Super]] — product
+- [[ent-9ca06e0a99485fe2a012e296930550ae|Commonwealth Grants Commission]] — organisation
+- [[ent-033b9dd6a41b5b6d883ba1cb3db613b8|Commonwealth Scientific and Industrial Research Organisation]] — organisation
+- [[ent-47a85048c30955ba95bb8d7e89ffd058|Commonwealth Superannuation Corporation]] — organisation
+- [[ent-9048e4b53f165f75a7ee972c64b37be5|DELOITTE TOUCHE TOHMATSU]] — organisation
+- [[ent-b426c83962e551b2898f651c75de0eae|DEPARTMENT OF THE TREASURY]] — organisation
+- [[ent-f95e251d625e5e6482011e5fb9ae26da|DPM CONFERENCING PTY LTD]] — organisation
+- [[ent-453b98a3a20a5673acb9a4e7a0c8fec1|David Bradbury]] — person
+- [[ent-942d44f1f0ae5549aebe4a695964e61d|Deborah Ralston]] — person
+- [[ent-b5cf5d1fe04c533a9d4e6d7390dab552|Default Lifecycle]] — product
+- [[ent-39a5bf462b9f52449afb0000652acab9|Defence and Veterans' Service Commission]] — organisation
+- [[ent-8dfee16335235c508985722abf1230c1|Department of Agriculture, Fisheries and Forestry]] — organisation
+- [[ent-f6d74f3ff1a35317a493f4b85202906f|Department of Climate Change, Energy, the Environment and Water]] — organisation
+- [[ent-54a279e1c1225620adf05db25136f9c3|Department of Defence]] — organisation
+- [[ent-2bb8a396cce352408493b0141b3ae18b|Department of Education]] — organisation
+- [[ent-58dbc13d8f765815af029def15d8c4a3|Department of Employment and Workplace Relations]] — organisation
+- [[ent-43b4aa7e38d75b5190055793e104c3ee|Department of Finance]] — organisation
+- [[ent-00c18bda05c053d1a43b15639034dc6d|Department of Foreign Affairs and Trade]] — organisation
+- [[ent-47ec61eb8f7f5aa8b70874b9c30bea69|Department of Health, Disability and Ageing]] — organisation
+- [[ent-be2970a32cc65879af5d65df9f52410c|Department of Home Affairs]] — organisation
+- [[ent-18d2625563c45cf49c56122576247f43|Department of Industry, Science and Resources]] — organisation
+- [[ent-bc399f18a11c5f57b07c2ee35f734533|Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts]] — organisation
+- [[ent-0ec36702555458dcbcfadf5612d6df02|Department of Parliamentary Services]] — organisation
+- [[ent-6e74256336435ec2b1137a205d1749bb|Department of Social Services]] — organisation
+- [[ent-dd224cb3e08659f1ad53652b1f87c1d4|Department of Veterans' Affairs]] — organisation
+- [[ent-b304bcc8dfb5589aae5000d74e9fd3cb|Department of the House of Representatives]] — organisation
+- [[ent-48efb90f8467535c8c231ef1d2d20653|Department of the Prime Minister and Cabinet]] — organisation
+- [[ent-a4ee9ca6e9f95e6f8071eec0629aebec|Department of the Senate]] — organisation
+- [[ent-5c1cdff7c8bd5ebfa124c3d5a39914ad|Department of the Treasury]] — organisation
+- [[ent-367984acf29351269a01e73b6fddc57a|Digital Transformation Agency]] — organisation
+- [[ent-b07cba09ede7558c87648a8abe293e3b|Director of National Parks]] — organisation
+- [[ent-204b4eae1f595a018da0fc32463397f2|Diversa Trustees Limited]] — organisation
+- [[ent-480f66c9c90757d28048ac001c79401d|Diversified (MySuper)]] — product
+- [[ent-b3bd2724a7fb52e2bef880ceeb94253f|ELEMENTAL INSIGHT PTY LTD]] — organisation
+- [[ent-b3591d4ac7a95ae7abefc76a923657f9|EMBER ADVISORS PTY LTD]] — organisation
+- [[ent-5f840f518ed951abb62cf16ebaad5349|ENERGY MARKET CONSULTING ASSOCIATES PTY LTD]] — organisation
+- [[ent-54445ffb31905f168bc0c6fb27d3b386|ERNST & YOUNG]] — organisation
+- [[ent-41bac261392452bcb8315e962c825901|EVOHEALTH PTY LTD]] — organisation
+- [[ent-e831c3babc365857a7eb29f3b2914fef|Equipsuper MySuper]] — product
+- [[ent-b5bdae9162b65daf89a1f058fc556484|Equity Trustees Superannuation Limited]] — organisation
+- [[ent-c9a0b4c23cd9532592a159ff80eaa81e|Essential Super]] — product
+- [[ent-e3cb497be1235eb6ac212611467f5357|Essential Super]] — organisation
+- [[ent-30a9d1f1615858a1a0cbd8cc61240409|Export Finance Australia (EFA)]] — organisation
+- [[ent-10b94dde1a765959b7a37a6fe291c176|FARRIER SWIER CONSULTING PTY LTD]] — organisation
+- [[ent-0cecd565ec795f66b853b423a6b5b1d1|FASTER HORSES PTY LIMITED]] — organisation
+- [[ent-3324504fa5fc55f6bb590de455be9e46|FIFTY-FIVE FIVE PTY. LTD.]] — organisation
+- [[ent-ff685f12b0af5a418e2fd288c1b3bcc1|FLAGSTAFF PARTNERS PTY LTD]] — organisation
+- [[ent-fca09110a8655ccb99c29a9e51073e49|FLXBL LEGAL SOLUTIONS PTY LTD]] — organisation
+- [[ent-3ea47803b8ac5ddca2997ff39d6e1fd8|FORGE ADVISORY PTY LTD]] — organisation
+- [[ent-7f5baeaea5ce5e19b51142851d631e5f|FREEBODY COGENT PTY LTD]] — organisation
+- [[ent-2952d479da735cbeba5672a884acc4de|FRONTIER ECONOMICS PTY LTD]] — organisation
+- [[ent-8c1afb91a1025ce29149117ea12f6d35|FTI CONSULTING (AUSTRALIA) PTY LTD]] — organisation
+- [[ent-e88d1c5e50925fdb8e1da626a9d1937b|FYUSION ASIA PACIFIC PTY LTD]] — organisation
+- [[ent-77cb34aceb5b54b5beee2ee88d0da5fb|Fair Work Commission]] — organisation
+- [[ent-565f2c8b7cb358c7ae2103e18ba6e279|Federal Court of Australia]] — organisation
+- [[ent-23cab1058dbf5544b840b040180666fd|First Super]] — organisation
+- [[ent-a0bd679c2eb551beb8bd36d64874efba|First Super MySuper]] — product
+- [[ent-3d4b56f019475fcca8d80d8525785948|First Super Pty Limited]] — organisation
+- [[ent-7341abb68e215d659c8aaa97ddd29ae7|FirstChoice Employer Super]] — product
+- [[ent-ee6864cea73c501fb68d4a7fb7c90112|Flinders University]] — organisation
+- [[ent-14b21cb9670353669099fdec29258d8b|Future Fund Management Agency]] — organisation
+- [[ent-87da45fe1e2e57a5bee38ade8d10f12e|GALENT PTY LIMITED]] — organisation
+- [[ent-f84766345d315e54b9f2efba809f535c|GARNETT SOLUTIONS PTY LIMITED & Others]] — organisation
+- [[ent-2772e92abcd35c4fb7aed8fad665af4a|GHD PTY LTD]] — organisation
+- [[ent-acaa4d01e2f156ffbb0942c87fed0cb1|GRANT THORNTON AUSTRALIA LIMITED]] — organisation
+- [[ent-0542ab657cd15e348e83f58973f07060|GREY ADVANTAGE CONSULTING PTY LIMITED]] — organisation
+- [[ent-5e87586a393c509bae95554f18f755a2|GRIFFIN LEGAL PTY LIMITED]] — organisation
+- [[ent-0cea2b779e0659b19da5ec0aadd297a8|GRIFFITH UNIVERSITY]] — organisation
+- [[ent-dbdfd0767886551ca8c782f44258a6ed|GROSVENOR PERFORMANCE GROUP PTY LTD]] — organisation
+- [[ent-c46a9f99ad2154999ff6dcb19c3b9049|GURUGUN PTY LTD]] — organisation
+- [[ent-cac486fffb03557dad2390b60641b48b|Geoscience Australia]] — organisation
+- [[ent-55fd6440755459e3b9eaf68165680ff8|Gina Cass-Gottlieb]] — person
+- [[ent-4e77beae4c91514cba895d187108a767|Glidepath]] — product
+- [[ent-44717523ab7758c5b876a6e8d40ecff9|GoalTracker]] — product
+- [[ent-8a3905e996df5a63862c838f4ab670a5|Goldman Sachs & JBWere Superannuation Fund_MySuper Product]] — product
+- [[ent-21611ae46c1954559c1349a01e94e5c3|Great Barrier Reef Marine Park Authority]] — organisation
+- [[ent-b310816d9bf65b40963b481bbc73c857|Growth (Cbus MySuper)]] — product
+- [[ent-2535e0379bb35e08bed964cd9c928321|Growth (MySuper)]] — product
+- [[ent-5556ca40dfe15b78afddcb54e70f1006|Guild Retirement Fund (MySuper)]] — product
+- [[ent-f5decf483aca5f3bbb17c172cbff3fb6|H.E.S.T. Australia Ltd.]] — organisation
+- [[ent-cd469be4c06d5f808beaef51b9a0c0ac|HBA CONSULTING PTY LTD]] — organisation
+- [[ent-301b9fbb45e6505090234fc79e0c1e39|HEALTHCARE MANAGEMENT ADVISORS PTY LTD]] — organisation
+- [[ent-ef9cdae130dc5113a3acc413a64377a6|HEALTHCONSULT PTY LTD]] — organisation
+- [[ent-8eb7f888153950348db5e9bbd0ecc2f3|HEARTWARD PTY LTD]] — organisation
+- [[ent-b4834be8f66c50bcaf1abbd8081d04b4|HESTA]] — organisation
+- [[ent-9d4e81a2d403555bbfaa7ab8e1f1dc6e|HESTA MySuper]] — product
+- [[ent-dc918bb08b7a54f3bb119afe1126842f|HKA GLOBAL PTY LTD]] — organisation
+- [[ent-d7add7795bf45eaaa9ebc45929f275be|HOLAN GROUP PTY LTD]] — organisation
+- [[ent-3c95608db6e05e41859c8296f6bb1ec2|HOSTPLUS Superannuation Fund]] — organisation
+- [[ent-7347a6dc20ac5ffaa70b016a0df28d9d|HOUSTON KEMP PTY LTD]] — organisation
+- [[ent-2c0979c1df61575eaead7cd74d15e3bf|High Speed Rail Authority]] — organisation
+- [[ent-1fc2c0cc9908543f9e789d5d967970c3|Host-Plus Pty. Limited]] — organisation
+- [[ent-917edc5144f456b8ad9b2bb808e48fd0|I.O.O.F. Investment Management Limited]] — organisation
+- [[ent-825b2c7b0d4c59e7b3fda88033a8dc2a|ICA PARTNERS PTY LTD]] — organisation
+- [[ent-fa636ea93923563ea223eeace95e7813|ICENI GROUP PTY LTD]] — organisation
+- [[ent-90de46cb88855d51a8a5998711c44f97|INCEPT LABS AUSTRALIA PTY LIMITED]] — organisation
+- [[ent-d1319669bedc57e7867957b25862c36b|INFORMATION INTEGRITY SOLUTIONS PTY LTD]] — organisation
+- [[ent-3f966e3a61e553bf8ee159ca46170c7e|INSTINCT AND REASON PTY LTD]] — organisation
+- [[ent-3e5841f1baa55a78bc4456494cb3fffc|INTEGRITY PARTNERS AUSTRALIA PTY LTD]] — organisation
+- [[ent-1565d12bbb125af9a0b56caa2c65fdbd|INTERACTION CONSULTING GROUP PTY LIMITED]] — organisation
+- [[ent-498092cab8dc58b58372b1595a3849f7|IOOF MySuper]] — product
+- [[ent-8a298464b0d6571a872a3c6977da2da9|IOOF Portfolio Service Superannuation Fund]] — organisation
+- [[ent-6db49b372526551bb639ed3fcb1b57bc|IP Australia]] — organisation
+- [[ent-6ecb9410790c55709bed76211d1bd4c3|IPSOS PUBLIC AFFAIRS PTY LTD]] — organisation
+- [[ent-3352dfee3a595b1f84a5e8d75a36207e|Iain Ross]] — person
+- [[ent-904d949c82c5528d9dc0c922e5da6436|Ian Kellock]] — person
+- [[ent-7b163b4177e25b30af6ce4a26fcfbe62|Ian Oppermann]] — person
+- [[ent-49deb140e8a25986bc248f8238fb5eaa|Independent Health and Aged Care Pricing Authority]] — organisation
+- [[ent-fd3cde71a3f05596b6cef28a34619c89|Independent Parliamentary Expenses Authority]] — organisation
+- [[ent-dc9f7c8c12ff5964a606b1e6916ce8e7|Intrust MySuper]] — product
+- [[ent-ba8908bf15595b5c94dd2e901d1339b0|JACOBS GROUP (AUSTRALIA) PTY LTD]] — organisation
+- [[ent-1a0611efc04452dfb0c023b30138f33a|JARRAH HILL PTY LTD]] — organisation
+- [[ent-d1d853acd1db56028017f2bb1d48e30b|JONES LANG LASALLE ADVISORY SERVICES PTY LIMITED]] — organisation
+- [[ent-357933b5f8975fcc869f21b803dd0941|Jarrod Ball]] — person
+- [[ent-46605cb82ee25bb986b0e0ca1ab8eb41|John Lonsdale]] — person
+- [[ent-f2af6d226e6c54ca81eae954b6915edd|Judy O'Connell]] — person
+- [[ent-253a7bc9a8225455b5f559a313fd9fa6|Justin Oliver]] — person
+- [[ent-7cf2de0c04695fc2bc850c4f6c9a0234|KPMG]] — organisation
+- [[ent-f05e6a97acb75402af2231ebaaa6cb06|KROLL AUSTRALIA PTY LTD]] — organisation
+- [[ent-1faed6f4abc4579dac8e284a4ca7dd26|L.E.K. CONSULTING AUSTRALIA PTY LTD]] — organisation
+- [[ent-e76d5940838552b198563e8745876dd9|LA TROBE UNIVERSITY]] — organisation
+- [[ent-5fe80c62348553fc836b7c5aa08e1b88|LEADENHALL VALUATION SERVICES PTY LTD]] — organisation
+- [[ent-098de950b9d5558780ffe9624ef7c081|LEADING INSIGHT GROUP PTY LTD]] — organisation
+- [[ent-8a09a0e4ad3952cc8ef566744318926c|LEEPER, GEOFFREY]] — organisation
+- [[ent-8816d8faddb45f09975e2a419d7a79cf|LGIASuper MySuper]] — product
+- [[ent-be694c47fb0e5aea9d011a39d9946c99|Legal Super Pty Ltd]] — organisation
+- [[ent-3cfcc1992cab5f4a9d936afc852f3fcb|Leslie VP Trust & Others]] — organisation
+- [[ent-bcbc638be81054cc96340831d5d8d620|LifetimeOne]] — product
+- [[ent-c6b211811b9d593199efd55b8d76a85f|Local Authorities Superannuation Fund]] — organisation
+- [[ent-8d7076deae5652dbb75041cfb2f60b1e|Lonergan Research Pty. Ltd.]] — organisation
+- [[ent-4096a42d69dd52e0adcb34be4667b943|Luke Woodward]] — person
+- [[ent-e12ce0ccf670577f95948cf5c3069292|M3PROPERTY AUSTRALIA PTY LTD]] — organisation
+- [[ent-0f5a7dc4c0f157d1863a173ad262365d|MACQUARIE CAPITAL (AUSTRALIA) LIMITED]] — organisation
+- [[ent-4e77b0ddaa7e599dbb18bad565dc52c3|MACQUARIE UNIVERSITY]] — organisation
+- [[ent-2ac15a127cf15302b65b924a5f759714|MCKINSEY PACIFIC RIM, INC.]] — organisation
+- [[ent-643979ad7cea5134bce107ad2cf49b44|MIESF MySuper]] — product
+- [[ent-7d5a33ee87d951a896ca81c8911d42cc|MINTERELLISON CONSULTING PTY LIMITED]] — organisation
+- [[ent-00f2fd1e889a59a8909c5a7d0e8dcfc8|MLC Super Fund]] — organisation
+- [[ent-1b988ec283b656c88a840d4a85c9fc0d|MONASH UNIVERSITY]] — organisation
+- [[ent-ac4ac8f28f0f5b8cb5d98c28ea1e26ff|MOORE AUSTRALIA ACCOUNTING (VIC) PARTNERSHIP]] — organisation
+- [[ent-246ed1527b165ca3957a922ec5e164ff|MOTT MACDONALD AUSTRALIA PTY LIMITED]] — organisation
+- [[ent-81ac3ce8a41259cbb36122c21f9721e2|MOUNTAINSIDE PTY LTD]] — organisation
+- [[ent-fa850c78f7c458d791b5fcdbf2af02db|MYSUPER INVESTMENT OPTION]] — product
+- [[ent-6b33d15d699d5f4ea9dbd476089559f9|Macquarie Group MySuper]] — product
+- [[ent-7487f819c35b5e258a23970228acc0dc|Macquarie Group Superannuation MySuper Product]] — product
+- [[ent-79af0d0b9fb25ce8bf98d9f793b1f838|Marchant Consulting Services Pty Ltd]] — organisation
+- [[ent-83666a327a6d539f9a88297bd16bb7b0|Marnie Baker]] — person
+- [[ent-3b01ef57748f53baa062ed4d7a60c105|Melinda Cilento]] — person
+- [[ent-488ee062f8f659cea52adb2f50c6fc07|Mercer Consulting (Australia) Pty Ltd]] — organisation
+- [[ent-7280771753805dc7ae35203572ebcd5a|Mercer Santos MySuper]] — product
+- [[ent-f85444151f365d7cb4694c46acd38a04|Mercer SmartPath]] — product
+- [[ent-66113323692853fbb8cad9404b8f1633|Mercer Super Trust]] — organisation
+- [[ent-0d5164ff86295a1286c2b9ca53eec971|Mercer Superannuation (Australia) Limited]] — organisation
+- [[ent-f9c0ff73c2ae586dacc485eddcaba8e3|Mercer Tailored (CRG) MySuper]] — product
+- [[ent-a150e89d98fe5d6f9bd01c19796fcb1b|Mercer WGSP MySuper]] — product
+- [[ent-5742877b45a35b4b92f21a952c9f3374|Michele Bullock]] — person
+- [[ent-733c2d43942451e8963b45b83547ab13|Michelle Deaker]] — person
+- [[ent-5d972958beed531f94ce9272c3e4d8ea|Mick Keogh]] — person
+- [[ent-df11058d48ab5e72bf74fd92be34c300|My Ethical Super]] — product
+- [[ent-f73183a91e90549c9ea4b17a18ef02d7|MyCatholicSuper]] — product
+- [[ent-12d9d9bf0ac65e93bf2f5ba1eff80c6f|MySuper]] — product
+- [[ent-d5674fba708c57bc942c78f041a8d400|MySuper]] — product
+- [[ent-7766383981b15a879cb16dae8e7f7c6d|MySuper Age Based Investment Strategy]] — product
+- [[ent-30f846da383259399a87abf8b5c97882|MySuper Balanced]] — product
+- [[ent-a8d5f51eff1559adb95de901a52eee12|MySuper Balanced]] — product
+- [[ent-f629d292a156599c861af2ef991f31df|MySuper Balanced]] — product
+- [[ent-0863eb0cbddc5063bd981e8b870c3818|MySuper Lifecycle]] — product
+- [[ent-f4a1ea171f0b55cbb13a31f62ebf7823|MySuper Passive Balanced]] — product
+- [[ent-5f5f06b0934c5ef78dc2494c031fe6e1|N. M. Superannuation Proprietary Limited]] — organisation
+- [[ent-35f1bfec3859518b93ec188edde69864|N.A ACKROYD & Others]] — organisation
+- [[ent-bcea1ff402e053c6a9b9dfce74004f51|NAB Staff MySuper]] — product
+- [[ent-ffca7a2a8ff75dbaab439adfaf309ef9|NDIS Quality and Safeguards Commission]] — organisation
+- [[ent-fa874e69614d5bd3b4908ffa16bea3fc|NEGOTIATING SKILLS AUSTRALIA PTY LIMITED]] — organisation
+- [[ent-5b29e3b98f215c109db07c2443377f11|NEOTERIC CONSULTING PTY LTD]] — organisation
+- [[ent-181052bedac25462898cfe4a4fd94807|NESS MySuper]] — product
+- [[ent-40fc430d34b753adaa5c51e6305d8e39|NESS Super]] — organisation
+- [[ent-06060d2f32f45345b031bcb5d6098992|NESS Super Pty Ltd]] — organisation
+- [[ent-7614074faf015a88b6a587c8e683fda3|NGAMURU ADVISORY PTY LTD]] — organisation
+- [[ent-6c46414e50c85a1982ce87280aa2748e|NGS Super]] — organisation
+- [[ent-cd8c0ea227605f4bb311f31115aec5ed|NGS Super Pty Limited]] — organisation
+- [[ent-73ea4bab82b05394a1ad4a2e40de4bfc|NOETIC SOLUTIONS PTY LIMITED]] — organisation
+- [[ent-85199db3d28e56bfa81ce8bade76670a|NOUS GROUP PTY. LTD.]] — organisation
+- [[ent-2fbd412353d65012a6602f212a407e96|National Anti-Corruption Commission]] — organisation
+- [[ent-314681e949d352bdaca7e4b0a8f4cea2|National Archives of Australia]] — organisation
+- [[ent-6234d2947e515768b131a35b00a563d7|National Blood Authority]] — organisation
+- [[ent-5adf65a870035ec8b0471d4269e2a88c|National Capital Authority]] — organisation
+- [[ent-1c7168fef0075b188274eef1a9c246fa|National Commission for Aboriginal and Torres Strait Islander Children and Young People]] — organisation
+- [[ent-a3c4d6943c585569b9802a4901cdc451|National Competition Council]] — organisation
+- [[ent-fcaf3be08b6f544f80ef48df5acff894|National Emergency Management Agency]] — organisation
+- [[ent-db0a1e38a3d7520fa70289d0ab632f1b|National Health Funding Body]] — organisation
+- [[ent-6ce996636a145e8ea398f748aa8e19c2|National Health and Medical Research Council]] — organisation
+- [[ent-0cda9044bbc95e9daf76310ef240755e|National Indigenous Australians Agency]] — organisation
+- [[ent-f19af54f174256f7927b03c88cfc46bd|National Seniors Australia]] — organisation
+- [[ent-b2c0dbb996f854faace458bc5c36a5d6|Nerida O'Loughlin]] — person
+- [[ent-b807877ca3d55dbe8433bd6e30bf69c1|Net Zero Economy Authority]] — organisation
+- [[ent-6793d3bcd02e517c9c07d5cefdb115b8|Ninti One Limited]] — organisation
+- [[ent-02bc9c4c0b275045b532d67ee69e6566|Nulis Nominees (Australia) Limited]] — organisation
+- [[ent-35048c4ec2c75b5792bd87705b9106b0|O'CONNOR MARSDEN & ASSOCIATES PTY LIMITED]] — organisation
+- [[ent-ab1685147a9f59b5b2953942679024ab|OCRT TRADING PTY LTD]] — organisation
+- [[ent-3bfa9a681ded5e51afa03290d7798aff|ORIMA RESEARCH PTY LTD]] — organisation
+- [[ent-f445cba322175359b5940c3fed5b3426|Oakley Greenwood Pty Ltd]] — organisation
+- [[ent-9228fc6bffe450cbaf4727d1a150881a|Office of the Australian Information Commissioner]] — organisation
+- [[ent-5a51c281fba257a699d8524ee3055fdb|Office of the Commonwealth Ombudsman]] — organisation
+- [[ent-d34784d9f9f5561e9695369705ddb3d3|Office of the Director of Public Prosecutions]] — organisation
+- [[ent-c34f2766badf55d793462cf5cf077c93|Office of the Fair Work Ombudsman]] — organisation
+- [[ent-d28b5c66e2955f26afd45d6c03d54ba8|Office of the Inspector-General of Aged Care]] — organisation
+- [[ent-24237af5553e5d49b80be9c823f32e37|Office of the Inspector-General of Intelligence and Security]] — organisation
+- [[ent-300a75f593fb5a9192fea723a9d4bea0|Office of the Official Secretary to the Governor-General]] — organisation
+- [[ent-961d59a4b32859e09ce88f2ab6f90a22|Office of the Special Investigator]] — organisation
+- [[ent-bcd907d38a4c517f96718c22d5aeb617|OnePath Custodians Pty Limited]] — organisation
+- [[ent-eb4579e7e496544d8bce630cec59bdae|OneSuper]] — organisation
+- [[ent-ed79adebe1795ab38e956cb226064a32|PAPER GIANT HOLDINGS PTY LTD]] — organisation
+- [[ent-1774dadadf705de1b67e9725f9d74762|PARBERY CONSULTING PTY LTD]] — organisation
+- [[ent-337af433592353aeaa6063a0d2accf3c|PERCEPTIVE AUSTRALIA PTY LTD]] — organisation
+- [[ent-97c1ea69b0695380b9160924e2cc0b9f|PHOENIX AUSTRALIA - CENTRE FOR POSTTRAUMATIC MENTAL HEALTH LTD]] — organisation
+- [[ent-dd63fca11d5d54fda326a7b936bf6129|PP&E VALUATIONS (NSW) PTY LTD]] — organisation
+- [[ent-c10565d96fe95f8a91754eb290b754d0|PRESTON ROWE PATERSON SYDNEY PTY LIMITED]] — organisation
+- [[ent-4c87d0826e2e54b5a1548266f0e3ecdd|PROALLIED AUSTRALIA PTY LTD]] — organisation
+- [[ent-3c531a2af380553092b8717fa866c9c4|PROCUREMENT PROFESSIONALS PTY LTD]] — organisation
+- [[ent-849330d4e37653e7a8484a3582db4dac|PROJECT MANAGEMENT PARTNERS PTY LIMITED]] — organisation
+- [[ent-de5b89846b675fc6af5399f027e3ebfc|PROMINENCE PTY. LTD.]] — organisation
+- [[ent-e5d49dba37f55456af456b51664aff52|PROSCI PTY LTD]] — organisation
+- [[ent-48e03acc97d55a0eaa1dce6467e54566|PROTIVITI PTY LIMITED]] — organisation
+- [[ent-1b6609811cf459d49d3cabd38027ac66|PROXIMITY ADVISORY SERVICES PTY LTD]] — organisation
+- [[ent-ed62dab915a959bcba68edc934c1b079|PSSap MySuper Balanced]] — product
+- [[ent-ac834ea01d4955368fb66c7a9235417b|PUBLICIS SAPIENT AUSTRALIA PTY LTD]] — organisation
+- [[ent-787f038afdf9534593a733a103674d0d|PUZZLE PARTNERS CONSULTING PTY LIMITED]] — organisation
+- [[ent-1dd59cf8d4515bca92efacb3dbd5a6e0|Painted Dog Research Pty Ltd]] — organisation
+- [[ent-29248752a76d5a1590846705aa77ca67|Parliamentary Budget Office]] — organisation
+- [[ent-9bf73de4b23b51889779e800ccedc382|Parliamentary Workplace Support Service (PWSS)]] — organisation
+- [[ent-93f9bb7a7a2259e3acddf680e2ae701e|Philip Williams]] — person
+- [[ent-cb714f33b82a5f78b2f78598cc852701|Pitt Group Pty Ltd]] — organisation
+- [[ent-09cbf8993790567c9e231def9f53f743|Prime Super]] — organisation
+- [[ent-1ef6df62c6765c7d9065275058f0493b|Prime Super Pty Ltd]] — organisation
+- [[ent-a800948d460a57dfb8eb0c348506e3f8|Procure Group Pty Ltd]] — organisation
+- [[ent-b5f39359aa575ea5ba83163886e86eac|Productivity Commission]] — organisation
+- [[ent-9f208d5842475204ba6af10b6aca7de6|Professional Services Review]] — organisation
+- [[ent-8913fe0ffb3b5f86abe0f3d425b49410|Providence Consulting Group Pty Ltd]] — organisation
+- [[ent-3e601a6b47a85899876bc40bfb480267|Public Sector Superannuation Accumulation Plan]] — organisation
+- [[ent-1dd6e5b80978533ba83c93e364ce4ecb|QSuper Lifetime]] — product
+- [[ent-3388f054d1ee577280a88b0f4b1b457c|QSuper Lifetime]] — product
+- [[ent-632ecda81da25a949c1833ef0722497f|RBA Monetary Policy Board]] — arrangement
+- [[ent-59bcf1f3a5ff59d3a3bcfa514f95907d|RBA Payments System Board]] — arrangement
+- [[ent-ae97581927965a7493d61739b2a65198|REST Super]] — product
+- [[ent-1f18bae9a9975da6a9430e79a5cee4b4|ROYAL MELBOURNE INSTITUTE OF TECHNOLOGY]] — organisation
+- [[ent-282d83d193765b2eb202e8991b4c34e6|RPS AAP CONSULTING PTY LTD]] — organisation
+- [[ent-989efe3dc2895c838de5d854679f8882|Regional Investment Corporation]] — organisation
+- [[ent-12f12b57084458d293119dc14384bb0e|Rei Super]] — organisation
+- [[ent-d30cc5fd716153f9aeab263e7a07673f|Rei Superannuation Fund Pty Limited]] — organisation
+- [[ent-f3f4fd77eaec5bcaac4e0260ab4d2f16|Renée Fry-McKibbin]] — person
+- [[ent-7d3553f2a9a05615b3f98244c42b123d|Responsible Investment Association Australasia]] — organisation
+- [[ent-674388a36cc754cb8390ed93e5ae9085|Retail Employees Superannuation Pty. Limited]] — organisation
+- [[ent-2e3ae33250035cd29e06ab418b25b589|Retail Employees Superannuation Trust]] — organisation
+- [[ent-2b46f7e410b5597aa1f7c4ea76877db1|Retirement Portfolio Service]] — organisation
+- [[ent-f1b703773ca85656b285ca0c81476669|Rob Heferen]] — person
+- [[ent-436a59759d555612a5e4dc756df28965|Ross Buckley]] — person
+- [[ent-006b6876b3b252b68a16ca38f32e4ff8|Royal Australian Mint]] — organisation
+- [[ent-0feea7e6aa3f5cb7aa913437e1ca818a|Russell Investments Master Trust]] — organisation
+- [[ent-03eca9d3b9825b85b2eec88d7b93ae09|S.N ARONEY & A.P BROWN & D CURRY & S.A LEWIN & J.A MAZZOTTA & J.V NERURKER & J PRICE & A GADIEL & A SPALDING & A BREARLEY & A WHEALY & B TAYLOR & C HALLGATH & C GOTIS-GRAHAM & R WHITE & OTHERS]] — organisation
+- [[ent-ce8902c35a5555d7a9f4e328cbf88bba|SAPERE RESEARCH GROUP LIMITED]] — organisation
+- [[ent-1abbdabcc64f5e038c40123fdb58a581|SCYNE ADVISORY PTY LTD]] — organisation
+- [[ent-9ae23b4c3ef15c7eaab885c09163eee9|SEC NEWGATE PTY LIMITED]] — organisation
+- [[ent-acd252d75454576bb7d6c9509f8e4958|SENTENTIA CONSULTING PTY LTD]] — organisation
+- [[ent-b627cd33355953948984bda3604e2c4e|SOCIAL VENTURES AUSTRALIA LIMITED]] — organisation
+- [[ent-274d0097146c5ff89c2c46d80a5625b5|STRATEGIC DEVELOPMENT GROUP PTY LTD]] — organisation
+- [[ent-193d64e4be02591da600d93f09153947|SYNERGY GROUP AUSTRALIA PTY LTD]] — organisation
+- [[ent-72f20624844f55ba961cbcd53de7c06e|SYNERGY GROUP AUSTRALIA QUEENSLAND PTY LTD]] — organisation
+- [[ent-cec914b11d535e15838b2941120ed78e|SYNERGY GROUP OPCO PTY LTD]] — organisation
+- [[ent-f13abadfcaab5d428ad1973588ad19d6|SYSTEMS PLANNING AND ANALYSIS, AUSTRALIA PTY LTD]] — organisation
+- [[ent-5ae8845e85495692890902d581470323|Safe Work Australia]] — organisation
+- [[ent-f8acf4bb963d537b8c0211afebf21430|Scott Farrell]] — person
+- [[ent-42da79a7d63853c1ad014c9da75708b8|Seafarers Safety, Rehabilitation and Compensation Authority]] — organisation
+- [[ent-9703bb5c187f5e3db3baa52adbdc113b|Services Australia]] — organisation
+- [[ent-115a1f272cef5645864aad0bd43a0af9|Smart Future Trust]] — organisation
+- [[ent-441ef4d8d8645011bc903b2fa9343758|Sport Integrity Australia]] — organisation
+- [[ent-4d9c03883f2c5f9b9fc68f55e51a456e|Statewide MySuper]] — product
+- [[ent-f011257457905414a9e82a0711b352f5|Stephen Ridgeway]] — person
+- [[ent-20a594711c355c6fa0f906f7dc8d25d0|Strengthening the Annual Superannuation Performance Test — 2026 process]] — reform
+- [[ent-98b9ad36fdef5582873dbebd225c02c6|Suncorp Lifestage Funds]] — product
+- [[ent-ef4088b39118543589a693fca4da4c87|Sunsuper for Life]] — product
+- [[ent-2cd32aef58bf5ad4931471e4a02f4320|Super Members Council of Australia]] — organisation
+- [[ent-bcc2e81200fb55a8a3b5ddcf4d016966|Super Savings_Lifecycle Investment Strategy]] — product
+- [[ent-3b7543741efc5318a63a9b0e7b0e3bb6|Suzanne Smith]] — person
+- [[ent-0f7e81feda12541b9a48186a1f005f6f|TAILORED HR SOLUTIONS PTY LTD]] — organisation
+- [[ent-3cb6608e81285e8492c0f95adfbb3381|TANNER JAMES MANAGEMENT CONSULTANTS PTY. LTD.]] — organisation
+- [[ent-da863092bd7a575c89f4382ae5cb7a15|TAYLOR FRY PTY LTD]] — organisation
+- [[ent-b20766d89b755319a5a2605127114122|TERRACE SERVICES PTY LTD]] — organisation
+- [[ent-5c4b059fb11e5434b862aec3d1609064|THE AUSTRALIAN COUNCIL FOR EDUCATIONAL RESEARCH LIMITED]] — organisation
+- [[ent-e0b6caa52333544495c59afb519bb3fd|THE BOSTON CONSULTING GROUP PTY LTD]] — organisation
+- [[ent-cea2312c0b8d55348a079cc996b7b8dc|THE EAST HWL PRACTICE TRUST & THE WARAT HWL PRACTICE TRUST & THE MARIN HWL PRACTICE TRUST & OTHERS]] — organisation
+- [[ent-9cb299552a7f501ea3e5509dc9b7b0c7|THE MARSDEN JACOB UNIT TRUST]] — organisation
+- [[ent-73b6f2c9bad5588c8ab09a4dbc99d7ba|THE QUANTIUM GROUP PTY LIMITED]] — organisation
+- [[ent-0476bc685d2f569db5acd129c494a2c5|THE RAND CORPORATION (AUSTRALIA) PTY LTD]] — organisation
+- [[ent-5148fe23d4835c5f84dfb60a89d7a0c2|THE SAX INSTITUTE]] — organisation
+- [[ent-67552eb7bacc562f90527ef66655d676|THE SOCIAL RESEARCH CENTRE PTY LTD]] — organisation
+- [[ent-0018fb26a1d05c73ab3f081a3f52c262|THE TRUSTEE FOR BIRDANCO PRACTICE TRUST]] — organisation
+- [[ent-283623fba6475f3dbd77478f0300d0f9|THE TRUSTEE FOR DC FAMILY TRUST & THE TRUSTEE FOR LNPA FAMILY TRUST & The Trustee for The TBTFW Trust]] — organisation
+- [[ent-1e2a57261cfe5b948e2d97801ed4d31b|THE TRUSTEE FOR JWS RESEARCH UNIT TRUST]] — organisation
+- [[ent-779690fc442958b2bb425b7789708c7e|THE TRUSTEE FOR THE PAXON CONSULTING GROUP TRUST]] — organisation
+- [[ent-d4535adde8565c0a8374fb49a76e1033|THE UNIVERSITY OF QUEENSLAND]] — organisation
+- [[ent-72071f66ef395ce69c92656bd1ec3aa9|THE UNIVERSITY OF WOLLONGONG]] — organisation
+- [[ent-7bc4f4ef38fe55b58b3aca058cdc5249|THINKPLACE OPCO PTY LTD]] — organisation
+- [[ent-c31f5c69c3fe5c1f92af69e3ab28dbfd|THOUGHTPOST GOVERNANCE PTY. LTD.]] — organisation
+- [[ent-3a3cb781f1f85a5ea9dba280179a368b|TMS CONSULTING]] — organisation
+- [[ent-4d02fa8d539d5adb9e2e9d0a1466ebc3|TOWERS WATSON AUSTRALIA PTY LTD]] — organisation
+- [[ent-d5f4eb5c600455e899dcb98b1f85df57|TRADEAID PTY. LTD.]] — organisation
+- [[ent-7d04582b2e205ceabfe5d82b1b98a925|TRANSPORT MANAGEMENT CONSULTING PTY. LTD.]] — organisation
+- [[ent-e3f3db5b69445b928eb752bce9bdfdf2|TSA RILEY PTY LTD]] — organisation
+- [[ent-fc04438526de592192fda91447d2b78a|TURNER & TOWNSEND PTY LTD]] — organisation
+- [[ent-8b8dbae6c56e5e9086b785799030dd5e|Tailored MySuper - Lutheran Superannuation]] — product
+- [[ent-c7ff882f13bf5127af82455414c7e64d|Team Super Pty Ltd]] — organisation
+- [[ent-743a5e3b8e0251419de8b56f4b3bda60|Team Superannuation Fund]] — organisation
+- [[ent-f52b3fede8b458d89f60d6ae8b736ed6|Telstra Super MySuper]] — product
+- [[ent-2780e607ce7350709870782dee2c11de|Tertiary Education Quality and Standards Agency]] — organisation
+- [[ent-750226c5cf97522da7d88b9281b8d3ac|The Bendigo Superannuation Plan]] — organisation
+- [[ent-2ce5f8b697dc55acb688be5a3fe328a2|The Conexus Institute]] — organisation
+- [[ent-1aeb89b008e857979563029090434a46|The Trustee for Anstie Trust]] — organisation
+- [[ent-2b3c81a404965f109f00e78f7221e2f0|The Trustee for Coolamon Advisors Unit Trust]] — organisation
+- [[ent-0505a8d6883c54ae9c21e27eec348edf|The Trustee for DLH Trust]] — organisation
+- [[ent-a41a9aa2299b56e59ca41e06e6c98f09|The Trustee for Dandolo Partners Unit Trust]] — organisation
+- [[ent-80e137123fd85bdfaa5c827c5da5054f|The Trustee for HQC Trust]] — organisation
+- [[ent-ffd30eb33a2153bca9dae62c3befd40d|The Trustee for KM UNIT TRUST]] — organisation
+- [[ent-614774675eb25406bb295fdb68aaff65|The Trustee for Projects Assured Trust]] — organisation
+- [[ent-4818ccd1f97156579b50ae6a8c1df9cb|The Trustee for Resilient Results]] — organisation
+- [[ent-b18244144d685cb2a278ad915c044122|The Trustee for SYNERGIES ECONOMIC CONSULTING UNIT TRUST]] — organisation
+- [[ent-cbbde0879afc5678a75ca4ccfac4852c|The Trustee for The Leeson Family Trust]] — organisation
+- [[ent-b972cdf892f95b5eaa57684dacb307d5|The trustee for the Nisodan Trust]] — organisation
+- [[ent-85c8bff4b12e57b0904cfcefcdedbd3f|Therese McCarthy Hockey]] — person
+- [[ent-adf3f93446b5566d9487eda528d2b5c0|Togethr Trustees Pty Ltd]] — organisation
+- [[ent-92880a8c94e357b583708933ba799a79|Total Risk Management Pty Limited]] — organisation
+- [[ent-4e7a209366fb5580b58b264813f0830b|UNIVERSITY OF CANBERRA]] — organisation
+- [[ent-b575b7a2e6e15ec389d7ee7d0c2cc8fd|UNIVERSITY OF NEW SOUTH WALES]] — organisation
+- [[ent-9cd922d84a235dcc80260ab5a4c712b2|UNIVERSITY OF TECHNOLOGY SYDNEY]] — organisation
+- [[ent-b06e73c327a6553f9bbdfb65f6e9a616|UniSuper Balanced]] — product
+- [[ent-724d3eda702b54d89f0acbe508241bc2|Unisuper]] — organisation
+- [[ent-3d358aff429354d4abeb1e1c7956572b|Unisuper Limited]] — organisation
+- [[ent-d48d686d7bb45e0398c3c76bbba96495|United Super Pty Ltd]] — organisation
+- [[ent-f6478e9e5476508cb916a88729b79216|VALQUIP CONSULTING PTY LTD]] — organisation
+- [[ent-ca7d95c9bebb5e34a8b3b2451b4a0830|VERIAN GROUP AUSTRALIA PTY LTD]] — organisation
+- [[ent-8972a821e76b591d9810647c0d4bbc42|VESCIENT PTY. LTD.]] — organisation
+- [[ent-c0ef158f6b9556d6bcb21de57b7011ac|VISSF Balanced Option (MySuper Product)]] — product
+- [[ent-90a847f96e4d552ebcd187c2e489be80|Vanguard MySuper]] — product
+- [[ent-fcf141c0625e5a39a3ccb15b7bfd6e00|Vanguard Super]] — organisation
+- [[ent-fc97cb02d479589c9b7c6d0549dbfb81|Vanguard Super Pty Ltd]] — organisation
+- [[ent-2d3155ec23355792827543a7bdb85fc4|Virgin Money MySuper]] — product
+- [[ent-fc74d38cf5ea5bb4b1dcaeb3d4a0186f|Vision MySuper]] — product
+- [[ent-519881d7069956948adebbe264050804|Vision Super Pty Ltd]] — organisation
+- [[ent-634fe4594dc15d3ab82b113efd6f7ad9|WALLIS CONSULTING GROUP PTY LTD]] — organisation
+- [[ent-a4143f1e21cf53caaa0283fd9ba1214d|WHERETO RESEARCH BASED CONSULTING PTY LTD]] — organisation
+- [[ent-5cf04f92abb45e6585274607587afd91|WILLIAM BUCK (NSW) PTY LIMITED]] — organisation
+- [[ent-a17a963aff665195a5c14d12e3a1e128|WORKPLACE RESEARCH ASSOCIATES PTY LTD]] — organisation
+- [[ent-ccf15155f3285f0ca13ed5afb0af61eb|Water Corporation MySuper]] — product
+- [[ent-c891ea99856958d5b26d10ac0dfcd6d8|Westpac Group Plan MySuper]] — product
+- [[ent-9202edd9c2905ed5b150e193858e3a5c|Woolworths Group MySuper]] — product
+- [[ent-7b8d7ea635b5540faa546612edafd222|Workplace Gender Equality Agency]] — organisation
+- [[ent-4ee03070ff3258b898b77196b0f0a4f9|Yardstick Advisory Pty Limited]] — organisation
+- [[ent-dad0fdc1ef2857a283d2f39b671e6b75|Your Future, Your Super — annual performance-test reform]] — reform
+- [[ent-8c24d200beca5c6ab0c32a1f86156ffa|eSafety Commissioner]] — organisation
+- [[ent-4ad40ea8557f54cb842b7df876f5e2dc|equipsuper]] — organisation
+- [[ent-f41b50a889d95068b8c19952207617c8|legalsuper]] — organisation
+- [[ent-12cfd82f2a05514584cfcf817affd885|smartMonday Lifecycle]] — product

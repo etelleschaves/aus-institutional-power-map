@@ -1,0 +1,135 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:tamworth.nsw.gov.au \"Dungowan\" \"commissioning\"",
+    "site:waternsw.com.au \"Dungowan\" \"handover\"",
+    "\"WaterNSW (Dungowan Pipeline) Transfer\" 2025",
+    "site:gazette.legislation.nsw.gov.au \"Dungowan\" \"2025\"",
+    "site:legislation.nsw.gov.au \"Dungowan\" \"Transfer\"",
+    "site:tamworth.nsw.gov.au \"Dungowan\" \"handed over\""
+  ],
+  "query_calls": 3,
+  "unique_primary_targets": 3,
+  "readable_primary_publications": 1,
+  "guarded_source_operations": 3,
+  "failed_source_requests": [
+    {
+      "url": "https://www.waternsw.com.au/documents/publications/general-publications/annual-reports/WaterNSW-Annual-Report-2024-2025.pdf",
+      "kind": "technical_reader_content_length_too_large",
+      "reason": "One find request failed: HTTP 400 reader response, content length too large:42917371 bytes. No report body read or alternate report route/copy used."
+    },
+    {
+      "url": "https://www.tamworth.nsw.gov.au/ArticleDocuments/474/Business%20Paper%20-%2026%20August%202025.pdf.aspx",
+      "kind": "HTTP403_Forbidden",
+      "reason": "One find request returned 403 Forbidden. Council business paper body unread; no alternate reader/browser/path/copy recovery."
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 1,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/dungowan-government-response-component-boundaries.2026-11-04/next-step.json",
+      "sha256": "a109cde4a051e59fe86d88e877fe1f17268438203ac87d7e507e4e156f859a25"
+    },
+    "stops_checked": 95,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.waternsw.com.au/documents/publications/general-publications/annual-reports/WaterNSW-Annual-Report-2024-2025.pdf",
+        "operation": "find_Dungowan_transfer_account_in_original_WaterNSW_annual_report",
+        "stops_at_preflight": 95,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "technical_reader_content_length_too_large_42917371"
+      },
+      {
+        "url": "https://www.tamworth.nsw.gov.au/ArticleDocuments/474/Business%20Paper%20-%2026%20August%202025.pdf.aspx",
+        "operation": "find_Dungowan_commissioning_and_easement_account_in_Council_business_paper",
+        "stops_at_preflight": 96,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "HTTP403_Forbidden_reader_find"
+      },
+      {
+        "url": "https://www.dcceew.gov.au/water/national-water-grid/projects/dungowan-pipeline-stage-1",
+        "operation": "open_official_stage1_project_record_for_component_and_completion_scope",
+        "stops_at_preflight": 96,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_passed": true,
+        "outcome": "readable_2026_project_page_construction_completion_only"
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://www.waternsw.com.au/documents/publications/general-publications/annual-reports/WaterNSW-Annual-Report-2024-2025.pdf",
+        "kind": "technical_reader_content_length_too_large",
+        "reason": "One find request failed: HTTP 400 reader response, content length too large:42917371 bytes. No report body read or alternate report route/copy used."
+      },
+      {
+        "url": "https://www.tamworth.nsw.gov.au/ArticleDocuments/474/Business%20Paper%20-%2026%20August%202025.pdf.aspx",
+        "kind": "HTTP403_Forbidden",
+        "reason": "One find request returned 403 Forbidden. Council business paper body unread; no alternate reader/browser/path/copy recovery."
+      }
+    ]
+  },
+  "coverage": "Six queries in three calls. One WaterNSW report find failed on size and was stopped; the Council-paper find and independent departmental page were preflighted at 96 stops and submitted together, before the Council 403 was known. The paper was then stopped; no later primary requests. Final official legislation/Council search supplied no verified original instrument. No negative conclusion from incomplete search.",
+  "not_opened": [
+    "Search-only 2025 transfer-order and commissioning/easement report snippets were not accepted as original contents. Council minutes/other business papers, departmental State project page, WaterNSW biodiversity/drought-operation records, statutes, social/story maps and unrelated infrastructure were not opened as alternative recovery or evidence.",
+    "No copy or different format/host/path/browser/cache/archive of the failed report or paper, original legal grant/transfer/acceptance, original commissioning certificate, landholder details, private portal, financial ledger or measured water record accessed.",
+    "No inherited visual request repeated, screenshots, source bytes/archive, browser/API, notification/form submission, contact or upload. All existing restrictions retained."
+  ],
+  "result": "Six qualified conclusions. Construction account strengthened, but original commissioning/Council transfer unresolved. One technical size failure and one observed 403; two new primary stops, no repeat/recovery or new alias/domain stop."
+}

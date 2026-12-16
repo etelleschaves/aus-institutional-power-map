@@ -1,0 +1,84 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site:health.nsw.gov.au \"parking\" \"1 May 2023\" \"regional\"",
+    "site:nsw.gov.au \"regional hospitals\" \"free parking\" \"2023\""
+  ],
+  "query_calls": 1,
+  "unique_network_tool_calls": 3,
+  "source_operations": [
+    {
+      "url": "https://www.health.nsw.gov.au/news/Pages/20230726_00.aspx",
+      "at_utc": "2026-11-05T15:03:54.084499+00:00",
+      "preflight_passed": true,
+      "stops_checked": 129,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 6,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable83lineHTML;26July2023announcementfor1August2023,regionalstaffalreadyfree,publicextensionandselectedhospitals. No operatorlogs or C1267identifier."
+    },
+    {
+      "url": "https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/PD2025_023.pdf",
+      "at_utc": "2026-11-05T15:03:54.084612+00:00",
+      "preflight_passed": true,
+      "stops_checked": 129,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 6,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable15pagePDF473lines;selectedcover/revision,physical5\u20136definitions andsection2.17June2025policyretrospectivelyrecords1August2023fee-freechange,exceptions anddirectionaccount. No originalsigneddirection."
+    },
+    {
+      "url": "https://www.health.nsw.gov.au/news/Pages/20250624_00.aspx",
+      "at_utc": "2026-11-05T15:04:24.219659+00:00",
+      "preflight_passed": true,
+      "stops_checked": 129,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 6,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable83lineHTML;24June2025Maitlandrelease,retrospectiveAugust2023introduction/freecurrentcarpark,reportedhigherdemand,new100spaces/7.5mbudgetprospective. No auditedfinancialorcausalevidence."
+    }
+  ],
+  "source_operations_count": 3,
+  "unique_original_targets": 3,
+  "readable_primary_publications": 3,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "new_technical_failures": 0,
+  "requests_after_confirmed_failure": 0,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/pbo-c1267-request-costing-assumptions-dates.2026-11-05/next-step.json",
+      "sha256": "572bdbbce86ba36526c9e829f776bc221e35b80c9b3cb76f155aa89231ddc4f9"
+    },
+    "stops_checked": 129,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 6,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": {
+      "at_utc": "2026-11-05T15:03:27.190495+00:00",
+      "stops_checked": 129,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 6,
+      "domains_checked": [
+        "abcb.gov.au"
+      ],
+      "queries_do_not_target_stopped_sources": true
+    }
+  },
+  "coverage": "Two official-source queries in one call, then three source opens in two calls. Selected NSW Health2023announcement,2025directive and2025Maitlandrelease. No operator logs, original2023direction, fiscal actuals, causal evaluation or current fee audit. Other discovered costings/budget/transcript leads not opened/adopted."
+}

@@ -1,0 +1,123 @@
+{
+  "research_only": true,
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "agenda_locator": "Section3 security architecture, ASD/ACSC (line351); section25 regulatory/information mechanisms; bounded distinct reporting-duty/receiver/regulator case.",
+  "checkpoint_ref": {
+    "path": "power-map/Project_handover_dot_zbr.2026-11-02.md",
+    "sha256": "fc32fb42b5c01bf1b8de0e13878ac38fa1bc0e7cd34ff856987957b72533c692"
+  },
+  "predecessor_findings_ref": {
+    "path": "power-map/11-institutional-explanations/corporations-1707da-original-opt-in-commencement.2026-11-05/findings.json",
+    "sha256": "cf8d4bf495be9fd48acb317fdba4a64132b03b19558213d24936bd3d8aa90ef0"
+  },
+  "rows": [
+    {
+      "id": "CY1",
+      "finding": "The original Act identifies default receiving bodies as the Department and ASD if no specifying rules are made. Current guidance directs reports through ReportCyber and separates Home Affairs regulatory administration from ASD receipt/assistance.",
+      "anchor_ids": [
+        "C4",
+        "C10"
+      ],
+      "qualification": "Default definition and current official role account, not verification that no other rules exist or of an actual delegation, approved form, report receipt or enforcement action. No form was opened/submitted. Voluntary Coordinator sharing is a separate route, not a substitute on the guidance account."
+    },
+    {
+      "id": "CY2",
+      "finding": "Section26uses cumulative incident/impact/demand/payment predicates and two reporting-business-entity limbs; the ordinary business limb requires prior-year turnover exceeding the prescribed threshold, while the separate critical-infrastructure limb refers to Part2B applicability.",
+      "anchor_ids": [
+        "C5",
+        "C6",
+        "C10"
+      ],
+      "qualification": "Rules section6 sets3million for a full year and a part-year adjustment. Preserve the ordinary-limb exclusions for Commonwealth/State bodies and responsible entities. Exactly3million does not satisfy the strict greater-than comparison alone. Guidance also says3million or more; do not silently reconcile or classify an actual entity."
+    },
+    {
+      "id": "CY3",
+      "finding": "Section27requires the report within72hours of making payment or becoming aware payment has been made, whichever applies; payment can include a benefit under section26.",
+      "anchor_ids": [
+        "C5",
+        "C7",
+        "C10"
+      ],
+      "qualification": "This is not an incident-onset clock or a demand-only duty. Guidance has third-party timing formulations that differ; preserve payment/awareness wording in the original Act and fact-dependent application. No actual incident, payment, awareness date or breach assessed."
+    },
+    {
+      "id": "CY4",
+      "finding": "Section27andRules7specify information about entities, incident, demand, payment and communications, bounded by knowledge and reasonable search/enquiry; Rules7note refers to the72hourreportingperiod.",
+      "anchor_ids": [
+        "C6",
+        "C7"
+      ],
+      "qualification": "Required content is not proof that the government knows all incidents or that reports are complete/accurate. Part-year formula was available as text description, not visual inspection. No business or victim data collected."
+    },
+    {
+      "id": "CY5",
+      "finding": "Sections28\u201332provide qualified good-faith, use/disclosure, privilege and admissibility protections with material exceptions and provenance limits.",
+      "anchor_ids": [
+        "C4",
+        "C7",
+        "C8",
+        "C9"
+      ],
+      "qualification": "Part3enforcement/criminal-law exceptions to regulatory-use restrictions coexist with distinct admissibility restrictions. False-information/obstruction,Part3civilpenalty,coronial/RoyalCommission and specifiedjudicialreview qualifications retained. No blanket immunity, payment-lawfulness opinion, actual information-sharing consent, case disposition or outcome inferred."
+    },
+    {
+      "id": "CY6",
+      "finding": "Original Act/Rules commencement mechanisms and current guidance phasing are different evidence: Actassent29November2024,Rulesmade27February2025/registered3March2025;ActPart3tablecolumn3says29May2025,guidancesays30May2025.",
+      "anchor_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C10"
+      ],
+      "qualification": "Actcolumn3isnotlaw;Rulesusealaterofrule. One targeted proclamation query found no matching result, not proof no proclamation. Date conflict unresolved; do not choose one by arithmetic or treat genericmetadata/education-firstpolicyasstatutorycommencement or suspension. Guidance labels30May\u201331December2025as6months; retain both dates and label without reconciliation;phase2from1January2026isannouncedpolicy,notverifiedenforcement."
+    }
+  ],
+  "case_fields": {
+    "Act_ID": "C2024A00098",
+    "Act_assent": "2024-11-29",
+    "Rules_ID": "F2025L00278",
+    "Rules_made": "2025-02-27",
+    "Rules_registered": "2025-03-03",
+    "Rules_generic_metadata_effective": "2025-03-03",
+    "Act_Part3_commencement_rule": "Proclamation or day after end of six-month period beginning on assent",
+    "Act_table_column3_Part3_date": "2025-05-29",
+    "guidance_active_date": "2025-05-30",
+    "exact_commencement_resolved": false,
+    "full_year_threshold_AUD": 3000000,
+    "turnover_comparator": "exceeds",
+    "part_year_formula": "3000000 * days_business_carried_on_in_part / days_in_previous_financial_year",
+    "ordinary_limb_excludes_responsible_entities": true,
+    "critical_infrastructure_limb_requires_Part2B_applicability": true,
+    "deadline_hours": 72,
+    "clock": "making payment or becoming aware payment made, whichever applicable",
+    "penalty_units_for_section27_failure": 60,
+    "good_faith_protection_not_blanket_immunity": true,
+    "guidance_edition_date_verified": false,
+    "guidance_threshold_timing_inconsistencies_preserved": true,
+    "guidance_phase1_dates": [
+      "2025-05-30",
+      "2025-12-31"
+    ],
+    "guidance_phase1_label": "6 months",
+    "guidance_phase2_from": "2026-01-01",
+    "current_specifying_rules_or_delegation_verified": false,
+    "actual_report_payment_enforcement_or_outcome_verified": false
+  },
+  "stage_boundaries": {
+    "guidance_equated_to_original_law": false,
+    "threshold_exceeds_equated_to_greater_or_equal": false,
+    "all_critical_infrastructure_equated_to_Part2B_coverage": false,
+    "incident_or_demand_equated_to_payment_trigger": false,
+    "third_party_payment_time_equated_to_awareness_in_all_cases": false,
+    "information_duty_equated_to_complete_incidence_data": false,
+    "use_restriction_equated_to_blanket_immunity": false,
+    "required_report_equated_to_lawful_ransom_payment": false,
+    "generic_metadata_or_policy_phase_equated_to_commencement": false,
+    "incomplete_proclamation_search_equated_to_nonexistence": false,
+    "announced_education_policy_equated_to_suspended_legal_duty": false,
+    "canonical_policy_schema_adoption_or_hold_release": false
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "verified_on": "2026-10-07",
+  "final_artifact_and_link_check": {"ok":true,"artifact_hashes_checked":30,"hash_mismatches":[],"markdown_documents_checked":5,"local_links_checked":58,"missing_links":[]},
+  "batch_id": "government-positions-batch-17",
+  "status": "passed_full_local_release_gate",
+  "validator_ok": true,
+  "counts": {
+    "descriptions": 629,
+    "identifiable_descriptions": 572,
+    "pools": 57,
+    "role_templates": 215,
+    "contexts": 269,
+    "sources": 652,
+    "sources_by_access": {
+      "html_read": 521,
+      "discovery_only": 16,
+      "unavailable": 112,
+      "pdf_read": 3
+    },
+    "coverage": {
+      "sampled": 100,
+      "not_surveyed": 372,
+      "route_only": 8
+    },
+    "derived_house_descriptions_in_sidecar": 150,
+    "house_catalogue_additions": 0,
+    "holders": 0,
+    "identity_cases_approved": 0,
+    "canonical_import": false
+  },
+  "fresh_checks": {
+    "full_release_gate": {
+      "ok": true,
+      "errors": [],
+      "checks": {
+        "implementation": {
+          "ok": true,
+          "errors": [],
+          "preservation": {
+            "ok": true,
+            "errors": [],
+            "counts": {
+              "receipts": 19,
+              "package_files": 299,
+              "canonical_files": 5
+            }
+          },
+          "models": {
+            "status": "passed",
+            "evidence_files_checked": 3,
+            "retrieval_clarifications": 9,
+            "substantive_observations": 3,
+            "temporal_claims": 6,
+            "continuity_proposals": 0,
+            "concurrent_capacity_hypotheses": 0,
+            "individual_identity_decisions": 0,
+            "canonical_writes": 0,
+            "position_validity_changes": 0
+          },
+          "limits": "Local implementation validation; not source truth, individual identity approval or canonical apply."
+        },
+        "shadow": {
+          "status": "pass",
+          "new_positions": 42,
+          "new_templates": 1,
+          "new_contexts": 1,
+          "source_observations": 4,
+          "table_labels_reconciled": 89,
+          "prose_labels_reconciled": 59,
+          "deferred_table_labels": 8,
+          "identity_decisions_applied": 0
+        },
+        "house": {
+          "status": "passed",
+          "historical_division_contexts": 150,
+          "derived_membership_descriptions": 150,
+          "matched_source_pairs": 150,
+          "source_observations": 3,
+          "catalogue_positions_added": 0,
+          "individual_identity_decisions": 0,
+          "counts_by_reporting_group": {
+            "NSW": 46,
+            "VIC": 38,
+            "QLD": 30,
+            "WA": 16,
+            "SA": 10,
+            "TAS": 5,
+            "ACT": 3,
+            "NT": 2
+          },
+          "preservation_and_approval_checked": true
+        }
+      },
+      "summary": {
+        "descriptions": 629,
+        "identifiable_descriptions": 572,
+        "pools": 57,
+        "role_templates": 215,
+        "contexts": 269,
+        "sources": 652,
+        "sources_by_access": {
+          "html_read": 521,
+          "discovery_only": 16,
+          "unavailable": 112,
+          "pdf_read": 3
+        },
+        "coverage": {
+          "sampled": 100,
+          "not_surveyed": 372,
+          "route_only": 8
+        },
+        "derived_house_descriptions_in_sidecar": 150,
+        "house_catalogue_additions": 0,
+        "holders": 0,
+        "identity_cases_approved": 0,
+        "canonical_import": false
+      }
+    },
+    "batch17_tests": {
+      "test_count": 151,
+      "exit_code": 0,
+      "output": ".......................................................................................................................................................\n----------------------------------------------------------------------\nRan 151 tests in 28.555s\n\nOK\n"
+    },
+    "implementation_tests": {
+      "test_count": 83,
+      "exit_code": 0,
+      "output": "...................................................................................\n----------------------------------------------------------------------\nRan 83 tests in 1.695s\n\nOK\n"
+    },
+    "frozen_review_tests": {
+      "test_count": 85,
+      "exit_code": 0,
+      "output": ".....................................................................................\n----------------------------------------------------------------------\nRan 85 tests in 1.578s\n\nOK\n"
+    },
+    "register_reproduction": {
+      "ok": true,
+      "documents": 2,
+      "mismatches": []
+    }
+  },
+  "total_tests_run_fresh": 319,
+  "research_review": {
+    "actor": "assistant_research_and_independent_review_not_P",
+    "fresh_source_observations": {
+      "html_read": 6,
+      "unavailable": 1,
+      "new_pdf_reads": 0
+    },
+    "scope": "Three shadow HTML reads and three House HTML reads; unsuccessful Parliament retrieval retained separately. Three temporal-pilot observations reused frozen research and are not counted as fresh reads.",
+    "crosscheck": "Both complete 150-row AEC tables reconciled on exact reporting group and casefold-only labels, with both spellings preserved.",
+    "shadow_reconciliation": {
+      "table_labels": 89,
+      "prose_phrases": 59,
+      "admitted_descriptions": 42,
+      "excluded_category_occurrences": 36,
+      "deferred_variant": 7,
+      "deferred_tier": 1,
+      "duplicate_occurrences": 3
+    },
+    "independent_findings_resolved": [
+      "Full release CLI now composes approval, preservation, temporal/continuity, shadow, House, catalogue, manifest and register checks.",
+      "House validator binds the actual supplied schema, rejecting relaxed schema overrides.",
+      "Shadow validator binds complete supplied research, exact body fields and retrieval metadata, rejecting invented variants, dates and identity approvals."
+    ],
+    "limitations": "These are source-described local research records, not human-reviewed identity decisions or a current roster."
+  },
+  "preservation": {
+    "ok": true,
+    "errors": [],
+    "counts": {
+      "receipts": 19,
+      "package_files": 299,
+      "canonical_files": 5
+    },
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "977429c504d56506d154dc5b6f84c689da3d6dd1dd42fa81dfb86e4becbc255b"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "6c390ab4c41c6a19e42c0894102a23be13961831b3174b9d5eaababbd96e27ce",
+      "bytes": 8709
+    },
+    "navigation_limit": "Only the mutable area README was changed. Frozen historical receipt navigation hashes remain historical and are not refreshed."
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/House_register.md",
+      "sha256": "d27dc01ff51205c99dd3073f429c1dcc565f2602aaed0904e80271790c4883bd",
+      "bytes": 9277
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/README.md",
+      "sha256": "c296138c87fbc02b963eb01615487aa764439db74093afddd3c25018f49a63e6",
+      "bytes": 6772
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/Shadow_register.md",
+      "sha256": "3177404d808379d1d35e7d3e3f2a687e208a82c30bb136fbf87f1bfd4884a8af",
+      "bytes": 9670
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/assemble_batch.py",
+      "sha256": "e9d9f37a3b443586bb497297cd1c258298263994f104765b5d13e06e0278bb4c",
+      "bytes": 1445
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/batch-manifest.json",
+      "sha256": "b79d7f60d5119e5369c281e7498196a13db93fa93c636e4873dd1668ccb0e4b0",
+      "bytes": 9019
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/catalog.json",
+      "sha256": "a91752ef22d47d49c59bc6215e6fc7f87695cf6573b4a242189864a20ec737b1",
+      "bytes": 1805995
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/house-context-schema.json",
+      "sha256": "af314c4c43645fae311c0058d5b1462639f4ef3aecca274c4eb8a07d9d6fd73d",
+      "bytes": 31588
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/house-contexts.json",
+      "sha256": "16660a2e6d9012d0f1cbc51e26663aeca8c8a139b2a01ed90d19610fc4576538",
+      "bytes": 367535
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/house-research.json",
+      "sha256": "3d1dfc51d6d04cb9abdcda72f8af7227db78535680549331c381b482a363b059",
+      "bytes": 72291
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/render_documents.py",
+      "sha256": "2f7f12f897375a52b46969edff6420ff678ed4cfe150883081fbb22207580845",
+      "bytes": 5891
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/shadow-overlay.json",
+      "sha256": "54701f033087ed2f10caa9a48f26c927bb28ee6cd848d5b58ceb09d9ebc18035",
+      "bytes": 85340
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/shadow-research.json",
+      "sha256": "fc45151ddcc80282cbea75bced94364a44ebbbf7fe2a5c92ac7544a03a193f3a",
+      "bytes": 103246
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/test_batch.py",
+      "sha256": "01a8ed2c20d201107dc5957e18f501c690948840d080066418239c06936855e5",
+      "bytes": 3316
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/test_house.py",
+      "sha256": "9ab55927c4822b8ab9c4d7f07f462815b8fbfcfaedf9c6d969b558dbed0bd1c6",
+      "bytes": 10507
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/test_shadow.py",
+      "sha256": "ee112f75b93a2da0ebe142b68d6f4f8f50a6e71234fbf329ef9408b7b5f64493",
+      "bytes": 11574
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/validate_batch.py",
+      "sha256": "d979748829fa93d50d5b8699bd0727e59873588ec66cbb89a9db73942d98559f",
+      "bytes": 10786
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/validate_house.py",
+      "sha256": "dd3a8163860c01f2a31795211e4ca12b04d9f921e2a09adcfe9159c338ed8fa6",
+      "bytes": 9963
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-17.2026-10-07/validate_shadow.py",
+      "sha256": "ea86e88deaf335306110fe306e329af29b0ddbe4b8e61d1226b705e8d68d492b",
+      "bytes": 16688
+    }
+  ],
+  "navigation_file": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "6c390ab4c41c6a19e42c0894102a23be13961831b3174b9d5eaababbd96e27ce",
+    "bytes": 8709
+  },
+  "boundaries": {
+    "holders_included": false,
+    "private_contact_data_collected": false,
+    "outreach_performed": false,
+    "database_import_performed": false,
+    "canonical_ontology_changed": false,
+    "existing_snapshots_rewritten": false,
+    "mcp_deployed": false,
+    "individual_identity_cases_approved": 0
+  },
+  "limits": [
+    "629 catalogue descriptions and 150 derived House descriptions are separate count units. House descriptions are not admitted catalogue positions.",
+    "Geographic source labels are not boundary geometry, official external division identifiers, institutional bodies or permanent seat identities.",
+    "The actual parent chain and inherited PDF receipts passed validation; earlier population unit suites were not all rerun. The 85 frozen identity-review regression tests were rerun.",
+    "Source URLs and scoped observations are retained, not full source bytes. No historical as-at authenticity or legal currency is certified.",
+    "Markdown content and register reproduction checked; rendered layout not visually certified. Receipt and Python cache files excluded from self hashes."
+  ]
+}

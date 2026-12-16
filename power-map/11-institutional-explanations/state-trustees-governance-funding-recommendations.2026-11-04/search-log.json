@@ -1,0 +1,80 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site.ombudsman.vic.gov.au State Trustees investigation 2019 recommendations 2023 follow up",
+    "site:ombudsman.vic.gov.au \"State Trustees\" \"2023\"",
+    "site:ombudsman.vic.gov.au \"State Trustees\" \"Recommendations\" \"2019\"",
+    "site:ombudsman.vic.gov.au \"State Trustees\" \"recommendations\" \"implemented\"",
+    "site:ombudsman.vic.gov.au \"State Trustees\" \"progress\" \"2020\"",
+    "site:statetrustees.com.au \"Ombudsman\" \"recommendations\" \"2020\""
+  ],
+  "query_calls": 4,
+  "coverage": "Six query strings/four calls. First query has malformed site. filter and is logged literally; no snippet treated as inspected primary body. Two unique official targets/one report publication opened successfully. Five guarded source-operation groups contain eight reader requests: HTMLopen1/find2, PDFopen1/find2/selectedopen2. Every group is preflighted against67stops/alias/domain; repeated successful text access is not a failed-request retry. No new source failure.",
+  "unique_opened_primary_targets": 2,
+  "distinct_report_publications": 1,
+  "substantive_source_formats_read": 2,
+  "PDF_report_page_count": 106,
+  "guarded_source_operation_groups": 5,
+  "reader_requests": 8,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/victoria-cds-historical-statutory-framework.2026-11-04/next-step.json",
+      "sha256": "d5d245bb1497f4ec11f7d671ded8fec1377182231ab88e856be9557442deff4a"
+    },
+    "stops_checked": 67,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open original Ombudsman HTML report",
+        "url": "https://www.ombudsman.vic.gov.au/our-impact/investigation-reports/investigation-into-state-trustees/",
+        "preflight_passed": true
+      },
+      {
+        "operation": "find selected methodology and governance recommendations in readable HTML",
+        "url": "https://www.ombudsman.vic.gov.au/our-impact/investigation-reports/investigation-into-state-trustees/",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open original parliamentary report PDF to check recommendation wording and methods",
+        "url": "https://assets.ombudsman.vic.gov.au/assets/Reports/Parliamentary-Reports/1-PDF-Report-Files/Investigation-into-State-Trustees.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "find recommendation 5 and investigation methodology in readable original PDF",
+        "url": "https://assets.ombudsman.vic.gov.au/assets/Reports/Parliamentary-Reports/1-PDF-Report-Files/Investigation-into-State-Trustees.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "read selected PDF methodology and recommendations 1\u20132",
+        "url": "https://assets.ombudsman.vic.gov.au/assets/Reports/Parliamentary-Reports/1-PDF-Report-Files/Investigation-into-State-Trustees.pdf",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": []
+  },
+  "followthrough_search_limits": "Displayed targeted2019/2020/2023results led principally to the original2019report; no distinct follow-through record was inspected. This is limited search-engine coverage, not an exhaustive public-record/register/annual-report search and not evidence of nonimplementation.",
+  "not_opened": [
+    "All67inherited targets, equivalent Hortalias and ABCBdomain; all earlier stopped-source restrictions retained",
+    "Search-only press release, investigation listing, uninspected later annual reports and other follow-through records",
+    "Client files, appointments/orders/powers of attorney, signed community service agreement/variation, funding submission/cost review, tax ruling or bank transactions",
+    "Original historical legislation, current statutory roles and actual Parliamentary tabling/receipt record",
+    "ExcludedRSLartifact/validator; no private portal, contact, subscription, upload or publication"
+  ],
+  "result": "Eight qualified institutional/aggregate findings; no new stops, no failed requests or uncertain outcome. Subsequent implementation and legal editions remain open."
+}

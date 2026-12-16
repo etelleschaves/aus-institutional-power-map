@@ -1,0 +1,21 @@
+# CCS reporting: Three Day Guarantee measurement assessment
+
+3 November 2026. **The inspected reporting supplies descriptive context, but does not establish a direct rollout count or causal effect.** This completes the bounded task following the [policy-uptake study](../pc-three-day-policy-uptake.2026-11-03/README.md).
+
+The [official series](https://www.education.gov.au/early-childhood/about/data-and-reports/quarterly-reports) provides pre-rollout December 2025 and subsequent March/June 2026 reports. Current pages are modified 18 September 2026. The March publication announcement is 3 July; June is 21 September. Table creation dates are 30 June and 18 September respectively. December table metadata separates creation 19 March, modification 22 April and page modification 28 April 2026. These are not interchangeable dates; original publication bytes, extraction cutoffs and exact session/week boundaries remain unavailable. [Source and date record](sources.json), [period/version table](measurement-assessment.json).
+
+[Definitions](https://www.education.gov.au/early-childhood/about/data-and-reports/quarterly-reports/about) matter: weekly usage is charged hours, not measured attendance or entitlement. Claim/CRN counts do not isolate newly benefiting families. Active services are not vacancies. Cross-type counts overlap, geography follows the service, and In Home Care has exclusions. Subsidy totals remain preliminary before annual balancing. The linked methods page is dated 18 June 2025.
+
+| Reporting period | CRN child cohort | Average weekly charged hours | Estimated CCS + ACCS, AUD bn |
+| --- | ---: | ---: | ---: |
+| [December 2025](https://www.education.gov.au/early-childhood/about/data-and-reports/quarterly-reports/child-care-subsidy-data-report-december-quarter-2025) | 1,437,520 | 27.6 | 3.98 |
+| [March 2026](https://www.education.gov.au/early-childhood/about/data-and-reports/quarterly-reports/child-care-subsidy-data-report-march-quarter-2026) | 1,413,870 | 27.8 | 3.59 |
+| [June 2026](https://www.education.gov.au/early-childhood/about/data-and-reports/quarterly-reports/child-care-subsidy-data-report-june-quarter-2026) | 1,393,620 | 26.8 | 3.88 |
+
+Source-reported figures, manually transcribed from current HTML. Different broader child counts are preserved in the structured table. **Do not interpret these movements as the policy's effect.** They combine groups, service types and seasonal/compositional changes. Published same-quarter comparisons do not supply a counterfactual; no change was recalculated from rounded totals. Gross fees are not net family savings, and total subsidies are not incremental guarantee expenditure. Neither a place guarantee nor child-development outcomes are measured here.
+
+The [measurement assessment](measurement-assessment.json) distinguishes eight potential measures and their suitability. [Five findings](findings.json) were [accepted as bounded research](decisions.json) by the assistant under mode2, without individual user or independent review. No entitlement-band or beneficiary-transition measure was established in the inspected narratives; this does not claim such data is absent from unread workbooks or elsewhere.
+
+[Coverage and failure log](search-log.json): four discovery queries, ten public HTML references, one new March workbook request. The web reader rejected XLSX format; ordinary download then failed DNS without HTTP status or saved bytes. No retry or access denial occurred. All substantive new sources are **reference-only**: [manual locators](anchors.json), zero new raw hashes, workbook parses or visual checks. No prior DNS-failed target was retried. No request is pending or uncertain.
+
+[Verification](verification.json) checks 1,376 protected files, the predecessor receipt, 140 handover links, internal metrics/units/dates/references, failure log, eleven holds and seven gates. It does not validate raw online source bytes, workbook data, legal compliance, the live database or outcomes. Canonical/catalogue/schema/queue/holds remain unchanged. [Stop condition and next evidence](next-step.json): a specific accessible detailed dataset or evaluation, with cohort and denominator definitions; no routine user decision is required.

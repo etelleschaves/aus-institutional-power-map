@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maw-aus.local/drafts/research-packet.schema.v0.1.0.json",
+  "title": "Draft noncanonical research packet",
+  "description": "Proposal prototype only. Sector-neutral structure; no production ingestion or canonical assertions are authorized.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "status", "packet_id", "case_label", "controls", "recorded_at", "parent_basis", "source_refs", "identity_candidates", "records"],
+  "properties": {
+    "schema_version": {"const": "DRAFT.0.1.0"},
+    "status": {"const": "draft_noncanonical_proposal"},
+    "packet_id": {"$ref": "#/$defs/localId"},
+    "case_label": {"type": "string", "minLength": 1},
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "controls": {
+      "type": "object", "additionalProperties": false,
+      "required": ["canonical_writes", "import_ready", "production_extraction_authorized", "ontology_change_authorized", "independent_human_signoff", "new_source_extraction"],
+      "properties": {
+        "canonical_writes": {"const": 0}, "import_ready": {"const": false},
+        "production_extraction_authorized": {"const": false}, "ontology_change_authorized": {"const": false},
+        "independent_human_signoff": {"const": false}, "new_source_extraction": {"const": false}
+      }
+    },
+    "parent_basis": {
+      "type": "object", "additionalProperties": false,
+      "required": ["lock_relative_path", "lock_sha256", "trial_sha256", "capture_sha256", "scope_lock_sha256"],
+      "properties": {
+        "lock_relative_path": {"type": "string", "minLength": 1},
+        "lock_sha256": {"$ref": "#/$defs/hash"}, "trial_sha256": {"$ref": "#/$defs/hash"},
+        "capture_sha256": {"$ref": "#/$defs/hash"}, "scope_lock_sha256": {"$ref": "#/$defs/hash"}
+      }
+    },
+    "source_refs": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}},
+    "identity_candidates": {"type": "array", "items": {"$ref": "#/$defs/identity"}},
+    "records": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/record"}}
+  },
+  "$defs": {
+    "localId": {"type": "string", "pattern": "^local:[a-z0-9][a-z0-9:_-]*$"},
+    "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "nullableHash": {"oneOf": [{"$ref": "#/$defs/hash"}, {"type": "null"}]},
+    "nullableDate": {"type": ["string", "null"], "format": "date"},
+    "nullableText": {"type": ["string", "null"], "minLength": 1},
+    "strings": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "localRefs": {"type": "array", "items": {"$ref": "#/$defs/localId"}, "uniqueItems": true},
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_ref", "inventory_key", "archive_status", "content_sha256", "snapshot_reference", "captured_at", "publication_date", "publication_date_basis", "page_count", "author_label", "publisher_label", "source_context_note", "source_context_basis"],
+      "properties": {
+        "source_ref": {"$ref": "#/$defs/localId"}, "inventory_key": {"type": "string", "minLength": 1},
+        "archive_status": {"enum": ["archived_restricted", "reference_only", "pending_rights_review", "pending_access_method_review", "capture_hold", "unavailable"]},
+        "content_sha256": {"$ref": "#/$defs/nullableHash"}, "snapshot_reference": {"$ref": "#/$defs/nullableText"},
+        "captured_at": {"type": ["string", "null"], "format": "date-time"},
+        "publication_date": {"$ref": "#/$defs/nullableDate"},
+        "publication_date_basis": {"enum": ["unverified_in_seed", "explicitly_reviewed"]},
+        "page_count": {"type": ["integer", "null"], "minimum": 1},
+        "author_label": {"$ref": "#/$defs/nullableText"}, "publisher_label": {"$ref": "#/$defs/nullableText"},
+        "source_context_note": {"$ref": "#/$defs/nullableText"},
+        "source_context_basis": {"enum": ["unverified_in_seed", "explicitly_reviewed"]}
+      }
+    },
+    "identity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["identity_ref", "reported_label", "source_refs", "supporting_research_ids", "candidate_role", "proposed_category", "resolution_state", "canonical_mapping"],
+      "properties": {
+        "identity_ref": {"$ref": "#/$defs/localId"}, "reported_label": {"type": "string", "minLength": 1},
+        "source_refs": {"$ref": "#/$defs/localRefs"}, "candidate_role": {"$ref": "#/$defs/nullableText"},
+        "supporting_research_ids": {"$ref": "#/$defs/localRefs"},
+        "proposed_category": {"$ref": "#/$defs/nullableText"},
+        "resolution_state": {"const": "unresolved_candidate"}, "canonical_mapping": {"type": "null"}
+      }
+    },
+    "anchor": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_ref", "content_sha256", "snapshot_reference", "pdf_page", "locator", "visual_check", "text_check"],
+      "properties": {
+        "source_ref": {"$ref": "#/$defs/localId"}, "content_sha256": {"$ref": "#/$defs/nullableHash"},
+        "snapshot_reference": {"$ref": "#/$defs/nullableText"}, "pdf_page": {"type": ["integer", "null"], "minimum": 1},
+        "locator": {"type": "string", "minLength": 1},
+        "visual_check": {"type": "string", "minLength": 1}, "text_check": {"enum": ["read_from_retained_source", "not_read_in_trial"]}
+      }
+    },
+    "record": {
+      "type": "object", "additionalProperties": false,
+      "required": ["research_id", "seed_record_key", "seed_record_sha256", "label", "evidence_state", "attribution_basis", "anchors", "reference_only_sources", "identity_refs", "recorded_at", "historical_knowledge_verified", "holds", "interpretation_limits", "model_fit", "payload"],
+      "properties": {
+        "research_id": {"$ref": "#/$defs/localId"}, "seed_record_key": {"type": "string", "minLength": 1},
+        "seed_record_sha256": {"$ref": "#/$defs/hash"}, "label": {"type": "string", "minLength": 1},
+        "evidence_state": {"enum": ["source_backed_partial", "blocked_evidence"]},
+        "attribution_basis": {"enum": ["report_attributed", "declared_in_sources", "register_reported", "no_observation"]},
+        "anchors": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/anchor"}},
+        "reference_only_sources": {"$ref": "#/$defs/localRefs"}, "identity_refs": {"$ref": "#/$defs/localRefs"},
+        "recorded_at": {"type": "string", "format": "date-time"}, "historical_knowledge_verified": {"const": false},
+        "holds": {"allOf": [{"$ref": "#/$defs/strings"}], "minItems": 1},
+        "interpretation_limits": {"allOf": [{"$ref": "#/$defs/strings"}], "minItems": 1},
+        "model_fit": {"type": "string", "minLength": 1},
+        "payload": {"oneOf": [
+          {"$ref": "#/$defs/decision"}, {"$ref": "#/$defs/authority"}, {"$ref": "#/$defs/legalTiming"},
+          {"$ref": "#/$defs/provision"}, {"$ref": "#/$defs/participation"}, {"$ref": "#/$defs/counts"},
+          {"$ref": "#/$defs/requestResponse"}, {"$ref": "#/$defs/obligation"}, {"$ref": "#/$defs/dateConflict"},
+          {"$ref": "#/$defs/spatial"}, {"$ref": "#/$defs/ocr"}
+        ]}
+      }
+    },
+    "decision": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "summary", "reported_actor_label", "decision_reported_date", "condition"],
+      "properties": {"kind": {"const": "decision_observation"}, "summary": {"type": "string"}, "reported_actor_label": {"$ref": "#/$defs/nullableText"}, "decision_reported_date": {"$ref": "#/$defs/nullableDate"}, "condition": {"$ref": "#/$defs/nullableText"}}
+    },
+    "authority": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "summary", "appointment_reported_date", "delegation_reported_date", "grant_instrument_verified", "grantor", "delegate", "instrument", "function_scope", "validity_start", "validity_end", "territorial_scope"],
+      "properties": {"kind": {"const": "authority_observation"}, "summary": {"type": "string"}, "appointment_reported_date": {"$ref": "#/$defs/nullableDate"}, "delegation_reported_date": {"$ref": "#/$defs/nullableDate"}, "grant_instrument_verified": {"const": false}, "grantor": {"$ref": "#/$defs/nullableText"}, "delegate": {"$ref": "#/$defs/nullableText"}, "instrument": {"$ref": "#/$defs/nullableText"}, "function_scope": {"$ref": "#/$defs/nullableText"}, "validity_start": {"$ref": "#/$defs/nullableDate"}, "validity_end": {"$ref": "#/$defs/nullableDate"}, "territorial_scope": {"$ref": "#/$defs/nullableText"}}
+    },
+    "legalTiming": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "summary", "recommended_commencement_date", "register_reported_execution_date", "legal_commencement_date", "legal_commencement_verified"],
+      "properties": {"kind": {"const": "legal_timing_observation"}, "summary": {"type": "string"}, "recommended_commencement_date": {"$ref": "#/$defs/nullableDate"}, "register_reported_execution_date": {"$ref": "#/$defs/nullableDate"}, "legal_commencement_date": {"$ref": "#/$defs/nullableDate"}, "legal_commencement_verified": {"const": false}}
+    },
+    "provision": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "summary", "comparison_level", "source_defined_provision_key", "earlier_version_anchor", "later_version_anchor", "independent_version_diff_completed"],
+      "properties": {"kind": {"const": "provision_comparison"}, "summary": {"type": "string"}, "comparison_level": {"type": "string"}, "source_defined_provision_key": {"$ref": "#/$defs/nullableText"}, "earlier_version_anchor": {"$ref": "#/$defs/nullableText"}, "later_version_anchor": {"$ref": "#/$defs/nullableText"}, "independent_version_diff_completed": {"const": false}}
+    },
+    "participation": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "document_local_key", "necessary_request", "source_stated_role", "person_identity_created", "population_complete"],
+      "properties": {"kind": {"const": "participation_item"}, "document_local_key": {"oneOf": [{"$ref": "#/$defs/localId"}, {"type": "null"}]}, "necessary_request": {"$ref": "#/$defs/nullableText"}, "source_stated_role": {"$ref": "#/$defs/nullableText"}, "person_identity_created": {"const": false}, "population_complete": {"const": false}}
+    },
+    "counts": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "reported_counts", "aggregation_performed", "unique_people", "population_complete"],
+      "properties": {"kind": {"const": "participation_counts"}, "reported_counts": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["source_ref", "value", "reported_unit", "unit_class", "inclusion_rule"], "properties": {"source_ref": {"$ref": "#/$defs/localId"}, "value": {"type": "integer", "minimum": 0}, "reported_unit": {"type": "string", "minLength": 1}, "unit_class": {"const": "reported_submission_or_form_count"}, "inclusion_rule": {"$ref": "#/$defs/nullableText"}}}}, "aggregation_performed": {"const": false}, "unique_people": {"type": "null"}, "population_complete": {"const": false}}
+    },
+    "requestResponse": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "summary", "reported_actor_label", "request", "reported_disposition", "submission_date", "response_author", "actual_provision_anchor", "causation_established"],
+      "properties": {"kind": {"const": "request_response"}, "summary": {"$ref": "#/$defs/nullableText"}, "reported_actor_label": {"$ref": "#/$defs/nullableText"}, "request": {"$ref": "#/$defs/nullableText"}, "reported_disposition": {"$ref": "#/$defs/nullableText"}, "submission_date": {"$ref": "#/$defs/nullableDate"}, "response_author": {"$ref": "#/$defs/nullableText"}, "actual_provision_anchor": {"$ref": "#/$defs/nullableText"}, "causation_established": {"const": false}}
+    },
+    "obligation": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "summary", "agreement_reference", "execution_reported_date", "individual_obligation", "operative_clause", "obligor", "beneficiary", "trigger", "due_date", "extent_reference", "dependencies", "performance_verified", "fulfilment_state"],
+      "properties": {"kind": {"const": "obligation_observation"}, "summary": {"type": "string"}, "agreement_reference": {"$ref": "#/$defs/nullableText"}, "execution_reported_date": {"$ref": "#/$defs/nullableDate"}, "individual_obligation": {"$ref": "#/$defs/nullableText"}, "operative_clause": {"$ref": "#/$defs/nullableText"}, "obligor": {"$ref": "#/$defs/nullableText"}, "beneficiary": {"$ref": "#/$defs/nullableText"}, "trigger": {"$ref": "#/$defs/nullableText"}, "due_date": {"$ref": "#/$defs/nullableDate"}, "extent_reference": {"oneOf": [{"$ref": "#/$defs/localId"}, {"type": "null"}]}, "dependencies": {"oneOf": [{"$ref": "#/$defs/localRefs"}, {"type": "null"}]}, "performance_verified": {"const": false}, "fulfilment_state": {"const": "not_assessed"}}
+    },
+    "dateConflict": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "date_assertions", "conflict_resolved", "selected_assertion", "held_comparators"],
+      "properties": {"kind": {"const": "date_conflict"}, "date_assertions": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["source_ref", "event_start_reported", "event_end_reported"], "properties": {"source_ref": {"$ref": "#/$defs/localId"}, "event_start_reported": {"$ref": "#/$defs/nullableDate"}, "event_end_reported": {"$ref": "#/$defs/nullableDate"}}}}, "conflict_resolved": {"const": false}, "selected_assertion": {"type": "null"}, "held_comparators": {"$ref": "#/$defs/localRefs"}}
+    },
+    "spatial": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "summary", "extent_local_key", "defining_source_version", "extent_effective_date", "geographic_equivalence_asserted", "geometry_created"],
+      "properties": {"kind": {"const": "spatial_extent"}, "summary": {"type": "string"}, "extent_local_key": {"oneOf": [{"$ref": "#/$defs/localId"}, {"type": "null"}]}, "defining_source_version": {"$ref": "#/$defs/nullableText"}, "extent_effective_date": {"$ref": "#/$defs/nullableDate"}, "geographic_equivalence_asserted": {"const": false}, "geometry_created": {"const": false}}
+    },
+    "ocr": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "actual_source_ocr_completed", "original_sha256", "derivative_sha256", "page", "region", "engine", "engine_version", "performed_at", "correction_note", "visual_reviewer", "visual_reviewed_at", "visually_verified", "synthetic_helper_test_is_source_evidence"],
+      "properties": {"kind": {"const": "ocr_provenance"}, "actual_source_ocr_completed": {"const": false}, "original_sha256": {"$ref": "#/$defs/nullableHash"}, "derivative_sha256": {"$ref": "#/$defs/nullableHash"}, "page": {"type": ["integer", "null"], "minimum": 1}, "region": {"$ref": "#/$defs/nullableText"}, "engine": {"$ref": "#/$defs/nullableText"}, "engine_version": {"$ref": "#/$defs/nullableText"}, "performed_at": {"type": ["string", "null"], "format": "date-time"}, "correction_note": {"$ref": "#/$defs/nullableText"}, "visual_reviewer": {"$ref": "#/$defs/nullableText"}, "visual_reviewed_at": {"type": ["string", "null"], "format": "date-time"}, "visually_verified": {"const": false}, "synthetic_helper_test_is_source_evidence": {"const": false}}
+    }
+  }
+}

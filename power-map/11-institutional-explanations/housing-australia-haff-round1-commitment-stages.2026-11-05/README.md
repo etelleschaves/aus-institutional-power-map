@@ -1,0 +1,7 @@
+# Housing Australia Round One: negotiation, contracts and commitment stages
+
+The initial IGTO historical-authority check was blocked by an inaccessible 2019 text target. The current 2025 index was used only for navigation; no historical powers were verified. This packet records that limit and the authorised independent Housing Australia fallback.
+
+The [16 September 2024 Treasury release](https://ministers.treasury.gov.au/ministers/clare-oneil-2024/media-releases/albanese-government-greenlights-housing-over-decade) identifies projects recommended for contract negotiations, with dwelling totals expressly conditional. A [later Housing Australia statement](https://www.housingaustralia.gov.au/media/released-housing-australia-annual-report-2024-2025) reports signed Round One contracts. [Six findings](findings.json) and [ten locators](anchors.json) distinguish these stages and retain unmatched-count and programme-scope limits.
+
+[Sources](sources.json), [coverage](search-log.json), [assistant mode2 decisions](decisions.json), [process](process.json), [verification](verification.json) and [next step](next-step.json) preserve the gaps. Two technical targets are stopped without recovery. Actual instruments, legal authority, payment, housing completion and occupancy remain unverified. No source archive, private records, visual or OS-denial retry; all holds/gates preserved and no canonical application.

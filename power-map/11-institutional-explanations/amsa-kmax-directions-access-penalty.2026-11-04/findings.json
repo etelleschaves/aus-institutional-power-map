@@ -1,0 +1,134 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11",
+    "25"
+  ],
+  "bounded_question": "What do primary AMSAaccounts establish about KMAXLeader safety directions, refusalofaccess and reportedcourtpenalty, distinct from originalinstruments, partyidentity, payment and outcomes?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/nopsema-barossa-historical-framework-limits.2026-11-04/findings.json",
+    "sha256": "c32d211634cb9dce01b5a4758f7c999099cb7540995106182975417c9ec6ce46"
+  },
+  "rows": [
+    {
+      "id": "AM1",
+      "finding": "AMSA describes a sequence of repair/towage information directions and a refusal-of-access intervention.",
+      "anchor_ids": [
+        "reported-directions",
+        "ban-date-duration"
+      ],
+      "qualification": "Agencyaccount, not originaldirection/service or independently verifiedbreach. Classification society, shipmaster, owner/operator/agent, regulator and publicspokesperson remain distinct. Spokesperson is not proof of actualdelegate.",
+      "claim_type": "attributed_operational_direction_chain"
+    },
+    {
+      "id": "AM2",
+      "finding": "The public releases give different ban durations.",
+      "anchor_ids": [
+        "ban-date-duration",
+        "tow-duration"
+      ],
+      "qualification": "2024account12months effective15February;2025account6months. No originalinstrument/amendment/readablelist establishes resolution. Do not choose one, calculateexpiry, infer currentban or assert a provedclericalerror.",
+      "claim_type": "unresolved_source_discrepancy"
+    },
+    {
+      "id": "AM3",
+      "finding": "The2025agencyrelease reports a63000court fine plus unspecifiedcourt costs.",
+      "anchor_ids": [
+        "reported-fine"
+      ],
+      "qualification": "Reportedcourt exercise, not directly readjudgment/convictiondetails, judgmentdate or costsquantum. No sumofallliabilities, bankpayment, settlement or enforcementrecovery verified. Release date is not assumed courtdecisiondate.",
+      "claim_type": "reported_court_penalty_not_receipt"
+    },
+    {
+      "id": "AM4",
+      "finding": "The corporate role descriptions require qualification.",
+      "anchor_ids": [
+        "role-ambiguity"
+      ],
+      "qualification": "UniversalShippingAllianceLtd is called owner and agent; dualrolescouldcoexist, but originalparty/instrument/company evidence is absent. No resolvedownership/agency graph, legalidentitymerge, canonicalID or assumptionmasteriscompany.",
+      "claim_type": "unresolved_party_capacity"
+    },
+    {
+      "id": "AM5",
+      "finding": "The reported tow and failed repairs do not demonstrate independent safety/environmental outcomes.",
+      "anchor_ids": [
+        "tow-duration",
+        "reported-directions"
+      ],
+      "qualification": "February2024towage is agencyreported; no portlog/receipts, subsequentrepairs, compliantoperation, accidentprevention or causalbenefit audited. Reported risk/purpose is not measuredavoidedharm.",
+      "claim_type": "reported_exercise_not_measured_outcomes"
+    },
+    {
+      "id": "AM6",
+      "finding": "NavigationAct authority and an aggregate directioncount remain attributed context.",
+      "anchor_ids": [
+        "authority-account"
+      ],
+      "qualification": "No historicalstatutoryversion/power/conditions/actualdelegation independentlychecked.2023-24aggregate57directions is not numberinthiscase or compliance/successscore.",
+      "claim_type": "regulator_described_authority_limit"
+    },
+    {
+      "id": "AM7",
+      "finding": "The access list is stopped after403 and the court search has incomplete coverage.",
+      "anchor_ids": [
+        "list-access-gap",
+        "reported-fine"
+      ],
+      "qualification": "Search-onlyIMO/issuedate/365days not verifiedlistfacts. Two targetedofficialCourt/CDPPquerystrings returnednoresults, not proofnojudgment/appeal/stay exists. No failedlistrecovery including Safelinks.",
+      "claim_type": "bounded_access_and_search_limit"
+    },
+    {
+      "id": "AM8",
+      "finding": "Recommendation: retain separate direction/service/breach, accessrestriction, prosecution/courtorder, payment and performance stages.",
+      "anchor_ids": [
+        "reported-directions",
+        "ban-date-duration",
+        "reported-fine",
+        "role-ambiguity",
+        "list-access-gap"
+      ],
+      "qualification": "Mode2assistant recommendation only. Preserve duration/role/date/cost/payment gaps and allholds/stops. No canonicalapplication, policyadoption or invalidity/currentstatus/outcome conclusion.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "reported_case_fields": {
+    "ship_name": "KMAX Leader",
+    "flag_as_reported": "Liberia",
+    "company_name_as_reported": "Universal Shipping Alliance Ltd",
+    "corporate_roles_in_2025_release": [
+      "owner",
+      "Australian agent"
+    ],
+    "roles_resolved": false,
+    "ban_release_date": "2024-02-22",
+    "ban_effective_date_in_2024_release": "2024-02-15",
+    "duration_months_in_2024_release": 12,
+    "duration_months_in_2025_release": 6,
+    "duration_resolved": false,
+    "reported_tow_month": "2024-02",
+    "fine_release_date": "2025-03-18",
+    "court_as_reported": "Gladstone Magistrates Court",
+    "fine_AUD_as_reported": 63000,
+    "costs_quantum_verified": false,
+    "judgment_date_verified": false,
+    "original_judgment_read": false,
+    "actual_payment_verified": false,
+    "verified_IMO_from_list": null,
+    "aggregate_directions_2023_24": 57,
+    "aggregate_not_case_count": true
+  },
+  "stage_boundaries": {
+    "historical_law_or_actual_delegation_verified": false,
+    "original_directions_service_or_refusal_instrument_verified": false,
+    "original_judgment_conviction_details_appeal_or_stay_verified": false,
+    "list_body_or_search_only_identifiers_verified": false,
+    "duration_expiry_current_status_or_party_roles_resolved": false,
+    "actual_payment_towage_compliance_or_causal_safety_outcomes_verified": false,
+    "canonical_identity_or_relationship_admitted": false
+  }
+}

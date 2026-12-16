@@ -1,0 +1,113 @@
+{
+  "research_only": true,
+  "assertion_scope": "Qualifiedissuertextobservations;notclearedforcanonicalaccounting/identityapplication.",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "checkpoint_ref": {
+    "path": "power-map/Project_handover_dot_zbr.2026-11-02.md",
+    "sha256": "fc32fb42b5c01bf1b8de0e13878ac38fa1bc0e7cd34ff856987957b72533c692"
+  },
+  "predecessor_findings_ref": {
+    "path": "power-map/11-institutional-explanations/future-fund-law-source-limits-cdc-acquisition-stages.2026-11-05/findings.json",
+    "sha256": "3a080dfe93498f69f7900fe59b3e328e0db27b73d18435268244c9bb82103189"
+  },
+  "rows": [
+    {
+      "id": "CN1",
+      "finding": "The selected issuer note names CDC Group Holdings Pty Ltd as CDC\u2019s ultimate parent.",
+      "anchor_ids": [
+        "N2"
+      ],
+      "qualification": "Attributedreporttext,notregistry-verifiedlegalidentityorbeneficialownershipchain;no canonicalidentitydecision."
+    },
+    {
+      "id": "CN2",
+      "finding": "The2026note reports Infratil49.72percent,FutureFund34.53,CSC12.04andmanagement3.71,with Infratil48.17at31March2025.",
+      "anchor_ids": [
+        "N1",
+        "N2"
+      ],
+      "qualification": "Date-qualifiedtext,notcurrentholdings/control. Preserve differences from the earlier expected49.75/34.55withoutinferringdisposal,dilution,roundingorcompletionadjustment."
+    },
+    {
+      "id": "CN3",
+      "finding": "The note says profit recognition uses equity-classified shares and may differ from economic shareholding.",
+      "anchor_ids": [
+        "N3"
+      ],
+      "qualification": "NoCDCclassnames,redemption/votingterms,shareholdersdeed,governancerightsorcontroldeterminationverified. Do notimportLongroadclasses/terms."
+    },
+    {
+      "id": "CN4",
+      "finding": "The extracted GroupCDCcarryingvalue isNZ$3972.6m versusNZ$2402.6m; the note separates contributions,loans,earningsandFX.",
+      "anchor_ids": [
+        "N1",
+        "N4",
+        "N5"
+      ],
+      "qualification": "Accountingmovement,notFutureFundpaymentoracquisition-priceisolation. CDCsummaryusesAUD;GroupreconciliationusesNZD. Tablesnotvisuallyverified."
+    },
+    {
+      "id": "CN5",
+      "finding": "Selectedaudittextreferences2025whilefinancialnotesreport2026;twovisualcheckstimedout.",
+      "anchor_ids": [
+        "N1",
+        "N6"
+      ],
+      "qualification": "Unresolvedtext-layer/editionissue,nocauseinferred.No2026auditassuranceorindependentauditorconfirmationadopted;notafindingofmisconduct."
+    },
+    {
+      "id": "CN6",
+      "finding": "This is a qualified issuer accounting observation for a post-completion reporting period.",
+      "anchor_ids": [
+        "N1",
+        "N2",
+        "N3",
+        "N4",
+        "N6"
+      ],
+      "qualification": "Noisolateddealsettlement,FutureFundcashamount,originalFIRBapproval,share-classrights,control,mandatecausationoroperationaloutcomeverified. Publicationdateanddocumentcoherenceunresolved."
+    }
+  ],
+  "case_fields": {
+    "reported_parent": "CDC Group Holdings Pty Ltd",
+    "financial_notes_year_end": "2026-03-31",
+    "prior_Infratil_holding_date": "2025-03-31",
+    "reported_holdings_percent": {
+      "Infratil": 49.72,
+      "FutureFund": 34.53,
+      "CSC": 12.04,
+      "management": 3.71
+    },
+    "prior_Infratil_percent": 48.17,
+    "prior_expected_Infratil_percent": 49.75,
+    "prior_expected_FutureFund_percent": 34.55,
+    "equity_vs_economic_basis_distinguished": true,
+    "Group_carrying_value_NZD_million_2026": 3972.6,
+    "Group_carrying_value_NZD_million_2025": 2402.6,
+    "Group_capital_contributions_NZD_million_2026": 557.0,
+    "Group_shareholder_loans_movement_NZD_million_2026": 5.4,
+    "CDC_summary_currency": "AUD",
+    "Group_presentation_currency": "NZD",
+    "selected_audit_year_end": "2025-03-31",
+    "selected_audit_date": "2025-05-27",
+    "document_coherence_or_2026_audit_assurance_verified": false,
+    "CDC_share_class_terms_verified": false,
+    "FutureFund_settlement_control_or_outcomes_verified": false,
+    "visual_confirmation": false
+  },
+  "stage_boundaries": {
+    "issuer_label_equated_to_registry_identity": false,
+    "reporting_date_equated_to_current_holding": false,
+    "percentage_difference_causally_explained": false,
+    "accounting_associate_equated_to_legal_control_finding": false,
+    "generic_equity_warning_equated_to_class_rights": false,
+    "carrying_value_equated_to_Fund_payment": false,
+    "AUD_and_NZD_tables_equated": false,
+    "prior_audit_text_equated_to_2026_assurance": false,
+    "text_equated_to_visual_confirmation": false,
+    "canonical_policy_schema_adoption_or_hold_release": false
+  }
+}

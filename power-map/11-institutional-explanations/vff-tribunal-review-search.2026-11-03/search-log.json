@@ -1,0 +1,78 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "query": "site.competitiontribunal.gov.au A91534",
+      "domain_filter": null,
+      "batch": "Q1",
+      "result": "Search service returned off-domain results as well as Tribunal navigation; no relevant Tribunal filing identified."
+    },
+    {
+      "query": "site.competitiontribunal.gov.au \"Victorian Farmers\"",
+      "domain_filter": null,
+      "batch": "Q1",
+      "result": "Same combined result batch; not treated as an exact-match or complete search."
+    },
+    {
+      "query": "\"A91534\"",
+      "domain_filter": [
+        "competitiontribunal.gov.au"
+      ],
+      "batch": "Q2",
+      "result": "Combined results were unrelated Tribunal-hosted documents; no target review identified; underlying PDFs not opened."
+    },
+    {
+      "query": "\"Victorian Farmers\"",
+      "domain_filter": [
+        "competitiontribunal.gov.au"
+      ],
+      "batch": "Q2",
+      "result": "Same combined results; ranking and token matching do not establish exact string presence."
+    },
+    {
+      "query": "\"A91534\" review",
+      "domain_filter": [
+        "competitiontribunal.gov.au"
+      ],
+      "batch": "Q3",
+      "result": "Search tool reported no results for this two-query batch."
+    },
+    {
+      "query": "\"Victorian Farmers Federation\" chicken",
+      "domain_filter": [
+        "competitiontribunal.gov.au"
+      ],
+      "batch": "Q3",
+      "result": "Search tool reported no results for this two-query batch."
+    }
+  ],
+  "search_scope_incident": "Initial site-qualified queries unexpectedly returned off-domain search snippets including the previously denied ACCC letter URL. These unsolicited results were not opened, followed, copied into evidence or used to support findings. Subsequent queries used the explicit domain filter. No ACCC URL was supplied to open/click/download and no bypass was attempted.",
+  "navigation": "Tribunal home -> current matters/decisions/corporate information; decisions -> 2016 and 2017; current matters -> sitemap; corporate information -> official Federal Court annual report collection -> 2015\u201316/2016\u201317 -> Appendix 6. Only Tribunal website and its expressly linked official Tribunal reporting pages opened.",
+  "source_urls_opened": [
+    "https://www.competitiontribunal.gov.au/",
+    "https://www.competitiontribunal.gov.au/current-matters",
+    "https://www.competitiontribunal.gov.au/decisions",
+    "https://www.competitiontribunal.gov.au/decisions/year/2016",
+    "https://www.competitiontribunal.gov.au/decisions/year/2017",
+    "https://www.competitiontribunal.gov.au/about/corporate-information",
+    "https://www.competitiontribunal.gov.au/sitemap",
+    "https://www.fedcourt.gov.au/digital-law-library/annual-reports",
+    "https://www.fedcourt.gov.au/digital-law-library/annual-reports/2015-16",
+    "https://www.fedcourt.gov.au/digital-law-library/annual-reports/2016-17",
+    "https://www.fedcourt.gov.au/digital-law-library/annual-reports/2015-16/appendix-6",
+    "https://www.fedcourt.gov.au/digital-law-library/annual-reports/2016-17/appendix-6"
+  ],
+  "transient_failures": [
+    {
+      "target": "https://www.competitiontribunal.gov.au/decisions/year/2017",
+      "action": "web click from year index",
+      "result": "Tool 400 Timeout fetching",
+      "outcome": "One same-URL open succeeded. Technical timeout, not a 403/429/access denial; no alternate route used."
+    }
+  ],
+  "new_denied_actions": [],
+  "denied_routes_retried": 0,
+  "direct_accc_requests": 0,
+  "outreach": false,
+  "stop": "Bounded index and annual-report check complete. No additional query or registry contact initiated."
+}

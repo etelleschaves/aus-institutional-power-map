@@ -1,0 +1,234 @@
+{
+  "research_only": true,
+  "original_agenda_sections": [
+    "72 (bounded Commonwealth follow-up)",
+    "41 (independent DonateLife topic after source failures)"
+  ],
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_findings_ref": {
+    "path": "power-map/11-institutional-explanations/defence-sa-july-grants-and-water-law-retry.2026-11-04/findings.json",
+    "sha256": "d1fa0ba078c3f927b35fc3fd6c9a41f6ae37319349294feb4cf94646804f2b06"
+  },
+  "bounded_question": "Can Commonwealth original award/guidelines be established? Where blocked, what institutional stages and reporting denominators distinguish DonateLife registration, family agreement and donation?",
+  "rows": [
+    {
+      "id": "CG1",
+      "finding": "The 25 July 2025 Commonwealth ministerial release matches all four amounts and purposes in the later Defence SA notice.",
+      "anchor_ids": [
+        "M-date",
+        "M-capital",
+        "M-security"
+      ],
+      "qualification": "Original Commonwealth public announcement verified, not a signed grant decision, actual decision date, operative delegation, executed agreement, payment or delivered capability. The later state notice is not an additional award or second round.",
+      "claim_type": "declared"
+    },
+    {
+      "id": "CG2",
+      "finding": "The Commonwealth release uses Silentium Defence Trading Pty Ltd and SOIO Pty Ltd for the two Security entries.",
+      "anchor_ids": [
+        "M-security"
+      ],
+      "qualification": "Publication-level name comparison only. Matching amounts/purposes support a research link, not canonical legal identity, a verified alias relationship, ABN, ownership or merger. The earlier state notice used Silentium Defence and School of Information Operations.",
+      "claim_type": "observed_text_comparison"
+    },
+    {
+      "id": "CG3",
+      "finding": "The historical opportunity GO6892 and separate candidate award GA477972 were unreadable after single preflighted opens returning tool-reported403.",
+      "anchor_ids": [
+        "GO-failure",
+        "GA-failure"
+      ],
+      "qualification": "Two source stops retained; no retries, same-record alternatives or copies. Search snippets do not establish approval date, recipient ABN, value/GST or grant term. The exact applicable historical guidelines and original award instrument remain unverified; not an absence or illegality finding.",
+      "claim_type": "observed_process_limit"
+    },
+    {
+      "id": "OD1",
+      "finding": "DonateLife operational guidance distinguishes registration from family agreement and says teams do not proceed if family objects.",
+      "anchor_ids": [
+        "F-family",
+        "O-funnel"
+      ],
+      "qualification": "Attributed current public process account only; not a verified statutory veto across every jurisdiction, clinical advice or evidence of any family case. No canonical power edge or legal rule adopted.",
+      "claim_type": "declared"
+    },
+    {
+      "id": "OD2",
+      "finding": "The 2025 process factsheet reports about1,500 requests,790 family agreements and557 deceased organ donors;233 consenting cases did not become donors.",
+      "anchor_ids": [
+        "O-funnel"
+      ],
+      "qualification": "Official aggregate report. Requests/agreements/donors have distinct denominators;790/1500 rounds to53%, not registration uptake or population consent.790-557=233 agrees with published gap; reported medical/logistical reasons are aggregate, not individual attribution. No independent patient-record audit, program effect or avoidable-failure inference.",
+      "claim_type": "observed_reported_aggregate"
+    },
+    {
+      "id": "OD3",
+      "finding": "The summary table allocates organ recipients by the deceased donor's state or territory.",
+      "anchor_ids": [
+        "D-region"
+      ],
+      "qualification": "Not recipient residence, state treatment access, state causal performance or a state consent-rate league table. Dashes for living donors in ACT/NT/Tas reflect the report's transplant-unit note, not proof no residents donate. Regional consent rates cannot be averaged without denominators.",
+      "claim_type": "declared_definition"
+    },
+    {
+      "id": "OD4",
+      "finding": "The 147,969 registration figure denotes new AODR registrations in2025; living, deceased, eye/tissue and transplant metrics are separate categories.",
+      "anchor_ids": [
+        "D-new-registration",
+        "D-types",
+        "D-region"
+      ],
+      "qualification": "Not the total registered population or a consent-to-transplant conversion rate. Do not add categories to infer unique people, organs or lives saved; overlap/uniqueness rules not independently verified. No causal inference from registration/consent association or national programme timing.",
+      "claim_type": "declared_definition"
+    },
+    {
+      "id": "OD5",
+      "finding": "Both factsheets retain a2024 summary-footer label beside2025 headings/data statements and25February2026publication.",
+      "anchor_ids": [
+        "O-period-footer",
+        "D-period-footer"
+      ],
+      "qualification": "Preserve contradictory text, not a formal publisher correction. Treat numerical extract as publisher-attributed2025 reporting with label uncertainty. Two screenshots returned no inspectable images, so no visual confirmation or layout-based resolution.",
+      "claim_type": "observed_discrepancy"
+    }
+  ],
+  "grant_publication_comparison": [
+    {
+      "state_notice_name": "Fleet Space Technologies",
+      "Commonwealth_release_name": "Fleet Space Technologies",
+      "announced_amount_AUD": 999457,
+      "same_reported_amount_and_purpose": true,
+      "canonical_identity_or_alias_verified": false
+    },
+    {
+      "state_notice_name": "Aerobond Defence",
+      "Commonwealth_release_name": "Aerobond Defence",
+      "announced_amount_AUD": 837456,
+      "same_reported_amount_and_purpose": true,
+      "canonical_identity_or_alias_verified": false
+    },
+    {
+      "state_notice_name": "Silentium Defence",
+      "Commonwealth_release_name": "Silentium Defence Trading Pty Ltd",
+      "announced_amount_AUD": 75332,
+      "same_reported_amount_and_purpose": true,
+      "canonical_identity_or_alias_verified": false
+    },
+    {
+      "state_notice_name": "School of Information Operations (SOIO)",
+      "Commonwealth_release_name": "SOIO Pty Ltd",
+      "announced_amount_AUD": 35501,
+      "same_reported_amount_and_purpose": true,
+      "canonical_identity_or_alias_verified": false
+    }
+  ],
+  "original_grant_instrument_verified": false,
+  "applicable_2025_guideline_body_verified": false,
+  "donation_metrics": {
+    "activity_year": 2025,
+    "publication_date_stated": "2026-02-25",
+    "potential_donors_approx": 1670,
+    "requests_approx": 1500,
+    "family_agreements": 790,
+    "deceased_donors": 557,
+    "consenting_not_donated": 233,
+    "reported_consent_percent": 53,
+    "organ_recipients": 1438,
+    "new_registrations": 147969,
+    "living_kidney_donors": 230,
+    "ANZKX_donors": 53,
+    "eye_donors": 1677,
+    "tissue_donors": 332,
+    "corneal_transplant_recipients": 2757
+  },
+  "state_table": [
+    {
+      "state": "ACT",
+      "deceased_donors": 13,
+      "recipient_origin_count": 42,
+      "living_donors": null,
+      "reported_consent_percent": 59,
+      "new_registrations": 3042
+    },
+    {
+      "state": "NSW",
+      "deceased_donors": 160,
+      "recipient_origin_count": 411,
+      "living_donors": 82,
+      "reported_consent_percent": 50,
+      "new_registrations": 34156
+    },
+    {
+      "state": "NT",
+      "deceased_donors": 5,
+      "recipient_origin_count": 18,
+      "living_donors": null,
+      "reported_consent_percent": 59,
+      "new_registrations": 843
+    },
+    {
+      "state": "QLD",
+      "deceased_donors": 102,
+      "recipient_origin_count": 292,
+      "living_donors": 30,
+      "reported_consent_percent": 58,
+      "new_registrations": 31271
+    },
+    {
+      "state": "SA",
+      "deceased_donors": 35,
+      "recipient_origin_count": 91,
+      "living_donors": 24,
+      "reported_consent_percent": 54,
+      "new_registrations": 28794
+    },
+    {
+      "state": "Tas",
+      "deceased_donors": 25,
+      "recipient_origin_count": 62,
+      "living_donors": null,
+      "reported_consent_percent": 76,
+      "new_registrations": 2862
+    },
+    {
+      "state": "Vic",
+      "deceased_donors": 156,
+      "recipient_origin_count": 357,
+      "living_donors": 71,
+      "reported_consent_percent": 50,
+      "new_registrations": 29437
+    },
+    {
+      "state": "WA",
+      "deceased_donors": 61,
+      "recipient_origin_count": 165,
+      "living_donors": 23,
+      "reported_consent_percent": 54,
+      "new_registrations": 17564
+    }
+  ],
+  "calculations": {
+    "consent_gap_rule": "790-557",
+    "consent_gap": 233,
+    "rounded_ratio_rule": "round(100*790/1500), denominator reported approximately",
+    "rounded_consent_percent": 53,
+    "reported_amount_sum_AUD": 1947746,
+    "sum_state_donors": 557,
+    "sum_recipient_origin_counts": 1438,
+    "sum_new_registrations": 147969
+  },
+  "stage_boundaries": {
+    "original_signed_award_or_delegation_verified": false,
+    "applicable_2025_guideline_body_verified": false,
+    "executed_grant_agreement_verified": false,
+    "grant_payment_or_delivery_verified": false,
+    "recipient_canonical_identity_or_alias_verified": false,
+    "jurisdiction_specific_family_veto_legally_verified": false,
+    "patient_or_family_case_accessed": false,
+    "independent_donation_or_outcome_audit_completed": false,
+    "causal_registration_programme_or_funding_effect_established": false,
+    "canonical_application_or_hold_release": false
+  }
+}

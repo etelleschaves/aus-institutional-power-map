@@ -1,0 +1,151 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site.registrargeneral.nsw.gov.au NSW Land Registry Services concession regulatory oversight 35 year performance",
+    "site.registrargeneral.nsw.gov.au \"2024-25\" \"Land Registry\" performance",
+    "site.nswlrs.com.au \"concession\" \"ownership\""
+  ],
+  "query_calls": 1,
+  "unique_primary_targets": 4,
+  "readable_primary_publications": 3,
+  "guarded_source_operations": 5,
+  "failed_source_requests": [
+    {
+      "url": "https://nswlrs.com.au/about-us/announcements/sale-of-interest-in-nsw-land-registry-services-taken-up-by-existing-investors",
+      "kind": "HTTP404_NotFound",
+      "HTTP_status": 404,
+      "body_read": false,
+      "attempts": 1
+    }
+  ],
+  "new_access_denials": 0,
+  "source_HTTP404_failures": 1,
+  "technical_failed_request_attempts": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/apco-plan-later-endorsement-version-source-check.2026-11-04/next-step.json",
+      "sha256": "1a3b3a8eceb898ab14945e11e0eecce735541331f1d8bcb6ac5b69283fadc128"
+    },
+    "stops_checked": 99,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.registrargeneral.nsw.gov.au/about-us",
+        "action": "Read distinct primary concession/oversight/metrics or investor announcement",
+        "preflight_passed": true,
+        "stops_at_preflight": 99,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:02:18.382177+00:00",
+        "outcome": "Readable public government HTML returned."
+      },
+      {
+        "url": "https://www.registrargeneral.nsw.gov.au/regulator/regulatory-approach/regulatory-charter",
+        "action": "Read distinct primary concession/oversight/metrics or investor announcement",
+        "preflight_passed": true,
+        "stops_at_preflight": 99,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:02:18.382237+00:00",
+        "outcome": "Readable public government HTML returned."
+      },
+      {
+        "url": "https://www.registrargeneral.nsw.gov.au/regulator/nsw-lrs-kpi-results-fy2526",
+        "action": "Read distinct primary concession/oversight/metrics or investor announcement",
+        "preflight_passed": true,
+        "stops_at_preflight": 99,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:02:18.382238+00:00",
+        "outcome": "Readable public government HTML returned."
+      },
+      {
+        "url": "https://nswlrs.com.au/about-us/announcements/sale-of-interest-in-nsw-land-registry-services-taken-up-by-existing-investors",
+        "action": "Read distinct primary concession/oversight/metrics or investor announcement",
+        "preflight_passed": true,
+        "stops_at_preflight": 99,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:02:18.382239+00:00",
+        "outcome": "Single open returned404NotFound; operator ownership-announcement body unread; no alternate www/host/path/copy recovery."
+      },
+      {
+        "url": "https://www.registrargeneral.nsw.gov.au/regulator/regulatory-approach/regulatory-charter",
+        "action": "Read remaining original public charter text, not failed ownership recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:02:49.644968+00:00",
+        "outcome": "Readable remaining original charter text; delegation/remedy/glossary descriptions, not original deed/grant or actual exercise."
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://nswlrs.com.au/about-us/announcements/sale-of-interest-in-nsw-land-registry-services-taken-up-by-existing-investors",
+        "kind": "HTTP404_NotFound",
+        "HTTP_status": 404,
+        "body_read": false,
+        "attempts": 1
+      }
+    ]
+  },
+  "coverage": "Three queries in one call,four source opens plus one followup on readable charter. Three agency HTML pages read;single operator ownership announcement404unread. No changed www/host/path/encoding,copy,archive,cache or browser recovery. KPI text read with exclusions;quarter-to-block mapping not verified or inferred.",
+  "not_opened": [
+    "Operator announcement equivalent copies,www/host/path/encoding variants,paid ASIC/title extracts,member/customer portals or private property records.",
+    "Original executed deed,amendments,delegation instruments,statutory editions,original grant/step-in/direction/penalty/TAFcase and ultimate-owner instruments.",
+    "Search-only2024\u201325annual report,IPARTdraft,news/social/third-partycopies not substantive evidence;no full historical or current ownership-chain search.",
+    "No KPIvisual/UI-state/quarter mapping audit,raw metrics,outage approvals,individual cases,actual compensation/payment,source bytes/archive,contact/submission/upload or external action."
+  ],
+  "result": "Eight bounded research conclusions for a distinct registry concession/oversight mechanism. One exact404stop,no retry/new access denial. Ultimate ownership,original powers/exercise and independent service outcomes remain unresolved;inherited gaps retained."
+}

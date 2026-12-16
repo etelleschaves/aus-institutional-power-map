@@ -1,0 +1,37 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "domain": "legislation.vic.gov.au",
+      "query": "\"Planning and Environment Act 1987\" \"2024\" \"2025\""
+    },
+    {
+      "domain": "legislation.vic.gov.au",
+      "query": "\"Planning and Environment Regulations 2015\" authorised"
+    }
+  ],
+  "technical_web_failures": [
+    {
+      "url": "https://www.legislation.vic.gov.au/in-force/statutory-rules/planning-and-environment-regulations-2015",
+      "result": "404; catalogue is now under repealed-revoked",
+      "same_target_retried": false
+    },
+    {
+      "url": "https://content.legislation.vic.gov.au/sites/default/files/2025-06/87-45aa158-authorised.pdf",
+      "result": "Web reader 400 timeout; one ordinary official PDF download subsequently succeeded, HTTP 200. Technical parser failure, not an access denial.",
+      "ordinary_download_succeeded": true
+    }
+  ],
+  "successful_downloads": 8,
+  "failed_downloads": [],
+  "new_access_denials": [],
+  "inherited_denial_log": {
+    "path": "power-map/11-institutional-explanations/melbourne-c376-planning-stages.2026-11-03/search-log.json",
+    "sha256": "7feef5056228cc92e4a2f3319c5259c7d9689912938a2e9e7ab1068b134e49d8"
+  },
+  "denied_council_or_panel_targets_accessed": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "coverage": "Selected official legislation and version metadata only. No Gazette, current C376 status or exhaustive special/savings provisions search."
+}

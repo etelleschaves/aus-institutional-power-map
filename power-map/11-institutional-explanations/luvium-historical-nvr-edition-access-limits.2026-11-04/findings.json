@@ -1,0 +1,111 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11",
+    "12",
+    "25"
+  ],
+  "bounded_question": "Which historical NVR Act edition covers the recorded Luvium dates, and can sections39/56 be verified from a permissible primary source without upgrading original-decision, review/stay or individual evidence?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/luvium-public-register-decision-metadata.2026-11-04/findings.json",
+    "sha256": "fba043053408b78ffab732b18063127c9bf63db7c9480c7415da109ea03d9254"
+  },
+  "rows": [
+    {
+      "id": "NL1",
+      "finding": "Primary series metadata identifies the edition covering the recorded decision/effect dates.",
+      "anchor_ids": [
+        "c25",
+        "c24",
+        "date-mapping"
+      ],
+      "qualification": "C25/C2024C00461 starts14October2024, following C24 ending13October. The prior Register dates18/19October,15/22November and19/27December2024 all fall in the displayed C25 period. This is a metadata-supported temporal match; it does not prove special application/transitional rules or the dates of original notices.",
+      "claim_type": "edition_metadata_and_temporal_comparison"
+    },
+    {
+      "id": "NL2",
+      "finding": "The historical wording and conditions of sections39 and56 were not verified.",
+      "anchor_ids": [
+        "unread-body",
+        "date-mapping"
+      ],
+      "qualification": "The compilation target was unavailable. Earlier public Register statutory labels s39/provider and s56/credential remain metadata, not independently verified legal text, prerequisites, service/effect rules or lawfulness. Do not substitute an earlier/later version, a search snippet or current agency guidance.",
+      "claim_type": "historical_text_gap"
+    },
+    {
+      "id": "NL3",
+      "finding": "The series lists an ART-related amendment, but actual review powers and case history remain open.",
+      "anchor_ids": [
+        "c25"
+      ],
+      "qualification": "C25 includes C2024A00039 schedule15items17,18,33 according to series metadata. The title and item list do not establish exact changes, commencement/transitional operation, delegate authority, reconsideration eligibility, stay effects or an actual Luvium review. Prior ART review ongoing/In effect/N/A fields remain distinct evidence.",
+      "claim_type": "amendment_metadata_not_review_determination"
+    },
+    {
+      "id": "NL4",
+      "finding": "One compilation request failed technically and was stopped without recovery.",
+      "anchor_ids": [
+        "unread-body"
+      ],
+      "qualification": "The response says URL not accessible via this tool. No403, authentication requirement or HTTP status was observed. Exactly one request; no alternate URL, path, format, host, browser, copy, cache or archive. The target is added to stops; no claim the law is absent or unavailable everywhere.",
+      "claim_type": "bounded_access_result"
+    },
+    {
+      "id": "NL5",
+      "finding": "Recommendation: retain an edition-qualified legal-text gap and stop this bounded check.",
+      "anchor_ids": [
+        "c25",
+        "unread-body"
+      ],
+      "qualification": "Assistant recommendation under mode2. Keep the primary edition match, original notices, actual individual maker/delegation, complete batch/service/effect history, ART/stay and first-publication/private-outcome gaps. No canonical admission/application, technical hold release or further research task. A later law-text check requires a genuinely new permissible basis, not rerouting this stopped compilation.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "edition_metadata": {
+    "series_id": "C2011A00012",
+    "compilation_id": "C2024C00461",
+    "compilation_number": 25,
+    "effective_from": "2024-10-14",
+    "previous_compilation_id": "C2024C00284",
+    "previous_effective_to": "2024-10-13",
+    "series_lists_as_latest": true,
+    "dates_compared": [
+      "2024-10-18",
+      "2024-10-19",
+      "2024-11-15",
+      "2024-11-22",
+      "2024-12-19",
+      "2024-12-27"
+    ],
+    "metadata_matches_all_six_dates": true,
+    "body_read": false,
+    "s39_s56_text_verified": false,
+    "amendment_metadata": {
+      "id": "C2024A00039",
+      "schedule": 15,
+      "items": [
+        17,
+        18,
+        33
+      ]
+    },
+    "amending_act_or_commencement_text_read": false
+  },
+  "prior_register_metadata_ref": {
+    "path": "power-map/11-institutional-explanations/luvium-public-register-decision-metadata.2026-11-04/findings.json",
+    "sha256": "fba043053408b78ffab732b18063127c9bf63db7c9480c7415da109ea03d9254"
+  },
+  "stage_boundaries": {
+    "historical_s39_s56_wording_conditions_or_application_verified": false,
+    "original_decisions_service_or_actual_delegation_verified": false,
+    "original_ART_review_stay_or_individual_effect_verified": false,
+    "first_publication_or_provider_update_time_verified": false,
+    "private_records_implementation_or_downstream_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

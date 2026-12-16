@@ -1,0 +1,1908 @@
+{
+  "version": "0.1.0",
+  "observed_on": "2026-10-07",
+  "scope": "Historical 2025 House division-label universe and explicit analyst derivation; no electorate counts, holders, parties, results, maps or underlying electoral-roll data retained.",
+  "sources": [
+    {
+      "id": "b17-house-s01",
+      "url": "https://www.aec.gov.au/Enrolling_to_vote/Enrolment_stats/national/2025-fe.htm",
+      "title": "2025 federal election enrolment statistics",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "page_updated_on": "2025-04-10",
+      "locator": "Table of 2025 certified-list statistics by electoral division; all 150 data rows, State and Division columns",
+      "columns_retained": [
+        "State",
+        "Division"
+      ],
+      "columns_excluded": [
+        "Electors on 2025 Certified list"
+      ],
+      "limits": "Historical public statistics page, not the underlying roll. No external division codes or geometry are supplied in the inspected columns. Page update is not office validity."
+    },
+    {
+      "id": "b17-house-s02",
+      "url": "https://results.aec.gov.au/31496/Website/HouseDivisionalResults-31496.htm",
+      "title": "Divisional results – 2025 Federal Election",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "page_updated_on": "2025-06-10",
+      "locator": "Divisional results table; all 150 data rows, Division and State columns; header update 10:49:32 AM AEST",
+      "columns_retained": [
+        "Division",
+        "State"
+      ],
+      "columns_excluded": [
+        "Successful Party",
+        "TCP Margin"
+      ],
+      "limits": "Label cross-check only. The URL event number is not adopted as a documented identifier; no parties, margins or candidates retained."
+    },
+    {
+      "id": "b17-house-s03",
+      "url": "https://www.aec.gov.au/footer/Glossary.htm",
+      "title": "Glossary",
+      "publisher": "Australian Electoral Commission",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "page_updated_on": "2026-08-24",
+      "locator": "Division; House of Representatives",
+      "columns_retained": [],
+      "columns_excluded": [],
+      "limits": "Explains the distinction between electoral geography and House representation. It supports the model, not any individual enduring-office or legal-boundary determination."
+    }
+  ],
+  "extraction": {
+    "method": "Parsed every displayed primary State/Division row and every displayed cross-check Division/State row from the fresh HTML text. Saved only these two facts, row numbers and section locators. Reconciled exact reporting groups and casefolded labels; preserved each source spelling separately.",
+    "primary_rows": [
+      {
+        "row": 1,
+        "reporting_group": "NSW",
+        "division_label": "BANKS",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 1; State and Division columns"
+      },
+      {
+        "row": 2,
+        "reporting_group": "NSW",
+        "division_label": "BARTON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 2; State and Division columns"
+      },
+      {
+        "row": 3,
+        "reporting_group": "NSW",
+        "division_label": "BENNELONG",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 3; State and Division columns"
+      },
+      {
+        "row": 4,
+        "reporting_group": "NSW",
+        "division_label": "BEROWRA",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 4; State and Division columns"
+      },
+      {
+        "row": 5,
+        "reporting_group": "NSW",
+        "division_label": "BLAXLAND",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 5; State and Division columns"
+      },
+      {
+        "row": 6,
+        "reporting_group": "NSW",
+        "division_label": "BRADFIELD",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 6; State and Division columns"
+      },
+      {
+        "row": 7,
+        "reporting_group": "NSW",
+        "division_label": "CALARE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 7; State and Division columns"
+      },
+      {
+        "row": 8,
+        "reporting_group": "NSW",
+        "division_label": "CHIFLEY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 8; State and Division columns"
+      },
+      {
+        "row": 9,
+        "reporting_group": "NSW",
+        "division_label": "COOK",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 9; State and Division columns"
+      },
+      {
+        "row": 10,
+        "reporting_group": "NSW",
+        "division_label": "COWPER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 10; State and Division columns"
+      },
+      {
+        "row": 11,
+        "reporting_group": "NSW",
+        "division_label": "CUNNINGHAM",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 11; State and Division columns"
+      },
+      {
+        "row": 12,
+        "reporting_group": "NSW",
+        "division_label": "DOBELL",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 12; State and Division columns"
+      },
+      {
+        "row": 13,
+        "reporting_group": "NSW",
+        "division_label": "EDEN-MONARO",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 13; State and Division columns"
+      },
+      {
+        "row": 14,
+        "reporting_group": "NSW",
+        "division_label": "FARRER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 14; State and Division columns"
+      },
+      {
+        "row": 15,
+        "reporting_group": "NSW",
+        "division_label": "FOWLER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 15; State and Division columns"
+      },
+      {
+        "row": 16,
+        "reporting_group": "NSW",
+        "division_label": "GILMORE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 16; State and Division columns"
+      },
+      {
+        "row": 17,
+        "reporting_group": "NSW",
+        "division_label": "GRAYNDLER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 17; State and Division columns"
+      },
+      {
+        "row": 18,
+        "reporting_group": "NSW",
+        "division_label": "GREENWAY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 18; State and Division columns"
+      },
+      {
+        "row": 19,
+        "reporting_group": "NSW",
+        "division_label": "HUGHES",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 19; State and Division columns"
+      },
+      {
+        "row": 20,
+        "reporting_group": "NSW",
+        "division_label": "HUME",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 20; State and Division columns"
+      },
+      {
+        "row": 21,
+        "reporting_group": "NSW",
+        "division_label": "HUNTER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 21; State and Division columns"
+      },
+      {
+        "row": 22,
+        "reporting_group": "NSW",
+        "division_label": "KINGSFORD SMITH",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 22; State and Division columns"
+      },
+      {
+        "row": 23,
+        "reporting_group": "NSW",
+        "division_label": "LINDSAY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 23; State and Division columns"
+      },
+      {
+        "row": 24,
+        "reporting_group": "NSW",
+        "division_label": "LYNE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 24; State and Division columns"
+      },
+      {
+        "row": 25,
+        "reporting_group": "NSW",
+        "division_label": "MACARTHUR",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 25; State and Division columns"
+      },
+      {
+        "row": 26,
+        "reporting_group": "NSW",
+        "division_label": "MACKELLAR",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 26; State and Division columns"
+      },
+      {
+        "row": 27,
+        "reporting_group": "NSW",
+        "division_label": "MCMAHON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 27; State and Division columns"
+      },
+      {
+        "row": 28,
+        "reporting_group": "NSW",
+        "division_label": "MACQUARIE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 28; State and Division columns"
+      },
+      {
+        "row": 29,
+        "reporting_group": "NSW",
+        "division_label": "MITCHELL",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 29; State and Division columns"
+      },
+      {
+        "row": 30,
+        "reporting_group": "NSW",
+        "division_label": "NEWCASTLE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 30; State and Division columns"
+      },
+      {
+        "row": 31,
+        "reporting_group": "NSW",
+        "division_label": "NEW ENGLAND",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 31; State and Division columns"
+      },
+      {
+        "row": 32,
+        "reporting_group": "NSW",
+        "division_label": "PAGE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 32; State and Division columns"
+      },
+      {
+        "row": 33,
+        "reporting_group": "NSW",
+        "division_label": "PARKES",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 33; State and Division columns"
+      },
+      {
+        "row": 34,
+        "reporting_group": "NSW",
+        "division_label": "PARRAMATTA",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 34; State and Division columns"
+      },
+      {
+        "row": 35,
+        "reporting_group": "NSW",
+        "division_label": "PATERSON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 35; State and Division columns"
+      },
+      {
+        "row": 36,
+        "reporting_group": "NSW",
+        "division_label": "REID",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 36; State and Division columns"
+      },
+      {
+        "row": 37,
+        "reporting_group": "NSW",
+        "division_label": "RICHMOND",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 37; State and Division columns"
+      },
+      {
+        "row": 38,
+        "reporting_group": "NSW",
+        "division_label": "RIVERINA",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 38; State and Division columns"
+      },
+      {
+        "row": 39,
+        "reporting_group": "NSW",
+        "division_label": "ROBERTSON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 39; State and Division columns"
+      },
+      {
+        "row": 40,
+        "reporting_group": "NSW",
+        "division_label": "SHORTLAND",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 40; State and Division columns"
+      },
+      {
+        "row": 41,
+        "reporting_group": "NSW",
+        "division_label": "SYDNEY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 41; State and Division columns"
+      },
+      {
+        "row": 42,
+        "reporting_group": "NSW",
+        "division_label": "WARRINGAH",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 42; State and Division columns"
+      },
+      {
+        "row": 43,
+        "reporting_group": "NSW",
+        "division_label": "WATSON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 43; State and Division columns"
+      },
+      {
+        "row": 44,
+        "reporting_group": "NSW",
+        "division_label": "WENTWORTH",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 44; State and Division columns"
+      },
+      {
+        "row": 45,
+        "reporting_group": "NSW",
+        "division_label": "WERRIWA",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 45; State and Division columns"
+      },
+      {
+        "row": 46,
+        "reporting_group": "NSW",
+        "division_label": "WHITLAM",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 46; State and Division columns"
+      },
+      {
+        "row": 47,
+        "reporting_group": "VIC",
+        "division_label": "ASTON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 47; State and Division columns"
+      },
+      {
+        "row": 48,
+        "reporting_group": "VIC",
+        "division_label": "BALLARAT",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 48; State and Division columns"
+      },
+      {
+        "row": 49,
+        "reporting_group": "VIC",
+        "division_label": "BENDIGO",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 49; State and Division columns"
+      },
+      {
+        "row": 50,
+        "reporting_group": "VIC",
+        "division_label": "BRUCE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 50; State and Division columns"
+      },
+      {
+        "row": 51,
+        "reporting_group": "VIC",
+        "division_label": "CALWELL",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 51; State and Division columns"
+      },
+      {
+        "row": 52,
+        "reporting_group": "VIC",
+        "division_label": "CASEY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 52; State and Division columns"
+      },
+      {
+        "row": 53,
+        "reporting_group": "VIC",
+        "division_label": "CHISHOLM",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 53; State and Division columns"
+      },
+      {
+        "row": 54,
+        "reporting_group": "VIC",
+        "division_label": "COOPER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 54; State and Division columns"
+      },
+      {
+        "row": 55,
+        "reporting_group": "VIC",
+        "division_label": "CORANGAMITE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 55; State and Division columns"
+      },
+      {
+        "row": 56,
+        "reporting_group": "VIC",
+        "division_label": "CORIO",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 56; State and Division columns"
+      },
+      {
+        "row": 57,
+        "reporting_group": "VIC",
+        "division_label": "DEAKIN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 57; State and Division columns"
+      },
+      {
+        "row": 58,
+        "reporting_group": "VIC",
+        "division_label": "DUNKLEY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 58; State and Division columns"
+      },
+      {
+        "row": 59,
+        "reporting_group": "VIC",
+        "division_label": "FLINDERS",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 59; State and Division columns"
+      },
+      {
+        "row": 60,
+        "reporting_group": "VIC",
+        "division_label": "FRASER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 60; State and Division columns"
+      },
+      {
+        "row": 61,
+        "reporting_group": "VIC",
+        "division_label": "GELLIBRAND",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 61; State and Division columns"
+      },
+      {
+        "row": 62,
+        "reporting_group": "VIC",
+        "division_label": "GIPPSLAND",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 62; State and Division columns"
+      },
+      {
+        "row": 63,
+        "reporting_group": "VIC",
+        "division_label": "GOLDSTEIN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 63; State and Division columns"
+      },
+      {
+        "row": 64,
+        "reporting_group": "VIC",
+        "division_label": "GORTON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 64; State and Division columns"
+      },
+      {
+        "row": 65,
+        "reporting_group": "VIC",
+        "division_label": "HAWKE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 65; State and Division columns"
+      },
+      {
+        "row": 66,
+        "reporting_group": "VIC",
+        "division_label": "HOLT",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 66; State and Division columns"
+      },
+      {
+        "row": 67,
+        "reporting_group": "VIC",
+        "division_label": "HOTHAM",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 67; State and Division columns"
+      },
+      {
+        "row": 68,
+        "reporting_group": "VIC",
+        "division_label": "INDI",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 68; State and Division columns"
+      },
+      {
+        "row": 69,
+        "reporting_group": "VIC",
+        "division_label": "ISAACS",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 69; State and Division columns"
+      },
+      {
+        "row": 70,
+        "reporting_group": "VIC",
+        "division_label": "JAGAJAGA",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 70; State and Division columns"
+      },
+      {
+        "row": 71,
+        "reporting_group": "VIC",
+        "division_label": "KOOYONG",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 71; State and Division columns"
+      },
+      {
+        "row": 72,
+        "reporting_group": "VIC",
+        "division_label": "LALOR",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 72; State and Division columns"
+      },
+      {
+        "row": 73,
+        "reporting_group": "VIC",
+        "division_label": "LA TROBE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 73; State and Division columns"
+      },
+      {
+        "row": 74,
+        "reporting_group": "VIC",
+        "division_label": "MCEWEN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 74; State and Division columns"
+      },
+      {
+        "row": 75,
+        "reporting_group": "VIC",
+        "division_label": "MACNAMARA",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 75; State and Division columns"
+      },
+      {
+        "row": 76,
+        "reporting_group": "VIC",
+        "division_label": "MALLEE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 76; State and Division columns"
+      },
+      {
+        "row": 77,
+        "reporting_group": "VIC",
+        "division_label": "MARIBYRNONG",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 77; State and Division columns"
+      },
+      {
+        "row": 78,
+        "reporting_group": "VIC",
+        "division_label": "MELBOURNE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 78; State and Division columns"
+      },
+      {
+        "row": 79,
+        "reporting_group": "VIC",
+        "division_label": "MENZIES",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 79; State and Division columns"
+      },
+      {
+        "row": 80,
+        "reporting_group": "VIC",
+        "division_label": "MONASH",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 80; State and Division columns"
+      },
+      {
+        "row": 81,
+        "reporting_group": "VIC",
+        "division_label": "NICHOLLS",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 81; State and Division columns"
+      },
+      {
+        "row": 82,
+        "reporting_group": "VIC",
+        "division_label": "SCULLIN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 82; State and Division columns"
+      },
+      {
+        "row": 83,
+        "reporting_group": "VIC",
+        "division_label": "WANNON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 83; State and Division columns"
+      },
+      {
+        "row": 84,
+        "reporting_group": "VIC",
+        "division_label": "WILLS",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 84; State and Division columns"
+      },
+      {
+        "row": 85,
+        "reporting_group": "QLD",
+        "division_label": "BLAIR",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 85; State and Division columns"
+      },
+      {
+        "row": 86,
+        "reporting_group": "QLD",
+        "division_label": "BONNER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 86; State and Division columns"
+      },
+      {
+        "row": 87,
+        "reporting_group": "QLD",
+        "division_label": "BOWMAN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 87; State and Division columns"
+      },
+      {
+        "row": 88,
+        "reporting_group": "QLD",
+        "division_label": "BRISBANE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 88; State and Division columns"
+      },
+      {
+        "row": 89,
+        "reporting_group": "QLD",
+        "division_label": "CAPRICORNIA",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 89; State and Division columns"
+      },
+      {
+        "row": 90,
+        "reporting_group": "QLD",
+        "division_label": "DAWSON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 90; State and Division columns"
+      },
+      {
+        "row": 91,
+        "reporting_group": "QLD",
+        "division_label": "DICKSON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 91; State and Division columns"
+      },
+      {
+        "row": 92,
+        "reporting_group": "QLD",
+        "division_label": "FADDEN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 92; State and Division columns"
+      },
+      {
+        "row": 93,
+        "reporting_group": "QLD",
+        "division_label": "FAIRFAX",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 93; State and Division columns"
+      },
+      {
+        "row": 94,
+        "reporting_group": "QLD",
+        "division_label": "FISHER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 94; State and Division columns"
+      },
+      {
+        "row": 95,
+        "reporting_group": "QLD",
+        "division_label": "FLYNN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 95; State and Division columns"
+      },
+      {
+        "row": 96,
+        "reporting_group": "QLD",
+        "division_label": "FORDE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 96; State and Division columns"
+      },
+      {
+        "row": 97,
+        "reporting_group": "QLD",
+        "division_label": "GRIFFITH",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 97; State and Division columns"
+      },
+      {
+        "row": 98,
+        "reporting_group": "QLD",
+        "division_label": "GROOM",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 98; State and Division columns"
+      },
+      {
+        "row": 99,
+        "reporting_group": "QLD",
+        "division_label": "HERBERT",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 99; State and Division columns"
+      },
+      {
+        "row": 100,
+        "reporting_group": "QLD",
+        "division_label": "HINKLER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 100; State and Division columns"
+      },
+      {
+        "row": 101,
+        "reporting_group": "QLD",
+        "division_label": "KENNEDY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 101; State and Division columns"
+      },
+      {
+        "row": 102,
+        "reporting_group": "QLD",
+        "division_label": "LEICHHARDT",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 102; State and Division columns"
+      },
+      {
+        "row": 103,
+        "reporting_group": "QLD",
+        "division_label": "LILLEY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 103; State and Division columns"
+      },
+      {
+        "row": 104,
+        "reporting_group": "QLD",
+        "division_label": "LONGMAN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 104; State and Division columns"
+      },
+      {
+        "row": 105,
+        "reporting_group": "QLD",
+        "division_label": "MCPHERSON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 105; State and Division columns"
+      },
+      {
+        "row": 106,
+        "reporting_group": "QLD",
+        "division_label": "MARANOA",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 106; State and Division columns"
+      },
+      {
+        "row": 107,
+        "reporting_group": "QLD",
+        "division_label": "MONCRIEFF",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 107; State and Division columns"
+      },
+      {
+        "row": 108,
+        "reporting_group": "QLD",
+        "division_label": "MORETON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 108; State and Division columns"
+      },
+      {
+        "row": 109,
+        "reporting_group": "QLD",
+        "division_label": "OXLEY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 109; State and Division columns"
+      },
+      {
+        "row": 110,
+        "reporting_group": "QLD",
+        "division_label": "PETRIE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 110; State and Division columns"
+      },
+      {
+        "row": 111,
+        "reporting_group": "QLD",
+        "division_label": "RANKIN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 111; State and Division columns"
+      },
+      {
+        "row": 112,
+        "reporting_group": "QLD",
+        "division_label": "RYAN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 112; State and Division columns"
+      },
+      {
+        "row": 113,
+        "reporting_group": "QLD",
+        "division_label": "WIDE BAY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 113; State and Division columns"
+      },
+      {
+        "row": 114,
+        "reporting_group": "QLD",
+        "division_label": "WRIGHT",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 114; State and Division columns"
+      },
+      {
+        "row": 115,
+        "reporting_group": "WA",
+        "division_label": "BRAND",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 115; State and Division columns"
+      },
+      {
+        "row": 116,
+        "reporting_group": "WA",
+        "division_label": "BULLWINKEL",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 116; State and Division columns"
+      },
+      {
+        "row": 117,
+        "reporting_group": "WA",
+        "division_label": "BURT",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 117; State and Division columns"
+      },
+      {
+        "row": 118,
+        "reporting_group": "WA",
+        "division_label": "CANNING",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 118; State and Division columns"
+      },
+      {
+        "row": 119,
+        "reporting_group": "WA",
+        "division_label": "COWAN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 119; State and Division columns"
+      },
+      {
+        "row": 120,
+        "reporting_group": "WA",
+        "division_label": "CURTIN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 120; State and Division columns"
+      },
+      {
+        "row": 121,
+        "reporting_group": "WA",
+        "division_label": "DURACK",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 121; State and Division columns"
+      },
+      {
+        "row": 122,
+        "reporting_group": "WA",
+        "division_label": "FORREST",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 122; State and Division columns"
+      },
+      {
+        "row": 123,
+        "reporting_group": "WA",
+        "division_label": "FREMANTLE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 123; State and Division columns"
+      },
+      {
+        "row": 124,
+        "reporting_group": "WA",
+        "division_label": "HASLUCK",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 124; State and Division columns"
+      },
+      {
+        "row": 125,
+        "reporting_group": "WA",
+        "division_label": "MOORE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 125; State and Division columns"
+      },
+      {
+        "row": 126,
+        "reporting_group": "WA",
+        "division_label": "O'CONNOR",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 126; State and Division columns"
+      },
+      {
+        "row": 127,
+        "reporting_group": "WA",
+        "division_label": "PEARCE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 127; State and Division columns"
+      },
+      {
+        "row": 128,
+        "reporting_group": "WA",
+        "division_label": "PERTH",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 128; State and Division columns"
+      },
+      {
+        "row": 129,
+        "reporting_group": "WA",
+        "division_label": "SWAN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 129; State and Division columns"
+      },
+      {
+        "row": 130,
+        "reporting_group": "WA",
+        "division_label": "TANGNEY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 130; State and Division columns"
+      },
+      {
+        "row": 131,
+        "reporting_group": "SA",
+        "division_label": "ADELAIDE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 131; State and Division columns"
+      },
+      {
+        "row": 132,
+        "reporting_group": "SA",
+        "division_label": "BARKER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 132; State and Division columns"
+      },
+      {
+        "row": 133,
+        "reporting_group": "SA",
+        "division_label": "BOOTHBY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 133; State and Division columns"
+      },
+      {
+        "row": 134,
+        "reporting_group": "SA",
+        "division_label": "GREY",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 134; State and Division columns"
+      },
+      {
+        "row": 135,
+        "reporting_group": "SA",
+        "division_label": "HINDMARSH",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 135; State and Division columns"
+      },
+      {
+        "row": 136,
+        "reporting_group": "SA",
+        "division_label": "KINGSTON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 136; State and Division columns"
+      },
+      {
+        "row": 137,
+        "reporting_group": "SA",
+        "division_label": "MAKIN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 137; State and Division columns"
+      },
+      {
+        "row": 138,
+        "reporting_group": "SA",
+        "division_label": "MAYO",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 138; State and Division columns"
+      },
+      {
+        "row": 139,
+        "reporting_group": "SA",
+        "division_label": "SPENCE",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 139; State and Division columns"
+      },
+      {
+        "row": 140,
+        "reporting_group": "SA",
+        "division_label": "STURT",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 140; State and Division columns"
+      },
+      {
+        "row": 141,
+        "reporting_group": "TAS",
+        "division_label": "BASS",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 141; State and Division columns"
+      },
+      {
+        "row": 142,
+        "reporting_group": "TAS",
+        "division_label": "BRADDON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 142; State and Division columns"
+      },
+      {
+        "row": 143,
+        "reporting_group": "TAS",
+        "division_label": "CLARK",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 143; State and Division columns"
+      },
+      {
+        "row": 144,
+        "reporting_group": "TAS",
+        "division_label": "FRANKLIN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 144; State and Division columns"
+      },
+      {
+        "row": 145,
+        "reporting_group": "TAS",
+        "division_label": "LYONS",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 145; State and Division columns"
+      },
+      {
+        "row": 146,
+        "reporting_group": "ACT",
+        "division_label": "BEAN",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 146; State and Division columns"
+      },
+      {
+        "row": 147,
+        "reporting_group": "ACT",
+        "division_label": "CANBERRA",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 147; State and Division columns"
+      },
+      {
+        "row": 148,
+        "reporting_group": "ACT",
+        "division_label": "FENNER",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 148; State and Division columns"
+      },
+      {
+        "row": 149,
+        "reporting_group": "NT",
+        "division_label": "LINGIARI",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 149; State and Division columns"
+      },
+      {
+        "row": 150,
+        "reporting_group": "NT",
+        "division_label": "SOLOMON",
+        "locator": "Table 'Voters on the certified list for the 2025 federal election by electoral division'; data row 150; State and Division columns"
+      }
+    ],
+    "cross_check_rows": [
+      {
+        "row": 1,
+        "reporting_group": "SA",
+        "division_label": "Adelaide",
+        "locator": "Divisional results table; data row 1; Division and State columns"
+      },
+      {
+        "row": 2,
+        "reporting_group": "VIC",
+        "division_label": "Aston",
+        "locator": "Divisional results table; data row 2; Division and State columns"
+      },
+      {
+        "row": 3,
+        "reporting_group": "VIC",
+        "division_label": "Ballarat",
+        "locator": "Divisional results table; data row 3; Division and State columns"
+      },
+      {
+        "row": 4,
+        "reporting_group": "NSW",
+        "division_label": "Banks",
+        "locator": "Divisional results table; data row 4; Division and State columns"
+      },
+      {
+        "row": 5,
+        "reporting_group": "SA",
+        "division_label": "Barker",
+        "locator": "Divisional results table; data row 5; Division and State columns"
+      },
+      {
+        "row": 6,
+        "reporting_group": "NSW",
+        "division_label": "Barton",
+        "locator": "Divisional results table; data row 6; Division and State columns"
+      },
+      {
+        "row": 7,
+        "reporting_group": "TAS",
+        "division_label": "Bass",
+        "locator": "Divisional results table; data row 7; Division and State columns"
+      },
+      {
+        "row": 8,
+        "reporting_group": "ACT",
+        "division_label": "Bean",
+        "locator": "Divisional results table; data row 8; Division and State columns"
+      },
+      {
+        "row": 9,
+        "reporting_group": "VIC",
+        "division_label": "Bendigo",
+        "locator": "Divisional results table; data row 9; Division and State columns"
+      },
+      {
+        "row": 10,
+        "reporting_group": "NSW",
+        "division_label": "Bennelong",
+        "locator": "Divisional results table; data row 10; Division and State columns"
+      },
+      {
+        "row": 11,
+        "reporting_group": "NSW",
+        "division_label": "Berowra",
+        "locator": "Divisional results table; data row 11; Division and State columns"
+      },
+      {
+        "row": 12,
+        "reporting_group": "QLD",
+        "division_label": "Blair",
+        "locator": "Divisional results table; data row 12; Division and State columns"
+      },
+      {
+        "row": 13,
+        "reporting_group": "NSW",
+        "division_label": "Blaxland",
+        "locator": "Divisional results table; data row 13; Division and State columns"
+      },
+      {
+        "row": 14,
+        "reporting_group": "QLD",
+        "division_label": "Bonner",
+        "locator": "Divisional results table; data row 14; Division and State columns"
+      },
+      {
+        "row": 15,
+        "reporting_group": "SA",
+        "division_label": "Boothby",
+        "locator": "Divisional results table; data row 15; Division and State columns"
+      },
+      {
+        "row": 16,
+        "reporting_group": "QLD",
+        "division_label": "Bowman",
+        "locator": "Divisional results table; data row 16; Division and State columns"
+      },
+      {
+        "row": 17,
+        "reporting_group": "TAS",
+        "division_label": "Braddon",
+        "locator": "Divisional results table; data row 17; Division and State columns"
+      },
+      {
+        "row": 18,
+        "reporting_group": "NSW",
+        "division_label": "Bradfield",
+        "locator": "Divisional results table; data row 18; Division and State columns"
+      },
+      {
+        "row": 19,
+        "reporting_group": "WA",
+        "division_label": "Brand",
+        "locator": "Divisional results table; data row 19; Division and State columns"
+      },
+      {
+        "row": 20,
+        "reporting_group": "QLD",
+        "division_label": "Brisbane",
+        "locator": "Divisional results table; data row 20; Division and State columns"
+      },
+      {
+        "row": 21,
+        "reporting_group": "VIC",
+        "division_label": "Bruce",
+        "locator": "Divisional results table; data row 21; Division and State columns"
+      },
+      {
+        "row": 22,
+        "reporting_group": "WA",
+        "division_label": "Bullwinkel",
+        "locator": "Divisional results table; data row 22; Division and State columns"
+      },
+      {
+        "row": 23,
+        "reporting_group": "WA",
+        "division_label": "Burt",
+        "locator": "Divisional results table; data row 23; Division and State columns"
+      },
+      {
+        "row": 24,
+        "reporting_group": "NSW",
+        "division_label": "Calare",
+        "locator": "Divisional results table; data row 24; Division and State columns"
+      },
+      {
+        "row": 25,
+        "reporting_group": "VIC",
+        "division_label": "Calwell",
+        "locator": "Divisional results table; data row 25; Division and State columns"
+      },
+      {
+        "row": 26,
+        "reporting_group": "ACT",
+        "division_label": "Canberra",
+        "locator": "Divisional results table; data row 26; Division and State columns"
+      },
+      {
+        "row": 27,
+        "reporting_group": "WA",
+        "division_label": "Canning",
+        "locator": "Divisional results table; data row 27; Division and State columns"
+      },
+      {
+        "row": 28,
+        "reporting_group": "QLD",
+        "division_label": "Capricornia",
+        "locator": "Divisional results table; data row 28; Division and State columns"
+      },
+      {
+        "row": 29,
+        "reporting_group": "VIC",
+        "division_label": "Casey",
+        "locator": "Divisional results table; data row 29; Division and State columns"
+      },
+      {
+        "row": 30,
+        "reporting_group": "NSW",
+        "division_label": "Chifley",
+        "locator": "Divisional results table; data row 30; Division and State columns"
+      },
+      {
+        "row": 31,
+        "reporting_group": "VIC",
+        "division_label": "Chisholm",
+        "locator": "Divisional results table; data row 31; Division and State columns"
+      },
+      {
+        "row": 32,
+        "reporting_group": "TAS",
+        "division_label": "Clark",
+        "locator": "Divisional results table; data row 32; Division and State columns"
+      },
+      {
+        "row": 33,
+        "reporting_group": "NSW",
+        "division_label": "Cook",
+        "locator": "Divisional results table; data row 33; Division and State columns"
+      },
+      {
+        "row": 34,
+        "reporting_group": "VIC",
+        "division_label": "Cooper",
+        "locator": "Divisional results table; data row 34; Division and State columns"
+      },
+      {
+        "row": 35,
+        "reporting_group": "VIC",
+        "division_label": "Corangamite",
+        "locator": "Divisional results table; data row 35; Division and State columns"
+      },
+      {
+        "row": 36,
+        "reporting_group": "VIC",
+        "division_label": "Corio",
+        "locator": "Divisional results table; data row 36; Division and State columns"
+      },
+      {
+        "row": 37,
+        "reporting_group": "WA",
+        "division_label": "Cowan",
+        "locator": "Divisional results table; data row 37; Division and State columns"
+      },
+      {
+        "row": 38,
+        "reporting_group": "NSW",
+        "division_label": "Cowper",
+        "locator": "Divisional results table; data row 38; Division and State columns"
+      },
+      {
+        "row": 39,
+        "reporting_group": "NSW",
+        "division_label": "Cunningham",
+        "locator": "Divisional results table; data row 39; Division and State columns"
+      },
+      {
+        "row": 40,
+        "reporting_group": "WA",
+        "division_label": "Curtin",
+        "locator": "Divisional results table; data row 40; Division and State columns"
+      },
+      {
+        "row": 41,
+        "reporting_group": "QLD",
+        "division_label": "Dawson",
+        "locator": "Divisional results table; data row 41; Division and State columns"
+      },
+      {
+        "row": 42,
+        "reporting_group": "VIC",
+        "division_label": "Deakin",
+        "locator": "Divisional results table; data row 42; Division and State columns"
+      },
+      {
+        "row": 43,
+        "reporting_group": "QLD",
+        "division_label": "Dickson",
+        "locator": "Divisional results table; data row 43; Division and State columns"
+      },
+      {
+        "row": 44,
+        "reporting_group": "NSW",
+        "division_label": "Dobell",
+        "locator": "Divisional results table; data row 44; Division and State columns"
+      },
+      {
+        "row": 45,
+        "reporting_group": "VIC",
+        "division_label": "Dunkley",
+        "locator": "Divisional results table; data row 45; Division and State columns"
+      },
+      {
+        "row": 46,
+        "reporting_group": "WA",
+        "division_label": "Durack",
+        "locator": "Divisional results table; data row 46; Division and State columns"
+      },
+      {
+        "row": 47,
+        "reporting_group": "NSW",
+        "division_label": "Eden-Monaro",
+        "locator": "Divisional results table; data row 47; Division and State columns"
+      },
+      {
+        "row": 48,
+        "reporting_group": "QLD",
+        "division_label": "Fadden",
+        "locator": "Divisional results table; data row 48; Division and State columns"
+      },
+      {
+        "row": 49,
+        "reporting_group": "QLD",
+        "division_label": "Fairfax",
+        "locator": "Divisional results table; data row 49; Division and State columns"
+      },
+      {
+        "row": 50,
+        "reporting_group": "NSW",
+        "division_label": "Farrer",
+        "locator": "Divisional results table; data row 50; Division and State columns"
+      },
+      {
+        "row": 51,
+        "reporting_group": "ACT",
+        "division_label": "Fenner",
+        "locator": "Divisional results table; data row 51; Division and State columns"
+      },
+      {
+        "row": 52,
+        "reporting_group": "QLD",
+        "division_label": "Fisher",
+        "locator": "Divisional results table; data row 52; Division and State columns"
+      },
+      {
+        "row": 53,
+        "reporting_group": "VIC",
+        "division_label": "Flinders",
+        "locator": "Divisional results table; data row 53; Division and State columns"
+      },
+      {
+        "row": 54,
+        "reporting_group": "QLD",
+        "division_label": "Flynn",
+        "locator": "Divisional results table; data row 54; Division and State columns"
+      },
+      {
+        "row": 55,
+        "reporting_group": "QLD",
+        "division_label": "Forde",
+        "locator": "Divisional results table; data row 55; Division and State columns"
+      },
+      {
+        "row": 56,
+        "reporting_group": "WA",
+        "division_label": "Forrest",
+        "locator": "Divisional results table; data row 56; Division and State columns"
+      },
+      {
+        "row": 57,
+        "reporting_group": "NSW",
+        "division_label": "Fowler",
+        "locator": "Divisional results table; data row 57; Division and State columns"
+      },
+      {
+        "row": 58,
+        "reporting_group": "TAS",
+        "division_label": "Franklin",
+        "locator": "Divisional results table; data row 58; Division and State columns"
+      },
+      {
+        "row": 59,
+        "reporting_group": "VIC",
+        "division_label": "Fraser",
+        "locator": "Divisional results table; data row 59; Division and State columns"
+      },
+      {
+        "row": 60,
+        "reporting_group": "WA",
+        "division_label": "Fremantle",
+        "locator": "Divisional results table; data row 60; Division and State columns"
+      },
+      {
+        "row": 61,
+        "reporting_group": "VIC",
+        "division_label": "Gellibrand",
+        "locator": "Divisional results table; data row 61; Division and State columns"
+      },
+      {
+        "row": 62,
+        "reporting_group": "NSW",
+        "division_label": "Gilmore",
+        "locator": "Divisional results table; data row 62; Division and State columns"
+      },
+      {
+        "row": 63,
+        "reporting_group": "VIC",
+        "division_label": "Gippsland",
+        "locator": "Divisional results table; data row 63; Division and State columns"
+      },
+      {
+        "row": 64,
+        "reporting_group": "VIC",
+        "division_label": "Goldstein",
+        "locator": "Divisional results table; data row 64; Division and State columns"
+      },
+      {
+        "row": 65,
+        "reporting_group": "VIC",
+        "division_label": "Gorton",
+        "locator": "Divisional results table; data row 65; Division and State columns"
+      },
+      {
+        "row": 66,
+        "reporting_group": "NSW",
+        "division_label": "Grayndler",
+        "locator": "Divisional results table; data row 66; Division and State columns"
+      },
+      {
+        "row": 67,
+        "reporting_group": "NSW",
+        "division_label": "Greenway",
+        "locator": "Divisional results table; data row 67; Division and State columns"
+      },
+      {
+        "row": 68,
+        "reporting_group": "SA",
+        "division_label": "Grey",
+        "locator": "Divisional results table; data row 68; Division and State columns"
+      },
+      {
+        "row": 69,
+        "reporting_group": "QLD",
+        "division_label": "Griffith",
+        "locator": "Divisional results table; data row 69; Division and State columns"
+      },
+      {
+        "row": 70,
+        "reporting_group": "QLD",
+        "division_label": "Groom",
+        "locator": "Divisional results table; data row 70; Division and State columns"
+      },
+      {
+        "row": 71,
+        "reporting_group": "WA",
+        "division_label": "Hasluck",
+        "locator": "Divisional results table; data row 71; Division and State columns"
+      },
+      {
+        "row": 72,
+        "reporting_group": "VIC",
+        "division_label": "Hawke",
+        "locator": "Divisional results table; data row 72; Division and State columns"
+      },
+      {
+        "row": 73,
+        "reporting_group": "QLD",
+        "division_label": "Herbert",
+        "locator": "Divisional results table; data row 73; Division and State columns"
+      },
+      {
+        "row": 74,
+        "reporting_group": "SA",
+        "division_label": "Hindmarsh",
+        "locator": "Divisional results table; data row 74; Division and State columns"
+      },
+      {
+        "row": 75,
+        "reporting_group": "QLD",
+        "division_label": "Hinkler",
+        "locator": "Divisional results table; data row 75; Division and State columns"
+      },
+      {
+        "row": 76,
+        "reporting_group": "VIC",
+        "division_label": "Holt",
+        "locator": "Divisional results table; data row 76; Division and State columns"
+      },
+      {
+        "row": 77,
+        "reporting_group": "VIC",
+        "division_label": "Hotham",
+        "locator": "Divisional results table; data row 77; Division and State columns"
+      },
+      {
+        "row": 78,
+        "reporting_group": "NSW",
+        "division_label": "Hughes",
+        "locator": "Divisional results table; data row 78; Division and State columns"
+      },
+      {
+        "row": 79,
+        "reporting_group": "NSW",
+        "division_label": "Hume",
+        "locator": "Divisional results table; data row 79; Division and State columns"
+      },
+      {
+        "row": 80,
+        "reporting_group": "NSW",
+        "division_label": "Hunter",
+        "locator": "Divisional results table; data row 80; Division and State columns"
+      },
+      {
+        "row": 81,
+        "reporting_group": "VIC",
+        "division_label": "Indi",
+        "locator": "Divisional results table; data row 81; Division and State columns"
+      },
+      {
+        "row": 82,
+        "reporting_group": "VIC",
+        "division_label": "Isaacs",
+        "locator": "Divisional results table; data row 82; Division and State columns"
+      },
+      {
+        "row": 83,
+        "reporting_group": "VIC",
+        "division_label": "Jagajaga",
+        "locator": "Divisional results table; data row 83; Division and State columns"
+      },
+      {
+        "row": 84,
+        "reporting_group": "QLD",
+        "division_label": "Kennedy",
+        "locator": "Divisional results table; data row 84; Division and State columns"
+      },
+      {
+        "row": 85,
+        "reporting_group": "NSW",
+        "division_label": "Kingsford Smith",
+        "locator": "Divisional results table; data row 85; Division and State columns"
+      },
+      {
+        "row": 86,
+        "reporting_group": "SA",
+        "division_label": "Kingston",
+        "locator": "Divisional results table; data row 86; Division and State columns"
+      },
+      {
+        "row": 87,
+        "reporting_group": "VIC",
+        "division_label": "Kooyong",
+        "locator": "Divisional results table; data row 87; Division and State columns"
+      },
+      {
+        "row": 88,
+        "reporting_group": "VIC",
+        "division_label": "La Trobe",
+        "locator": "Divisional results table; data row 88; Division and State columns"
+      },
+      {
+        "row": 89,
+        "reporting_group": "VIC",
+        "division_label": "Lalor",
+        "locator": "Divisional results table; data row 89; Division and State columns"
+      },
+      {
+        "row": 90,
+        "reporting_group": "QLD",
+        "division_label": "Leichhardt",
+        "locator": "Divisional results table; data row 90; Division and State columns"
+      },
+      {
+        "row": 91,
+        "reporting_group": "QLD",
+        "division_label": "Lilley",
+        "locator": "Divisional results table; data row 91; Division and State columns"
+      },
+      {
+        "row": 92,
+        "reporting_group": "NSW",
+        "division_label": "Lindsay",
+        "locator": "Divisional results table; data row 92; Division and State columns"
+      },
+      {
+        "row": 93,
+        "reporting_group": "NT",
+        "division_label": "Lingiari",
+        "locator": "Divisional results table; data row 93; Division and State columns"
+      },
+      {
+        "row": 94,
+        "reporting_group": "QLD",
+        "division_label": "Longman",
+        "locator": "Divisional results table; data row 94; Division and State columns"
+      },
+      {
+        "row": 95,
+        "reporting_group": "NSW",
+        "division_label": "Lyne",
+        "locator": "Divisional results table; data row 95; Division and State columns"
+      },
+      {
+        "row": 96,
+        "reporting_group": "TAS",
+        "division_label": "Lyons",
+        "locator": "Divisional results table; data row 96; Division and State columns"
+      },
+      {
+        "row": 97,
+        "reporting_group": "NSW",
+        "division_label": "Macarthur",
+        "locator": "Divisional results table; data row 97; Division and State columns"
+      },
+      {
+        "row": 98,
+        "reporting_group": "NSW",
+        "division_label": "Mackellar",
+        "locator": "Divisional results table; data row 98; Division and State columns"
+      },
+      {
+        "row": 99,
+        "reporting_group": "VIC",
+        "division_label": "Macnamara",
+        "locator": "Divisional results table; data row 99; Division and State columns"
+      },
+      {
+        "row": 100,
+        "reporting_group": "NSW",
+        "division_label": "Macquarie",
+        "locator": "Divisional results table; data row 100; Division and State columns"
+      },
+      {
+        "row": 101,
+        "reporting_group": "SA",
+        "division_label": "Makin",
+        "locator": "Divisional results table; data row 101; Division and State columns"
+      },
+      {
+        "row": 102,
+        "reporting_group": "VIC",
+        "division_label": "Mallee",
+        "locator": "Divisional results table; data row 102; Division and State columns"
+      },
+      {
+        "row": 103,
+        "reporting_group": "QLD",
+        "division_label": "Maranoa",
+        "locator": "Divisional results table; data row 103; Division and State columns"
+      },
+      {
+        "row": 104,
+        "reporting_group": "VIC",
+        "division_label": "Maribyrnong",
+        "locator": "Divisional results table; data row 104; Division and State columns"
+      },
+      {
+        "row": 105,
+        "reporting_group": "SA",
+        "division_label": "Mayo",
+        "locator": "Divisional results table; data row 105; Division and State columns"
+      },
+      {
+        "row": 106,
+        "reporting_group": "VIC",
+        "division_label": "McEwen",
+        "locator": "Divisional results table; data row 106; Division and State columns"
+      },
+      {
+        "row": 107,
+        "reporting_group": "NSW",
+        "division_label": "McMahon",
+        "locator": "Divisional results table; data row 107; Division and State columns"
+      },
+      {
+        "row": 108,
+        "reporting_group": "QLD",
+        "division_label": "McPherson",
+        "locator": "Divisional results table; data row 108; Division and State columns"
+      },
+      {
+        "row": 109,
+        "reporting_group": "VIC",
+        "division_label": "Melbourne",
+        "locator": "Divisional results table; data row 109; Division and State columns"
+      },
+      {
+        "row": 110,
+        "reporting_group": "VIC",
+        "division_label": "Menzies",
+        "locator": "Divisional results table; data row 110; Division and State columns"
+      },
+      {
+        "row": 111,
+        "reporting_group": "NSW",
+        "division_label": "Mitchell",
+        "locator": "Divisional results table; data row 111; Division and State columns"
+      },
+      {
+        "row": 112,
+        "reporting_group": "VIC",
+        "division_label": "Monash",
+        "locator": "Divisional results table; data row 112; Division and State columns"
+      },
+      {
+        "row": 113,
+        "reporting_group": "QLD",
+        "division_label": "Moncrieff",
+        "locator": "Divisional results table; data row 113; Division and State columns"
+      },
+      {
+        "row": 114,
+        "reporting_group": "WA",
+        "division_label": "Moore",
+        "locator": "Divisional results table; data row 114; Division and State columns"
+      },
+      {
+        "row": 115,
+        "reporting_group": "QLD",
+        "division_label": "Moreton",
+        "locator": "Divisional results table; data row 115; Division and State columns"
+      },
+      {
+        "row": 116,
+        "reporting_group": "NSW",
+        "division_label": "New England",
+        "locator": "Divisional results table; data row 116; Division and State columns"
+      },
+      {
+        "row": 117,
+        "reporting_group": "NSW",
+        "division_label": "Newcastle",
+        "locator": "Divisional results table; data row 117; Division and State columns"
+      },
+      {
+        "row": 118,
+        "reporting_group": "VIC",
+        "division_label": "Nicholls",
+        "locator": "Divisional results table; data row 118; Division and State columns"
+      },
+      {
+        "row": 119,
+        "reporting_group": "WA",
+        "division_label": "O'Connor",
+        "locator": "Divisional results table; data row 119; Division and State columns"
+      },
+      {
+        "row": 120,
+        "reporting_group": "QLD",
+        "division_label": "Oxley",
+        "locator": "Divisional results table; data row 120; Division and State columns"
+      },
+      {
+        "row": 121,
+        "reporting_group": "NSW",
+        "division_label": "Page",
+        "locator": "Divisional results table; data row 121; Division and State columns"
+      },
+      {
+        "row": 122,
+        "reporting_group": "NSW",
+        "division_label": "Parkes",
+        "locator": "Divisional results table; data row 122; Division and State columns"
+      },
+      {
+        "row": 123,
+        "reporting_group": "NSW",
+        "division_label": "Parramatta",
+        "locator": "Divisional results table; data row 123; Division and State columns"
+      },
+      {
+        "row": 124,
+        "reporting_group": "NSW",
+        "division_label": "Paterson",
+        "locator": "Divisional results table; data row 124; Division and State columns"
+      },
+      {
+        "row": 125,
+        "reporting_group": "WA",
+        "division_label": "Pearce",
+        "locator": "Divisional results table; data row 125; Division and State columns"
+      },
+      {
+        "row": 126,
+        "reporting_group": "WA",
+        "division_label": "Perth",
+        "locator": "Divisional results table; data row 126; Division and State columns"
+      },
+      {
+        "row": 127,
+        "reporting_group": "QLD",
+        "division_label": "Petrie",
+        "locator": "Divisional results table; data row 127; Division and State columns"
+      },
+      {
+        "row": 128,
+        "reporting_group": "QLD",
+        "division_label": "Rankin",
+        "locator": "Divisional results table; data row 128; Division and State columns"
+      },
+      {
+        "row": 129,
+        "reporting_group": "NSW",
+        "division_label": "Reid",
+        "locator": "Divisional results table; data row 129; Division and State columns"
+      },
+      {
+        "row": 130,
+        "reporting_group": "NSW",
+        "division_label": "Richmond",
+        "locator": "Divisional results table; data row 130; Division and State columns"
+      },
+      {
+        "row": 131,
+        "reporting_group": "NSW",
+        "division_label": "Riverina",
+        "locator": "Divisional results table; data row 131; Division and State columns"
+      },
+      {
+        "row": 132,
+        "reporting_group": "NSW",
+        "division_label": "Robertson",
+        "locator": "Divisional results table; data row 132; Division and State columns"
+      },
+      {
+        "row": 133,
+        "reporting_group": "QLD",
+        "division_label": "Ryan",
+        "locator": "Divisional results table; data row 133; Division and State columns"
+      },
+      {
+        "row": 134,
+        "reporting_group": "VIC",
+        "division_label": "Scullin",
+        "locator": "Divisional results table; data row 134; Division and State columns"
+      },
+      {
+        "row": 135,
+        "reporting_group": "NSW",
+        "division_label": "Shortland",
+        "locator": "Divisional results table; data row 135; Division and State columns"
+      },
+      {
+        "row": 136,
+        "reporting_group": "NT",
+        "division_label": "Solomon",
+        "locator": "Divisional results table; data row 136; Division and State columns"
+      },
+      {
+        "row": 137,
+        "reporting_group": "SA",
+        "division_label": "Spence",
+        "locator": "Divisional results table; data row 137; Division and State columns"
+      },
+      {
+        "row": 138,
+        "reporting_group": "SA",
+        "division_label": "Sturt",
+        "locator": "Divisional results table; data row 138; Division and State columns"
+      },
+      {
+        "row": 139,
+        "reporting_group": "WA",
+        "division_label": "Swan",
+        "locator": "Divisional results table; data row 139; Division and State columns"
+      },
+      {
+        "row": 140,
+        "reporting_group": "NSW",
+        "division_label": "Sydney",
+        "locator": "Divisional results table; data row 140; Division and State columns"
+      },
+      {
+        "row": 141,
+        "reporting_group": "WA",
+        "division_label": "Tangney",
+        "locator": "Divisional results table; data row 141; Division and State columns"
+      },
+      {
+        "row": 142,
+        "reporting_group": "VIC",
+        "division_label": "Wannon",
+        "locator": "Divisional results table; data row 142; Division and State columns"
+      },
+      {
+        "row": 143,
+        "reporting_group": "NSW",
+        "division_label": "Warringah",
+        "locator": "Divisional results table; data row 143; Division and State columns"
+      },
+      {
+        "row": 144,
+        "reporting_group": "NSW",
+        "division_label": "Watson",
+        "locator": "Divisional results table; data row 144; Division and State columns"
+      },
+      {
+        "row": 145,
+        "reporting_group": "NSW",
+        "division_label": "Wentworth",
+        "locator": "Divisional results table; data row 145; Division and State columns"
+      },
+      {
+        "row": 146,
+        "reporting_group": "NSW",
+        "division_label": "Werriwa",
+        "locator": "Divisional results table; data row 146; Division and State columns"
+      },
+      {
+        "row": 147,
+        "reporting_group": "NSW",
+        "division_label": "Whitlam",
+        "locator": "Divisional results table; data row 147; Division and State columns"
+      },
+      {
+        "row": 148,
+        "reporting_group": "QLD",
+        "division_label": "Wide Bay",
+        "locator": "Divisional results table; data row 148; Division and State columns"
+      },
+      {
+        "row": 149,
+        "reporting_group": "VIC",
+        "division_label": "Wills",
+        "locator": "Divisional results table; data row 149; Division and State columns"
+      },
+      {
+        "row": 150,
+        "reporting_group": "QLD",
+        "division_label": "Wright",
+        "locator": "Divisional results table; data row 150; Division and State columns"
+      }
+    ],
+    "primary_count": 150,
+    "cross_check_count": 150,
+    "unique_primary_pairs": 150,
+    "unique_cross_check_pairs": 150,
+    "matched_pairs": 150,
+    "missing_primary_pairs": [],
+    "extra_cross_check_pairs": [],
+    "counts_by_reporting_group": {
+      "NSW": 46,
+      "VIC": 38,
+      "QLD": 30,
+      "WA": 16,
+      "SA": 10,
+      "TAS": 5,
+      "ACT": 3,
+      "NT": 2
+    },
+    "comparison": "casefold_label_and_exact_reporting_group_only",
+    "crosscheck_is_identity_evidence": false
+  },
+  "findings": [
+    {
+      "kind": "source_finding",
+      "source_ids": [
+        "b17-house-s01",
+        "b17-house-s02"
+      ],
+      "finding": "Both inspected tables contain the same 150 State/Division pairs after casefold-only label comparison, across eight reporting groups. Capitalisation differs, including McMahon, McEwen and McPherson; punctuation and spacing are preserved."
+    },
+    {
+      "kind": "analyst_derivation",
+      "source_ids": [
+        "b17-house-s03"
+      ],
+      "finding": "Create local provisional Member for descriptions linked to the House, with the 2025 election as historical scope. These generated labels are not quoted source titles and are not admitted catalogue positions."
+    },
+    {
+      "kind": "limitation",
+      "source_ids": [
+        "b17-house-s01",
+        "b17-house-s02"
+      ],
+      "finding": "No boundary geometry, external division code, current October 2026 edition, Parliament number, office start/end, holder or territory-containment claim is established."
+    }
+  ]
+}

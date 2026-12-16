@@ -1,0 +1,115 @@
+{
+  "verified_on": "2026-10-07",
+  "status": "passed",
+  "scope": "Coverage and identity research foundations derived from frozen parent15 and whole-spine checkpoint",
+  "counts": {
+    "applicability_rows": 480,
+    "unassessed_rows": 480,
+    "universe_kinds": 4,
+    "principal_institution_labels": 197,
+    "principal_rows_linked": 47,
+    "principal_rows_not_started": 150,
+    "identity_rules": 12,
+    "heterogeneous_triage_records": 45,
+    "triage_records_are_missing_office_count": false
+  },
+  "fresh_checks": {
+    "foundation_tests": {
+      "test_count": 43,
+      "exit_code": 0,
+      "output": "...........................................\n----------------------------------------------------------------------\nRan 43 tests in 0.285s\n\nOK\n"
+    },
+    "foundation_reproduction": {
+      "exit_code": 0,
+      "result": {
+        "ok": true,
+        "errors": [],
+        "applicability_rows": 480,
+        "all_applicability_unassessed": true
+      }
+    },
+    "frozen_checkpoint_regression_tests": {
+      "test_count": 24,
+      "exit_code": 0,
+      "output": "........................\n----------------------------------------------------------------------\nRan 24 tests in 0.267s\n\nOK\n"
+    }
+  },
+  "input_files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-15.2026-10-07/catalog.json",
+      "sha256": "586eddf42d8aac35f02de8e2edd7622d2323504b816093156620ef1f013ecbb9",
+      "matches": true
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-15.2026-10-07/body-universe.json",
+      "sha256": "17198bce2d3090ee9caa192f0bf60a2a9ce18e8ae726a176103e1b4d160a7392",
+      "matches": true
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/coverage-audit.json",
+      "sha256": "910450769f2f7f95fc4619c8ebf7e4ad939f0b6a8fd9cb3fa0c545d1f1826268",
+      "matches": true
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/deferred-audit.json",
+      "sha256": "6fb5ba4cc19fb4d43d83afc9f25c3241132e09d294a560df87e606d81c28b55f",
+      "matches": true
+    }
+  ],
+  "files": [
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/README.md",
+      "sha256": "6916339638a4b2dd0096a9cf96a72d5b24967e745f6a411e06c03415fd8587d3",
+      "bytes": 9507
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/applicability-ledger.json",
+      "sha256": "d136590fa65d8413224357765b9da93918aea3a0d7fb96731270b7f62c132f06",
+      "bytes": 172533
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/build_foundations.py",
+      "sha256": "aef1f3d3399a22ab4820a3f2e6073e4c5fb66be91fb14412e84df6d3609c475d",
+      "bytes": 12103
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/deferred-triage.json",
+      "sha256": "4a15341b04ae33836f14d6c6e44fe3903e2ded768a3006740784bcee2904a36d",
+      "bytes": 21348
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/protocol.json",
+      "sha256": "f58adca728d2372bd38af35d0ec5781b04e810166197a1bc47d00ae22fb3a9d2",
+      "bytes": 6785
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/test_foundations.py",
+      "sha256": "1725c94536fb9cf1f65293a1c7597c422c1e64b4a445812b02690ad890a4f827",
+      "bytes": 18300
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/universe-ledgers.json",
+      "sha256": "3e4afa048935bc568fb5a3e5f7f2b8dcd8bcc0c2318057e02d3b8d8ddfd1bc89",
+      "bytes": 2917
+    }
+  ],
+  "review": {
+    "result": "No substantive foundation or pilot integration defects found in independent checks.",
+    "substantive_approval": "not_assessed",
+    "baseline_applicability_verdicts_changed": 0,
+    "old_deferrals_resolved": 0
+  },
+  "limits": [
+    "Local provisional, unreviewed research; internal assistant checks are not P or coworker approval.",
+    "No national completeness denominator or current establishment, legal continuity, vacancy, capacity or holder certification.",
+    "No outreach, database import, canonical change or MCP deployment.",
+    "Recorded hashes exclude this receipt and Python bytecode caches.",
+    "Markdown content inspected; rendered layout was not visually verified."
+  ],
+  "final_local_link_check": {
+    "markdown_documents_checked": 7,
+    "local_link_instances_checked": 80,
+    "all_resolved": true,
+    "missing": []
+  }
+}

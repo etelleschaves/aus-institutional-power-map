@@ -1,0 +1,506 @@
+{
+  "batch_id": "government-positions-batch-03",
+  "created_on": "2026-10-05",
+  "status": "local_research_unreviewed",
+  "holders_included": false,
+  "canonical_import_authorized": false,
+  "national_completeness_claim": false,
+  "parent_files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/catalog.json",
+      "sha256": "e80979cc4f4496ef5569bb17b1bcf4932e2e57e9a0b9388318f434c044bc5b30"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/body-universe.json",
+      "sha256": "64ca767de89ccdcf2baf861d03debf2bb5e5f91c62ff12603eb336d465089dac"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-02.2026-10-05/verification.json",
+      "sha256": "17d73c38645c9f462fbc4dce77aa5899fc3d3f67ba13f312289abe14f11a9b35"
+    },
+    {
+      "path": "power-map/13-government-positions/spine.v0.1.0/schema.json",
+      "sha256": "d1618f76913fef9657f8ab69f836ee666018d515e0b734ffe2d77cb534371ab1"
+    },
+    {
+      "path": "power-map/13-government-positions/spine.v0.1.0/validate.py",
+      "sha256": "3b00b53c4e87a6896b0a2291e25a99cb84c1d0db303124f7a4e6bb59666fdec8"
+    }
+  ],
+  "parent_position_ids": [
+    "gpo-0001",
+    "gpo-0002",
+    "gpo-0003",
+    "gpo-0004",
+    "gpo-0005",
+    "gpo-0006",
+    "gpo-0007",
+    "gpo-0008",
+    "gpo-0009",
+    "gpo-0010",
+    "gpo-0011",
+    "gpo-0012",
+    "gpo-0013",
+    "gpo-0014",
+    "gpo-0015",
+    "gpo-0016",
+    "gpo-0017",
+    "gpo-0018",
+    "gpo-0019",
+    "gpo-0020",
+    "gpo-0021",
+    "gpo-0022",
+    "gpo-0023",
+    "gpo-0024",
+    "gpo-0025",
+    "gpo-0026",
+    "gpo-0027",
+    "gpo-0028",
+    "gpo-0029",
+    "gpo-0030",
+    "gpo-0031",
+    "gpo-0032",
+    "gpo-0033",
+    "gpo-0034",
+    "gpo-0035",
+    "gpo-0036",
+    "gpo-0037",
+    "gpo-0038",
+    "gpo-0039",
+    "gpo-0040",
+    "gpo-0041",
+    "gpo-0042",
+    "gpo-0043",
+    "gpo-0044",
+    "gpo-0045",
+    "gpo-0046",
+    "gpo-0047",
+    "gpo-0048",
+    "gpo-0049",
+    "gpo-0050",
+    "gpo-0051",
+    "gpo-0052",
+    "gpo-0053",
+    "gpo-0054",
+    "gpo-0055",
+    "gpo-0056",
+    "gpo-0057",
+    "gpo-0058",
+    "gpo-0059",
+    "gpo-0060",
+    "gpo-0061",
+    "gpo-0062",
+    "gpo-0063",
+    "gpo-0064",
+    "gpo-0065",
+    "gpo-0066",
+    "gpo-0067",
+    "gpo-0068",
+    "gpo-0069",
+    "gpo-0070",
+    "gpo-0071",
+    "gpo-0072",
+    "gpo-0073",
+    "gpo-0074",
+    "gpo-0075",
+    "gpo-0076",
+    "gpo-0077",
+    "gpo-0078",
+    "gpo-0079",
+    "gpo-0080",
+    "gpo-0081",
+    "gpo-0082",
+    "gpo-0083",
+    "gpo-0084",
+    "gpo-0085",
+    "gpo-0086",
+    "gpo-0087",
+    "gpo-0088",
+    "gpo-0089",
+    "gpo-0090",
+    "gpo-0091",
+    "gpo-0092",
+    "gpo-0093",
+    "gpo-0094",
+    "gpo-0095",
+    "gpo-0096"
+  ],
+  "new_position_ids": [
+    "gpo-0097",
+    "gpo-0098",
+    "gpo-0099",
+    "gpo-0100",
+    "gpo-0101",
+    "gpo-0102",
+    "gpo-0103",
+    "gpo-0104",
+    "gpo-0105",
+    "gpo-0106",
+    "gpo-0107",
+    "gpo-0108",
+    "gpo-0109",
+    "gpo-0110",
+    "gpo-0111",
+    "gpo-0112",
+    "gpo-0113",
+    "gpo-0114",
+    "gpo-0115",
+    "gpo-0116",
+    "gpo-0117",
+    "gpo-0118",
+    "gpo-0119",
+    "gpo-0120",
+    "gpo-0121",
+    "gpo-0122",
+    "gpo-0123",
+    "gpo-0124",
+    "gpo-0125",
+    "gpo-0126",
+    "gpo-0127",
+    "gpo-0128",
+    "gpo-0129",
+    "gpo-0130",
+    "gpo-0131",
+    "gpo-0132",
+    "gpo-0133",
+    "gpo-0134",
+    "gpo-0135",
+    "gpo-0136",
+    "gpo-0137",
+    "gpo-0138",
+    "gpo-0139",
+    "gpo-0140",
+    "gpo-0141",
+    "gpo-0142",
+    "gpo-0143",
+    "gpo-0144",
+    "gpo-0145",
+    "gpo-0146",
+    "gpo-0147",
+    "gpo-0148",
+    "gpo-0149"
+  ],
+  "new_body_ids": [
+    "gpb-0076",
+    "gpb-0077",
+    "gpb-0078",
+    "gpb-0079",
+    "gpb-0080",
+    "gpb-0081",
+    "gpb-0082",
+    "gpb-0083",
+    "gpb-0084",
+    "gpb-0085",
+    "gpb-0086",
+    "gpb-0087",
+    "gpb-0088",
+    "gpb-0089"
+  ],
+  "new_source_ids": [
+    "b3-services-structure",
+    "b3-services-abs",
+    "b3-services-ato",
+    "b3-services-ato-frontline",
+    "b3-services-ndia-board",
+    "b3-services-ndia-ceo",
+    "b3-reg-asic-governance",
+    "b3-reg-asic-structure",
+    "b3-reg-apra-structure",
+    "b3-reg-apra-governance",
+    "b3-reg-austrac-ceo",
+    "b3-reg-austrac-chart-route",
+    "b3-justice-cdpp-chart",
+    "b3-justice-cdpp-practice",
+    "b3-justice-opc-people",
+    "b3-justice-art-structure",
+    "b3-justice-art-members",
+    "b3-justice-alrc-about",
+    "b3-justice-alrc-leadership"
+  ],
+  "selected_directory_labels": [
+    "Services Australia",
+    "Australian Bureau of Statistics",
+    "Australian Taxation Office",
+    "National Disability Insurance Agency",
+    "Australian Securities and Investments Commission",
+    "Australian Prudential Regulation Authority",
+    "Australian Transaction Reports and Analysis Centre (AUSTRAC)",
+    "Office of the Director of Public Prosecutions",
+    "Office of Parliamentary Counsel",
+    "Administrative Review Tribunal",
+    "Australian Law Reform Commission"
+  ],
+  "seed_dispositions": [
+    {
+      "seed_key": "au_services_australia_ceo",
+      "position_id": "gpo-0097",
+      "directory_label": "Services Australia"
+    },
+    {
+      "seed_key": "au_services_australia_dceo_strategy",
+      "position_id": "gpo-0098",
+      "directory_label": "Services Australia"
+    },
+    {
+      "seed_key": "au_services_australia_dceo_excellence",
+      "position_id": "gpo-0099",
+      "directory_label": "Services Australia"
+    },
+    {
+      "seed_key": "au_services_australia_dceo_program",
+      "position_id": "gpo-0100",
+      "directory_label": "Services Australia"
+    },
+    {
+      "seed_key": "au_services_australia_dceo_integrity",
+      "position_id": "gpo-0101",
+      "directory_label": "Services Australia"
+    },
+    {
+      "seed_key": "au_services_australia_dceo_delivery",
+      "position_id": "gpo-0102",
+      "directory_label": "Services Australia"
+    },
+    {
+      "seed_key": "au_services_australia_cido",
+      "position_id": "gpo-0103",
+      "directory_label": "Services Australia"
+    },
+    {
+      "seed_key": "au_services_australia_coo",
+      "position_id": "gpo-0104",
+      "directory_label": "Services Australia"
+    },
+    {
+      "seed_key": "au_services_australia_cfo",
+      "position_id": "gpo-0105",
+      "directory_label": "Services Australia"
+    },
+    {
+      "seed_key": "au_abs_statistician",
+      "position_id": "gpo-0106",
+      "directory_label": "Australian Bureau of Statistics"
+    },
+    {
+      "seed_key": "au_abs_deputy_data",
+      "position_id": "gpo-0107",
+      "directory_label": "Australian Bureau of Statistics"
+    },
+    {
+      "seed_key": "au_abs_deputy_insights",
+      "position_id": "gpo-0108",
+      "directory_label": "Australian Bureau of Statistics"
+    },
+    {
+      "seed_key": "au_abs_deputy_enterprise",
+      "position_id": "gpo-0109",
+      "directory_label": "Australian Bureau of Statistics"
+    },
+    {
+      "seed_key": "au_ato_commissioner",
+      "position_id": "gpo-0110",
+      "directory_label": "Australian Taxation Office"
+    },
+    {
+      "seed_key": "au_ato_second_frontline",
+      "position_id": "gpo-0111",
+      "directory_label": "Australian Taxation Office"
+    },
+    {
+      "seed_key": "au_ato_second_law",
+      "position_id": "gpo-0112",
+      "directory_label": "Australian Taxation Office"
+    },
+    {
+      "seed_key": "au_ato_second_compliance",
+      "position_id": "gpo-0113",
+      "directory_label": "Australian Taxation Office"
+    },
+    {
+      "seed_key": "au_ato_coo",
+      "position_id": "gpo-0114",
+      "directory_label": "Australian Taxation Office"
+    },
+    {
+      "seed_key": "au_ato_cio",
+      "position_id": "gpo-0115",
+      "directory_label": "Australian Taxation Office"
+    },
+    {
+      "seed_key": "au_ndia_ceo",
+      "position_id": "gpo-0116",
+      "directory_label": "National Disability Insurance Agency"
+    },
+    {
+      "seed_key": "au_ndia_board_chair",
+      "position_id": "gpo-0117",
+      "directory_label": "National Disability Insurance Agency"
+    },
+    {
+      "seed_key": "au_ndia_board_other_pool",
+      "position_id": "gpo-0118",
+      "directory_label": "National Disability Insurance Agency"
+    },
+    {
+      "seed_key": "au_asic_chair",
+      "position_id": "gpo-0119",
+      "directory_label": "Australian Securities and Investments Commission"
+    },
+    {
+      "seed_key": "au_asic_other_commissioners_pool",
+      "position_id": "gpo-0120",
+      "directory_label": "Australian Securities and Investments Commission"
+    },
+    {
+      "seed_key": "au_asic_ceo",
+      "position_id": "gpo-0121",
+      "directory_label": "Australian Securities and Investments Commission"
+    },
+    {
+      "seed_key": "au_apra_chair",
+      "position_id": "gpo-0122",
+      "directory_label": "Australian Prudential Regulation Authority"
+    },
+    {
+      "seed_key": "au_apra_deputy_chairs_pool",
+      "position_id": "gpo-0123",
+      "directory_label": "Australian Prudential Regulation Authority"
+    },
+    {
+      "seed_key": "au_apra_other_members_pool",
+      "position_id": "gpo-0124",
+      "directory_label": "Australian Prudential Regulation Authority"
+    },
+    {
+      "seed_key": "au_apra_executive_director_general_insurance_banking",
+      "position_id": "gpo-0125",
+      "directory_label": "Australian Prudential Regulation Authority"
+    },
+    {
+      "seed_key": "au_apra_executive_director_life_health_superannuation",
+      "position_id": "gpo-0126",
+      "directory_label": "Australian Prudential Regulation Authority"
+    },
+    {
+      "seed_key": "au_apra_executive_director_cross_industry_risk",
+      "position_id": "gpo-0127",
+      "directory_label": "Australian Prudential Regulation Authority"
+    },
+    {
+      "seed_key": "au_apra_executive_director_policy_advice",
+      "position_id": "gpo-0128",
+      "directory_label": "Australian Prudential Regulation Authority"
+    },
+    {
+      "seed_key": "au_apra_executive_director_data_technology_security",
+      "position_id": "gpo-0129",
+      "directory_label": "Australian Prudential Regulation Authority"
+    },
+    {
+      "seed_key": "au_apra_executive_director_chief_staff_enterprise",
+      "position_id": "gpo-0130",
+      "directory_label": "Australian Prudential Regulation Authority"
+    },
+    {
+      "seed_key": "au_austrac_ceo",
+      "position_id": "gpo-0131",
+      "directory_label": "Australian Transaction Reports and Analysis Centre (AUSTRAC)"
+    },
+    {
+      "seed_key": "au_cdpp_director",
+      "position_id": "gpo-0132",
+      "directory_label": "Office of the Director of Public Prosecutions"
+    },
+    {
+      "seed_key": "au_cdpp_commonwealth_solicitor",
+      "position_id": "gpo-0133",
+      "directory_label": "Office of the Director of Public Prosecutions"
+    },
+    {
+      "seed_key": "au_cdpp_coo",
+      "position_id": "gpo-0134",
+      "directory_label": "Office of the Director of Public Prosecutions"
+    },
+    {
+      "seed_key": "au_cdpp_npl_fraud_specialist_agencies",
+      "position_id": "gpo-0135",
+      "directory_label": "Office of the Director of Public Prosecutions"
+    },
+    {
+      "seed_key": "au_cdpp_npl_human_exploitation_border_protection",
+      "position_id": "gpo-0136",
+      "directory_label": "Office of the Director of Public Prosecutions"
+    },
+    {
+      "seed_key": "au_cdpp_npl_organised_crime_national_security",
+      "position_id": "gpo-0137",
+      "directory_label": "Office of the Director of Public Prosecutions"
+    },
+    {
+      "seed_key": "au_cdpp_npl_serious_financial_corporate_crime",
+      "position_id": "gpo-0138",
+      "directory_label": "Office of the Director of Public Prosecutions"
+    },
+    {
+      "seed_key": "au_cdpp_npl_legal_capability_performance",
+      "position_id": "gpo-0139",
+      "directory_label": "Office of the Director of Public Prosecutions"
+    },
+    {
+      "seed_key": "au_opc_first_parliamentary_counsel",
+      "position_id": "gpo-0140",
+      "directory_label": "Office of Parliamentary Counsel"
+    },
+    {
+      "seed_key": "au_opc_second_parliamentary_counsel_pool",
+      "position_id": "gpo-0141",
+      "directory_label": "Office of Parliamentary Counsel"
+    },
+    {
+      "seed_key": "au_art_president",
+      "position_id": "gpo-0142",
+      "directory_label": "Administrative Review Tribunal"
+    },
+    {
+      "seed_key": "au_art_judicial_deputy_president_pool",
+      "position_id": "gpo-0143",
+      "directory_label": "Administrative Review Tribunal"
+    },
+    {
+      "seed_key": "au_art_nonjudicial_deputy_president_pool",
+      "position_id": "gpo-0144",
+      "directory_label": "Administrative Review Tribunal"
+    },
+    {
+      "seed_key": "au_art_senior_member_pool",
+      "position_id": "gpo-0145",
+      "directory_label": "Administrative Review Tribunal"
+    },
+    {
+      "seed_key": "au_art_general_member_pool",
+      "position_id": "gpo-0146",
+      "directory_label": "Administrative Review Tribunal"
+    },
+    {
+      "seed_key": "au_art_ceo_principal_registrar",
+      "position_id": "gpo-0147",
+      "directory_label": "Administrative Review Tribunal"
+    },
+    {
+      "seed_key": "au_alrc_president",
+      "position_id": "gpo-0148",
+      "directory_label": "Australian Law Reform Commission"
+    },
+    {
+      "seed_key": "au_alrc_commissioner_pool",
+      "position_id": "gpo-0149",
+      "directory_label": "Australian Law Reform Commission"
+    }
+  ],
+  "counts": {
+    "new_position_records": 53,
+    "selected_institutions": 11,
+    "new_sources": 19,
+    "new_contexts": 14
+  }
+}

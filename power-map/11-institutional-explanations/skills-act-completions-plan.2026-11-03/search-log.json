@@ -1,0 +1,63 @@
+{
+  "recorded_on": "2026-11-03",
+  "coverage": "Bounded NT operational lead stopped at denial, then independent federalism funding mechanism search and two original official PDFs; not exhaustive implementation, amendment or payment search.",
+  "skills_query": {
+    "query": "National Skills Agreement 2024 agreement signed roles performance funding official",
+    "domains": [
+      "federalfinancialrelations.gov.au",
+      "dewr.gov.au"
+    ]
+  },
+  "NT_prior_review": [
+    "nt-health-information-acceptance.2026-10-14/README.md",
+    "nt-health-information-identity.2026-10-14/README.md",
+    "nt-health-information-identity.2026-10-14/information/study.json"
+  ],
+  "NT_search_scope": "Two official-source queries identified the Integrity NT publications index and a search result describing a 2025\u201326 report; report contents not verified. Exact earlier query wording is not reconstructed.",
+  "new_access_denials": [
+    {
+      "target": "https://integrity.nt.gov.au/publications",
+      "action": "First direct urllib capture after generic web-reader internal failure",
+      "result": "HTTP 403 Forbidden",
+      "status": "denied; stopped",
+      "saved_source_bytes": 0,
+      "date_observed": "2026-11-03",
+      "exact_time_recorded": false,
+      "outcome": "No report read; no absence finding; no alternate route or retry. Prior local continuity evidence remains unchanged."
+    }
+  ],
+  "successful_captures": [
+    {
+      "id": "agreement",
+      "url": "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2023-12/national-skills-agreement.pdf",
+      "final_url": "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2023-12/national-skills-agreement.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "path": "/tmp/maw-skills-act-20261103/agreement.pdf",
+      "bytes": 2192287,
+      "sha256": "353d10e1784fc44824c3aeb7b45ae7090030c9c383c722d396590c8cead30163",
+      "started_at": "2026-11-03T13:03:41.245694+00:00",
+      "completed_at": "2026-11-03T13:03:45.526860+00:00",
+      "extraction_stderr": ""
+    },
+    {
+      "id": "act-plan",
+      "url": "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2025-10/ACT%20-%20Improved%20Completions%20-%20Implementation%20Plan.pdf",
+      "final_url": "https://federalfinancialrelations.gov.au/sites/federalfinancialrelations.gov.au/files/2025-10/ACT%20-%20Improved%20Completions%20-%20Implementation%20Plan.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "path": "/tmp/maw-skills-act-20261103/act-plan.pdf",
+      "bytes": 358479,
+      "sha256": "66478289cf6aeb436a77ae76d20316ae4b7e29b49b37b19df40780871efb1778",
+      "started_at": "2026-11-03T13:03:45.604278+00:00",
+      "completed_at": "2026-11-03T13:03:48.449808+00:00",
+      "extraction_stderr": ""
+    }
+  ],
+  "web_reader_failures": "Generic NT index reader failure yielded no substantive evidence. Subsequent first direct NT capture was denied and stopped. Two first direct Skills PDF captures succeeded.",
+  "denied_targets_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "inherited_stops_preserved": true
+}

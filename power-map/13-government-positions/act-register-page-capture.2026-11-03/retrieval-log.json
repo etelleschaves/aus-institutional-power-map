@@ -1,0 +1,93 @@
+{
+  "recorded_on": "2026-11-03",
+  "retriever_ref": {
+    "path": "power-map/13-government-positions/act-register-page-capture.2026-11-03/retrieve.py",
+    "sha256": "42d1e973f9dd04d6e734eee1291ccbb534769ae3bc33e1a43c61a32462da7dfd"
+  },
+  "completed_responses": [
+    {
+      "id": "ACT-S1",
+      "requested_url": "https://www.legislation.act.gov.au/a/1997-57/",
+      "effective_url": "https://www.legislation.act.gov.au/a/1997-57/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "request_started_at": "2026-11-03T04:48:56.010030Z",
+      "retrieved_at": "2026-11-03T04:49:00.529689Z",
+      "temporary_path": "/tmp/maw-act-register-pages-20261103/ACT-S1.html",
+      "sha256": "dcac1c1aef72eb1a5d0e5ee04bf5912833393650674e8e4a0b17e20b7368c086",
+      "bytes": 156746
+    },
+    {
+      "id": "ACT-S5",
+      "requested_url": "https://www.legislation.act.gov.au/a/1930-21/",
+      "effective_url": "https://www.legislation.act.gov.au/a/1930-21/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "request_started_at": "2026-11-03T04:49:00.531052Z",
+      "retrieved_at": "2026-11-03T04:49:07.014369Z",
+      "temporary_path": "/tmp/maw-act-register-pages-20261103/ACT-S5.html",
+      "sha256": "3b055b8a82e5902100a9071d309a34ad79fce0285560feead2d276364cda4e8a",
+      "bytes": 479206
+    },
+    {
+      "id": "ACT-S9",
+      "requested_url": "https://www.legislation.act.gov.au/ni/2024-323/",
+      "effective_url": "https://www.legislation.act.gov.au/ni/2024-323/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "request_started_at": "2026-11-03T04:49:07.016259Z",
+      "retrieved_at": "2026-11-03T04:49:08.780508Z",
+      "temporary_path": "/tmp/maw-act-register-pages-20261103/ACT-S9.html",
+      "sha256": "75fe58cd3a14fb5fe8eaa26a843cf49b8dde3211ebbc1b051ade2057f5cc44b6",
+      "bytes": 33546
+    },
+    {
+      "id": "ACT-S11",
+      "requested_url": "https://www.legislation.act.gov.au/ni/2019-766/",
+      "effective_url": "https://www.legislation.act.gov.au/ni/2019-766/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "request_started_at": "2026-11-03T04:49:08.782024Z",
+      "retrieved_at": "2026-11-03T04:49:10.294427Z",
+      "temporary_path": "/tmp/maw-act-register-pages-20261103/ACT-S11.html",
+      "sha256": "f0f32d66bc0dc0a0ebe649c4379fe89915bfb8525144740903a9b95bb167381a",
+      "bytes": 33206
+    },
+    {
+      "id": "ACT-G2-INDEX",
+      "requested_url": "https://www.legislation.act.gov.au/a/2001-14/",
+      "effective_url": "https://www.legislation.act.gov.au/a/2001-14/",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "request_started_at": "2026-11-03T04:49:10.295730Z",
+      "retrieved_at": "2026-11-03T04:49:14.342120Z",
+      "temporary_path": "/tmp/maw-act-register-pages-20261103/ACT-G2-INDEX.html",
+      "sha256": "533ef09749689ad6fe059178f7c472056cbbce1daee94d853245ce5d7fc9176d",
+      "bytes": 373341
+    },
+    {
+      "id": "POLICY-REGISTER",
+      "requested_url": "https://www.legislation.act.gov.au/Static/Footerlinks/Copyright/copyright.html",
+      "effective_url": "https://www.legislation.act.gov.au/Static/Footerlinks/Copyright/copyright.html",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "request_started_at": "2026-11-03T04:49:14.343370Z",
+      "retrieved_at": "2026-11-03T04:49:16.756228Z",
+      "temporary_path": "/tmp/maw-act-register-pages-20261103/POLICY-REGISTER.html",
+      "sha256": "2ee2a9740df3eeda55da788373d8b81aecbae37dda8a617ccf6a0136e9accfc0",
+      "bytes": 17299
+    }
+  ],
+  "failure": {
+    "id": "POLICY-JACS",
+    "url": "https://www.justice.act.gov.au/copyright",
+    "status": "source_http_denial",
+    "http_status": 403,
+    "response_bytes_saved": false,
+    "exact_failure_timestamp": null,
+    "retry_performed": false,
+    "outcome": "Not archived. Earlier official web-reader policy observation remains reference-only.",
+    "automatic_approval_rejection": false
+  },
+  "scope": "Five Register metadata pages plus the Register copyright page fetched successfully; JACS raw policy capture failed. No cookies or credential-bearing headers stored; no embedded resources requested."
+}

@@ -1,0 +1,642 @@
+{
+  "trial_version": "0.1.0",
+  "record_type": "noncanonical_model_trial_packet",
+  "case_reference": "PP-2021-3265",
+  "approval_id": "waterloo-d1-d8-2026-10-03",
+  "recorded_at": "2026-10-03T19:23:12Z",
+  "reviewer": "assistant with agent-assisted technical review; not independent human P signoff",
+  "status": "partial_model_trial_at_review_gate",
+  "canonical_writes": 0,
+  "full_extraction_completed": false,
+  "import_ready": false,
+  "source_originals_in_public_packet": false,
+  "schema_note": "This is a trial wrapper, not a batch of canonical events or claims. Observation assertion_type values are wrapper-only attribution labels, NOT the frozen canonical assertion_type enum and cannot be imported as-is. Synthetic baseline-schema probes are separate.",
+  "time_note": "Packet recording/capture dates are not historical knowledge dates. Source publication dates remain unverified unless explicitly checked; a reported occurrence date does not establish publication or contemporary availability.",
+  "rows": [
+    {
+      "trial_id": "T01",
+      "label": "Conditional council referral",
+      "trial_state": "source_backed_partial",
+      "source_anchors": [
+        {
+          "inventory_id": "W01",
+          "archive_status": "archived_restricted",
+          "sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+          "snapshot_id": "snap-4d3e86e1b9f75a20902c09569ea3226b",
+          "pdf_page": 11,
+          "locator": "Section 2, printed page 9",
+          "visual_check": "assistant_render_check_2026-10-03",
+          "text_check": "read_from_retained_source"
+        }
+      ],
+      "observation": {
+        "assertion_type": "report_attributed",
+        "reported_actor": "waterloo-local:city-of-sydney-council",
+        "reported_date": "2021-02-22",
+        "summary": "The finalisation report describes Council endorsing an alternative proposal and conditioning referral for Gateway on an appropriate State infrastructure offer.",
+        "condition": "Appropriate State offer for delivery of necessary infrastructure."
+      },
+      "proposed_representation": {
+        "existing_event_type": "decision",
+        "model_fit": "existing_event_with_condition_preserved",
+        "sidecar_required": "source context and unresolved identity",
+        "prohibited_shortcut": "Do not encode this as unconditional support or invent a submission event."
+      },
+      "interpretation_limits": [
+        "This verifies what W01 reports, not the original Council resolution text or satisfaction of its condition.",
+        "X02/X03 originals remain access-method-held."
+      ],
+      "holds": [
+        "identity_review",
+        "original_resolution"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": [],
+      "reference_only_source_ids": [
+        "X02",
+        "X03"
+      ]
+    },
+    {
+      "trial_id": "T02",
+      "label": "Authority appointment and delegation distinction",
+      "trial_state": "source_backed_partial",
+      "source_anchors": [
+        {
+          "inventory_id": "W12",
+          "archive_status": "archived_restricted",
+          "sha256": "851ccdf8293552a0645edf166f2609d365bea51eb073911e52b765967d27851c",
+          "snapshot_id": "snap-851ccdf8293552a0645edf166f2609d3",
+          "pdf_page": 7,
+          "locator": "Section 1.2 continuation, printed page 4",
+          "visual_check": "not_visually_checked",
+          "text_check": "read_from_retained_source"
+        },
+        {
+          "inventory_id": "W01",
+          "archive_status": "archived_restricted",
+          "sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+          "snapshot_id": "snap-4d3e86e1b9f75a20902c09569ea3226b",
+          "pdf_page": 11,
+          "locator": "Section 2, printed page 9",
+          "visual_check": "assistant_render_check_2026-10-03",
+          "text_check": "read_from_retained_source"
+        }
+      ],
+      "observation": {
+        "assertion_type": "report_attributed",
+        "appointment_reported_date": "2021-03-16",
+        "delegation_reported_date": null,
+        "summary": "Gateway report attributes appointment of the Secretary as PPA to the Minister and reports delegation to Marcus Ray. Finalisation report distinguishes PPA functions from the Minister's delegate as LPMA.",
+        "grant_instrument_verified": false
+      },
+      "proposed_representation": {
+        "existing_predicate_candidate": "RESPONSIBLE_FOR",
+        "model_fit": "partial_no_generic_delegation_predicate",
+        "sidecar_required": "grantor, instrument, delegate, function, validity and separate PPA/LPMA roles"
+      },
+      "interpretation_limits": [
+        "Retrospective report attribution is not direct verification of the appointment/delegation instruments.",
+        "Do not collapse department, office, delegate and planning role or infer every power from the label."
+      ],
+      "holds": [
+        "H1",
+        "identity_review"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": []
+    },
+    {
+      "trial_id": "T03",
+      "label": "Recommended commencement versus legal effect",
+      "trial_state": "source_backed_partial",
+      "source_anchors": [
+        {
+          "inventory_id": "W01",
+          "archive_status": "archived_restricted",
+          "sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+          "snapshot_id": "snap-4d3e86e1b9f75a20902c09569ea3226b",
+          "pdf_page": 40,
+          "locator": "Section 5.2.6, printed page 38",
+          "visual_check": "assistant_render_check_2026-10-03",
+          "text_check": "read_from_retained_source"
+        },
+        {
+          "inventory_id": "X06",
+          "archive_status": "archived_restricted",
+          "sha256": "9c82e48e1c69945fd8792e76d2b3e13da01c9e559af4e8ee212429bd0982cf7a",
+          "snapshot_id": "snap-9c82e48e1c69945fd8792e76d2b3e13d",
+          "pdf_page": null,
+          "locator": "Project Details > Executed date",
+          "visual_check": "not_visually_checked",
+          "text_check": "read_from_retained_source"
+        }
+      ],
+      "observation": {
+        "assertion_type": "declared_in_sources",
+        "recommended_commencement_date": "2023-02-28",
+        "register_reported_execution_date": "2023-02-23",
+        "summary": "Report proposes delayed commencement to allow the infrastructure agreement process; the register supplies a separate execution date.",
+        "legal_commencement_verified_in_trial": false
+      },
+      "proposed_representation": {
+        "existing_event_types": [
+          "publication",
+          "commencement"
+        ],
+        "model_fit": "existing_events_but_underlying_legal_source_held",
+        "sidecar_required": "recommendation, execution, publication and legal effect tracked separately"
+      },
+      "interpretation_limits": [
+        "Report recommendation is not the enacted commencement clause.",
+        "Agreement execution is not land transfer, expenditure, performance or completion.",
+        "X01 clause 2 requires rights-resolved source review before legal endpoint validation."
+      ],
+      "holds": [
+        "X01_rights",
+        "legal_source_review",
+        "identity_review"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": [],
+      "reference_only_source_ids": [
+        "X01"
+      ]
+    },
+    {
+      "trial_id": "T04",
+      "label": "Post-exhibition provision clarification",
+      "trial_state": "source_backed_partial",
+      "source_anchors": [
+        {
+          "inventory_id": "W01",
+          "archive_status": "archived_restricted",
+          "sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+          "snapshot_id": "snap-4d3e86e1b9f75a20902c09569ea3226b",
+          "pdf_page": 34,
+          "locator": "Section 4.4.1, printed page 32",
+          "visual_check": "assistant_render_check_2026-10-03",
+          "text_check": "read_from_retained_source"
+        },
+        {
+          "inventory_id": "W01",
+          "archive_status": "archived_restricted",
+          "sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+          "snapshot_id": "snap-4d3e86e1b9f75a20902c09569ea3226b",
+          "pdf_page": 7,
+          "locator": "Section 1.1.3, printed page 5",
+          "visual_check": "not_visually_checked",
+          "text_check": "read_from_retained_source"
+        }
+      ],
+      "observation": {
+        "assertion_type": "report_attributed",
+        "summary": "The report describes clarifying design-guide treatment and extending minimum social/affordable floor-area proportions to residential design-excellence bonuses.",
+        "comparison_level": "reported_change_not_independent_version_diff"
+      },
+      "proposed_representation": {
+        "model_fit": "sidecar_provision_comparison_needed",
+        "sidecar_required": "source-defined provision identity, old/new versions, exact locators and reported explanation",
+        "prohibited_shortcut": "Do not use AMENDS with documents or provisions as endpoints."
+      },
+      "interpretation_limits": [
+        "Exhibited and final documents have not been compared clause by clause in this trial.",
+        "Reported reasons do not independently establish causal influence.",
+        "The four analytical issue families are not automatically canonical components."
+      ],
+      "holds": [
+        "version_comparison",
+        "component_definition"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": [],
+      "reference_only_source_ids": [
+        "W72",
+        "W75",
+        "W11",
+        "W02",
+        "X01"
+      ]
+    },
+    {
+      "trial_id": "T05",
+      "label": "Institutional request with no change reported",
+      "trial_state": "source_backed_partial",
+      "source_anchors": [
+        {
+          "inventory_id": "W01",
+          "archive_status": "archived_restricted",
+          "sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+          "snapshot_id": "snap-4d3e86e1b9f75a20902c09569ea3226b",
+          "pdf_page": 25,
+          "locator": "Section 4.3 Table 7, first Built Form row, printed page 23",
+          "visual_check": "assistant_render_check_2026-10-03",
+          "text_check": "read_from_retained_source"
+        }
+      ],
+      "observation": {
+        "assertion_type": "report_attributed",
+        "reported_actor": "waterloo-local:city-of-sydney-council",
+        "request": "Reduce mapped floor space so design-excellence bonuses remain within the City's proposed maximum.",
+        "reported_disposition": "LPMA records that no change is proposed.",
+        "submission_date": null
+      },
+      "proposed_representation": {
+        "existing_event_type": "submission_made",
+        "existing_predicate_candidate": "SUBMITS_TO",
+        "model_fit": "partial_pending_claim_context_identity_and_original",
+        "sidecar_required": "distinct request, response author and disposition"
+      },
+      "interpretation_limits": [
+        "Department's summary is not the original submission.",
+        "No-change disposition concerns this request, not Council's entire submission.",
+        "Do not label the event rejected using a nonexistent outcome enum or manufacture a submission date."
+      ],
+      "holds": [
+        "original_submission",
+        "identity_review",
+        "component_definition"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": [],
+      "reference_only_source_ids": [
+        "W65",
+        "W10"
+      ]
+    },
+    {
+      "trial_id": "T06",
+      "label": "Privacy-preserving resident item",
+      "trial_state": "blocked_evidence",
+      "source_anchors": [
+        {
+          "inventory_id": "W65",
+          "archive_status": "pending_rights_review",
+          "sha256": null,
+          "snapshot_id": null,
+          "pdf_page": null,
+          "locator": "No item segmented; source-local locator pending rights/privacy review",
+          "visual_check": "not_visually_checked",
+          "text_check": "not_read_in_trial"
+        }
+      ],
+      "observation": null,
+      "proposed_representation": {
+        "model_fit": "sidecar_participation_item_needed",
+        "sidecar_required": "source-local document key, necessary issue/request, source-stated role only when needed; no canonical resident person"
+      },
+      "interpretation_limits": [
+        "No resident statement was extracted or attributed in this trial.",
+        "A source-local document key is not an entity ID, person count or verified identity.",
+        "Do not copy names, contact details, signatures or private addresses to this packet."
+      ],
+      "holds": [
+        "H3",
+        "H6",
+        "resident_bundle_rights",
+        "segmentation"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": []
+    },
+    {
+      "trial_id": "T07",
+      "label": "Submission counts and proforma units",
+      "trial_state": "source_backed_partial",
+      "source_anchors": [
+        {
+          "inventory_id": "W01",
+          "archive_status": "archived_restricted",
+          "sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+          "snapshot_id": "snap-4d3e86e1b9f75a20902c09569ea3226b",
+          "pdf_page": 12,
+          "locator": "Section 4, printed page 10",
+          "visual_check": "assistant_render_check_2026-10-03",
+          "text_check": "read_from_retained_source"
+        },
+        {
+          "inventory_id": "X13",
+          "archive_status": "archived_restricted",
+          "sha256": "453923b46e9df3f41522dee3710de6c041aefc6fb9d95061a23e447c60a06882",
+          "snapshot_id": "snap-453923b46e9df3f41522dee3710de6c0",
+          "pdf_page": null,
+          "locator": "Article final paragraph beginning 'The original proposal'",
+          "visual_check": "not_visually_checked",
+          "text_check": "read_from_retained_source"
+        }
+      ],
+      "observation": {
+        "assertion_type": "declared_in_sources",
+        "reported_counts": [
+          {
+            "source": "W01",
+            "value": 135,
+            "unit": "individual submissions"
+          },
+          {
+            "source": "W01",
+            "value": 16,
+            "unit": "non-government organisation submissions"
+          },
+          {
+            "source": "W01",
+            "value": 14,
+            "unit": "public authority submissions"
+          },
+          {
+            "source": "W01",
+            "value": 2342,
+            "unit": "individual form submissions"
+          },
+          {
+            "source": "X13",
+            "value": 165,
+            "unit": "unique submissions, per article wording"
+          },
+          {
+            "source": "X13",
+            "value": 2342,
+            "unit": "form submissions, article describes inclusion"
+          }
+        ],
+        "aggregation_performed": false,
+        "unique_people": null
+      },
+      "proposed_representation": {
+        "model_fit": "sidecar_count_assertions_and_reconciliation_needed",
+        "sidecar_required": "reported unit, source locator, inclusion/overlap rule, published-item/encoded-item distinction"
+      },
+      "interpretation_limits": [
+        "The sources do not establish disjoint categories or a unique-person denominator.",
+        "Do not add 165 and 2342, reconcile by arithmetic alone, or substitute prior Keylan counts without reviewing their locators.",
+        "W65 has not been segmented; no complete participation coverage claim."
+      ],
+      "holds": [
+        "H3",
+        "W08_rights",
+        "W65_rights"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": [],
+      "reference_only_source_ids": [
+        "W08",
+        "W65"
+      ]
+    },
+    {
+      "trial_id": "T08",
+      "label": "Supported request and amendment attribution",
+      "trial_state": "source_backed_partial",
+      "source_anchors": [
+        {
+          "inventory_id": "W01",
+          "archive_status": "archived_restricted",
+          "sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+          "snapshot_id": "snap-4d3e86e1b9f75a20902c09569ea3226b",
+          "pdf_page": 26,
+          "locator": "Table 7, first solar-access row, printed page 24",
+          "visual_check": "assistant_render_check_2026-10-03",
+          "text_check": "read_from_retained_source"
+        }
+      ],
+      "observation": {
+        "assertion_type": "report_attributed",
+        "reported_actor": "waterloo-local:city-of-sydney-council",
+        "summary": "Council requested a park solar-access requirement. The table records PPA support and an added requirement; LPMA supports the change.",
+        "reported_disposition": "supported_with_reported_design_guide_change"
+      },
+      "proposed_representation": {
+        "model_fit": "sidecar_request_response_disposition_needed",
+        "sidecar_required": "requesting actor, responding role, reported change and evidence of actual provision"
+      },
+      "interpretation_limits": [
+        "This is the report's attribution, not independent proof that Council caused the change.",
+        "The response table's wording must not replace exact adopted guide provisions or technical results.",
+        "Do not treat support for this request as success of every request."
+      ],
+      "holds": [
+        "provision_verification",
+        "identity_review"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": [],
+      "reference_only_source_ids": [
+        "W02",
+        "W13"
+      ]
+    },
+    {
+      "trial_id": "T09",
+      "label": "Infrastructure agreement benefits versus obligations",
+      "trial_state": "source_backed_partial",
+      "source_anchors": [
+        {
+          "inventory_id": "X06",
+          "archive_status": "archived_restricted",
+          "sha256": "9c82e48e1c69945fd8792e76d2b3e13da01c9e559af4e8ee212429bd0982cf7a",
+          "snapshot_id": "snap-9c82e48e1c69945fd8792e76d2b3e13d",
+          "pdf_page": null,
+          "locator": "Main summary and Project Details > SVPA reference number / Executed date",
+          "visual_check": "not_visually_checked",
+          "text_check": "read_from_retained_source"
+        }
+      ],
+      "observation": {
+        "assertion_type": "register_reported",
+        "agreement_reference": "SVPA2023-4",
+        "execution_date": "2023-02-23",
+        "summary": "The register describes prospective road, open-space and community-facility public benefits and identifies the agreement parties.",
+        "individual_obligation": null,
+        "performance_verified": false
+      },
+      "proposed_representation": {
+        "model_fit": "sidecar_obligation_contract_needed",
+        "sidecar_required": "executed clause, obligor, beneficiary, land, trigger, timing, dependencies, evidence and fulfilment state"
+      },
+      "interpretation_limits": [
+        "A register summary cannot establish each party's operative duty, trigger or clause.",
+        "Do not map obligations to grant awards, contracts awarded, payments or delivered infrastructure.",
+        "Executed agreement X09 remains rights-held; no legal interpretation of unseen clauses."
+      ],
+      "holds": [
+        "X09_rights",
+        "clause_review",
+        "identity_review"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": [],
+      "reference_only_source_ids": [
+        "W76",
+        "X09"
+      ]
+    },
+    {
+      "trial_id": "T10",
+      "label": "Conflicting exhibition-date observations",
+      "trial_state": "source_backed_partial",
+      "source_anchors": [
+        {
+          "inventory_id": "W01",
+          "archive_status": "archived_restricted",
+          "sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+          "snapshot_id": "snap-4d3e86e1b9f75a20902c09569ea3226b",
+          "pdf_page": 12,
+          "locator": "Section 4, printed page 10",
+          "visual_check": "assistant_render_check_2026-10-03",
+          "text_check": "read_from_retained_source"
+        },
+        {
+          "inventory_id": "X13",
+          "archive_status": "archived_restricted",
+          "sha256": "453923b46e9df3f41522dee3710de6c041aefc6fb9d95061a23e447c60a06882",
+          "snapshot_id": "snap-453923b46e9df3f41522dee3710de6c0",
+          "pdf_page": null,
+          "locator": "Article final paragraph",
+          "visual_check": "not_visually_checked",
+          "text_check": "read_from_retained_source"
+        }
+      ],
+      "observation": {
+        "assertion_type": "declared_in_sources",
+        "date_assertions": [
+          {
+            "source": "W01",
+            "start": "2022-03-03",
+            "end": "2022-04-29"
+          },
+          {
+            "source": "X13",
+            "start": "2022-03-03",
+            "end": "2022-04-29"
+          }
+        ],
+        "conflict_resolved": false,
+        "held_comparators": [
+          "X04",
+          "X05",
+          "X11",
+          "X14"
+        ]
+      },
+      "proposed_representation": {
+        "existing_event_types": [
+          "consultation_opened",
+          "consultation_closed"
+        ],
+        "model_fit": "existing_events_only_after_conflict_review",
+        "sidecar_required": "source-specific date assertions and unresolved conflict"
+      },
+      "interpretation_limits": [
+        "Agreement between these two sources does not resolve H2.",
+        "Earlier feasibility logged conflicting City/Portal dates; those comparators were not recaptured or verified in this trial.",
+        "Do not overwrite conflicting dates or choose by majority vote."
+      ],
+      "holds": [
+        "H2",
+        "original_exhibition_notice",
+        "held_comparator_review"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": [],
+      "reference_only_source_ids": [
+        "X04",
+        "X05",
+        "X11",
+        "X14"
+      ]
+    },
+    {
+      "trial_id": "T11",
+      "label": "Scanned-document anchor and OCR lineage",
+      "trial_state": "blocked_evidence",
+      "source_anchors": [
+        {
+          "inventory_id": "W119",
+          "archive_status": "pending_rights_review",
+          "sha256": null,
+          "snapshot_id": null,
+          "pdf_page": null,
+          "locator": "Scanned letter; page/region trial anchor not yet established",
+          "visual_check": "not_visually_checked",
+          "text_check": "not_read_in_trial"
+        }
+      ],
+      "observation": null,
+      "proposed_representation": {
+        "model_fit": "sidecar_derivative_lineage_needed",
+        "sidecar_required": "original hash, rendered page, OCR engine/version, region, correction and visual check"
+      },
+      "interpretation_limits": [
+        "Local OCR helper passed synthetic tests only; no real Waterloo scanned-page OCR was completed.",
+        "OCR confidence is not evidence validity and OCR text must never silently replace the original.",
+        "No source-derived factual statement is claimed for this held row."
+      ],
+      "holds": [
+        "H4",
+        "H6",
+        "W119_rights"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": [],
+      "reference_only_source_ids": [
+        "X09"
+      ],
+      "ocr_completed": false
+    },
+    {
+      "trial_id": "T12",
+      "label": "Proposal land versus legal and agreement extents",
+      "trial_state": "source_backed_partial",
+      "source_anchors": [
+        {
+          "inventory_id": "W12",
+          "archive_status": "archived_restricted",
+          "sha256": "851ccdf8293552a0645edf166f2609d365bea51eb073911e52b765967d27851c",
+          "snapshot_id": "snap-851ccdf8293552a0645edf166f2609d3",
+          "pdf_page": 7,
+          "locator": "Section 1.3 Table 2, printed page 4",
+          "visual_check": "not_visually_checked",
+          "text_check": "read_from_retained_source"
+        },
+        {
+          "inventory_id": "W01",
+          "archive_status": "archived_restricted",
+          "sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+          "snapshot_id": "snap-4d3e86e1b9f75a20902c09569ea3226b",
+          "pdf_page": 5,
+          "locator": "Section 1.1.2 Table 1 / Figure 1, printed page 3",
+          "visual_check": "not_visually_checked",
+          "text_check": "read_from_retained_source"
+        }
+      ],
+      "observation": {
+        "assertion_type": "report_attributed",
+        "summary": "The reports distinguish proposal land, the City of Sydney LGA and land categories within the proposal.",
+        "geographic_equivalence_asserted": false,
+        "geometry_created": false
+      },
+      "proposed_representation": {
+        "existing_entity_type": "place",
+        "model_fit": "partial_sidecar_extent_versions_needed",
+        "sidecar_required": "named extent, defining instrument/map/version and date; distinct proposal/LEP subareas/agreement land"
+      },
+      "interpretation_limits": [
+        "Do not equate the proposal area, LEP Area 1/Area 2, agreement subject land or LGA.",
+        "No parcel identity adjudication or polygon comparison performed; private owner names and addresses are not reproduced."
+      ],
+      "holds": [
+        "H5",
+        "map_review",
+        "agreement_land_review"
+      ],
+      "canonical_import_ready": false,
+      "canonical_ids": [],
+      "reference_only_source_ids": [
+        "W03",
+        "W73",
+        "X01",
+        "X09"
+      ]
+    }
+  ]
+}

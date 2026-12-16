@@ -1,0 +1,422 @@
+{
+  "sources": [
+    {
+      "id": "b6-south-tas-chart-landing",
+      "url": "https://www.treasury.tas.gov.au/about-us/who-we-are/organisational-chart",
+      "title": "Organisational Chart",
+      "publisher": "Department of Treasury and Finance (Tasmania)",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Organisational Chart heading and PDF link labelled as at 21 September 2026; landing page last published 30 September 2026.",
+      "scope": "Official route to the linked organisation chart and departmental context.",
+      "limits": "Division labels are context, not inferred office slots; no names, contacts, powers or reporting edges retained."
+    },
+    {
+      "id": "b6-south-tas-chart-pdf",
+      "url": "https://www.treasury.tas.gov.au/Documents/Department%20of%20Treasury%20and%20Finance%20Organisational%20Chart%20-%20as%20at%2021%20September%202026.pdf",
+      "title": "Department of Treasury and Finance Organisational Chart - As at 21 September 2026",
+      "publisher": "Department of Treasury and Finance (Tasmania)",
+      "accessed_on": "2026-10-05",
+      "access_state": "pdf_read",
+      "locator": "Page 1, complete chart visually inspected; title date and labelled role boxes.",
+      "scope": "Six selected administrative role descriptions and reconciliation of the inherited Secretary label.",
+      "limits": "One-page snapshot dated 21 September 2026, not a complete national or departmental roster. Names, staffing annotations and diagram edges excluded. Role-type mappings are provisional. Initial web PDF retrieval timed out; the official PDF was then downloaded and visually read through a local Poppler rendering."
+    },
+    {
+      "id": "b6-south-sa-dpc-landing",
+      "url": "https://www.dpc.sa.gov.au/about-the-department/strategic-direction",
+      "title": "Strategic direction",
+      "publisher": "Department of the Premier and Cabinet (South Australia)",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Organisational structure heading and Download our organisational chart link.",
+      "scope": "Official route to the linked chart.",
+      "limits": "Landing text is not evidence for executive labels beyond its navigation; chart visual inspection could not be completed."
+    },
+    {
+      "id": "b6-south-sa-dpc-pdf",
+      "url": "https://www.dpc.sa.gov.au/about-the-department/strategic-direction/DPC-organisational-chart.pdf",
+      "title": "Department of the Premier and Cabinet organisational chart",
+      "publisher": "Department of the Premier and Cabinet (South Australia)",
+      "accessed_on": "2026-10-05",
+      "access_state": "discovery_only",
+      "locator": "Linked one-page PDF; text retrieval exposed a 10 September 2026 date, but no visual receipt was completed.",
+      "scope": "Discovered current-chart route for later visual verification; no new roles adopted from it.",
+      "limits": "Two local download attempts returned HTTP 403. Web extraction was readable but screenshot calls returned no viewable image; extraction alone was not used to establish chart labels or box scope. No downloaded PDF or verified content hash available."
+    },
+    {
+      "id": "b6-south-sa-dpc-head-html",
+      "url": "https://www.dpc.sa.gov.au/about-the-department/our-chief-executive",
+      "title": "Our Chief Executive",
+      "publisher": "Department of the Premier and Cabinet (South Australia)",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Page title and current departmental leadership description; page footer dated 21 September 2026.",
+      "scope": "Corroboration of Chief Executive label only.",
+      "limits": "Biographical content, names and historical roles excluded; not an organisational chart or current-occupancy certification. This re-reads the same URL cited by the parent; it is a same-route label recheck, not independent-source corroboration."
+    },
+    {
+      "id": "b6-south-sa-dtf-landing",
+      "url": "https://www.treasury.sa.gov.au/about/our-branches",
+      "title": "Our branches",
+      "publisher": "Department of Treasury and Finance (South Australia)",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Organisation description and View the DTF Organisational Structure PDF link.",
+      "scope": "Official route to the linked chart and departmental branch context.",
+      "limits": "Branch functions are not converted into role, reporting or authority claims. The PDF chart could not be visually verified."
+    },
+    {
+      "id": "b6-south-sa-dtf-pdf",
+      "url": "https://www.treasury.sa.gov.au/__data/assets/pdf_file/0005/1157549/DTF-Organisational-Structure-external-06.07.26.pdf",
+      "title": "Department of Treasury and Finance Organisational Structure",
+      "publisher": "Department of Treasury and Finance (South Australia)",
+      "accessed_on": "2026-10-05",
+      "access_state": "discovery_only",
+      "locator": "Linked one-page PDF; text retrieval exposed Updated 6 July 2026, but no visual receipt was completed.",
+      "scope": "Discovered current-chart route for later visual verification; no new roles adopted from it.",
+      "limits": "Two local download attempts returned HTTP 403. Web extraction was readable but screenshot retrieval failed with cache miss; extraction alone was not used to establish chart labels or box scope. No downloaded PDF or verified content hash available."
+    },
+    {
+      "id": "b6-south-sa-dtf-head-html",
+      "url": "https://www.treasury.sa.gov.au/about/proactive-disclosure/under-treasurer",
+      "title": "Under Treasurer",
+      "publisher": "Department of Treasury and Finance (South Australia)",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Under Treasurer page title and introductory expenditure-by-role sentence; September 2026 page footer.",
+      "scope": "Corroboration of the Under Treasurer label only.",
+      "limits": "Incidental official public-disclosure context, not a leadership chart or tenure finding. No spending, contact details or linked disclosures collected."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "tas_dtf_deputy_economic_financial",
+      "title": "Deputy Secretary, Economic and Financial Policy",
+      "body": "Department of Treasury and Finance",
+      "jurisdiction": "TAS",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-south-tas-chart-pdf"
+      ],
+      "locator": "Page 1, dark-blue deputy box for Economic and Financial Policy.",
+      "limit": "Only published role existence and label are sampled. Organisational mapping is analytical, not a legal office identity, classification grade, holder, occupancy, capacity, authority or reporting-line finding. Chart dated 21 September 2026; not independently certified current after that date. Scope is joined to the job label from the same visually inspected box; personal and staffing annotations excluded.",
+      "source_pages": {
+        "b6-south-tas-chart-pdf": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "tas_dtf_deputy_corporate_governance",
+      "title": "Deputy Secretary, Corporate and Governance",
+      "body": "Department of Treasury and Finance",
+      "jurisdiction": "TAS",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-south-tas-chart-pdf"
+      ],
+      "locator": "Page 1, dark-blue deputy box for Corporate and Governance.",
+      "limit": "Only published role existence and label are sampled. Organisational mapping is analytical, not a legal office identity, classification grade, holder, occupancy, capacity, authority or reporting-line finding. Chart dated 21 September 2026; not independently certified current after that date. Scope is joined to the job label from the same visually inspected box; personal and staffing annotations excluded.",
+      "source_pages": {
+        "b6-south-tas-chart-pdf": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "tas_dtf_deputy_budget_finance",
+      "title": "Deputy Secretary, Budget and Finance",
+      "body": "Department of Treasury and Finance",
+      "jurisdiction": "TAS",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-south-tas-chart-pdf"
+      ],
+      "locator": "Page 1, dark-blue deputy box for Budget and Finance.",
+      "limit": "Only published role existence and label are sampled. Organisational mapping is analytical, not a legal office identity, classification grade, holder, occupancy, capacity, authority or reporting-line finding. Chart dated 21 September 2026; not independently certified current after that date. Scope is joined to the job label from the same visually inspected box; personal and staffing annotations excluded.",
+      "source_pages": {
+        "b6-south-tas-chart-pdf": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "tas_dtf_deputy_revenue_regulatory",
+      "title": "Deputy Secretary, Revenue and Regulatory Services",
+      "body": "Department of Treasury and Finance",
+      "jurisdiction": "TAS",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-south-tas-chart-pdf"
+      ],
+      "locator": "Page 1, rightmost dark-blue deputy box for Revenue and Regulatory Services.",
+      "limit": "Only published role existence and label are sampled. Organisational mapping is analytical, not a legal office identity, classification grade, holder, occupancy, capacity, authority or reporting-line finding. Chart dated 21 September 2026; not independently certified current after that date. Scope is joined to the job label from the same visually inspected box; personal and staffing annotations excluded.",
+      "source_pages": {
+        "b6-south-tas-chart-pdf": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "tas_dtf_executive_marinus_transition",
+      "title": "Executive Director, Marinus Transition and Strategic Advisory",
+      "body": "Department of Treasury and Finance",
+      "jurisdiction": "TAS",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-south-tas-chart-pdf"
+      ],
+      "locator": "Page 1, leftmost dark-blue Executive Director box.",
+      "limit": "Only published role existence and label are sampled. Organisational mapping is analytical, not a legal office identity, classification grade, holder, occupancy, capacity, authority or reporting-line finding. Chart dated 21 September 2026; not independently certified current after that date. Scope is joined to the job label from the same visually inspected box; personal and staffing annotations excluded.",
+      "source_pages": {
+        "b6-south-tas-chart-pdf": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "tas_dtf_director_budget_management",
+      "title": "Director, Budget Management",
+      "body": "Department of Treasury and Finance",
+      "jurisdiction": "TAS",
+      "family_key": "administration",
+      "role_type_ids": [
+        "branch_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-south-tas-chart-pdf"
+      ],
+      "locator": "Page 1, first white box in the Budget and Finance column.",
+      "limit": "Only published role existence and label are sampled. Organisational mapping is analytical, not a legal office identity, classification grade, holder, occupancy, capacity, authority or reporting-line finding. Chart dated 21 September 2026; not independently certified current after that date. Scope is joined to the job label from the same visually inspected box; personal and staffing annotations excluded.",
+      "source_pages": {
+        "b6-south-tas-chart-pdf": [
+          1
+        ]
+      }
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "institution_key": "tas_treasury_finance",
+      "label": "Department of Treasury and Finance",
+      "jurisdiction": "TAS",
+      "status": "sampled",
+      "source_ids": [
+        "b6-south-tas-chart-landing",
+        "b6-south-tas-chart-pdf"
+      ],
+      "seed_keys": [
+        "tas_dtf_deputy_economic_financial",
+        "tas_dtf_deputy_corporate_governance",
+        "tas_dtf_deputy_budget_finance",
+        "tas_dtf_deputy_revenue_regulatory",
+        "tas_dtf_executive_marinus_transition",
+        "tas_dtf_director_budget_management"
+      ],
+      "gaps": [
+        "Six selected new roles plus inherited Secretary reconciliation; most branch director roles remain unenumerated.",
+        "Property shows plural acting-director wording; no seat count or office split is inferred, and no Property record is added.",
+        "Associated commission labels at the chart foot are institutional context, not automatically office pools.",
+        "The chart provides a dated snapshot only; no post-21-September-2026 continuity, current occupancy or completeness finding."
+      ],
+      "selection_basis": "Chart-based deepening and prior-label reconciliation"
+    },
+    {
+      "institution_key": "sa_premier_cabinet",
+      "label": "Department of the Premier and Cabinet",
+      "jurisdiction": "SA",
+      "status": "deferred",
+      "source_ids": [
+        "b6-south-sa-dpc-landing",
+        "b6-south-sa-dpc-pdf",
+        "b6-south-sa-dpc-head-html"
+      ],
+      "seed_keys": [],
+      "gaps": [
+        "Chief Executive label is corroborated by official HTML, but PDF chart deepening is deferred after local download failures and lack of a viewable screenshot.",
+        "Scoped deputy wording and the inherited policy Executive Director label require visual reconciliation before new records or renaming.",
+        "Inherited June 2025 records are preserved without deletion, replacement, currentness certification or vacancy inference.",
+        "No office was created solely from branch labels, attached-office labels or extracted PDF layout."
+      ],
+      "selection_basis": "Chart-based deepening and prior-label reconciliation"
+    },
+    {
+      "institution_key": "sa_treasury_finance",
+      "label": "Department of Treasury and Finance",
+      "jurisdiction": "SA",
+      "status": "deferred",
+      "source_ids": [
+        "b6-south-sa-dtf-landing",
+        "b6-south-sa-dtf-pdf",
+        "b6-south-sa-dtf-head-html"
+      ],
+      "seed_keys": [],
+      "gaps": [
+        "Under Treasurer label is corroborated by official HTML, but PDF chart deepening is deferred after local download failures and screenshot cache miss.",
+        "Inherited combined Deputy Under Treasurer/COO description may need reconciliation with separate-looking extracted wording; no split is asserted or duplicate components added.",
+        "Inherited Accounting and Financial Services and Budget and Performance descriptions await visually verified chart matching.",
+        "The inherited annual-report snapshot remains historical evidence; inability to inspect the current chart is not abolition or vacancy evidence."
+      ],
+      "selection_basis": "Chart-based deepening and prior-label reconciliation"
+    }
+  ],
+  "observations": [
+    {
+      "key": "b6_sa_dpc_chief",
+      "position_id": "gpo-0242",
+      "source_ids": [
+        "b6-south-sa-dpc-head-html"
+      ],
+      "locator": "Page title Our Chief Executive and departmental leadership description.",
+      "observed_title": "Chief Executive",
+      "outcome": "corroborated_label",
+      "notes": "Official HTML corroborates the inherited role label only. The new chart remains visually unverified; no holder or current-occupancy claim. This re-reads the same URL cited by the parent; it is a same-route label recheck, not independent-source corroboration.",
+      "source_pages": {}
+    },
+    {
+      "key": "b6_sa_dpc_deputy",
+      "position_id": "gpo-0243",
+      "source_ids": [
+        "b6-south-sa-dpc-landing",
+        "b6-south-sa-dpc-pdf"
+      ],
+      "locator": "Linked organisational chart; PDF visual inspection unavailable.",
+      "observed_title": null,
+      "outcome": "unresolved",
+      "notes": "The linked chart's extracted text suggests scoped deputy descriptions, but their relation to the inherited unscoped Deputy Chief Executive is unresolved. No new deputy record is created from unverified extraction. Download failure is not evidence of a vacancy or absent office.",
+      "source_pages": {}
+    },
+    {
+      "key": "b6_sa_dpc_coo",
+      "position_id": "gpo-0244",
+      "source_ids": [
+        "b6-south-sa-dpc-landing",
+        "b6-south-sa-dpc-pdf"
+      ],
+      "locator": "Linked organisational chart; PDF visual inspection unavailable.",
+      "observed_title": null,
+      "outcome": "unresolved",
+      "notes": "The linked chart's extracted text includes a COO label, but no visual chart receipt was completed. The inherited dated description remains unchanged, with no fresh chart corroboration asserted. Download failure is not evidence of a vacancy or absent office.",
+      "source_pages": {}
+    },
+    {
+      "key": "b6_sa_dpc_economic",
+      "position_id": "gpo-0245",
+      "source_ids": [
+        "b6-south-sa-dpc-landing",
+        "b6-south-sa-dpc-pdf"
+      ],
+      "locator": "Linked organisational chart; PDF visual inspection unavailable.",
+      "observed_title": null,
+      "outcome": "unresolved",
+      "notes": "The linked chart's extracted text includes similar policy-unit wording, but this does not verify a matching Executive Director role box. No renamed, successor or abolished position is inferred. Download failure is not evidence of a vacancy or absent office.",
+      "source_pages": {}
+    },
+    {
+      "key": "b6_sa_dtf_under_treasurer",
+      "position_id": "gpo-0246",
+      "source_ids": [
+        "b6-south-sa-dtf-head-html"
+      ],
+      "locator": "Page title Under Treasurer and opening role-labelled disclosure sentence.",
+      "observed_title": "Under Treasurer",
+      "outcome": "corroborated_label",
+      "notes": "Official HTML corroborates the inherited role label only; the disclosure page is not a current chart or office-holder record.",
+      "source_pages": {}
+    },
+    {
+      "key": "b6_sa_dtf_combined_deputy_coo",
+      "position_id": "gpo-0247",
+      "source_ids": [
+        "b6-south-sa-dtf-landing",
+        "b6-south-sa-dtf-pdf"
+      ],
+      "locator": "Linked organisational structure; PDF visual inspection unavailable.",
+      "observed_title": null,
+      "outcome": "unresolved",
+      "notes": "Extracted chart text shows separate deputy and COO wording, but chart layout and continuity with the inherited combined description are not visually verified. Neither component is added as a new position. No absence, abolition, legal split or vacancy is inferred.",
+      "source_pages": {}
+    },
+    {
+      "key": "b6_sa_dtf_accounting",
+      "position_id": "gpo-0248",
+      "source_ids": [
+        "b6-south-sa-dtf-landing",
+        "b6-south-sa-dtf-pdf"
+      ],
+      "locator": "Linked organisational structure; PDF visual inspection unavailable.",
+      "observed_title": null,
+      "outcome": "unresolved",
+      "notes": "Extracted chart text suggests Accounting & Financial Services and Director, but the box association has not been visually verified. The inherited record remains unchanged. No absence, abolition, legal split or vacancy is inferred.",
+      "source_pages": {}
+    },
+    {
+      "key": "b6_sa_dtf_budget",
+      "position_id": "gpo-0249",
+      "source_ids": [
+        "b6-south-sa-dtf-landing",
+        "b6-south-sa-dtf-pdf"
+      ],
+      "locator": "Linked organisational structure; PDF visual inspection unavailable.",
+      "observed_title": null,
+      "outcome": "unresolved",
+      "notes": "Extracted chart text suggests Budget & Performance and Executive Director, but the box association has not been visually verified. The inherited record remains unchanged. No absence, abolition, legal split or vacancy is inferred.",
+      "source_pages": {}
+    },
+    {
+      "key": "b6_tas_dtf_secretary",
+      "position_id": "gpo-0254",
+      "source_ids": [
+        "b6-south-tas-chart-pdf"
+      ],
+      "locator": "Page 1, top central dark-blue box.",
+      "observed_title": "Secretary",
+      "outcome": "corroborated_label",
+      "notes": "The dated chart visibly labels the Secretary box, corroborating the inherited label. No occupancy, tenure or legal continuity claim; parent record is preserved unchanged.",
+      "source_pages": {
+        "b6-south-tas-chart-pdf": [
+          1
+        ]
+      }
+    }
+  ],
+  "document_inspections": [
+    {
+      "source_id": "b6-south-tas-chart-pdf",
+      "format": "pdf",
+      "page_count": 1,
+      "inspected_pages": [
+        1
+      ],
+      "document_date": "2026-09-21",
+      "date_basis": "Printed title: As at 21 September 2026; agrees with the official landing-link label. PDF metadata dates were not used.",
+      "sha256": "0bcae4c568f2f9ba02e878237f850fc6ce2f16a8fce40a416857e88725c14346",
+      "visual_method": "poppler_png",
+      "visual_checked": true,
+      "landing_source_id": "b6-south-tas-chart-landing",
+      "notes": "Complete page rendered at 140 dpi with pdftoppm and inspected via view_image. Raw PDF and rendered image stay in temporary storage, not the vault; research JSON retains no names, contacts or staffing annotations."
+    }
+  ]
+}

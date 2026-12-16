@@ -1,0 +1,803 @@
+{
+  "sample_id": "state-territory-integrity-electoral-batch-07",
+  "observed_on": "2026-10-05",
+  "universe_status": "bounded_category_selection_not_exhaustive",
+  "selection_rule": "Four analyst-selected category routes in each of eight states and territories. The 32 category rows are not an independent or exhaustive count of institutions. A deferred NT ombudsman row records a shared-office transition requiring reconciliation, not absence of the function.",
+  "jurisdiction_ids": [
+    "NSW",
+    "VIC",
+    "QLD",
+    "WA",
+    "SA",
+    "TAS",
+    "ACT",
+    "NT"
+  ],
+  "categories": [
+    "audit",
+    "ombudsman",
+    "electoral",
+    "anti_corruption"
+  ],
+  "national_completion_percentage": null,
+  "jurisdiction_completeness": "unknown",
+  "rows": [
+    {
+      "row_id": "igs-0001",
+      "institution_key": "nsw_audit",
+      "label": "Audit Office of New South Wales",
+      "jurisdiction_id": "NSW",
+      "category": "audit",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-nsw-audit-role-attempt",
+        "b7-east-nsw-audit-people-attempt",
+        "b7-east-nsw-audit-about-attempt",
+        "b7-east-nsw-audit-announcement",
+        "b7-east-nsw-integrity-context"
+      ],
+      "context_ids": [
+        "gpb-0129"
+      ],
+      "position_ids": [
+        "gpo-0277"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Audit Office role and people routes were access-blocked; the sampled head relies on a dated official announcement, not refreshed agency role content.",
+        "Deputies, assistant audit offices and other posts remain unenumerated."
+      ]
+    },
+    {
+      "row_id": "igs-0002",
+      "institution_key": "nsw_ombudsman",
+      "label": "NSW Ombudsman's Office",
+      "jurisdiction_id": "NSW",
+      "category": "ombudsman",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-nsw-ombudsman-about"
+      ],
+      "context_ids": [
+        "gpb-0130"
+      ],
+      "position_ids": [
+        "gpo-0278"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Head-only sample; deputy and specialist ombudsman offices have not been enumerated."
+      ]
+    },
+    {
+      "row_id": "igs-0003",
+      "institution_key": "nsw_electoral",
+      "label": "NSW Electoral Commission",
+      "jurisdiction_id": "NSW",
+      "category": "electoral",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-nsw-electoral-about",
+        "b7-east-nsw-electoral-structure"
+      ],
+      "context_ids": [
+        "gpb-0131"
+      ],
+      "position_ids": [
+        "gpo-0279"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Other statutory commission-member seats, deputy posts and administrative executives remain outside this sample.",
+        "Staff-agency versus statutory-body identity needs dedicated entity-resolution work before relationship modelling."
+      ]
+    },
+    {
+      "row_id": "igs-0004",
+      "institution_key": "nsw_anti_corruption",
+      "label": "Independent Commission Against Corruption (NSW)",
+      "jurisdiction_id": "NSW",
+      "category": "anti_corruption",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-nsw-icac-structure-attempt",
+        "b7-east-nsw-icac-history"
+      ],
+      "context_ids": [
+        "gpb-0132"
+      ],
+      "position_ids": [
+        "gpo-0280"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Other commissioner memberships and any deputy arrangements are not enumerated; plural commissioner descriptions do not create singleton seats.",
+        "History-page evidence should eventually be corroborated against an accessible dedicated structure source."
+      ]
+    },
+    {
+      "row_id": "igs-0005",
+      "institution_key": "vic_audit",
+      "label": "Victorian Auditor-General's Office",
+      "jurisdiction_id": "VIC",
+      "category": "audit",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-vic-audit-about-attempt",
+        "b7-east-vic-audit-home",
+        "b7-east-vic-audit-role",
+        "b7-east-vic-audit-people"
+      ],
+      "context_ids": [
+        "gpb-0133"
+      ],
+      "position_ids": [
+        "gpo-0281",
+        "gpo-0282"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Assistant auditors-general and other posts are outside this two-office sample.",
+        "The deputy's statutory status and exact legal basis have not been determined."
+      ]
+    },
+    {
+      "row_id": "igs-0006",
+      "institution_key": "vic_ombudsman",
+      "label": "Victorian Ombudsman",
+      "jurisdiction_id": "VIC",
+      "category": "ombudsman",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-vic-ombudsman-about"
+      ],
+      "context_ids": [
+        "gpb-0134"
+      ],
+      "position_ids": [
+        "gpo-0283"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Head-only sample; deputies, specialist posts and shared capacities have not been enumerated."
+      ]
+    },
+    {
+      "row_id": "igs-0007",
+      "institution_key": "vic_electoral",
+      "label": "Victorian Electoral Commission",
+      "jurisdiction_id": "VIC",
+      "category": "electoral",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-vic-electoral-people-attempt",
+        "b7-east-vic-electoral-about"
+      ],
+      "context_ids": [
+        "gpb-0135"
+      ],
+      "position_ids": [
+        "gpo-0284"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Deputy electoral offices and Electoral Boundaries Commission arrangements are not enumerated or conflated with this institution."
+      ]
+    },
+    {
+      "row_id": "igs-0008",
+      "institution_key": "vic_anti_corruption",
+      "label": "Independent Broad-based Anti-corruption Commission",
+      "jurisdiction_id": "VIC",
+      "category": "anti_corruption",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-vic-ibac-people-attempt",
+        "b7-east-vic-ibac-announcement"
+      ],
+      "context_ids": [
+        "gpb-0136"
+      ],
+      "position_ids": [
+        "gpo-0285"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Direct agency people page was unreadable, leaving a dated official announcement as bounded label evidence.",
+        "Deputy commissioner seats, ordinary members and administrative executives remain unenumerated."
+      ]
+    },
+    {
+      "row_id": "igs-0009",
+      "institution_key": "qld_audit",
+      "label": "Queensland Audit Office",
+      "jurisdiction_id": "QLD",
+      "category": "audit",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-qld-audit-about"
+      ],
+      "context_ids": [
+        "gpb-0137"
+      ],
+      "position_ids": [
+        "gpo-0286"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Head-only sample; deputy and assistant audit offices are not enumerated."
+      ]
+    },
+    {
+      "row_id": "igs-0010",
+      "institution_key": "qld_ombudsman",
+      "label": "Queensland Ombudsman's Office",
+      "jurisdiction_id": "QLD",
+      "category": "ombudsman",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-qld-ombudsman-profile-attempt",
+        "b7-east-qld-ombudsman-role-attempt",
+        "b7-east-qld-ombudsman-work-attempt",
+        "b7-east-qld-ombudsman-structure-attempt",
+        "b7-east-qld-ombudsman-role-landing-attempt",
+        "b7-east-qld-ombudsman-justice-attempt",
+        "b7-east-qld-ombudsman-parliament"
+      ],
+      "context_ids": [
+        "gpb-0138"
+      ],
+      "position_ids": [
+        "gpo-0287"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Multiple agency pages were unreadable; the sampled head uses substantive parliamentary HTML, not agency-profile verification.",
+        "Inspector of Detention Services relationship and any combined or shared-office arrangement remain unresolved here; no extra office or duplicate holder inferred.",
+        "Deputy and specialist offices remain unenumerated."
+      ]
+    },
+    {
+      "row_id": "igs-0011",
+      "institution_key": "qld_electoral",
+      "label": "Electoral Commission of Queensland",
+      "jurisdiction_id": "QLD",
+      "category": "electoral",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-qld-electoral-about",
+        "b7-east-qld-electoral-role"
+      ],
+      "context_ids": [
+        "gpb-0139"
+      ],
+      "position_ids": [
+        "gpo-0288"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Deputy posts, ordinary memberships and electoral-boundaries arrangements are not enumerated."
+      ]
+    },
+    {
+      "row_id": "igs-0012",
+      "institution_key": "qld_anti_corruption",
+      "label": "Crime and Corruption Commission (Queensland)",
+      "jurisdiction_id": "QLD",
+      "category": "anti_corruption",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-east-qld-ccc-about-attempt",
+        "b7-east-qld-ccc-commissioners"
+      ],
+      "context_ids": [
+        "gpb-0140"
+      ],
+      "position_ids": [
+        "gpo-0289"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Bounded head-only sample; the published Deputy Chairperson label and ordinary commissioner memberships are not instantiated.",
+        "Administrative CEO is distinct and outside this office-focused sample; other Queensland integrity bodies are not surveyed."
+      ]
+    },
+    {
+      "row_id": "igs-0013",
+      "institution_key": "wa_audit",
+      "label": "Office of the Auditor General",
+      "jurisdiction_id": "WA",
+      "category": "audit",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-wa-audit-role"
+      ],
+      "context_ids": [
+        "gpb-0141"
+      ],
+      "position_ids": [
+        "gpo-0290"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Head-office sample only; deputy, assistant and ordinary administrative jobs were not surveyed.",
+        "No complete public-audit establishment or statutory-identity finding."
+      ]
+    },
+    {
+      "row_id": "igs-0014",
+      "institution_key": "wa_ombudsman",
+      "label": "Ombudsman WA",
+      "jurisdiction_id": "WA",
+      "category": "ombudsman",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-wa-ombudsman-about"
+      ],
+      "context_ids": [
+        "gpb-0142"
+      ],
+      "position_ids": [
+        "gpo-0291",
+        "gpo-0292"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Assistant, branch and energy/water scheme roles remain outside this two-office sample.",
+        "Formal head-title alias is documented without creating another substantive office or importing functions."
+      ]
+    },
+    {
+      "row_id": "igs-0015",
+      "institution_key": "wa_electoral",
+      "label": "Western Australian Electoral Commission",
+      "jurisdiction_id": "WA",
+      "category": "electoral",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-wa-electoral-about",
+        "b7-south-wa-electoral-commissioner-route",
+        "b7-south-wa-electoral-head-route",
+        "b7-south-wa-electoral-announcement",
+        "b7-south-wa-electoral-september"
+      ],
+      "context_ids": [
+        "gpb-0143"
+      ],
+      "position_ids": [
+        "gpo-0293",
+        "gpo-0294"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Two direct leadership-route attempts were inaccessible; dated official HTML announcements supply labels instead.",
+        "Deputy evidence is from December 2025; no present establishment, vacancy or term conclusion.",
+        "Returning officers and election-specific appointment slots are outside scope."
+      ]
+    },
+    {
+      "row_id": "igs-0016",
+      "institution_key": "wa_anti_corruption",
+      "label": "Corruption and Crime Commission",
+      "jurisdiction_id": "WA",
+      "category": "anti_corruption",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-wa-ccc-leadership"
+      ],
+      "context_ids": [
+        "gpb-0144"
+      ],
+      "position_ids": [
+        "gpo-0295",
+        "gpo-0296"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Chief Executive and directors are administrative roles outside this office-only sample.",
+        "Acting Commissioner description is not a new substantive slot; current powers and appointment arrangements were not reviewed."
+      ]
+    },
+    {
+      "row_id": "igs-0017",
+      "institution_key": "sa_audit",
+      "label": "Audit Office of South Australia",
+      "jurisdiction_id": "SA",
+      "category": "audit",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-sa-audit-about"
+      ],
+      "context_ids": [
+        "gpb-0145"
+      ],
+      "position_ids": [
+        "gpo-0297",
+        "gpo-0298"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Assistant Auditor-General, COO and executive directors remain outside this bounded senior-office sample.",
+        "No current establishment count or legal office creation has been verified."
+      ]
+    },
+    {
+      "row_id": "igs-0018",
+      "institution_key": "sa_ombudsman",
+      "label": "Ombudsman SA",
+      "jurisdiction_id": "SA",
+      "category": "ombudsman",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-sa-ombudsman-meet"
+      ],
+      "context_ids": [
+        "gpb-0146"
+      ],
+      "position_ids": [
+        "gpo-0299",
+        "gpo-0300"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Two office labels only; broader staffing, inspector arrangements and linked policies are not enumerated.",
+        "Page footer date does not establish either office's commencement or occupancy."
+      ]
+    },
+    {
+      "row_id": "igs-0019",
+      "institution_key": "sa_electoral",
+      "label": "Electoral Commission of South Australia",
+      "jurisdiction_id": "SA",
+      "category": "electoral",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-sa-electoral-about"
+      ],
+      "context_ids": [
+        "gpb-0147"
+      ],
+      "position_ids": [
+        "gpo-0301"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Deputy Electoral Commissioner appears in a dated commencement sentence but is not added in this bounded head-office sample.",
+        "The same page associates deputy wording with an acting head; no legal merger, continuity, split, appointment or vacancy is inferred.",
+        "Search also surfaced a test-only ECSA subdomain; only the live main domain was used as evidence. Organisational image not inspected."
+      ]
+    },
+    {
+      "row_id": "igs-0020",
+      "institution_key": "sa_anti_corruption",
+      "label": "Independent Commission Against Corruption SA",
+      "jurisdiction_id": "SA",
+      "category": "anti_corruption",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-sa-icac-head-route",
+        "b7-south-sa-icac-about"
+      ],
+      "context_ids": [
+        "gpb-0148"
+      ],
+      "position_ids": [
+        "gpo-0302",
+        "gpo-0303"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Initial direct commissioner route was inaccessible; the official about-us page supplied both labels.",
+        "Administrative directors, the Office for Public Integrity and inspector offices are separate unresolved population areas, not merged here."
+      ]
+    },
+    {
+      "row_id": "igs-0021",
+      "institution_key": "tas_audit",
+      "label": "Tasmanian Audit Office (Audit Tasmania)",
+      "jurisdiction_id": "TAS",
+      "category": "audit",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-tas-audit-role"
+      ],
+      "context_ids": [
+        "gpb-0149"
+      ],
+      "position_ids": [
+        "gpo-0304",
+        "gpo-0305"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "No complete audit-office roster; lower organisational jobs and external auditors are outside scope.",
+        "Biographical appointment dates are not office valid-from dates; legal office powers remain unassessed."
+      ]
+    },
+    {
+      "row_id": "igs-0022",
+      "institution_key": "tas_ombudsman",
+      "label": "Ombudsman Tasmania",
+      "jurisdiction_id": "TAS",
+      "category": "ombudsman",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-tas-ombudsman-home",
+        "b7-south-tas-ombudsman-about"
+      ],
+      "context_ids": [
+        "gpb-0150"
+      ],
+      "position_ids": [
+        "gpo-0306"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Published shared-holder/functions descriptions require later office-level separation research; no legal unity or separate capacity counts inferred.",
+        "No deputy is inferred from historical biographies. The displayed page date is December 2025 and site migration is announced for October 2026."
+      ]
+    },
+    {
+      "row_id": "igs-0023",
+      "institution_key": "tas_electoral",
+      "label": "Tasmanian Electoral Commission",
+      "jurisdiction_id": "TAS",
+      "category": "electoral",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-tas-electoral-about-route",
+        "b7-south-tas-electoral-home",
+        "b7-south-tas-electoral-about"
+      ],
+      "context_ids": [
+        "gpb-0151"
+      ],
+      "position_ids": [
+        "gpo-0307"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Commission Chair and other member labels are visible but excluded from this head-office-only sample.",
+        "Short about route failed; the official legacy-shaped HTML URL was readable. Appointment dates and comprehensive current membership are not assessed."
+      ]
+    },
+    {
+      "row_id": "igs-0024",
+      "institution_key": "tas_anti_corruption",
+      "label": "Integrity Commission",
+      "jurisdiction_id": "TAS",
+      "category": "anti_corruption",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-south-tas-integrity-people"
+      ],
+      "context_ids": [
+        "gpb-0152"
+      ],
+      "position_ids": [
+        "gpo-0308"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Chief Executive Officer and appointed board members are distinct visible categories and are not populated as senior integrity offices here.",
+        "Page last updated 30 January 2026; no complete October roster or current office-holder claim. Deputies are not inferred."
+      ]
+    },
+    {
+      "row_id": "igs-0025",
+      "institution_key": "act_audit",
+      "label": "ACT Audit Office",
+      "jurisdiction_id": "ACT",
+      "category": "audit",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-territories-act-audit"
+      ],
+      "context_ids": [
+        "gpb-0153"
+      ],
+      "position_ids": [
+        "gpo-0309"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Auditor-General only. Assistant audit leadership, external audit and support positions remain unenumerated.",
+        "No independence, appointment or control edges imported from the institutional description."
+      ]
+    },
+    {
+      "row_id": "igs-0026",
+      "institution_key": "act_ombudsman",
+      "label": "ACT Ombudsman",
+      "jurisdiction_id": "ACT",
+      "category": "ombudsman",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-territories-act-ombudsman"
+      ],
+      "context_ids": [
+        "gpb-0154"
+      ],
+      "position_ids": [
+        "gpo-0310"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Shared Commonwealth/ACT arrangement requires separate future legal and organisational identity treatment; this is not a standalone-agency or extra-person assertion.",
+        "Inspector and other concurrent functions, deputy roles and staff remain unenumerated."
+      ]
+    },
+    {
+      "row_id": "igs-0027",
+      "institution_key": "act_electoral",
+      "label": "ACT Electoral Commission",
+      "jurisdiction_id": "ACT",
+      "category": "electoral",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-territories-act-electoral"
+      ],
+      "context_ids": [
+        "gpb-0155"
+      ],
+      "position_ids": [
+        "gpo-0311"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Chairperson, other member, Deputy Electoral Commissioner staff role and operational positions remain outside this bounded senior-office sample.",
+        "Commissioner is recorded once; no duplicate CEO or head-of-service seat inferred."
+      ]
+    },
+    {
+      "row_id": "igs-0028",
+      "institution_key": "act_anti_corruption",
+      "label": "ACT Integrity Commission",
+      "jurisdiction_id": "ACT",
+      "category": "anti_corruption",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-territories-act-integrity"
+      ],
+      "context_ids": [
+        "gpb-0156"
+      ],
+      "position_ids": [
+        "gpo-0312"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Integrity Commissioner only; administrative CEO, statutory inspector and other integrity roles remain outside the sample.",
+        "Exact powers and institutional independence are not inferred from the template."
+      ]
+    },
+    {
+      "row_id": "igs-0029",
+      "institution_key": "nt_audit",
+      "label": "Northern Territory Auditor-General's Office",
+      "jurisdiction_id": "NT",
+      "category": "audit",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-territories-nt-audit-about",
+        "b7-territories-nt-audit-role"
+      ],
+      "context_ids": [
+        "gpb-0157"
+      ],
+      "position_ids": [
+        "gpo-0313"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Auditor-General only; outsourcing arrangements do not automatically create government office records.",
+        "Deputy, assistant and support positions remain unenumerated."
+      ]
+    },
+    {
+      "row_id": "igs-0030",
+      "institution_key": "nt_ombudsman",
+      "label": "Office of the Ombudsman Northern Territory",
+      "jurisdiction_id": "NT",
+      "category": "ombudsman",
+      "disposition": "deferred",
+      "source_ids": [
+        "b7-territories-nt-ombudsman-people",
+        "b7-territories-nt-iec-about",
+        "b7-territories-nt-iec-commissioner",
+        "b7-territories-nt-information-transition"
+      ],
+      "context_ids": [],
+      "position_ids": [],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Legacy Ombudsman/Deputy labels coexist with official combined Integrity and Ethics Commissioner descriptions. Separate position identities are deferred pending transition research.",
+        "The combined Commissioner is sampled once under nt_anti_corruption. This deferred category is not evidence of an absent ombudsman function or abolition of a legal office.",
+        "No context or position records are minted for this unresolved standalone-office interpretation."
+      ]
+    },
+    {
+      "row_id": "igs-0031",
+      "institution_key": "nt_electoral",
+      "label": "Northern Territory Electoral Commission",
+      "jurisdiction_id": "NT",
+      "category": "electoral",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-territories-nt-electoral-about",
+        "b7-territories-nt-electoral-role"
+      ],
+      "context_ids": [
+        "gpb-0158"
+      ],
+      "position_ids": [
+        "gpo-0314"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Older staffing HTML establishes a role label but not a complete current roster; source date is explicit.",
+        "Deputy and support roles, temporary election staff, returning officers and linked PDF chart remain unenumerated."
+      ]
+    },
+    {
+      "row_id": "igs-0032",
+      "institution_key": "nt_anti_corruption",
+      "label": "Office of the Integrity and Ethics Commissioner",
+      "jurisdiction_id": "NT",
+      "category": "anti_corruption",
+      "disposition": "sampled",
+      "source_ids": [
+        "b7-territories-nt-icac-role",
+        "b7-territories-nt-iec-about",
+        "b7-territories-nt-iec-commissioner",
+        "b7-territories-nt-information-transition",
+        "b7-territories-nt-iec-ceo-route"
+      ],
+      "context_ids": [
+        "gpb-0159"
+      ],
+      "position_ids": [
+        "gpo-0315"
+      ],
+      "canonical_entity_id": null,
+      "link_basis": "Provisional navigation from a selected category to office descriptions; not canonical entity equivalence, separate legal identity, control or a complete establishment.",
+      "gaps": [
+        "Old ICAC branding is not proof of a separate continuing ICAC office. New combined role is described once; legal continuity and function-specific identities remain unresolved.",
+        "Office of the Integrity and Ethics Commissioner context is supported by the readable About page, not the unavailable CEO page.",
+        "Administrative CEO, Integrity and Ethics Oversight Inspector and separate function-specific titles remain unenumerated; no four-to-one legal merge is asserted."
+      ]
+    }
+  ]
+}
+

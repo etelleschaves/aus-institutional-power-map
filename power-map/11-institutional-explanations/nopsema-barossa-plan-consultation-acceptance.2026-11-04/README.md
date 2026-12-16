@@ -1,0 +1,13 @@
+# NOPSEMA: Barossa plan acceptance, consultation and reported activity
+
+This original-agenda §3 study, with §11/§18/§25 cross-references, reads selected [original reasons](https://docs.nopsema.gov.au/A1048236), the [activity portal](https://info.nopsema.gov.au/activities/458/show_public) and a [dated 2022 agency announcement](https://www.nopsema.gov.au/blogs/nopsema-publishes-statement-reasons-barossa-development-drilling). Nine qualified [findings](findings.json) and [decisions](decisions.json) were accepted by the assistant under mode 2, without individual user or independent review.
+
+The reasons identify Santos NA Barossa Pty Ltd (ACN 109 974 932), revision 6 of BAD-200-0003, acceptance on 15 December 2023 and reasons dated 4 January 2024. They describe the decision-maker as a CEO delegate. That description does not verify the original delegation instrument. The download identifier A1048236 differs from the printed document number A1036721; plan, decision, reasons and portal identifiers remain distinct.
+
+The reasons recount the earlier acceptance and judicial set-aside, then a renewed assessment. They explain consultation and separate project-level authorisation from activity-specific and other operational plans. These are decision-maker findings and legal descriptions, not independently checked historical legislation, participant consent or a full implementation audit. The portal dates are titleholder-notified; they do not prove completion, production or compliance. Forecast targets and reporting commitments remain separate from outcomes.
+
+[Sources](sources.json), [nine anchors](anchors.json), [search log](search-log.json) and [process](process.json) preserve two queries and six preflighted operations across three readable primary targets. Selected text only: no complete 63-page, visual, original-plan, private-appendix or signature review; no bytes/hash/archive/download/extraction. No failed request or new stop.
+
+[Verification](verification.json) checks 3,156 scoped protected files and all 666 handover 97 links, reproducing the safe predecessor receipt without excluded RSL artifact/validator access. All 11 holds, seven NSW gates, 77 stops, two aliases, ABCB domain and prior gaps remain. Canonical/catalogue/schema/queue/hold records are unchanged. No policy adoption, external action or pending action. Scoped integrity is not whole-workspace/live-database assurance.
+
+[Next step](next-step.json): integrate and stop. Independent historical authority/delegation-framework verification may be useful in a later bounded turn. No crucial user decision or major project blocker arose.

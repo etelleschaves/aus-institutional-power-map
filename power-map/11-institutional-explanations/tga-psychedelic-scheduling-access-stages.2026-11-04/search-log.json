@@ -1,0 +1,101 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:tga.gov.au \"3 February 2023\" \"psilocybin\" \"final decision\"",
+    "site:tga.gov.au \"MDMA\" \"psilocybin\" \"registered\" \"Authorised Prescriber\" \"2023\"",
+    "site:tga.gov.au/sites/default/files \"Final decisions\" \"psilocybine\" \"3 February 2023\""
+  ],
+  "query_calls": 2,
+  "unique_primary_targets": 4,
+  "readable_primary_publications": 4,
+  "guarded_source_operations": 5,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "selected_PDF_text_pages_one_based": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "browser_notes": {
+    "created_tab": "24",
+    "purpose": "Read-only AX observation of exact original2023PDF href on successful public notice",
+    "pdf_link_AX_index": 73,
+    "closed": true,
+    "empty_task_tab_inventory_verified": true,
+    "private_AP_or_patient_records_accessed": false,
+    "underlying_API_download_or_screenshot_used": false
+  },
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/dixon-cslr-historical-legislation-access-limits.2026-11-04/next-step.json",
+      "sha256": "1f89a6ae1d0bac74a29c3de3490b7395d9be2b3ccfcba8043b8237265bdcf6ae"
+    },
+    "stops_checked": 93,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.tga.gov.au/resources/publication/scheduling-decisions-final/notice-final-decision-amend-or-not-amend-current-poisons-standard-june-2022-acms-38-psilocybine-and-mdma",
+        "operation": "open_public_TGA_notice_or_dated_explanation",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      },
+      {
+        "url": "https://www.tga.gov.au/resources/publication/scheduling-decisions-final/notice-final-decision-amend-or-not-amend-current-poisons-standard-june-2022-acms-38-psilocybine-and-mdma/re-scheduling-psilocybin-and-mdma-poisons-standard-questions-and-answers",
+        "operation": "open_public_TGA_notice_or_dated_explanation",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      },
+      {
+        "url": "https://www.tga.gov.au/resources/publication/scheduling-decisions-final/notice-final-decision-amend-or-not-amend-current-poisons-standard-june-2022-acms-38-psilocybine-and-mdma",
+        "operation": "public_notice_browser_read_only_PDF_href_discovery",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "public_AX_link_discovery_tab24_closed"
+      },
+      {
+        "url": "https://www.tga.gov.au/sites/default/files/2023-02/notice-of-final-decision-to-amend-or-not-amend-the-current-poisons-standard-june-2022-acms-38-psilocybine-and-mdma.pdf",
+        "operation": "open_observed_original_final_notice_PDF",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_PDF_text_11pages"
+      },
+      {
+        "url": "https://www.tga.gov.au/news/news-articles/update-mdma-and-psilocybin-access-and-safeguards-1-july-2023",
+        "operation": "open_distinct_July2023_implementation_update",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Three queries in two calls; four publications and five preflighted operations. Notice and dated Q&A read; successful notice opened temporarily via public browser AX to observe exact PDF link; original 11-page PDF read as text; distinct 3 July update read. Tab 24 closed and empty inventory verified. No browser PDF download, source bytes or screenshot; no failure or alternate recovery.",
+  "not_opened": [
+    "Search-only2021finalnotice differsfrom2023round and was not opened/usedas2023decision. Search-only2026guidance/consultationchanges notretroactivelyapplied.",
+    "No originalACMSadvice/vote, individualHREC/APapproval, privatepatient/prescriberportal, importpermit/stateinstrument, consolidatedPoisonsStandard or historicalAct/Regulations opened.",
+    "No scientificstudy, clinician/providerwebsite, currentARTGsearch, reimbursementsource, privatehealthrecord, adverseeventreport, contact/subscription/upload/API/export. All93stops/twoaliases/ABCBrestriction untouched; excludedRSLartifact/validator unused."
+  ],
+  "result": "Nine qualified findings from one regulator\u2019s decision/explanatory records. Narrow decision/gate evidence is verified within the text scope. Original-law/delegation, current status, actual treatment/outcome and interim-date-conflict gaps remain. No failures or new stops."
+}

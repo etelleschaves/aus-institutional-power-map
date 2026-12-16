@@ -1,0 +1,15 @@
+# Wing/ACT historical aviation law: verified edition boundary, unread provisions
+
+This bounded follow-up read the [Civil Aviation Act series history](https://www.legislation.gov.au/Series/C2004A03656) and [CASR series history](https://www.legislation.gov.au/Series/F1998B00220). Six qualified [findings](findings.json) and [decisions](decisions.json) were accepted by the assistant under mode2, without individual user or independent review. Historical verification is partial: no statutory body was read.
+
+Primary Act metadata lists C61/C2016C01097 for17November2016-6November2019 and C62/C2019C00320 for7November2019-17December2020. The earlier Wing permission/report dates fit C61's interval. The predecessor Government response is verified only as November2019, which spans the6/7November boundary; no exact-day/version assignment is inferred from its filename. The history names Civil Aviation Amendment Act2019 No99, Schedule1 item1, but its exact change was not read.
+
+The CASR metadata identifies the authorising Act and recent versions. Its April2019 edition was not established. Current/recent regulations, unofficial snippets or another operator's exemption are not substitutes for the correct historical text.
+
+One reader request each to the [C61 body](https://www.legislation.gov.au/C2016C01097), [CASR target-date body](https://www.legislation.gov.au/F1998B00220/2019-04-05/text) and [separate2019 amendment](https://www.legislation.gov.au/C2019A00099/asmade/text) returned unavailable through the tool. No substantive body or explicit HTTP/authentication status was returned. All three are stopped; no repeat, alternate format/path/host/browser/cache/archive/copy recovery. The stopped CASA EX40/19 exemption was never requested.
+
+[Sources](sources.json), [four anchors](anchors.json), [search log](search-log.json) and [process](process.json) record six queries in three calls and five preflighted operations across five targets. Exact historical functions, environmental considerations, exemption/condition/delegation provisions and transitional effects remain unverified. No original2019 terms, current permission, actual compliance, no-harm finding or outcomes were inferred. No source bytes/archive, visual review, private material or external action.
+
+[Verification](verification.json) checks3,310 scoped protected files, reproduces the safe predecessor receipt and checks all754 revision108 links, including its recorded draft-prose correction, without excluded RSL artifact/validator access. All11 holds, seven NSW gates,84 inherited stops, two aliases, ABCB restriction and prior gaps remain. Three new technical stops bring the total to87. No canonical, catalogue, schema, queue or hold change. Scoped integrity is not whole-workspace/live-database or substantive legal verification.
+
+[Next step](next-step.json): integrate and stop. Retain the legal-text gap pending a genuinely new permissible independent primary lead; otherwise select a distinct unblocked priority in a later task. No crucial user decision or pending action.

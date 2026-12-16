@@ -1,0 +1,152 @@
+{
+  "document_type": "joint_arrangement_descriptive_application_verification",
+  "verified_on": "2026-10-12",
+  "status": "passed_four_descriptive_acceptances_recorded",
+  "approval_actor": "user",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "descriptive_acceptances_applied": [
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "catalogue_admissions_applied": [],
+  "holds_released": [],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "validation": {
+    "exact_user_instruction_checked": true,
+    "exact_recommendation_scope_projections": 4,
+    "evidence_bindings_checked": 12,
+    "case_and_source_hash_pointers": "passed",
+    "frozen_study_and_prototype_statuses_preserved": true,
+    "empty_assignment_and_accepted_office_fields": "passed",
+    "null_dates_and_capacity": "passed",
+    "root_prototype_data_gate": "passed",
+    "root_query_questions_rerun": 6,
+    "query_holds_unchanged": true,
+    "errors": []
+  },
+  "full_prototype_gate": {
+    "actor": "assistant_audit_subagent",
+    "command": "power-map/system/.venv/bin/python -B power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/validate_sidecar.py",
+    "exit_code": 0,
+    "ok": true,
+    "errors": [],
+    "scope": "Includes frozen parent release chain.",
+    "full_unit_suite_rerun_this_application": false
+  },
+  "independent_review": {
+    "actor": "assistant_audit_subagent",
+    "human_review_claimed": false,
+    "status": "passed_no_issues",
+    "referenced_hashes_and_pointers_checked": 25,
+    "evidence_bindings_checked": 12,
+    "reviewed": [
+      "Approval quotation and attribution",
+      "Four exact Choice B acceptance scopes",
+      "Historical and observed source dates; C38 corroboration separate",
+      "JI3 depends on JI4 only at rule level",
+      "Eleven retained holds and unaccepted office candidates",
+      "Frozen query compatibility note",
+      "Preservation hash rows"
+    ]
+  },
+  "preservation": {
+    "prior_package_files": 521,
+    "receipts": 37,
+    "immutable_receipt_references": 484,
+    "canonical_files": 5,
+    "historical_mutable_navigation_exclusions": 1
+  },
+  "navigation_before": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "dd995cd2c93b6c898a38a04064666fdd8eeb8ee7196baadfa997b7bd4033b5d2",
+    "bytes": 19252
+  },
+  "navigation_after": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "a37810d2f5fbf348d9adcc46b8fc50b0b696aee112eb091eac78abb840ab3fe5",
+    "bytes": 19581
+  },
+  "artifact_checks": {
+    "files_hashed": 4,
+    "local_links_checked": 89,
+    "receipt_excluded_from_own_hashes": true,
+    "status": "passed"
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_schema_changed": false,
+    "canonical_changed": false,
+    "coverage_cells_changed": 0,
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "coverage_cells": 480,
+    "new_catalogue_position_ids": [],
+    "new_catalogue_body_ids": [],
+    "accepted_underlying_office_links": 0,
+    "actual_assignments_asserted": 0,
+    "government_membership_edges_added": 0,
+    "authority_edges_added": 0,
+    "identity_cases_decided": 0,
+    "aliases_approved": [],
+    "holders_included": false,
+    "role_validity_changed": false,
+    "numeric_capacity_changed": false,
+    "current_law_certified": false,
+    "prototype_modified": false,
+    "query_interface_modified": false,
+    "fresh_source_reads": 0,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "holds_released": [],
+    "office_reference_review_started": false
+  },
+  "limitations": [
+    "Descriptive acceptance only; no catalogue-admission hold is released.",
+    "Frozen prototype and explorer do not consume this new ledger.",
+    "The original case study's pending-review status remains historical.",
+    "Hash references attach the study observations without new retrieval or archival capture.",
+    "Nine-office reference review remains the recommended next task, not work performed or identity approval."
+  ],
+  "files": [
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/README.md",
+      "sha256": "f00d631300cfcb79cf88f4989376d4566a1c314f5f86e27b7d7afc5ecbb9f10e",
+      "bytes": 4188
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/approval.json",
+      "sha256": "23318fe12236cbf78eab94930024559878eb0e709d2a8739a69e4c29dd892864",
+      "bytes": 2447
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/preservation-baseline.json",
+      "sha256": "56295412826ab3cf1841dfadcebb123c1ca2050150a32a0dd50731a43cb29d80",
+      "bytes": 111619
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+      "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+      "bytes": 18225
+    }
+  ]
+}

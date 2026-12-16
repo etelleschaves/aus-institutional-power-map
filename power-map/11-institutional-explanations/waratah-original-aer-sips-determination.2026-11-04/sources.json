@@ -1,0 +1,45 @@
+{
+  "observed_at_utc": "2026-11-04T06:27:14.072547+00:00",
+  "sources": [
+    {
+      "id": "gazette",
+      "url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+      "title": "NSW Gazette 2022 No 473 target",
+      "substantive_content_read": false,
+      "status": "technical_reader_unavailable_no_HTTP_status_observed",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "landing",
+      "url": "https://www.aer.gov.au/documents/aer-final-determination-waratah-super-battery-sips-service-component-14-december-2022",
+      "title": "AER determination publication landing page",
+      "substantive_content_read": true,
+      "publication_date": "2022-12-14",
+      "status": "readable_HTML",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    },
+    {
+      "id": "determination",
+      "url": "https://www.aer.gov.au/system/files/Waratah%20Super%20Battery%20Determination%20%E2%80%93%20SIPS%20Service%20component%20%E2%80%93%20December%202022.pdf",
+      "title": "Original public redacted SIPS revenue determination, December 2022",
+      "substantive_content_read": true,
+      "status": "selected_PDF_text_readable",
+      "pdf_total_pages": 49,
+      "reference": "AER22005188",
+      "source_bytes_saved": false,
+      "source_sha256": null,
+      "governed_archive": false
+    }
+  ],
+  "limits": [
+    "Current access to an older publication; not historical retrieval or an archived/hashed source snapshot.",
+    "Landing and determination are one regulator publication chain, not independent corroboration. Selected text only, not a complete 49-page visual audit or Appendix C/D reconstruction.",
+    "Published redactions remain intact. No hidden, confidential or restricted content, redaction recovery, download or source-byte capture.",
+    "Original Gazette failed once. Equivalent encodings are stopped, including a copy-link spelling seen in a separate search result; no recovery via that copy or appendix.",
+    "Historical legal editions, original contracts, actual financing/disbursements, ownership/control, delegation, payment, dispatch/compliance and outcomes remain outside verification."
+  ]
+}

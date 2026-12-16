@@ -1,0 +1,28 @@
+{
+  "status": "technical_checks_pass",
+  "manifest_id": "man-8df9e805ba6759c88eba0bf05fdf35a4",
+  "manifest_sha256": "c16d4adada417d9008f667c6e3baecbd77f32196a8feec04624cd3ae7c54a281",
+  "reviewer_codename": "P",
+  "endpoint_policy_approved": true,
+  "named_exact_manifest_approved": true,
+  "application_ready": false,
+  "canonical_writes": 0,
+  "receipt_migration_pending": true,
+  "planned_inserts": {
+    "entities": 38,
+    "entity_aliases": 0,
+    "events": 36,
+    "event_participants": 72,
+    "relationships": 36,
+    "relationship_events": 36,
+    "record_evidence": 298,
+    "identity_resolutions": 41
+  },
+  "planned_review_resolutions": 113,
+  "held_review_items": 18,
+  "remaining_gates": [
+    "Separate exact-hash application confirmation",
+    "Fresh validation under transaction locks"
+  ],
+  "deployment_authorized": false
+}

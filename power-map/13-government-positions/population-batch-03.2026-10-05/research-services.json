@@ -1,0 +1,503 @@
+{
+  "sources": [
+    {
+      "id": "b3-services-structure",
+      "url": "https://www.servicesaustralia.gov.au/organisational-structure?context=22",
+      "title": "Organisational structure",
+      "publisher": "Services Australia",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Chief Executive Officer; top-level executive headings; Chief Financial Officer subsection",
+      "scope": "Selected executive position descriptions",
+      "limits": "Page describes structure as at 7 September 2026; updated 10 September 2026. Only role labels retained. No holders, reporting edges or uninspected PDF assertions. Lower-level roles remain unenumerated."
+    },
+    {
+      "id": "b3-services-abs",
+      "url": "https://www.abs.gov.au/about/our-organisation/organisation-chart-and-senior-executives",
+      "title": "Organisation Chart and Senior Executives",
+      "publisher": "Australian Bureau of Statistics",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "ABS Senior Executives; Australian Statistician and deputy group descriptions",
+      "scope": "Agency head and three group-scoped deputy roles",
+      "limits": "HTML structure dated 7 September 2026, published 8 September 2026. Additional functions attached to a person are not separately enumerated here. Linked chart not inspected."
+    },
+    {
+      "id": "b3-services-ato",
+      "url": "https://www.directory.gov.au/portfolios/treasury/australian-taxation-office/australian-taxation-office/ato-executive",
+      "title": "ATO Executive",
+      "publisher": "Australian Government Directory",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Key People role headings",
+      "scope": "Selected taxation leadership descriptions",
+      "limits": "Directory parent page displays 19 November 2021 update date despite later-looking entries; retained as published labels only, not a certified current structure. Unscoped Assistant Commissioner entry excluded. No contact details or people retained."
+    },
+    {
+      "id": "b3-services-ato-frontline",
+      "url": "https://www.directory.gov.au/portfolios/treasury/australian-taxation-office/australian-taxation-office/ato-executive/second-commissioner-frontline-operations",
+      "title": "Second Commissioner - Frontline Operations",
+      "publisher": "Australian Government Directory",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Page heading",
+      "scope": "Group-scoped deputy role label",
+      "limits": "Detail page displays 31 October 2024 update date. Does not establish current occupancy, office continuity, statutory establishment or delegations."
+    },
+    {
+      "id": "b3-services-ndia-board",
+      "url": "https://www.ndis.gov.au/about-us/about-ndia/ndia-board/board-national-disability-insurance-agency",
+      "title": "Board of the National Disability Insurance Agency",
+      "publisher": "National Disability Insurance Agency",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Board members of the NDIA",
+      "scope": "Board Chair and other published member roles",
+      "limits": "Page marked current as of 7 August 2026, with site warning of legislative updates. No legal authority, capacity or holder claim retained. Committee names do not by themselves establish individual offices."
+    },
+    {
+      "id": "b3-services-ndia-ceo",
+      "url": "https://www.ndis.gov.au/about-us/about-ndia/chief-executive-officer",
+      "title": "Chief Executive Officer",
+      "publisher": "National Disability Insurance Agency",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Chief Executive Officer heading and agency role paragraph",
+      "scope": "Agency chief executive role",
+      "limits": "Page marked current as of 3 May 2026, with site warning of legislative updates. Biography, appointment dates and person affiliations excluded."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "au_services_australia_ceo",
+      "title": "Chief Executive Officer",
+      "body": "Services Australia",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-structure"
+      ],
+      "locator": "Chief Executive Officer heading",
+      "limit": "Role description only. No holder, current occupancy, powers or reporting relationship."
+    },
+    {
+      "key": "au_services_australia_dceo_strategy",
+      "title": "Deputy Chief Executive Officer, Strategy and Performance",
+      "body": "Services Australia",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-structure"
+      ],
+      "locator": "Deputy Chief Executive Officer, Strategy and Performance heading",
+      "limit": "Published group scope distinguishes this organisational job. Acting labels concern occupancy, not an extra office. Group continuity and reporting lines are not asserted."
+    },
+    {
+      "key": "au_services_australia_dceo_excellence",
+      "title": "Deputy Chief Executive Officer, Service Delivery Excellence",
+      "body": "Services Australia",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-structure"
+      ],
+      "locator": "Deputy Chief Executive Officer, Service Delivery Excellence heading",
+      "limit": "Published group scope distinguishes this organisational job. Acting labels concern occupancy, not an extra office. Group continuity and reporting lines are not asserted."
+    },
+    {
+      "key": "au_services_australia_dceo_program",
+      "title": "Deputy Chief Executive Officer, Program Design",
+      "body": "Services Australia",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-structure"
+      ],
+      "locator": "Deputy Chief Executive Officer, Program Design heading",
+      "limit": "Published group scope distinguishes this organisational job. Acting labels concern occupancy, not an extra office. Group continuity and reporting lines are not asserted."
+    },
+    {
+      "key": "au_services_australia_dceo_integrity",
+      "title": "Deputy Chief Executive Officer, Payments and Integrity",
+      "body": "Services Australia",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-structure"
+      ],
+      "locator": "Deputy Chief Executive Officer, Payments and Integrity heading",
+      "limit": "Published group scope distinguishes this organisational job. Acting labels concern occupancy, not an extra office. Group continuity and reporting lines are not asserted."
+    },
+    {
+      "key": "au_services_australia_dceo_delivery",
+      "title": "Deputy Chief Executive Officer, Customer Service Delivery",
+      "body": "Services Australia",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-structure"
+      ],
+      "locator": "Deputy Chief Executive Officer, Customer Service Delivery heading",
+      "limit": "Published group scope distinguishes this organisational job. Acting labels concern occupancy, not an extra office. Group continuity and reporting lines are not asserted."
+    },
+    {
+      "key": "au_services_australia_cido",
+      "title": "Chief Information and Digital Officer, Technology and Digital Programs",
+      "body": "Services Australia",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_information_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-structure"
+      ],
+      "locator": "Chief Information and Digital Officer, Technology and Digital Programs heading",
+      "limit": "Analytical information-officer classification; title retained. No digital authority or continuity claim."
+    },
+    {
+      "key": "au_services_australia_coo",
+      "title": "Chief Operating Officer, Corporate Enabling",
+      "body": "Services Australia",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_operating_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-structure"
+      ],
+      "locator": "Chief Operating Officer, Corporate Enabling heading",
+      "limit": "Published scoped organisational job only, not a delegation or legal authority claim."
+    },
+    {
+      "key": "au_services_australia_cfo",
+      "title": "Chief Financial Officer",
+      "body": "Services Australia",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_finance_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-structure"
+      ],
+      "locator": "Chief Financial Officer subsection under Corporate Enabling",
+      "limit": "Role label only. Budget responsibilities and reporting edges not imported."
+    },
+    {
+      "key": "au_abs_statistician",
+      "title": "Australian Statistician",
+      "body": "Australian Bureau of Statistics",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-abs"
+      ],
+      "locator": "ABS Senior Executives / Australian Statistician heading and agency-head description",
+      "limit": "Agency-head template is analytical. Personal external roles, terms and legal powers excluded."
+    },
+    {
+      "key": "au_abs_deputy_data",
+      "title": "Deputy Australian Statistician — Data Services, Infrastructure and Methods Group",
+      "body": "Australian Bureau of Statistics",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-abs"
+      ],
+      "locator": "ABS Senior Executives / Deputy Australian Statistician paragraph naming Data Services, Infrastructure and Methods Group",
+      "limit": "Group qualifier is an analyst-composed disambiguator from the published role description. It is not proof of enduring group identity; overlapping personal functions are not separate headcounts."
+    },
+    {
+      "key": "au_abs_deputy_insights",
+      "title": "Deputy Australian Statistician — Insights and Statistics Group",
+      "body": "Australian Bureau of Statistics",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-abs"
+      ],
+      "locator": "ABS Senior Executives / Deputy Australian Statistician paragraph naming Insights and Statistics Group",
+      "limit": "Group qualifier is an analyst-composed disambiguator from the published role description. It is not proof of enduring group identity; overlapping personal functions are not separate headcounts."
+    },
+    {
+      "key": "au_abs_deputy_enterprise",
+      "title": "Deputy Australian Statistician — Enterprise Service Group",
+      "body": "Australian Bureau of Statistics",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-abs"
+      ],
+      "locator": "ABS Senior Executives / Deputy Australian Statistician paragraph naming Enterprise Service Group",
+      "limit": "Group qualifier is an analyst-composed disambiguator from the published role description. It is not proof of enduring group identity; overlapping personal functions are not separate headcounts."
+    },
+    {
+      "key": "au_ato_commissioner",
+      "title": "Commissioner of Taxation",
+      "body": "Australian Taxation Office",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "tax_commissioner"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-ato"
+      ],
+      "locator": "Key People / Commissioner of Taxation heading",
+      "limit": "Published office label only; the Directory page has an old update date. Current structure, tenure and tax powers are not assessed."
+    },
+    {
+      "key": "au_ato_second_frontline",
+      "title": "Second Commissioner - Frontline Operations",
+      "body": "Australian Taxation Office",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-ato",
+        "b3-services-ato-frontline"
+      ],
+      "locator": "Key People / Second Commissioner - Frontline Operations; corresponding detail page heading",
+      "limit": "Analytical deputy-head mapping of published group-scoped role. Source freshness is limited; current group configuration, statutory powers and continuity are not certified."
+    },
+    {
+      "key": "au_ato_second_law",
+      "title": "Second Commissioner - Law Design and Practice",
+      "body": "Australian Taxation Office",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-ato"
+      ],
+      "locator": "Key People / Second Commissioner - Law Design and Practice heading",
+      "limit": "Analytical deputy-head mapping of published group-scoped role. Source freshness is limited; current group configuration, statutory powers and continuity are not certified."
+    },
+    {
+      "key": "au_ato_second_compliance",
+      "title": "Second Commissioner Compliance & Engagement",
+      "body": "Australian Taxation Office",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-ato"
+      ],
+      "locator": "Key People / Second Commissioner Compliance & Engagement heading",
+      "limit": "Analytical deputy-head mapping of published group-scoped role. Source freshness is limited; current group configuration, statutory powers and continuity are not certified."
+    },
+    {
+      "key": "au_ato_coo",
+      "title": "Chief Operating Officer",
+      "body": "Australian Taxation Office",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_operating_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-ato"
+      ],
+      "locator": "Key People / A/g Chief Operating Officer heading",
+      "limit": "Acting prefix removed for the underlying office; no acting office, vacancy or substantive holder inferred. Directory freshness remains unresolved."
+    },
+    {
+      "key": "au_ato_cio",
+      "title": "Chief Information Officer",
+      "body": "Australian Taxation Office",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_information_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-ato"
+      ],
+      "locator": "Key People / Chief Information Officer heading",
+      "limit": "Published organisational job only; freshness and group continuity unassessed."
+    },
+    {
+      "key": "au_ndia_ceo",
+      "title": "Chief Executive Officer",
+      "body": "National Disability Insurance Agency",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-ndia-ceo"
+      ],
+      "locator": "Chief Executive Officer heading and agency role paragraph",
+      "limit": "Office label only; no holder, tenure, statutory power or relationship to Board asserted."
+    },
+    {
+      "key": "au_ndia_board_chair",
+      "title": "Chair",
+      "body": "National Disability Insurance Agency — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-services-ndia-board"
+      ],
+      "locator": "Board members of the NDIA / Chair label",
+      "limit": "Chair function only. No appointment authority, capacity or occupancy imported."
+    },
+    {
+      "key": "au_ndia_board_other_pool",
+      "title": "Other published Board member places",
+      "body": "National Disability Insurance Agency — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b3-services-ndia-board"
+      ],
+      "locator": "Board members of the NDIA / listed members without Chair label",
+      "limit": "Analytical pool excludes Chair; no numbered seats, vacancy, headcount or complete statutory establishment claim."
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "directory_label": "Services Australia",
+      "status": "sampled",
+      "source_ids": [
+        "b3-services-structure"
+      ],
+      "seed_keys": [
+        "au_services_australia_ceo",
+        "au_services_australia_dceo_strategy",
+        "au_services_australia_dceo_excellence",
+        "au_services_australia_dceo_program",
+        "au_services_australia_dceo_integrity",
+        "au_services_australia_dceo_delivery",
+        "au_services_australia_cido",
+        "au_services_australia_coo",
+        "au_services_australia_cfo"
+      ],
+      "gaps": [
+        "Lower-level managers, statutory service-specific roles and the downloadable chart are not enumerated.",
+        "Scoped executive jobs need office-continuity review after restructures."
+      ]
+    },
+    {
+      "directory_label": "Australian Bureau of Statistics",
+      "status": "sampled",
+      "source_ids": [
+        "b3-services-abs"
+      ],
+      "seed_keys": [
+        "au_abs_statistician",
+        "au_abs_deputy_data",
+        "au_abs_deputy_insights",
+        "au_abs_deputy_enterprise"
+      ],
+      "gaps": [
+        "Lower executive levels and separate overlapping functions remain unenumerated.",
+        "The downloadable chart and statutory instruments were not inspected."
+      ]
+    },
+    {
+      "directory_label": "Australian Taxation Office",
+      "status": "sampled",
+      "source_ids": [
+        "b3-services-ato",
+        "b3-services-ato-frontline"
+      ],
+      "seed_keys": [
+        "au_ato_commissioner",
+        "au_ato_second_frontline",
+        "au_ato_second_law",
+        "au_ato_second_compliance",
+        "au_ato_coo",
+        "au_ato_cio"
+      ],
+      "gaps": [
+        "Directory freshness needs reconciliation against a dated ATO organisation chart.",
+        "Unscoped Assistant Commissioner entry, deputies below this layer, registrar functions and committees remain unresolved."
+      ]
+    },
+    {
+      "directory_label": "National Disability Insurance Agency",
+      "status": "sampled",
+      "source_ids": [
+        "b3-services-ndia-ceo",
+        "b3-services-ndia-board"
+      ],
+      "seed_keys": [
+        "au_ndia_ceo",
+        "au_ndia_board_chair",
+        "au_ndia_board_other_pool"
+      ],
+      "gaps": [
+        "Board committee offices, the Independent Advisory Council, deputies and lower-level roles remain unenumerated.",
+        "Site warns that legislative-update work is underway; legal establishment remains unreviewed."
+      ]
+    }
+  ]
+}

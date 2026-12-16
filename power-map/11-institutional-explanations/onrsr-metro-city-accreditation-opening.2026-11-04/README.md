@@ -1,0 +1,13 @@
+# ONRSR: Metro City accreditation and reported opening
+
+This distinct agenda §3/§4 study, with §11/§25 cross-references, reads the [ONRSR statement](https://www.onrsr.com.au/publications/media/sydney-metro), selected [2024–25 annual-report text](https://www.onrsr.com.au/documents/Publication/2024-2025-ONRSR-Annual-Report.pdf) and the [NSW opening announcement](https://www.nsw.gov.au/media-releases/sydney-metro-city-to-open-on-monday-19-august). Eight qualified [findings](findings.json) and [decisions](decisions.json) were accepted by the assistant under mode2, without individual user or independent review.
+
+The statement describes assessment before grant and separates ONRSR's role from setting the passenger-opening target. It gives only an August2024 release month; its October update does not prove the application remained pending then. NSW's16August release reports approval and announces19Augustopening. The later regulator report says accreditation was granted and services commenced. These stages do not supply the original certificate or exact grant date.
+
+Metro Trains Sydney is reported as rail infrastructure manager and rolling stock operator. Regulator, operator, government agency and project remain distinct. The study concerns the City extension to Sydenham, with future stages separate. Assessment language is not a zero-risk guarantee or independent safety-performance audit. Distance figures (16km/15.5km), plans and operating forecasts retain their source-specific limits.
+
+[Sources](sources.json), [seven anchors](anchors.json), [search log](search-log.json) and [process](process.json) preserve fivequeries/threecalls and fourpreflightedoperations across threereadableprimarytargets. Selected PDFspreads only; no complete47page, visual, safetycase, originalinstrument, signature or financialaudit. No bytes/hash/archive/download/extraction and no sourcefailure/newstop.
+
+[Verification](verification.json) checks3,212scoped protectedfiles and all698handover101links, reproducing the safe predecessorreceipt without excludedRSLartifact/validator access. All11holds, sevenNSWgates,80stops, twoaliases, ABCBdomain and earliergaps remain. Canonical/catalogue/schema/queue/hold records are unchanged. No policyadoption, externalaction or pendingaction. Scoped integrity is not whole-workspace/live-database assurance.
+
+[Next step](next-step.json): integrate and stop. A later bounded public search for the actual historical accreditation/variation record and scope/conditions would address the exact grant gap. No privateportal or safetycase access is implied. No crucial user decision or major project blocker arose.

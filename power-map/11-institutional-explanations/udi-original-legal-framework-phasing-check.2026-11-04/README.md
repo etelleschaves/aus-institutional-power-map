@@ -1,0 +1,13 @@
+# UDI original law and phased requirements: partial verification
+
+The [original amendment-text target](https://www.legislation.gov.au/F2025L00414/asmade/text) returned Internal Error / not accessible via this tool, without a body or HTTP status. It is stopped after one attempt; no other representation, metadata route, host, browser, cache, archive or copy recovery. Original historical/current legal text, commencement and amendment/application chains remain unverified.
+
+The [TGA phase overview](https://www.tga.gov.au/products/medical-devices/labelling-and-advertising/unique-device-identification-udi-hub/purpose-and-benefits-udi) (updated 22 June 2026) and [1 July 2026 announcement](https://www.tga.gov.au/news/news-articles/new-udi-requirements-medical-devices-commence-1-july-2026) were readable. [Six qualified findings](findings.json), with [six locators](anchors.json), preserve their attributed broad starts: III/IIb in 2026, IIa in 2027, Is/IVD 3–4 in 2028, IVD 1–2 in 2029, each 1 July. These are headline guidance groups, not individual deadlines. Detailed scope, transitions, existing stock, first supply, data submission, direct marking, exemption and consent-to-supply rules remain unchecked.
+
+Regulatory effect, preparation, voluntary participation, mandatory phase and actual compliance are distinct. Earlier issuer/model/production/ARTG/database-state limits survive. No device authorisation, actual upload/compliance, recall effectiveness, payment or clinical outcome was established; expected benefits are not measured results.
+
+[Sources](sources.json) and the [search log](search-log.json) record two queries in one call, three guarded targets, two readable guidance pages and one technical failure. Search snippets/latest representations were not substituted for original law. No private records, portals, APIs, device/patient query, submission, application, payment, contact, source bytes, archive, visual review, upload, publication or external action.
+
+The assistant [accepted six bounded findings](decisions.json) under mode 2, without substantive original-law acceptance or user/independent review. [Controls](process.json) preserve holds/protected state. [Verification](verification.json) checks 3,772 scoped files and 1,018 revision 141 links, reproducing the safe predecessor receipt without excluded RSL artifact/validator access; not whole-workspace/live-database or independent legal/clinical assurance.
+
+[Next step](next-step.json): integrate and stop the original-law chain pending genuinely new permissible evidence or relevant authorisation. All 11 holds, seven NSW gates, now 105 stops, four aliases, inherited gaps and BEEC transfer uncertainty remain. No canonical application, ID allocation, further task or pending action.

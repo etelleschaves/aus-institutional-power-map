@@ -1,0 +1,161 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11",
+    "12",
+    "25"
+  ],
+  "bounded_question": "What public National Register decision and publication metadata for Luvium can be verified without private records, distinct from original decisions, delegation, review/stay and individual outcomes?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/asqa-luvium-registration-qualification-stages.2026-11-04/findings.json",
+    "sha256": "cd0c9aa478f3b41cba70818c9a9cd2bd9d0fe2665bcfa2f3ee2116e240e1c0bc"
+  },
+  "rows": [
+    {
+      "id": "RG1",
+      "finding": "The public Register links provider code, legal name and corporate identifier labels.",
+      "anchor_ids": [
+        "provider-summary"
+      ],
+      "qualification": "Code52865 is shown with Luvium PtyLtd, ABN78105957079 and ACN105957079. These corroborate a registry identity candidate, not independent ABR/ASIC adjudication or canonical admission. The blank business-name field in this view is not evidence the ASQA-reported trading name ceased.",
+      "claim_type": "public_identity_metadata_not_admission"
+    },
+    {
+      "id": "RG2",
+      "finding": "Provider cancellation has separate recorded decision and effective dates.",
+      "anchor_ids": [
+        "provider-decision"
+      ],
+      "qualification": "RD0005066 displays decision18October2024 and effect19October2024 under s39, with maker label National VET Regulator. This supports register metadata alongside the earlier ASQA effective-date account, not an original signed instrument, exact statutory power verification or actual delegation.",
+      "claim_type": "provider_register_entry_not_original_decision"
+    },
+    {
+      "id": "RG3",
+      "finding": "Credential cancellation is a separate public entry with a different statutory label and issue-period scope.",
+      "anchor_ids": [
+        "credential-decision"
+      ],
+      "qualification": "RD0006184 displays s56 and credentials issued1January2023-19October2024, with detailed all-credentials wording and generic Some/All summary text. This does not abolish the nationally recognised qualification product, prove each private record was updated or decide current credential validity for any person.",
+      "claim_type": "credential_scope_not_individual_status"
+    },
+    {
+      "id": "RG4",
+      "finding": "The credential entry expressly says its headline dates describe the last of multiple decisions.",
+      "anchor_ids": [
+        "multiple-dates-note",
+        "credential-decision"
+      ],
+      "qualification": "The note gives first decision 15 November 2024/effect 22 November 2024; headline last decision 19 December/effect 27 December 2024. Do not assign these dates to every student, treat 15 November as the legal effective date of every cancellation, or reconstruct an unlisted full schedule. Earlier press-report wording remains frozen with this register qualification added.",
+      "claim_type": "decision_effect_and_multiple_batches"
+    },
+    {
+      "id": "RG5",
+      "finding": "The public credential review status is ART review ongoing while decision status is In effect.",
+      "anchor_ids": [
+        "review-status"
+      ],
+      "qualification": "This is the observed current register display, not an original ART application, case identifier, affected-party count, stay order or merits disposition. Neither status proves no relief for any person. Provider review N/A likewise does not prove no review ever occurred.",
+      "claim_type": "review_status_not_review_or_stay_adjudication"
+    },
+    {
+      "id": "RG6",
+      "finding": "Current public presence is verified, but first-publication and provider-update timestamps were not.",
+      "anchor_ids": [
+        "publication-scope"
+      ],
+      "qualification": "Selected fields did not expose publication/update timestamps. The16October2026 global training-package notice and search metadata are not provider-publication dates. The earlier ASQA19October publication statement remains an agency account, not a timestamp independently established here. No historical capture time is invented.",
+      "claim_type": "publication_presence_not_first_publication_time"
+    },
+    {
+      "id": "RG7",
+      "finding": "History/event and related-decision tables have bounded scope.",
+      "anchor_ids": [
+        "decision-list",
+        "events-and-related"
+      ],
+      "qualification": "Show history remained no. The selected dialogs show one dated event each and no related records. Do not infer complete lifetime history, absence of earlier events, no review or no other decisions. Decision maker is a role label, not the actual individual, instrument of delegation or signature.",
+      "claim_type": "selected_view_not_exhaustive_history"
+    },
+    {
+      "id": "RG8",
+      "finding": "Public registration and credential metadata do not establish private implementation or downstream outcomes.",
+      "anchor_ids": [
+        "provider-summary",
+        "credential-decision",
+        "publication-scope"
+      ],
+      "qualification": "No student/USI verification, certificate return, employer/licensing/visa decision, competence assessment, service harm, refund or retraining outcome was accessed or inferred. The register invitation to use USI verification was not followed. General outside-period wording is not an individual validity determination.",
+      "claim_type": "private_and_downstream_boundary"
+    },
+    {
+      "id": "RG9",
+      "finding": "Recommendation: retain register metadata as an additional evidence layer, preserving original-decision, law and review gaps.",
+      "anchor_ids": [
+        "provider-decision",
+        "credential-decision",
+        "multiple-dates-note",
+        "review-status",
+        "publication-scope"
+      ],
+      "qualification": "Assistant recommendation under mode2 only. A later bounded historical NVR Act check could test recorded s39/s56 and maker/review powers at actual2024 decision/effect dates, without assuming current labels establish lawful exercise or individual outcomes. No IDs allocated, policy/schema adopted, canonical application or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "registered_fields": {
+    "code": "52865",
+    "legal_name": "Luvium Pty Ltd",
+    "ABN_as_displayed": "78 105 957 079",
+    "ACN_as_displayed": "105 957 079",
+    "status": "Cancelled",
+    "registration_manager": "Australian Skills Quality Authority",
+    "initial_registration_date": "2018-11-08",
+    "registration_start_date": "2018-11-08",
+    "registration_end_date": "2024-10-19",
+    "end_reason": "Registration period was cancelled without consent of the organisation",
+    "registration_exerciser": "Australian Skills Quality Authority",
+    "provider_decision": {
+      "reference": "RD0005066",
+      "type": "Cancellation",
+      "status": "In effect",
+      "review_status": "N/A",
+      "decision_maker_label": "National VET Regulator",
+      "statutory_label": "National Vocational Education and Training Regulator Act 2011-s39",
+      "decision_date": "2024-10-18",
+      "effective_date": "2024-10-19"
+    },
+    "credential_decision": {
+      "reference": "RD0006184",
+      "type": "Cancelled qualifications / statements of attainment",
+      "status": "In effect",
+      "review_status": "ART review ongoing",
+      "decision_maker_label": "National VET Regulator",
+      "statutory_label": "National Vocational Education and Training Regulator Act 2011-s56",
+      "headline_last_decision_date": "2024-12-19",
+      "headline_last_effective_date": "2024-12-27",
+      "first_decision_date_in_note": "2024-11-15",
+      "first_effective_date_in_note": "2024-11-22",
+      "credential_issue_period": [
+        "2023-01-01",
+        "2024-10-19"
+      ]
+    },
+    "first_publication_timestamp_seen": false,
+    "provider_update_date_verified": false,
+    "full_history_view_used": false,
+    "private_USI_or_student_records_accessed": false
+  },
+  "stage_boundaries": {
+    "canonical_identity_or_ABR_ASIC_corroboration_completed": false,
+    "original_signed_decisions_or_actual_delegation_verified": false,
+    "historical_s39_s56_or_review_law_verified": false,
+    "original_ART_review_stay_or_individual_current_effect_verified": false,
+    "first_publication_or_provider_update_time_verified": false,
+    "private_record_implementation_or_downstream_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

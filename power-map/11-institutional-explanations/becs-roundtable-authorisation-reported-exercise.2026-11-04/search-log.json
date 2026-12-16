@@ -1,0 +1,96 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:accc.gov.au AusPayNet cash distribution authorisation 2025 2026",
+    "site:rba.gov.au AusPayNet cash distribution authorisation 2025",
+    "site:accc.gov.au \"AusPayNet\" \"AP+\" \"1 August 2025\" roundtables",
+    "site:accc.gov.au \"Australian Payments Network\" \"roundtables\" \"2025\"",
+    "site:accc.gov.au \"BECS\" \"August 2025\" authorisation"
+  ],
+  "query_calls": 3,
+  "unique_opened_primary_targets": 4,
+  "substantive_source_records_read": 3,
+  "HTML_sources_read": 1,
+  "PDF_sources_selected_text_read": 2,
+  "PDF_page_counts": [
+    20,
+    14
+  ],
+  "guarded_source_operations": 6,
+  "failed_source_requests": [
+    {
+      "url": "https://www.rba.gov.au/payments-and-infrastructure/regulatory-reviews/review-of-payments-system-regulation-2026/2026-06/account-to-account-payments.html",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTP status or substantive body.",
+      "attempts": 1,
+      "outcome": "technical_unavailable_stopped_without_retry"
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nbn-accan-response-access-check.2026-11-04/next-step.json",
+      "sha256": "949f2b71e84b42e0b9e13aea541f85ad2bb222b2c73976bc306e53594149b47f"
+    },
+    "stops_checked": 71,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open independent RBA payments-governance primary record",
+        "url": "https://www.rba.gov.au/publications/annual-reports/psb/2025/payments-system-regulation-and-policy-issues.html",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open independent RBA payments-governance primary record",
+        "url": "https://www.rba.gov.au/payments-and-infrastructure/regulatory-reviews/review-of-payments-system-regulation-2026/2026-06/account-to-account-payments.html",
+        "preflight_passed": true
+      },
+      {
+        "operation": "find selected BECS roundtable governance and date anchors",
+        "url": "https://www.rba.gov.au/publications/annual-reports/psb/2025/payments-system-regulation-and-policy-issues.html",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open original BECS roundtable determination or condition report",
+        "url": "https://www.accc.gov.au/system/files/public-registers/documents/Final%20Determination%20-%2001.08.25%20-%20PR%20-%20AA1000690%20APNL.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open original BECS roundtable determination or condition report",
+        "url": "https://www.accc.gov.au/system/files/public-registers/documents/Report%20for%20period%2023%20August%20to%2021%20November%202025%20-%2021.11.25%20-%20PR%20VERSION%20-%20AA1000690%20AusPayNet.pdf",
+        "preflight_passed": true
+      },
+      {
+        "operation": "read selected operative grant, conditions and commencement qualification",
+        "url": "https://www.accc.gov.au/system/files/public-registers/documents/Final%20Determination%20-%2001.08.25%20-%20PR%20-%20AA1000690%20APNL.pdf",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": [
+      "https://www.rba.gov.au/payments-and-infrastructure/regulatory-reviews/review-of-payments-system-regulation-2026/2026-06/account-to-account-payments.html"
+    ]
+  },
+  "coverage": "Five query strings/three calls. Initial cash queries surfaced RBApayments-governance/BECSroundtable lead, selected as distinct agenda68mechanism; cash/CITmerger results were not opened/accepted. Four explicit targets/six preflighted operations: RBA2025annual, failed2026issuespage, selectedannualfind, originaldetermination, originalfirstreport, selectedoperativePDFopen. Long tool results stored; focused slices recovered relevant later lines without new request. Three sources readable; some reportdividerOCRnoise remains, no visual review.",
+  "not_opened": [
+    "All71inherited primary stops, two equivalent aliases and ABCBdomain; prior restrictions retained",
+    "Alternative2026issuespage URLs/fullpaper/copies/formats/hosts/cache/archive or its purported target-removal searchsnippet as original evidence",
+    "Cash/CITmediarelease/mergerdetermination, other authorisations, banksubmissions, standaloneRBAassessment/MOU and underlying historicalCompetitionAct",
+    "Original Tribunalreview records, lawyerapproval/delegation instruments, fullverbatimminutes, raw68submissions, laterconditionreports, actualfinalagreement/implementation and currentBECSstatus",
+    "Private banking/payment data, contacts/subscriptions, source-download/archive/extraction, excludedRSLartifact/validator"
+  ],
+  "result": "Eight qualified originalpermission/reported-exercise findings. One new technicalstop makes72; historicaltarget/currentstatus and full compliance/outcomes remain open."
+}

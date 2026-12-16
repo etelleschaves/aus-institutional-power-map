@@ -1,0 +1,63 @@
+{
+  "sources": [
+    {
+      "id": "register",
+      "url": "https://planning-schemes.app.planning.vic.gov.au/All%20schemes/amendments/C376melb?schemeCode=melb",
+      "type": "rendered_browser_observation",
+      "raw_sha256": null
+    },
+    {
+      "id": "gazette-search",
+      "url": "https://www.gazette.vic.gov.au/gazette_bin/search_gateway.cfm?bct=home%7Crecentgazettes%7Csearchgazettes",
+      "type": "rendered_browser_observation",
+      "raw_sha256": null
+    },
+    {
+      "id": "G9",
+      "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023G009.pdf",
+      "type": "official_pdf",
+      "path": "/tmp/maw-c376-register-20261103/GG2023G009.pdf",
+      "bytes": 906189,
+      "raw_sha256": "f13e18e8717b3002773a36c2f54a65f28741d696be163b8ea1bb913b308f17fa",
+      "text_path": "/tmp/maw-c376-register-20261103/GG2023G009.txt",
+      "text_sha256": "f0b10f178b18d1150f5a7c4e8efa185a02368b27fbfd67df1dc0eaf27f152f1e",
+      "response_completed_at": "2026-11-03T08:49:45.447200+00:00",
+      "pdf_pages": 44,
+      "governed_archive": false
+    },
+    {
+      "id": "S548",
+      "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2025/GG2025S548.pdf",
+      "type": "web_reader_only",
+      "raw_sha256": null,
+      "scope": "PDF page 1: VEET fees instrument, not a planning-amendment approval; no C376melb finding."
+    },
+    {
+      "id": "S514",
+      "url": "https://www.gazette.vic.gov.au/gazette/Gazettes2023/GG2023S514.pdf",
+      "type": "web_reader_only",
+      "raw_sha256": null,
+      "scope": "PDF page 1: C376boro in Boroondara; page 3: C455melb. Neither is C376melb."
+    }
+  ],
+  "retrieval_log": {
+    "path": "/tmp/maw-c376-register-20261103/retrieval-log.json",
+    "sha256": "6936e27f17b72035266b3e739dd27d905521698cd071767db50866eda27eb46b"
+  },
+  "inherited_research": [
+    {
+      "path": "power-map/11-institutional-explanations/melbourne-c376-planning-stages.2026-11-03/sources.json",
+      "sha256": "e1c0d6c3c1caa7008b1ce4684b8e92b6f6c5147c7657506e6b57e56bd2e72108"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/melbourne-c376-planning-stages.2026-11-03/findings.json",
+      "sha256": "6087da7131ba8a56a4c90d1afece9c85ce62750ed97afcb80db8785811445726"
+    },
+    {
+      "path": "power-map/11-institutional-explanations/melbourne-c376-statutory-framework.2026-11-03/findings.json",
+      "sha256": "f89e75cb33154d9a846941b1901e01f5f6d921a936c71bbe2c4a24465ac7a0a7"
+    }
+  ],
+  "original_case_sources_retried_or_upgraded": false,
+  "storage_limit": "Only G9 raw bytes and selected renders are in temporary storage. Other observations are reference-only. No governed archival."
+}

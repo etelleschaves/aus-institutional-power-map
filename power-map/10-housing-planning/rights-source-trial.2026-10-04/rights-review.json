@@ -1,0 +1,50 @@
+{
+  "recorded_on": "2026-10-04",
+  "review_kind": "bounded_operational_review_not_legal_opinion",
+  "reviewer": "primary assistant with delegated legislation check",
+  "records": [
+    {
+      "inventory_id": "W75",
+      "disposition": "pending_rights_review",
+      "sha256_inspection_only": "50a7bfa05aa39598316e5332717cfe8d8512e0f88eafaa9a8123b74edc15b560",
+      "byte_length": 138315,
+      "pages": 5,
+      "text_pages_read": [1, 2, 3, 4, 5],
+      "visual_check": "All five pages inspected as an in-memory contact sheet for document type, layout and excluded-material signals. Small copyright text also checked by complete extraction; not a full-resolution provision transcription verification.",
+      "source_requests": 2,
+      "request_note": "First contact-sheet response exceeded tool output capacity. A smaller second contact sheet was displayed; both runs required the known original hash. Neither run wrote source or render files.",
+      "document_findings": ["Five-page department-branded February 2022 explanatory summary, not an enacted legal instrument.", "State of NSW through Department of Planning and Environment copyright notice on page 5 refers to dpie.nsw.gov.au/copyright.", "Pages are text with incidental government branding; no photograph, map or third-party credit detected. Absence of a detected notice is not a complete rights guarantee."],
+      "policy_checks": [
+        {"url": "https://dpie.nsw.gov.au/copyright", "result": "Direct request returned 301 to http://www.dpie.nsw.gov.au/copyright"},
+        {"url": "http://www.dpie.nsw.gov.au/copyright", "result": "Explicit redirected URL returned 301 to https://www.dpie.nsw.gov.au/copyright; no credentials sent"},
+        {"url": "https://www.dpie.nsw.gov.au/copyright", "result": "Direct request returned 404; no applicable policy body obtained"},
+        {"url": "https://www.planningportal.nsw.gov.au/copyright-and-disclaimer", "result": "Full current page read: department material generally CC BY 4.0, with third-party, legislation and other exclusions; dated 2 October 2025"},
+        {"url": "https://www.planningportal.nsw.gov.au/support/terms-and-conditions", "result": "Web tool timed out; ordinary exact-URL GET returned 200 and full text was read. Section 6 states CC BY 3.0 Australia for eligible Crown material, but excludes third-party material and material hosted on a different site. Page dated 8 January 2024.", "response_sha256_inspection_only": "aa11c1451e363f0753337f155e06bde814848850f16c15e67cad021a386a9fcb"},
+        {"url": "https://creativecommons.org/licenses/by/4.0/legalcode.en", "result": "Full legal code read; permission only covers material to which the licensor applied it. Reading the licence does not establish that W75 is covered."}
+      ],
+      "decision": "Do not infer that a portal-wide licence covers the separate S3 object when the terms expressly exclude differently hosted material and the document-specific policy link is broken. Whether this storage object counts as part of the portal for licensing needs authoritative clarification. This is an unresolved permission basis, not a conclusion that local copying is unlawful.",
+      "required_to_unblock": "An applicable official policy or written rights-holder confirmation covering this exact S3-hosted document and local retention; retain all notices and distinguish any excluded material.",
+      "source_bytes_retained": false,
+      "substantive_provision_assertions_added": 0
+    },
+    {
+      "inventory_id": "X01",
+      "disposition": "pending_rights_review",
+      "policy_checks": [
+        {"url": "https://legislation.nsw.gov.au/copyright", "result": "HTTP 403; no current policy body read"},
+        {"url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-1996-490", "result": "Web tool Internal Error. A subsequent ordinary exact-URL Python GET, with no redirects, 30-second timeout and 8 MiB cap, returned site HTTP 403 after sandbox DNS failure was addressed with permitted network access. Stopped without alternate endpoints or bypass."},
+        {"url": "https://www.legislation.nsw.gov.au/copyleg_2001.pdf", "result": "Historical official URL inaccessible through web tool; no complete variation obtained"}
+      ],
+      "decision": "Neither current policy nor the complete 1996 authorisation and relevant 2001 variation could be read. Discovery snippets identifying environmental planning instruments are not the grant's complete conditions. Keep reference only.",
+      "required_to_unblock": "A manually supplied complete official copyright policy and linked operative terms, or explicit rights-holder permission applicable to retaining X01. Supplying the amendment PDF alone would not resolve this licensing gap.",
+      "source_bytes_retained": false,
+      "legal_commencement_verified": false
+    }
+  ],
+  "source_dispositions_changed": 0,
+  "new_snapshots": 0,
+  "city_requests": 0,
+  "external_contacts": 0,
+  "canonical_writes": 0,
+  "H1_H6_closed": []
+}

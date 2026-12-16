@@ -1,0 +1,67 @@
+{
+  "recorded_on": "2026-11-03",
+  "approval_actor": "assistant_acting_under_delegated_authority",
+  "delegating_actor": "user",
+  "individual_user_review": false,
+  "independent_review": false,
+  "authority_ref": {
+    "path": "power-map/00-governance/delegated-research-auto-approval.2026-11-03.json",
+    "sha256": "8cbddf319b47788b9d2c8956fea2ee32a94a5c8a817fbb6c7aa15ed542972ec4"
+  },
+  "research_ref": {
+    "path": "power-map/13-government-positions/qld-health-delegation-feasibility.2026-11-03/README.md",
+    "sha256": "f023b59cc3960a19b3c4bb356e09846a3984a76ac7cec56f7bd1f8e629e02677"
+  },
+  "sources_ref": {
+    "path": "power-map/13-government-positions/qld-health-delegation-feasibility.2026-11-03/sources.json",
+    "sha256": "5bd8e125e73544bd96a3b463c8398f84eac2dfedf7cb9055e8d50762ecf9c0be"
+  },
+  "search_ref": {
+    "path": "power-map/13-government-positions/qld-health-delegation-feasibility.2026-11-03/search-log.json",
+    "sha256": "a497f3cb5d3b83b2673318fe6e3e3c84834af7359b2976672a8eb2cea0db6585"
+  },
+  "rows": [
+    {
+      "id": "QLD-F1",
+      "status": "accepted_bounded_research",
+      "statement": "Retain CHQHHS and the McCloskey decision as a specific source lead; distinguish statutory capacity, alleged grant and reported act.",
+      "scope": "Only the qualified observations in the pinned report; no finding of complete lawful delegation or individual compliance.",
+      "evidence_ids": [
+        "QLD-S1",
+        "QLD-S2",
+        "QLD-S3",
+        "QLD-S4"
+      ]
+    },
+    {
+      "id": "QLD-F2",
+      "status": "accepted_research_disposition",
+      "statement": "Stop this feasibility check with the complete authority-to-exercise chain unresolved.",
+      "rationale": "Executed instrument, event-effective schedule and historical law are not verified; later general rules cannot fill the gap.",
+      "chain_status": "unresolved"
+    },
+    {
+      "id": "QLD-F3",
+      "status": "accepted_research_disposition",
+      "statement": "Resume this chain only on a new public document lead for the specific historical grant, or a separately authorized change of research scope.",
+      "rationale": "Avoid repeating broad negative searches or substituting another jurisdiction or role."
+    }
+  ],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "holds_released": [],
+  "catalogue_or_canonical_application": false,
+  "uploads": 0,
+  "external_communications": 0
+}

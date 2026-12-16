@@ -1,0 +1,98 @@
+{
+  "rows": [
+    {
+      "id": "CCR-F1",
+      "assertion_type": "source_dates_and_periods",
+      "statement": "Official reports cover December2025, March2026 and June2026. March and June publication announcements are dated3July and21September2026, distinct from table creation30June and18September. December metadata records creation19March and modification22April2026.",
+      "source_ids": [
+        "index",
+        "december-metadata",
+        "march-metadata",
+        "june-metadata",
+        "march-announcement",
+        "june-announcement"
+      ],
+      "anchor_ids": [
+        "index-locator",
+        "december-metadata-locator",
+        "march-metadata-locator",
+        "june-metadata-locator",
+        "march-announcement-locator",
+        "june-announcement-locator"
+      ],
+      "qualification": "All three report pages now display modification18September2026. Current text is not the initial publication vintage; exact December first publication, version diffs and session/week cutoffs remain unverified."
+    },
+    {
+      "id": "CCR-F2",
+      "assertion_type": "linked_metric_definitions",
+      "statement": "The linked methods define headline cohorts through CCS claims and CRNs; usage through charged sessions/hours; active services through at least one session. State is service location, care-type totals can overlap, and In Home Care is excluded from specified child/usage analyses.",
+      "source_ids": [
+        "methods"
+      ],
+      "anchor_ids": [
+        "methods-locator"
+      ],
+      "qualification": "The methods page is dated18June2025 and linked by the reports. These definitions qualify loose attendance wording; they do not establish physical attendance, CCS eligibility of each record, new-beneficiary status or available places."
+    },
+    {
+      "id": "CCR-F3",
+      "assertion_type": "attributed_aggregate_observations",
+      "statement": "Selected national figures are preserved for all three quarters in the measurement table. The CRN child series is1,437,520;1,413,870;1,393,620, while reported weekly usage is27.6;27.8;26.8 hours.",
+      "source_ids": [
+        "december",
+        "march",
+        "june"
+      ],
+      "anchor_ids": [
+        "december-locator",
+        "march-locator",
+        "june-locator"
+      ],
+      "qualification": "Use the methods definition of charged hours. Broader service-child totals differ. These are source-reported aggregate observations, not losses or gains caused by the guarantee. Same-quarter published changes use unrounded inputs unavailable here."
+    },
+    {
+      "id": "CCR-F4",
+      "assertion_type": "financial_measure_limit",
+      "statement": "Reports label CCS plus ACCS totals estimated expenditure: $3.98b,$3.59b,$3.88b. Announcements say paid; methodology describes preliminary income-estimate payments before annual balancing.",
+      "source_ids": [
+        "december",
+        "march",
+        "june",
+        "methods",
+        "march-announcement",
+        "june-announcement"
+      ],
+      "anchor_ids": [
+        "december-locator",
+        "march-locator",
+        "june-locator",
+        "methods-locator",
+        "march-announcement-locator",
+        "june-announcement-locator"
+      ],
+      "qualification": "Keep these source descriptions and estimate caveat. No independent payment reconciliation, incremental guarantee spend, final entitlement or realised family saving is established."
+    },
+    {
+      "id": "CCR-F5",
+      "assertion_type": "analyst_measurement_disposition",
+      "statement": "Accept the inspected series as qualified descriptive context, not a direct test of Three Day Guarantee rollout or effectiveness. No beneficiary-transition, entitlement-band, place-availability or causal-outcome measure was established within this review.",
+      "source_ids": [
+        "methods",
+        "december",
+        "march",
+        "june"
+      ],
+      "anchor_ids": [
+        "methods-locator",
+        "december-locator",
+        "march-locator",
+        "june-locator"
+      ],
+      "qualification": "Ten HTML references and four discovery queries are bounded coverage. The March workbook was inaccessible to this session; no claim that unavailable tables or other reporting lack such measures. Stop until accessible detailed data or a specific evaluation lead supports further work."
+    }
+  ],
+  "specific_rollout_count_verified": false,
+  "causal_effect_verified": false,
+  "actual_attendance_or_guaranteed_places_verified": false,
+  "raw_workbook_verified": false
+}

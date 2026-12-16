@@ -1,0 +1,184 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11",
+    "25",
+    "26.3"
+  ],
+  "bounded_question": "How do CEFC\u2019s Waratah commitment, capital/delivery roles, contracted SIPS service and reported operation differ from original authority, cash and measured outcomes?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/tga-psychedelic-aggregate-authorisation-uptake.2026-11-04/findings.json",
+    "sha256": "70a228701de96ffbcc1d5e71a85e403dd382ec12ab984d90364de72c31f31ab5"
+  },
+  "rows": [
+    {
+      "id": "WB1",
+      "finding": "CEFC\u2019s dated account establishes an attributed investment commitment, not executed financing or cash.",
+      "anchor_ids": [
+        "commitment"
+      ],
+      "qualification": "The 29 June 2023 publication says $100 million committed within a raising of over $500 million; the current case says $500 million. Do not add these as $600 million, infer 20% ownership, classify the instrument as debt/equity/grant or assume disbursement, exact project cost or financial close. Original instruments and terms remain unread.",
+      "claim_type": "financial_commitment_not_cash"
+    },
+    {
+      "id": "WB2",
+      "finding": "Capital ownership and project-delivery roles require separate identities.",
+      "anchor_ids": [
+        "ownership",
+        "actors"
+      ],
+      "qualification": "CEFC reports a BlackRock-managed fund acquired Akaysha in August 2022 and names NGS Super among co-investors. These labels do not identify every legal vehicle, ultimate ownership, allocations, board/veto/control rights or current shares. Asset manager, managed fund, co-investor, developer and public planner must not be merged. No canonical IDs allocated.",
+      "claim_type": "attributed_capital_identity_boundaries"
+    },
+    {
+      "id": "WB3",
+      "finding": "Physical battery capacity differs from the service requirement and realised output.",
+      "anchor_ids": [
+        "capacity"
+      ],
+      "qualification": "850 MW/1,680 MWh is the physical capacity account; EnergyCo describes an at-least-700 MW/1,400 MWh SIPS service requirement. That minimum is not proof of a smaller project, actual dispatch, merchant capacity or permission to subtract and allocate the remainder. No measurement of compliance with obligations verified.",
+      "claim_type": "capacity_service_output_boundary"
+    },
+    {
+      "id": "WB4",
+      "finding": "Planner, battery service provider, network/control operator and paired generators perform distinct roles.",
+      "anchor_ids": [
+        "actors"
+      ],
+      "qualification": "EnergyCo describes competitive procurement/oversight, Akaysha as SIPS provider/battery operator, Transgrid as network/control/SIPS operator and paired-generation ramp-down arrangements. The agency-reported Ministerial direction of 14 October 2022 is not the original Gazette/delegation instrument, executed contract or proof of legal prerequisites.",
+      "claim_type": "attributed_operational_architecture"
+    },
+    {
+      "id": "WB5",
+      "finding": "The described revenue/recovery chain is distinct from public-capital investment and actual payments.",
+      "anchor_ids": [
+        "revenue"
+      ],
+      "qualification": "The agency identifies AER determinations for SIPS, paired generation and non-contestable network/control, then SFV payments to the network operator and recovery through network charges. Historical law, original determinations, exact receipts, retail bills and paid amounts were not inspected. The CEFC commitment is not a service-fee or tariff receipt.",
+      "claim_type": "declared_fiscal_chain_not_cash"
+    },
+    {
+      "id": "WB6",
+      "finding": "A dated official statement reports full operation, without proving dispatch or causal benefits.",
+      "anchor_ids": [
+        "full-operation"
+      ],
+      "qualification": "The 28 September 2026 NSW release reports full capacity and AEMO approval, with an Akaysha final-commercial-operations quotation. Together with reported partial 350 MW operation from August 2025, this separates stages. Publication date is not an independently verified exact approval/energisation day. No original AEMO approval, dispatch, availability or actual intervention/performance data read.",
+      "claim_type": "reported_operational_milestone"
+    },
+    {
+      "id": "WB7",
+      "finding": "Mixed-stage page content and a milestone citation mismatch remain unresolved.",
+      "anchor_ids": [
+        "time-quality"
+      ],
+      "qualification": "The EnergyCo page carries a 25 May 2026 footer, later 2026 timeline/news/map material and older \u201cnow commissioning\u201d wording. The CEFC case, updated October 2026, reports September 2026 full commercial operation but cites an August 2025 statement. The dated NSW release supports a later official account without repairing the page/version or footnote metadata. No silent correction or exact capture history inferred.",
+      "claim_type": "source_quality_and_temporal_limits"
+    },
+    {
+      "id": "WB8",
+      "finding": "Benefits, money and capacity equivalences use different scopes and are not measured outcomes.",
+      "anchor_ids": [
+        "outcomes",
+        "commitment",
+        "capacity"
+      ],
+      "qualification": "The 2026 over-$1-billion private-investment claim is not directly comparable to the 2023 over-$500-million raising or CEFC\u2019s $100 million commitment. Household equivalents, two-hour descriptions, jobs and expected price/reliability/emissions benefits are reported claims, not actual homes served, precise performance guarantees, realised returns or causal CEFC impact. No market-performance evaluation or individual bill audited.",
+      "claim_type": "attribution_not_causal_impact"
+    },
+    {
+      "id": "WB9",
+      "finding": "Recommendation: keep finance, roles, service duties, revenue and reported operation in separate evidence layers.",
+      "anchor_ids": [
+        "layering",
+        "actors",
+        "revenue",
+        "full-operation"
+      ],
+      "qualification": "Assistant mode 2 recommendation: a later bounded primary AER determination or Gazette direction check could test one original authority/obligation link, subject to preflight. Do not treat institutional statements as original instruments, payment receipts or measured benefits. Preserve all TGA/CSLR/Luvium/PLMSP gaps, technical holds and canonical state. Integrate and stop.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "commitment_publication_date": "2023-06-29",
+    "CEFC_commitment_AUD": 100000000,
+    "raising_2023": {
+      "amount_AUD": 500000000,
+      "qualifier": "over"
+    },
+    "raising_case": {
+      "amount_AUD": 500000000,
+      "qualifier": "as stated, not independently exact"
+    },
+    "reported_private_investment_2026": {
+      "amount_AUD": 1000000000,
+      "qualifier": "over",
+      "scope": "Waratah Super Battery Project; not directly reconciled to2023raising"
+    },
+    "physical_capacity": {
+      "power_MW": 850,
+      "energy_MWh": 1680
+    },
+    "SIPS_service_minimum": {
+      "power_MW": 700,
+      "energy_MWh": 1400,
+      "qualifier": "at least"
+    },
+    "reported_initial_operation": {
+      "month": "2025-08",
+      "power_MW": 350
+    },
+    "reported_full_operation_statement_date": "2026-09-28",
+    "CEFC_reported_full_commercial_month": "2026-09",
+    "CEFC_case_updated_month": "2026-10",
+    "CEFC_milestone_footnote_statement_month": "2025-08",
+    "EnergyCo_page_footer_updated_date": "2026-05-25",
+    "reported_network_direction_date": "2022-10-14",
+    "reported_planning_approval_date": "2023-02-23",
+    "reported_construction_start_date": "2023-05-31",
+    "reported_construction_complete_month": "2024-10",
+    "reported_AER_events": [
+      {
+        "component": "SIPS contestable",
+        "date": "2022-12-14"
+      },
+      {
+        "component": "SIPS annual adjustment",
+        "date": "2023-06-16"
+      },
+      {
+        "component": "paired generation contestable",
+        "date": "2023-11-29"
+      },
+      {
+        "component": "paired generation remake",
+        "date": "2024-05-13"
+      },
+      {
+        "component": "network/control non-contestable",
+        "date": "2023-12-15"
+      },
+      {
+        "component": "network/control remake",
+        "date": "2024-06-19"
+      }
+    ],
+    "financing_instrument_type_verified": false,
+    "cash_disbursement_or_ownership_percentages_verified": false,
+    "actual_dispatch_reliability_price_or_emissions_effects_verified": false
+  },
+  "stage_boundaries": {
+    "original_finance_contract_disbursement_or_ownership_percentages_verified": false,
+    "original_Gazette_direction_historical_law_or_actual_delegation_verified": false,
+    "original_SIPS_contract_AER_determination_SFV_payment_or_bills_verified": false,
+    "original_AEMO_approval_exact_event_day_or_dispatch_verified": false,
+    "causal_price_reliability_emissions_or_investment_return_verified": false,
+    "page_version_or_CEFC_footnote_mismatch_resolved": false,
+    "canonical_application_or_hold_release": false
+  }
+}

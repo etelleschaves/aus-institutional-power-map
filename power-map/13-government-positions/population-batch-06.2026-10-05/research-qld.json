@@ -1,0 +1,481 @@
+{
+  "sources": [
+    {
+      "id": "b6-qld-dpc-structure",
+      "url": "https://www.premiers.qld.gov.au/about-us/our-structure.aspx",
+      "title": "Our structure",
+      "publisher": "Department of the Premier and Cabinet, Queensland",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Our structure main content; update stamp 28 October 2025",
+      "scope": "Current-route unit list used to locate institutional structure context.",
+      "limits": "Unit headings alone do not identify senior posts. No reporting, portfolio-control or current occupancy inference."
+    },
+    {
+      "id": "b6-qld-dpc-reports-index",
+      "url": "https://www.premiers.qld.gov.au/publications/categories/reports.aspx",
+      "title": "Reports",
+      "publisher": "Department of the Premier and Cabinet, Queensland",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Annual reports navigation",
+      "scope": "Navigation to official annual-report landing pages.",
+      "limits": "Discovery context only; no role seeds rely on this navigation."
+    },
+    {
+      "id": "b6-qld-dpc-prior-report-landing",
+      "url": "https://www.premiers.qld.gov.au/publications/categories/reports/annual-reports/2024-2025.aspx",
+      "title": "Annual Report 2024-25",
+      "publisher": "Department of the Premier and Cabinet, Queensland",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Annual reports navigation: Annual Report 2025-2026",
+      "scope": "Intermediate official navigation revealing a newer report.",
+      "limits": "The 2024-25 PDF was not downloaded or inspected. No 2024-25 role claims are imported."
+    },
+    {
+      "id": "b6-qld-dpc-report-landing",
+      "url": "https://www.premiers.qld.gov.au/publications/categories/reports/annual-reports/2025-2026.aspx",
+      "title": "Annual Report 2025-2026",
+      "publisher": "Department of the Premier and Cabinet, Queensland",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Annual Report 2025-2026 download; update stamp 25 September 2026",
+      "scope": "Live official landing page linking the inspected annual-report PDF.",
+      "limits": "The page warns that the electronic report is informational rather than the authorised tabled copy. No legal or exhaustive current-structure conclusion."
+    },
+    {
+      "id": "b6-qld-dpc-report",
+      "url": "https://www.premiers.qld.gov.au/publications/categories/reports/annual-reports/2025-2026/assets/dpc-annual-report-2025-2026.pdf?v3=",
+      "title": "Department of the Premier and Cabinet Annual Report 2025-2026",
+      "publisher": "Department of the Premier and Cabinet, Queensland",
+      "accessed_on": "2026-10-05",
+      "access_state": "pdf_read",
+      "locator": "Physical PDF pp.9, 29, 85-88; printed pp.8, 28, 41-44",
+      "scope": "Organisational chart as at 30 June 2026, executive-role list and leadership labels inspected visually.",
+      "limits": "Only selected pages inspected. The chart supplies department/unit context; specific lower executive titles are read from the role list and leadership headings, not invented from chart units. Names, biographies, acting occupancy, tenure, reporting lines and committee memberships are excluded. A reporting-period snapshot is not a complete 5 October 2026 roster."
+    },
+    {
+      "id": "b6-qld-treasury-people",
+      "url": "https://www.treasury.qld.gov.au/about-treasury/our-people/",
+      "title": "Our ministers and leaders",
+      "publisher": "Queensland Treasury",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Under Treasurer role heading; updated 16 July 2026",
+      "scope": "Read-only head-label context and navigation to the annual report.",
+      "limits": "Biographies, names, external board memberships and political positions are excluded; no deputy labels derived from this page."
+    },
+    {
+      "id": "b6-qld-treasury-what-we-do",
+      "url": "https://www.treasury.qld.gov.au/about-treasury/what-we-do/",
+      "title": "What we do",
+      "publisher": "Queensland Treasury",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "What we do main heading and annual-report navigation",
+      "scope": "Institutional context and navigation to annual reporting.",
+      "limits": "Broad functions are not imported as powers or relationships; no positions inferred from functions."
+    },
+    {
+      "id": "b6-qld-treasury-report-landing",
+      "url": "https://www.treasury.qld.gov.au/about-treasury/what-we-do/annual-report/",
+      "title": "Annual report 2025-26",
+      "publisher": "Queensland Treasury",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Annual report 2025-26 heading and download",
+      "scope": "Live official landing page linking the inspected 2025-26 report.",
+      "limits": "Landing-page update stamp says 13 February 2026 despite the linked 2025-26 report; freshness is assessed from the inspected PDF's explicit chart date. Electronic-copy disclaimer retained; no authorised legal finding."
+    },
+    {
+      "id": "b6-qld-treasury-report",
+      "url": "https://www.treasury.qld.gov.au/files/Queensland-Treasury-Annual-Report-2025-26.pdf",
+      "title": "Queensland Treasury Annual Report 2025-26",
+      "publisher": "Queensland Treasury",
+      "accessed_on": "2026-10-05",
+      "access_state": "pdf_read",
+      "locator": "Physical PDF pp.28-31; printed pp.26-29; Leading Treasury and Our leaders",
+      "scope": "Two-page chart explicitly as at 30 June 2026 and scoped executive labels inspected visually.",
+      "limits": "Only selected pages inspected. Six deputy jobs selected; other leadership and lower tiers remain outside this bounded pass. No persons, acting occupancy, tenure, reporting lines, committee memberships, or statutory powers imported."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "qld_dpc_associate_cabinet_office",
+      "title": "Associate Director-General, The Cabinet Office",
+      "body": "Department of the Premier and Cabinet",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "associate_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-dpc-report"
+      ],
+      "locator": "Physical PDF p.86 / printed p.42, left-column role heading; physical p.29 / printed p.28 executive-role list",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded.",
+      "source_pages": {
+        "b6-qld-dpc-report": [
+          29,
+          86
+        ]
+      }
+    },
+    {
+      "key": "qld_dpc_associate_governance_engagement",
+      "title": "Associate Director-General, Governance and Engagement",
+      "body": "Department of the Premier and Cabinet",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "associate_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-dpc-report"
+      ],
+      "locator": "Physical PDF p.85 / printed p.41, right-column role heading; physical p.29 / printed p.28 executive-role list",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded.",
+      "source_pages": {
+        "b6-qld-dpc-report": [
+          29,
+          85
+        ]
+      }
+    },
+    {
+      "key": "qld_dpc_associate_implementation",
+      "title": "Associate Director-General, Implementation",
+      "body": "Department of the Premier and Cabinet",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "associate_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-dpc-report"
+      ],
+      "locator": "Physical PDF p.29 / printed p.28 executive-role list; physical pp.86-87 / printed pp.42-43 leadership headings",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded. Underlying job label is taken from the executive-role list; acting and former-holder profiles are not separate positions.",
+      "source_pages": {
+        "b6-qld-dpc-report": [
+          29,
+          86,
+          87
+        ]
+      }
+    },
+    {
+      "key": "qld_dpc_deputy_corporate",
+      "title": "Deputy Director-General, Corporate",
+      "body": "Department of the Premier and Cabinet",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-dpc-report"
+      ],
+      "locator": "Physical PDF p.29 / printed p.28 executive-role list; physical p.88 / printed p.44 leadership headings",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded. Underlying job label is taken from the executive-role list; acting and former-holder profiles are not separate positions.",
+      "source_pages": {
+        "b6-qld-dpc-report": [
+          29,
+          88
+        ]
+      }
+    },
+    {
+      "key": "qld_dpc_executive_office_director_general",
+      "title": "Executive Director, Office of the Director-General",
+      "body": "Department of the Premier and Cabinet",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-dpc-report"
+      ],
+      "locator": "Physical PDF p.87 / printed p.43, right-column role heading; physical p.29 / printed p.28 executive-role list",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded. Division-head template is an analytical mapping of this scoped executive job; it does not assert a formal organisational level.",
+      "source_pages": {
+        "b6-qld-dpc-report": [
+          29,
+          87
+        ]
+      }
+    },
+    {
+      "key": "qld_treasury_deputy_fiscal_economics_commercial",
+      "title": "Deputy Under Treasurer, Fiscal, Economics and Commercial",
+      "body": "Queensland Treasury",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-treasury-report"
+      ],
+      "locator": "Physical PDF p.28 / printed p.26 chart; physical p.30 / printed p.28 leadership heading",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded. The department's Under Treasurer label is not replaced with Secretary; this scoped deputy job is counted once.",
+      "source_pages": {
+        "b6-qld-treasury-report": [
+          28,
+          30
+        ]
+      }
+    },
+    {
+      "key": "qld_treasury_deputy_industry_budget",
+      "title": "Deputy Under Treasurer, Industry and Budget",
+      "body": "Queensland Treasury",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-treasury-report"
+      ],
+      "locator": "Physical PDF p.28 / printed p.26 chart; physical p.31 / printed p.29 leadership heading",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded. The department's Under Treasurer label is not replaced with Secretary; this scoped deputy job is counted once.",
+      "source_pages": {
+        "b6-qld-treasury-report": [
+          28,
+          31
+        ]
+      }
+    },
+    {
+      "key": "qld_treasury_deputy_social_intergovernmental",
+      "title": "Deputy Under Treasurer, Social and Intergovernmental",
+      "body": "Queensland Treasury",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-treasury-report"
+      ],
+      "locator": "Physical PDF p.28 / printed p.26 chart; physical p.30 / printed p.28 leadership heading",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded. The department's Under Treasurer label is not replaced with Secretary; this scoped deputy job is counted once.",
+      "source_pages": {
+        "b6-qld-treasury-report": [
+          28,
+          30
+        ]
+      }
+    },
+    {
+      "key": "qld_treasury_deputy_energy_gocs",
+      "title": "Deputy Under Treasurer, Energy and Government-owned Corporations",
+      "body": "Queensland Treasury",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-treasury-report"
+      ],
+      "locator": "Physical PDF p.29 / printed p.27 Energy and GOCs chart box; physical p.31 / printed p.29 full leadership heading",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded. The department's Under Treasurer label is not replaced with Secretary; this scoped deputy job is counted once.",
+      "source_pages": {
+        "b6-qld-treasury-report": [
+          29,
+          31
+        ]
+      }
+    },
+    {
+      "key": "qld_treasury_deputy_corporate_executive",
+      "title": "Deputy Under Treasurer, Corporate and Executive Services",
+      "body": "Queensland Treasury",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-treasury-report"
+      ],
+      "locator": "Physical PDF p.29 / printed p.27 chart; physical p.30 / printed p.28 leadership heading",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded. The department's Under Treasurer label is not replaced with Secretary; this scoped deputy job is counted once.",
+      "source_pages": {
+        "b6-qld-treasury-report": [
+          29,
+          30
+        ]
+      }
+    },
+    {
+      "key": "qld_treasury_deputy_finance_investment",
+      "title": "Deputy Under Treasurer, Finance and Investment",
+      "body": "Queensland Treasury",
+      "jurisdiction": "QLD",
+      "family_key": "administration",
+      "role_type_ids": [
+        "deputy_agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b6-qld-treasury-report"
+      ],
+      "locator": "Physical PDF p.29 / printed p.27 chart; physical p.30 / printed p.28 leadership heading",
+      "limit": "Existence and label only, within the 2025-26 annual-report evidence. Provisional analytical template mapping; not a legal classification, employment grade, reporting edge or certification of current structure. Holders, acting occupancy, tenure and vacancy are excluded. The department's Under Treasurer label is not replaced with Secretary; this scoped deputy job is counted once.",
+      "source_pages": {
+        "b6-qld-treasury-report": [
+          29,
+          30
+        ]
+      }
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "institution_key": "qld_department_premier_cabinet",
+      "label": "Department of the Premier and Cabinet",
+      "jurisdiction": "QLD",
+      "status": "sampled",
+      "source_ids": [
+        "b6-qld-dpc-structure",
+        "b6-qld-dpc-reports-index",
+        "b6-qld-dpc-prior-report-landing",
+        "b6-qld-dpc-report-landing",
+        "b6-qld-dpc-report"
+      ],
+      "seed_keys": [
+        "qld_dpc_associate_cabinet_office",
+        "qld_dpc_associate_governance_engagement",
+        "qld_dpc_associate_implementation",
+        "qld_dpc_deputy_corporate",
+        "qld_dpc_executive_office_director_general"
+      ],
+      "gaps": [
+        "Five selected administrative executive jobs added; lower tiers, Parliamentary Counsel, attached institutions and committees remain unenumerated in this pass.",
+        "The June 2026 chart is primarily unit-level below the head. Executive role labels come from visually inspected role-list and leadership pages in the same annual report; no head is inferred merely because a unit appears.",
+        "Acting and former-holder profiles for Implementation and Corporate are treated as evidence about one underlying job each, not separate jobs or vacancy conclusions.",
+        "Printed pages 41-44 are physical PDF pages 85-88 because financial statements interrupt the report's pagination. Locators preserve both schemes.",
+        "Source snapshots and the newer report corroborate labels but do not certify an exhaustive October 2026 establishment."
+      ],
+      "selection_basis": "Chart-based deepening and prior-label reconciliation"
+    },
+    {
+      "institution_key": "qld_treasury",
+      "label": "Queensland Treasury",
+      "jurisdiction": "QLD",
+      "status": "sampled",
+      "source_ids": [
+        "b6-qld-treasury-people",
+        "b6-qld-treasury-what-we-do",
+        "b6-qld-treasury-report-landing",
+        "b6-qld-treasury-report"
+      ],
+      "seed_keys": [
+        "qld_treasury_deputy_fiscal_economics_commercial",
+        "qld_treasury_deputy_industry_budget",
+        "qld_treasury_deputy_social_intergovernmental",
+        "qld_treasury_deputy_energy_gocs",
+        "qld_treasury_deputy_corporate_executive",
+        "qld_treasury_deputy_finance_investment"
+      ],
+      "gaps": [
+        "Six scoped Deputy Under Treasurer jobs selected. The visible Associate Under Treasurer, Commissioner/Registrar, advisory, finance and other lower-level posts remain outside the bounded six-job addition.",
+        "The leadership chart is explicitly as at 30 June 2026, not a certified October 2026 roster. No capacity, holder, vacancy or reporting edges are imported.",
+        "Chart abbreviation Energy and GOCs is expanded only because the visually inspected leadership heading spells out Energy and Government-owned Corporations.",
+        "The annual-report landing page's February 2026 update stamp is inconsistent with its 2025-26 link; document-level chart date is retained separately rather than treating the web stamp as proof of currency."
+      ],
+      "selection_basis": "Chart-based deepening and prior-label reconciliation"
+    }
+  ],
+  "observations": [
+    {
+      "key": "b6_qld_dpc_head_reconciliation",
+      "position_id": "gpo-0232",
+      "source_ids": [
+        "b6-qld-dpc-report"
+      ],
+      "locator": "Physical PDF p.9 / printed p.8 chart, Director-General; physical p.85 / printed p.41 heading",
+      "observed_title": "Director-General",
+      "outcome": "corroborated_label",
+      "notes": "The same department-scoped head label appears in the chart explicitly dated 30 June 2026 and in Our leaders. Parent record is preserved unchanged. Corroboration concerns existence/label, not holder, legal identity, current occupancy or complete current structure.",
+      "source_pages": {
+        "b6-qld-dpc-report": [
+          9,
+          85
+        ]
+      }
+    },
+    {
+      "key": "b6_qld_treasury_head_reconciliation",
+      "position_id": "gpo-0233",
+      "source_ids": [
+        "b6-qld-treasury-report"
+      ],
+      "locator": "Physical PDF p.29 / printed p.27 chart, Under Treasurer; physical p.30 / printed p.28 heading",
+      "observed_title": "Under Treasurer",
+      "outcome": "corroborated_label",
+      "notes": "The same department-scoped head label appears in the two-page chart explicitly dated 30 June 2026 and in Our leaders. Parent record is preserved unchanged. Corroboration does not settle holder, legal identity, current occupancy or completeness.",
+      "source_pages": {
+        "b6-qld-treasury-report": [
+          29,
+          30
+        ]
+      }
+    }
+  ],
+  "document_inspections": [
+    {
+      "source_id": "b6-qld-dpc-report",
+      "format": "pdf",
+      "page_count": 103,
+      "inspected_pages": [
+        9,
+        29,
+        85,
+        86,
+        87,
+        88
+      ],
+      "document_date": "2026-06-30",
+      "date_basis": "Chart at physical PDF p.9 / printed p.8 explicitly states departmental structure as at 30 June 2026; this date denotes the chart snapshot, not publication or retrieval.",
+      "sha256": "c4a9a1829fe2c8e2717fcab59e17162d343822f70be5e7437a832d931bc5cf3e",
+      "visual_method": "poppler_png",
+      "visual_checked": true,
+      "landing_source_id": "b6-qld-dpc-report-landing",
+      "notes": "Downloaded official linked PDF to temporary storage only; visually inspected complete rendered chart, executive-role list and selected leadership pages using pdftoppm and view_image. Other pages not visually inspected. Names/photos/biographies and PDF/image bytes are not copied into the vault. Printed versus physical page mismatch is documented."
+    },
+    {
+      "source_id": "b6-qld-treasury-report",
+      "format": "pdf",
+      "page_count": 130,
+      "inspected_pages": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "document_date": "2026-06-30",
+      "date_basis": "Leading Treasury at physical PDF p.28 / printed p.26 explicitly states As at 30 June 2026, applying to the two-page chart; this is snapshot date, not publication or retrieval.",
+      "sha256": "eaa3ca46e319ac883f4bf44b3a5e082bc6c10f99e6e708793ec0eff9b8c4ee9b",
+      "visual_method": "poppler_png",
+      "visual_checked": true,
+      "landing_source_id": "b6-qld-treasury-report-landing",
+      "notes": "Downloaded official linked PDF to temporary storage only; visually inspected both chart pages and both selected leadership pages using pdftoppm and view_image. Chart and leadership title pairing confirmed visually. Other report pages not visually inspected; personal information and PDF/image bytes are not copied into the vault."
+    }
+  ]
+}

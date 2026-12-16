@@ -1,0 +1,185 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "climate-capital-forum-performance-test-submission-2026",
+  "title": "Climate Capital Forum submission — Strengthening the Superannuation Performance Test",
+  "catalog_source_id": "src-ccf-performance-test-submission-2026",
+  "canonical_url": "https://www.climatecapitalforum.org/wp-content/uploads/2026/06/Strengthening-the-Superannuation-Performance-Test_ccf_submission.pdf",
+  "source_type": "consultation_submission",
+  "published_at": "2026-06-19",
+  "expected_sha256": "017f28bf575e2f783413f08311b45799f2b7497aef0bcc823a28865bbc3f60b9",
+  "records": [
+    {
+      "source_external_key": "organisation:climate-capital-forum",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, submission header and Who We Are",
+        "required_terms": ["Submitted by: Climate Capital Forum", "Who We Are"],
+        "paraphrase": "The submission identifies Climate Capital Forum and describes its institutional role."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": ["advocacy_network"],
+        "canonical_name": "Climate Capital Forum",
+        "aliases": [{"name": "CCF", "alias_type": "acronym", "valid_from": null, "valid_to": null}],
+        "external_ids": [{"system": "official_website", "value": "https://www.climatecapitalforum.org", "valid_from": null, "valid_to": null}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "tags": ["CAP", "CONS", "INFO"],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:climate-capital-forum:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, submission header",
+        "required_terms": ["Date: 19 June 2026", "Lodgement: Via Treasury Consultation Portal"],
+        "paraphrase": "The header records CCF's dated public submission to the consultation portal."
+      },
+      "payload": {
+        "event_id": "evt-c43847985e92557aa5443c2ade390214",
+        "event_type": "submission_made",
+        "name": "Climate Capital Forum submission on the 2026 performance-test consultation",
+        "description": "Investment and climate advocacy response to Treasury's 2026 performance-test options.",
+        "event_date": "2026-06-19",
+        "event_end_date": null,
+        "date_precision": "day",
+        "decision_stage": "consultation",
+        "participant_external_ids": [{"system": "official_website", "value": "https://www.climatecapitalforum.org", "role": "submitter"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {"document_sha256": "017f28bf575e2f783413f08311b45799f2b7497aef0bcc823a28865bbc3f60b9"}
+      }
+    },
+    {
+      "source_external_key": "relationship:climate-capital-forum:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, submission header",
+        "required_terms": ["Submitted by: Climate Capital Forum", "Lodgement: Via Treasury Consultation Portal"],
+        "paraphrase": "CCF states that it lodged this public submission in the Treasury consultation."
+      },
+      "payload": {
+        "subject_external_ids": [{"system": "official_website", "value": "https://www.climatecapitalforum.org"}],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "jurisdictions": ["AU-COMMONWEALTH"],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": ["CONSULTATIVE", "CAPITAL"],
+        "decision_stages": ["consultation"],
+        "qualifiers": {"document": "public submission"},
+        "basis_event_ids": ["evt-c43847985e92557aa5443c2ade390214"]
+      }
+    },
+    {
+      "source_external_key": "claim:ccf:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, key positions on Options 1.1 and 1.2",
+        "required_terms": ["Strongly Support & Push Higher", "expand the proposed asset allocation ceiling"],
+        "paraphrase": "CCF strongly supports Option 1.1 and asks Treasury to raise the ceiling to 10 per cent."
+      },
+      "payload": {
+        "claim_id": "clm-1c5cdb4d5b8a5fdf9e4a26862e4dc659",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://www.climatecapitalforum.org"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-c43847985e92557aa5443c2ade390214",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Strongly support an emerging-asset CPI-plus benchmark and raise its allocation ceiling from 5 to 10 per cent.",
+        "reasons": ["Enable long-term transition investment", "Accommodate differentiated illiquid assets", "Give funds regulatory certainty"],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:ccf:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, key position on Option 2",
+        "required_terms": ["Do Not Support", "lacks broad industry consensus"],
+        "paraphrase": "CCF rejects the simple reference portfolio option."
+      },
+      "payload": {
+        "claim_id": "clm-47c3ab536c085fb586588b594adba130",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://www.climatecapitalforum.org"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-c43847985e92557aa5443c2ade390214",
+        "claim_kind": "position",
+        "stance": "opposes",
+        "statement": "Reject the simple reference portfolio approach in its current form.",
+        "reasons": ["Does not solve ill-suited benchmarks", "Relies on backward-looking indices", "Lacks broad consensus"],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:ccf:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, key position on Option 3",
+        "required_terms": ["Strongly Support & Strengthen", "listed equities"],
+        "paraphrase": "CCF strongly supports routine review provided listed equities are included."
+      },
+      "payload": {
+        "claim_id": "clm-676977dc899a5437b64a41dab7a15429",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://www.climatecapitalforum.org"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-c43847985e92557aa5443c2ade390214",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Strongly support routine benchmark review, provided listed-equity benchmarks are explicitly in scope.",
+        "reasons": ["Challenge index-provider concentration", "Reduce distortions affecting transition investment"],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:ccf:externally-directed-products",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 2,
+        "locator": "PDF p. 2, key position on Option 4",
+        "required_terms": ["Defer Coverage", "before correcting its structural flaws"],
+        "paraphrase": "CCF asks Treasury to defer coverage expansion until core benchmark problems are corrected."
+      },
+      "payload": {
+        "claim_id": "clm-6e3212e5342e591fb29935ce3024dbcd",
+        "claimant_external_ids": [{"system": "official_website", "value": "https://www.climatecapitalforum.org"}],
+        "reform_external_ids": [{"system": "treasury_consultation_id", "value": "c2026-763205"}],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-c43847985e92557aa5443c2ade390214",
+        "claim_kind": "position",
+        "stance": "conditional",
+        "statement": "Defer wider test coverage until the test's structural benchmark flaws are corrected.",
+        "reasons": ["Avoid scaling current market distortions", "Sequence structural reform before coverage expansion"],
+        "valid_from": "2026-06-19",
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

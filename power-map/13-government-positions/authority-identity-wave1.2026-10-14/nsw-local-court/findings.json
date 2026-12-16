@@ -1,0 +1,855 @@
+{
+  "document_type": "nsw_local_court_authority_identity_coverage_study",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-14",
+  "status": "research_complete_to_access_boundary_pending_review",
+  "scope": {
+    "jurisdiction": "NSW",
+    "institution": "Local Court of New South Wales",
+    "focus": [
+      "Chief Magistrate to Chief Judge identity question",
+      "judicial independence versus administrative support",
+      "bounded registry role descriptions",
+      "conditional Commonwealth arrangement mechanism"
+    ],
+    "excludes": [
+      "holders and appointment instances",
+      "all court powers",
+      "Children's Court and coronial legal identities",
+      "full registry establishment census",
+      "canonical changes"
+    ],
+    "research_actor": {
+      "kind": "assistant",
+      "role": "P_research_draft",
+      "independent_human_review_claimed": false
+    }
+  },
+  "base_refs": {
+    "position": {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "pointer": "/positions/317",
+      "record_id": "gpo-0318"
+    },
+    "body": {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "pointer": "/bodies/159",
+      "record_id": "gpb-0160"
+    },
+    "source": {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+      "pointer": "/sources/273",
+      "record_id": "b8-east-nsw-local-judiciary"
+    }
+  },
+  "sources": [
+    {
+      "id": "LC-S01",
+      "url": "https://localcourt.nsw.gov.au/about-us/history.html",
+      "title": "History of the Local Court",
+      "edition": "HTML observed 2026-10-14",
+      "access_status": "html_read",
+      "visual_status": "not_required_html",
+      "limits": "Institutional historical narrative; not the enacted transition or proclamation. Retained only 2007 and 2026 passages, not historical holders.",
+      "observed_on": "2026-10-14"
+    },
+    {
+      "id": "LC-S02",
+      "url": "https://localcourt.nsw.gov.au/about-us/the-judiciary.html",
+      "title": "The Judiciary",
+      "edition": "HTML last updated 2026-09-29; observed 2026-10-14",
+      "access_status": "html_read_via_official_about_page_link",
+      "visual_status": "not_required_html",
+      "limits": "Used for role headings, administrative support and stated judicial-independence boundary. Named holders, roster counts and contact details excluded. Update date is not office validity.",
+      "observed_on": "2026-10-14"
+    },
+    {
+      "id": "LC-S03",
+      "url": "https://www.nsw.gov.au/ministerial-releases/new-title-for-local-court-judicial-officers-comes-into-effect",
+      "title": "New title for Local Court judicial officers comes into effect",
+      "edition": "Published 2026-03-27",
+      "access_status": "html_read",
+      "visual_status": "not_required_html",
+      "limits": "Government explanation of title and functional continuity, not dispositive legal-office identity evidence.",
+      "observed_on": "2026-10-14"
+    },
+    {
+      "id": "LC-S04",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/bills/bill-details?billId=18804",
+      "title": "Local Court and Bail Legislation Amendment Bill 2025 Bill Details",
+      "edition": "Parliament record observed 2026-10-14",
+      "access_status": "html_read",
+      "visual_status": "not_required_html",
+      "limits": "Establishes recorded passage, assent and Act number; does not supply enacted text or commencement instrument. Page sitting-calendar widget ignored.",
+      "observed_on": "2026-10-14"
+    },
+    {
+      "id": "LC-S05",
+      "url": "https://legislation.nsw.gov.au/view/pdf/bill/3b7e327b-acc3-4c38-8e2a-f7292308733c",
+      "title": "Local Court and Bail Legislation Amendment Bill 2025 Passed by both Houses",
+      "edition": "Passed Bill, not as-made Act; 57 PDF pages",
+      "access_status": "pdf_text_read",
+      "visual_status": "screenshot_attempt_failed_cache_miss_and_403",
+      "limits": "Passage text supports a successor hypothesis, not final enacted-law classification. PDF text corroborated against Parliament attachment; no source bytes archived. Relevant printed pages 2 to 7 read.",
+      "observed_on": "2026-10-14"
+    },
+    {
+      "id": "LC-S06",
+      "url": "https://www.legislation.gov.au/C2026A00004/asmade/2026-03-05/text/1/epub/OEBPS/document_1/document_1.html",
+      "title": "Law and Justice Legislation Amendment (New South Wales Local Court) Act 2026",
+      "edition": "No. 4 of 2026, as-made HTML; replaced authorised version metadata dated 2026-03-26 in corresponding PDF",
+      "access_status": "html_read_full_relevant_provisions",
+      "visual_status": "html_commencement_table_read; PDF_screenshot_failed_cache_miss",
+      "limits": "Actual Commonwealth enactment. Does not establish the NSW abolition clauses or NSW proclamation. Commencement table column 3 is expressly not part of the Act. Individual arrangements and powers not certified.",
+      "observed_on": "2026-10-14"
+    },
+    {
+      "id": "LC-S07",
+      "url": "https://localcourt.nsw.gov.au/about-us/local-court-registries.html",
+      "title": "Local Court Registries",
+      "edition": "HTML observed 2026-10-14; article date not established",
+      "access_status": "html_read_via_official_about_page_link",
+      "visual_status": "not_required_html",
+      "limits": "Service and role description; no claim that all registries offer every service, that all staff hold judicial powers, or that each courthouse is a separate office.",
+      "observed_on": "2026-10-14"
+    },
+    {
+      "id": "LC-S08",
+      "url": "https://legislation.nsw.gov.au/view/html/asmade/act-2025-061",
+      "title": "Local Court and Bail Legislation Amendment Act 2025 No 61 as-made text",
+      "edition": "Requested as-made enactment",
+      "access_status": "not_verified_web_inaccessible_browser_blank",
+      "visual_status": "blank_browser_observed",
+      "limits": "No provision claims are derived from this unread source. HTML and PDF routes inaccessible; not silently replaced by Bill.",
+      "observed_on": "2026-10-14"
+    },
+    {
+      "id": "LC-S09",
+      "url": "https://legislation.nsw.gov.au/view/html/asmade/sl-2026-0082",
+      "title": "Candidate NSW commencement instrument 2026 No 82",
+      "edition": "Candidate route located through secondary indexing, not verified",
+      "access_status": "not_verified_web_inaccessible",
+      "visual_status": "not_available",
+      "limits": "Instrument identifier and scope are acquisition leads only. Not used to certify commencement.",
+      "observed_on": "2026-10-14"
+    },
+    {
+      "id": "LC-S10",
+      "url": "https://legislation.nsw.gov.au/view/whole/pdf/inforce/2025-12-01/act-2007-093",
+      "title": "Local Court Act 2007 historical version",
+      "edition": "Index labels version from 2025-10-28; requested point in time 2025-12-01",
+      "access_status": "official_search_excerpt_only_fulltext_403",
+      "visual_status": "not_available",
+      "limits": "Search excerpt suggests Schedule 1 was not commenced at that historical date. Not used as a full historical statutory comparison.",
+      "observed_on": "2026-10-14"
+    }
+  ],
+  "findings": [
+    {
+      "id": "LC-F1",
+      "statement": "The Court's history gives 28 March 2026 as the transition from Magistrates to Judges and describes Chief Judge leadership. This supports a dated public operating-title finding, not a same-office identity finding.",
+      "claim_kind": "official_institutional_description",
+      "evidence": [
+        {
+          "source_id": "LC-S01",
+          "locator": "Change of Title 2026 paragraph"
+        },
+        {
+          "source_id": "LC-S02",
+          "locator": "Opening description and Chief Judge heading"
+        }
+      ],
+      "limits": [
+        "No office valid_from is written to the catalogue.",
+        "No holder continuity or appointment record is created."
+      ]
+    },
+    {
+      "id": "LC-F2",
+      "statement": "Parliament records Act No 61 of 2025 and assent on 28 October 2025. Assent and the later operating-title event are distinct dates.",
+      "claim_kind": "parliamentary_enactment_metadata",
+      "evidence": [
+        {
+          "source_id": "LC-S04",
+          "locator": "Key details and Assent information"
+        }
+      ],
+      "limits": [
+        "This does not verify the as-made clauses or commencement proclamation."
+      ]
+    },
+    {
+      "id": "LC-F3",
+      "statement": "The passed Bill distinguishes abolition of the former Chief Magistrate office and appointment into the new Chief Judge office while preserving specified personal, procedural and documentary consequences. The strongest identity hypothesis is related successor offices, not a pure rename.",
+      "claim_kind": "analyst_identity_hypothesis_from_passed_bill",
+      "evidence": [
+        {
+          "source_id": "LC-S05",
+          "locator": "Schedule 1 item 20, proposed Schedule 4 Part 12 clauses 22 to 30, printed pages 5 to 7"
+        }
+      ],
+      "limits": [
+        "The enacted NSW text, commencement instrument and pre/post consolidated comparison are still required.",
+        "This is not an accepted identity decision.",
+        "Continuation of service or proceedings is not equivalent to legal-office identity."
+      ]
+    },
+    {
+      "id": "LC-F4",
+      "statement": "The government release states that the title change does not alter existing powers, functions or protections. This is important evidence of intended functional continuity, but it does not negate the passed Bill's express distinction between former and new offices.",
+      "claim_kind": "official_policy_explanation_and_analyst_distinction",
+      "evidence": [
+        {
+          "source_id": "LC-S03",
+          "locator": "Publication date and paragraphs on tomorrow's title change and unchanged powers/functions/protections"
+        },
+        {
+          "source_id": "LC-S05",
+          "locator": "Schedule 1 item 20, proposed clauses 23 to 26"
+        }
+      ],
+      "limits": [
+        "No exhaustive comparison of powers is claimed.",
+        "Do not infer a canonical same_as from functional continuity."
+      ]
+    },
+    {
+      "id": "LC-F5",
+      "statement": "The Court describes Executive Office staff as supporting the Chief Judge in sittings and associated administration. Its judicial-independence explanation expressly excludes the Chief Judge directing, reviewing or overturning another Judge's judicial decisions.",
+      "claim_kind": "official_administrative_function_and_negative_authority_description",
+      "evidence": [
+        {
+          "source_id": "LC-S02",
+          "locator": "Local Court Executive Office; Complaints about Judges"
+        }
+      ],
+      "limits": [
+        "This is a bounded institutional description, not a completed statutory power chain.",
+        "No administrative supervision relation is generalized into judicial control.",
+        "A published circular or practice note is not treated as a direction to decide an individual case."
+      ]
+    },
+    {
+      "id": "LC-F6",
+      "statement": "The registry page describes Registrar and Deputy Registrar chamber assistance with procedure and applications, subject to availability. It excludes legal advice and representation. Registry staff and judicial decision-makers therefore require separate claim-specific treatment.",
+      "claim_kind": "official_service_description",
+      "evidence": [
+        {
+          "source_id": "LC-S07",
+          "locator": "Services Available; Chamber Service"
+        }
+      ],
+      "limits": [
+        "No inference that registrars never exercise judicial or delegated functions; those need the applicable rules or instrument.",
+        "No one-registrar-per-location count.",
+        "Assistance with applications is not determination of those applications."
+      ]
+    },
+    {
+      "id": "LC-F7",
+      "statement": "The Commonwealth 2026 Act separately adapts relevant magistrate definitions and arrangements. Schedule 1 item 30 distinguishes enabling a transitional arrangement from continuation of a qualifying prior arrangement. This is a concrete conditional authority mechanism, not proof that every judge has every federal power.",
+      "claim_kind": "enacted_commonwealth_mechanism",
+      "evidence": [
+        {
+          "source_id": "LC-S06",
+          "locator": "Schedule 1 items 3 and 5; item 30(1) to (5)"
+        }
+      ],
+      "limits": [
+        "A particular prior arrangement, its eligibility and continuing operation remain unverified.",
+        "Item 30(4) preserves validity against absence of the transitional arrangement and must not be omitted when explaining the condition.",
+        "Underlying powers and actual exercise remain outside the verified chain."
+      ]
+    },
+    {
+      "id": "LC-F8",
+      "statement": "The Commonwealth Act links its commencement to item 1 of Schedule 1 of the NSW Act. Its published commencement table gives 28 March 2026, but section 2(2) says that date column is not part of the Act.",
+      "claim_kind": "enacted_commencement_rule_with_publisher_metadata",
+      "evidence": [
+        {
+          "source_id": "LC-S06",
+          "locator": "Section 2(1) commencement table and section 2(2)"
+        },
+        {
+          "source_id": "LC-S01",
+          "locator": "Change of Title 2026"
+        }
+      ],
+      "limits": [
+        "Corroborates the reported event date without replacing the NSW proclamation.",
+        "Assent 5 March 2026 to the Commonwealth Act is not its operational commencement date."
+      ]
+    }
+  ],
+  "position_candidates": [
+    {
+      "candidate_id": "LC-PC1",
+      "label": "Deputy Chief Judge",
+      "proposed_kind": "role_class",
+      "jurisdiction_id": "NSW",
+      "context_ref": {
+        "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+        "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+        "pointer": "/bodies/159",
+        "record_id": "gpb-0160"
+      },
+      "evidence": [
+        {
+          "source_id": "LC-S02",
+          "locator": "Deputy Chief Judges heading"
+        }
+      ],
+      "catalogue_disposition": "research_candidate_only",
+      "new_gpo_id": null,
+      "canonical_entity_id": null,
+      "holder_data": [],
+      "limits": [
+        "Plural role class; no permanent seat identities inferred."
+      ]
+    },
+    {
+      "candidate_id": "LC-PC2",
+      "label": "Judge of the Local Court",
+      "proposed_kind": "role_class",
+      "jurisdiction_id": "NSW",
+      "context_ref": {
+        "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+        "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+        "pointer": "/bodies/159",
+        "record_id": "gpb-0160"
+      },
+      "evidence": [
+        {
+          "source_id": "LC-S02",
+          "locator": "Judges heading"
+        }
+      ],
+      "catalogue_disposition": "research_candidate_only",
+      "new_gpo_id": null,
+      "canonical_entity_id": null,
+      "holder_data": [],
+      "limits": [
+        "No roster names, positions counted from holders, or per-courthouse duplication."
+      ]
+    },
+    {
+      "candidate_id": "LC-PC3",
+      "label": "Acting Judge",
+      "proposed_kind": "acting_capacity",
+      "jurisdiction_id": "NSW",
+      "context_ref": {
+        "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+        "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+        "pointer": "/bodies/159",
+        "record_id": "gpb-0160"
+      },
+      "evidence": [
+        {
+          "source_id": "LC-S02",
+          "locator": "Acting Judges heading"
+        }
+      ],
+      "catalogue_disposition": "research_candidate_only",
+      "new_gpo_id": null,
+      "canonical_entity_id": null,
+      "holder_data": [],
+      "limits": [
+        "Acting capacity kept distinct from permanent seat; no appointment dates or occupancy."
+      ]
+    },
+    {
+      "candidate_id": "LC-PC4",
+      "label": "Assessor",
+      "proposed_kind": "role_class",
+      "jurisdiction_id": "NSW",
+      "context_ref": {
+        "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+        "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+        "pointer": "/bodies/159",
+        "record_id": "gpb-0160"
+      },
+      "evidence": [
+        {
+          "source_id": "LC-S02",
+          "locator": "Assessors heading"
+        }
+      ],
+      "catalogue_disposition": "research_candidate_only",
+      "new_gpo_id": null,
+      "canonical_entity_id": null,
+      "holder_data": [],
+      "limits": [
+        "Distinct source label; not merged with Judge and no legal powers inferred from grouping."
+      ]
+    },
+    {
+      "candidate_id": "LC-PC5",
+      "label": "Registrar",
+      "proposed_kind": "role_class",
+      "jurisdiction_id": "NSW",
+      "context_ref": {
+        "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+        "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+        "pointer": "/bodies/159",
+        "record_id": "gpb-0160"
+      },
+      "evidence": [
+        {
+          "source_id": "LC-S07",
+          "locator": "Chamber Service"
+        }
+      ],
+      "catalogue_disposition": "research_candidate_only",
+      "new_gpo_id": null,
+      "canonical_entity_id": null,
+      "holder_data": [],
+      "limits": [
+        "No location-specific office instance or universal chamber availability inferred."
+      ]
+    },
+    {
+      "candidate_id": "LC-PC6",
+      "label": "Deputy Registrar",
+      "proposed_kind": "role_class",
+      "jurisdiction_id": "NSW",
+      "context_ref": {
+        "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+        "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+        "pointer": "/bodies/159",
+        "record_id": "gpb-0160"
+      },
+      "evidence": [
+        {
+          "source_id": "LC-S07",
+          "locator": "Chamber Service"
+        }
+      ],
+      "catalogue_disposition": "research_candidate_only",
+      "new_gpo_id": null,
+      "canonical_entity_id": null,
+      "holder_data": [],
+      "limits": [
+        "Separate label from Registrar; statutory substitution/delegation unresolved."
+      ]
+    },
+    {
+      "candidate_id": "LC-PC7",
+      "label": "Local Court Executive Office staff",
+      "proposed_kind": "staff_pool_description",
+      "jurisdiction_id": "NSW",
+      "context_ref": {
+        "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+        "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+        "pointer": "/bodies/159",
+        "record_id": "gpb-0160"
+      },
+      "evidence": [
+        {
+          "source_id": "LC-S02",
+          "locator": "Local Court Executive Office"
+        }
+      ],
+      "catalogue_disposition": "research_candidate_only",
+      "new_gpo_id": null,
+      "canonical_entity_id": null,
+      "holder_data": [],
+      "limits": [
+        "Unit's staff pool, not a newly identified executive office-holder or job census."
+      ]
+    }
+  ],
+  "identity_cases": [
+    {
+      "case_id": "LC-ID1",
+      "objects_compared": {
+        "earlier_label": "Chief Magistrate of the Local Court of New South Wales",
+        "later_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/317",
+          "record_id": "gpo-0318"
+        }
+      },
+      "object_level": "legal_office",
+      "proposed_outcome": "unresolved_with_related_successor_as_leading_hypothesis",
+      "confidence": "strong_hypothesis_insufficient_primary_legal_verification",
+      "accepted": false,
+      "approval_actor": null,
+      "applied": false,
+      "evidence": [
+        {
+          "source_id": "LC-S05",
+          "locator": "Schedule 1 item 20, proposed clauses 22 to 30"
+        },
+        {
+          "source_id": "LC-S04",
+          "locator": "Assent information"
+        },
+        {
+          "source_id": "LC-S01",
+          "locator": "Change of Title 2026"
+        },
+        {
+          "source_id": "LC-S03",
+          "locator": "Unchanged powers/functions/protections paragraph"
+        }
+      ],
+      "alternatives": [
+        {
+          "outcome": "same_continuing_office_renamed",
+          "assessment": "Not presently justified; title-change narratives describe operation, whereas passed text expressly abolishes former offices."
+        },
+        {
+          "outcome": "new_related_successor_office",
+          "assessment": "Leading hypothesis because abolition/new appointment and explicit continuity savings can coexist. Verify enacted text and commencement before disposition."
+        },
+        {
+          "outcome": "unrelated_new_office",
+          "assessment": "Poor fit with the public functional-continuity description and detailed transitional design."
+        }
+      ],
+      "required_resolution": [
+        "Read NSW as-made Act No 61 of 2025, Schedule 1 item 20 and commencement section.",
+        "Read actual proclamation specifying Schedule 1 and 2 commencement and any exceptions.",
+        "Compare consolidated Local Court Act immediately before and after commencement, especially section 14 and Schedule 4 Part 12.",
+        "Check relevant intervening amendments for the scoped transition; do not assume current compilation is identical to the first commenced text."
+      ],
+      "temporal": {
+        "reported_operating_title_transition": "2026-03-28",
+        "legal_abolition_date_verified": null,
+        "legal_successor_start_verified": null,
+        "catalogue_valid_from": null,
+        "catalogue_valid_to": null
+      },
+      "holder_transition": {
+        "model": "generic statutory transition hypothesis",
+        "names_retained": false,
+        "individual_appointments_asserted": false
+      },
+      "frozen_statuses_unchanged": {
+        "identity_status": "provisional",
+        "canonical_entity_id": null,
+        "review_status": "unreviewed",
+        "current_status": "not_assessed"
+      }
+    }
+  ],
+  "authority_paths": [
+    {
+      "id": "LC-AP1",
+      "actor": "Chief Judge",
+      "route": [
+        "published administrative leadership description",
+        "Local Court Executive Office staff support",
+        "sittings, publications, listing, statistics and research"
+      ],
+      "authority_kind": "institutional_administration_description",
+      "source_id": "LC-S02",
+      "legal_chain_complete": false,
+      "judicial_control_asserted": false,
+      "actual_exercise_proven": false,
+      "missing": [
+        "operative statutory provisions",
+        "specific task or instrument applicability"
+      ]
+    },
+    {
+      "id": "LC-AP2",
+      "actor": "Registrar or Deputy Registrar",
+      "route": [
+        "public chamber service description",
+        "availability and inquiry constraints",
+        "procedural information and application assistance"
+      ],
+      "authority_kind": "service_function_description",
+      "source_id": "LC-S07",
+      "legal_chain_complete": false,
+      "determination_power_asserted": false,
+      "actual_exercise_proven": false,
+      "missing": [
+        "operative rules for any proposed judicial function",
+        "specific delegation or authorization where required"
+      ]
+    },
+    {
+      "id": "LC-AP3",
+      "actor": "qualifying NSW Local Court Judge class",
+      "route": [
+        "Commonwealth2026Act Schedule1 items3and5",
+        "arrangement eligibility",
+        "item30 transitional conditions",
+        "qualifying prior arrangement",
+        "particular underlying function"
+      ],
+      "authority_kind": "enacted_conditional_mechanism_partial_chain",
+      "source_id": "LC-S06",
+      "legal_chain_complete": false,
+      "actual_exercise_proven": false,
+      "missing": [
+        "transitional arrangement text",
+        "qualifying prior arrangement text and continuing status",
+        "underlying function conditions"
+      ],
+      "safeguard": "Item30(4) validity saving must accompany any explanation of item30(1)'s condition."
+    }
+  ],
+  "coverage": {
+    "selected_universe": "Role headings and Executive Office staff paragraph on Judiciary page; Registrar/Deputy Registrar chamber-service paragraph on Registries page; Chief-office identity transition only.",
+    "source_ids": [
+      "LC-S01",
+      "LC-S02",
+      "LC-S03",
+      "LC-S04",
+      "LC-S05",
+      "LC-S06",
+      "LC-S07"
+    ],
+    "reused_existing": [
+      {
+        "position_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/317",
+          "record_id": "gpo-0318"
+        },
+        "disposition": "reuse_Chief_Judge_source_description"
+      }
+    ],
+    "candidates": [
+      {
+        "candidate_id": "LC-PC1",
+        "disposition": "research_candidate_only"
+      },
+      {
+        "candidate_id": "LC-PC2",
+        "disposition": "research_candidate_only"
+      },
+      {
+        "candidate_id": "LC-PC3",
+        "disposition": "research_candidate_only"
+      },
+      {
+        "candidate_id": "LC-PC4",
+        "disposition": "research_candidate_only"
+      },
+      {
+        "candidate_id": "LC-PC5",
+        "disposition": "research_candidate_only"
+      },
+      {
+        "candidate_id": "LC-PC6",
+        "disposition": "research_candidate_only"
+      },
+      {
+        "candidate_id": "LC-PC7",
+        "disposition": "research_candidate_only"
+      }
+    ],
+    "excluded_or_deferred": [
+      {
+        "item": "individual names and roster headcounts",
+        "disposition": "excluded_offices_first"
+      },
+      {
+        "item": "State Coroner and Deputy State Coroners",
+        "disposition": "deferred_distinct_capacity_and_court_scope_not_admitted_from_heading"
+      },
+      {
+        "item": "other concurrent tribunal roles in roster",
+        "disposition": "excluded_requires_separate_capacity_evidence"
+      },
+      {
+        "item": "Executive Office institutional unit",
+        "disposition": "not_a_position; staff_pool_candidate_only"
+      },
+      {
+        "item": "JP service at court locations",
+        "disposition": "excluded; service_location_does_not_establish_court_employment_or_registrar_identity"
+      },
+      {
+        "item": "all courthouse-specific positions and other staff jobs",
+        "disposition": "unresolved_source_universe_not_selected"
+      }
+    ],
+    "counts": {
+      "existing_positions_reused": 1,
+      "research_candidates": 7,
+      "role_class_candidates": 5,
+      "acting_capacity_candidates": 1,
+      "staff_pool_candidates": 1,
+      "admissions": 0,
+      "independent_office_count": null
+    },
+    "complete_institution_claimed": false
+  },
+  "recommendations": [
+    {
+      "decision_id": "LC1",
+      "outcome": "accept_bounded_operating_title_description",
+      "rationale": "Record the Court-reported 28 March2026 title transition separately from unresolved legal-office identity; reuse gpo-0318 rather than create another Chief Judge description.",
+      "evidence": [
+        {
+          "source_id": "LC-S01",
+          "locator": "Change of Title 2026"
+        },
+        {
+          "source_id": "LC-S02",
+          "locator": "Opening and Chief Judge heading"
+        }
+      ],
+      "approval_actor": null,
+      "applied": false
+    },
+    {
+      "decision_id": "LC2",
+      "outcome": "retain_identity_unresolved_and_prioritize_successor_verification",
+      "rationale": "Do not approve pure-rename same_as. Prefer a successor hypothesis for research, with the actual enacted abolition, appointment and commencement provisions as the precise completion gate.",
+      "evidence": [
+        {
+          "source_id": "LC-S05",
+          "locator": "Schedule 1 item 20, proposed clauses 22 to 30"
+        },
+        {
+          "source_id": "LC-S04",
+          "locator": "Assent information"
+        },
+        {
+          "source_id": "LC-S01",
+          "locator": "Change of Title 2026"
+        },
+        {
+          "source_id": "LC-S03",
+          "locator": "Unchanged powers/functions/protections paragraph"
+        }
+      ],
+      "approval_actor": null,
+      "applied": false
+    },
+    {
+      "decision_id": "LC3",
+      "outcome": "accept_administrative_and_judicial_authority_distinction_as_source_description",
+      "rationale": "Keep Executive Office support and Chief Judge court administration distinct from case-level judicial authority. Do not add a generic controls edge or certify a complete legal chain.",
+      "evidence": [
+        {
+          "source_id": "LC-S02",
+          "locator": "Local Court Executive Office; Complaints about Judges"
+        },
+        {
+          "source_id": "LC-S07",
+          "locator": "Chamber Service"
+        }
+      ],
+      "approval_actor": null,
+      "applied": false
+    },
+    {
+      "decision_id": "LC4",
+      "outcome": "retain_seven_bounded_research_candidates_for_next_catalogue_review",
+      "rationale": "Five role classes, one acting capacity and one staff pool address operational depth without counting holders or assigning permanent seats. Admission and legal characterization require separate review.",
+      "evidence": [
+        {
+          "source_id": "LC-S02",
+          "locator": "Deputy Chief Judges, Judges, Acting Judges, Assessors and Executive Office sections"
+        },
+        {
+          "source_id": "LC-S07",
+          "locator": "Chamber Service"
+        }
+      ],
+      "approval_actor": null,
+      "applied": false
+    },
+    {
+      "decision_id": "LC5",
+      "outcome": "accept_conditional_federal_mechanism_description_only",
+      "rationale": "Use the enacted Commonwealth arrangement mechanism as an authority-model test, while leaving particular prior arrangements, applicable power and actual exercise unresolved.",
+      "evidence": [
+        {
+          "source_id": "LC-S06",
+          "locator": "Schedule 1 items 3, 5 and 30"
+        }
+      ],
+      "approval_actor": null,
+      "applied": false
+    }
+  ],
+  "gaps": [
+    {
+      "id": "LC-G1",
+      "question": "Did the enacted NSW transition abolish and replace the Chief Magistrate office on the reported date, with what savings?",
+      "next_evidence": "Public as-made Act2025No61, actual commencement proclamation and point-in-time Local Court Act before/after. Direct official access or user-downloaded copies; no contact required.",
+      "reopening_trigger": "Readable authoritative enactment and commencement text are available.",
+      "blocks": [
+        "LC-ID1 legal disposition",
+        "catalogue role-validity dates",
+        "canonical identity changes"
+      ]
+    },
+    {
+      "id": "LC-G2",
+      "question": "Which specific functions can a Local Court Registrar or Deputy Registrar exercise and under which constraints?",
+      "next_evidence": "Local Court Act ss18-23 in applicable version; relevant rules and any Chief Judge/departmental authorization or delegation applicable to a selected function.",
+      "reopening_trigger": "A specific registry function and operative instrument can be verified together.",
+      "blocks": [
+        "legal authority edge",
+        "complete registry decision chain"
+      ]
+    },
+    {
+      "id": "LC-G3",
+      "question": "Which prior Commonwealth arrangement is continued, for which judges and which function?",
+      "next_evidence": "Gazetted item30(2) arrangement C2026G00175, qualifying prior arrangement, underlying enactment and any subsequent revocation/amendment. Registry metadata is a lead only.",
+      "reopening_trigger": "Both transitional and qualifying prior arrangements plus underlying provision are readable.",
+      "blocks": [
+        "certified federal power assignment"
+      ]
+    },
+    {
+      "id": "LC-G4",
+      "question": "How do the former Deputy Chief Magistrate and Magistrate classes map to later classes at legal-office level?",
+      "next_evidence": "Resolve LC-G1, then compare those classes with their particular transitional provisions; independent permanent positions must not be inferred from website rosters.",
+      "reopening_trigger": "LC-G1 source completion and explicit expansion of the identity-case scope.",
+      "blocks": [
+        "additional identity decisions"
+      ]
+    },
+    {
+      "id": "LC-G5",
+      "question": "Which Executive Office jobs and location-qualified registry positions are publicly identifiable?",
+      "next_evidence": "Published role descriptions or structure documents giving position boundaries, not person lists.",
+      "reopening_trigger": "A sufficiently specific official position description is available.",
+      "blocks": [
+        "staff-pool expansion into individual jobs",
+        "whole-institution coverage claim"
+      ]
+    }
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "schemas_changed": false,
+    "canonical_entities_created": 0,
+    "identity_merges_applied": 0,
+    "approved_identity_decisions": 0,
+    "authority_edges_applied": 0,
+    "holders_retained": false,
+    "individual_appointments_created": 0,
+    "source_bytes_archived": false,
+    "source_retrieval_hashes_claimed": false,
+    "database_writes": false,
+    "outreach": false,
+    "mcp_deployment": false,
+    "browser_application_integration": false,
+    "holds_released": [],
+    "prior_reviews_modified": false
+  },
+  "validation": {
+    "source_ids_unique": true,
+    "recommendations_pending_user": true,
+    "local_ref_bindings_resolved": true,
+    "source_text_and_visual_limits": "HTML is read; Bill PDF text read but PDF visual inspection unavailable; NSW enacted/current/historical/proclamation fulltext not verified.",
+    "counts_are_research_objects_not_office_census": true
+  }
+}

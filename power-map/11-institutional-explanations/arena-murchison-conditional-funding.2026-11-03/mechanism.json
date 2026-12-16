@@ -1,0 +1,84 @@
+{
+  "actors": [
+    {
+      "role": "ARENA",
+      "type": "agency",
+      "scope": "Programme administrator and issuer of the announcement; kept separate from Board and Minister.",
+      "case_limit": "Actual authorised signatory/delegation not established."
+    },
+    {
+      "role": "ARENA Board",
+      "type": "board",
+      "scope": "Guidelines assign financial-assistance approval, with possible delegation.",
+      "case_limit": "No Murchison Board resolution or delegated approval instrument read."
+    },
+    {
+      "role": "Minister for Climate Change and Energy",
+      "type": "ministerial office",
+      "scope": "Guidelines report guideline approval and a project-assistance approval requirement above $50m.",
+      "case_limit": "Underlying historical statutory text and actual Murchison ministerial approval not independently verified."
+    },
+    {
+      "role": "DCCEEW",
+      "type": "department",
+      "scope": "Reported programme design/consultation partner.",
+      "case_limit": "Not inferred to be grant signatory or project operator."
+    },
+    {
+      "role": "Copenhagen Infrastructure Partners / Murchison Green Hydrogen Project",
+      "type": "sponsor_and_project_distinguished",
+      "scope": "Announcement and annual report associate CIP with the WA project.",
+      "case_limit": "Project is not automatically a legal entity; exact recipient company, ABN and contracting party unresolved."
+    }
+  ],
+  "stages": [
+    {
+      "id": "M1",
+      "stage": "Programme design and approval",
+      "mechanism": "Guidelines p3 describe programme approval and actor responsibilities.",
+      "anchor_id": "guidelines-authority",
+      "case_limit": "No independent statutory or actual project-approval verification."
+    },
+    {
+      "id": "M2",
+      "stage": "Assessment and offer",
+      "mechanism": "Guidelines pp8\u20139/19 distinguish high-merit assessment and a nonbinding offer to negotiate with conditions/bid-bond requirements.",
+      "anchor_id": "guidelines-offer",
+      "case_limit": "Murchison application, scores, offer letter, bond and original approvals not read."
+    },
+    {
+      "id": "M3",
+      "stage": "Agreement",
+      "mechanism": "Guidelines p20 condition funding offers/payments on execution and provide for negotiated rights, budget and knowledge-sharing plan.",
+      "anchor_id": "guidelines-agreement",
+      "case_limit": "Public announcement or confidentiality rule does not prove execution; actual counterparty and terms unverified."
+    },
+    {
+      "id": "M4",
+      "stage": "Production support",
+      "mechanism": "Guidelines p4/26\u201327 describe per-unit support, proposed quarterly arrears, maximum ten years, certification and reconciliation; actual final details may vary through negotiation.",
+      "anchor_id": "guidelines-production",
+      "case_limit": "Allocation is not expenditure, construction, production, jobs or emissions reduction. No actual payment or performance proved."
+    },
+    {
+      "id": "M5",
+      "stage": "Separate unsuccessful-applicant rebate",
+      "mechanism": "Guidelines Part6 permits a discretionary rebate subject to criteria and evidence; Offer-to-Negotiate recipients are excluded.",
+      "anchor_id": "guidelines-rebate",
+      "case_limit": "Do not universalise production-only payments across every programme mechanism. No Murchison rebate entitlement/payment claimed."
+    }
+  ],
+  "quantity_controls": {
+    "reported_conditional_commitment": {
+      "amount": 814000000,
+      "currency": "AUD",
+      "not": "paid amount, expenditure, total project cost or unconditional debt"
+    },
+    "reported_project_scale": {
+      "value": 1500,
+      "unit": "MW",
+      "not": "realised production, energy output, money or commissioned capacity"
+    }
+  },
+  "canonical_ids_allocated": []
+}

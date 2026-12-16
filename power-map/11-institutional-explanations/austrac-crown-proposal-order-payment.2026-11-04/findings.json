@@ -1,0 +1,134 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11"
+  ],
+  "bounded_question": "How did the Crown parties\u2019 proposed civil penalty become a Court order, and what do the selected primary records establish about payment and remediation?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/newcastle-access-revocation-deeming.2026-11-04/findings.json",
+    "sha256": "f1eeb877e2b7f80a33f830c555883f0e005d5e0591adc34849536fc60a300c7c"
+  },
+  "rows": [
+    {
+      "id": "CR1",
+      "finding": "The30May2023 release describes a proposed450m penalty, not an order.",
+      "anchor_ids": [
+        "proposal-stage",
+        "ruling-account"
+      ],
+      "qualification": "The11July release is a later institutional account; same agency repetition is not independent corroboration.",
+      "claim_type": "attributed_institutional_account"
+    },
+    {
+      "id": "CR2",
+      "finding": "Published case NSD134of2022 names the CEO applicant and two company respondents in their stated capacities.",
+      "anchor_ids": [
+        "court-parties",
+        "index-identity"
+      ],
+      "qualification": "No group/parent/Blackstone identity merge or automatic extension of liability; no canonical admission.",
+      "claim_type": "primary_record_identity_observation"
+    },
+    {
+      "id": "CR3",
+      "finding": "The published Court record contains civil declarations and an assessed penalty, distinct from a criminal conviction.",
+      "anchor_ids": [
+        "court-civil",
+        "court-assessment"
+      ],
+      "qualification": "No finding that every transaction was laundered; no independent historical Act/Rules edition review or general current-law opinion.",
+      "claim_type": "primary_court_record_observation"
+    },
+    {
+      "id": "CR4",
+      "finding": "Orders7\u20139 allocate300m/150m, payable to Commonwealth, through combined125m/125m/200m instalments within28days/1year/2years. Order14 separately requires3.4m costs to applicant within28days.",
+      "anchor_ids": [
+        "court-money"
+      ],
+      "qualification": "Instalments are combined totals, not each company\u2019s separate schedule. Ordered amounts are not cash settlement, damages or measured illicit profits.",
+      "claim_type": "primary_court_record_observation"
+    },
+    {
+      "id": "CR5",
+      "finding": "Orders10\u201315 retain conditional interest, default, reporting and variation/application mechanisms.",
+      "anchor_ids": [
+        "court-conditions"
+      ],
+      "qualification": "Zero interest is conditional. No default, variation, entry date, affidavit delivery or application verified; order date alone cannot establish those events.",
+      "claim_type": "primary_court_record_observation"
+    },
+    {
+      "id": "CR6",
+      "finding": "Selected2025\u201326 annual accounts report aggregate court-ordered fines200.045m and fees/fines cash200.463m; the receipt-recognition policy does not identify Crown as payer.",
+      "anchor_ids": [
+        "annual-money",
+        "annual-scope"
+      ],
+      "qualification": "These are aggregate reported receipts, not merely an order; nevertheless no Crown instalment/date, full settlement or non-payment can be inferred. No causal/remediation conclusion.",
+      "claim_type": "attributed_accounting_report_with_scope_limit"
+    },
+    {
+      "id": "CR7",
+      "finding": "AUSTRAC describes ongoing remediation efforts; this is not independent completed-compliance evidence.",
+      "anchor_ids": [
+        "proposal-stage",
+        "ruling-account"
+      ],
+      "qualification": "Court penalty, money receipt, remedial work and financial-crime outcomes are distinct. Search coverage is bounded, not absence evidence for appeal or later events.",
+      "claim_type": "analyst_evidence_limit"
+    },
+    {
+      "id": "CR8",
+      "finding": "Research recommendation: retain proposed, ordered, payable, received and remediated as separate stages with respondent capacities and conditions.",
+      "anchor_ids": [
+        "proposal-stage",
+        "court-money",
+        "court-conditions",
+        "annual-money"
+      ],
+      "qualification": "Assistant mode2 research acceptance only; no adoption/application/ID allocation. Stronger payment claims require a permissible Crown-specific primary receipt/account; statutory follow-up must use historically applicable editions.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "temporal_scope": {
+    "observed_on": "2026-11-04",
+    "proposal_date": "2023-05-30",
+    "order_date": "2023-07-11",
+    "judgment_entry_date": null,
+    "annual_period_end": "2026-06-30",
+    "historical_Act_independently_read": false,
+    "later_appeal_variation_or_current_status_verified": false
+  },
+  "amount_checks": {
+    "currency": "AUD",
+    "penalties_millions": [
+      300,
+      150
+    ],
+    "combined_instalments_millions": [
+      125,
+      125,
+      200
+    ],
+    "separate_costs_millions": 3.4,
+    "penalty_payee": "Commonwealth of Australia",
+    "costs_payee": "applicant",
+    "actual_Crown_payments_verified": false,
+    "annual2026_court_fines_thousands": 200045,
+    "annual2026_fees_fines_cash_thousands": 200463,
+    "annual_figures_Crown_attributed": false
+  },
+  "stage_boundaries": {
+    "canonical_company_trust_parent_identity_admitted": false,
+    "criminal_conviction_or_every_transaction_laundered_established": false,
+    "full_historical_Act_Rules_or_current_law_verified": false,
+    "judgment_entry_service_appeal_variation_default_verified": false,
+    "Crown_specific_cash_receipt_or_full_settlement_verified": false,
+    "completed_remediation_or_causal_outcomes_verified": false
+  }
+}

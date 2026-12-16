@@ -1,0 +1,533 @@
+{
+  "sources": [
+    {
+      "id": "b4-reg-cer-members",
+      "url": "https://cer.gov.au/about-us/who-we-are",
+      "title": "Who we are",
+      "publisher": "Clean Energy Regulator",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "The Regulator; Current members / Chair and member labels",
+      "scope": "Combined Chair and CEO description and non-chair member roles",
+      "limits": "Only role labels retained; former-member biographies, appointment dates, membership numbers and legal powers excluded."
+    },
+    {
+      "id": "b4-reg-cer-chart-route",
+      "url": "https://cer.gov.au/about-us/who-we-are/organisational-structure",
+      "title": "Organisational structure",
+      "publisher": "Clean Energy Regulator",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Main text and organisational-chart download link",
+      "scope": "Route for deeper executive research",
+      "limits": "HTML read; linked graphic/chart not inspected. No named executive roles inferred from it. Search previews with prior acting arrangements were not treated as current evidence."
+    },
+    {
+      "id": "b4-reg-reef-board",
+      "url": "https://www.gbrmpa.gov.au/about-us/our-board",
+      "title": "Our Board",
+      "publisher": "Great Barrier Reef Marine Park Authority",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening board description; Responsibilities; Reef Authority Board members",
+      "scope": "Chairperson, Chief Executive Officer and other board membership descriptions",
+      "limits": "Current-section role labels only; historic meeting attendance and biographies excluded. No representation quotas, appointment powers, legal authority or board/CEO control edge imported."
+    },
+    {
+      "id": "b4-reg-casa-board",
+      "url": "https://www.casa.gov.au/about-us/who-we-are/our-board/about-our-board",
+      "title": "About our Board",
+      "publisher": "Civil Aviation Safety Authority",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening composition paragraph; Chair, Deputy Chair and Board member headings",
+      "scope": "Governing Board role descriptions",
+      "limits": "No membership count derived: introductory composition text and the profile list need reconciliation. CEO/Director is recorded once, not duplicated as a generic director. Personal external roles excluded."
+    },
+    {
+      "id": "b4-reg-casa-chart",
+      "url": "https://www.casa.gov.au/about-us/who-we-are/about-casa/our-organisational-chart-accessible-text-version",
+      "title": "Our organisational chart - accessible text version",
+      "publisher": "Civil Aviation Safety Authority",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Organisation structure / CEO and Executive Manager lines",
+      "scope": "Combined CEO and Director of Aviation Safety plus selected executive management jobs",
+      "limits": "Accessible HTML last updated 28 September 2026. Reporting lines are not imported; names and acting arrangements excluded. Combined finance executive title remains one job."
+    },
+    {
+      "id": "b4-reg-amsa-board",
+      "url": "https://www.amsa.gov.au/about/who-we-are/amsa-board",
+      "title": "AMSA Board",
+      "publisher": "Australian Maritime Safety Authority",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Opening board composition list; Our Board members",
+      "scope": "Chairperson, Deputy Chairperson, CEO and other member descriptions",
+      "limits": "No capacity imported. Unnamed portfolio-department office requires separate identity research; it is excluded from the other-member pool. Biographies and appointment dates excluded."
+    },
+    {
+      "id": "b4-reg-amsa-executive",
+      "url": "https://www.amsa.gov.au/about/who-we-are/executive-team",
+      "title": "Executive team",
+      "publisher": "Australian Maritime Safety Authority",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Members of the Executive headings",
+      "scope": "CEO, Chief Operating Officer and scoped Executive Director jobs",
+      "limits": "Page last updated 3 August 2026. Titles only; no reporting edges, current occupancy or statutory delegations retained."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "au_cer_chair_ceo",
+      "title": "Chair and Chief Executive Officer",
+      "body": "Clean Energy Regulator",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "regulator_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-cer-members"
+      ],
+      "locator": "Current members / Chair heading and combined Chair and Chief Executive Officer description",
+      "limit": "One published combined leadership description, not two seats. No holder, appointment term, current status or legal powers; regulator-head type is analytical."
+    },
+    {
+      "key": "au_cer_other_members_pool",
+      "title": "Other Regulator member places",
+      "body": "Clean Energy Regulator — Regulator",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b4-reg-cer-members"
+      ],
+      "locator": "The Regulator and Current members / Member headings",
+      "limit": "Analytical governing-body member pool excludes Chair/CEO. It is not an advisory panel or a claim about a corporate board; no numbered seats or capacity."
+    },
+    {
+      "key": "au_reef_chairperson",
+      "title": "Chairperson",
+      "body": "Great Barrier Reef Marine Park Authority — Authority Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-reef-board"
+      ],
+      "locator": "Opening description; Reef Authority Board members / Chairperson",
+      "limit": "Chair role only; board and agency contexts are distinct navigation contexts, not separate canonical legal-entity findings."
+    },
+    {
+      "key": "au_reef_ceo",
+      "title": "Chief Executive Officer",
+      "body": "Great Barrier Reef Marine Park Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-reef-board"
+      ],
+      "locator": "Responsibilities and Reef Authority Board members / Chief Executive Officer",
+      "limit": "Recorded once across executive and board contexts. No claim that the Board directs the CEO in every statutory function; no authority edge imported."
+    },
+    {
+      "key": "au_reef_other_members_pool",
+      "title": "Other Authority Board member places",
+      "body": "Great Barrier Reef Marine Park Authority — Authority Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b4-reg-reef-board"
+      ],
+      "locator": "Reef Authority Board members / profiles other than Chairperson and Chief Executive Officer",
+      "limit": "Analytical pool excludes Chairperson and CEO. Expertise/representation descriptions are not split into numbered seats or inferred personal attributes; no capacity claim."
+    },
+    {
+      "key": "au_casa_chair",
+      "title": "Chair of the CASA Board",
+      "body": "Civil Aviation Safety Authority — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-casa-board"
+      ],
+      "locator": "Board members / Chair of the CASA Board heading",
+      "limit": "Published chair role, not the holder's former or external offices. No powers or appointments imported."
+    },
+    {
+      "key": "au_casa_deputy_chair",
+      "title": "Deputy Chair of the CASA Board",
+      "body": "Civil Aviation Safety Authority — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_deputy_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-casa-board"
+      ],
+      "locator": "Board members / Deputy Chair of the CASA Board heading",
+      "limit": "Deputy-chair function only; no vacancy, headcount or membership-capacity inference."
+    },
+    {
+      "key": "au_casa_other_members_pool",
+      "title": "Other non-executive Board member places",
+      "body": "Civil Aviation Safety Authority — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b4-reg-casa-board"
+      ],
+      "locator": "Opening composition description and Board member profiles",
+      "limit": "Analytical pool excludes Chair, Deputy Chair and CEO/Director of Aviation Safety. No capacity inferred from inconsistent introductory/profile counts; not a statutory partition finding."
+    },
+    {
+      "key": "au_casa_ceo_das",
+      "title": "Director of Aviation Safety/Chief Executive Officer",
+      "body": "Civil Aviation Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "regulator_head",
+        "statutory_director"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-casa-chart"
+      ],
+      "locator": "Organisation structure / Director of Aviation Safety/Chief Executive Officer",
+      "limit": "One combined published position, not separate director and CEO seats. No current holder or delegated aviation powers."
+    },
+    {
+      "key": "au_casa_exec_air_navigation",
+      "title": "Executive Manager — Air Navigation, Airspace and Risk",
+      "body": "Civil Aviation Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-casa-chart"
+      ],
+      "locator": "Organisation structure / Air Navigation, Airspace and Risk / Executive Manager",
+      "limit": "Scope is composed from the chart's unit and title. Division-head mapping is provisional, not a formal APS classification or enduring unit identity. No reporting edge."
+    },
+    {
+      "key": "au_casa_exec_operations",
+      "title": "Executive Manager — National Operations and Standards",
+      "body": "Civil Aviation Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-casa-chart"
+      ],
+      "locator": "Organisation structure / National Operations and Standards / Executive Manager",
+      "limit": "Scope is composed from the chart's unit and title. Division-head mapping is provisional, not a formal APS classification or enduring unit identity. No reporting edge."
+    },
+    {
+      "key": "au_casa_exec_oversight",
+      "title": "Executive Manager — Regulatory Oversight",
+      "body": "Civil Aviation Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-casa-chart"
+      ],
+      "locator": "Organisation structure / Regulatory Oversight / Executive Manager",
+      "limit": "Scope is composed from the chart's unit and title. Division-head mapping is provisional, not a formal APS classification or enduring unit identity. No reporting edge."
+    },
+    {
+      "key": "au_casa_exec_engagement",
+      "title": "Executive Manager — Stakeholder Engagement",
+      "body": "Civil Aviation Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-casa-chart"
+      ],
+      "locator": "Organisation structure / Stakeholder Engagement / Executive Manager",
+      "limit": "Scope is composed from the chart's unit and title. Division-head mapping is provisional, not a formal APS classification or enduring unit identity. No reporting edge."
+    },
+    {
+      "key": "au_casa_exec_corporate",
+      "title": "Executive Manager — Corporate Services",
+      "body": "Civil Aviation Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-casa-chart"
+      ],
+      "locator": "Organisation structure / Corporate Services / Executive Manager",
+      "limit": "Scope is composed from the chart's unit and title. Division-head mapping is provisional, not a formal APS classification or enduring unit identity. No reporting edge."
+    },
+    {
+      "key": "au_casa_exec_finance_cfo",
+      "title": "Executive Manager and Chief Financial Officer — Finance, International, Audit and Governance",
+      "body": "Civil Aviation Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head",
+        "chief_finance_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-casa-chart"
+      ],
+      "locator": "Organisation structure / Finance, International, Audit and Governance / Executive Manager and Chief Financial Officer",
+      "limit": "One combined scoped job with two analytical types. Acting prefix does not create another office; no budget delegation or legal authority asserted."
+    },
+    {
+      "key": "au_amsa_chairperson",
+      "title": "Chairperson",
+      "body": "Australian Maritime Safety Authority — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-amsa-board"
+      ],
+      "locator": "Opening composition list / Chairperson",
+      "limit": "Board role only; no legal accountability or appointment edge imported."
+    },
+    {
+      "key": "au_amsa_deputy_chairperson",
+      "title": "Deputy Chairperson",
+      "body": "Australian Maritime Safety Authority — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_deputy_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-amsa-board"
+      ],
+      "locator": "Opening composition list / Deputy Chairperson",
+      "limit": "Published deputy-chair role; no holder, occupancy, powers or capacity claim."
+    },
+    {
+      "key": "au_amsa_other_members_pool",
+      "title": "Other Board member places",
+      "body": "Australian Maritime Safety Authority — Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b4-reg-amsa-board"
+      ],
+      "locator": "Opening composition list / other members",
+      "limit": "Pool excludes Chairperson, Deputy Chairperson, CEO and portfolio-department office member. The unnamed departmental office remains unresolved. No numbered seats or capacity."
+    },
+    {
+      "key": "au_amsa_ceo",
+      "title": "Chief Executive Officer",
+      "body": "Australian Maritime Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "regulator_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-amsa-executive"
+      ],
+      "locator": "Members of the Executive / Chief Executive Officer",
+      "limit": "Recorded once, not separately duplicated through board membership. Regulatory-head mapping does not exhaust environmental protection and search-and-rescue functions."
+    },
+    {
+      "key": "au_amsa_coo",
+      "title": "Chief Operating Officer",
+      "body": "Australian Maritime Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "chief_operating_officer"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-amsa-executive"
+      ],
+      "locator": "Members of the Executive / Chief Operating Officer",
+      "limit": "Published organisational job only. No current occupancy or operational delegation."
+    },
+    {
+      "key": "au_amsa_exec_maritime",
+      "title": "Executive Director, Maritime Safety and Environmental Compliance",
+      "body": "Australian Maritime Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-amsa-executive"
+      ],
+      "locator": "Members of the Executive / Executive Director, Maritime Safety and Environmental Compliance",
+      "limit": "Analytical division-head mapping of scoped executive job, not corporate-board director status. No reporting edge or delegated powers."
+    },
+    {
+      "key": "au_amsa_exec_regulation",
+      "title": "Executive Director, Regulation and Vessel Certification",
+      "body": "Australian Maritime Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-amsa-executive"
+      ],
+      "locator": "Members of the Executive / Executive Director, Regulation and Vessel Certification",
+      "limit": "Analytical division-head mapping of scoped executive job, not corporate-board director status. No reporting edge or delegated powers."
+    },
+    {
+      "key": "au_amsa_exec_response",
+      "title": "Executive Director, Response and Capability",
+      "body": "Australian Maritime Safety Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b4-reg-amsa-executive"
+      ],
+      "locator": "Members of the Executive / Executive Director, Response and Capability",
+      "limit": "Analytical division-head mapping of scoped executive job, not corporate-board director status. No reporting edge or delegated powers."
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "directory_label": "Clean Energy Regulator",
+      "status": "sampled",
+      "source_ids": [
+        "b4-reg-cer-members",
+        "b4-reg-cer-chart-route"
+      ],
+      "seed_keys": [
+        "au_cer_chair_ceo",
+        "au_cer_other_members_pool"
+      ],
+      "gaps": [
+        "Executive divisions, lower-level roles and chart graphics remain unenumerated.",
+        "Separate legal office analysis is required before treating combined Chair/CEO wording as a statutory identity conclusion."
+      ]
+    },
+    {
+      "directory_label": "Great Barrier Reef Marine Park Authority",
+      "status": "sampled",
+      "source_ids": [
+        "b4-reg-reef-board"
+      ],
+      "seed_keys": [
+        "au_reef_chairperson",
+        "au_reef_ceo",
+        "au_reef_other_members_pool"
+      ],
+      "gaps": [
+        "Board representation categories, advisory committees and further executive jobs remain unenumerated.",
+        "Do not derive current membership from historic meeting lists on the same page."
+      ]
+    },
+    {
+      "directory_label": "Civil Aviation Safety Authority",
+      "status": "sampled",
+      "source_ids": [
+        "b4-reg-casa-board",
+        "b4-reg-casa-chart"
+      ],
+      "seed_keys": [
+        "au_casa_chair",
+        "au_casa_deputy_chair",
+        "au_casa_other_members_pool",
+        "au_casa_ceo_das",
+        "au_casa_exec_air_navigation",
+        "au_casa_exec_operations",
+        "au_casa_exec_oversight",
+        "au_casa_exec_engagement",
+        "au_casa_exec_corporate",
+        "au_casa_exec_finance_cfo"
+      ],
+      "gaps": [
+        "Introductory Board composition counts and profile list need reconciliation; no count is imported.",
+        "Industry Complaints Commissioner, secretariat, general counsel, lower managers and advisory roles remain outside this bounded sample."
+      ]
+    },
+    {
+      "directory_label": "Australian Maritime Safety Authority",
+      "status": "sampled",
+      "source_ids": [
+        "b4-reg-amsa-board",
+        "b4-reg-amsa-executive"
+      ],
+      "seed_keys": [
+        "au_amsa_chairperson",
+        "au_amsa_deputy_chairperson",
+        "au_amsa_other_members_pool",
+        "au_amsa_ceo",
+        "au_amsa_coo",
+        "au_amsa_exec_maritime",
+        "au_amsa_exec_regulation",
+        "au_amsa_exec_response"
+      ],
+      "gaps": [
+        "The portfolio-department office on the Board is unnamed in the composition list and remains unresolved.",
+        "Lower operational leadership, statutory appointees and committee offices remain unenumerated."
+      ]
+    }
+  ]
+}

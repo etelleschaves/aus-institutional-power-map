@@ -1,0 +1,33 @@
+{
+  "review_kind": "assistant_exact_byte_source_review_not_independent_human_signoff",
+  "reviewed_on": "2026-10-04",
+  "reviewer": "assistant",
+  "method": "Read all normalized page text offline from each retained original, checked raw hash, reviewed titles and case boundaries, and reconciled the portal document-link population. No refetch for acceptance, script execution, browser rendering or attachments fetched.",
+  "records": [
+    {
+      "inventory_id": "X12",
+      "sha256": "fc8d80a07f5eb243bc5a1106f2272fe4aa7b5e7babe09551a182f6a9bfc33eb1",
+      "capture_receipt": "capture-x12.json",
+      "disposition": "accepted_new_restricted_baseline",
+      "permitted_use": "Historical section and case-disambiguation context only",
+      "findings": ["The 2022 historical section reports exhibition ending on 29 April 2022.", "The page separately discusses a later 2026 concept application and rezoning proposal; those facts and links are excluded from the historical case."],
+      "visual_check": "not_rendered; source-text review only",
+      "historical_drift_explained": false
+    },
+    {
+      "inventory_id": "X14",
+      "sha256": "08dda68d6487f2abd5d455ee0a23b15e008134d954145238f1df4d98cfaf4de8",
+      "capture_receipt": "capture-x14.json",
+      "disposition": "accepted_new_restricted_baseline",
+      "permitted_use": "PP-2021-3265 historical narrative, source metadata and separately located conflicting fields",
+      "findings": ["Narrative and Previous exhibition dates report 29 April 2022; Exhibition Start-End Date reports 30 April 2022.", "All 119 sealed portal document URLs match, including 32 selected and 87 unselected; none were fetched from this page.", "The link to the later 2026 proposal was not followed and is excluded.", "Listed staff contact details are not copied into research records or used to create people."],
+      "visual_check": "not_rendered; source-text and HTML label review only",
+      "historical_drift_explained": false
+    }
+  ],
+  "normalization_is_not_semantic_equivalence_proof": true,
+  "historical_capture_receipts_unchanged": true,
+  "H1_H6_closed": [],
+  "canonical_writes": 0,
+  "independent_human_signoff": false
+}

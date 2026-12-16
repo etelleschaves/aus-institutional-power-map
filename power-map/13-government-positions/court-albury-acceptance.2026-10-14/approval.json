@@ -1,0 +1,73 @@
+{
+  "document_type": "court_albury_bounded_research_acceptance",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-14",
+  "approval_actor": "user",
+  "user_instruction": "all approved",
+  "approval_context": "User approved the four recommendations presented immediately before this request: LCF1, ALF1, ALF2 and LGL1, as bounded research acceptance without catalogue/canonical application.",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approved_decision_ids": [
+    "LCF1",
+    "ALF1",
+    "ALF2",
+    "LGL1"
+  ],
+  "approved_review_index": {
+    "path": "power-map/13-government-positions/court-albury-instruments.2026-10-14/recommendations.json",
+    "sha256": "7b30e53fe5e78806e7bbea6635150e97c7e472ce2dbc5cd94c0592eae37c8303"
+  },
+  "approved_decision_sheet": {
+    "path": "power-map/13-government-positions/court-albury-instruments.2026-10-14/README.md",
+    "sha256": "e53753cc745ad94d61a90497203eab7179ff59a404a3eb7ad279a529323de451"
+  },
+  "retained_global_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "scope": "Record exact accepted scopes, resolve the bounded Chief-office research comparison and accept the Albury/statutory narrowing while retaining substantive gaps and source limits.",
+  "not_authorized": [
+    "Catalogue/canonical changes or continuity-queue application",
+    "Holder/appointment records or operational validity fields",
+    "Release of global or catalogue-admission holds",
+    "New research, source archives, database/UI/schema changes, outreach/emails or MCP deployment"
+  ],
+  "preservation": {
+    "baseline_ref": {
+      "path": "power-map/13-government-positions/court-albury-instruments.2026-10-14/preservation-baseline.json",
+      "sha256": "ada7e8778415467a2377a407e4c40c74d08b1bc04f1255e350139781d5e85b49"
+    },
+    "review_receipt_ref": {
+      "path": "power-map/13-government-positions/court-albury-instruments.2026-10-14/verification.json",
+      "sha256": "84c3f684fd5b762faff5da228718b26aa60f296b2a29250b839967661598d883"
+    },
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "a53c0387f582d6c8d8f3b72e1611896950dc62d5e0232fdb7b70e01abbf1ee6d"
+    },
+    "navigation_after_sha256": "e72d933630d8ed7ac990ecf7b13bc4249e42d3e23562c36031582f436801a4c3"
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_identity_changed": false,
+    "continuity_queue_changed": false,
+    "database_writes": false,
+    "holder_records_added": 0,
+    "source_archive_added": false,
+    "outreach": false,
+    "mcp_deployed": false,
+    "global_holds_released": []
+  }
+}

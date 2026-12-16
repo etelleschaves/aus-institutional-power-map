@@ -1,0 +1,41 @@
+{
+  "acceptance_lock": {
+    "path": "power-map/08-procurement-consulting/review/outputs/procurement-landscape-v0.1.0/procurement-landscape-application-acceptance-lock.2026-09-26.json",
+    "sha256": "b25285ba91bd3c508a177d6108f73e97c6820652c4906184766e8209f577ab52"
+  },
+  "application_revision": "0.1.1",
+  "approval_received_at": "2026-09-27T22:41:07Z",
+  "approval_source": "user_relayed_coworker_confirmation",
+  "checklist": {
+    "approved_items": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "item_count": 10,
+    "status": "all_approved"
+  },
+  "decision": "approve",
+  "frozen_read_model_sha256": "de3e405d054424d70497c3f93fcbd0e0dfb58844e3a23b6403b9f07e9930ec3e",
+  "mcp_deployment_authorized": false,
+  "notes": "The user reported that the coworker approved every item on the exact locked application acceptance checklist.",
+  "reviewer_id": "M",
+  "scope": {
+    "approved": [
+      "displayed population and reported-value totals",
+      "agency and supplier rankings",
+      "agency, supplier, category, date and value filters",
+      "entity and relationship profiles",
+      "contract-notice and evidence drilldowns",
+      "relationship consolidation presentation",
+      "exclusion and unresolved-record presentation",
+      "methodology and interpretation boundaries",
+      "owner-private deployment of application revision 0.1.1"
+    ],
+    "not_authorized": [
+      "canonical database writes",
+      "resolution of the National Environmental Protection Agency identity",
+      "MCP registration, activation or deployment",
+      "change to the owner-private site audience"
+    ]
+  },
+  "site_source_commit": "b3d374bf129d4bcad5a132af2109c6c419aba2bb",
+  "status": "approved",
+  "version": "0.1.0"
+}

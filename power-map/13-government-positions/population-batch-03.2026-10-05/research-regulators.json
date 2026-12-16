@@ -1,0 +1,343 @@
+{
+  "sources": [
+    {
+      "id": "b3-reg-asic-governance",
+      "url": "https://www.asic.gov.au/about-asic/what-we-do/how-we-operate/asics-governance-and-accountability",
+      "title": "ASIC's governance and accountability",
+      "publisher": "Australian Securities and Investments Commission",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Commission and Accountable Authority; Commission meetings; Statutory responsibilities of Commissioners",
+      "scope": "Chair and Commission membership labels; governing rather than external advisory context",
+      "limits": "Existence and label evidence only. Governance prose is not imported as powers, appointment or accountability edges. Other membership is an analytical partition excluding chair/deputy functions, not a statutory seat class."
+    },
+    {
+      "id": "b3-reg-asic-structure",
+      "url": "https://www.asic.gov.au/about-asic/what-we-do/our-structure",
+      "title": "Our structure",
+      "publisher": "Australian Securities and Investments Commission",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Chief Executive Officer heading; Commission opening description",
+      "scope": "Chief Executive Officer role label",
+      "limits": "Full HTML retrieval exposes the CEO heading but not dynamic leadership cards. No holder or occupancy inferred; separate governance HTML supports Chair and commissioner labels. Linked PDF chart not inspected."
+    },
+    {
+      "id": "b3-reg-apra-structure",
+      "url": "https://www.apra.gov.au/about-us/our-accountabilities-and-governance/apras-organisation-structure",
+      "title": "APRA's organisation structure",
+      "publisher": "Australian Prudential Regulation Authority",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "APRA's Executive Leadership Team; Divisions of APRA",
+      "scope": "Executive Board role labels and six published divisional Executive Director descriptions",
+      "limits": "Page describes structure as of 1 October 2026. Retained office titles only; personal names, headcounts, reporting relationships and capacities excluded. Divisional titles can change with reorganisations."
+    },
+    {
+      "id": "b3-reg-apra-governance",
+      "url": "https://www.apra.gov.au/about-us/our-accountabilities-and-governance",
+      "title": "Our accountabilities and governance",
+      "publisher": "Australian Prudential Regulation Authority",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Our governance",
+      "scope": "Executive Board context as distinct from supporting governance committees",
+      "limits": "Used to classify institutional context, not to import legal powers, appointments, capacity, tenure or accountability relationships. Governing board is not treated as an advisory panel."
+    },
+    {
+      "id": "b3-reg-austrac-ceo",
+      "url": "https://www.austrac.gov.au/about-us/what-we-do/our-ceo",
+      "title": "Our CEO",
+      "publisher": "Australian Transaction Reports and Analysis Centre",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "AUSTRAC Chief Executive Officer heading",
+      "scope": "Chief Executive Officer role label",
+      "limits": "No holder, term, current occupancy or external board memberships retained. Regulator-head mapping does not exhaust the institution's financial-intelligence function."
+    },
+    {
+      "id": "b3-reg-austrac-chart-route",
+      "url": "https://www.austrac.gov.au/about-us/what-we-do/our-organisational-chart",
+      "title": "Our organisational chart",
+      "publisher": "Australian Transaction Reports and Analysis Centre",
+      "accessed_on": "2026-10-05",
+      "access_state": "html_read",
+      "locator": "Main content: organisational chart download",
+      "scope": "HTML discovery route for further executive-office research",
+      "limits": "Landing page read; linked May 2026 PDF not opened. No deputy or executive positions inferred from the link or search preview."
+    }
+  ],
+  "position_seeds": [
+    {
+      "key": "au_asic_chair",
+      "title": "Chair",
+      "body": "Australian Securities and Investments Commission — Commission",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "regulator_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-reg-asic-governance"
+      ],
+      "locator": "Commission and Accountable Authority; Commission meetings",
+      "limit": "Regulatory leadership role; separate from Chief Executive Officer. Accountable Authority wording is not a second seat or an imported legal powers claim."
+    },
+    {
+      "key": "au_asic_other_commissioners_pool",
+      "title": "Other Commissioner places",
+      "body": "Australian Securities and Investments Commission — Commission",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "regulator_commissioner"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b3-reg-asic-governance"
+      ],
+      "locator": "Framework description of Commissioners; Statutory responsibilities of Commissioners",
+      "limit": "Analytical pool excludes Chair and any Deputy Chair function. Not a statutory ordinary-member class; no capacity, vacancy inference or numbered seats. Deputy-chair role research remains pending."
+    },
+    {
+      "key": "au_asic_ceo",
+      "title": "Chief Executive Officer",
+      "body": "Australian Securities and Investments Commission",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "agency_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-reg-asic-structure"
+      ],
+      "locator": "Chief Executive Officer heading",
+      "limit": "Chief-executive template mapping is not a conclusion about statutory agency-head or accountable-authority status. No holder recorded."
+    },
+    {
+      "key": "au_apra_chair",
+      "title": "Chair",
+      "body": "Australian Prudential Regulation Authority — Executive Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_chair"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-reg-apra-structure",
+        "b3-reg-apra-governance"
+      ],
+      "locator": "Executive Leadership Team: Chair label; Our governance",
+      "limit": "Governing-board Chair function only. Not duplicated as an additional generic APRA Member or separate accountable-authority seat."
+    },
+    {
+      "key": "au_apra_deputy_chairs_pool",
+      "title": "Deputy Chair places",
+      "body": "Australian Prudential Regulation Authority — Executive Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_deputy_chair"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b3-reg-apra-structure",
+        "b3-reg-apra-governance"
+      ],
+      "locator": "Executive Leadership Team: repeated Deputy Chair label",
+      "limit": "One pool because the same title is published for multiple positions. No numbered offices, sector-specific deputy titles or capacity inferred. Excluded from the other-member pool."
+    },
+    {
+      "key": "au_apra_other_members_pool",
+      "title": "Other APRA Member places",
+      "body": "Australian Prudential Regulation Authority — Executive Board",
+      "jurisdiction": "AU",
+      "family_key": "governing_boards",
+      "role_type_ids": [
+        "board_member"
+      ],
+      "cardinality_kind": "pool",
+      "source_ids": [
+        "b3-reg-apra-structure",
+        "b3-reg-apra-governance"
+      ],
+      "locator": "Executive Leadership Team: APRA Member label; Our governance",
+      "limit": "Analytical partition excludes Chair and Deputy Chair functions. Does not imply mutually exclusive legal memberships, fixed capacity or occupancy; no numbered seats."
+    },
+    {
+      "key": "au_apra_executive_director_general_insurance_banking",
+      "title": "Executive Director: General Insurance and Banking",
+      "body": "Australian Prudential Regulation Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-reg-apra-structure"
+      ],
+      "locator": "Executive Leadership Team: Executive Director list; Divisions of APRA — General Insurance and Banking",
+      "limit": "Published division-head description, not a separate corporate-board director seat. Role title is structurally mutable; no holder, delegated power or reporting edge retained."
+    },
+    {
+      "key": "au_apra_executive_director_life_health_superannuation",
+      "title": "Executive Director: Life Insurance, Private Health Insurance and Superannuation",
+      "body": "Australian Prudential Regulation Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-reg-apra-structure"
+      ],
+      "locator": "Executive Leadership Team: Executive Director list; Divisions of APRA — Life Insurance, Private Health Insurance and Superannuation",
+      "limit": "Published division-head description, not a separate corporate-board director seat. Role title is structurally mutable; no holder, delegated power or reporting edge retained."
+    },
+    {
+      "key": "au_apra_executive_director_cross_industry_risk",
+      "title": "Executive Director: Cross-industry Risk",
+      "body": "Australian Prudential Regulation Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-reg-apra-structure"
+      ],
+      "locator": "Executive Leadership Team: Executive Director list; Divisions of APRA — Cross-industry Risk",
+      "limit": "Published division-head description, not a separate corporate-board director seat. Role title is structurally mutable; no holder, delegated power or reporting edge retained."
+    },
+    {
+      "key": "au_apra_executive_director_policy_advice",
+      "title": "Executive Director: Policy and Advice",
+      "body": "Australian Prudential Regulation Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-reg-apra-structure"
+      ],
+      "locator": "Executive Leadership Team: Executive Director list; Divisions of APRA — Policy and Advice",
+      "limit": "Published division-head description, not a separate corporate-board director seat. Role title is structurally mutable; no holder, delegated power or reporting edge retained."
+    },
+    {
+      "key": "au_apra_executive_director_data_technology_security",
+      "title": "Executive Director: Data, Technology and Security",
+      "body": "Australian Prudential Regulation Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-reg-apra-structure"
+      ],
+      "locator": "Executive Leadership Team: Executive Director list; Divisions of APRA — Data, Technology and Security",
+      "limit": "Published division-head description, not a separate corporate-board director seat. Role title is structurally mutable; no holder, delegated power or reporting edge retained."
+    },
+    {
+      "key": "au_apra_executive_director_chief_staff_enterprise",
+      "title": "Executive Director: Chief of Staff and Enterprise Services",
+      "body": "Australian Prudential Regulation Authority",
+      "jurisdiction": "AU",
+      "family_key": "administration",
+      "role_type_ids": [
+        "division_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-reg-apra-structure"
+      ],
+      "locator": "Executive Leadership Team: Executive Director list; Divisions of APRA — Chief of Staff and Enterprise Services",
+      "limit": "Published division-head description, not a separate corporate-board director seat. Role title is structurally mutable; no holder, delegated power or reporting edge retained."
+    },
+    {
+      "key": "au_austrac_ceo",
+      "title": "Chief Executive Officer",
+      "body": "Australian Transaction Reports and Analysis Centre (AUSTRAC)",
+      "jurisdiction": "AU",
+      "family_key": "regulatory_legal",
+      "role_type_ids": [
+        "regulator_head"
+      ],
+      "cardinality_kind": "singleton",
+      "source_ids": [
+        "b3-reg-austrac-ceo"
+      ],
+      "locator": "AUSTRAC Chief Executive Officer heading",
+      "limit": "Regulator-head mapping records one enduring office; the financial-intelligence aspect does not create a second seat. No holder or external board roles retained."
+    }
+  ],
+  "institution_dispositions": [
+    {
+      "directory_label": "Australian Securities and Investments Commission",
+      "status": "sampled",
+      "source_ids": [
+        "b3-reg-asic-governance",
+        "b3-reg-asic-structure"
+      ],
+      "seed_keys": [
+        "au_asic_chair",
+        "au_asic_other_commissioners_pool",
+        "au_asic_ceo"
+      ],
+      "gaps": [
+        "Deputy Chair establishment and scope require additional source review; omission is not an absence or vacancy claim.",
+        "Executive divisions, regional commissioners, internal committees and external advisory panels remain unenumerated.",
+        "HTML omitted dynamic leadership cards; linked organisation-chart PDF was not inspected."
+      ]
+    },
+    {
+      "directory_label": "Australian Prudential Regulation Authority",
+      "status": "sampled",
+      "source_ids": [
+        "b3-reg-apra-structure",
+        "b3-reg-apra-governance"
+      ],
+      "seed_keys": [
+        "au_apra_chair",
+        "au_apra_deputy_chairs_pool",
+        "au_apra_other_members_pool",
+        "au_apra_executive_director_general_insurance_banking",
+        "au_apra_executive_director_life_health_superannuation",
+        "au_apra_executive_director_cross_industry_risk",
+        "au_apra_executive_director_policy_advice",
+        "au_apra_executive_director_data_technology_security",
+        "au_apra_executive_director_chief_staff_enterprise"
+      ],
+      "gaps": [
+        "General managers and specialist chief-officer roles visible on the source page remain unenumerated in this bounded batch.",
+        "Internal governance committees require separate membership-boundary and advisory/governing review.",
+        "No statutory seat capacity or appointments-law reconciliation performed."
+      ]
+    },
+    {
+      "directory_label": "Australian Transaction Reports and Analysis Centre (AUSTRAC)",
+      "status": "sampled",
+      "source_ids": [
+        "b3-reg-austrac-ceo",
+        "b3-reg-austrac-chart-route"
+      ],
+      "seed_keys": [
+        "au_austrac_ceo"
+      ],
+      "gaps": [
+        "Deputy and other executive offices remain unenumerated; linked May 2026 organisation-chart PDF was not inspected.",
+        "Financial-intelligence and regulatory facets require later multi-facet review without duplicating the CEO office.",
+        "Audit/risk committee offices and further organisational levels remain outside this sample."
+      ]
+    }
+  ]
+}

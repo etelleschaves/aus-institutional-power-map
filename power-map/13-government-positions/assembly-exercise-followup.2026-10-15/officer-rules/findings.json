@@ -1,0 +1,243 @@
+{
+  "document_type": "assembly_officer_rule_followup_P_study",
+  "recorded_on": "2026-10-15",
+  "reviewer": "assistant_as_P",
+  "status": "recommendations_pending_user_decision",
+  "scope": {
+    "institution": "NSW Legislative Assembly",
+    "subject": "Selected Clerk record and publication functions; boundaries against other officer labels and right-of-reply powers",
+    "claim_kind": "edition_bound_rule_text_not_observed_exercise",
+    "whole_institution_complete": false,
+    "event_date_rule_state_verified": false,
+    "event_date_under_consideration": "2026-08-06"
+  },
+  "source_references": [
+    {
+      "id": "po-prior-study",
+      "path": "power-map/13-government-positions/authority-identity-wave1.2026-10-14/nsw-assembly/findings.json",
+      "sha256": "1cb7dc2ad4be7a7af6fa66956f00c4c9e7c321fba33a7b872897e3f49c20e628",
+      "pointer": "",
+      "role": "Frozen prior rule, officer-label and capacity research."
+    },
+    {
+      "id": "po-prior-review",
+      "path": "power-map/13-government-positions/authority-identity-review.2026-10-14/nsw-assembly/review.json",
+      "sha256": "6edeea0342ae178b1980480d304c111ae723c4449b4a3d91fe274d5ec32fffc3",
+      "pointer": "",
+      "role": "Frozen review, including the separately supported historical chair observation and unresolved exercise evidence."
+    },
+    {
+      "id": "po-acceptance",
+      "path": "power-map/13-government-positions/authority-identity-acceptance.2026-10-14/acceptance-ledger.json",
+      "sha256": "9ae8f360bd415ec18c38f0613404bace336cbee21557e9a8bbd17bd2fe72afc4",
+      "pointer": "",
+      "role": "Prior research acceptances; no new approval inferred."
+    }
+  ],
+  "sources": [
+    {
+      "id": "po-s01",
+      "url": "https://www.parliament.nsw.gov.au/_media/documents/la/procedural-publications/Consolidated-Standing-and-Sessional-Orders-58th-Parliament-September-2026.pdf",
+      "title": "Consolidated Standing and Sessional Orders and Resolutions, 58th Parliament, September 2026",
+      "observed_on": "2026-10-15",
+      "edition": "Footers dated 16 September 2026",
+      "access_status": "selected_text_read_visual_download_not_completed",
+      "visual_status": "text_only_not_visually_verified",
+      "inspected_locators": [
+        "Printed p8 (PDF page 15): SO22",
+        "Printed p10 (PDF page 17): SO30–33",
+        "Printed pp81–82: SO303–306, context only",
+        "Printed p84 (PDF page 91): SO317–318",
+        "Printed pp103–104 (PDF pages 110–111): Citizens' Right of Reply paragraphs 1–10, adoption label 9 May 2023"
+      ],
+      "access_notes": [
+        "Official web-reader text retrieved; complete relevant extracted pages inspected.",
+        "Web screenshots at zero-index pages 16, 90, 109 and 110 failed with cache misses.",
+        "Direct temporary download first failed DNS under sandbox; authorised network retry returned HTTP 403.",
+        "Subsequent browser request was denied by auto-review as an access-control bypass risk; no workaround or further browser attempt.",
+        "Continued only with the previously accessible web-reader text. No PDF bytes archived or rendered."
+      ],
+      "limits": [
+        "Text extraction can omit or distort page elements; no visual certification.",
+        "Later compilation is not evidence of the entire rule state on 6 August 2026.",
+        "No exhaustive intervening or later resolution audit."
+      ]
+    },
+    {
+      "id": "po-s02",
+      "url": "https://www.parliament.nsw.gov.au/_media/documents/la/procedural-publications/standing-orders-58th-parliament.pdf",
+      "title": "Legislative Assembly Standing Orders, February 2023",
+      "observed_on": "2026-10-15",
+      "edition": "20 February 2023 permanent orders; current Rules page links this edition separately from sessional orders",
+      "access_status": "selected_text_read",
+      "visual_status": "text_only_not_visually_verified",
+      "inspected_locators": [
+        "Amendment history, PDF page 3",
+        "Printed p8 (PDF page 14): SO22",
+        "Printed p10 (PDF page 16): SO30–33",
+        "Printed p81 (PDF page 87): SO317–318"
+      ],
+      "limits": [
+        "Permanent rules omit sessional modifications and later resolutions.",
+        "Comparison supports selected textual agreement only, not continuous applicability throughout 2023–2026.",
+        "No visual inspection or download of this edition was completed."
+      ]
+    },
+    {
+      "id": "po-s03",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/legislative-assembly/rules-of-the-house",
+      "title": "Rules of the House and sitting day schedules",
+      "observed_on": "2026-10-15",
+      "edition": "Mutable official HTML",
+      "access_status": "read",
+      "visual_status": "not_required_html",
+      "inspected_locators": ["Three links distinguishing consolidation, permanent standing orders and sessional orders"],
+      "limits": ["Navigation and publication descriptions, not an historical rule-state certificate."]
+    },
+    {
+      "id": "po-s04",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/legislative-assembly/role-and-history-of-the-legislative-assembly/role-of-the-legislative-assembly",
+      "title": "Role of the Legislative Assembly",
+      "observed_on": "2026-10-15",
+      "edition": "Mutable official explanation",
+      "access_status": "read",
+      "visual_status": "not_required_html",
+      "inspected_locators": ["Officers of the Legislative Assembly, three paragraphs"],
+      "limits": ["Role-label and collective-function description, not individual seniority or a post-level establishment."]
+    },
+    {
+      "id": "po-s05",
+      "url": "https://www.parliament.nsw.gov.au/la/houseprocedures/standingorders/Documents/Consolidated%20Standing%20and%20Sessional%20Orders%2058th%20Parliament%20March%202026.pdf",
+      "title": "Indexed March 2026 consolidation lead",
+      "observed_on": "2026-10-15",
+      "edition": "Search-index description refers to 25 March 2026; body not recovered",
+      "access_status": "search_lead_only_direct_open_404",
+      "visual_status": "not_available",
+      "inspected_locators": ["Search result and direct open failure only"],
+      "limits": ["No rule claim relies on the snippet; failure does not establish that the historical edition is unavailable everywhere."]
+    }
+  ],
+  "findings": [
+    {
+      "id": "PO-F1",
+      "claim": "SO30 assigns recording to the Clerk; signature is shared with the Speaker after a three-sitting-day objection window.",
+      "actor": "Clerk; Speaker for signature",
+      "function": "Record attendance/leave, votes, divisions, petitions, proceedings and received papers requiring tabling",
+      "conditions": "Signature unless objection within three sitting days",
+      "output": "Votes and Proceedings",
+      "evidence": [{"source_id": "po-s02", "locator": "Printed p10, SO30"}],
+      "limits": ["Rule duty, not proof of authorship, signing or handling of the selected August report."]
+    },
+    {
+      "id": "PO-F2",
+      "claim": "SO31 requires Clerk publication of House papers after each sitting; adjournments of at least two weeks have a separate answers-paper rule.",
+      "actor": "Clerk",
+      "function": "Publish",
+      "conditions": "After sitting; periodic received answers during qualifying adjournment",
+      "output": "Votes and Proceedings, Business Paper, Questions and Answers Paper",
+      "evidence": [{"source_id": "po-s02", "locator": "Printed p10, SO31(1)–(2)"}],
+      "limits": ["Not authority to publish every underlying submission or an agreed reply."]
+    },
+    {
+      "id": "PO-F3",
+      "claim": "SO32 gives the Clerk a statutory-rule reporting duty; SO33 assigns custody and reserves permission to remove tabled papers to the Speaker.",
+      "actor": "Clerk; Speaker for removal permission",
+      "function": "Report gazettal/tabling/disallowance dates; retain records and tabled papers",
+      "conditions": "Removal from Department requires Speaker permission",
+      "output": "Statutory-rule report; custody",
+      "evidence": [{"source_id": "po-s02", "locator": "Printed p10, SO32–33"}],
+      "limits": ["Custody is not ownership, adjudication or unilateral publication authority."]
+    },
+    {
+      "id": "PO-F4",
+      "claim": "SO22 uses seniority, not a named subordinate title, to allocate Clerk functions during absence or vacancy.",
+      "actor": "Officer next in seniority",
+      "function": "Exercise Clerk powers and functions",
+      "conditions": "Clerk absent or office vacant",
+      "output": "Conditional functional substitution",
+      "evidence": [{"source_id": "po-s01", "locator": "Printed p8, SO22"}],
+      "limits": ["No particular next officer, actual absence, vacancy, individual appointment or exercise established."]
+    },
+    {
+      "id": "PO-F5",
+      "claim": "The September compilation contains the same selected SO22 and SO30–33 text as the permanent February 2023 edition.",
+      "evidence": [
+        {"source_id": "po-s01", "locator": "Printed pp8,10"},
+        {"source_id": "po-s02", "locator": "Printed pp8,10"},
+        {"source_id": "po-s03", "locator": "Separate permanent and sessional publication descriptions"}
+      ],
+      "limits": ["Textual agreement across two editions does not verify intervening changes, suspensions or the complete 6 August 2026 rule state."]
+    },
+    {
+      "id": "PO-F6",
+      "claim": "Right-of-reply conclusions and the Assembly/Hansard output routes are separate from Clerk publication of routine House papers; paragraph 10 excludes SO306.",
+      "evidence": [
+        {"source_id": "po-s01", "locator": "Printed pp103–104, paragraphs 7–10"},
+        {"source_id": "po-s02", "locator": "Printed p10, SO31"}
+      ],
+      "limits": ["No particular publication branch is verified here. Do not infer publication of an underlying submission from a public report."]
+    },
+    {
+      "id": "PO-F7",
+      "claim": "SO317–318 distinguish standing committee status from the Speaker's ex-officio membership; neither provision assigns chair capacity.",
+      "evidence": [{"source_id": "po-s01", "locator": "Printed p84, SO317–318"}],
+      "limits": ["The historical chair observation in the accepted prior review depends on its separate establishing resolution; it is neither revoked nor newly certified current here."]
+    },
+    {
+      "id": "PO-F8",
+      "claim": "The official officer description names Clerk, Deputy Clerk, plural Clerk-Assistants and Serjeant-at-Arms, then describes Clerks' functions collectively.",
+      "evidence": [{"source_id": "po-s04", "locator": "Officers of the Legislative Assembly"}],
+      "limits": ["Do not distribute every collective function to each label or identify the SO22 substitute solely from these titles. Preserve the assistant pool; no staffing count or admissions."]
+    },
+    {
+      "id": "PO-F9",
+      "claim": "The prior-event edition gap remains: the March consolidation is an unrecovered lead, and the September edition postdates 6 August.",
+      "evidence": [
+        {"source_id": "po-s05", "locator": "Direct open: 404"},
+        {"source_id": "po-s01", "locator": "Edition footer 16 September 2026"}
+      ],
+      "limits": ["No absence-of-law inference; later rule text must not be back-projected to certify the event's procedure."]
+    }
+  ],
+  "recommendations": [
+    {
+      "decision_id": "PO1",
+      "proposed_scope": "Accept the selected Clerk record/publication rule descriptions and the seniority, committee-capacity and output-route distinctions as text-only, edition-bound research; retain the August rule-state and visual gaps. No event-level Clerk act, staff admission or holder assignment.",
+      "rationale": "This connects office descriptions to specific functions without conflating advice, custody, collective decision-making, publication authority and performance of an act.",
+      "evidence": [
+        {"source_id": "po-s02", "locator": "Printed pp8,10: SO22,30–33"},
+        {"source_id": "po-s01", "locator": "Printed pp8,10,84,103–104"},
+        {"source_id": "po-s04", "locator": "Officers of the Legislative Assembly"},
+        {"source_id": "po-prior-review", "locator": "/rows/1 through /rows/3"}
+      ],
+      "unresolved": [
+        "Complete applicable rule state on 6 August 2026.",
+        "Visual checking of selected PDF pages.",
+        "Dated seniority/establishment and any actual functional-substitution evidence.",
+        "Specific Clerk handling, signature or publication event evidence; not supplied by the general duty."
+      ],
+      "reconsideration_trigger": "Readable contemporaneous rules and intervening orders, a safely supplied PDF for visual review, or a dated role-level/act-specific primary record; review each proposition separately.",
+      "user_decision": null,
+      "applied": false
+    }
+  ],
+  "gaps": [
+    {"id": "PO-G1", "question": "What complete rule state applied on 6 August 2026?", "next_evidence": "Contemporaneous consolidated text plus relevant subsequent or event-specific House orders; March search result is only a lead."},
+    {"id": "PO-G2", "question": "Can the selected rule pages be visually verified?", "next_evidence": "User-supplied official PDF or separately authorised access; no bypass of the denied retrieval route."},
+    {"id": "PO-G3", "question": "Which officer would satisfy SO22 in a particular interval?", "next_evidence": "Dated seniority evidence together with the triggering absence/vacancy and any actual act; no inference from Deputy title alone."},
+    {"id": "PO-G4", "question": "Who carried out the selected record/publication act?", "next_evidence": "Act-specific official evidence; a rule and a public output alone do not assign the act to an individual or subordinate office."}
+  ],
+  "boundaries": {
+    "catalogue_changed": false,
+    "canonical_identity_changed": false,
+    "continuity_queue_changed": false,
+    "database_writes": false,
+    "outreach": false,
+    "mcp_deployed": false,
+    "source_bytes_archived": false,
+    "holder_names": [],
+    "holds_released": [],
+    "event_exercise_verified": false,
+    "temporary_source_download_completed": false
+  }
+}

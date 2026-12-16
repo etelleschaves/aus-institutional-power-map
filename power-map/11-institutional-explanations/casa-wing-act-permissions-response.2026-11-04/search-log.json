@@ -1,0 +1,150 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    {
+      "q": "Wing Canberra drone delivery approval April 2019 conditions",
+      "domains": [
+        "casa.gov.au"
+      ]
+    },
+    {
+      "q": "Wing Canberra April 2019 launch drone delivery",
+      "domains": [
+        "wing.com"
+      ]
+    },
+    {
+      "q": "\"Wing\" \"Approval\" \"2 April 2019\" CASA"
+    },
+    {
+      "q": "\"Wing\" \"Canberra\" \"April\" \"2019\" site:wing.com/blog"
+    },
+    {
+      "q": "CASA approves Wing Aviation drone delivery Canberra 2019"
+    },
+    {
+      "q": "Wing Canberra drone delivery launch 2019 official Wing"
+    },
+    {
+      "q": "Wing drone delivery inquiry report 2019 CASA approval",
+      "domains": [
+        "parliament.act.gov.au"
+      ]
+    },
+    {
+      "q": "Wing Canberra 2019 drone approval",
+      "domains": [
+        "drones.gov.au"
+      ]
+    }
+  ],
+  "query_calls": 4,
+  "unique_opened_primary_targets": 4,
+  "guarded_source_operations": 8,
+  "substantive_source_records_read": 3,
+  "standalone_2019_instruments_read": 0,
+  "appended_2018_copy_partly_text_inspected": true,
+  "failed_source_requests": [
+    {
+      "url": "https://www.casa.gov.au/sites/default/files/casa-instrument-40-2019-remotely-piloted-aircraft-operation-approved-areas-of-canberra.pdf",
+      "reason": "Reader reports URL not accessible via this tool; no body or explicit HTTP/authentication status returned.",
+      "failure_type": "reader_unavailable",
+      "attempts": 1,
+      "denial": false,
+      "retried": false
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nrfc-historical-act-mandate-access-limits.2026-11-04/next-step.json",
+      "sha256": "a77faef898071bf56dfee9d8bc0bd25c2f4265f40e47fe0b4cd1848be14af34d"
+    },
+    "stops_checked_initially": 83,
+    "stops_after_failure": 84,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open independently published official CASA submission, ACT response or inquiry report",
+        "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0017/1325231/118-Civil-Aviation-Safety-Authority-CASA_web.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 83
+      },
+      {
+        "operation": "open independently published official CASA submission, ACT response or inquiry report",
+        "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0007/1455964/List_20191127-1227-Government-Response-to-EDT-Committee-Inquiry-Drone-Delivery-Systems.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 83
+      },
+      {
+        "operation": "open independently published official CASA submission, ACT response or inquiry report",
+        "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0007/1394485/9th-EDT-06-Inquiry-into-Drone-Delivery-Systems-in-the-ACT.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 83
+      },
+      {
+        "operation": "read selected CASA Wing/operator/safety-permission evidence below introductory pages",
+        "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0017/1325231/118-Civil-Aviation-Safety-Authority-CASA_web.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 83
+      },
+      {
+        "operation": "find original CASA exemption reference in successful inquiry report",
+        "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0007/1394485/9th-EDT-06-Inquiry-into-Drone-Delivery-Systems-in-the-ACT.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 83
+      },
+      {
+        "operation": "read CASA evidence naming certificate holder and distinct approvals",
+        "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0017/1325231/118-Civil-Aviation-Safety-Authority-CASA_web.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 83
+      },
+      {
+        "operation": "open original2019 exemption using inquiry footnote32 locator, with line-wrap spacing removed",
+        "url": "https://www.casa.gov.au/sites/default/files/casa-instrument-40-2019-remotely-piloted-aircraft-operation-approved-areas-of-canberra.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 83
+      },
+      {
+        "operation": "read independent ACT response dispositions, distinct from original unread exemption",
+        "url": "https://www.parliament.act.gov.au/__data/assets/pdf_file/0007/1455964/List_20191127-1227-Government-Response-to-EDT-Committee-Inquiry-Drone-Delivery-Systems.pdf",
+        "preflight_passed": true,
+        "stops_at_preflight": 84
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://www.casa.gov.au/sites/default/files/casa-instrument-40-2019-remotely-piloted-aircraft-operation-approved-areas-of-canberra.pdf",
+        "reason": "Reader reports URL not accessible via this tool; no body or explicit HTTP/authentication status returned.",
+        "failure_type": "reader_unavailable",
+        "attempts": 1,
+        "denial": false,
+        "retried": false
+      }
+    ]
+  },
+  "coverage": "Eight query strings in four calls; four unique primary targets and eight guarded operations. Three official PDFs readable, with focused reads and a find within successful sources. Standalone2019 exemption from footnote32 failed once. Later response read is a distinct Government record already opened before failure, not a recovery copy.",
+  "not_opened": [
+    "All83 inherited stops/two aliases/ABCB restriction untouched. No failed NRFC/DLI or2019 exemption alternate route.",
+    "Search-only disclosure log, CASA annual reports/current guidance, Wing current site, museum record, third-party news/social/wiki and drones.gov.au material not inspected or used as substantive evidence. The2April2019 disclosure-log snippet concerned an unrelated delegation, not this approval.",
+    "No private safety case, full complaints/monthly reporting files, historical statutory editions, original planning permit, complete2019 exemption, current certificate register or current operation/cessation record.",
+    "No source bytes/archive/download/extraction, visual/signature review, contact/FOI request/subscription/upload/publication or excluded RSL artifact/validator access."
+  ],
+  "result": "Nine qualified findings. Official phased permissions and response accounts are not original2019 terms, current permission, blanket compliance or implementation proof. One new technical stop, no retry or bypass."
+}

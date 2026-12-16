@@ -1,0 +1,44 @@
+{
+  "document_type": "one_registry_function_chain",
+  "function": "Appointment of coronial deputy registrars under Coroners Act 1997 s11(3)",
+  "stages": [
+    {
+      "stage": "underlying_role",
+      "finding_id": "ACT2",
+      "mode": "conditional_legal_basis"
+    },
+    {
+      "stage": "coronial_capacity",
+      "finding_id": "ACT2",
+      "mode": "statutory_capacity_link"
+    },
+    {
+      "stage": "appointment_power",
+      "finding_id": "ACT3",
+      "mode": "conditional_power",
+      "condition": "Registrar considers the appointments necessary for the Act; actor-definition and general appointment requirements remain open."
+    },
+    {
+      "stage": "public_exercise",
+      "mode": "unresolved",
+      "matched_record": null,
+      "search_log": "search-log.json"
+    },
+    {
+      "stage": "service_or_case_outcome",
+      "mode": "not_established"
+    }
+  ],
+  "excluded_substitutes": [
+    {
+      "source_id": "ACT-S8",
+      "reason": "Chief Magistrate authorises jurisdiction under r6251; wrong power and decision-maker for this chain."
+    },
+    {
+      "source_id": "ACT-S10",
+      "reason": "Executive appointment under s8 concerns deputy coroner; wrong capacity for this chain."
+    }
+  ],
+  "exercise_date": null,
+  "canonical_edge_created": false
+}

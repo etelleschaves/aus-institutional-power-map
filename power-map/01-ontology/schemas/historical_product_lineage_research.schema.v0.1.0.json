@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maw-aus.local/schemas/historical_product_lineage_research.schema.v0.1.0.json",
+  "title": "Historical product lineage research register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "register_id",
+    "generated_at",
+    "snapshot",
+    "dataset_id",
+    "research_protocol",
+    "counts",
+    "items",
+    "controls"
+  ],
+  "properties": {
+    "schema_version": { "const": "0.1.0" },
+    "register_id": { "const": "apra-2021-historical-product-lineage-research" },
+    "generated_at": { "type": "string", "minLength": 1 },
+    "snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["date", "sha256"],
+      "properties": {
+        "date": { "type": "string", "format": "date" },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "dataset_id": { "const": "apra-2021-performance-result-product-identities" },
+    "research_protocol": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "allowed_lineage_event_types",
+        "required_event_fields",
+        "acceptable_evidence",
+        "prohibited_inferences"
+      ],
+      "properties": {
+        "scope": { "type": "string", "minLength": 1 },
+        "allowed_lineage_event_types": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "closure",
+              "merger",
+              "name_change",
+              "product_authorisation_cancellation",
+              "successor_identified",
+              "transfer"
+            ]
+          }
+        },
+        "required_event_fields": { "$ref": "#/$defs/nonEmptyUniqueStrings" },
+        "acceptable_evidence": { "$ref": "#/$defs/nonEmptyUniqueStrings" },
+        "prohibited_inferences": { "$ref": "#/$defs/nonEmptyUniqueStrings" }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["candidates", "pending", "evidence_backed"],
+      "properties": {
+        "candidates": { "type": "integer", "minimum": 0 },
+        "pending": { "type": "integer", "minimum": 0 },
+        "evidence_backed": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "product_id",
+          "product_unique_identifier",
+          "historical_product_name",
+          "canonical_product_name",
+          "historical_rse",
+          "performance_test_event_id",
+          "result_2021",
+          "absence_observation",
+          "research_status",
+          "candidate_hypotheses",
+          "lineage_events",
+          "research_notes"
+        ],
+        "properties": {
+          "product_id": { "type": "string", "minLength": 1 },
+          "product_unique_identifier": { "type": "string", "pattern": "^[0-9]{14}$" },
+          "historical_product_name": { "type": "string", "minLength": 1 },
+          "canonical_product_name": { "type": "string", "minLength": 1 },
+          "historical_rse": { "type": "string", "minLength": 1 },
+          "performance_test_event_id": { "type": "string", "minLength": 1 },
+          "result_2021": { "enum": ["pass", "fail"] },
+          "absence_observation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["classification", "snapshot_date", "basis"],
+            "properties": {
+              "classification": { "const": "not_present_in_current_snapshot" },
+              "snapshot_date": { "type": "string", "format": "date" },
+              "basis": { "type": "string", "minLength": 1 }
+            }
+          },
+          "research_status": { "enum": ["pending", "in_review", "evidence_backed", "unresolved"] },
+          "candidate_hypotheses": { "type": "array", "items": { "type": "object" } },
+          "lineage_events": { "type": "array", "items": { "type": "object" } },
+          "research_notes": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "controls": { "type": "object" }
+  },
+  "$defs": {
+    "nonEmptyUniqueStrings": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}

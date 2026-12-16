@@ -1,0 +1,38 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "q": "site.anao.gov.au \"Management of the National Medical Stockpile\" recommendations",
+      "note": "Literal query contained site. rather than site:; no domain-filter guarantee claimed."
+    },
+    {
+      "q": "site:anao.gov.au \"Management of the National Medical Stockpile\""
+    }
+  ],
+  "selected_official_pages": [
+    "https://www.anao.gov.au/work/performance-audit/management-the-national-medical-stockpile",
+    "https://www.anao.gov.au/work/performance-audit/covid-19-procurements-and-deployments-the-national-medical-stockpile"
+  ],
+  "coverage": "Two query requests; two report-page opens, four find requests and one targeted table open. Only selected report metadata, recommendations, paragraphs and table reviewed. No complete audit corpus or later implementation search.",
+  "unselected_results": "Other audit summaries, PDF lead, third-party results and search-list metadata were not used to establish the findings.",
+  "failed_downloads": [
+    {
+      "url": "https://www.anao.gov.au/work/performance-audit/management-the-national-medical-stockpile",
+      "started_at": "2026-11-03T07:55:25.231098+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T07:55:51.607802+00:00"
+    },
+    {
+      "url": "https://www.anao.gov.au/work/performance-audit/covid-19-procurements-and-deployments-the-national-medical-stockpile",
+      "started_at": "2026-11-03T07:55:51.607841+00:00",
+      "error": "The read operation timed out",
+      "completed_at": "2026-11-03T07:56:16.949242+00:00"
+    }
+  ],
+  "failed_downloads_retried": false,
+  "access_denials": [],
+  "previously_held_chains_reopened": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

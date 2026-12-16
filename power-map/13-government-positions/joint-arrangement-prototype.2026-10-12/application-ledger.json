@@ -1,0 +1,243 @@
+{
+  "document_type": "joint_arrangement_design_implementation_ledger",
+  "recorded_on": "2026-10-12",
+  "status": "approved_design_implemented_as_bounded_local_prototype",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": "user",
+  "approval_ref": "approval.json",
+  "decisions": [
+    {
+      "decision_id": "JM1",
+      "design_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/model-proposal.json",
+        "sha256": "78f2d1144c36c01a52a0f54e0f738dd503a5aeaf067f9c41f2be74fd6ffb062c",
+        "pointer": "/decisions/0"
+      },
+      "approved_design_title": "Use an independent research sidecar",
+      "accepted_recommendation": "Keep joint arrangements outside the current position catalogue. Prefer a separately versioned local research contract over jurisdiction arrays, duplicated offices or a synthetic joint-government jurisdiction.",
+      "approved_by": "user",
+      "design_choice_implemented": true,
+      "implementation_scope": "Separate versioned research contract and deterministic fixture, with no catalogue migration.",
+      "implementation_artifacts": [
+        "schema.json",
+        "assemble_sidecar.py",
+        "sidecar.json"
+      ],
+      "case_admission_authorized": false
+    },
+    {
+      "decision_id": "JM2",
+      "design_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/model-proposal.json",
+        "sha256": "78f2d1144c36c01a52a0f54e0f738dd503a5aeaf067f9c41f2be74fd6ffb062c",
+        "pointer": "/decisions/1"
+      },
+      "approved_design_title": "Separate arrangement and participant scope",
+      "accepted_recommendation": "Represent an arrangement description and edition-specific participant-scope assertions separately. Refer to existing jurisdiction codes only as government-scope labels, not new government legal identities or ownership edges.",
+      "approved_by": "user",
+      "design_choice_implemented": true,
+      "implementation_scope": "Arrangement descriptions and participant-scope assertions are distinct collections with source-scoped provenance.",
+      "implementation_artifacts": [
+        "schema.json",
+        "sidecar.json",
+        "query.py"
+      ],
+      "case_admission_authorized": false
+    },
+    {
+      "decision_id": "JM3",
+      "design_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/model-proposal.json",
+        "sha256": "78f2d1144c36c01a52a0f54e0f738dd503a5aeaf067f9c41f2be74fd6ffb062c",
+        "pointer": "/decisions/2"
+      },
+      "approved_design_title": "Separate home offices from roles in the arrangement",
+      "accepted_recommendation": "Use role_capacity_kind for chair/member role descriptions. Keep the source office-eligibility expression separately; resolve any underlying catalogue office only through a later claim-specific review.",
+      "approved_by": "user",
+      "design_choice_implemented": true,
+      "implementation_scope": "Office eligibility remains unresolved and distinct from chair/member role descriptions; no home-office links are accepted.",
+      "implementation_artifacts": [
+        "schema.json",
+        "sidecar.json",
+        "validate_sidecar.py"
+      ],
+      "case_admission_authorized": false
+    },
+    {
+      "decision_id": "JM4",
+      "design_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/model-proposal.json",
+        "sha256": "78f2d1144c36c01a52a0f54e0f738dd503a5aeaf067f9c41f2be74fd6ffb062c",
+        "pointer": "/decisions/3"
+      },
+      "approved_design_title": "Distinguish rules from actual assignments",
+      "accepted_recommendation": "Store source-edition selection rules independently of any actual assignment claim. Allow rules to depend on other rules, including Basin chairing through the appointed Commonwealth minister. Keep assignments and accepted office links empty in the pilot.",
+      "approved_by": "user",
+      "design_choice_implemented": true,
+      "implementation_scope": "Selection rules form a separate collection; the Basin chair rule depends on its membership appointment rule, not a portfolio title or actual assignment.",
+      "implementation_artifacts": [
+        "assemble_sidecar.py",
+        "sidecar.json",
+        "query.py",
+        "test_sidecar.py"
+      ],
+      "case_admission_authorized": false
+    },
+    {
+      "decision_id": "JM5",
+      "design_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/model-proposal.json",
+        "sha256": "78f2d1144c36c01a52a0f54e0f738dd503a5aeaf067f9c41f2be74fd6ffb062c",
+        "pointer": "/decisions/4"
+      },
+      "approved_design_title": "Keep provenance time and identity claim specific",
+      "accepted_recommendation": "Bind every source-based example to a frozen file hash, pointer, source locator and edition limitation. Separate observation, source edition/update, arrangement lifecycle, rule effect and role validity. Keep identities provisional and continuity unresolved.",
+      "approved_by": "user",
+      "design_choice_implemented": true,
+      "implementation_scope": "Source metadata, universes, typed dates, frozen references and null validity/currentness controls are preserved.",
+      "implementation_artifacts": [
+        "sidecar.json",
+        "validate_sidecar.py",
+        "query.py"
+      ],
+      "case_admission_authorized": false
+    },
+    {
+      "decision_id": "JM6",
+      "design_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/model-proposal.json",
+        "sha256": "78f2d1144c36c01a52a0f54e0f738dd503a5aeaf067f9c41f2be74fd6ffb062c",
+        "pointer": "/decisions/5"
+      },
+      "approved_design_title": "Make counting non additive",
+      "accepted_recommendation": "Count arrangement descriptions, scope assertions, role-class observations, source occurrences and accepted underlying offices separately. Exclude this layer from the 675-description total and all 480 coverage cells.",
+      "approved_by": "user",
+      "design_choice_implemented": true,
+      "implementation_scope": "Counts are labelled by layer and not added into the catalogue or coverage matrix; overlap does not create another post.",
+      "implementation_artifacts": [
+        "query.py",
+        "test_query.py",
+        "validate_sidecar.py"
+      ],
+      "case_admission_authorized": false
+    },
+    {
+      "decision_id": "JM7",
+      "design_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/model-proposal.json",
+        "sha256": "78f2d1144c36c01a52a0f54e0f738dd503a5aeaf067f9c41f2be74fd6ffb062c",
+        "pointer": "/decisions/6"
+      },
+      "approved_design_title": "Test bounded examples and explicit failure cases",
+      "accepted_recommendation": "Use National Cabinet and the Basin Council as two illustrative arrangements with four held role-class examples. Add negative tests for forced ownership, portfolio-based membership, double counting, current-law inference, automatic linkage and approval leakage.",
+      "approved_by": "user",
+      "design_choice_implemented": true,
+      "implementation_scope": "The two arrangements and four held classes exercise six bounded questions and negative mutation checks.",
+      "implementation_artifacts": [
+        "test_query.py",
+        "test_sidecar.py",
+        "query.py"
+      ],
+      "case_admission_authorized": false
+    },
+    {
+      "decision_id": "JM8",
+      "design_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-design.2026-10-12/model-proposal.json",
+        "sha256": "78f2d1144c36c01a52a0f54e0f738dd503a5aeaf067f9c41f2be74fd6ffb062c",
+        "pointer": "/decisions/7"
+      },
+      "approved_design_title": "Separate design approval from implementation and release",
+      "accepted_recommendation": "After design approval, request a bounded implementation of a local typed sidecar and read-only query prototype. Review evidence and each held case separately. Consider a versioned catalogue migration only if the prototype demonstrates a need; obtain explicit release approval.",
+      "approved_by": "user",
+      "design_choice_implemented": true,
+      "implementation_scope": "User design approval and explicit prototype authority are recorded separately from held case admissions and future migration.",
+      "implementation_artifacts": [
+        "approval.json",
+        "application-ledger.json",
+        "validate_sidecar.py"
+      ],
+      "case_admission_authorized": false
+    }
+  ],
+  "case_dispositions": [
+    {
+      "case_id": "JI1",
+      "disposition": "approved_admission_hold_retained",
+      "catalogue_record_created": false,
+      "accepted_office_link_created": false,
+      "actual_assignment_asserted": false
+    },
+    {
+      "case_id": "JI2",
+      "disposition": "approved_admission_hold_retained",
+      "catalogue_record_created": false,
+      "accepted_office_link_created": false,
+      "actual_assignment_asserted": false
+    },
+    {
+      "case_id": "JI3",
+      "disposition": "approved_admission_hold_retained",
+      "catalogue_record_created": false,
+      "accepted_office_link_created": false,
+      "actual_assignment_asserted": false
+    },
+    {
+      "case_id": "JI4",
+      "disposition": "approved_admission_hold_retained",
+      "catalogue_record_created": false,
+      "accepted_office_link_created": false,
+      "actual_assignment_asserted": false
+    }
+  ],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "boundaries": {
+    "new_local_sidecar_schema": true,
+    "typed_prototype_implemented": true,
+    "read_only_query_interface": true,
+    "existing_catalogue_schema_changed": false,
+    "catalogue_changed": false,
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "coverage_cells_changed": 0,
+    "canonical_changed": false,
+    "new_catalogue_position_ids": [],
+    "new_catalogue_body_ids": [],
+    "new_jurisdiction_nodes": 0,
+    "case_admissions_approved": [],
+    "accepted_underlying_office_links": 0,
+    "actual_assignments_asserted": 0,
+    "government_membership_edges_added": 0,
+    "authority_edges_added": 0,
+    "identity_cases_decided": 0,
+    "aliases_approved": [],
+    "holders_included": false,
+    "current_law_certified": false,
+    "new_source_reads_claimed": 0,
+    "new_retrievals_claimed": 0,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "holds_released": [],
+    "future_migration_authorized": false
+  },
+  "frozen_design_unchanged": true,
+  "limits": "Implementation applies the approved conceptual choices to a bounded research fixture and read-only code only. The fixture is not a current participation registry, independently occupied-post inventory, accepted identity map or admission of JI1–JI4. Local query selectors are not canonical aliases."
+}

@@ -1,0 +1,69 @@
+{
+  "sources": [
+    {
+      "id": "report",
+      "url": "https://www.acma.gov.au/sites/default/files/2022-12/BI-631%20-%20Investigation%20Report.pdf",
+      "retrieval_attempt": {
+        "id": "report",
+        "url": "https://www.acma.gov.au/sites/default/files/2022-12/BI-631%20-%20Investigation%20Report.pdf",
+        "started_at": "2026-11-03T13:37:20.157775+00:00",
+        "status": "failed; no retry",
+        "error": "The read operation timed out",
+        "completed_at": "2026-11-03T13:37:55.885591+00:00"
+      },
+      "governed_archive": false,
+      "evidence_status": "Official web-reader text inspected; direct capture timed out. Reference-only; no original bytes, fresh local extraction or image review."
+    },
+    {
+      "id": "abc-response",
+      "url": "https://www.abc.net.au/about/media-centre/statements-and-responses/abc-statement-acma-findings-on-four-corners-report-fox-and-the-b/103726162",
+      "retrieval_attempt": {
+        "id": "abc-response",
+        "url": "https://www.abc.net.au/about/media-centre/statements-and-responses/abc-statement-acma-findings-on-four-corners-report-fox-and-the-b/103726162",
+        "started_at": "2026-11-03T13:37:20.158010+00:00",
+        "status": "failed; no retry",
+        "final_url": "https://www.abc.net.au/about/media-centre/statements-and-responses/abc-statement-acma-findings-on-four-corners-report-fox-and-the-b/103726162",
+        "content_type": "text/html; charset=utf-8",
+        "path": "/tmp/maw-acma-20261103/abc-response.html",
+        "error": "No module named 'bs4'",
+        "completed_at": "2026-11-03T13:37:21.763013+00:00"
+      },
+      "governed_archive": false,
+      "evidence_status": "Current temporary HTML capture succeeded; initial extraction failed because bs4 unavailable. Standard-library HTMLParser extraction repaired locally without network retry. Not a historical snapshot or governed archive.",
+      "source": {
+        "path": "/tmp/maw-acma-20261103/abc-response.html",
+        "sha256": "6831bf2c4414ecd4203985ce3822014c33bc00de7fc81a760b7f34e516854270"
+      },
+      "extracted_text": {
+        "path": "/tmp/maw-acma-20261103/abc-response.txt",
+        "sha256": "05fa460253beb1a87e192f6943afd6cadf257b9e8a989e5e5f9af68e7bb67874"
+      },
+      "extraction_script": {
+        "path": "/tmp/parse-acma.py",
+        "sha256": "b3343578c3a3d68fec8e92a7e5cae2558aff6d1a9dfe183f553b980b607e32f8"
+      }
+    },
+    {
+      "id": "index",
+      "url": "https://www.acma.gov.au/investigations-tv-broadcasters",
+      "retrieval_attempt": {
+        "id": "index",
+        "url": "https://www.acma.gov.au/investigations-tv-broadcasters",
+        "started_at": "2026-11-03T13:37:20.158128+00:00",
+        "status": "failed; no retry",
+        "error": "The read operation timed out",
+        "completed_at": "2026-11-03T13:37:55.862643+00:00"
+      },
+      "governed_archive": false,
+      "evidence_status": "Official web-reader text inspected; direct capture timed out. Reference-only; no original bytes, fresh local extraction or image review."
+    }
+  ],
+  "retrieval_log": {
+    "path": "/tmp/maw-acma-20261103/retrieval-log.json",
+    "sha256": "3812a062ccd1682c2042d7128c07f77fecca15aa23366040bc7ee40ab9a28489"
+  },
+  "visual_review": [],
+  "original_log_preserved": true,
+  "correction": "abc-response status field combines network and parser outcomes; saved HTML and final URL prove capture completed. The recorded failure is parser-only. No recapture performed.",
+  "rights_limit": "Temporary working capture only; source-specific archival policy not determined; no upload or governed archival."
+}

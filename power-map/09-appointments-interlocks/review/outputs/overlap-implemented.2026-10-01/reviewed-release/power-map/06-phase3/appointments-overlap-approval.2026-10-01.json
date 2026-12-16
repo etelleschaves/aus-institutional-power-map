@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0",
+  "status": "approved_local_implementation_only",
+  "recorded_at": "2026-10-01T22:56:43Z",
+  "approval_origin": "explicit_user_authorization",
+  "authorization_quote": "All approved D1-D8",
+  "approved_decisions": ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8"],
+  "specification": {
+    "path": "power-map/06-phase3/appointments-overlap-specification.v0.1.0.proposed.json",
+    "sha256": "b02da851413e28bc720876c910bc3abb24e25f252a2e36924609bbda17511ced",
+    "prose_path": "power-map/06-phase3/appointments-overlap-specification.v0.1.0.proposed.md",
+    "prose_sha256": "586b00609286bb7e35df5b2f4a321297c38b59422ce7aa8b8a6569fea33af160"
+  },
+  "review_packet": {
+    "path": "power-map/09-appointments-interlocks/review/outputs/browser-p-review.2026-10-01/browser-review-lock.json",
+    "sha256": "461ab2c563b25acfaad108f3f043ef3e586d603f445d79d110c423dce620e78e"
+  },
+  "authorized": ["local_overlap_contract_builder_and_query", "local_comparison_and_timeline", "P-01_warning_copy_correction", "tests_and_agent_assisted_P_acceptance", "local_preview"],
+  "not_authorized": ["canonical_database_write", "identity_resolution", "hold_release", "source_capture", "population_expansion", "canonical_predicate", "hosted_registry_change", "site_publish", "HTTP_deployment", "MCP_registration_or_deployment"],
+  "agent_review_is_user_approval": false,
+  "independent_human_review_asserted": false
+}

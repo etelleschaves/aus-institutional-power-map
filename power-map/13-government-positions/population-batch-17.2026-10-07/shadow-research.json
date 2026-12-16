@@ -1,0 +1,2061 @@
+{
+  "schema_version": "shadow_population_research_v1",
+  "observed_on": "2026-10-07",
+  "approval_proposal_ids": [
+    "b16-ip-01",
+    "b16-ip-02"
+  ],
+  "scope": {
+    "local_only": true,
+    "holders_included": false,
+    "current_roster_claim": false,
+    "source_as_at": null,
+    "identity_decisions_applied": 0,
+    "canonical_import_authorized": false,
+    "mcp_deployed": false,
+    "outreach": "prohibited"
+  },
+  "selection": {
+    "title_universe": "Complete rendered Title-column label sequence in observed February article, including separate line labels and parenthetical labels. The count is labels, not HTML rows, offices, people or a current shadow-ministry census.",
+    "table_occurrences": 89,
+    "prose_occurrences": 59,
+    "prose_boundary": "Selected explicit shadow and parliamentary-leadership role phrases in substantive article prose; abbreviated policy-area nouns, general commentary, holder names, related-news/contributor widgets and outgoing-role recollections excluded. No table Minister-column values retained.",
+    "edition": "HTML observed 2026-10-07 at page carrying publication date 2026-02-17; frozen historical as-at edition not authenticated.",
+    "identity_rule": "Exact repeats of a title within this one bounded source selection reuse its disposition. No cross-source, cross-time or person-based identity merge."
+  },
+  "sources": [
+    {
+      "id": "b17-shadow-peo",
+      "url": "https://peo.gov.au/understand-our-parliament/parliament-and-its-people/people-in-parliament/ministers-and-shadow-ministers",
+      "title": "Ministers and shadow ministers",
+      "publisher": "Parliamentary Education Office",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "What is a shadow minister? explanatory section; contrast with What is a minister?",
+      "scope": "Public explanatory boundary between parliamentary opposition portfolio roles and executive government.",
+      "limits": "Not a title inventory, legal instrument, employment determination or source of executive powers. No people retained."
+    },
+    {
+      "id": "b17-shadow-feb17",
+      "url": "https://www.liberal.org.au/2026/02/17/shadow-ministerial-arrangements",
+      "title": "Shadow Ministerial Arrangements",
+      "publisher": "Liberal Party of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Main article header February 17, 2026; substantive announcement prose; complete rendered Title column of embedded Title / Minister table, including parenthetical labels.",
+      "scope": "Party-primary opposition announcement: exact source-described titles and explicitly named Coalition shadow-ministry context. Title labels only; Minister column and people excluded.",
+      "limits": "Observed HTML is mutable and not authenticated as an unchanged February snapshot. Article date is publication/announcement context, not position validity. Prose/table discrepancies and repeated labels reconciled separately. Not the October establishment, an office count, legal appointment instrument or a verified complete shadow ministry. Linked PDF and dynamic team page not adopted."
+    },
+    {
+      "id": "b17-shadow-mar16",
+      "url": "https://www.liberal.org.au/2026/03/16/appointments-to-shadow-ministry",
+      "title": "Appointments to Shadow Ministry",
+      "publisher": "Liberal Party of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "html_read",
+      "locator": "Main article header March 16, 2026; opening Coalition Shadow Ministry announcement; substantive responsibility paragraphs.",
+      "scope": "Later announcement and explicit opposition context: counterevidence to treating February publication as a complete current roster.",
+      "limits": "Not an exhaustive replacement list, legal effective-date instrument or automatic retirement/continuity evidence. Related-news and contributor widgets excluded. No names or holder assignments retained."
+    },
+    {
+      "id": "b17-shadow-aph-attempt",
+      "url": "https://www.aph.gov.au/Senators_and_Members/Members/Shadow_Ministry",
+      "title": "Shadow Ministry — direct retrieval attempt",
+      "publisher": "Parliament of Australia",
+      "accessed_on": "2026-10-07",
+      "access_state": "unavailable",
+      "locator": "Direct page retrieval returned 403 Forbidden on 7 October 2026.",
+      "scope": "Failed retrieval route only; party-primary route used with explicit narrower provenance.",
+      "limits": "accessed_on is an attempt date here, not a substantive read; clarified in shadow-research.json retrieval observations. No page content, snippet, linked PDF or date inferred. Failure is not evidence of public nonexistence."
+    }
+  ],
+  "retrieval_observations": [
+    {
+      "source_id": "b17-shadow-peo",
+      "attempted_on": "2026-10-07",
+      "outcome": "read",
+      "substantively_read_on": "2026-10-07",
+      "displayed_publication_date": null,
+      "displayed_update_date": null,
+      "document_as_at": null,
+      "adopted_as_position_validity": false
+    },
+    {
+      "source_id": "b17-shadow-feb17",
+      "attempted_on": "2026-10-07",
+      "outcome": "read",
+      "substantively_read_on": "2026-10-07",
+      "displayed_publication_date": "2026-02-17",
+      "displayed_update_date": null,
+      "document_as_at": null,
+      "adopted_as_position_validity": false
+    },
+    {
+      "source_id": "b17-shadow-mar16",
+      "attempted_on": "2026-10-07",
+      "outcome": "read",
+      "substantively_read_on": "2026-10-07",
+      "displayed_publication_date": "2026-03-16",
+      "displayed_update_date": null,
+      "document_as_at": null,
+      "adopted_as_position_validity": false
+    },
+    {
+      "source_id": "b17-shadow-aph-attempt",
+      "attempted_on": "2026-10-07",
+      "outcome": "unavailable",
+      "substantively_read_on": null,
+      "displayed_publication_date": null,
+      "displayed_update_date": null,
+      "document_as_at": null,
+      "adopted_as_position_validity": false
+    }
+  ],
+  "context": {
+    "id": "gpb-0269",
+    "label": "Coalition Shadow Ministry",
+    "label_status": "exact_primary_source_label",
+    "source_id": "b17-shadow-mar16",
+    "locator": "Opening substantive announcement explicitly names Coalition Shadow Ministry.",
+    "boundary_source_id": "b17-shadow-peo",
+    "boundary_locator": "What is a shadow minister? describes members of the opposition and their portfolio scrutiny role.",
+    "context_kind": "arrangement",
+    "parliamentary_context": "Commonwealth parliamentary opposition; House/Senate affiliation of individual roles not inferred from people.",
+    "not_body_ids": [
+      "gpb-0002"
+    ],
+    "employer_claim": false,
+    "executive_authority_claim": false,
+    "current_arrangement_claim": false
+  },
+  "table_occurrences": [
+    {
+      "id": "b17-st-001",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 1,
+      "title": "Leader of the Opposition",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 1: Leader of the Opposition",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-002",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 2,
+      "title": "Shadow Minister for the Public Service",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 2: Shadow Minister for the Public Service",
+      "disposition": "admit",
+      "position_id": "gpo-0588",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-003",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 3,
+      "title": "Shadow Minister for Women",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 3: Shadow Minister for Women",
+      "disposition": "admit",
+      "position_id": "gpo-0589",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-004",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 4,
+      "title": "Shadow Minister for Indigenous Australians",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 4: Shadow Minister for Indigenous Australians",
+      "disposition": "admit",
+      "position_id": "gpo-0590",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-005",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 5,
+      "title": "Shadow Assistant Minister for Women",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 5: Shadow Assistant Minister for Women",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-006",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 6,
+      "title": "Shadow Assistant Minister to the Leader of the Opposition",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 6: Shadow Assistant Minister to the Leader of the Opposition",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-007",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 7,
+      "title": "(Co-Chair of the Coalition Policy Development Committee)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 7: (Co-Chair of the Coalition Policy Development Committee)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-008",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 8,
+      "title": "Shadow Cabinet Secretary",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 8: Shadow Cabinet Secretary",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-009",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 9,
+      "title": "(Co-Chair of the Coalition Policy Development Committee)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 9: (Co-Chair of the Coalition Policy Development Committee)",
+      "disposition": "duplicate_of",
+      "position_id": null,
+      "duplicate_of": "b17-st-007",
+      "rationale": "Exact repeated rendered label; reuse the first occurrence's disposition, without generating another office or person."
+    },
+    {
+      "id": "b17-st-010",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 10,
+      "title": "Shadow Minister for Agriculture",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 10: Shadow Minister for Agriculture",
+      "disposition": "admit",
+      "position_id": "gpo-0591",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-011",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 11,
+      "title": "(Leader of the Nationals)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 11: (Leader of the Nationals)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-012",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 12,
+      "title": "Shadow Minister for Environment",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 12: Shadow Minister for Environment",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Explicit title retained in research only: prose/table wording or splitting differs. Identity equivalence and canonical form remain unresolved; no new position is created for either variant."
+    },
+    {
+      "id": "b17-st-013",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 13,
+      "title": "Shadow Minister for Water",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 13: Shadow Minister for Water",
+      "disposition": "admit",
+      "position_id": "gpo-0592",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-014",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 14,
+      "title": "Shadow Minister for Fisheries and Forestry",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 14: Shadow Minister for Fisheries and Forestry",
+      "disposition": "admit",
+      "position_id": "gpo-0593",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-015",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 15,
+      "title": "Shadow Minister Assisting for Fisheries and Forestry",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 15: Shadow Minister Assisting for Fisheries and Forestry",
+      "disposition": "admit",
+      "position_id": "gpo-0594",
+      "duplicate_of": null,
+      "rationale": "Explicit shadow-minister title within the title inventory; Assisting is preserved and is not classified as Assistant. No distinct employment or executive status inferred."
+    },
+    {
+      "id": "b17-st-016",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 16,
+      "title": "Shadow Assistant Minister for Agriculture",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 16: Shadow Assistant Minister for Agriculture",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-017",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 17,
+      "title": "Shadow Minister for Employment and Industrial Relations",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 17: Shadow Minister for Employment and Industrial Relations",
+      "disposition": "admit",
+      "position_id": "gpo-0595",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-018",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 18,
+      "title": "(Deputy Leader of the Opposition)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 18: (Deputy Leader of the Opposition)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-019",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 19,
+      "title": "Shadow Minister for Skills and Training",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 19: Shadow Minister for Skills and Training",
+      "disposition": "admit",
+      "position_id": "gpo-0596",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-020",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 20,
+      "title": "Shadow Assistant Minister for Employment and Industrial Relations",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 20: Shadow Assistant Minister for Employment and Industrial Relations",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-021",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 21,
+      "title": "Shadow Attorney-General",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 21: Shadow Attorney-General",
+      "disposition": "admit",
+      "position_id": "gpo-0597",
+      "duplicate_of": null,
+      "rationale": "Conventional specialist title classified from the dated shadow-ministry context and PEO parliamentary-opposition boundary, not by substring or executive-role equivalence."
+    },
+    {
+      "id": "b17-st-022",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 22,
+      "title": "(Leader of the Opposition in the Senate)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 22: (Leader of the Opposition in the Senate)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-023",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 23,
+      "title": "Shadow Minister for Health and Aged Care",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 23: Shadow Minister for Health and Aged Care",
+      "disposition": "admit",
+      "position_id": "gpo-0598",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-024",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 24,
+      "title": "(Deputy Leader of the Opposition in the Senate)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 24: (Deputy Leader of the Opposition in the Senate)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-025",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 25,
+      "title": "Shadow Minister for the NDIS",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 25: Shadow Minister for the NDIS",
+      "disposition": "admit",
+      "position_id": "gpo-0599",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-026",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 26,
+      "title": "Shadow Minister for Sport",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 26: Shadow Minister for Sport",
+      "disposition": "admit",
+      "position_id": "gpo-0600",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-027",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 27,
+      "title": "Shadow Assistant Minister for Health and Aged Care",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 27: Shadow Assistant Minister for Health and Aged Care",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-028",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 28,
+      "title": "Shadow Assistant Minister for Mental Health",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 28: Shadow Assistant Minister for Mental Health",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-029",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 29,
+      "title": "Shadow Assistant Minister for the NDIS",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 29: Shadow Assistant Minister for the NDIS",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-030",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 30,
+      "title": "Shadow Assistant Minister for Regional Health",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 30: Shadow Assistant Minister for Regional Health",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-031",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 31,
+      "title": "Shadow Treasurer",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 31: Shadow Treasurer",
+      "disposition": "admit",
+      "position_id": "gpo-0601",
+      "duplicate_of": null,
+      "rationale": "Conventional specialist title classified from the dated shadow-ministry context and PEO parliamentary-opposition boundary, not by substring or executive-role equivalence."
+    },
+    {
+      "id": "b17-st-032",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 32,
+      "title": "Shadow Minister for Productivity and Deregulation",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 32: Shadow Minister for Productivity and Deregulation",
+      "disposition": "admit",
+      "position_id": "gpo-0602",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-033",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 33,
+      "title": "Shadow Minister for Small Business",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 33: Shadow Minister for Small Business",
+      "disposition": "admit",
+      "position_id": "gpo-0603",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-034",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 34,
+      "title": "Shadow Minister for Housing and Homelessness",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 34: Shadow Minister for Housing and Homelessness",
+      "disposition": "admit",
+      "position_id": "gpo-0604",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-035",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 35,
+      "title": "Shadow Assistant Treasurer",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 35: Shadow Assistant Treasurer",
+      "disposition": "deferred_tier",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Shadow Assistant Treasurer tier is unresolved; executive-government title precedent does not establish inclusion in shadow_minister."
+    },
+    {
+      "id": "b17-st-036",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 36,
+      "title": "Shadow Minister for Financial Services",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 36: Shadow Minister for Financial Services",
+      "disposition": "admit",
+      "position_id": "gpo-0605",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-037",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 37,
+      "title": "Shadow Minister for the Digital Economy",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 37: Shadow Minister for the Digital Economy",
+      "disposition": "admit",
+      "position_id": "gpo-0606",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-038",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 38,
+      "title": "Shadow Assistant Minister for Housing",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 38: Shadow Assistant Minister for Housing",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-039",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 39,
+      "title": "Shadow Assistant Minister for Productivity and Deregulation",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 39: Shadow Assistant Minister for Productivity and Deregulation",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-040",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 40,
+      "title": "Shadow Assistant Minister to the Shadow Treasurer",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 40: Shadow Assistant Minister to the Shadow Treasurer",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-041",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 41,
+      "title": "Shadow Assistant Minister for the Cost of Living",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 41: Shadow Assistant Minister for the Cost of Living",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-042",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 42,
+      "title": "Shadow Minister for Industry and Sovereign Capability",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 42: Shadow Minister for Industry and Sovereign Capability",
+      "disposition": "admit",
+      "position_id": "gpo-0607",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-043",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 43,
+      "title": "(Deputy Leader in the House of Representatives)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 43: (Deputy Leader in the House of Representatives)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-044",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 44,
+      "title": "Shadow Minister for Energy and Emissions Reduction",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 44: Shadow Minister for Energy and Emissions Reduction",
+      "disposition": "admit",
+      "position_id": "gpo-0608",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-045",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 45,
+      "title": "(Manager of Opposition Business)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 45: (Manager of Opposition Business)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-046",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 46,
+      "title": "Shadow Minister for Resources and Northern Australia",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 46: Shadow Minister for Resources and Northern Australia",
+      "disposition": "admit",
+      "position_id": "gpo-0609",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-047",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 47,
+      "title": "Shadow Minister for Science, Technology and Innovation",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 47: Shadow Minister for Science, Technology and Innovation",
+      "disposition": "admit",
+      "position_id": "gpo-0610",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-048",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 48,
+      "title": "Shadow Assistant Minister for Energy Security and Affordability",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 48: Shadow Assistant Minister for Energy Security and Affordability",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-049",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 49,
+      "title": "Shadow Assistant Minister for Resources",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 49: Shadow Assistant Minister for Resources",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-050",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 50,
+      "title": "Shadow Assistant Minister for Manufacturing and Sovereign Capability",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 50: Shadow Assistant Minister for Manufacturing and Sovereign Capability",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-051",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 51,
+      "title": "Shadow Minister for Home Affairs and Immigration",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 51: Shadow Minister for Home Affairs and Immigration",
+      "disposition": "admit",
+      "position_id": "gpo-0611",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-052",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 52,
+      "title": "(Manager of Opposition Business in the Senate)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 52: (Manager of Opposition Business in the Senate)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-053",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 53,
+      "title": "Shadow Minister for Emergency Management",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 53: Shadow Minister for Emergency Management",
+      "disposition": "admit",
+      "position_id": "gpo-0612",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-054",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 54,
+      "title": "Shadow Minister for Cyber Security",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 54: Shadow Minister for Cyber Security",
+      "disposition": "admit",
+      "position_id": "gpo-0613",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-055",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 55,
+      "title": "Shadow Assistant Minister for Citizenship and Multicultural Affairs",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 55: Shadow Assistant Minister for Citizenship and Multicultural Affairs",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-056",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 56,
+      "title": "Shadow Minister for Defence",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 56: Shadow Minister for Defence",
+      "disposition": "admit",
+      "position_id": "gpo-0614",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-057",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 57,
+      "title": "Shadow Minister for Veterans’ Affairs",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 57: Shadow Minister for Veterans’ Affairs",
+      "disposition": "admit",
+      "position_id": "gpo-0615",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-058",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 58,
+      "title": "Shadow Minister for Defence Industry",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 58: Shadow Minister for Defence Industry",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Explicit title retained in research only: prose/table wording or splitting differs. Identity equivalence and canonical form remain unresolved; no new position is created for either variant."
+    },
+    {
+      "id": "b17-st-059",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 59,
+      "title": "Shadow Minister for Defence Personnel",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 59: Shadow Minister for Defence Personnel",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Explicit title retained in research only: prose/table wording or splitting differs. Identity equivalence and canonical form remain unresolved; no new position is created for either variant."
+    },
+    {
+      "id": "b17-st-060",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 60,
+      "title": "Shadow Assistant Minister for Defence Infrastructure",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 60: Shadow Assistant Minister for Defence Infrastructure",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-061",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 61,
+      "title": "Shadow Minister for Finance",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 61: Shadow Minister for Finance",
+      "disposition": "admit",
+      "position_id": "gpo-0616",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-062",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 62,
+      "title": "Shadow Minister for Government Services",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 62: Shadow Minister for Government Services",
+      "disposition": "admit",
+      "position_id": "gpo-0617",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-063",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 63,
+      "title": "Shadow Minister for Productivity and Deregulation",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 63: Shadow Minister for Productivity and Deregulation",
+      "disposition": "duplicate_of",
+      "position_id": "gpo-0602",
+      "duplicate_of": "b17-st-032",
+      "rationale": "Exact repeated rendered label; reuse the first occurrence's disposition, without generating another office or person."
+    },
+    {
+      "id": "b17-st-064",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 64,
+      "title": "Shadow Special Minister of State",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 64: Shadow Special Minister of State",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Explicit title retained in research only: prose/table wording or splitting differs. Identity equivalence and canonical form remain unresolved; no new position is created for either variant."
+    },
+    {
+      "id": "b17-st-065",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 65,
+      "title": "Shadow Minister for Scrutiny of Government Waste and Accountability",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 65: Shadow Minister for Scrutiny of Government Waste and Accountability",
+      "disposition": "admit",
+      "position_id": "gpo-0618",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-066",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 66,
+      "title": "Shadow Assistant Minister for Productivity and Deregulation",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 66: Shadow Assistant Minister for Productivity and Deregulation",
+      "disposition": "duplicate_of",
+      "position_id": null,
+      "duplicate_of": "b17-st-039",
+      "rationale": "Exact repeated rendered label; reuse the first occurrence's disposition, without generating another office or person."
+    },
+    {
+      "id": "b17-st-067",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 67,
+      "title": "Shadow Assistant Minister for Finance",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 67: Shadow Assistant Minister for Finance",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-068",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 68,
+      "title": "Shadow Assistant Minister for Electoral Matters",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 68: Shadow Assistant Minister for Electoral Matters",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-069",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 69,
+      "title": "Shadow Minister for Foreign Affairs",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 69: Shadow Minister for Foreign Affairs",
+      "disposition": "admit",
+      "position_id": "gpo-0619",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-070",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 70,
+      "title": "Shadow Minister for Trade, Investment and Tourism",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 70: Shadow Minister for Trade, Investment and Tourism",
+      "disposition": "admit",
+      "position_id": "gpo-0620",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-071",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 71,
+      "title": "(Deputy Leader of the Nationals)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 71: (Deputy Leader of the Nationals)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-072",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 72,
+      "title": "(Deputy Manager of Opposition Business in the House)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 72: (Deputy Manager of Opposition Business in the House)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-073",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 73,
+      "title": "Shadow Assistant Minister for International Development and the Indo-Pacific",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 73: Shadow Assistant Minister for International Development and the Indo-Pacific",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-074",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 74,
+      "title": "Shadow Minister for Infrastructure, Transport and Regional Development",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 74: Shadow Minister for Infrastructure, Transport and Regional Development",
+      "disposition": "admit",
+      "position_id": "gpo-0621",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-075",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 75,
+      "title": "(Leader of the Nationals in the Senate)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 75: (Leader of the Nationals in the Senate)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-076",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 76,
+      "title": "Shadow Minister for Urban Infrastructure and Cities",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 76: Shadow Minister for Urban Infrastructure and Cities",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Explicit title retained in research only: prose/table wording or splitting differs. Identity equivalence and canonical form remain unresolved; no new position is created for either variant."
+    },
+    {
+      "id": "b17-st-077",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 77,
+      "title": "Shadow Minister for Brisbane 2032 Olympic and Paralympic Games",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 77: Shadow Minister for Brisbane 2032 Olympic and Paralympic Games",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Explicit title retained in research only: prose/table wording or splitting differs. Identity equivalence and canonical form remain unresolved; no new position is created for either variant."
+    },
+    {
+      "id": "b17-st-078",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 78,
+      "title": "Shadow Minister for Regional Development, Local Government and Territories",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 78: Shadow Minister for Regional Development, Local Government and Territories",
+      "disposition": "admit",
+      "position_id": "gpo-0622",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-079",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 79,
+      "title": "Shadow Assistant Minister for Infrastructure",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 79: Shadow Assistant Minister for Infrastructure",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-080",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 80,
+      "title": "Shadow Minister for Education",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 80: Shadow Minister for Education",
+      "disposition": "admit",
+      "position_id": "gpo-0623",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-081",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 81,
+      "title": "Shadow Minister for Choice in Childcare and Early Learning",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 81: Shadow Minister for Choice in Childcare and Early Learning",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Explicit title retained in research only: prose/table wording or splitting differs. Identity equivalence and canonical form remain unresolved; no new position is created for either variant."
+    },
+    {
+      "id": "b17-st-082",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 82,
+      "title": "(Deputy Manager of Opposition Business)",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 82: (Deputy Manager of Opposition Business)",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Separate leadership, chamber-business, secretary or party-policy role, not an admitted shadow portfolio title. No private-party or membership role auto-admitted."
+    },
+    {
+      "id": "b17-st-083",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 83,
+      "title": "Shadow Minister for Youth",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 83: Shadow Minister for Youth",
+      "disposition": "admit",
+      "position_id": "gpo-0624",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-084",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 84,
+      "title": "Shadow Assistant Minister for Regional Education",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 84: Shadow Assistant Minister for Regional Education",
+      "disposition": "excluded_category",
+      "position_id": null,
+      "duplicate_of": null,
+      "rationale": "Outside narrow shadow_minister template: assistant tier requires its own category and evidence review; existence is not denied."
+    },
+    {
+      "id": "b17-st-085",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 85,
+      "title": "Shadow Minister for Families and Social Services",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 85: Shadow Minister for Families and Social Services",
+      "disposition": "admit",
+      "position_id": "gpo-0625",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-086",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 86,
+      "title": "Shadow Minister for Child Protection and the Prevention of Family Violence",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 86: Shadow Minister for Child Protection and the Prevention of Family Violence",
+      "disposition": "admit",
+      "position_id": "gpo-0626",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-087",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 87,
+      "title": "Shadow Minister for Communications and Digital Safety",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 87: Shadow Minister for Communications and Digital Safety",
+      "disposition": "admit",
+      "position_id": "gpo-0627",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-088",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 88,
+      "title": "Shadow Minister for Arts",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 88: Shadow Minister for Arts",
+      "disposition": "admit",
+      "position_id": "gpo-0628",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    },
+    {
+      "id": "b17-st-089",
+      "selection_kind": "table_title_label",
+      "source_id": "b17-shadow-feb17",
+      "rendered_title_label_ordinal": 89,
+      "title": "Shadow Minister for Regional Communications",
+      "locator": "Embedded Title / Minister table; rendered Title-column label 89: Shadow Minister for Regional Communications",
+      "disposition": "admit",
+      "position_id": "gpo-0629",
+      "duplicate_of": null,
+      "rationale": "Exact shadow portfolio title in the bounded table; compound portfolio wording retained intact. Only source-described existence and label admitted."
+    }
+  ],
+  "prose_occurrences": [
+    {
+      "id": "b17-sp-001",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Employment and Industrial Relations",
+      "locator": "Substantive article prose; selected role phrase 1, containing exact wording: Shadow Minister for Employment and Industrial Relations",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0595",
+      "related_table_occurrence_ids": [
+        "b17-st-017"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-002",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Productivity and Deregulation",
+      "locator": "Substantive article prose; selected role phrase 2, containing exact wording: Shadow Minister for Productivity and Deregulation",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0602",
+      "related_table_occurrence_ids": [
+        "b17-st-032",
+        "b17-st-063"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-003",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Treasurer",
+      "locator": "Substantive article prose; selected role phrase 3, containing exact wording: Shadow Treasurer",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0601",
+      "related_table_occurrence_ids": [
+        "b17-st-031"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-004",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Scrutiny of Government Waste and Accountability",
+      "locator": "Substantive article prose; selected role phrase 4, containing exact wording: Shadow Minister for Scrutiny of Government Waste and Accountability",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0618",
+      "related_table_occurrence_ids": [
+        "b17-st-065"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-005",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Small Business",
+      "locator": "Substantive article prose; selected role phrase 5, containing exact wording: Shadow Minister for Small Business",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0603",
+      "related_table_occurrence_ids": [
+        "b17-st-033"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-006",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Skills and Training",
+      "locator": "Substantive article prose; selected role phrase 6, containing exact wording: Shadow Minister for Skills and Training",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0596",
+      "related_table_occurrence_ids": [
+        "b17-st-019"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-007",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for the Digital Economy",
+      "locator": "Substantive article prose; selected role phrase 7, containing exact wording: Shadow Minister for the Digital Economy",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0606",
+      "related_table_occurrence_ids": [
+        "b17-st-037"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-008",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Cyber Security",
+      "locator": "Substantive article prose; selected role phrase 8, containing exact wording: Shadow Minister for Cyber Security",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0613",
+      "related_table_occurrence_ids": [
+        "b17-st-054"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-009",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Science, Technology and Innovation",
+      "locator": "Substantive article prose; selected role phrase 9, containing exact wording: Shadow Minister for Science, Technology and Innovation",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0610",
+      "related_table_occurrence_ids": [
+        "b17-st-047"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-010",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister to the Shadow Treasurer",
+      "locator": "Substantive article prose; selected role phrase 10, containing exact wording: Shadow Assistant Minister to the Shadow Treasurer",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-040"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-011",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for the Cost of Living",
+      "locator": "Substantive article prose; selected role phrase 11, containing exact wording: Shadow Assistant Minister for the Cost of Living",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-041"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-012",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Cabinet Secretary",
+      "locator": "Substantive article prose; selected role phrase 12, containing exact wording: Shadow Cabinet Secretary",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-008"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-013",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for Employment and Industrial Relations",
+      "locator": "Substantive article prose; selected role phrase 13, containing exact wording: Shadow Assistant Minister for Employment and Industrial Relations",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-020"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-014",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister to the Leader of the Opposition",
+      "locator": "Substantive article prose; selected role phrase 14, containing exact wording: Shadow Assistant Minister to the Leader of the Opposition",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-006"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-015",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for Finance",
+      "locator": "Substantive article prose; selected role phrase 15, containing exact wording: Shadow Assistant Minister for Finance",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-067"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-016",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Special Minister of State",
+      "locator": "Substantive article prose; selected role phrase 16, containing exact wording: Shadow Special Minister of State",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-064"
+      ],
+      "rationale": "Retained for unresolved prose/table comparison; no canonical normalisation or additional position."
+    },
+    {
+      "id": "b17-sp-017",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Urban Infrastructure",
+      "locator": "Substantive article prose; selected role phrase 17, containing exact wording: Shadow Minister for Urban Infrastructure",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Retained for unresolved prose/table comparison; no canonical normalisation or additional position."
+    },
+    {
+      "id": "b17-sp-018",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Brisbane 2032",
+      "locator": "Substantive article prose; selected role phrase 18, containing exact wording: Shadow Minister for Brisbane 2032",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Retained for unresolved prose/table comparison; no canonical normalisation or additional position."
+    },
+    {
+      "id": "b17-sp-019",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for Electoral Matters",
+      "locator": "Substantive article prose; selected role phrase 19, containing exact wording: Shadow Assistant Minister for Electoral Matters",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-068"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-020",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for Infrastructure",
+      "locator": "Substantive article prose; selected role phrase 20, containing exact wording: Shadow Assistant Minister for Infrastructure",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-079"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-021",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Attorney-General",
+      "locator": "Substantive article prose; selected role phrase 21, containing exact wording: Shadow Attorney-General",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0597",
+      "related_table_occurrence_ids": [
+        "b17-st-021"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-022",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Industry and Sovereign Capability",
+      "locator": "Substantive article prose; selected role phrase 22, containing exact wording: Shadow Minister for Industry and Sovereign Capability",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0607",
+      "related_table_occurrence_ids": [
+        "b17-st-042"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-023",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Deputy Leader in the House of Representatives",
+      "locator": "Substantive article prose; selected role phrase 23, containing exact wording: Deputy Leader in the House of Representatives",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-024",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Energy and Emissions Reduction",
+      "locator": "Substantive article prose; selected role phrase 24, containing exact wording: Shadow Minister for Energy and Emissions Reduction",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0608",
+      "related_table_occurrence_ids": [
+        "b17-st-044"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-025",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Manager of Opposition Business in the House of Representatives",
+      "locator": "Substantive article prose; selected role phrase 25, containing exact wording: Manager of Opposition Business in the House of Representatives",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-026",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for Energy Security and Affordability",
+      "locator": "Substantive article prose; selected role phrase 26, containing exact wording: Shadow Assistant Minister for Energy Security and Affordability",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-048"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-027",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Leader of the Opposition in the Senate",
+      "locator": "Substantive article prose; selected role phrase 27, containing exact wording: Leader of the Opposition in the Senate",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-028",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Home Affairs and Immigration",
+      "locator": "Substantive article prose; selected role phrase 28, containing exact wording: Shadow Minister for Home Affairs and Immigration",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0611",
+      "related_table_occurrence_ids": [
+        "b17-st-051"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-029",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for Citizenship and Multicultural Affairs",
+      "locator": "Substantive article prose; selected role phrase 29, containing exact wording: Shadow Assistant Minister for Citizenship and Multicultural Affairs",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-055"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-030",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Foreign Affairs",
+      "locator": "Substantive article prose; selected role phrase 30, containing exact wording: Shadow Minister for Foreign Affairs",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0619",
+      "related_table_occurrence_ids": [
+        "b17-st-069"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-031",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for International Development and the Indo-Pacific",
+      "locator": "Substantive article prose; selected role phrase 31, containing exact wording: Shadow Assistant Minister for International Development and the Indo-Pacific",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-073"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-032",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Defence",
+      "locator": "Substantive article prose; selected role phrase 32, containing exact wording: Shadow Minister for Defence",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0614",
+      "related_table_occurrence_ids": [
+        "b17-st-056"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-033",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Defence Industry and Shadow Defence Personnel",
+      "locator": "Substantive article prose; selected role phrase 33, containing exact wording: Shadow Minister for Defence Industry and Shadow Defence Personnel",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Retained for unresolved prose/table comparison; no canonical normalisation or additional position."
+    },
+    {
+      "id": "b17-sp-034",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Families and Social Services",
+      "locator": "Substantive article prose; selected role phrase 34, containing exact wording: Shadow Minister for Families and Social Services",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0625",
+      "related_table_occurrence_ids": [
+        "b17-st-085"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-035",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for the NDIS",
+      "locator": "Substantive article prose; selected role phrase 35, containing exact wording: Shadow Minister for the NDIS",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0599",
+      "related_table_occurrence_ids": [
+        "b17-st-025"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-036",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Women",
+      "locator": "Substantive article prose; selected role phrase 36, containing exact wording: Shadow Minister for Women",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0589",
+      "related_table_occurrence_ids": [
+        "b17-st-003"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-037",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Choice in Childcare and Early Childhood",
+      "locator": "Substantive article prose; selected role phrase 37, containing exact wording: Shadow Minister for Choice in Childcare and Early Childhood",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Retained for unresolved prose/table comparison; no canonical normalisation or additional position."
+    },
+    {
+      "id": "b17-sp-038",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for the NDIS and Disabilities",
+      "locator": "Substantive article prose; selected role phrase 38, containing exact wording: Shadow Assistant Minister for the NDIS and Disabilities",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-039",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for Mental Health",
+      "locator": "Substantive article prose; selected role phrase 39, containing exact wording: Shadow Assistant Minister for Mental Health",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-028"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-040",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Health and Aged Care",
+      "locator": "Substantive article prose; selected role phrase 40, containing exact wording: Shadow Minister for Health and Aged Care",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0598",
+      "related_table_occurrence_ids": [
+        "b17-st-023"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-041",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Deputy Leader of the Opposition in the Senate",
+      "locator": "Substantive article prose; selected role phrase 41, containing exact wording: Deputy Leader of the Opposition in the Senate",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-042",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Communications and Digital Safety",
+      "locator": "Substantive article prose; selected role phrase 42, containing exact wording: Shadow Minister for Communications and Digital Safety",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0627",
+      "related_table_occurrence_ids": [
+        "b17-st-087"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-043",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Education",
+      "locator": "Substantive article prose; selected role phrase 43, containing exact wording: Shadow Minister for Education",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0623",
+      "related_table_occurrence_ids": [
+        "b17-st-080"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-044",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Indigenous Australians",
+      "locator": "Substantive article prose; selected role phrase 44, containing exact wording: Shadow Minister for Indigenous Australians",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0590",
+      "related_table_occurrence_ids": [
+        "b17-st-004"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-045",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Housing and Homelessness",
+      "locator": "Substantive article prose; selected role phrase 45, containing exact wording: Shadow Minister for Housing and Homelessness",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0604",
+      "related_table_occurrence_ids": [
+        "b17-st-034"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-046",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for the Environment",
+      "locator": "Substantive article prose; selected role phrase 46, containing exact wording: Shadow Minister for the Environment",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Retained for unresolved prose/table comparison; no canonical normalisation or additional position."
+    },
+    {
+      "id": "b17-sp-047",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for getting more houses built and more Australians owning their own home",
+      "locator": "Substantive article prose; selected role phrase 47, containing exact wording: Shadow Minister for getting more houses built and more Australians owning their own home",
+      "disposition": "excluded_rhetorical_wording",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Rhetorical description in context, not a formal portfolio title; literal substring matching must not admit it."
+    },
+    {
+      "id": "b17-sp-048",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for Housing",
+      "locator": "Substantive article prose; selected role phrase 48, containing exact wording: Shadow Assistant Minister for Housing",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-038"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-049",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Chief Opposition Whip",
+      "locator": "Substantive article prose; selected role phrase 49, containing exact wording: Chief Opposition Whip",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-050",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Urban Infrastructure and Cities",
+      "locator": "Substantive article prose; selected role phrase 50, containing exact wording: Shadow Minister for Urban Infrastructure and Cities",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-076"
+      ],
+      "rationale": "Retained for unresolved prose/table comparison; no canonical normalisation or additional position."
+    },
+    {
+      "id": "b17-sp-051",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister of State",
+      "locator": "Substantive article prose; selected role phrase 51, containing exact wording: Shadow Minister of State",
+      "disposition": "deferred_variant",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Retained for unresolved prose/table comparison; no canonical normalisation or additional position."
+    },
+    {
+      "id": "b17-sp-052",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Health and Aged Care",
+      "locator": "Substantive article prose; selected role phrase 52, containing exact wording: Shadow Minister for Health and Aged Care",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0598",
+      "related_table_occurrence_ids": [
+        "b17-st-023"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-053",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Deputy Leader of the Opposition in the Senate",
+      "locator": "Substantive article prose; selected role phrase 53, containing exact wording: Deputy Leader of the Opposition in the Senate",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-054",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for Health and Aged Care",
+      "locator": "Substantive article prose; selected role phrase 54, containing exact wording: Shadow Assistant Minister for Health and Aged Care",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-027"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-055",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Assistant Minister for Mental Health",
+      "locator": "Substantive article prose; selected role phrase 55, containing exact wording: Shadow Assistant Minister for Mental Health",
+      "disposition": "outside_narrow_template",
+      "position_id": null,
+      "related_table_occurrence_ids": [
+        "b17-st-028"
+      ],
+      "rationale": "Assistant, secretary, chamber-business or leadership phrase outside the narrow template. Differences among excluded labels do not affect admitted identity."
+    },
+    {
+      "id": "b17-sp-056",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Arts",
+      "locator": "Substantive article prose; selected role phrase 56, containing exact wording: Shadow Minister for Arts",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0628",
+      "related_table_occurrence_ids": [
+        "b17-st-088"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-057",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Sport",
+      "locator": "Substantive article prose; selected role phrase 57, containing exact wording: Shadow Minister for Sport",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0600",
+      "related_table_occurrence_ids": [
+        "b17-st-026"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-058",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Youth",
+      "locator": "Substantive article prose; selected role phrase 58, containing exact wording: Shadow Minister for Youth",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0624",
+      "related_table_occurrence_ids": [
+        "b17-st-083"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    },
+    {
+      "id": "b17-sp-059",
+      "source_id": "b17-shadow-feb17",
+      "selection_kind": "prose_explicit_role_phrase",
+      "title": "Shadow Minister for Communications and Digital Safety",
+      "locator": "Substantive article prose; selected role phrase 59, containing exact wording: Shadow Minister for Communications and Digital Safety",
+      "disposition": "corroborates_label",
+      "position_id": "gpo-0627",
+      "related_table_occurrence_ids": [
+        "b17-st-087"
+      ],
+      "rationale": "Exact title also appears in table; corroborates its wording only, not a distinct role or occupant."
+    }
+  ],
+  "variant_groups": [
+    {
+      "id": "b17-sv-01",
+      "table_titles": [
+        "Shadow Minister for Environment"
+      ],
+      "prose_titles": [
+        "Shadow Minister for the Environment"
+      ],
+      "issue": "Definite-article variation; do not silently normalise the source label.",
+      "status": "unresolved",
+      "reviewer_identity_outcome": null,
+      "canonical_application": false
+    },
+    {
+      "id": "b17-sv-02",
+      "table_titles": [
+        "Shadow Minister for Defence Industry",
+        "Shadow Minister for Defence Personnel"
+      ],
+      "prose_titles": [
+        "Shadow Minister for Defence Industry and Shadow Defence Personnel"
+      ],
+      "issue": "Prose combines responsibilities with shortened second wording; table prints separate titles. Both remain deferred rather than adjudicating splitting/identity.",
+      "status": "unresolved",
+      "reviewer_identity_outcome": null,
+      "canonical_application": false
+    },
+    {
+      "id": "b17-sv-03",
+      "table_titles": [
+        "Shadow Special Minister of State"
+      ],
+      "prose_titles": [
+        "Shadow Special Minister of State",
+        "Shadow Minister of State"
+      ],
+      "issue": "Special qualifier appears in table and earlier prose, but later prose omits it; identity/normalisation unresolved.",
+      "status": "unresolved",
+      "reviewer_identity_outcome": null,
+      "canonical_application": false
+    },
+    {
+      "id": "b17-sv-04",
+      "table_titles": [
+        "Shadow Minister for Urban Infrastructure and Cities"
+      ],
+      "prose_titles": [
+        "Shadow Minister for Urban Infrastructure",
+        "Shadow Minister for Urban Infrastructure and Cities"
+      ],
+      "issue": "Cities qualifier differs between prose occurrences; preserve both forms without office merging.",
+      "status": "unresolved",
+      "reviewer_identity_outcome": null,
+      "canonical_application": false
+    },
+    {
+      "id": "b17-sv-05",
+      "table_titles": [
+        "Shadow Minister for Brisbane 2032 Olympic and Paralympic Games"
+      ],
+      "prose_titles": [
+        "Shadow Minister for Brisbane 2032"
+      ],
+      "issue": "Expanded table wording vs shortened prose; equivalence is plausible but not approved.",
+      "status": "unresolved",
+      "reviewer_identity_outcome": null,
+      "canonical_application": false
+    },
+    {
+      "id": "b17-sv-06",
+      "table_titles": [
+        "Shadow Minister for Choice in Childcare and Early Learning"
+      ],
+      "prose_titles": [
+        "Shadow Minister for Choice in Childcare and Early Childhood"
+      ],
+      "issue": "Learning versus Childhood wording differs; preserve source observations without choosing a canonical title.",
+      "status": "unresolved",
+      "reviewer_identity_outcome": null,
+      "canonical_application": false
+    }
+  ],
+  "later_counterevidence": {
+    "source_id": "b17-shadow-mar16",
+    "displayed_publication_date": "2026-03-16",
+    "selected_role_labels": [
+      "Shadow Minister for Water",
+      "Shadow Minister for Veterans' Affairs",
+      "Shadow Assistant Treasurer",
+      "Shadow Minister for Financial Services",
+      "Shadow Minister for Emergency Services and Tourism"
+    ],
+    "interpretation": "Later substantive appointment announcement prevents treating the February page alone as a current October inventory. Shared wording and changed responsibilities do not establish automatic continuity or ending. Apostrophe variation in Veterans' Affairs is retained without canonical normalisation; Emergency Services and Tourism is not silently substituted for Emergency Management.",
+    "new_positions_from_this_source": 0,
+    "adopted_as_position_validity": false,
+    "reviewer_identity_outcome": null
+  },
+  "classification_notes": [
+    "Shadow Treasurer and Shadow Attorney-General admitted by explicit shadow-ministry context, not executive analogy.",
+    "Shadow Minister Assisting for Fisheries and Forestry admitted with Assisting preserved; not collapsed into Assistant.",
+    "Every compound portfolio title remains a single description; multi-line separately printed titles are separate occurrences, with defence split ambiguity explicitly deferred.",
+    "No shadow Cabinet classification, parliamentary seat identity, party membership, employment, holder or chamber is inferred from table association.",
+    "An excluded or deferred label is not a claim that the public role does not exist."
+  ],
+  "counts": {
+    "table_labels": 89,
+    "table_admit": 42,
+    "table_excluded_category": 36,
+    "table_deferred_variant": 7,
+    "table_deferred_tier": 1,
+    "table_duplicate_of": 3,
+    "prose_labels": 59,
+    "variant_groups": 6,
+    "new_positions": 42,
+    "holders": 0,
+    "currentness_claims": 0
+  }
+}

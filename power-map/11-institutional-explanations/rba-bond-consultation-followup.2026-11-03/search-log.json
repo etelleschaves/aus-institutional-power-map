@@ -1,0 +1,47 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    "site:rba.gov.au \"2025\" \"Governance Board\" \"bond holdings\"",
+    "site:rba.gov.au \"2025\" \"Governance Board\" \"risk and return\"",
+    "site:rba.gov.au \"Governance Board\" \"bond\" \"advice\"",
+    "site:rba.gov.au \"2025\" \"Governance Board\" \"minutes\" bond",
+    "\"Governance Board\" \"bond\" \"2025\" \"advice received\" (rba.gov.au filter)",
+    "\"Governance Board\" \"minutes\" \"2025\" \"rundown\" (rba.gov.au filter)"
+  ],
+  "coverage": "Six targeted public-web discovery queries; August official minutes opened and bond section read, April working capture reused. No full chronological census of MPB or GB records, original GB advice, meeting papers or transaction history. Original advice was not located within this coverage; no claim it is unavailable or absent. Off-domain results not relied on.",
+  "screened_not_used": [
+    {
+      "url": "https://www.rba.gov.au/publications/annual-reports/rba/2025/pdf/rba-annual-report-2025.pdf",
+      "scope": "Web-reader search hits and balance-sheet passage on printed90 (zero-index89) inspected. Year-to30June2025 precedes August decision; amounts not used to prove subsequent execution. No local PDF or visual inspection."
+    },
+    {
+      "url": "https://www.rba.gov.au/news/",
+      "scope": "Discovery listing only; not used for exact publication date."
+    },
+    {
+      "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-06-16.html",
+      "scope": "Search snippet concerns a different AMPT framework decision; excluded from this bond-rundown chain."
+    }
+  ],
+  "download_attempts": [
+    {
+      "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2025/2025-08-12.html",
+      "started_at": "2026-11-03T11:05:54.162523+00:00",
+      "status": 200,
+      "final_url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2025/2025-08-12.html",
+      "content_type": "text/html; charset=UTF-8",
+      "path": "/tmp/maw-rba-consultation-20261103/august-minutes.html",
+      "bytes": 55196,
+      "sha256": "45bbcfddb17167ca2a6288934963cf490e5df0d1e54208828c413555d043313f",
+      "completed_at": "2026-11-03T11:05:55.888055+00:00"
+    }
+  ],
+  "successful_downloads": 1,
+  "failed_downloads": 0,
+  "new_access_denials": [],
+  "denied_sources_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "stop_reason": "Official recipient record establishes the requested reported link. Bounded follow-up complete; original advice and execution remain open without speculative expansion."
+}

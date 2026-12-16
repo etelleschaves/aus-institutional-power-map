@@ -1,0 +1,58 @@
+{
+  "register_ref": {
+    "path": "power-map/05-phase2/reform/apra-2021-historical-product-lineage-research.2026-09-21.json",
+    "sha256": "486cae934d42095ae26b172749f3b0448f0185771c21e7a9490f3dd5fad0bf93"
+  },
+  "identity_policy_ref": {
+    "path": "power-map/00-governance/MySuper_product_model.md",
+    "sha256": "e9204479e98a4e65adac64614be09bf664be2dca627ef237bf090ec11a797201"
+  },
+  "existing_item": {
+    "absence_observation": {
+      "basis": "The approved 2021 PUI is represented by a historical-status canonical product rather than a current-status product.",
+      "classification": "not_present_in_current_snapshot",
+      "snapshot_date": "2026-09-20"
+    },
+    "candidate_hypotheses": [],
+    "canonical_product_name": "Balanced (MySuper)",
+    "historical_product_name": "Balanced (MySuper)",
+    "historical_rse": "Energy Industries Superannuation Scheme-Pool A",
+    "lineage_events": [],
+    "performance_test_event_id": "evt-72fb32fd3e75502a8ca0195693327cf5",
+    "product_id": "ent-1719c3ba9bf75aa99ec6bea918e47d45",
+    "product_unique_identifier": "22277243559311",
+    "research_notes": null,
+    "research_status": "pending",
+    "result_2021": "fail"
+  },
+  "historical_register_row": {
+    "source_id": "register2021",
+    "worksheet": "MySuper Products",
+    "row": 34,
+    "values": [
+      "Energy Industries Superannuation Scheme Pty Ltd",
+      "72077947285",
+      "Energy Industries Superannuation Scheme-Pool A",
+      "22277243559",
+      "R1004861",
+      "Public offer fund",
+      "Balanced (MySuper)",
+      "22277243559311",
+      "Generic",
+      null,
+      null
+    ]
+  },
+  "identity_scope": "Existing historical product only. Pool A is distinct from Pool B and from the trustee. No new identifier allocated or receiving-product match made.",
+  "register_counts_preserved": {
+    "candidates": 39,
+    "evidence_backed": 0,
+    "pending": 39
+  },
+  "product_lineage_events_proposed": [],
+  "research_status_in_original_register": "pending",
+  "predecessor_receipt": {
+    "path": "power-map/05-phase2/reform/eiss-lineage.2026-11-03/verification.json",
+    "sha256": "61262890c160193578dd2a651a23e49f90e6b5f0e5cc224bad841705900d64c8"
+  }
+}

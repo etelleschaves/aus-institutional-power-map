@@ -1,0 +1,48 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T03:03:00Z",
+    "authorization_note": "User instructed Codex on 13 September 2026 to proceed with the recommended implementation steps; assertions were checked against the cited official source anchors.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-f094f37209665d4fa2d308a193bad77e",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-apra-first-performance-test-results-2021-08-31",
+      "expected_candidate_sha256": "6fa98fa2fc16e11efbb0251969c0fa22b2652d0c3a7d046c2343225c36bf56f8",
+      "participants": [
+        {
+          "entity_id": "ent-2fce6be6cb3557e0b5e94ebe91d9c61c",
+          "role": "test_administrator_and_publisher"
+        },
+        {
+          "entity_id": "ent-2e153f69643e5b7fb74d3003ae151f5b",
+          "role": "scheme"
+        }
+      ],
+      "queue_item_id": "rev-8ca54aaf1b1f5b7fa7d3c2a7130b8baf",
+      "rationale": "Create the event stated by the APRA outcome dashboard.",
+      "reform_ids": [
+        "ent-dad0fdc1ef2857a283d2f39b671e6b75"
+      ],
+      "source_external_key": "performance-test-results:2021-08-31",
+      "source_record_id": "srec-4e1ae0462fae5e20ac7563a0689aadbd"
+    }
+  ],
+  "generated_at": "2026-09-14T03:03:00Z",
+  "ingest_run_id": "run-4c88e1eca6d9550eae413b6902351406",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "apra-performance-test-dashboard-2021",
+  "status": "approved"
+}

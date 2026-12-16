@@ -1,0 +1,120 @@
+{
+  "review_id": "lens02-bounded-annotation-review-2026-10-20",
+  "reviewed_on": "2026-10-20",
+  "reviewer": "Separate assistant lens_v02_regressions",
+  "status": "bounded_annotation_checks_passed_with_limits",
+  "independence": "Reviewer authored the case-specific regression catalogue and tests, but did not author the derivative packets or core validator. This is not blinded independent source replication or human P approval.",
+  "packets": [
+    {
+      "packet_id": "bbc-openai-2026-09-24-lens02",
+      "path": "power-map/14-article-lens/v0.2/packets/bbc-openai-2026-09-24-lens02.json",
+      "packet_sha256_at_review": "9bfa48e8bdb09039c2677d52dd3faa7981fe5a74390407f4ae27e847b495969c",
+      "content_sha256_reviewed": "0a9ab1a397fdf5741f7e4f1827aa08998f13c9b5dc51bb839d1c4a4f19dbeeb9",
+      "parent": {
+        "path": "power-map/14-article-lens/packets/bbc-openai-2026-09-24.json",
+        "sha256": "40e708058982abf4178dc5de4e72588103803806340126a52b20b64bf9e8694a"
+      },
+      "annotation_claims_checked": 17,
+      "typed_connections_checked": 14,
+      "validation_errors": []
+    },
+    {
+      "packet_id": "grattan-gas-2026-05-31-lens02",
+      "path": "power-map/14-article-lens/v0.2/packets/grattan-gas-2026-05-31-lens02.json",
+      "packet_sha256_at_review": "e99da4306613ce57c67941c63a06dbe63014298098ad486fd352a725bb2aa04a",
+      "content_sha256_reviewed": "47b82e2c9e792240f00c30d043bf270ddd1eabbe4963933f04c5c682d3c94782",
+      "parent": {
+        "path": "power-map/14-article-lens/packets/grattan-gas-2026-05-31.json",
+        "sha256": "dffeeaac3169e6d299917884173925b55df64e1c3cb92f5a7fb1693e9ba58969"
+      },
+      "annotation_claims_checked": 79,
+      "typed_connections_checked": 23,
+      "validation_errors": []
+    },
+    {
+      "packet_id": "regis-underground-2024-05-07-lens02",
+      "path": "power-map/14-article-lens/v0.2/packets/regis-underground-2024-05-07-lens02.json",
+      "packet_sha256_at_review": "4c698b69babeac92d17a9812aba464cf560c45953019ea4a3176366b0d716f35",
+      "content_sha256_reviewed": "9c6ee5c70baf1f7f75071a9235b02e46c439a18f6a491c31bddc7ada2621e1dd",
+      "parent": {
+        "path": "power-map/14-article-lens/packets/regis-underground-2024-05-07.json",
+        "sha256": "666bc14bd56925a27b05f1b6016e146baff4a8034c9a174048d09cfb755c6c25"
+      },
+      "annotation_claims_checked": 15,
+      "typed_connections_checked": 10,
+      "validation_errors": []
+    }
+  ],
+  "hash_scope": "content_sha256_reviewed uses the Lens 0.2 canonical JSON content digest excluding only the outer review metadata. packet_sha256_at_review captures exact bytes before any later review-status metadata update; it is not a claim that such metadata updates preserve the complete file hash.",
+  "checks": [
+    "Executed all 42 regression tests: 23 named prior-error cases with 75 catalogue assertions, plus 19 release-integrity and mutation tests.",
+    "All three embedded cases equal their original reviewed parent packets; exact parent and release-preservation hashes pass.",
+    "Compared all 39 recommendation mode changes with the frozen coverage enumeration; all are proposals with publication dates, not adoption or implementation dates.",
+    "Checked all typed connection modes against their preserved supporting claims, including Grattan observer/facilitator announcements, proposal edges, BBC review collaborators and Regis corporate announcements.",
+    "Inspected all newly added qualifier strings and explicit authority condition/jurisdiction arrays against the preserved claims and relevant frozen research-note passages; no original qualifier was removed.",
+    "Checked rental commencement versus unresolved making/application dates; Malabar agreement, opening and retrospective publication; HPTI application versus unverified exercise; SoLR final-rule, two scheduled commencement stages and unknown exercise; NOPTA supporting-branch application date.",
+    "Compared printed 2109/691/61%, 85 TJ/PJ and Malabar 95 TJ/year/0.01 PJ quantity records to frozen market/industry notes and preserved claim evidence. Confirmed calculated 67.2356567093409...% versus reported 61%; unit conversion is not a reconciliation of the biomethane populations.",
+    "Verified both PDF artifact hashes as machine fields and checked the pinned local seed passages naming CEFC, AEMC, AEMO, NOPSEMA, Jemena and Grattan. Local evidence remains context without claim promotion.",
+    "Confirmed all source-detail content dates remain explicitly unknown rather than treating mutable-page publication as historical capture. Old inspection notes are retained with an explicit no-new-online-inspection statement.",
+    "Mutation tests rejected missing recommendations/annotations, announcement/proposal promotions, dropped authority conditions, changed embedded parent text, bad source hashes, unsafe local paths, incompatible quantity scenarios and edits stale against a synthetic in-memory review digest."
+  ],
+  "findings": [],
+  "implementation_review": {
+    "reviewed_on": "2026-10-20",
+    "status": "bounded_code_review_passed_after_one_fix",
+    "scope": [
+      "Read the complete preparer, reader builder and reader JavaScript; inspected the HTML security policy and source-loading boundary.",
+      "Checked write destinations, preservation gates, review-digest use, safe local/remote links, escaped output, typed dates, evidence filters and runtime data integration.",
+      "No fresh online research, source-truth adjudication, browser layout or full accessibility/security audit."
+    ],
+    "files": [
+      {
+        "path": "power-map/14-article-lens/v0.2/tools/prepare_derivatives.py",
+        "sha256": "51b3383d151283d45cab30a0086db1d16228d8fc865894805fc43f187e1d7b98"
+      },
+      {
+        "path": "power-map/14-article-lens/v0.2/tools/build_reader.py",
+        "sha256": "87ca36655dc934c4cc41d3de88c51398af9922c3d808646b38cb1fe3b7952c95"
+      },
+      {
+        "path": "power-map/apps/article-lens/reader.js",
+        "sha256": "eff774087ff9068410eae1cff05932ddabe8febf523142da4b162ee9e6ce157e"
+      }
+    ],
+    "findings": [
+      {
+        "id": "prepare-confined-write-boundary",
+        "priority": "P2",
+        "status": "resolved",
+        "original_location": "prepare_derivatives.py lines 248–260 before the fix",
+        "issue": "The original preparer used exclusive file creation but did not reject symlinked parent directories or check the frozen preservation baseline before deriving and writing. A symlinked output directory could redirect creation outside the project; changed source files could be repinned before the later build rejected them.",
+        "resolution": "The preparer now confines reads, pins, input and output paths through the shared safe-path helper, checks preservation first, validates all generated envelopes before any writes, and rechecks output confinement after directory creation. Existing derivatives remain non-overwritable.",
+        "resolved_location": "prepare_derivatives.py lines 26–38 and 257–279",
+        "verification": "All four isolated tests in tests/test_preparer_safety.py pass: symlinked output parent rejected without outside-file creation, symlinked input read/pin rejected, preservation drift rejected before derivation, and an invalid second derivative prevents all batch output writes.",
+        "qualification": "The current project files had not escaped or changed; the finding concerned reusable-command safety. This is not a hardened defence against an adversarial process racing filesystem replacements between checks."
+      }
+    ],
+    "checks": [
+      "node --check reader.js passed.",
+      "All 12 reader Node tests passed, including all eight view renderers and claim dialogs over the three actual data cases using the test DOM stand-in.",
+      "build_reader.py --check passed without writes.",
+      "prepare_derivatives.py --check passed after the confinement/preservation fix without writes.",
+      "Four preparer safety tests passed using isolated synthetic temporary folders; no project inputs were modified.",
+      "No remaining blocker identified within this bounded code review. Real-browser checks remain separate."
+    ]
+  },
+  "limits": [
+    "No fresh web research or full rereading of archived PDFs was performed. Legal propositions and source truth were not independently re-adjudicated.",
+    "Dates and jurisdictions are enriched selectively. General reported_event dates and empty unassessed fields remain; this is not a complete historical reconstruction.",
+    "The rental source notes contain an asserted making day, but this derivative conservatively leaves that exact decision day unassessed; no false date promotion results.",
+    "Recommendation completeness is limited to the frozen 39-bullet enumeration, not every idea, actor or claim in the 88-page report.",
+    "Known-text regression assertions guard these particular corrected cases, not arbitrary semantic truth. Review hashes detect content drift, not whether content is correct.",
+    "The reviewer did not perform rendered-browser, keyboard, responsive-layout or full code-security review. Those remain separate release checks.",
+    "Broader inventory discovery, canonical identity adjudication and legal adoption are not covered. Treasury ambiguity and all substantive original gaps remain open.",
+    "Assistant review is not human approval. No publication, canonical write, email or MCP activation occurred."
+  ],
+  "human_approved": false,
+  "canonical_writes": false,
+  "published": false,
+  "mcp_activated": false
+}

@@ -1,0 +1,13 @@
+# ERA Panel review: historical statutory framework
+
+3 November 2026. The selected framework is verified from official historical editions, with a material version boundary on **14 October 2024**. The [edition map and comparisons](framework.json) preserve that boundary; the [prior decision packet](../era-panel-review.2026-11-03/README.md) supplies the actual process dates.
+
+[Eight qualified findings](findings.json) separate screening, consent, substantive review and relief. They also distinguish statutory acquisition/completion mechanisms from an actual transaction or rehabilitation outcome. The AAT-to-ART reference change is recorded without treating the internal Panel review as an ART proceeding. This is selected statutory research, not a compliance adjudication or comprehensive legal opinion.
+
+Primary texts: [Corporations Act, September](https://www.legislation.gov.au/C2004A00818/2024-09-24/text), [October](https://www.legislation.gov.au/C2004A00818/2024-10-14/text); [ASIC Act, September](https://www.legislation.gov.au/C2004A00819/2024-09-24/text), [October](https://www.legislation.gov.au/C2004A00819/2024-10-14/text); [ASIC Regulations](https://www.legislation.gov.au/F2001B00273/2024-08-21); [Corporations Regulations](https://www.legislation.gov.au/F2001B00274/2024-09-26/text); [amendment Act](https://www.legislation.gov.au/C2024A00038/asmade/text). [Sources](sources.json) bind fourteen current HTML captures to actual UTC times. These are temporary working files, not governed archives or historical retrievals. No PDF/visual check occurred.
+
+[Anchors](anchors.json) bind selected provisions and edition intervals; paired comparisons retain two changed ranges rather than assuming continuity. Original acting appointments/constitution directions, exact lodgment/service, complete procedural/guidance editions, exhaustive transition analysis and actual transaction/delivery remain unverified. The [access log](search-log.json) distinguishes generic web-reader failures from successful direct official captures; there was no new denial or bypass.
+
+The assistant [accepted eight bounded findings under mode 2](decisions.json), without individual user or independent review. [Validation](verification.json) checks 1,646 protected files, the predecessor receipt, handover 25’s 205 links, fourteen source hashes/fresh extractions, exact anchors and paired comparisons. All eleven holds and seven NSW gates remain unchanged. This is scoped verification, not a full-workspace/live-database audit.
+
+[Next step](next-step.json): integrate the two ERA packets and pursue any future exercise check only from a concrete primary lead. No canonical/catalogue/schema/queue change, outreach or publication occurred.

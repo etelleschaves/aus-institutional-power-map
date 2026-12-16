@@ -1,0 +1,52 @@
+{
+  "batch_manifest_version": "0.1.0",
+  "batch_id": "performance-test-submission-position-pilot-2026",
+  "snapshot_date": "2026-09-14",
+  "reform_external_id": {"system": "treasury_consultation_id", "value": "c2026-763205"},
+  "component_manifest": "power-map/05-phase2/reform/performance-test-components-2026.json",
+  "coverage": {
+    "kind": "illustrative_diverse_public_pilot",
+    "is_complete_submission_universe": false,
+    "selection_rule": "Public primary institutional copies spanning industry, professional, investment/climate and consumer perspectives.",
+    "non_inference": "Absence from this batch is not evidence that an actor did not submit or exert influence."
+  },
+  "review_order": ["entity", "event", "relationship", "claim"],
+  "sources": [
+    {
+      "package_id": "smc-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/smc-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-smc-performance-test-submission-2026",
+      "sha256": "3b67e32e7d9aa58dc03c341a8b3171b81736b1f5fe27b467e2f5e86c65e575ec",
+      "expected_records": {"entity": 1, "event": 1, "relationship": 1, "claim": 4}
+    },
+    {
+      "package_id": "actuaries-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/actuaries-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-actuaries-performance-test-submission-2026",
+      "sha256": "b5f124ae101a486320e92cb6e9e0cc2c756390e51481a2f860e8effd644b3910",
+      "expected_records": {"entity": 1, "event": 1, "relationship": 1, "claim": 4}
+    },
+    {
+      "package_id": "climate-capital-forum-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/climate-capital-forum-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-ccf-performance-test-submission-2026",
+      "sha256": "017f28bf575e2f783413f08311b45799f2b7497aef0bcc823a28865bbc3f60b9",
+      "expected_records": {"entity": 1, "event": 1, "relationship": 1, "claim": 4}
+    },
+    {
+      "package_id": "national-seniors-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/national-seniors-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-nsa-performance-test-submission-2026",
+      "sha256": "df7f1b00e6568050300a8ebb2c33b822e1eb749e00a7d98ea7d6e338722bc6dd",
+      "expected_records": {"entity": 1, "event": 1, "relationship": 1, "claim": 2}
+    },
+    {
+      "package_id": "cpa-caanz-performance-test-submission-2026",
+      "package_path": "power-map/05-phase2/reform/source-packages/cpa-caanz-performance-test-submission-2026.package.json",
+      "catalog_source_id": "src-cpa-caanz-performance-test-submission-2026",
+      "sha256": "3ecdda35b0d0ccc76335e65014846fa8e1ccf0381c5fcb3ead77223d41fa01d6",
+      "expected_records": {"entity": 1, "event": 1, "relationship": 0, "claim": 4}
+    }
+  ],
+  "expected_totals": {"sources": 5, "entity": 5, "event": 5, "relationship": 4, "claim": 18}
+}

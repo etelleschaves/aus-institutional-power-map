@@ -1,0 +1,363 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site.legislation.act.gov.au CPA Australia professional standards scheme 2025 commencement notice",
+    "site.governmentgazette.sa.gov.au CPA Australia professional standards scheme 2025 August",
+    "site:gazette.sa.gov.au \"CPA Australia\" \"2025\" \"21 August\"",
+    "site:legislation.nsw.gov.au \"Professional Standards Act 1994\" \"2025-08-21\"",
+    "site:legislation.act.gov.au \"Civil Law (Wrongs)\" \"CPA\" \"2025\"",
+    "\"CPA Australia\" \"2025\" \"PROFESSIONAL STANDARDS ACT\" \"South Australian\"",
+    "\"Professional Standards Act 1994\" \"2025\" \"legislation.nsw.gov.au/view\"",
+    "site:legislation.act.gov.au \"2002-40\" \"2025\" \"20250821\"",
+    "site:legislation.act.gov.au \"DI2025-215\" \"PDF\"",
+    "site:legislation.nsw.gov.au \"Professional Standards Act 1994 No 81\" \"Current from\"",
+    "site:legislation.sa.gov.au \"Professional Standards Act 2004\" \"2025\"",
+    "site:legislation.sa.gov.au \"Professional Standards Act 2004\" \"1.10.2020\" \"pdf\"",
+    "site:legislation.act.gov.au \"Civil Law (Wrongs) Act 2002\" \"2025\" \"R\" \"4.10\"",
+    "site:legislation.act.gov.au \"2002-40\" \"20240918\" \"R74\"",
+    "site:legislation.act.gov.au \"Civil Law (Wrongs) Act 2002\" \"R74\" \"4.10\""
+  ],
+  "query_calls": 6,
+  "unique_primary_targets": 10,
+  "readable_primary_publications": 9,
+  "selected_substantive_text_publications": 5,
+  "metadata_only_publications": 4,
+  "guarded_source_operations": 17,
+  "failed_source_requests": [
+    {
+      "url": "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081",
+      "status": "tool_not_accessible_internal_error",
+      "observed_HTTP_status": null,
+      "attempts": 1,
+      "substantive_content_read": false,
+      "retry_or_alternate_route_used": false,
+      "tool_response": "Internal Error (); URL is not accessible via this tool.",
+      "outcome": "NSW historical Act body unavailable; no statutory text/version metadata returned. No HTTP 403 or nonexistence inference; no alternate representation or recovery."
+    }
+  ],
+  "new_access_denials": 0,
+  "technical_failed_request_attempts": 1,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/cpa-professional-standards-scheme-conditional-liability.2026-11-04/next-step.json",
+      "sha256": "e530a02cde6e448ef6f868f07bd5ab7bfc3cd91355b55a05c8202fd104236457"
+    },
+    "stops_checked": 105,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      },
+      {
+        "url": "https://www.psc.gov.au/sites/default/files/2025-08/The%20CPA%20Australia%20Professional%20Standards%20Scheme%20%282025-2030%29.pdf",
+        "pdf_zero_based_pages_requested": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "physical_pages_requested": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshots or claim visual review. Scheme PDF text was readable; this is a rendering/inspection limit, not an unread PDF or observed HTTP denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.legislation.act.gov.au/di/2025-311/",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 105,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:57:29.782258+00:00",
+        "outcome": "Readable ACT DI2025-311 register; initial extract partial, metadata read in later follow-up.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": []
+      },
+      {
+        "url": "https://www.legislation.act.gov.au/di/2025-215/",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 105,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:08.041268+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": []
+      },
+      {
+        "url": "https://www.legislation.act.gov.au/DownloadFile/di/2025-311/current/PDF/2025-311.PDF",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 105,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:08.041371+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": []
+      },
+      {
+        "url": "https://www.legislation.act.gov.au/DownloadFile/es/db_73749/current/PDF/db_73749.PDF",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 105,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:08.041415+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": []
+      },
+      {
+        "url": "https://www.governmentgazette.sa.gov.au/2025/June/2025_032.pdf",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 105,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:08.041457+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": []
+      },
+      {
+        "url": "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 105,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:08.041500+00:00",
+        "outcome": "Technical tool-not-accessible error, no body/HTTP status returned; stopped after one attempt.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": []
+      },
+      {
+        "url": "https://www.legislation.sa.gov.au/lz?path=%2Fc%2Fa%2Fprofessional+standards+act+2004",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 105,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:08.041547+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": []
+      },
+      {
+        "url": "https://www.legislation.act.gov.au/DownloadFile/di/2025-215/current/PDF/2025-215.PDF",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:36.037610+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": [
+          "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081"
+        ]
+      },
+      {
+        "url": "https://www.legislation.act.gov.au/di/2025-311/",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:36.037701+00:00",
+        "outcome": "Readable ACT DI2025-311 notification and effective metadata, including section-level commencement.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": [
+          "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081"
+        ]
+      },
+      {
+        "url": "https://www.governmentgazette.sa.gov.au/2025/June/2025_032.pdf",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:36.037740+00:00",
+        "outcome": "Readable Gazette body at initial nearby lines; exact CPA notice inspected in later find result.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": [
+          "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081"
+        ]
+      },
+      {
+        "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/professional%20standards%20act%202004/current/2004.45.auth.pdf",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:42.111638+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": [
+          "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081"
+        ]
+      },
+      {
+        "url": "https://www.legislation.act.gov.au/a/2002-40",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:58:42.111738+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": [
+          "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081"
+        ]
+      },
+      {
+        "url": "https://www.governmentgazette.sa.gov.au/2025/June/2025_032.pdf",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:59:00.883874+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": [
+          "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081"
+        ]
+      },
+      {
+        "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/professional%20standards%20act%202004/current/2004.45.auth.pdf",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:59:00.883984+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": [
+          "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081"
+        ]
+      },
+      {
+        "url": "https://www.legislation.act.gov.au/a/2002-40",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:59:00.884030+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": [
+          "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081"
+        ]
+      },
+      {
+        "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/professional%20standards%20act%202004/current/2004.45.auth.pdf",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:59:19.504890+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": [
+          "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081"
+        ]
+      },
+      {
+        "url": "https://www.legislation.sa.gov.au/__legislation/lz/c/a/professional%20standards%20act%202004/current/2004.45.auth.pdf",
+        "action": "Read original public CPA notification or historical statutory text/metadata; no private claim/member or failed-resource recovery",
+        "preflight_passed": true,
+        "stops_at_preflight": 106,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "preflight_at_utc": "2026-11-04T09:59:19.504994+00:00",
+        "outcome": "Readable primary text or metadata. Selected notice/statutory/history passages inspected; not a complete document, case or legal-effect audit.",
+        "inherited_stops_at_preflight": 105,
+        "new_failed_targets_checked": [
+          "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081"
+        ]
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://legislation.nsw.gov.au/view/whole/html/2025-08-21/act-1994-081",
+        "status": "tool_not_accessible_internal_error",
+        "observed_HTTP_status": null,
+        "attempts": 1,
+        "substantive_content_read": false,
+        "retry_or_alternate_route_used": false,
+        "tool_response": "Internal Error (); URL is not accessible via this tool.",
+        "outcome": "NSW historical Act body unavailable; no statutory text/version metadata returned. No HTTP 403 or nonexistence inference; no alternate representation or recovery."
+      }
+    ]
+  },
+  "coverage": "Fifteen queries in six calls; ten distinct targets,17preflighted operations. Five selected-text publications,four metadata pages,one unavailable NSW Act. No complete register/Gazette/parliament/court coverage or negative-result inference.",
+  "not_opened": [
+    "Search-only Commonwealth2026prescriptions,Queenslandnotice,other schemes,consultation notifications,2025SAcurrent-titleslist,currentACTR77PDF,ACTR74/R75/R76bodies,originalNSWGazette and appeal/disallowance/court records not additionalread evidence.",
+    "No recovery of failedNSWAct or priorstoppedtargets; no private/member/client/insurance/claim/PIIportal,sourcebytes/archive/screenshots,application/payment/contact/upload/publication or externalaction."
+  ],
+  "result": "Original ACT/SA notice dates supported; December ACT replacement and stale metadata conflict preserved. SA selected statutory framework readable; full NSW/ACTframework remains incomplete."
+}

@@ -1,0 +1,135 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "7",
+    "11",
+    "25",
+    "26.3"
+  ],
+  "bounded_question": "What do primary records establish about NRFC equity investment in RME, fund partnership, reported transaction stages and governance, separately from legal rights, cash settlement and outcomes?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/nt-shiplift-access-operator-instrument-search.2026-11-04/findings.json",
+    "sha256": "f79b07fbb3923f2f815636c461ccb82cae88c452939597bddc1b37773f437cc4"
+  },
+  "rows": [
+    {
+      "id": "RM1",
+      "finding": "The Department expressly describes a $40 million equity investment in RME.",
+      "anchor_ids": [
+        "equity-classification"
+      ],
+      "qualification": "This is an attributed capital instrument classification, not a grant, loan, bank receipt or verification of subscription price, share class, percentage interest, investment vehicle or settlement.",
+      "claim_type": "equity_not_grant_or_cash_receipt"
+    },
+    {
+      "id": "RM2",
+      "finding": "The $100 million partnership commitment has a different scope from the $40 million RME investment.",
+      "anchor_ids": [
+        "partnership-scope"
+      ],
+      "qualification": "NRFC describes its own commitment to RCF Innovation strategy, including other eligible investments. Do not treat100million as total RME transaction value or private co-funding, derive60million private capital/remaining cash, or calculate40percent ownership. Executed fund/partnership terms and deployed amounts remain unverified.",
+      "claim_type": "commitment_scope_not_transaction_value"
+    },
+    {
+      "id": "RM3",
+      "finding": "Agreement, announcement, reported completion and later final milestone have distinct dates.",
+      "anchor_ids": [
+        "equity-classification",
+        "reported-transaction-stages"
+      ],
+      "qualification": "RME reports16November2024 transitional agreement and15May2025 completion in its21July2026 release; the Department identifies19November2024 Minister announcement. These are attributed stages, not an exact NRFC board decision date or independently verified cash-settlement schedule. The2026 final-milestone language is retained without rewriting2025 completion as the same event.",
+      "claim_type": "time_bounded_reported_transaction_stages"
+    },
+    {
+      "id": "RM4",
+      "finding": "RME reports RCF became its majority shareholder at completion and Novo Tellus later joined.",
+      "anchor_ids": [
+        "reported-shareholders"
+      ],
+      "qualification": "The company account does not specify exact percentages, registered entities, beneficial ownership or post-2026 majority/control continuity. NRFC is not inferred to be majority owner or direct registered shareholder. No canonical identity allocation or merge among fund, manager, strategy and investee.",
+      "claim_type": "attributed_ownership_not_control_adjudication"
+    },
+    {
+      "id": "RM5",
+      "finding": "The company distinguishes directors from an unnamed NRFC board observer.",
+      "anchor_ids": [
+        "board-and-observer"
+      ],
+      "qualification": "Reported2026 board roles are not a perpetual appointment record. Observer status does not prove a director seat, voting/veto/nomination rights, management command or actual influence, and does not prove those rights are absent. Do not infer the observer identity from NRFC executives. Planned retirements are not independently registered cessation dates.",
+      "claim_type": "board_observer_not_director_or_verified_rights"
+    },
+    {
+      "id": "RM6",
+      "finding": "Domestic manufacturing ambitions and ownership descriptions require time and scope qualifications.",
+      "anchor_ids": [
+        "ownership-purpose-language",
+        "manufacturing-and-investor-purpose"
+      ],
+      "qualification": "The2024 founder statement and2026 international investor account do not independently settle Australian ownership, foreign-control status, compliance with a domestic-retention condition or breach. Manufacturing location, investor headquarters and ultimate control are different attributes. No inconsistency is silently resolved through nationality assumptions.",
+      "claim_type": "purpose_and_ownership_scope_limit"
+    },
+    {
+      "id": "RM7",
+      "finding": "Reported expansion, safety, productivity and job-security benefits are not measured investment outcomes.",
+      "anchor_ids": [
+        "current-benefit-account",
+        "manufacturing-and-investor-purpose"
+      ],
+      "qualification": "The current450employee description is an existing population, not450jobs created by NRFC. Prospective or promotional claims do not establish net employment, manufacturing output, reduced injuries, financial returns, causal additionality or successful policy delivery.",
+      "claim_type": "attributed_benefit_not_causal_outcome"
+    },
+    {
+      "id": "RM8",
+      "finding": "Public accounts establish only a bounded reported investment and governance chain.",
+      "anchor_ids": [
+        "equity-classification",
+        "partnership-scope",
+        "board-and-observer"
+      ],
+      "qualification": "No original investment approval, historical Act/Mandate, actual delegation, Ministerial instrument, shareholder agreement, RCF vehicle terms or corporate register was inspected. Minister announcement does not prove project direction/approval; executives quoted are not proved legal decision-makers. Search coverage is not an absence finding.",
+      "claim_type": "authority_identity_and_evidence_limit"
+    },
+    {
+      "id": "RM9",
+      "finding": "Recommendation: separate equity, fund commitment, reported transaction stages, ownership, governance rights and outcomes.",
+      "anchor_ids": [
+        "equity-classification",
+        "partnership-scope",
+        "reported-transaction-stages",
+        "board-and-observer"
+      ],
+      "qualification": "Assistant research recommendation under mode2, not adopted schema or policy. A later bounded official historical authority/Mandate check could test available equity/intermediary powers without inferring transaction compliance, actual delegation, payment or control. No hold release or canonical application.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "reported_instrument": "equity",
+    "reported_RME_investment_AUD": 40000000,
+    "reported_NRFC_RCF_strategy_commitment_AUD": 100000000,
+    "Minister_announcement_date_as_department_reports": "2024-11-19",
+    "transitional_sale_agreement_date_as_company_reports": "2024-11-16",
+    "completion_date_as_company_reports": "2025-05-15",
+    "company_release_date": "2026-07-21",
+    "majority_holder_at_2025_completion_as_company_reports": "Resource Capital Funds (RCF)",
+    "new_2026_investor_as_company_reports": "Novo Tellus",
+    "NRFC_governance_role_as_company_reports": "unnamed continuing Board Observer",
+    "existing_employee_population_in_current_NRFC_account": 450,
+    "NRFC_original_announcement_body_dateline_verified": false,
+    "company_original_contract_or_share_register_read": false,
+    "NRFC_percentage_or_voting_rights_verified": false,
+    "cash_settlement_verified": false
+  },
+  "stage_boundaries": {
+    "historical_statute_mandate_or_actual_delegation_verified": false,
+    "original_subscription_partnership_or_shareholder_terms_verified": false,
+    "legal_identity_ultimate_control_or_observer_rights_resolved": false,
+    "cash_settlement_or_investment_returns_verified": false,
+    "net_jobs_safety_or_causal_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

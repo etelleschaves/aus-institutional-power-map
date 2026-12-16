@@ -1,0 +1,95 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:esafety.gov.au X Corp Twitter reporting notice court 2024 2025",
+    "site:hcourt.gov.au X Corp eSafety Commissioner",
+    "site:judgments.fedcourt.gov.au \"eSafety Commissioner v X Corp\" \"2026\" \"650,000\""
+  ],
+  "query_calls": 2,
+  "unique_opened_primary_targets": 6,
+  "substantive_source_records_read": 5,
+  "original_Court_judgments_read": 1,
+  "agency_records_read": 4,
+  "guarded_source_operations": 7,
+  "failed_source_requests": [
+    {
+      "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2025/2025fcafc0099",
+      "failure": "Internal Error: URL is not accessible via this tool. No HTTP status or appellate judgment body.",
+      "attempts": 1,
+      "outcome": "technical_unavailable_stopped_without_retry"
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/becs-subsequent-report-search.2026-11-04/next-step.json",
+      "sha256": "9146df31751d4e98fc2d245480fa4b4b426f30c27acb359f689b08cc143cf73c"
+    },
+    "stops_checked": 73,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "open primary eSafety enforcement or proceeding record",
+        "url": "https://www.esafety.gov.au/newsroom/media-releases/x-corp-penalised-after-failing-to-fully-comply-with-transparency-notice-about-child-sexual-exploitation-material",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open primary eSafety enforcement or proceeding record",
+        "url": "https://www.esafety.gov.au/industry/legal-proceedings-involving-esafety",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open primary eSafety enforcement or proceeding record",
+        "url": "https://www.esafety.gov.au/newsroom/media-releases/full-federal-court-rejects-x-corp-appeal",
+        "preflight_passed": true
+      },
+      {
+        "operation": "browser resolve original2026judgment href from successful agencyrelease",
+        "url": "https://www.esafety.gov.au/newsroom/media-releases/x-corp-penalised-after-failing-to-fully-comply-with-transparency-notice-about-child-sexual-exploitation-material",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open exact original Court judgment linked by agency",
+        "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca0629",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open exact original Court judgment linked by agency",
+        "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2025/2025fcafc0099",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open original agency commencement-of-civil-proceedings account",
+        "url": "https://www.esafety.gov.au/newsroom/media-releases/esafety-initiates-civil-penalty-proceedings-against-x-corp",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": [
+      "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/full/2025/2025fcafc0099"
+    ]
+  },
+  "coverage": "Threequerystrings/twocalls. Sixprimarytargets/sevenpreflightedoperations: threeagencyreaderopens, successfulbrowserread of2026release to resolve twoexactCourthrefs, twoCourtopens and2023agencyreaderopen. Fivebodiesread, oneappealbodyunavailable. Longtooloutputs stored andfocusedrelevantsectionsreadwithoutadditionalrequest. Browserclosedafterhrefresolution. NoPDF/Word/privatecasefiledownload.",
+  "not_opened": [
+    "All73inherited stops, twoequivalentaliases andABCBdomain; deniedACCCregister notaccessed",
+    "Alternative2025appellatecopies/formats/hosts/cache/archive or original2024reviewjudgment; nofailedsource recovery",
+    "UnrelatedHighCourt/Redditsearchresult, FOIdisclosurelog/documentsets, other2024removal/ARTnotices and childharmreports/content",
+    "Originalnotice/service/delegation/mergerinstruments, historicalstatutes/determination, privateCourtsPortal and full currentappeal/stay/receipthistory",
+    "ConfidentialannexuresC/D, technicalcyberdefences, Word/ScheduleAattachments, victims/useridentities, privatepayments; contacts/subscriptions/outreach/upload/publication and excludedRSLartifact/validator"
+  ],
+  "result": "Ninequalifiedauthority/review/declaration/money/access findings. Oneoriginal2025appealstop makes74; actualpayment/currentprocedure/platformoutcomes and fullstatutoryverification remainopen."
+}

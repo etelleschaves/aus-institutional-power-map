@@ -1,0 +1,122 @@
+{
+  "research_only": true,
+  "original_agenda_section": "13",
+  "bounded_question": "Can original UDI legal text and phased application be verified separately from current guidance and actual device compliance?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/gs1-udi-issuer-data-artg-role-boundaries.2026-11-04/findings.json",
+    "sha256": "e236bd2877dd5e5beb9a2bbf86fabcf72bffb8b3bf22ba4eab26c9313af07f12"
+  },
+  "rows": [
+    {
+      "id": "UL1",
+      "finding": "The original F2025L00414 as-made text request failed without a returned body or HTTP status.",
+      "anchor_ids": [
+        "original-failure"
+      ],
+      "qualification": "One attempt only; no retry, recovery or nonexistence inference. Search results are not original legal text.",
+      "claim_type": "original_access_result"
+    },
+    {
+      "id": "UL2",
+      "finding": "The original historical/current legal framework and amendment/application chain remain unverified.",
+      "anchor_ids": [
+        "original-failure",
+        "detail-limits"
+      ],
+      "qualification": "No statutory commencement, recognition, definition, phase, exemption or consent-to-supply conclusion was accepted from unavailable law.",
+      "claim_type": "original_law_gap"
+    },
+    {
+      "id": "UL3",
+      "finding": "TGA guidance lists broad starts on 1 July: Class III/IIb in 2026; IIa in 2027; Is and IVD 3\u20134 in 2028; IVD 1\u20132 in 2029.",
+      "anchor_ids": [
+        "guidance-dates",
+        "first-phase-news"
+      ],
+      "qualification": "Attributed guidance, not universal individual deadlines. Detailed scope, transitions, stock, direct-marking, submission and exemption rules remain unchecked.",
+      "claim_type": "attributed_high_level_phases"
+    },
+    {
+      "id": "UL4",
+      "finding": "The guidance separates preparation and voluntary earlier participation from mandatory device-phase starts.",
+      "anchor_ids": [
+        "preparation-versus-start"
+      ],
+      "qualification": "This does not verify the original regulation effect date, actual take-up or compliance by every device.",
+      "claim_type": "regulatory_effect_not_device_compliance"
+    },
+    {
+      "id": "UL5",
+      "finding": "Identifiers, database links and expected traceability benefits do not establish actual authorisation, compliance or clinical outcomes in this study.",
+      "anchor_ids": [
+        "benefit-not-evidence",
+        "detail-limits"
+      ],
+      "qualification": "Earlier issuer, model, production, ARTG and environment limits remain. No actual record, device case or independent benefit measurement.",
+      "claim_type": "framework_not_exercise_or_outcome"
+    },
+    {
+      "id": "UL6",
+      "finding": "Recommendation: retain the legal-source gap, guidance version, class scope and obligation-specific dates separately before analysing a device case.",
+      "anchor_ids": [
+        "original-failure",
+        "guidance-dates",
+        "first-phase-news",
+        "detail-limits"
+      ],
+      "qualification": "Assistant mode 2 research recommendation, not current-law certification, individual deadline advice, policy/schema adoption, canonical application or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "candidate_original_identifier": "F2025L00414",
+    "original_body_read": false,
+    "original_request_HTTP_status": null,
+    "TGA_phase_page_updated": "2026-06-22",
+    "TGA_first_phase_news_published": "2026-07-01",
+    "attributed_high_level_phase_starts": [
+      {
+        "date": "2026-07-01",
+        "groups": [
+          "Class III",
+          "Class IIb"
+        ]
+      },
+      {
+        "date": "2027-07-01",
+        "groups": [
+          "Class IIa"
+        ]
+      },
+      {
+        "date": "2028-07-01",
+        "groups": [
+          "Class Is",
+          "Class 3 IVD",
+          "Class 4 IVD"
+        ]
+      },
+      {
+        "date": "2029-07-01",
+        "groups": [
+          "Class 1 IVD",
+          "Class 2 IVD"
+        ]
+      }
+    ],
+    "headline_schedule_only_not_individual_deadline": true,
+    "preparation_voluntary_and_mandatory_stages_separate": true
+  },
+  "stage_boundaries": {
+    "original_historical_current_legal_framework_or_commencement_verified": false,
+    "detailed_transitions_exemptions_direct_marking_submission_or_CtS_rules_verified": false,
+    "individual_UDI_ARTG_authorisation_or_compliance_verified": false,
+    "actual_take_up_payment_recall_or_clinical_outcomes_verified": false,
+    "canonical_identifier_allocated_or_schema_policy_adopted": false,
+    "canonical_application_or_hold_release": false
+  }
+}

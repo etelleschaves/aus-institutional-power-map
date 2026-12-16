@@ -1,0 +1,81 @@
+{
+  "recorded_on": "2026-11-05",
+  "queries": [
+    "site:auasb.gov.au \"ASSA 5010\" \"2025\"",
+    "site:auasb.gov.au \"ASSA 5000\" \"issues\" \"January\"",
+    "site:legislation.gov.au \"ASSA 5010\" \"2025\""
+  ],
+  "query_calls": 2,
+  "unique_network_tool_calls": 3,
+  "source_operations": [
+    {
+      "url": "https://auasb.gov.au/media/wf5frdj0/assa5010.pdf",
+      "at_utc": "2026-11-05T15:37:40.702199+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable11pagePDF280lines,January2025originalASSA5010,authoritydated28January2025,paragraphs1\u201311andphasingdefinitions. Operativeprose selected,appendixdiagramnotvisuallyverified;notcurrentcompiledversion."
+    },
+    {
+      "url": "https://standards.auasb.gov.au/node/1919",
+      "at_utc": "2026-11-05T15:37:40.702326+00:00",
+      "preflight_passed": true,
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domain_copy_restrictions_checked": true,
+      "outcome_pending": false,
+      "resolved_url_postcheck_passed": true,
+      "outcome": "Readable84lineHTMLoriginalIntroductionparas3\u20137,statutoryframeworkaccountandreview/limited,audit/reasonablemapping.Sameissuertextnotindependentcorroboration."
+    }
+  ],
+  "source_operations_count": 2,
+  "unique_original_targets": 2,
+  "readable_primary_publications": 2,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "new_technical_failures": 0,
+  "requests_after_confirmed_failure": 0,
+  "visual_operations": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "new_unavailable_visual_requests": [],
+  "pending_current_task_actions": false,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_records_accessed": false,
+  "external_action": false,
+  "registration_search_outcome": "Exactsite-restrictedASSA5010queryreturnedemptyresults;notproof ofnonregistration.NoRegistertitleID/registrationdateorfullhistoricalActtextverified.",
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/cdc-issuer-note-holding-entity-accounting-basis.2026-11-05/next-step.json",
+      "sha256": "efa03f88d4730f06a90855e1bb6c12bf27f05a90bd976dbffb1a08e004763673"
+    },
+    "stops_checked": 135,
+    "aliases_checked": 5,
+    "additional_restrictions_checked": 7,
+    "domain_copy_restrictions_checked": true,
+    "query_preflight": {
+      "at_utc": "2026-11-05T15:37:14.076409+00:00",
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "domains_checked": [
+        "abcb.gov.au"
+      ],
+      "queries_do_not_target_stopped_sources": true
+    },
+    "later_query_preflight": {
+      "at_utc": "2026-11-05T15:38:24.220893+00:00",
+      "stops_checked": 135,
+      "aliases_checked": 5,
+      "additional_restrictions_checked": 7,
+      "scope": "RegistrationmetadataforseparateASSA5010instrument,norecoveryofheldFutureFundorotherlawroutes."
+    }
+  },
+  "coverage": "Threequeries/twocalls;twooriginalissueropensinonecall. ExactRegisterqueryempty,notnonregistrationproof. OriginalPDFandHTMLintroareoverlappingissuertext,notindependentreview.Latercompilation/amendmentandpreparationreportdiscoveryonly,noentityauditsurvey orcurrentlawclaim."
+}

@@ -1,0 +1,177 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [],
+  "query_calls": 0,
+  "unique_network_tool_calls": 5,
+  "guarded_source_operations": 7,
+  "source_open_or_click_operations": 5,
+  "source_find_operations": 2,
+  "unique_original_targets": 3,
+  "readable_primary_publications": 3,
+  "selected_substantive_text_publications": 1,
+  "metadata_only_publications": 2,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "new_technical_failures": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "new_unavailable_visual_requests": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_portal_or_workpapers_accessed": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/ntcrs-published-audit-search-assurance-boundaries.2026-11-04/next-step.json",
+      "sha256": "44835ca3dfaeb6c675869bd46ee871d5ee35075db64a462ec3c382c508fdfdd4"
+    },
+    "stops_checked": 121,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/latest/versions",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T20:48:52.069554+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect authoritative Rules version inventory",
+        "outcome": "Readable originalmetadata:compilationC02F2022C00986 interval15Sept2022-30June2026coversentire2023-24;C03begins1July2026notbackprojected."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/2022-09-15",
+        "action": "Publisher identity preflight before applicableF2022C00986version",
+        "publisher_page": "https://www.legislation.gov.au/F2021L00624/latest/versions",
+        "link_id": 7,
+        "expected_identity": "F2022C00986C02NTCRSRules15Sept2022-30June2026,notstoppedAct119versionsindexorfailedfinancialcandidate",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T20:49:09.897584+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "ReadableapplicablecompilationmetadataF2022C00986C02,15Sept2022-30June2026;documentlink59identified.Bodynotyetread."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/2022-09-15/2022-09-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "action": "Publisher identity preflight before applicableRules originalcompiledbody",
+        "publisher_page": "https://www.legislation.gov.au/F2021L00624/2022-09-15",
+        "link_id": 59,
+        "expected_identity": "OriginalbodyF2022C00986C02NTCRSRulescovering2023-24,notlatest2026textorfailedsource recovery",
+        "preflight_passed": true,
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "at_utc": "2026-11-04T20:49:25.334920+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "resolved_URL_postcheck_passed": true,
+        "outcome": "Readable originalcompiledRulesC02,compilation15Sept2022,registered7Oct2022;initialidentity/definitions/7and11selectedtextread. Compilationdate,registrationandversionintervaldistinct;targetsections15/16tofollow."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/2022-09-15/2022-09-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T20:49:41.484118+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find15Howrecyclingtargetsmaybemet",
+        "outcome": "ReadableRules15(1)-(3):actualpriorexcessmaymeetlaterrecyclingtarget,up to25percentoflatertarget;unmettargetoutcomedeemingandnextyearshortfalladdition. Noactualexcess/eligibility/complianceverified."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/2022-09-15/2022-09-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T20:49:41.484318+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Find16Materialrecoverytarget",
+        "outcome": "ReadableRules16:90percentofTV/computerproductsbyweight;Rule7(1)(d)outcomeanddefinition4separatefromRule15quantitycredits.NoactualANZRPlegaldisposition."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/2022-09-15/2022-09-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T20:50:28.355101+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect applicable Rules20-23annual/audit reporting context",
+        "outcome": "Readable originalRules20annualreportby30Octnextfinancialyear,Ministerapprovedform/manner;22registeredcompanyauditor/authorisedauditcompanyreportaccompaniesannual;23financial/performance/standard/accuracycontent.Notactualdelivery/opinion/compliance."
+      },
+      {
+        "url": "https://www.legislation.gov.au/F2021L00624/2022-09-15/2022-09-15/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T20:50:28.355264+00:00",
+        "stops_checked": 121,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect Schedule2/endnotes historical target/amendment context",
+        "outcome": "ReadableSchedule2row2023-24percentage74;endnotesregistration25May2021vscommencement1July2021 and2022amendment15Sept2022;current2026compilationnotbackprojected.No productconversiontables/rawindividualtargetcalculationadopted."
+      }
+    ]
+  },
+  "coverage": "Direct successful Rulesinventory lead,no discoveryqueries.7guardedoperations(5open/click,2find),5webcalls,3URLs(2metadata/1compiledtext).5exactURLpreflights,2publisheridentity/exactresolvedpostchecks. No newfailure,stop,retry,visual/archive/privateaction.",
+  "not_opened": [
+    "HeldAct119index/bodyrecovery,failedunknownauditcandidate and otherstoppedroutes untouched. ParentActreasonable-steps/exception/delegation/disposition and full externalmodification history not independently checked.",
+    "No actualexcess/creditledger or prioruses,rawimports/shares/conversioninputs,individualtargetrecalculation,creditassignment,approvedreportform,deliveryreceipt,signedauditoropinion orregulatorfinding.",
+    "No fullproductconversiontable/redline or visualaudit,sourcebytes/archive,privateworkpapers,individualcontracts/payments,current/nationalcausaloutcomes or other topic."
+  ],
+  "result": "Applicable original Rules verified with conditional25percentprior-excess cap,shortfallcarry,90percentmaterialtarget and74percent2023-24schemepercentage. Eight qualified findings,no actualANZRPcompliance inference;parentAct/auditgaps remain."
+}

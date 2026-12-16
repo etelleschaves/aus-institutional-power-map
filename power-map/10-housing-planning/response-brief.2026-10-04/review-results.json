@@ -1,0 +1,66 @@
+{
+  "recorded_on": "2026-10-04",
+  "review_type": "assistant_assisted_not_independent_human_signoff",
+  "source_review": {
+    "inventory_id": "W01",
+    "content_sha256": "4d3e86e1b9f75a20902c09569ea3226b32504c25a78901cfcfdde0ec2915f997",
+    "pdf_page_count": 42,
+    "complete_pages_text_inspected": [2, 11, 24, 25, 26, 27],
+    "complete_pages_visually_inspected": [25, 26],
+    "method": "pypdf text extraction and complete-page Poppler rendering; no OCR",
+    "render_tool": "pdftoppm 26.04.0",
+    "render_parameters": "-f 25 -l 26 -scale-to 1900 -png",
+    "temporary_renders": [
+      {"pdf_page": 25, "sha256": "bbb4438776a72087eeaa6e222f8c8748493a2a712022dd53c934214f017e78d2"},
+      {"pdf_page": 26, "sha256": "b78e41d97d75a2c6ebcb68dfe72a10b59b005cf00818aa62484fd186d60c05ec"}
+    ],
+    "temporary_renders_removed_after_review": true,
+    "original_modified_or_removed": false,
+    "findings_preserved": [
+      "Conditional up-to-10% floor-space opportunity, not an automatic or height bonus.",
+      "Continued minimum social and affordable housing percentages for additional residential bonus area.",
+      "Separate PPA and LPMA responses, with role context on PDF page 11.",
+      "First solar-response cell's wording distinguished from the request, LPMA modelling and adjacent tower-envelope response.",
+      "Reported support and changes are not adopted-provision verification, implementation evidence or causal attribution."
+    ]
+  },
+  "delegated_assistant_review": {
+    "scope": "Brief, evidence record, source-page layout, source and seed hashes, holds and role attribution",
+    "findings": ["One character-pair error in T08's seed hash was identified and corrected to the unchanged seed record before sealing."],
+    "additional_main_review_corrections": ["Discovery metadata now distinguishes uninspected W67 from already retained W115, the byte-identical alias of W12.", "Existing X12 and X14 scope status remains approved context; fresh discovery reads are not newly archived baselines."],
+    "remaining_substantive_findings": [],
+    "human_review_claimed": false
+  },
+  "permission_draft_review": {
+    "exact_document_urls_checked_against_inventory": ["W75", "X01"],
+    "routing_pages_independently_read": ["https://www.planningportal.nsw.gov.au/copyright-and-disclaimer", "https://pco.nsw.gov.au/contact.html"],
+    "routing_is_not_permission": true,
+    "unverified_email_invented": false,
+    "messages_or_external_mail_drafts_created": 0,
+    "rights_holds_closed": 0
+  },
+  "artifact_review": {
+    "markdown_readback_completed": true,
+    "markdown_browser_layout_review_claimed": false,
+    "new_pdf_authored": false,
+    "source_full_text_republished": false
+  },
+  "regressions": {
+    "activation_tests_passed": 14,
+    "research_contract_tests_passed": 61,
+    "rights_checkpoint_test_methods_passed": 3,
+    "receipt_overwrites": 0,
+    "network_requests": 0
+  },
+  "new_tests": {
+    "test_methods_passed": 7,
+    "negative_mutation_cases_passed": 38,
+    "actual_packet_test_network_sockets_blocked": true,
+    "command": "power-map/system/.venv/bin/python -B power-map/10-housing-planning/response-brief.2026-10-04/tools/test_brief.py",
+    "network_requests": 0,
+    "validation_is_not_factual_or_rights_clearance": true
+  },
+  "new_snapshots": 0,
+  "canonical_writes": 0,
+  "independent_human_signoff": false
+}

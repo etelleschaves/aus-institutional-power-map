@@ -1,0 +1,138 @@
+{
+  "research_only": true,
+  "original_agenda_section": "60",
+  "cross_reference_agenda_sections": [
+    "1",
+    "3",
+    "66",
+    "68"
+  ],
+  "bounded_question": "How do NSW land-registry concession operation,public oversight,operator/owner identity and reported FY25/26service metrics differ?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/apco-plan-later-endorsement-version-source-check.2026-11-04/findings.json",
+    "sha256": "fe28e9982a8a2b472efa70dc912492b2ddae537730fa096874fc4a1d14eb3e60"
+  },
+  "rows": [
+    {
+      "id": "LR1",
+      "finding": "ORG reports a regulator/operator model from 1 July 2016 and a 35-year concession starting 1 July 2017.",
+      "anchor_ids": [
+        "chronology"
+      ],
+      "qualification": "Chronology is an agency account,not independently verified statutory commencement or the executed deed. Do not calculate a definitive present concession expiry or infer unchanged terms.",
+      "claim_type": "attributed_concession_chronology"
+    },
+    {
+      "id": "LR2",
+      "finding": "The agency distinguishes public regulation/review and the State title guarantee from private registry operation.",
+      "anchor_ids": [
+        "retained-roles",
+        "stakeholders"
+      ],
+      "qualification": "Operation does not establish ownership of registered land,data or the operator. No individual review,boundary determination or compensation entitlement/payment verified.",
+      "claim_type": "institutional_roles_not_individual_rights"
+    },
+    {
+      "id": "LR3",
+      "finding": "The charter separates Operator,ELNOs,subscribers and regulatory actors.",
+      "anchor_ids": [
+        "stakeholders",
+        "controls"
+      ],
+      "qualification": "A public workflow/control account is not an independently verified power grant,actual ministerial action or successful transaction. Different service layers are not interchangeable endpoints.",
+      "claim_type": "published_role_and_control_design"
+    },
+    {
+      "id": "LR4",
+      "finding": "The charter describes retained/adjustable delegations and approval/enforcement tools.",
+      "anchor_ids": [
+        "controls"
+      ],
+      "qualification": "These remain attributed powers/processes,not proof a direction,penalty,step-in or termination occurred. Original instruments,criteria,limits and exercise require separate evidence.",
+      "claim_type": "available_tools_not_exercise"
+    },
+    {
+      "id": "LR5",
+      "finding": "The charter glossary names Australian Registry Investments Pty Ltd ACN 617 926 020 as trustee,and allows assignee/novatee scope.",
+      "anchor_ids": [
+        "identity"
+      ],
+      "qualification": "Glossary is not identical to deed. No ASIC/trust extract,beneficial owner,shareholding percentages,current identity continuity or ultimate control established;no canonical ID allocation.",
+      "claim_type": "qualified_operator_identity_description"
+    },
+    {
+      "id": "LR6",
+      "finding": "The FY25/26 page reports 100% availability blocks against a 99% target,excluding approved scheduled and third-party-dependent outages.",
+      "anchor_ids": [
+        "availability"
+      ],
+      "qualification": "Not continuous end-to-end 100% uptime or an independent audit. Four quarterly labels/flattened blocks lack verified UI association;no exact quarter mapping,raw denominator or time-series inference.",
+      "claim_type": "reported_metric_with_exclusions"
+    },
+    {
+      "id": "LR7",
+      "finding": "Timeliness reporting includes registration,requisition,referral or rejection as dispositions.",
+      "anchor_ids": [
+        "timeliness"
+      ],
+      "qualification": "Reported target attainment is not 100% successful acceptance,accuracy or settlement. Precise quarter mapping,case durations and underlying metrics remain unaudited.",
+      "claim_type": "disposition_and_measurement_boundary"
+    },
+    {
+      "id": "LR8",
+      "finding": "Recommendation: keep concession/operator identity,ultimate ownership,legal grants,oversight exercise and reported outcomes separately evidenced.",
+      "anchor_ids": [
+        "chronology",
+        "stakeholders",
+        "identity",
+        "availability",
+        "timeliness",
+        "ownership-access"
+      ],
+      "qualification": "Assistant mode 2 research recommendation only. The ownership source is unread after 404;no absence/unchanged-ownership conclusion. A later original deed/delegation lead could test powers. Preserve all technical holds.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "agency_model_start": "2016-07-01",
+    "agency_concession_start": "2017-07-01",
+    "agency_concession_term_years": 35,
+    "charter_operator_company": "Australian Registry Investments Pty Ltd",
+    "charter_operator_ACN": "617926020",
+    "charter_trust": "Australian Registry Investments Trust",
+    "assignee_or_novatee_qualification": true,
+    "glossary_identical_to_deed": false,
+    "KPI_page_label": "FY25/26",
+    "quarter_labels": [
+      "Jul - Sep 25",
+      "Oct - Dec 25",
+      "Jan - Mar 26",
+      "Apr - Jun 26"
+    ],
+    "quarter_to_flattened_block_mapping_verified": false,
+    "availability_target_percent": 99,
+    "reported_availability_percent_blocks": 100,
+    "approved_scheduled_and_third_party_dependency_outages_excluded": true,
+    "timeliness_dispositions": [
+      "registered",
+      "requisitioned",
+      "referred",
+      "rejected"
+    ],
+    "ownership_announcement_HTTP_status": 404,
+    "ownership_body_read": false
+  },
+  "stage_boundaries": {
+    "historical_current_statutory_text_or_executed_concession_verified": false,
+    "original_individual_delegation_verified": false,
+    "current_ultimate_ownership_or_company_trust_extract_verified": false,
+    "actual_direction_penalty_stepin_termination_or_compensation_verified": false,
+    "raw_KPI_denominators_outage_approval_or_accuracy_security_audit_verified": false,
+    "individual_property_rights_transaction_or_causal_outcomes_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

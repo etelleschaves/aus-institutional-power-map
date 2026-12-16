@@ -1,0 +1,112 @@
+{
+  "research_only": true,
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "checkpoint_ref": {
+    "path": "power-map/Project_handover_dot_zbr.2026-11-02.md",
+    "sha256": "fc32fb42b5c01bf1b8de0e13878ac38fa1bc0e7cd34ff856987957b72533c692"
+  },
+  "predecessor_findings_ref": {
+    "path": "power-map/11-institutional-explanations/cdc-issuer-note-holding-entity-accounting-basis.2026-11-05/findings.json",
+    "sha256": "fc6f0cac5b92203cf821e62e35ad7af6038b7245b80f44cfc4074255def475b1"
+  },
+  "rows": [
+    {
+      "id": "AS1",
+      "finding": "The originalASSA5010authoritystatement is dated28January2025 and identifies AUASB as maker under specified ASIC/CorporationsAct provisions.",
+      "anchor_ids": [
+        "S1"
+      ],
+      "qualification": "Issuerstandard-settingrecord,notdirectBoardminutes,vote,RegisterregistrationorindependenthistoricalActverification. Noactualauditorappointmentorengagementinferred."
+    },
+    {
+      "id": "AS2",
+      "finding": "The original applies to Chapter2Msustainabilityassurance for financial years commencing1January2025\u201330June2030.",
+      "anchor_ids": [
+        "S2"
+      ],
+      "qualification": "Financialyearcommencementwindows,notsigningdates/universalentityeligibility. Originaleditiononly;lateramended/currentrequirementsunverified."
+    },
+    {
+      "id": "AS3",
+      "finding": "The original maps review to limited assurance and audit to reasonable assurance, with ASSA5000 supplying the referenced engagement framework.",
+      "anchor_ids": [
+        "S3",
+        "S4"
+      ],
+      "qualification": "Scope/timingstandarddistinctfromreportingstandardAASBS2andgeneralengagementrequirements. FullASSA5000/AASBS2notreviewed;limitedassurancenotfullaudit."
+    },
+    {
+      "id": "AS4",
+      "finding": "First-year review covers selected governance,risk/opportunity,scope1/2andno-material-riskstatementdisclosures,with related general disclosures.",
+      "anchor_ids": [
+        "S5"
+      ],
+      "qualification": "Notassuranceofallreportcontent;retainparagraph/AASBS2referencesratherthanexpandlabels.Entityclassificationandactualcoverageunverified."
+    },
+    {
+      "id": "AS5",
+      "finding": "Years2\u20133require reviewofalldisclosures;fromyear4auditofalldisclosures,subjecttocomparative-informationqualificationsandpermittedadditionalassurance.",
+      "anchor_ids": [
+        "S6"
+      ],
+      "qualification": "Priorunassuredcomparativesneednotgainassuranceautomatically;priorlimitedcomparativesneednotgainreasonableassuranceautomatically. Noactualaudit,complianceoreffectiveoutcomeverified."
+    },
+    {
+      "id": "AS6",
+      "finding": "OriginalGroup1first-yearwindowextends1January2025\u201330June2026;Jan\u2013Junstarts can usefirst-yearprovisionstwice.",
+      "anchor_ids": [
+        "S4",
+        "S7"
+      ],
+      "qualification": "Reporting-yearlabelsarenotuniformelapsedcalendarcounts.Group2/3windowsremainseparate;thresholdsandspecificentitiesnotassessed.Noamended/currentruleorcompletedassuranceinferred."
+    }
+  ],
+  "case_fields": {
+    "standard": "ASSA5010",
+    "edition": "January2025original",
+    "authority_statement_date": "2025-01-28",
+    "operative_FY_start_window": [
+      "2025-01-01",
+      "2030-06-30"
+    ],
+    "first_year_windows": {
+      "Group1": [
+        "2025-01-01",
+        "2026-06-30"
+      ],
+      "Group2": [
+        "2026-07-01",
+        "2027-06-30"
+      ],
+      "Group3": [
+        "2027-07-01",
+        "2028-06-30"
+      ]
+    },
+    "review_term": "limited_assurance",
+    "audit_term": "reasonable_assurance",
+    "year1": "selected_disclosures_review",
+    "years2_3": "all_disclosures_review",
+    "year4_on": "all_disclosures_audit",
+    "comparative_qualifications_retained": true,
+    "additional_assurance_permitted": true,
+    "Group1_Jan_June_repeat_retained": true,
+    "registration_verified": false,
+    "current_amended_requirements_verified": false,
+    "actual_entity_assurance_or_outcomes_verified": false
+  },
+  "stage_boundaries": {
+    "issuer_authority_statement_equated_to_direct_Act_audit": false,
+    "made_date_equated_to_registration": false,
+    "original_edition_equated_to_current_compilation": false,
+    "financial_year_start_equated_to_report_signing_date": false,
+    "limited_review_equated_to_reasonable_audit": false,
+    "selected_first_year_scope_equated_to_whole_report": false,
+    "reporting_year_equated_to_uniform_calendar_elapsed_year": false,
+    "prescribed_assurance_equated_to_actual_compliance": false,
+    "canonical_policy_schema_adoption_or_hold_release": false
+  }
+}

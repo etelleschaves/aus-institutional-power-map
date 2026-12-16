@@ -1,0 +1,95 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    "site:legislation.gov.au \"Commonwealth Electoral Act 1918\" \"2022-07-01\"",
+    "site:legislation.gov.au \"Commonwealth Electoral Act 1918\" \"2022\" \"298C\"",
+    "Commonwealth Electoral Act 1918 Federal Register legislation",
+    "site:legislation.gov.au \"Courts and Tribunals Legislation Amendment (2021 Measures No. 1) Act 2022\" \"31\""
+  ],
+  "discovery": "Initial date/section queries returned no results. General search identified official Act series; current C81 not used substantively. Independent historical metadata/series led to both original C73 volumes. Endnote identified2022 review amendment; its official metadata/text were inspected. Non-primary search results not relied on.",
+  "coverage": "Selected ss5/6/16/28/141,287AB,293,296–302,316(1)–(2C),320/321 and2022 review amendment commencement/items30–32. No exhaustive regulations, forms, delegation inventory, CPI calculation, historical AAT procedural Act or later ART/recovery law study. No new original-delegation or case-event search.",
+  "tool_failures": [
+    {
+      "targets": [
+        "https://www.legislation.gov.au/series/C1918A00027",
+        "https://www.legislation.gov.au/C1918A00027/2022-08-10/text"
+      ],
+      "outcome": "Web reader generic inaccessible, no access-denial status; first direct official captures succeeded HTTP200."
+    }
+  ],
+  "download_attempts": [
+    {
+      "url": "https://www.legislation.gov.au/series/C1918A00027",
+      "started_at": "2026-11-03T12:28:50.442901+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/series/C1918A00027",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-aec-law-20261103/series.html",
+      "bytes": 193509,
+      "sha256": "d01566b87e316fcc02e2cac0772a14417c8c48b5e514c8a517be2f4b5b3bdda3",
+      "completed_at": "2026-11-03T12:28:53.012728+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C1918A00027/2022-08-10/text",
+      "started_at": "2026-11-03T12:28:50.443149+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C1918A00027/2022-08-10/text",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-aec-law-20261103/historical-meta.html",
+      "bytes": 368376,
+      "sha256": "cb7fbb392ac77e70eaedd4883137de2a530e35febd43214f09228efa45402602",
+      "completed_at": "2026-11-03T12:28:52.811583+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C1918A00027/2022-02-18/2022-02-18/text/original/epub/OEBPS/document_1/document_1.html",
+      "started_at": "2026-11-03T12:29:09.073953+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C1918A00027/2022-02-18/2022-02-18/text/original/epub/OEBPS/document_1/document_1.html",
+      "content_type": "text/html",
+      "path": "/tmp/maw-aec-law-20261103/volume1.html",
+      "bytes": 1581460,
+      "sha256": "d6b0a5f3b3602256c447b338afcee0151500f0dc846d108937dc0e4e2866552f",
+      "completed_at": "2026-11-03T12:29:11.747312+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C1918A00027/2022-02-18/2022-02-18/text/original/epub/OEBPS/document_2/document_2.html",
+      "started_at": "2026-11-03T12:29:09.074190+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C1918A00027/2022-02-18/2022-02-18/text/original/epub/OEBPS/document_2/document_2.html",
+      "content_type": "text/html",
+      "path": "/tmp/maw-aec-law-20261103/volume2.html",
+      "bytes": 2003482,
+      "sha256": "f9e2b73c45c746a03704ca8228d0baeb2e1174b7ec7ed613fa7f29c9904fd8f2",
+      "completed_at": "2026-11-03T12:29:11.943632+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2022A00003/asmade/text",
+      "started_at": "2026-11-03T12:30:22.522678+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C2022A00003/asmade/text",
+      "content_type": "text/html; charset=utf-8",
+      "path": "/tmp/maw-aec-law-20261103/amending-meta.html",
+      "bytes": 101688,
+      "sha256": "47c6369000d0f73ffe0e19eb7148570e90d8f88e311792920a0323e198b35b9f",
+      "completed_at": "2026-11-03T12:30:24.992924+00:00"
+    },
+    {
+      "url": "https://www.legislation.gov.au/C2022A00003/asmade/2022-02-17/text/original/epub/OEBPS/document_1/document_1.html",
+      "started_at": "2026-11-03T12:30:51.472216+00:00",
+      "status": 200,
+      "final_url": "https://www.legislation.gov.au/C2022A00003/asmade/2022-02-17/text/original/epub/OEBPS/document_1/document_1.html",
+      "content_type": "text/html",
+      "path": "/tmp/maw-aec-law-20261103/amending-text.html",
+      "bytes": 111036,
+      "sha256": "1656c4ec90bb5916a627214c25effda68fc2104aa2dd0bdb94574151174dd04f",
+      "completed_at": "2026-11-03T12:30:53.453582+00:00"
+    }
+  ],
+  "successful_captures": 6,
+  "new_access_denials": 0,
+  "denied_targets_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false,
+  "inherited_stops_preserved": true
+}

@@ -1,0 +1,133 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11"
+  ],
+  "bounded_question": "What do readable NCC/request records establish about Port of Newcastle revocation advice and a reported deemed outcome, with deadline/source discrepancies and denied Ministerial statement?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/hort-innovation-funding-framework.2026-11-04/findings.json",
+    "sha256": "1b93a11220b3214b68d6e526f89bdb21768fce0d6205060eae648dc8f9bb5352"
+  },
+  "rows": [
+    {
+      "id": "NC1",
+      "finding": "The records concern declaration of a shipping-channel service, distinct from the port asset and PNO operator/trustee capacity.",
+      "anchor_ids": [
+        "service-scope",
+        "PNO-request-date"
+      ],
+      "qualification": "Source descriptions only, not canonical identity/ownership resolution, actual control, whole-port regulatory status, physical access closure or an ownership transfer. Earlier Tribunal/court events are attributed history, not original orders/current status.",
+      "claim_type": "qualified_service_actor_scope"
+    },
+    {
+      "id": "NC2",
+      "finding": "The hosted request is dated 2 July 2018 and asks the NCC to recommend revocation.",
+      "anchor_ids": [
+        "PNO-request-date",
+        "stage-mismatch"
+      ],
+      "qualification": "Evidence of an attributable request/position, not original receipt, acceptance of its legal/economic arguments, stakeholder consensus or proof PNO caused the ultimate result. Recommendation 2.2\u2019s 28 July label remains in the record. No private/client/contact details retained.",
+      "claim_type": "attributed_stakeholder_request"
+    },
+    {
+      "id": "NC3",
+      "finding": "The 22 July 2019 recommendation advises revocation and states the Council\u2019s criterion(a) conclusion.",
+      "anchor_ids": [
+        "recommendation-cover",
+        "Council-advice",
+        "reproduced-law"
+      ],
+      "qualification": "Advisory exercise/analysis, not itself Ministerial revocation, independently verified statutory test or an assistant finding about market competition, monopoly, prices, investment or public benefit. The Council\u2019s assessment and actual downstream effects remain different layers.",
+      "claim_type": "attributed_recommendation_and_reason"
+    },
+    {
+      "id": "NC4",
+      "finding": "NCC reports deemed revocation/publication following no Ministerial publication by its stated deadline.",
+      "anchor_ids": [
+        "deemed-outcome",
+        "reproduced-law"
+      ],
+      "qualification": "NCC-attributed application of a conditional rule, not a negative finding from our search, a signed/deliberate Ministerial choice, authenticated receipt/publication or independent full legal-effect determination. Statute/conditions/counting and later review remain unverified. Denied statement cannot corroborate intent or content.",
+      "claim_type": "qualified_attributed_deemed_outcome"
+    },
+    {
+      "id": "NC5",
+      "finding": "Recommendation date 22 July, reported receipt 26 July, stated period end 23 September and release label 24 September 2019 are separate.",
+      "anchor_ids": [
+        "recommendation-cover",
+        "receipt-date",
+        "deemed-outcome",
+        "calendar-basis"
+      ],
+      "qualification": "Ordinary 26 July + 60 calendar days is 24 September; that arithmetic is not a verified statutory deadline and does not reconcile NCC\u2019s stated 23 September end date. No chosen effective date, invalidity, lateness or motive inferred. Original receipt/publication and applicable law/counting are required.",
+      "claim_type": "analyst_temporal_and_counting_limit"
+    },
+    {
+      "id": "NC6",
+      "finding": "The source contains 2/28 July 2018 request labels and 16 June/16 July 2016 declaration labels.",
+      "anchor_ids": [
+        "date-conflicts",
+        "PNO-request-date",
+        "service-scope",
+        "stage-mismatch"
+      ],
+      "qualification": "Original request copy supports the 2 July dated-document label, not legal receipt. Several bodies support 16 June, but the conflicting definition is preserved without silent correction or original court-order verification. Generic page heading/blank outcome route cannot settle history or current status.",
+      "claim_type": "analyst_source_discrepancy"
+    },
+    {
+      "id": "NC7",
+      "finding": "The linked Treasury statement returned HTTP 403; the outcome-navigation page lacked substantive outcome text.",
+      "anchor_ids": [
+        "Treasury-denial",
+        "empty-outcome"
+      ],
+      "qualification": "One denied click stopped without retry/alternate host/archive/cache. Not proof statement/outcome/review absent, nor authority to recover denied content. The detailed NCC page and recommendation are distinct public records, not a substitute reconstruction of the Ministerial statement.",
+      "claim_type": "analyst_access_coverage_limit"
+    },
+    {
+      "id": "NC8",
+      "finding": "Research recommendation: separate request, advice, receipt, publication/non-publication conditions, deemed outcome, legal effect and market consequences.",
+      "anchor_ids": [
+        "Council-advice",
+        "deemed-outcome",
+        "calendar-basis"
+      ],
+      "qualification": "Assistant mode 2 research acceptance only. Stronger legal/current-status or effect claims need permissible original statutory/receipt/publication/review evidence and observed economic/access records. No canonical event/power/ownership edge, policy adoption, schema change or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "calendar_arithmetic_only": {
+    "reported_receipt": "2019-07-26",
+    "plus_days": 60,
+    "ordinary_calendar_sum": "2019-09-24",
+    "NCC_reported_period_end": "2019-09-23",
+    "legal_deadline_reconciled": false
+  },
+  "temporal_scope": {
+    "observed_on": "2026-11-04",
+    "request_copy_date": "2018-07-02",
+    "conflicting_recommendation_request_label": "2018-07-28",
+    "body_order_date_label": "2016-06-16",
+    "conflicting_definition_date": "2016-07-16",
+    "recommendation_date": "2019-07-22",
+    "reported_receipt": "2019-07-26",
+    "NCC_reported_period_end": "2019-09-23",
+    "navigation_release_label": "2019-09-24",
+    "exact_legal_effect_date": null,
+    "historical_Act_independently_read": false,
+    "full_historical_or_latest_rule_chain_verified": false
+  },
+  "stage_boundaries": {
+    "canonical_service_operator_trust_or_owner_identity_admitted": false,
+    "original_statute_criteria_and_deeming_conditions_verified": false,
+    "original_Ministerial_receipt_publication_or_deliberate_choice_verified": false,
+    "deadline_counting_or_source_date_conflicts_reconciled": false,
+    "original_court_orders_or_subsequent_review_current_status_verified": false,
+    "actual_price_access_investment_or_causal_outcome_verified": false
+  }
+}

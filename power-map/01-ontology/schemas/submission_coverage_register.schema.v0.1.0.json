@@ -1,0 +1,396 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maw-aus.local/schemas/submission_coverage_register.schema.v0.1.0.json",
+  "title": "Submission coverage register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "coverage_register_version",
+    "register_id",
+    "snapshot_date",
+    "reform",
+    "coverage",
+    "discovery",
+    "linked_batches",
+    "entries",
+    "expected_counts"
+  ],
+  "properties": {
+    "coverage_register_version": {
+      "const": "0.1.0"
+    },
+    "register_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "snapshot_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "reform": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "external_id",
+        "title",
+        "canonical_url",
+        "opened",
+        "closed"
+      ],
+      "properties": {
+        "external_id": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "system",
+            "value"
+          ],
+          "properties": {
+            "system": {
+              "type": "string",
+              "minLength": 1
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "opened": {
+          "type": "string",
+          "format": "date"
+        },
+        "closed": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "is_complete_submission_universe",
+        "official_submission_list_available",
+        "selection_rule",
+        "non_inference",
+        "known_limitations"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "is_complete_submission_universe": {
+          "const": false
+        },
+        "official_submission_list_available": {
+          "const": false
+        },
+        "selection_rule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "non_inference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "known_limitations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "discovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "performed_at",
+        "methods",
+        "source_policy",
+        "query_notes"
+      ],
+      "properties": {
+        "performed_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "methods": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/discoveryMethod"
+          }
+        },
+        "source_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "query_notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "linked_batches": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "batch_id",
+          "manifest_path"
+        ],
+        "properties": {
+          "batch_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "manifest_path": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "expected_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "total",
+        "confirmed_no_public_copy",
+        "duplicate",
+        "excluded",
+        "inaccessible",
+        "ingested",
+        "located",
+        "not_located"
+      ],
+      "properties": {
+        "total": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "confirmed_no_public_copy": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "duplicate": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "excluded": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "inaccessible": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ingested": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "located": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "not_located": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  },
+  "$defs": {
+    "discoveryMethod": {
+      "enum": [
+        "treasury_consultation_page",
+        "exact_title_web_search",
+        "targeted_institutional_site_search",
+        "institutional_submission_index",
+        "primary_source_snowball"
+      ]
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entry_id",
+        "actor_name",
+        "actor_category",
+        "submission_title",
+        "status",
+        "status_reason",
+        "priority",
+        "next_action",
+        "institutional_page_url",
+        "discovery_methods",
+        "checked_at"
+      ],
+      "properties": {
+        "entry_id": {
+          "type": "string",
+          "pattern": "^cov-[a-z0-9][a-z0-9-]*$"
+        },
+        "actor_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "actor_category": {
+          "enum": [
+            "superannuation_fund",
+            "industry_peak",
+            "professional_body",
+            "consumer_advocacy",
+            "investment_advocacy",
+            "research_institute",
+            "joint_arrangement",
+            "other"
+          ]
+        },
+        "submission_title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "submission_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "published_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "enum": [
+            "ingested",
+            "located",
+            "confirmed_no_public_copy",
+            "inaccessible",
+            "not_located",
+            "duplicate",
+            "excluded"
+          ]
+        },
+        "status_reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "priority": {
+          "enum": [
+            "high",
+            "normal",
+            "low"
+          ]
+        },
+        "next_action": {
+          "enum": [
+            "none",
+            "acquire_and_hash",
+            "resolve_document_url",
+            "review_proposals",
+            "locate_public_copy",
+            "resolve_access",
+            "recheck_source"
+          ]
+        },
+        "institutional_page_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "document_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "discovery_methods": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/discoveryMethod"
+          }
+        },
+        "checked_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "ingest_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "batch_id",
+            "package_id"
+          ],
+          "properties": {
+            "batch_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "package_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "staging_ref": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "batch_id",
+            "package_id",
+            "sha256"
+          ],
+          "properties": {
+            "batch_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "package_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

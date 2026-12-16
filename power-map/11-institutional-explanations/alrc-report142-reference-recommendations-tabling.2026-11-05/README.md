@@ -1,0 +1,7 @@
+# ALRC Report 142: reference, recommendations and reported tabling
+
+The [published reference](https://www.alrc.gov.au/inquiry/anti-discrimination-laws/terms-of-reference/) and [final report](https://www.alrc.gov.au/wp-content/uploads/2024/03/ALRC-ADL-Final-Report-142.pdf) establish a bounded inquiry-to-recommendation case. [Six qualified findings](findings.json) distinguish the mandate, document dates, selected recommendations and attributed participation/tabling accounts. [Eight locators](anchors.json) identify the selected passages.
+
+The [publication page](https://www.alrc.gov.au/publication/adl-report-142/) reports tabling; this study does not establish government acceptance, enacted amendments or school outcomes. The [summary](https://www.alrc.gov.au/wp-content/uploads/2024/03/ALRC-ADL-Summary-Report-142.pdf) explicitly limits its survey evidence. The [inquiry page](https://www.alrc.gov.au/inquiry/anti-discrimination-laws/) contains later updates despite its original date label.
+
+[Sources](sources.json), [search coverage](search-log.json), [assistant mode2 decisions](decisions.json), [process](process.json), [verification](verification.json) and [next step](next-step.json) preserve the limits. Five ALRC views are not independent corroboration. Selected text only; no source archive or visual authentication. Historical statutory text, original signed reference, actual transmission/receipt, parliamentary journals and later adoption remain unverified. All holds and gates remain; no canonical/catalogue/schema/queue changes or source-stop recovery.

@@ -1,0 +1,166 @@
+{
+  "schema_version": "0.1.0",
+  "review_id": "regis-independent-source-review-2026-10-20",
+  "packet": "power-map/14-article-lens/packets/regis-underground-2024-05-07.json",
+  "packet_sha256_reviewed": "3286d6015ff7ada129aa492fa6d273a11c8f41f7ad9c5938195e48d37f6366e0",
+  "reviewed_on": "2026-10-20",
+  "reviewer": "BBC pilot research subagent, independent of the Regis packet author",
+  "review_type": "Bounded independent source and claim-to-edge review",
+  "status": "bounded_checks_passed_with_limits",
+  "summary": "No blocking factual issue found in eight central checks. The packet preserves corporate-versus-government approval, historical-agency, retrospective-evidence and community-consent boundaries. DWER evidence remains index-only and was only partially reproduced at the cover-detail level.",
+  "sources_checked": [
+    {
+      "source_id": "s-news",
+      "url": "https://globalminingreview.com/mining/07052024/regis-to-develop-two-underground-mines-in-western-australia/",
+      "access": "extracted_full_text",
+      "locator": "Headline, opening paragraphs and Beyer quotation",
+      "observation": "The two developments, spokesperson and future production ambition match the packet. The extracted page did not establish an original publication timestamp."
+    },
+    {
+      "source_id": "s-asx",
+      "url": "https://announcements.asx.com.au/asxpdf/20240506/pdf/06389d4bc8qx9v.pdf",
+      "access": "extracted_pdf_text",
+      "locator": "One-based PDF pp.1, 24, 36, 38 and 46",
+      "observation": "The dated corporate announcement, Garden Well approval-status contrast and mine-tenure disclosures support the attributed claims. The permission assertion on p.38 is company commentary, distinct from the adjacent JORC reporting requirements.",
+      "limit": "PDF screenshots failed; extracted table text was inspected. No independent title-register or operative-permit audit."
+    },
+    {
+      "source_id": "s-quarter",
+      "url": "https://wcsecure.weblink.com.au/pdf/RRL/02831129.pdf",
+      "access": "extracted_pdf_text",
+      "locator": "p.4, Duketon South Operation, final paragraph",
+      "observation": "The report assigns the two commencement/extension decisions to the Board during the quarter ending 30 June 2024. This is retrospective company evidence; the exact decision and publication dates were not established."
+    },
+    {
+      "source_id": "s-rename",
+      "url": "https://www.wa.gov.au/government/announcements/new-name-department",
+      "access": "extracted_full_text",
+      "locator": "Main notice, date fields and final paragraph",
+      "observation": "The notice supports the December 2023 DMIRS-to-DEMIRS name change and preservation of other regulatory functions. It displays a March 2025 update, so the current page is not an archived 2023 version."
+    },
+    {
+      "source_id": "s-oag",
+      "url": "https://audit.wa.gov.au/reports-and-publications/reports/compliance-with-mining-environmental-conditions/",
+      "access": "extracted_full_text",
+      "locator": "Background, departmental responsibilities and statutory references",
+      "observation": "The dated audit distinguishes mining-condition and clearing responsibilities from DWER water and environmental-condition responsibilities. It supports general institutional relevance, not either project's approval."
+    },
+    {
+      "source_id": "s-dwer-amend",
+      "url": "https://www.der.wa.gov.au/images/documents/our-work/licences-and-works-approvals/Decisions_/L8578/L8578_20240423_AR.pdf",
+      "access": "search_index_only",
+      "locator": "Indexed Decision summary and Scope of assessment/Application summary",
+      "observation": "The index associates Regis and Duketon with the revised licence. It also exposes a Stirling in-pit tailings-storage expansion lead beyond the cover-only material described by the packet author.",
+      "limit": "Direct reader retrieval failed. The complete cover, ACN and delegated-signatory detail were not independently reproduced in this review. The operative instrument and schedules remain unread."
+    },
+    {
+      "source_id": "s-dwer-register",
+      "url": "https://www.der.wa.gov.au/our-work/licences-and-works-approvals/lwa-available-for-public-appeal/item/24021-l8578-2011-1",
+      "access": "search_index_only",
+      "locator": "Holder, Premises name, Local Government and amendment fields",
+      "observation": "The index identifies Regis, Duketon, Laverton Shire and a 23 April 2024 amendment. It includes later amendments through 2026 and therefore is not a frozen May 2024 register.",
+      "limit": "Direct reader retrieval failed; current indexed metadata alone does not establish the amendment's operative scope."
+    },
+    {
+      "source_id": "s-sustainability",
+      "url": "https://regisresources.com.au/wp-content/uploads/2025/01/Regis-SR24-22.10.24-singles.pdf",
+      "access": "extracted_pdf_text",
+      "locator": "Printed p.47 / PDF p.49, Working Together Agreement",
+      "observation": "The later FY24 company account identifies MNDC and describes the community relationship. It does not establish the exact agreement date relative to the article cutoff or consent to these developments."
+    }
+  ],
+  "central_checks": [
+    {
+      "id": "approval-boundary",
+      "claim_ids": ["c-company", "c-permits", "c-distinction"],
+      "connection_ids": ["r-regis-garden", "r-regis-rosemont"],
+      "source_ids": ["s-asx"],
+      "result": "supported_as_attributed",
+      "judgment": "The action edges describe a corporate announcement; neither wording nor evidence supplies government approval."
+    },
+    {
+      "id": "tenure",
+      "claim_ids": ["c-tenure"],
+      "connection_ids": ["r-tenure"],
+      "source_ids": ["s-asx"],
+      "result": "supported_as_attributed",
+      "judgment": "The subsidiary-to-Rosemont link is correctly limited to underlying mine tenure, without assigning the subsidiary a Garden Well or permitting role."
+    },
+    {
+      "id": "later-board",
+      "claim_ids": ["c-board"],
+      "connection_ids": ["r-board-garden", "r-board-rosemont"],
+      "source_ids": ["s-quarter"],
+      "result": "supported_as_attributed",
+      "judgment": "The action directions and later-reported predicates match the report; no exact decision day is invented."
+    },
+    {
+      "id": "historical-demirs",
+      "claim_ids": ["c-demirs-name", "c-demirs-remit"],
+      "connection_ids": ["r-demirs"],
+      "source_ids": ["s-rename", "s-oag"],
+      "result": "supported_bounded_inference",
+      "judgment": "The historical identity and continuity evidence justify a jurisdictional lead, not demonstrated project participation."
+    },
+    {
+      "id": "dwer-remit",
+      "claim_ids": ["c-dwer-remit"],
+      "connection_ids": [],
+      "source_ids": ["s-oag"],
+      "result": "supported_with_stated_limit",
+      "judgment": "The claim remains a dated general-remit statement; the packet expressly does not independently audit the cited legislation."
+    },
+    {
+      "id": "dwer-site-record",
+      "claim_ids": ["c-dwer-record"],
+      "connection_ids": ["r-dwer"],
+      "source_ids": ["s-dwer-amend", "s-dwer-register"],
+      "result": "core_record_partially_reproduced_index_only",
+      "judgment": "The licence/site/holder/date association is reproduced. The edge does not assert either underground development was approved. Fine-grained cover details and full amendment scope remain outside this independent check."
+    },
+    {
+      "id": "shire-context",
+      "claim_ids": ["c-shire"],
+      "connection_ids": ["r-shire"],
+      "source_ids": ["s-dwer-register"],
+      "result": "supported_index_only",
+      "judgment": "The register supports local-government context. The edge makes no Shire decision, historical-archive or permit claim."
+    },
+    {
+      "id": "later-community-context",
+      "claim_ids": ["c-mndc", "c-unresolved"],
+      "connection_ids": ["r-mndc"],
+      "source_ids": ["s-sustainability", "s-asx"],
+      "result": "supported_as_attributed",
+      "judgment": "The context edge preserves later company attribution and does not equate MNDC with the unnamed contemporaneous interlocutor or establish consent."
+    }
+  ],
+  "findings": [
+    {
+      "id": "dwer-scope-lead",
+      "severity": "informational",
+      "targets": ["s-dwer-amend", "g-dwer-scope"],
+      "finding": "This review obtained indexed application-scope text beyond the author's cover-only inspection. That is a new research lead, not evidence that the author inspected it or that the full approval scope has been verified.",
+      "recommendation": "Retain the full-instrument gap. If enriching the packet, add the indexed lead with its own locator and access qualification; do not silently upgrade the original inspection record."
+    },
+    {
+      "id": "dwer-review-boundary",
+      "severity": "limitation",
+      "targets": ["c-dwer-record", "e-dwer-amend"],
+      "finding": "The independent check reproduced the core licence association but not every cover-level identifier. The packet already labels that source search-only.",
+      "recommendation": "Do not describe this review as full documentary verification of the cover, signatory, ACN or operative conditions."
+    }
+  ],
+  "review_limits": [
+    "This is a bounded source-judgment review, not verification of every packet statement or a complete legal, mining-tenure, rights-holder or approvals audit.",
+    "No source bodies or historical page versions were archived. Public extracted text and search-index content may change.",
+    "The news publication timestamp and exact publication dates of the two later company reports remain unverified; no date precision was upgraded.",
+    "Inventory identity matching was not independently rerun in this source-focused review.",
+    "Structural tests are not treated as evidence of factual truth.",
+    "No packet, canonical record, application or external service was modified by this review."
+  ],
+  "human_approved": false,
+  "packet_modified": false,
+  "canonical_writes": false,
+  "outreach": false
+}

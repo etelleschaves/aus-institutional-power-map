@@ -1,0 +1,138 @@
+{
+  "research_only": true,
+  "original_agenda_section": "13",
+  "cross_reference_agenda_sections": [
+    "3",
+    "12",
+    "62"
+  ],
+  "bounded_question": "How do pathology standards,NATAassessment/accreditation and Services Australia premises/practitioner/claim approval differ,and what source conflicts limit current legal interpretation?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/accc-2025-cyclone-monitoring-methods.2026-11-04/findings.json",
+    "sha256": "b2e646fae4501634224f30544f168e45d64c9e26a6ff779eea25ee55b59881b7"
+  },
+  "rows": [
+    {
+      "id": "PA1",
+      "finding": "The Commission/NPAAC standards role,NATA/RCPA assessment and Services Australia eligibility decisions are distinct.",
+      "anchor_ids": [
+        "standards",
+        "assessment"
+      ],
+      "qualification": "Attributed institutional design,not independently verified original legal grants,appointments or standards compliance. ISO 15189:2022 and AS ISO 15189:2023 publication accounts do not prove transition at every site.",
+      "claim_type": "attributed_roles_and_standard_scope"
+    },
+    {
+      "id": "PA2",
+      "finding": "Services Australia says NATA accreditation alone does not grant Medicare access;it requires a report recommending the same category/testing scope as the APL application.",
+      "anchor_ids": [
+        "assessment",
+        "APL-roles"
+      ],
+      "qualification": "Technical assessment/report/accreditation and government premises approval are different stages. No particular recommendation,decision or delegated authority verified.",
+      "claim_type": "assessment_not_funding_approval"
+    },
+    {
+      "id": "PA3",
+      "finding": "APL guidance separates owner/operator APA, premises APL and practitioner APP;at least one APP is needed for claiming,though APP details are not mandatory to gain APL approval.",
+      "anchor_ids": [
+        "APL-roles",
+        "claim-conditions"
+      ],
+      "qualification": "Do not merge organisation,premises,practitioner or collection-centre ACC roles or infer an actual claim/payment from any approval alone.",
+      "claim_type": "role_and_claim_gate_distinctions"
+    },
+    {
+      "id": "PA4",
+      "finding": "Guidance puts new APL approval from delegate approval date,without backdating,and describes up to three-year currency with renewed scope/location controls.",
+      "anchor_ids": [
+        "currency"
+      ],
+      "qualification": "Conditional late renewal treatment is not general permission to backdate new premises/services. Actual expiry,continuity,decision/conditions and current case-specific eligibility unverified.",
+      "claim_type": "temporal_and_scope_limits"
+    },
+    {
+      "id": "PA5",
+      "finding": "Services Australia describes additional item/request/clinical relevance and eligible-requester conditions for Medicare pathology benefits.",
+      "anchor_ids": [
+        "claim-conditions",
+        "stages"
+      ],
+      "qualification": "An approved/accredited laboratory is not proof every test/claim qualifies,payment occurred or clinical outcomes improved. No patient records,claim correctness or treatment advice.",
+      "claim_type": "approval_not_claim_or_clinical_outcome"
+    },
+    {
+      "id": "PA6",
+      "finding": "The MBS note lists APL fees while Services Australia says APA/APP/APL fees were revoked and no longer required.",
+      "anchor_ids": [
+        "fees",
+        "MBS-scope"
+      ],
+      "qualification": "Preserve the source conflict without choosing a legally payable amount or repeal date. ACC tax is a different approval category;original instruments/history not checked.",
+      "claim_type": "unresolved_fee_guidance_difference"
+    },
+    {
+      "id": "PA7",
+      "finding": "PN.8.2 also describes a RACGP inspection route for Category M general-practitioner laboratories in Victoria only.",
+      "anchor_ids": [
+        "MBS-scope",
+        "APL-roles",
+        "standards"
+      ],
+      "qualification": "Do not universalise the general NATA report requirement into a sole-assessor finding. Original designation/exception,current applicability and relationship between descriptions remain unresolved.",
+      "claim_type": "qualified_inspection_exception"
+    },
+    {
+      "id": "PA8",
+      "finding": "Recommendation: model standards,assessment/accreditation,government approval,claim conditions,payment and clinical performance as separately evidenced stages.",
+      "anchor_ids": [
+        "standards",
+        "assessment",
+        "APL-roles",
+        "currency",
+        "claim-conditions",
+        "fees",
+        "MBS-scope",
+        "stages"
+      ],
+      "qualification": "Assistant mode 2 recommendation only. A later original-instrument check could test fee/inspection limits;no source conflict resolved by assumption,canonical application,policy adoption or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "Commission_page_update": "2026-04-29",
+    "NATA_described_ISO_revision": "ISO 15189:2022",
+    "NATA_described_Australian_publication": "AS ISO 15189:2023",
+    "NATA_described_revision_acceptance_month": "2022-12",
+    "NATA_described_Australian_publication_month": "2023-05",
+    "APL_owned_operated_by_current_APA_description": true,
+    "APP_detail_not_mandatory_for_APL_approval_description": true,
+    "at_least_one_APP_for_claiming_description": true,
+    "NATA_accreditation_alone_Medicare_access": false,
+    "category_testing_report_application_match_required_description": true,
+    "new_APL_backdating_described_permitted": false,
+    "APL_described_max_years": 3,
+    "SA_APA_APP_APL_fees_revoked_description": true,
+    "MBS_note_APL_fees_listed_AUD": {
+      "GX": 2500,
+      "GY": 2000,
+      "B": 1500,
+      "M_and_S": 750
+    },
+    "MBS_note_RACGP_inspection_scope": "Category M general-practitioner laboratories in Victoria only",
+    "fee_repeal_date_current_legal_fee_or_exception_scope_verified": false,
+    "sole_NATA_inspection_route_established": false,
+    "individual_approval_claim_payment_or_clinical_outcome_verified": false
+  },
+  "stage_boundaries": {
+    "original_Act_Principles_fees_or_inspector_designation_verified": false,
+    "individual_assessment_accreditation_approval_or_delegate_verified": false,
+    "actual_item_claim_entitlement_payment_or_clinical_benefit_verified": false,
+    "fee_conflict_or_inspection_exception_resolved": false,
+    "canonical_application_or_hold_release": false
+  }
+}

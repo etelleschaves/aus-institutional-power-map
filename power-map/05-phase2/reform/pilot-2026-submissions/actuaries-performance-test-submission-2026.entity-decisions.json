@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T16:21:00Z",
+    "authorization_note": "Approved for the governed 2026 submission pilot.",
+    "reviewer": "MAW-AUS project owner"
+  },
+  "batch_id": "rbt-cbb16a689b795eef8be9e78bc2d0c68a",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Actuaries Institute",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "https://www.actuaries.asn.au",
+            "system": "official_website",
+            "value": "https://www.actuaries.asn.au"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "e9888956c1901b3a7d1e0254afc9a1e0979016dbe91a7e75f26b807a020619a1",
+      "queue_item_id": "rev-31f7a449e41d54ad914bf0aca4afca44",
+      "rationale": "Create a canonical source-backed entity from the public institutional submission candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "organisation:actuaries-institute",
+      "source_record_id": "srec-06e8910c068752169e9056ef94aeaa86",
+      "target_entity_id": "ent-cb9e21dce9fd5b5b8d803213f9cb1d74"
+    }
+  ],
+  "generated_at": "2026-09-14T16:21:00Z",
+  "ingest_run_id": "run-a44d4edcf62b5d28809f21b9b0ed0bea",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "actuaries-performance-test-submission-2026",
+  "status": "approved"
+}

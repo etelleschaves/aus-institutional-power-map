@@ -1,0 +1,113 @@
+{
+  "scope": "2021 Census assurance as publicly reported in June 2022; not 2026 implementation",
+  "institutional_roles": [
+    {
+      "role": "Australian Statistician",
+      "documented_action": "Commissioning/report acceptance as described in published terms and letters",
+      "limit": "No original appointment instrument or statutory delegation inspected."
+    },
+    {
+      "role": "2021 Census Statistical Independent Assurance Panel",
+      "documented_action": "Expert high-level assessment and report through chair",
+      "limit": "Reported independent body; no independent audit of its practical independence."
+    },
+    {
+      "role": "ABS Secretariat",
+      "documented_action": "Support and information provision described by report and terms",
+      "limit": "Support does not establish control of findings or influence."
+    }
+  ],
+  "dates": [
+    {
+      "event": "Panel established",
+      "value": "late 2020",
+      "source": "intro-establishment",
+      "status": "reported approximate"
+    },
+    {
+      "event": "Panel active tenure",
+      "value": "October 2021 to end June 2022",
+      "source": "terms-tenure",
+      "status": "envisaged; not actual service interval"
+    },
+    {
+      "event": "Chair transmission letter",
+      "value": "2022-06-17",
+      "source": "transmission",
+      "status": "published letter date; delivery/receipt date not independently established"
+    },
+    {
+      "event": "Statistician acceptance letter",
+      "value": "2022-06-28",
+      "source": "acceptance",
+      "status": "published letter date"
+    },
+    {
+      "event": "Publication label",
+      "value": "2022-06-28T10:00:00+10:00",
+      "source": "index",
+      "status": "ABS displayed release time; not retrieval time"
+    }
+  ],
+  "acceptance_scope": {
+    "report_accepted": true,
+    "all_observations_adopted": false,
+    "implementation_verified": false,
+    "2026_panel_established_by_this_letter": false,
+    "statement": "Report acceptance; active consideration of observations; future panel left to the Statistician at that time."
+  },
+  "metrics": [
+    {
+      "id": "occupied_private_dwelling_response",
+      "values_by_year": {
+        "2011": 96.5,
+        "2016": 95.1,
+        "2021": 96.1
+      },
+      "unit": "percent",
+      "population": "Occupied private dwellings; Australia includes Other Territories",
+      "anchor": "dwelling"
+    },
+    {
+      "id": "person_response_enumeration",
+      "values_by_year": {
+        "2011": 96.3,
+        "2016": 94.8,
+        "2021": 95.8
+      },
+      "unit": "percent",
+      "population": "Persons by enumeration; includes overseas visitors and Other Territories",
+      "anchor": "person-enumeration"
+    },
+    {
+      "id": "person_response_residence",
+      "values_by_year": {
+        "2011": 96.4,
+        "2016": 94.9,
+        "2021": 95.8
+      },
+      "unit": "percent",
+      "population": "Persons by usual residence; excludes overseas visitors; includes Other Territories",
+      "anchor": "person-residence"
+    },
+    {
+      "id": "online_uptake",
+      "values_by_year": {
+        "2011": 34.3,
+        "2016": 58.8,
+        "2021": 78.9
+      },
+      "unit": "percent",
+      "population": "Occupied private dwellings responding by paper or online; excludes special forms; includes Other Territories",
+      "anchor": "online"
+    }
+  ],
+  "metric_limits": [
+    "Response rate is not net undercount or proof that every data item is accurate.",
+    "Online share does not use all persons or all dwellings as denominator.",
+    "Reported occupancy-determination differences qualify 2016/2021 comparison; no causal estimate of panel, digital form or pandemic effect.",
+    "No underlying microdata recomputation or international harmonisation."
+  ],
+  "canonical_edges_proposed": [],
+  "implementation_or_causal_effect_verified": false
+}

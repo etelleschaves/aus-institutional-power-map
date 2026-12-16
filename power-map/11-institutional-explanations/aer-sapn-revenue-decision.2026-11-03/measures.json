@@ -1,0 +1,87 @@
+{
+  "unit": "AUD million",
+  "price_basis": "nominal",
+  "period_start": "2025-07-01",
+  "period_end": "2030-06-30",
+  "rows": [
+    {
+      "id": "main-final-smoothed",
+      "value": 5207.0,
+      "service_scope": "main SCS",
+      "basis": "smoothed expected revenue",
+      "stage": "final",
+      "source_id": "revenue",
+      "anchor_id": "revenue-table"
+    },
+    {
+      "id": "metering-final-smoothed",
+      "value": 45.6,
+      "service_scope": "metering SCS",
+      "basis": "smoothed expected revenue",
+      "stage": "final",
+      "source_id": "revenue",
+      "anchor_id": "revenue-table"
+    },
+    {
+      "id": "combined-final-smoothed",
+      "value": 5252.6,
+      "service_scope": "main SCS plus metering",
+      "basis": "smoothed expected revenue",
+      "stage": "final",
+      "source_id": "overview",
+      "anchor_id": "overview-total"
+    },
+    {
+      "id": "main-final-unsmoothed",
+      "value": 5187.8,
+      "service_scope": "main SCS",
+      "basis": "unsmoothed ARR",
+      "stage": "final",
+      "source_id": "revenue",
+      "anchor_id": "revenue-scope"
+    },
+    {
+      "id": "main-revised-smoothed",
+      "value": 5168.1,
+      "service_scope": "main SCS",
+      "basis": "smoothed expected revenue",
+      "stage": "revised proposal as reproduced by AER",
+      "source_id": "revenue",
+      "anchor_id": "revenue-revised"
+    },
+    {
+      "id": "main-revised-unsmoothed",
+      "value": 5149.5,
+      "service_scope": "main SCS",
+      "basis": "unsmoothed ARR",
+      "stage": "revised proposal as reproduced by AER",
+      "source_id": "revenue",
+      "anchor_id": "revenue-revised"
+    }
+  ],
+  "discrepancies": [
+    {
+      "id": "first-year-label",
+      "value": 930.9,
+      "table_year": "2025-26",
+      "narrative_year": "2024-25",
+      "resolved": false
+    },
+    {
+      "id": "revised-proposal-date",
+      "register_date": "2024-12-02",
+      "overview_footnote_label": "December2025",
+      "resolved": false
+    },
+    {
+      "id": "unsmoothed-change-rounding",
+      "displayed_values_difference": 38.3,
+      "source_stated_difference": 38.2,
+      "possible_explanation": "Unrounded model inputs, not checked",
+      "resolved": false
+    }
+  ],
+  "actual_revenue_or_expenditure": false,
+  "canonical_edges_proposed": [],
+  "research_only": true
+}

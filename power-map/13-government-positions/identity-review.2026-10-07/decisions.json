@@ -1,0 +1,369 @@
+{
+  "version": "0.1.0",
+  "reviewed_on": "2026-10-07",
+  "status": "assistant_review_complete_pending_user_decisions",
+  "review_actor": {
+    "kind": "assistant",
+    "role": "substantive_research_and_model_review",
+    "human_reviewer_impersonated": false
+  },
+  "scope": {
+    "review_only": true,
+    "holders_included": false,
+    "new_positions": 0,
+    "new_templates": 0,
+    "division_inventory_populated": false,
+    "continuity_decisions_applied": 0,
+    "position_validity_changes": 0,
+    "canonical_import_authorized": false,
+    "outreach": "prohibited",
+    "mcp_deployed": false
+  },
+  "input_files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/catalog.json",
+      "sha256": "5a4b9e996cff9f5833af049c5c96df26604d870b4c4add55b46ec41fb3bd37cd"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/schema.json",
+      "sha256": "64898b6056d2afa21747e5f67d613bd2547510085191cf46190f4480f38c2ced"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/identity-review.json",
+      "sha256": "085ae55638c02fe283405d0099ad13f06e64f7641da3a7a424c9e67081762427"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/source-temporality.json",
+      "sha256": "ffc319450ed1296b18692b0ef2648b7d1d7a7c00f75bcfbb17fcb606bc1ca42d"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/research-identity.json",
+      "sha256": "00b5fd854142685aa0ba34e29927fb080736f17fbf063a3c03acaef7e9c63e46"
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-16.2026-10-07/verification.json",
+      "sha256": "5a0ba27e087f1f1f25becb97313becf3c0d0ec45e12700c61652aa4e2db6dd4b"
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-foundations.2026-10-07/protocol.json",
+      "sha256": "f58adca728d2372bd38af35d0ec5781b04e810166197a1bc47d00ae22fb3a9d2"
+    },
+    {
+      "path": "power-map/13-government-positions/spine.v0.1.0/README.md",
+      "sha256": "a32125ec2310d673bd0792d96dd18077a562dc52d2bd1452e1227ecbaf05edc8"
+    },
+    {
+      "path": "power-map/00-governance/Identity_and_review_workflow.md",
+      "sha256": "cc34bc05519db50539749b8bd95a7528025b5ba7b3ad9c2f93011e18194780a6"
+    },
+    {
+      "path": "power-map/00-governance/Assertion_and_evidence_policy.md",
+      "sha256": "99cd6e98bced98a8d7addb6c19fbbcef7781483727ca49456a695e8058d69311"
+    },
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/research-shadow.json",
+      "sha256": "ae45c13216dee6f16951c3cc192fdc98980127f48ad8c68e38be662c87bb8577"
+    },
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/research-electoral.json",
+      "sha256": "45aae231d7d55f4e0b8fa73f62b5f4e1ad84cf265e59864e28f66658e8d7e9fa"
+    },
+    {
+      "path": "power-map/13-government-positions/identity-review.2026-10-07/research-model.json",
+      "sha256": "377b24880ce434635f8012f955c21324eec56fc51f535c7daee5c46a511a4f24"
+    }
+  ],
+  "catalogue_baseline": {
+    "positions": 587,
+    "identifiable_positions": 530,
+    "position_pools": 57,
+    "role_templates": 214,
+    "institutional_contexts": 268,
+    "source_observations": 648
+  },
+  "decisions": [
+    {
+      "proposal_id": "b16-ip-01",
+      "title": "Shadow-role boundary",
+      "original_proposal": {
+        "path": "power-map/13-government-positions/population-batch-16.2026-10-07/identity-review.json",
+        "pointer": "/proposals/0"
+      },
+      "recommendation": "recommend_adopt",
+      "rationale": "The source and existing family distinguish an opposition parliamentary role from executive office, employment and membership. Preserve that distinction without admitting all private party positions.",
+      "evidence": [
+        {
+          "file": "research-shadow.json",
+          "pointer": "/decision_recommendations/0"
+        }
+      ],
+      "refinements": [
+        "Admit an explicitly evidenced parliamentary opposition role, not every role on a political party website.",
+        "Do not remove the shadow qualifier or copy executive-government context, functions, powers or employment status.",
+        "Membership, shadow responsibility, shadow Cabinet category, organisational job and future occupant remain distinct.",
+        "A transition into government does not turn the shadow description into the executive ministerial office."
+      ],
+      "acceptance_criteria": [
+        "Retain exact title and dated opposition context.",
+        "Reject executive/adviser classification by title similarity.",
+        "Reject private party or crossbench spokesperson auto-admission.",
+        "Retain unresolved cases without implying vacancy or nonexistence."
+      ],
+      "user_decision": "pending",
+      "reviewer": null,
+      "decided_on": null,
+      "decision_rationale": null,
+      "implementation_status": "not_applied"
+    },
+    {
+      "proposal_id": "b16-ip-02",
+      "title": "Shadow-minister template",
+      "original_proposal": {
+        "path": "power-map/13-government-positions/population-batch-16.2026-10-07/identity-review.json",
+        "pointer": "/proposals/1"
+      },
+      "recommendation": "recommend_adopt_with_refinements",
+      "rationale": "Reuse the existing parliamentary-membership family, which already includes recognised party roles, and add a narrow template only in a future approved snapshot.",
+      "evidence": [
+        {
+          "file": "research-shadow.json",
+          "pointer": "/decision_recommendations/1"
+        }
+      ],
+      "refinements": [
+        "Candidate template shadow_minister belongs to parliament_membership (legislature); parliamentary facet only. office is a broad descriptive role form, not proof of statutory status.",
+        "Require a read, dated primary source, exact title and separately evidenced parliamentary-opposition context before each position admission. Do not attach to gpb-0002 Australian Government.",
+        "Conventional specialist shadow titles require context-based classification; substring matches are neither sufficient nor necessary.",
+        "Shadow assistant ministers, assistant-treasurer ambiguity, secretaries, chamber-business roles, whips, private party roles and crossbench spokespersons remain excluded or separately reviewed.",
+        "Reconcile repetitions, separately printed roles, qualifiers and prose/table variants. Neither the February article nor the later March announcement certifies the October establishment.",
+        "Use a new append-only batch after the modelling decision. Do not insert the candidate into the current 214-template catalogue."
+      ],
+      "acceptance_criteria": [
+        "Candidate definition and existence rule documented.",
+        "No template or position created by this review.",
+        "Before population, reconcile all selected source occurrences and resolve the opposition context.",
+        "No powers, appointments, currentness or headcount inferred."
+      ],
+      "user_decision": "pending",
+      "reviewer": null,
+      "decided_on": null,
+      "decision_rationale": null,
+      "implementation_status": "not_applied"
+    },
+    {
+      "proposal_id": "b16-ip-03",
+      "title": "House membership and geography",
+      "original_proposal": {
+        "path": "power-map/13-government-positions/population-batch-16.2026-10-07/identity-review.json",
+        "pointer": "/proposals/2"
+      },
+      "recommendation": "recommend_adopt_with_refinements",
+      "rationale": "A geographic division, its boundary edition and a House membership description answer different identity questions. An election supplies scope, not automatic persistent-office identity.",
+      "evidence": [
+        {
+          "file": "research-electoral.json",
+          "pointer": "/recommendations/0"
+        },
+        {
+          "file": "research-electoral.json",
+          "pointer": "/candidate_universe"
+        }
+      ],
+      "refinements": [
+        "Keep the House as institutional context; store geographic editions and election or Parliament scope separately. Do not encode divisions as employers or automatically add them to the body table.",
+        "Use the 2025 AEC certified-list statistics HTML as the proposed historical division-label universe: 150 inspected rows, not 150 admitted offices. The table supplies no external division code.",
+        "Distinguish geographic source_unit electoral_division_context from any reviewed derivation into office_or_membership_classes; do not silently change the four foundational universe kinds.",
+        "Preserve exact division labels separately from analyst-generated membership wording. Retain gpo-0005 unchanged and record a non-additive decomposition mapping later.",
+        "Use opaque local IDs; preserve namespace, scheme and edition for any subsequently evidenced external code. Neither code nor name is automatic continuity evidence.",
+        "Do not force a fresh office every election or assume a permanent seat. Senate, wards, multi-member constituencies and territory attachments require separate evidence."
+      ],
+      "acceptance_criteria": [
+        "Source-label count reconciles 150=46+38+30+16+10+5+3+2 only for the 2025 source.",
+        "No division inventory, membership ID or geometry populated now.",
+        "A later full label cross-check and typed sidecar are required before membership population.",
+        "Aggregate and components never added together as seats or people."
+      ],
+      "user_decision": "pending",
+      "reviewer": null,
+      "decided_on": null,
+      "decision_rationale": null,
+      "implementation_status": "not_applied"
+    },
+    {
+      "proposal_id": "b16-ip-04",
+      "title": "Redistribution and identity continuity",
+      "original_proposal": {
+        "path": "power-map/13-government-positions/population-batch-16.2026-10-07/identity-review.json",
+        "pointer": "/proposals/3"
+      },
+      "recommendation": "recommend_adopt_with_refinements",
+      "rationale": "Change descriptions and identity outcomes are separate. A boundary change need not create, split or abolish a membership office, and no name or code match can settle that question.",
+      "evidence": [
+        {
+          "file": "research-electoral.json",
+          "pointer": "/recommendations/1"
+        },
+        {
+          "file": "research-model.json",
+          "pointer": "/continuity_compatibility"
+        }
+      ],
+      "refinements": [
+        "Record target_layer and change_kind separately from recommended_identity_outcome and reviewer_identity_outcome.",
+        "Candidate identity outcomes are continue, distinct, related-successor and unresolved. Reviewer outcome remains null until an explicit scoped decision.",
+        "Preserve legacy proposed_relation verbatim. same_office_renamed does not automatically approve continue; concurrent_capacity remains a separate relation hypothesis.",
+        "Support before/after references, source editions, claim locators, event stage, temporal purpose, alternatives and one-to-many or many-to-one comparisons.",
+        "Keep boundary editions distinct under every membership continuity outcome; do not substitute naming guidelines or a spatial-overlap threshold for review.",
+        "Design approval does not decide any particular continuity case, recycle IDs or authorise a canonical merge."
+      ],
+      "acceptance_criteria": [
+        "Changed boundary and same label do not auto-merge records.",
+        "A rename can remain unresolved.",
+        "Concurrent capacity is not succession or identity.",
+        "The announced ACT after-state is not treated as a completed 8 October determination on 7 October."
+      ],
+      "user_decision": "pending",
+      "reviewer": null,
+      "decided_on": null,
+      "decision_rationale": null,
+      "implementation_status": "not_applied"
+    },
+    {
+      "proposal_id": "b16-ip-05",
+      "title": "Claim-specific time and retrieval observations",
+      "original_proposal": {
+        "path": "power-map/13-government-positions/population-batch-16.2026-10-07/identity-review.json",
+        "pointer": "/proposals/4"
+      },
+      "recommendation": "recommend_adopt_with_corrections",
+      "rationale": "The existing source summary preserves unknown validity, but per-claim precision and read-versus-attempt semantics need correction before reuse.",
+      "evidence": [
+        {
+          "file": "research-model.json",
+          "pointer": "/findings/1"
+        },
+        {
+          "file": "research-model.json",
+          "pointer": "/findings/2"
+        },
+        {
+          "file": "research-model.json",
+          "pointer": "/findings/3"
+        },
+        {
+          "file": "research-model.json",
+          "pointer": "/proposed_minimum_claim_time_contract"
+        }
+      ],
+      "refinements": [
+        "Separate retrieval observations from dated claims. A failed attempt has an attempted date and outcome, not a substantive-read date.",
+        "Append a clarification for the nine identified unavailable batch16 rows, retaining their source IDs, original observed_on values, row pointers and input hash. Never rewrite the frozen source rows or upgrade access state.",
+        "Use one date or event meaning per claim with subject, scope, temporal_kind, purpose, precision, value_state, evidence locator and review status.",
+        "Retain event-only text and null reasons. Begin with day, event_only and unknown precision; add partial-date precision only when needed and tested.",
+        "Separate event_status planned, reported_completed or not_assessed from review approval. Passing a date or reading an announcement is not completion evidence.",
+        "Retain conflicting evidence as separate claims. Never propagate source dates into office validity, currentness, capacity or tenure without separate evidence and authorisation."
+      ],
+      "acceptance_criteria": [
+        "All nine unavailable rows correctly identified; no claimed substantive read date.",
+        "Every asserted substantive date/event has readable evidence and a claim-specific locator.",
+        "Source publication, as-at, update, announcement, determination, enrolment and electoral use stay distinct.",
+        "A completed occurrence needs occurrence evidence; a future effective rule can be evidenced without claiming it has already taken effect.",
+        "All 83 batch16 role-validity pairs remain null and no unavailable source supports a new position."
+      ],
+      "user_decision": "pending",
+      "reviewer": null,
+      "decided_on": null,
+      "decision_rationale": null,
+      "implementation_status": "not_applied"
+    }
+  ],
+  "candidate_choices": {
+    "shadow_template": {
+      "id": "shadow_minister",
+      "family_id": "parliament_membership",
+      "domain": "legislature",
+      "position_form": "office",
+      "function_facets": [
+        "parliamentary"
+      ],
+      "status": "candidate_not_added"
+    },
+    "electoral_universe": {
+      "source_file": "research-electoral.json",
+      "pointer": "/candidate_universe",
+      "source_unit": "electoral_division_context",
+      "proposed_derived_universe_kind": "office_or_membership_classes",
+      "direct_foundation_admission": false,
+      "election_scope": "2025 federal election",
+      "inspection_rows": 150,
+      "inventory_populated": false,
+      "persistent_membership_identity": "unresolved"
+    },
+    "continuity": {
+      "change_kind_separate_from_identity_outcome": true,
+      "legacy_relations_preserved": true,
+      "identity_outcomes": [
+        "continue",
+        "distinct",
+        "related-successor",
+        "unresolved"
+      ],
+      "reviewer_identity_outcome": null,
+      "automatic_merge": false
+    },
+    "time": {
+      "retrievals_separate_from_claim_dates": true,
+      "unavailable_read_date": null,
+      "initial_precision": [
+        "day",
+        "event_only",
+        "unknown"
+      ],
+      "scope_of_correction": "append_only_interpretation_not_frozen_file_rewrite",
+      "position_validity_propagation": false
+    }
+  },
+  "findings_requiring_followup": [
+    {
+      "id": "review-f01",
+      "research_ref": {
+        "file": "research-model.json",
+        "pointer": "/findings/1"
+      },
+      "summary": "Source-level date summaries need claim-level subject, purpose and locator before general reuse.",
+      "resolution": "proposed_not_applied"
+    },
+    {
+      "id": "review-f02",
+      "research_ref": {
+        "file": "research-model.json",
+        "pointer": "/findings/2"
+      },
+      "summary": "Nine unavailable observations carry a field defined as a read date; interpret as attempts and append a clarification in a future version.",
+      "resolution": "proposed_not_applied"
+    },
+    {
+      "id": "review-f03",
+      "research_ref": {
+        "file": "research-model.json",
+        "pointer": "/findings/4"
+      },
+      "summary": "Change category, identity recommendation and reviewer decision need distinct fields; preserve legacy vocabulary.",
+      "resolution": "proposed_not_applied"
+    }
+  ],
+  "implementation_sequence_after_approval": [
+    "Implement and test bounded retrieval/claim-time and continuity-proposal sidecars, plus append-only clarification of the nine failed-attempt date rows; no old validity changes.",
+    "Add the narrowly approved shadow template and reconcile a dated shadow-title source in a new local population snapshot.",
+    "Prepare the reviewed 2025 geographic source universe, non-additive aggregate decomposition and separate House membership-context links; no holder or automatic continuity claims."
+  ],
+  "not_resolved_by_this_review": {
+    "ministry_role_deferrals": 6,
+    "committee_secretary_deferrals": 1,
+    "applicability_proposals_pending": 2,
+    "individual_identity_cases": "none adjudicated",
+    "canonical_import": "not authorised",
+    "mcp_deployment": "not authorised"
+  },
+  "approval_scope": "An explicit decision on these five revised modelling recommendations authorises only the chosen next local design/implementation scope. It does not approve future source rows, holders, individual continuity cases, canonical changes or deployment. Generic prior approval is not copied into reviewer fields."
+}

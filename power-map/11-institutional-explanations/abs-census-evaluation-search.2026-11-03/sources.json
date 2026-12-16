@@ -1,0 +1,100 @@
+{
+  "recorded_on": "2026-11-03",
+  "retrieval_log": {
+    "path": "/tmp/maw-census-evaluation-search-20261103/retrieval-log.json",
+    "sha256": "a16b6116645202fdf8af7be8bc7feb82f338fee6861da6b6557f3f74fdc87929"
+  },
+  "sources": [
+    {
+      "id": "release",
+      "url": "https://www.abs.gov.au/media-centre/media-releases/final-phase-abs-2026-census-privacy-recommendations-released",
+      "retrieval": {
+        "id": "release",
+        "url": "https://www.abs.gov.au/media-centre/media-releases/final-phase-abs-2026-census-privacy-recommendations-released",
+        "started_at": "2026-11-03T16:46:21.475118+00:00",
+        "final_url": "https://www.abs.gov.au/media-centre/media-releases/final-phase-abs-2026-census-privacy-recommendations-released",
+        "status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "path": "/tmp/maw-census-evaluation-search-20261103/release.html",
+        "bytes": 88863,
+        "sha256": "ecb934ff6a4333b3dc1d2160d6637d467669c2d18e56368465082f5c5cd0b0e2",
+        "completed_at": "2026-11-03T16:46:22.366421+00:00"
+      },
+      "source": {
+        "path": "/tmp/maw-census-evaluation-search-20261103/release.html",
+        "sha256": "ecb934ff6a4333b3dc1d2160d6637d467669c2d18e56368465082f5c5cd0b0e2"
+      },
+      "normalized_text": {
+        "path": "/tmp/maw-census-evaluation-search-20261103/release.txt",
+        "sha256": "6b5671e7728a226183edeaf9a0d49ef2d60dcf5a0aadb3ef5c16ac46a5d08b78"
+      },
+      "publication_label": "26 September 2025, 11:30am AEST",
+      "governed_archive": false
+    },
+    {
+      "id": "test-notice",
+      "url": "https://www.abs.gov.au/about/legislation-and-policy/privacy/collection-notices/2026-census-2025-test-collection-notice",
+      "retrieval": {
+        "id": "test-notice",
+        "url": "https://www.abs.gov.au/about/legislation-and-policy/privacy/collection-notices/2026-census-2025-test-collection-notice",
+        "started_at": "2026-11-03T16:46:21.475330+00:00",
+        "final_url": "https://www.abs.gov.au/about/legislation-and-policy/privacy/collection-notices/2026-census-2025-test-collection-notice",
+        "status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "path": "/tmp/maw-census-evaluation-search-20261103/test-notice.html",
+        "bytes": 96833,
+        "sha256": "e91fc6ff8f29d7994ff5e005bc32a6a62911c39238f034d36bff83268f81f417",
+        "completed_at": "2026-11-03T16:46:22.355361+00:00"
+      },
+      "source": {
+        "path": "/tmp/maw-census-evaluation-search-20261103/test-notice.html",
+        "sha256": "e91fc6ff8f29d7994ff5e005bc32a6a62911c39238f034d36bff83268f81f417"
+      },
+      "normalized_text": {
+        "path": "/tmp/maw-census-evaluation-search-20261103/test-notice.txt",
+        "sha256": "685ccdd81bb7417a8928a665added26c2a18d1e9ea5d07743aec8c297c99a131"
+      },
+      "publication_label": "23 June 2025, 9:30am AEST; notice describes August 2025 test",
+      "governed_archive": false
+    },
+    {
+      "id": "register",
+      "url": "https://www.abs.gov.au/statistics/data-integration/data-integration-project-register",
+      "retrieval": {
+        "id": "register",
+        "url": "https://www.abs.gov.au/statistics/data-integration/data-integration-project-register",
+        "started_at": "2026-11-03T16:46:21.475441+00:00",
+        "final_url": "https://www.abs.gov.au/statistics/data-integration/data-integration-project-register",
+        "status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "path": "/tmp/maw-census-evaluation-search-20261103/register.html",
+        "bytes": 630075,
+        "sha256": "3162e7a42719c367a08ff0678a3f18fec91245147f920645fdb05b2ffa1c2ef6",
+        "completed_at": "2026-11-03T16:46:22.705253+00:00"
+      },
+      "source": {
+        "path": "/tmp/maw-census-evaluation-search-20261103/register.html",
+        "sha256": "3162e7a42719c367a08ff0678a3f18fec91245147f920645fdb05b2ffa1c2ef6"
+      },
+      "normalized_text": {
+        "path": "/tmp/maw-census-evaluation-search-20261103/register.txt",
+        "sha256": "0ac2a2a8e4e9743ab3a83ebc46f1caf39c5b32facb94892c4812a1e98775c80a"
+      },
+      "publication_label": "13 December 2021, 11:30am AEDT displayed; current page includes 2026 projects and a point-in-time caveat; current extract/row update date not established",
+      "governed_archive": false
+    }
+  ],
+  "inherited_evidence": {
+    "packet": "power-map/11-institutional-explanations/abs-census-electricity-privacy.2026-11-03",
+    "anchors": [
+      "phase3-p7",
+      "response2-p5"
+    ],
+    "meaning": "Reported point-in-time evaluation with a separate attachment; Phase 2 recommendation 6 agreed in principle. Original captures/receipt revalidated, not refetched."
+  },
+  "limits": [
+    "Current public pages, not original historical snapshots.",
+    "Index and earlier December 2025 plans reused through frozen predecessor chain, not counted as new captures.",
+    "No separate evaluation attachment, provider approval instrument or electricity-operation log located."
+  ]
+}

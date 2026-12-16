@@ -1,0 +1,140 @@
+{
+  "local_sources": [
+    {
+      "id": "AR-L1",
+      "path": "power-map/00-governance/Source_snapshot_convention.md",
+      "sha256": "7869f01a44005483163d12e80ce976a9663aa0ab0ec3c41d692c3cbe8df5ab22"
+    },
+    {
+      "id": "AR-L2",
+      "path": "power-map/00-governance/delegated-research-auto-approval.2026-11-03.json",
+      "sha256": "8cbddf319b47788b9d2c8956fea2ee32a94a5c8a817fbb6c7aa15ed542972ec4"
+    },
+    {
+      "id": "AR-L3",
+      "path": "power-map/02-sources/Source_inventory.md",
+      "sha256": "bca2ac8579cb61be1307bad3f89ec81abed05c8c568ee7e8ff7720c59d55aa97"
+    },
+    {
+      "id": "AR-L4",
+      "path": "power-map/02-sources/source-inventory.v0.1.0.json",
+      "sha256": "3129ccc4ea4e74edc7bf2d433d25b035d0e672555c2a15ca00364dae5265cdd1"
+    },
+    {
+      "id": "AR-L5",
+      "path": "power-map/system/src/power_map/snapshot.py",
+      "sha256": "71f618fe4f78afb8ec311243b04c8a7eff70bd4aed453379abaa659efea76217"
+    },
+    {
+      "id": "AR-L6",
+      "path": "power-map/system/tests/test_snapshot.py",
+      "sha256": "563d01870962528586d88e554f980bc97e67b1abf41211f63be8ba09c0e8aadc"
+    },
+    {
+      "id": "AR-L7",
+      "path": "power-map/01-ontology/schemas/evidence.schema.v0.1.0.json",
+      "sha256": "f9dc118fcbb32d6e3ce98f9852f5573facb576c73c38ee18edcf2126422214b3"
+    },
+    {
+      "id": "AR-L8",
+      "path": "power-map/13-government-positions/act-court-registry.2026-11-03/sources.json",
+      "sha256": "55705ae470efb423c612ece5024a0027492bb79ac32c06e73874d3bd1a2b8e5e"
+    },
+    {
+      "id": "AR-L9",
+      "path": "power-map/13-government-positions/act-court-registry.2026-11-03/review-followup/visual-review.json",
+      "sha256": "8601fcb6e5c6c6a1c6965b69c53797e5d320934e8bf1d79ce546ad28cc73ab1f"
+    },
+    {
+      "id": "AR-L10",
+      "path": "power-map/13-government-positions/act-appointment-rules.2026-11-03/sources.json",
+      "sha256": "feb831dfcb6f9e7d38bf55910d8a3cab937ccde2385b02f125b80c2f5ab5d256"
+    }
+  ],
+  "policy_sources": [
+    {
+      "id": "AR-W1",
+      "url": "https://www.legislation.act.gov.au/",
+      "locator": "footer copyright notice",
+      "observation": "Inspected register footer reserves rights; it supplies no positive archival permission.",
+      "limits": "Not proof that no permission exists elsewhere.",
+      "observed_on": "2026-11-03",
+      "acquisition": "public_web_text_reader",
+      "archive_status": "reference_only",
+      "snapshot": null,
+      "sha256": null
+    },
+    {
+      "id": "AR-W2",
+      "url": "https://www.act.gov.au/copyright",
+      "locator": "Copyright, Attribution, Content not licensed, Third-party copyright",
+      "observation": "Main government site describes CC BY 4.0 with exceptions and directs readers to linked sites for their terms.",
+      "limits": "Applicability to the Legislation Register was not established; no licence imported across domains.",
+      "observed_on": "2026-11-03",
+      "acquisition": "public_web_text_reader",
+      "archive_status": "reference_only",
+      "snapshot": null,
+      "sha256": null
+    },
+    {
+      "id": "AR-W3",
+      "url": "https://www.act.gov.au/woiajhse23/copyright",
+      "locator": "Copyright body paragraphs",
+      "observation": "Alternate page allows specified attributed unaltered uses of www.act.gov.au material and distinguishes linked-site rights.",
+      "limits": "Not treated as a historical effective-date policy or authority for legislation.act.gov.au.",
+      "observed_on": "2026-11-03",
+      "acquisition": "public_web_text_reader",
+      "archive_status": "reference_only",
+      "snapshot": null,
+      "sha256": null
+    },
+    {
+      "id": "AR-W4",
+      "url": "https://www.courts.act.gov.au/corporate/copyright",
+      "locator": "Copyright paragraphs under Australian Capital Territory heading",
+      "observation": "Permits unaltered copying for personal or internal non-commercial use, with broader uses requiring permission.",
+      "limits": "Conditional policy evidence for the Courts page only; no capture or dissemination authorized by this assessment.",
+      "observed_on": "2026-11-03",
+      "acquisition": "public_web_text_reader",
+      "archive_status": "reference_only",
+      "snapshot": null,
+      "sha256": null
+    },
+    {
+      "id": "AR-W5",
+      "url": "https://www.courts.act.gov.au/corporate/disclaimer",
+      "locator": "Disclaimer body",
+      "observation": "Court descriptions are general information, with source-use accuracy and third-party cautions.",
+      "limits": "Not a separate archival licence.",
+      "observed_on": "2026-11-03",
+      "acquisition": "public_web_text_reader",
+      "archive_status": "reference_only",
+      "snapshot": null,
+      "sha256": null
+    },
+    {
+      "id": "AR-W6",
+      "url": "https://www.courts.act.gov.au/magistrates/about-the-courts/coroners-court",
+      "locator": "footer Copyright and Disclaimer links",
+      "observation": "The reviewed Courts page directly links to AR-W4 and AR-W5.",
+      "limits": "Reopened for policy-route assessment; not a new exercise or holder investigation.",
+      "observed_on": "2026-11-03",
+      "acquisition": "public_web_text_reader",
+      "archive_status": "reference_only",
+      "snapshot": null,
+      "sha256": null
+    }
+  ],
+  "rights_conclusion": "Register applicability unresolved; Courts copying policy conditional. Public availability alone is not a source-specific policy record. No rights advice or statutory exception determination is made.",
+  "search_scope": [
+    "Register homepage/footer and focused official-domain copyright/reproduction queries",
+    "Main and alternate ACT Government copyright pages",
+    "Copyright and disclaimer links from already reviewed Courts page",
+    "Text keyword scan of seven existing PDFs; not full visual rights review"
+  ],
+  "not_used_as_clearance": [
+    "Other jurisdictions’ legislation copyright records",
+    "Search snippets or third-party summaries",
+    "Unrelated PDFs carrying document-specific licences"
+  ]
+}

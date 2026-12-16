@@ -1,0 +1,17 @@
+# NRFC and RME: equity, ownership stages and governance roles
+
+This distinct agenda§3 study, with§7/§11/§25/§26.3 cross-references, examines a capital mechanism contrasting with the NAIF loan case. Its primary records are [announcement](https://www.nrf.gov.au/news-and-media-releases/national-reconstruction-fund-corporation-announces-first-investments); [department](https://www.industry.gov.au/news/national-reconstruction-fund-corporation-invests-40-million-manufacturing); [company](https://www.rmeglobal.com/resources/rme-welcomes-novo-tellus/); [investment](https://www.nrf.gov.au/our-investments/russell-mineral-equipment). Nine qualified [findings](findings.json) and [decisions](decisions.json) are accepted by the assistant under mode2, without individual user or independent review.
+
+The Department expressly describes a $40 million equity investment. NRFC separately describes a $100 million commitment through RCF Innovation strategy, including other eligible companies. These are different quantities: neither establishes a grant, total RME transaction price, $60 million private matching finance, a 40% shareholding or cash settlement.
+
+RME's 21 July 2026 release reports a transitional agreement dated 16 November 2024 and completion on 15 May 2025, when RCF became its majority shareholder. The Department identifies a Minister announcement on 19 November 2024. Agreement, announcement, reported completion and the later final milestone are retained as distinct attributed stages. Original signed terms, register entries and cash receipts remain uninspected.
+
+RME reports Novo Tellus joining as an investor and distinguishes its directors from an unnamed continuing NRFC board observer. Observer status does not establish voting, veto or appointment rights, government control or the observer's identity. Exact ownership percentages and current ultimate control remain unresolved. Australian manufacturing aims, earlier ownership language and the later international investor account are not silently reconciled through nationality assumptions.
+
+Expansion, safety, productivity and employment claims remain attributed. The existing 450-employee population is not 450 jobs created by NRFC. No independently measured outcomes, returns or causal additionality were established.
+
+[Sources](sources.json), [eight anchors](anchors.json), [search log](search-log.json) and [process](process.json) record three queries in two calls and five preflighted operations across four readable targets. The first filtered query returned no results, rather than a source failure or domain denial. No source failed, no stop was added and no source bytes, archive, investment-image inspection, visual review, private instrument or external action occurred.
+
+[Verification](verification.json) checks 3,268 scoped protected files, reproduces the safe predecessor receipt and checks all 730 revision-105 links without excluded RSL artifact/validator access. All 11 holds, seven NSW gates, 81 stops, two aliases, the ABCB restriction and inherited gaps remain. Canonical, catalogue, schema, queue and hold records are unchanged. Scoped integrity is not whole-workspace or live-database assurance.
+
+[Next step](next-step.json): integrate and stop. Later independent historical NRFC Act/Mandate verification could address legal authority without establishing transaction compliance or exercise. No crucial user decision, major project blocker or pending action.

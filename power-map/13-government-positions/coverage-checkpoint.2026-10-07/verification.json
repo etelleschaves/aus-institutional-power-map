@@ -1,0 +1,308 @@
+{
+  "verified_on": "2026-10-07",
+  "status": "passed",
+  "scope": "Whole-spine local coverage checkpoint through population batch 15; not new external source research or substantive approval",
+  "catalogue_sha256": "586eddf42d8aac35f02de8e2edd7622d2323504b816093156620ef1f013ecbb9",
+  "fresh_checks": {
+    "latest_population_validator": {
+      "exit_code": 0,
+      "result": {
+        "ok": true,
+        "errors": [],
+        "summary": {
+          "families": 20,
+          "role_templates": 214,
+          "identifiable_positions": 447,
+          "position_pools": 57,
+          "institutional_contexts": 265,
+          "sources_by_access": {
+            "html_read": 501,
+            "discovery_only": 16,
+            "unavailable": 102,
+            "pdf_read": 3
+          },
+          "coverage_by_state": {
+            "sampled": 100,
+            "not_surveyed": 372,
+            "route_only": 8
+          },
+          "seed_records_by_jurisdiction": {
+            "AU": 174,
+            "NSW": 34,
+            "VIC": 32,
+            "QLD": 37,
+            "WA": 36,
+            "SA": 38,
+            "TAS": 33,
+            "ACT": 25,
+            "NT": 23,
+            "NSW-ALBURY": 5,
+            "NSW-SYDNEY": 3,
+            "NSW-NEWCASTLE": 3,
+            "VIC-MELBOURNE": 3,
+            "VIC-GEELONG": 3,
+            "QLD-BRISBANE": 3,
+            "QLD-TOOWOOMBA": 3,
+            "WA-PERTH": 3,
+            "WA-GERALDTON": 3,
+            "SA-ADELAIDE": 3,
+            "SA-MOUNT-GAMBIER": 3,
+            "TAS-HOBART": 3,
+            "TAS-LAUNCESTON": 3,
+            "NT-DARWIN": 3,
+            "NT-ALICE-SPRINGS": 3,
+            "NSW-BOURKE": 3,
+            "VIC-BULOKE": 2,
+            "QLD-AURUKUN": 3,
+            "TAS-CENTRAL-HIGHLANDS": 3,
+            "WA-HALLS-CREEK": 3,
+            "SA-COOBER-PEDY": 3,
+            "NT-TIWI": 4,
+            "NT-CENTRAL-DESERT": 4
+          },
+          "national_completeness": "unknown; no denominator",
+          "new_positions": 6,
+          "new_templates": 1,
+          "new_contexts": 1,
+          "reused_contexts": 4,
+          "role_observations": 6,
+          "all_ten_historical_indexes_unchanged": true,
+          "actual_parent14_and_inherited_pdf_receipts_validated": true,
+          "coverage_status_and_next_action_unchanged": true,
+          "approval": "unreviewed; internal validation is not human approval"
+        }
+      }
+    },
+    "coverage_tests": {
+      "test_count": 24,
+      "exit_code": 0,
+      "output": "test_commonwealth_is_only_one_source_universe (test_audit_coverage.CoverageAuditTests.test_commonwealth_is_only_one_source_universe) ... ok\ntest_completeness_assertion_rejected (test_audit_coverage.CoverageAuditTests.test_completeness_assertion_rejected) ... ok\ntest_context_jurisdiction_mismatch_rejected (test_audit_coverage.CoverageAuditTests.test_context_jurisdiction_mismatch_rejected) ... ok\ntest_duplicate_matrix_cell_rejected (test_audit_coverage.CoverageAuditTests.test_duplicate_matrix_cell_rejected) ... ok\ntest_duplicate_record_rejected (test_audit_coverage.CoverageAuditTests.test_duplicate_record_rejected) ... ok\ntest_every_template_once (test_audit_coverage.CoverageAuditTests.test_every_template_once) ... ok\ntest_family_and_domain_sums (test_audit_coverage.CoverageAuditTests.test_family_and_domain_sums) ... ok\ntest_history_is_frozen_without_directory_discovery (test_audit_coverage.CoverageAuditTests.test_history_is_frozen_without_directory_discovery) ... ok\ntest_history_telescopes (test_audit_coverage.CoverageAuditTests.test_history_telescopes) ... ok\ntest_incorrect_membership_rejected (test_audit_coverage.CoverageAuditTests.test_incorrect_membership_rejected) ... ok\ntest_incorrect_status_rejected (test_audit_coverage.CoverageAuditTests.test_incorrect_status_rejected) ... ok\ntest_matrix_and_applicability_groups (test_audit_coverage.CoverageAuditTests.test_matrix_and_applicability_groups) ... ok\ntest_missing_matrix_cell_rejected (test_audit_coverage.CoverageAuditTests.test_missing_matrix_cell_rejected) ... ok\ntest_missing_source_rejected (test_audit_coverage.CoverageAuditTests.test_missing_source_rejected) ... ok\ntest_missing_template_rejected (test_audit_coverage.CoverageAuditTests.test_missing_template_rejected) ... ok\ntest_multiple_tags_are_not_people (test_audit_coverage.CoverageAuditTests.test_multiple_tags_are_not_people) ... ok\ntest_no_currentness_or_capacity_claim (test_audit_coverage.CoverageAuditTests.test_no_currentness_or_capacity_claim) ... ok\ntest_no_evidence_rejected (test_audit_coverage.CoverageAuditTests.test_no_evidence_rejected) ... ok\ntest_saved_json_reproducible (test_audit_coverage.CoverageAuditTests.test_saved_json_reproducible) ... ok\ntest_saved_markdown_reproducible (test_audit_coverage.CoverageAuditTests.test_saved_markdown_reproducible) ... ok\ntest_six_empty_families (test_audit_coverage.CoverageAuditTests.test_six_empty_families) ... ok\ntest_snapshot_totals (test_audit_coverage.CoverageAuditTests.test_snapshot_totals) ... ok\ntest_source_observations_are_not_unique_urls (test_audit_coverage.CoverageAuditTests.test_source_observations_are_not_unique_urls) ... ok\ntest_unread_evidence_rejected (test_audit_coverage.CoverageAuditTests.test_unread_evidence_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 0.168s\n\nOK\n"
+    },
+    "saved_metrics_and_tables_recomputed": {
+      "ok": true,
+      "descriptions": 504,
+      "templates": 214,
+      "cells": 480
+    },
+    "independent_metrics": {
+      "all_20_families": true,
+      "all_41_jurisdiction_nodes": true,
+      "all_12_domains": true,
+      "all_214_templates_and_position_memberships": true,
+      "all_15_snapshot_counts": true,
+      "evidence_metrics": true
+    },
+    "deferred_provenance": {
+      "source_file_hashes_checked": 38,
+      "provenance_occurrences_checked": 267,
+      "unique_pointers_checked": 241,
+      "exact_original_object_copy_comparisons": 248,
+      "explicit_reason_gap_comparisons": 19,
+      "selection_row_references_checked": 244,
+      "seed_key_position_mappings_checked": 210,
+      "historical_institution_objects": 210,
+      "preserved_gap_statements": 554,
+      "early_gap_objects": 10,
+      "parent_label_observations": 21,
+      "unresolved_nested_sa_observations": 6,
+      "heterogeneous_explicit_deferral_objects": 19,
+      "heterogeneous_deferrals_are_not_missing_office_count": true,
+      "all_ok": true
+    },
+    "local_links": {
+      "markdown_documents_checked": 4,
+      "local_links_checked": 105,
+      "all_resolved": true
+    }
+  },
+  "preservation": {
+    "snapshot_checks": [
+      {
+        "snapshot": "spine.v0.1.0",
+        "recorded_files_checked": 9,
+        "all_ok": true,
+        "verification_sha256": "ab707e58a8f5876e9d0b8689cba0b203fae9a772f93656006e7e60edee0cfcba"
+      },
+      {
+        "snapshot": "population-batch-02.2026-10-05",
+        "recorded_files_checked": 14,
+        "all_ok": true,
+        "verification_sha256": "17d73c38645c9f462fbc4dce77aa5899fc3d3f67ba13f312289abe14f11a9b35"
+      },
+      {
+        "snapshot": "population-batch-03.2026-10-05",
+        "recorded_files_checked": 12,
+        "all_ok": true,
+        "verification_sha256": "904a1560b5b813dd25753b18815289bceb159ab227c9765da4365b758eb09e25"
+      },
+      {
+        "snapshot": "population-batch-04.2026-10-05",
+        "recorded_files_checked": 12,
+        "all_ok": true,
+        "verification_sha256": "3f0aca76862ffe70029919815ce3058c883d6af6bd8004832934d5a7557897db"
+      },
+      {
+        "snapshot": "population-batch-05.2026-10-05",
+        "recorded_files_checked": 13,
+        "all_ok": true,
+        "verification_sha256": "4f50c0d7714a060d3f719204c6055d025ac5936516ede05f649b4aaa4a049699"
+      },
+      {
+        "snapshot": "population-batch-06.2026-10-05",
+        "recorded_files_checked": 14,
+        "all_ok": true,
+        "verification_sha256": "e7230b73d8bc6e649191c541951bbbd6d0e2568d67cbc62825b19e0dcac19607"
+      },
+      {
+        "snapshot": "population-batch-07.2026-10-05",
+        "recorded_files_checked": 15,
+        "all_ok": true,
+        "verification_sha256": "533f5ff1280ce94363971ae9449e6c327e95cf5a395233c4f8670c25909e5204"
+      },
+      {
+        "snapshot": "population-batch-08.2026-10-05",
+        "recorded_files_checked": 17,
+        "all_ok": true,
+        "verification_sha256": "6bac3d9c2e4a763dfa431e0354e01d29c2281629e5ef8830161b02f1cf9668e4"
+      },
+      {
+        "snapshot": "population-batch-09.2026-10-05",
+        "recorded_files_checked": 17,
+        "all_ok": true,
+        "verification_sha256": "811946c9ff2feb351e78688c5b0df15777ab248072cf7826b2d7c80579acc1a6"
+      },
+      {
+        "snapshot": "population-batch-10.2026-10-05",
+        "recorded_files_checked": 18,
+        "all_ok": true,
+        "verification_sha256": "a95966856d2eae30c8c9d3e0d9fdda4949452af74a897dc4741d87e2d2bbde95"
+      },
+      {
+        "snapshot": "population-batch-11.2026-10-07",
+        "recorded_files_checked": 19,
+        "all_ok": true,
+        "verification_sha256": "6ccfd9b6708b9327703b015116936d496fb512ad3e114c8d587434c4d9027582"
+      },
+      {
+        "snapshot": "population-batch-12.2026-10-07",
+        "recorded_files_checked": 20,
+        "all_ok": true,
+        "verification_sha256": "020c77b0c749edc4631acee1c758fde046a1cd1845f7150adabc86a3ca0a5c6e"
+      },
+      {
+        "snapshot": "population-batch-13.2026-10-07",
+        "recorded_files_checked": 21,
+        "all_ok": true,
+        "verification_sha256": "b36b11108284c2dd9ccd82ae0af8256271537090954790a75377a84657978a42"
+      },
+      {
+        "snapshot": "population-batch-14.2026-10-07",
+        "recorded_files_checked": 21,
+        "all_ok": true,
+        "verification_sha256": "2984f929cf8295b4c7d13411b5848b61f2ed5403661c325c3bef88f0ccb45b4f"
+      },
+      {
+        "snapshot": "population-batch-15.2026-10-07",
+        "recorded_files_checked": 22,
+        "all_ok": true,
+        "verification_sha256": "b3995af8c34ce0fa100640327c4db6f9adcbae5445201804fc491ea80226a4b2"
+      }
+    ],
+    "total_recorded_files": 244,
+    "canonical_checks": [
+      {
+        "path": "power-map/01-ontology/Canonical_glossary.md",
+        "sha256": "8f827df26b83020df411318917c97902b4bfb811b88acacd47f1f6d4e1f98b28",
+        "matches": true
+      },
+      {
+        "path": "power-map/01-ontology/controlled-vocabulary.v0.2.0.json",
+        "sha256": "ec2107d851e85522b445de36adb96faece667d6d219c3b63107400cbf6ccd609",
+        "matches": true
+      },
+      {
+        "path": "power-map/01-ontology/schemas/entity.schema.v0.2.0.json",
+        "sha256": "7f652a06d56954347f4fb7e051acc0101d79f6fa5a6c73ac2404f0a519758e79",
+        "matches": true
+      },
+      {
+        "path": "power-map/01-ontology/schemas/relationship.schema.v0.2.0.json",
+        "sha256": "ed60212e8fe41980cf4a58bb7ddb11c00e0d37502f01a0a319d8c1e0cc4f57ec",
+        "matches": true
+      },
+      {
+        "path": "power-map/01-ontology/releases/ontology-release.v0.3.0.json",
+        "sha256": "18c5b4364d2516e27fc694655b7d6a314cece64f02be0f56aae48fa9ab2d3d8e",
+        "matches": true
+      }
+    ],
+    "failures": [],
+    "ok": true
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/Coverage_tables.md",
+      "sha256": "a254968282e172281c995a18ab773ba4b2d1907be07739205fd67df1fe62f39c",
+      "bytes": 26618
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/Deferred_research.md",
+      "sha256": "738284ce51d411677180f1199fe5e16c1a170aa801c75c0ed8f485933713c296",
+      "bytes": 22618
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/README.md",
+      "sha256": "5126104c21c62a75c7888ce35043df5dd66ca18a62663ad8cb17117705e14e50",
+      "bytes": 25116
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/audit_coverage.py",
+      "sha256": "418b60920d06f9733467aae0889d646a8b512c73d791980038ccb0c2dc693398",
+      "bytes": 18057
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/coverage-audit.json",
+      "sha256": "910450769f2f7f95fc4619c8ebf7e4ad939f0b6a8fd9cb3fa0c545d1f1826268",
+      "bytes": 149268
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/deferred-audit.json",
+      "sha256": "6fb5ba4cc19fb4d43d83afc9f25c3241132e09d294a560df87e606d81c28b55f",
+      "bytes": 421421
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/independent-metrics.json",
+      "sha256": "60da5c40604eee6a8eda0349a9ea99e6f5dd258ff3ef1136d1620821d8369cdd",
+      "bytes": 95807
+    },
+    {
+      "path": "power-map/13-government-positions/coverage-checkpoint.2026-10-07/test_audit_coverage.py",
+      "sha256": "4ee9c994ddbb51655083188496694d57f7d49722c0baf8048f495bfef94e71c9",
+      "bytes": 6328
+    },
+    {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "47faa4c9575398b6d0fadce97b7d996d6ce5956b02e52a0f5ac7b5f426e43814",
+      "bytes": 7584
+    }
+  ],
+  "authorisation_boundaries": {
+    "positions_added": 0,
+    "snapshots_modified": 0,
+    "canonical_files_modified": 0,
+    "holders_collected": false,
+    "live_sources_rechecked": false,
+    "outreach_performed": false,
+    "database_import_performed": false,
+    "mcp_deployed": false,
+    "substantive_review_status": "unreviewed; assistant checks are not P or coworker approval",
+    "existing_document_modified": "power-map/13-government-positions/README.md"
+  },
+  "limits": [
+    "No national completeness denominator or percentage.",
+    "No current establishment, vacancy, capacity, tenure, legal continuity or authority certification.",
+    "Historical full test suite was not rerun in this audit; the latest validator and 24 new coverage tests were run fresh.",
+    "Markdown content and local links inspected; rendered layout not visually verified.",
+    "Hashes exclude this receipt and Python bytecode caches."
+  ]
+}

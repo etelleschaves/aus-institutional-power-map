@@ -1,0 +1,855 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "House membership and geography bounded sidecar v0.1.0",
+  "description": "Snapshot-scoped strict contract. Metadata is frozen for this approved historical pilot; extensions require a new version. Validates source geography separately from derived membership descriptions, with no catalogue import or currentness inference.",
+  "$ref": "#/$defs/document",
+  "$defs": {
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "observed_on",
+        "status",
+        "approval_ref",
+        "catalogue_baseline",
+        "scope",
+        "source_universe",
+        "election_context",
+        "derivation_rule",
+        "contexts",
+        "membership_descriptions",
+        "decomposition_mapping",
+        "reconciliation"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "0.1.0"
+        },
+        "observed_on": {
+          "const": "2026-10-07"
+        },
+        "status": {
+          "const": "bounded_local_pilot_not_canonical"
+        },
+        "approval_ref": {
+          "const": {
+            "path": "../identity-implementation.2026-10-07/approval.json",
+            "pointer": "/decisions/2",
+            "proposal_id": "b16-ip-03",
+            "scope": "model_and_bounded_local_implementation"
+          }
+        },
+        "catalogue_baseline": {
+          "const": {
+            "path": "../population-batch-16.2026-10-07/catalog.json",
+            "sha256": "5a4b9e996cff9f5833af049c5c96df26604d870b4c4add55b46ec41fb3bd37cd",
+            "aggregate_id": "gpo-0005",
+            "chamber_context_id": "gpb-0004",
+            "preserved_unchanged": true
+          }
+        },
+        "scope": {
+          "const": {
+            "catalogue_positions_added": 0,
+            "institutional_bodies_added": 0,
+            "holders_included": false,
+            "current_capacity_claimed": false,
+            "continuity_decisions_applied": 0,
+            "canonical_import_authorized": false,
+            "mcp_deployed": false,
+            "outreach": "prohibited"
+          }
+        },
+        "source_universe": {
+          "const": {
+            "id": "edu-99a57d6b-1dec-4b7e-aa19-96ebb1e129c5",
+            "source_unit": "electoral_division_context",
+            "primary_source_id": "b17-house-s01",
+            "cross_check_source_id": "b17-house-s02",
+            "source_edition_label": "Certified-list statistics for the 2025 federal election",
+            "election_scope_ref": "ele-0c5c57c5-522c-4f9d-afc5-f098b0813c38",
+            "page_updated_on": "2025-04-10",
+            "retrieved_on": "2026-10-07",
+            "publication_date": null,
+            "external_edition_identifier": null,
+            "boundary_version_id": null,
+            "unverified_fields_reason": "No immutable source-edition identifier, separate publication date, legal boundary dataset or boundary determination was inspected.",
+            "extraction_columns": [
+              "State",
+              "Division"
+            ],
+            "row_count": 150,
+            "counts_by_reporting_group": {
+              "NSW": 46,
+              "VIC": 38,
+              "QLD": 30,
+              "WA": 16,
+              "SA": 10,
+              "TAS": 5,
+              "ACT": 3,
+              "NT": 2
+            },
+            "coverage_denominator_promoted": false,
+            "current_boundary_edition_claimed": false
+          }
+        },
+        "election_context": {
+          "const": {
+            "id": "ele-0c5c57c5-522c-4f9d-afc5-f098b0813c38",
+            "event_label": "2025 federal election",
+            "event_kind": "federal_general_election",
+            "source_ids": [
+              "b17-house-s01",
+              "b17-house-s02"
+            ],
+            "event_date": null,
+            "parliament_scope_ref": null,
+            "limits": "A historical election label is not a tenure start, a numbered Parliament, a boundary edition or a permanent membership identity."
+          }
+        },
+        "derivation_rule": {
+          "const": {
+            "id": "der-392896e2-e839-473c-a881-0e65731a0c61",
+            "input_unit": "electoral_division_context",
+            "output_unit": "office_or_membership_classes",
+            "output_record_kind": "derived_membership_description",
+            "model_status": "approved_by_user",
+            "row_review_status": "unreviewed",
+            "method": "For each reconciled 2025 State/Division source row, form a provisional House membership description using the exact primary division label after the analyst prefix Member for. Link to the existing House context and the historical election context. This does not assert that the generated wording is an exact published title.",
+            "source_ids": [
+              "b17-house-s03"
+            ],
+            "locator": "AEC Glossary: Division; House of Representatives",
+            "foundation_universe_kinds_unchanged": [
+              "principal_institutions",
+              "internal_units_or_sites",
+              "office_or_membership_classes",
+              "publicly_enumerated_positions"
+            ],
+            "foundation_ledger_promoted": false,
+            "identity_rule": "One description per row in this bounded pilot, not a new office per election or a permanent seat identity. Cross-election or redistribution identity remains unresolved until an individual review.",
+            "not_extended_to": [
+              "Senate membership",
+              "multi-member districts",
+              "local wards"
+            ],
+            "territory_limit": "Reporting groups are not containment claims. No Norfolk Island, Jervis Bay Territory or other external-territory attachment is inferred."
+          }
+        },
+        "contexts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/context"
+          },
+          "minItems": 150,
+          "maxItems": 150
+        },
+        "membership_descriptions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/membership"
+          },
+          "minItems": 150,
+          "maxItems": 150
+        },
+        "decomposition_mapping": {
+          "const": {
+            "id": "dec-380188f6-fd34-41ff-8378-a71178fc5d5a",
+            "aggregate_id": "gpo-0005",
+            "aggregate_source_path": "../population-batch-16.2026-10-07/catalog.json",
+            "aggregate_source_sha256": "5a4b9e996cff9f5833af049c5c96df26604d870b4c4add55b46ec41fb3bd37cd",
+            "relation": "historical_descriptive_decomposition",
+            "component_record_kind": "derived_membership_description",
+            "component_ids": [
+              "hmd-8bc5121f-b729-4507-88a1-7e4d2495ca90",
+              "hmd-73ed50f2-fa53-43ad-b6f7-4591c5c640e9",
+              "hmd-0fc60541-2fa9-421a-aa63-080a1d8aec46",
+              "hmd-a093f895-13c4-4e7a-8771-31ba8973c8af",
+              "hmd-5e914107-17cb-4bec-b2d7-8f9e4a33abef",
+              "hmd-7f7ace51-3640-4415-a0a6-0f311dc324f2",
+              "hmd-ab688373-9511-459c-930a-93861a3766e3",
+              "hmd-dd2b72d1-3447-4b1e-bfe6-3fe8a9f22195",
+              "hmd-9b007a6a-b76e-4cad-aaa1-0eff3a61e873",
+              "hmd-3b22eafa-8f7e-4e63-9344-4c326bc2ae71",
+              "hmd-f2e50131-b814-476a-b81d-09acbd82ff9b",
+              "hmd-31157244-dd2e-44ff-ba57-2e72318a2ffc",
+              "hmd-1870ebc5-e3b6-4aff-ae3e-cae92ace1fd0",
+              "hmd-e59df01f-ddc6-41ec-98ec-8fee12339db9",
+              "hmd-14b7f0c1-4345-4b65-88a3-b3016843d6cf",
+              "hmd-36cac5ef-0b2a-4112-8682-859ba880b7cf",
+              "hmd-dabc5660-1703-4238-9018-3aa53bce4cdd",
+              "hmd-ae1d325f-ce50-4e69-bf46-b4a78fa571d4",
+              "hmd-5ca23364-e5ac-4c10-ae3b-29c7867d37d7",
+              "hmd-146f5d62-d0f3-4626-b6ad-4e7919cfd247",
+              "hmd-540d325b-c843-4ef7-aeed-ecabc3373bce",
+              "hmd-4529e320-25f7-431b-9ea7-24283ec3cc77",
+              "hmd-e811599e-16fa-4025-81df-2fdc70939055",
+              "hmd-3120660a-4da1-42ca-a1ca-0e3adb801025",
+              "hmd-27cb3b21-0ecd-45ef-b293-ad2a519bf50f",
+              "hmd-97195e83-17aa-4dad-b723-9d811ea0bebe",
+              "hmd-07b4daa8-370d-4d41-98ec-8a709e0cd81a",
+              "hmd-99556f77-60af-492c-a428-b7e1eb06908b",
+              "hmd-2415efb2-71a2-45cd-86bf-40dffd810c20",
+              "hmd-8845365e-96eb-4766-8037-d7d063a366a7",
+              "hmd-9a32e1a6-caae-4f97-97e5-3a993464c929",
+              "hmd-a68c1d06-9b4d-47af-a7ed-faa3a596269b",
+              "hmd-d226d3e6-ea4e-4124-9adb-8935ff6e2b8d",
+              "hmd-78ec28bf-b23c-4351-82e2-99b1468de236",
+              "hmd-023ab8c6-56c9-48dc-a82a-4d5467ba9d74",
+              "hmd-cf3a264c-448d-418d-9f77-f22c424cc5dd",
+              "hmd-c89b4530-5120-43d6-8832-f76794418b3f",
+              "hmd-8df1db57-f6d8-4a5d-94c9-dfb5800fbe51",
+              "hmd-c09bf1a5-ea16-46b5-bb1f-bc09f304c06e",
+              "hmd-7600ec7b-6746-4d99-99a3-db46573e6e4e",
+              "hmd-4ff37811-0af4-4be4-b3b0-b5d3f97620bb",
+              "hmd-2f37c79b-f69d-4771-bbc5-49549370ae01",
+              "hmd-b529048b-9840-43a7-b8e4-b9ce93afecf8",
+              "hmd-98aa046f-ebbd-4f5d-bad5-4a7bbcdf07fd",
+              "hmd-c08492b8-c6b5-4d70-a500-1c4f7d0f0ccb",
+              "hmd-a88c173a-b408-4a2f-a6ff-16cff568d937",
+              "hmd-212b0dba-6516-4018-8672-de1b7251cb68",
+              "hmd-04ebc6cd-7d0e-4f2d-abc9-228a4bd586c2",
+              "hmd-d4a14f42-cc1b-4ac9-9620-2959634c56ff",
+              "hmd-75ffbe53-4973-449d-a5d0-bf4157e37db9",
+              "hmd-b0928388-6951-498c-b86f-ec3b959ca061",
+              "hmd-9403d387-7fd0-4129-ae0b-ac3b1516c16c",
+              "hmd-74097a58-6a75-4d49-bd36-2cd55ca55713",
+              "hmd-a3d9afe5-3856-4170-849d-521cd9f3de8c",
+              "hmd-372be003-3591-4f5d-878e-919c1e2b2b46",
+              "hmd-95ae0cad-623b-45bf-b37c-2bf4e2b9a481",
+              "hmd-78802788-fac8-40c8-8356-eea1a95dcd2a",
+              "hmd-2e7b94d3-40db-4495-b7f0-6f4e5d9bf821",
+              "hmd-f7dd464d-9add-458f-8ae1-557e820133a9",
+              "hmd-2a7bbe14-8dc6-4502-8f5e-e3cd1afbc403",
+              "hmd-de451215-8f73-4975-8e69-78e2865a8837",
+              "hmd-ed1566c6-e5bb-40ca-b740-d212d668a825",
+              "hmd-1e4a965f-0e98-457c-926e-e20eb034abfa",
+              "hmd-411a4f84-ea4d-4145-9c01-4dc1bcc8c0be",
+              "hmd-50d7a662-1d80-4b99-9b34-45e01d0e91d7",
+              "hmd-ad28184f-9b1a-4928-b07b-cdbf2c2240bf",
+              "hmd-26331fdd-79e3-4bd8-aeda-0c6de879f139",
+              "hmd-3134d20e-7193-428e-bdc1-8b4de5263607",
+              "hmd-5d839af4-5e27-4be0-ab46-bb67dbb479c7",
+              "hmd-be424efb-e184-49a2-bdb9-70c8a3f58c63",
+              "hmd-8e651412-2192-473f-88ab-73a742bce4b0",
+              "hmd-04ccd52d-89c5-4d25-913f-7e4d1db9334b",
+              "hmd-a2a7b00a-ee10-474d-9674-1d0beb95dd55",
+              "hmd-52a27527-3025-4eab-b834-1c3784f9101a",
+              "hmd-669604a9-5c9a-4d8a-b181-d458861bd489",
+              "hmd-e31e6ec2-b6e6-421e-8278-d42ad8323453",
+              "hmd-09cb77d5-9b5c-4232-89c9-aaedee0f1423",
+              "hmd-3722afe8-85c8-4802-a71f-0406c32cc74e",
+              "hmd-dcc55e80-0c61-4bd0-80e9-8dc4cdfaf180",
+              "hmd-36903e09-ab63-4e98-85fb-30e3d998b77a",
+              "hmd-f654a44e-b966-4066-b7c9-6de11320d181",
+              "hmd-66af6c17-b030-47c2-a0f3-acfd413b98da",
+              "hmd-ef228adc-8725-4a93-b079-3f9e41e0debe",
+              "hmd-a4053d75-f62c-458f-9c3e-a0912e48f5ee",
+              "hmd-da62f217-5bdb-484e-87b9-cc341321c6ad",
+              "hmd-6f4a21cb-5c81-4e88-80e5-25c4af82ef78",
+              "hmd-e22db0aa-7812-462a-805f-c181b8d2d669",
+              "hmd-91692184-6a78-44e5-9255-6547a19ffed5",
+              "hmd-338e8409-535a-4263-a049-26a1579e19ba",
+              "hmd-1d1b7260-0ae4-46e5-ae3d-051595e342f6",
+              "hmd-72a9c7e7-5c59-488e-bcee-f8c0275dcf9a",
+              "hmd-3291ca48-4da3-4e4d-b509-999db2f53584",
+              "hmd-c98140e4-de0e-417e-a8a1-c940e939e4b7",
+              "hmd-f2c4106f-9c3a-4fef-b8c9-3693147d41e3",
+              "hmd-cf1823d4-3774-47ca-bab6-dc1dfe4c26d9",
+              "hmd-2b899b19-f9b2-44a1-8b60-fc4938d1b367",
+              "hmd-a30702bf-379f-4806-863d-fcf3eed70329",
+              "hmd-5d5d61c6-d3f0-4256-9fde-84b04867783f",
+              "hmd-563b7abe-fcb3-40ca-bbd2-d12938eb6070",
+              "hmd-92acd3e1-a59e-44b7-b87e-630df069d2ea",
+              "hmd-0dc5da0d-d8b4-4e1c-af22-ff09b5a132c2",
+              "hmd-b817e2c1-2320-410d-ade8-7418e0be07a8",
+              "hmd-8c7adddd-bd74-4465-8454-86c867f503cd",
+              "hmd-b800d303-ffb7-4f23-af84-22e0cbddcef8",
+              "hmd-98e5ad8d-6856-443c-9b34-b1d7a4e1470b",
+              "hmd-c7bab689-ae1c-4f1a-a796-66222fb158b6",
+              "hmd-005cbc5e-583d-4d9f-9de4-663b48370e4a",
+              "hmd-0606a67c-810f-442b-8a67-1ddad8c36458",
+              "hmd-015bb9bc-4c53-421e-9009-74878ce91c25",
+              "hmd-18a8637f-41b9-459e-be2e-a6e8510e7813",
+              "hmd-26979136-74f2-4f17-b0d1-6d94bff66b7a",
+              "hmd-0039c346-bd24-418a-b969-487291e1bf04",
+              "hmd-fd7ae077-8bd2-40d6-a0f3-f7c597c75163",
+              "hmd-4cc0e24f-3e9c-40de-97e7-bdc8a6f7cad7",
+              "hmd-aff11b0a-1cb0-4d73-8d0d-75bff7a7b219",
+              "hmd-73fae73a-33b4-435a-8156-f5309bc978cc",
+              "hmd-963d6bd5-c4f6-42a4-8d2d-79ca724431a1",
+              "hmd-9d32a32c-deed-45d0-a909-df619b67079b",
+              "hmd-6a49ed49-a819-4e8b-ad79-132240fc345d",
+              "hmd-6e7a87b5-6bae-4189-808a-50a3501db72d",
+              "hmd-3b991cd0-526c-476b-86b5-27575548867c",
+              "hmd-74ebc2a7-fe25-41d1-a697-e9f8c22949e9",
+              "hmd-d31d1601-3ec3-4d55-bbcb-c2ead0f278c3",
+              "hmd-e1b79703-9cc4-464b-b03f-da3278494dcb",
+              "hmd-2e725c71-5f2e-45e5-9331-38ae1d7dfe7d",
+              "hmd-8ff2838e-23fc-4b80-adb3-85a9dcd135b2",
+              "hmd-d2e1e912-dc60-4967-aa05-8d9c30aac26a",
+              "hmd-0e0ca8a1-c246-4ab0-8e41-8114452214d0",
+              "hmd-5a8157f8-b8c6-4e56-a546-aff2b8abe0e2",
+              "hmd-536f39f4-0b95-41aa-acd6-16d813f02124",
+              "hmd-8fe15e2b-43d4-477f-8926-fab0ba28c5a2",
+              "hmd-bf58bd5f-fd5c-4bd8-8b6e-6c597c821c42",
+              "hmd-79f477da-93e3-4bb4-be3c-e41cfa2e1ade",
+              "hmd-57535361-2767-48bd-a94e-5b470bb8e3b8",
+              "hmd-09718307-25c8-4c39-9061-50560eaaf89e",
+              "hmd-0d2b56c1-9778-4006-bed6-9478bae0de12",
+              "hmd-6cdafe77-0886-4a0a-bdb8-796701531504",
+              "hmd-da84235d-723f-4d82-b647-909da9bdb303",
+              "hmd-00a0d208-4c9b-4e0e-bb7b-c92f4c7c1a36",
+              "hmd-bd407ebd-4e90-42d8-98b0-ce1ba481d83f",
+              "hmd-8b600269-d038-4bf7-b337-feea0c875af4",
+              "hmd-d7506588-fccf-407a-a18d-fad88200ab37",
+              "hmd-7390d478-9aca-4d60-a085-7dd4a749a1e4",
+              "hmd-4a66d302-8181-4719-a4cb-5f9abec22973",
+              "hmd-099861c0-7693-465b-bc1c-8f52177904c8",
+              "hmd-5c99ceb4-eb6b-4d60-bf95-afda11deaf95",
+              "hmd-e11afc83-6b06-49aa-9668-1250fd0fd273",
+              "hmd-bc9206dc-74b8-4e3a-b971-6c0052ed2b7f",
+              "hmd-da724fa6-9665-482c-938a-ab826359c62f",
+              "hmd-380e2c59-e2f8-4a4a-b8b3-3c68828da3cc"
+            ],
+            "component_count": 150,
+            "additive_with_aggregate": false,
+            "aggregate_count_contribution": 0,
+            "combined_seat_count": null,
+            "limits": "The 150 historical descriptions and the preserved aggregate are two views, not 151 seats, people, occupied places or canonical offices. This mapping neither replaces gpo-0005 nor sets its capacity."
+          }
+        },
+        "reconciliation": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reconciliation"
+          },
+          "minItems": 150,
+          "maxItems": 150
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "record_kind",
+        "source_universe_id",
+        "exact_division_label",
+        "source_reporting_group",
+        "reporting_group_semantics",
+        "boundary_version_id",
+        "external_identifiers",
+        "territory_attachments",
+        "identity_status",
+        "review_status",
+        "source_evidence"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^edc-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+        },
+        "record_kind": {
+          "const": "electoral_division_context"
+        },
+        "source_universe_id": {
+          "type": "string",
+          "pattern": "^edu-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+        },
+        "exact_division_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_reporting_group": {
+          "enum": [
+            "NSW",
+            "VIC",
+            "QLD",
+            "WA",
+            "SA",
+            "TAS",
+            "ACT",
+            "NT"
+          ]
+        },
+        "reporting_group_semantics": {
+          "const": "AEC_table_group_not_jurisdiction_containment"
+        },
+        "boundary_version_id": {
+          "const": null
+        },
+        "external_identifiers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/externalIdentifier"
+          }
+        },
+        "territory_attachments": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "identity_status": {
+          "const": "provisional"
+        },
+        "review_status": {
+          "const": "unreviewed"
+        },
+        "source_evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "source_id",
+            "source_row",
+            "locator",
+            "claim_scope"
+          ],
+          "properties": {
+            "source_id": {
+              "const": "b17-house-s01"
+            },
+            "source_row": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "locator": {
+              "type": "string",
+              "minLength": 1
+            },
+            "claim_scope": {
+              "const": "historical_division_label_and_reporting_group_only"
+            }
+          }
+        }
+      }
+    },
+    "membership": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "record_kind",
+        "description",
+        "title_origin",
+        "chamber_context_id",
+        "geography_context_id",
+        "boundary_version_id",
+        "election_scope_ref",
+        "parliament_scope_ref",
+        "derivation_ref",
+        "decomposition_mapping_ref",
+        "role_type_id",
+        "catalogue_position_id",
+        "canonical_entity_id",
+        "capacity",
+        "valid_from",
+        "valid_to",
+        "current_status",
+        "vacancy_status",
+        "identity_status",
+        "review_status",
+        "reviewer"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^hmd-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+        },
+        "record_kind": {
+          "const": "derived_membership_description"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title_origin": {
+          "const": "analyst_generated_not_source_exact"
+        },
+        "chamber_context_id": {
+          "const": "gpb-0004"
+        },
+        "geography_context_id": {
+          "type": "string",
+          "pattern": "^edc-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+        },
+        "boundary_version_id": {
+          "const": null
+        },
+        "election_scope_ref": {
+          "type": "string",
+          "pattern": "^ele-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+        },
+        "parliament_scope_ref": {
+          "const": null
+        },
+        "derivation_ref": {
+          "type": "string",
+          "pattern": "^der-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+        },
+        "decomposition_mapping_ref": {
+          "type": "string",
+          "pattern": "^dec-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+        },
+        "role_type_id": {
+          "const": "house_member"
+        },
+        "catalogue_position_id": {
+          "const": null
+        },
+        "canonical_entity_id": {
+          "const": null
+        },
+        "capacity": {
+          "const": null
+        },
+        "valid_from": {
+          "const": null
+        },
+        "valid_to": {
+          "const": null
+        },
+        "current_status": {
+          "const": "not_assessed"
+        },
+        "vacancy_status": {
+          "const": "not_assessed"
+        },
+        "identity_status": {
+          "const": "provisional"
+        },
+        "review_status": {
+          "const": "unreviewed"
+        },
+        "reviewer": {
+          "const": null
+        }
+      }
+    },
+    "reconciliation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "primary_row",
+        "cross_check_row",
+        "context_id",
+        "membership_description_id",
+        "primary_exact_label",
+        "cross_check_exact_label",
+        "reporting_group",
+        "comparison",
+        "outcome",
+        "disposition",
+        "continuity_inferred"
+      ],
+      "properties": {
+        "primary_row": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "cross_check_row": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "context_id": {
+          "type": "string",
+          "pattern": "^edc-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+        },
+        "membership_description_id": {
+          "type": "string",
+          "pattern": "^hmd-[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+        },
+        "primary_exact_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cross_check_exact_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reporting_group": {
+          "enum": [
+            "NSW",
+            "VIC",
+            "QLD",
+            "WA",
+            "SA",
+            "TAS",
+            "ACT",
+            "NT"
+          ]
+        },
+        "comparison": {
+          "const": "casefold_label_and_exact_reporting_group_only"
+        },
+        "outcome": {
+          "const": "matched_label_pair"
+        },
+        "disposition": {
+          "const": "add_sidecar_only"
+        },
+        "continuity_inferred": {
+          "const": false
+        }
+      }
+    },
+    "externalIdentifier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "namespace",
+        "scheme",
+        "value",
+        "source_edition",
+        "source_id",
+        "locator"
+      ],
+      "properties": {
+        "namespace": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scheme": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_edition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "sourceRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "row",
+        "reporting_group",
+        "division_label",
+        "locator"
+      ],
+      "properties": {
+        "row": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "reporting_group": {
+          "enum": [
+            "NSW",
+            "VIC",
+            "QLD",
+            "WA",
+            "SA",
+            "TAS",
+            "ACT",
+            "NT"
+          ]
+        },
+        "division_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "research": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "version",
+        "observed_on",
+        "scope",
+        "sources",
+        "extraction",
+        "findings"
+      ],
+      "properties": {
+        "version": {
+          "const": "0.1.0"
+        },
+        "observed_on": {
+          "const": "2026-10-07"
+        },
+        "scope": {
+          "const": "Historical 2025 House division-label universe and explicit analyst derivation; no electorate counts, holders, parties, results, maps or underlying electoral-roll data retained."
+        },
+        "sources": {
+          "const": [
+            {
+              "id": "b17-house-s01",
+              "url": "https://www.aec.gov.au/Enrolling_to_vote/Enrolment_stats/national/2025-fe.htm",
+              "title": "2025 federal election enrolment statistics",
+              "publisher": "Australian Electoral Commission",
+              "accessed_on": "2026-10-07",
+              "access_state": "html_read",
+              "page_updated_on": "2025-04-10",
+              "locator": "Table of 2025 certified-list statistics by electoral division; all 150 data rows, State and Division columns",
+              "columns_retained": [
+                "State",
+                "Division"
+              ],
+              "columns_excluded": [
+                "Electors on 2025 Certified list"
+              ],
+              "limits": "Historical public statistics page, not the underlying roll. No external division codes or geometry are supplied in the inspected columns. Page update is not office validity."
+            },
+            {
+              "id": "b17-house-s02",
+              "url": "https://results.aec.gov.au/31496/Website/HouseDivisionalResults-31496.htm",
+              "title": "Divisional results – 2025 Federal Election",
+              "publisher": "Australian Electoral Commission",
+              "accessed_on": "2026-10-07",
+              "access_state": "html_read",
+              "page_updated_on": "2025-06-10",
+              "locator": "Divisional results table; all 150 data rows, Division and State columns; header update 10:49:32 AM AEST",
+              "columns_retained": [
+                "Division",
+                "State"
+              ],
+              "columns_excluded": [
+                "Successful Party",
+                "TCP Margin"
+              ],
+              "limits": "Label cross-check only. The URL event number is not adopted as a documented identifier; no parties, margins or candidates retained."
+            },
+            {
+              "id": "b17-house-s03",
+              "url": "https://www.aec.gov.au/footer/Glossary.htm",
+              "title": "Glossary",
+              "publisher": "Australian Electoral Commission",
+              "accessed_on": "2026-10-07",
+              "access_state": "html_read",
+              "page_updated_on": "2026-08-24",
+              "locator": "Division; House of Representatives",
+              "columns_retained": [],
+              "columns_excluded": [],
+              "limits": "Explains the distinction between electoral geography and House representation. It supports the model, not any individual enduring-office or legal-boundary determination."
+            }
+          ]
+        },
+        "extraction": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "method",
+            "primary_rows",
+            "cross_check_rows",
+            "primary_count",
+            "cross_check_count",
+            "unique_primary_pairs",
+            "unique_cross_check_pairs",
+            "matched_pairs",
+            "missing_primary_pairs",
+            "extra_cross_check_pairs",
+            "counts_by_reporting_group",
+            "comparison",
+            "crosscheck_is_identity_evidence"
+          ],
+          "properties": {
+            "method": {
+              "const": "Parsed every displayed primary State/Division row and every displayed cross-check Division/State row from the fresh HTML text. Saved only these two facts, row numbers and section locators. Reconciled exact reporting groups and casefolded labels; preserved each source spelling separately."
+            },
+            "primary_rows": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/sourceRow"
+              },
+              "minItems": 150,
+              "maxItems": 150
+            },
+            "cross_check_rows": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/sourceRow"
+              },
+              "minItems": 150,
+              "maxItems": 150
+            },
+            "primary_count": {
+              "const": 150
+            },
+            "cross_check_count": {
+              "const": 150
+            },
+            "unique_primary_pairs": {
+              "const": 150
+            },
+            "unique_cross_check_pairs": {
+              "const": 150
+            },
+            "matched_pairs": {
+              "const": 150
+            },
+            "missing_primary_pairs": {
+              "const": []
+            },
+            "extra_cross_check_pairs": {
+              "const": []
+            },
+            "counts_by_reporting_group": {
+              "const": {
+                "NSW": 46,
+                "VIC": 38,
+                "QLD": 30,
+                "WA": 16,
+                "SA": 10,
+                "TAS": 5,
+                "ACT": 3,
+                "NT": 2
+              }
+            },
+            "comparison": {
+              "const": "casefold_label_and_exact_reporting_group_only"
+            },
+            "crosscheck_is_identity_evidence": {
+              "const": false
+            }
+          }
+        },
+        "findings": {
+          "const": [
+            {
+              "kind": "source_finding",
+              "source_ids": [
+                "b17-house-s01",
+                "b17-house-s02"
+              ],
+              "finding": "Both inspected tables contain the same 150 State/Division pairs after casefold-only label comparison, across eight reporting groups. Capitalisation differs, including McMahon, McEwen and McPherson; punctuation and spacing are preserved."
+            },
+            {
+              "kind": "analyst_derivation",
+              "source_ids": [
+                "b17-house-s03"
+              ],
+              "finding": "Create local provisional Member for descriptions linked to the House, with the 2025 election as historical scope. These generated labels are not quoted source titles and are not admitted catalogue positions."
+            },
+            {
+              "kind": "limitation",
+              "source_ids": [
+                "b17-house-s01",
+                "b17-house-s02"
+              ],
+              "finding": "No boundary geometry, external division code, current October 2026 edition, Parliament number, office start/end, holder or territory-containment claim is established."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

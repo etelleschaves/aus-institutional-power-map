@@ -1,0 +1,102 @@
+{
+  "held_row_ids_excluded": [
+    "arow-30d0e2337d2d5c15b7ab49e85289a9b8",
+    "arow-5d3f0663467a5c57a0c04e0536e932ca",
+    "arow-4f4cc98414175b869a289d90925fd7c7",
+    "arow-1d70c86a25bd5415be2557fe239a2cb1",
+    "arow-7b1c08cf3fff51eb9ffc2ad4a478d427",
+    "arow-c982da423c175c9fb4adf5a0d1cf3e99"
+  ],
+  "implementation_approved": false,
+  "input_model_sha256": "2924127e92ecef08ddcc388d271a945a5988631af610f71f6d8b365734d40d38",
+  "interpretation": "Examples of the proposed rule applied to a frozen bounded cohort; not proof of actual concurrent service, coordination or influence.",
+  "on_2026_10_01_expected": {
+    "distinct_bodies_in_results": 3,
+    "distinct_body_pairs": 2,
+    "distinct_people": 2,
+    "person_body_pair_results": 2,
+    "witness_row_pairs": 2
+  },
+  "same_body_exclusions": [
+    {
+      "body_id": "ent-bbde1b0f027859059ccfb0067ad89da0",
+      "name": "Andrea Laing",
+      "person_id": "ent-f29f9f2e88aa5cb7bf9f338034ade201",
+      "reason": "same_body_not_cross_body",
+      "row_ids": [
+        "arow-06228f79b3535f9f864007e0a5daf5a3",
+        "arow-b48dee6953815f68800c717aa1d086a4"
+      ]
+    }
+  ],
+  "snapshot_sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483",
+  "status": "proposed_specification_examples_not_application_results",
+  "witnesses": [
+    {
+      "basis": "reviewed_declared_terms_not_proven_tenure",
+      "body_ids": [
+        "ent-59bcf1f3a5ff59d3a3bcfa514f95907d",
+        "ent-a18cc45239c55f06863bd18f441af86c"
+      ],
+      "body_names": [
+        "RBA Payments System Board",
+        "ACCC Commission (decision-making body)"
+      ],
+      "event_ids": [
+        "evt-b88a1c97cd7b5fcd8d9f9c72f3df5ad7",
+        "evt-a7f697f914545aa08e9f526f6d8293cd"
+      ],
+      "membership_ids": [
+        "rel-16aa693736075135a74a6b7351c5f60b",
+        "rel-2f45485d6a925aba91b506eaf18f8048"
+      ],
+      "name": "Gina Cass-Gottlieb",
+      "person_id": "ent-55fd6440755459e3b9eaf68165680ff8",
+      "proposed_full_overlap": {
+        "from": "2023-08-01",
+        "to": "2027-03-20"
+      },
+      "roles": [
+        "Non-executive member",
+        "Chair"
+      ],
+      "row_ids": [
+        "arow-6e2215893f6750edb4d47f16daff5187",
+        "arow-3b4217ab8e495d4baf7897d7337ade2a"
+      ]
+    },
+    {
+      "basis": "reviewed_declared_terms_not_proven_tenure",
+      "body_ids": [
+        "ent-59bcf1f3a5ff59d3a3bcfa514f95907d",
+        "ent-c8c185f2313b5cc5b6af6c3d5c7d3be1"
+      ],
+      "body_names": [
+        "RBA Payments System Board",
+        "APRA Executive Board"
+      ],
+      "event_ids": [
+        "evt-d4410cbbe48a50dbb251ab6ee584b9d3",
+        "evt-5abf969a887a5461b0a5b61ee25bf796"
+      ],
+      "membership_ids": [
+        "rel-7c96c86596ea570ba0c3143f90f5778d",
+        "rel-3fd7bba09c055b9b8ed17a16241ff838"
+      ],
+      "name": "John Lonsdale",
+      "person_id": "ent-46605cb82ee25bb986b0e0ca1ab8eb41",
+      "proposed_full_overlap": {
+        "from": "2022-11-01",
+        "to": "2027-10-30"
+      },
+      "roles": [
+        "APRA representative / non-executive member",
+        "Chair"
+      ],
+      "row_ids": [
+        "arow-3214b627cfb75a7fa5d0a7dba3ece132",
+        "arow-a51bb646d2e851d7b472abf087108a1e"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "recorded_on": "2026-11-04",
+  "water_retry": {
+    "authority_and_preflight": {
+      "authority": "User: try again; parent narrowly authorises five original technical failures; latest instruction says move to next research topic if unsuccessful.",
+      "prior_sources_sha256": "713fd53d18ef33ed649c046bfc90ef00673afd26dde3153204a2bd99d70d5990",
+      "inherited_stops": 116,
+      "aliases_checked": 4,
+      "extra_restrictions_checked": 2,
+      "domains_checked": [
+        "abcb.gov.au"
+      ],
+      "ops": [
+        {
+          "url": "https://www.legislation.gov.au/series/c2007a00137",
+          "preflight_passed": true,
+          "prior_status": "tool_timeout_400",
+          "exception": "Explicit user try again instruction forwarded by parent; one exact technical retry only, not access-denial recovery.",
+          "attempts_authorised_this_task": 1,
+          "at_utc": "2026-11-04T15:05:22.127020+00:00"
+        },
+        {
+          "url": "https://www.legislation.gov.au/Series/F2012L02240",
+          "preflight_passed": true,
+          "prior_status": "tool_timeout_400",
+          "exception": "Explicit user try again instruction forwarded by parent; one exact technical retry only, not access-denial recovery.",
+          "attempts_authorised_this_task": 1,
+          "at_utc": "2026-11-04T15:05:22.127087+00:00"
+        },
+        {
+          "url": "https://www.legislation.gov.au/C2021C00539",
+          "preflight_passed": true,
+          "prior_status": "tool_not_accessible",
+          "exception": "Explicit user try again instruction forwarded by parent; one exact technical retry only, not access-denial recovery.",
+          "attempts_authorised_this_task": 1,
+          "at_utc": "2026-11-04T15:05:22.127096+00:00"
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2021C01067",
+          "preflight_passed": true,
+          "prior_status": "tool_not_accessible",
+          "exception": "Explicit user try again instruction forwarded by parent; one exact technical retry only, not access-denial recovery.",
+          "attempts_authorised_this_task": 1,
+          "at_utc": "2026-11-04T15:05:22.127103+00:00"
+        },
+        {
+          "url": "https://www.legislation.gov.au/C2023A00111/asmade/text",
+          "preflight_passed": true,
+          "prior_status": "tool_timeout_400",
+          "exception": "Explicit user try again instruction forwarded by parent; one exact technical retry only, not access-denial recovery.",
+          "attempts_authorised_this_task": 1,
+          "at_utc": "2026-11-04T15:05:22.127111+00:00"
+        }
+      ],
+      "allowlist": [
+        "https://www.legislation.gov.au/series/c2007a00137",
+        "https://www.legislation.gov.au/Series/F2012L02240",
+        "https://www.legislation.gov.au/C2021C00539",
+        "https://www.legislation.gov.au/F2021C01067",
+        "https://www.legislation.gov.au/C2023A00111/asmade/text"
+      ],
+      "prior_stops_not_deleted": true
+    },
+    "failures": [
+      {
+        "id": "WaterAct-series",
+        "url": "https://www.legislation.gov.au/series/c2007a00137",
+        "title": "Water Act2007 series",
+        "prior_status": "tool_timeout_400",
+        "read_scope": "tool_timeout",
+        "attempts_this_task": 1,
+        "total_recorded_attempts_across_H153_and_this_task": 2,
+        "tool_response": "TimeoutError",
+        "observed_origin_HTTP_status": null,
+        "readable_primary_content": false,
+        "substantive_content_read": false,
+        "source_bytes_saved": false,
+        "source_sha256": null,
+        "governed_archive": false,
+        "outcome": "Explicitly authorised single exact technical retry failed again; source and equivalent recovery routes remain stopped. No substantive legal verification."
+      },
+      {
+        "id": "BasinPlan-series",
+        "url": "https://www.legislation.gov.au/Series/F2012L02240",
+        "title": "Basin Plan2012 series",
+        "prior_status": "tool_timeout_400",
+        "read_scope": "tool_timeout",
+        "attempts_this_task": 1,
+        "total_recorded_attempts_across_H153_and_this_task": 2,
+        "tool_response": "TimeoutError",
+        "observed_origin_HTTP_status": null,
+        "readable_primary_content": false,
+        "substantive_content_read": false,
+        "source_bytes_saved": false,
+        "source_sha256": null,
+        "governed_archive": false,
+        "outcome": "Explicitly authorised single exact technical retry failed again; source and equivalent recovery routes remain stopped. No substantive legal verification."
+      },
+      {
+        "id": "WaterAct-historical",
+        "url": "https://www.legislation.gov.au/C2021C00539",
+        "title": "Water Act historical compilation C2021C00539",
+        "prior_status": "tool_not_accessible",
+        "read_scope": "tool_not_accessible",
+        "attempts_this_task": 1,
+        "total_recorded_attempts_across_H153_and_this_task": 2,
+        "tool_response": "URL is not accessible via this tool.",
+        "observed_origin_HTTP_status": null,
+        "readable_primary_content": false,
+        "substantive_content_read": false,
+        "source_bytes_saved": false,
+        "source_sha256": null,
+        "governed_archive": false,
+        "outcome": "Explicitly authorised single exact technical retry failed again; source and equivalent recovery routes remain stopped. No substantive legal verification."
+      },
+      {
+        "id": "BasinPlan-historical",
+        "url": "https://www.legislation.gov.au/F2021C01067",
+        "title": "Basin Plan historical compilation F2021C01067",
+        "prior_status": "tool_not_accessible",
+        "read_scope": "tool_not_accessible",
+        "attempts_this_task": 1,
+        "total_recorded_attempts_across_H153_and_this_task": 2,
+        "tool_response": "URL is not accessible via this tool.",
+        "observed_origin_HTTP_status": null,
+        "readable_primary_content": false,
+        "substantive_content_read": false,
+        "source_bytes_saved": false,
+        "source_sha256": null,
+        "governed_archive": false,
+        "outcome": "Explicitly authorised single exact technical retry failed again; source and equivalent recovery routes remain stopped. No substantive legal verification."
+      },
+      {
+        "id": "AmendingAct",
+        "url": "https://www.legislation.gov.au/C2023A00111/asmade/text",
+        "title": "Water Amendment(Restoring Our Rivers)Act2023 as-made text",
+        "prior_status": "tool_timeout_400",
+        "read_scope": "tool_timeout",
+        "attempts_this_task": 1,
+        "total_recorded_attempts_across_H153_and_this_task": 2,
+        "tool_response": "TimeoutError",
+        "observed_origin_HTTP_status": null,
+        "readable_primary_content": false,
+        "substantive_content_read": false,
+        "source_bytes_saved": false,
+        "source_sha256": null,
+        "governed_archive": false,
+        "outcome": "Explicitly authorised single exact technical retry failed again; source and equivalent recovery routes remain stopped. No substantive legal verification."
+      }
+    ],
+    "requests": 5,
+    "calls": 1,
+    "authorised_exact_retries": 5,
+    "unauthorised_retries": 0,
+    "alternate_recovery_routes": 0,
+    "new_unique_stops": 0,
+    "prior_stops_retained": 116,
+    "substantive_legal_findings_accepted": 0
+  },
+  "new_topic": {
+    "queries": [
+      "site:defencesa.com Defence SA grant recipient 2025 industry",
+      "site:defencesa.com Defence Teaming Centre grant funding 2024 2025",
+      "site:business.gov.au \"Defence Industry Development Grants Program\" \"merit\" \"decision\"",
+      "site:minister.defence.gov.au \"July\" \"2025\" \"Fleet\" \"999,457\"",
+      "site:minister.defence.gov.au \"17.3 million\" \"2025\" grants",
+      "site:business.gov.au \"Defence Industry Development Grants Program\" \"Sovereign Industrial Priorities\""
+    ],
+    "query_calls": 3,
+    "source_operations": [
+      {
+        "url": "https://defencesa.com/news-events-and-media/news/local-projects-backed-by-2-million-national-funding-boost/",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:06:19.779043+00:00",
+        "stops_checked": 116,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true
+      },
+      {
+        "url": "https://business.gov.au/grants-and-programs/defence-industry-development-grants-program",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T15:06:51.365760+00:00",
+        "stops_checked": 116,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true
+      }
+    ],
+    "unique_original_pages_opened": 2,
+    "selected_text_pages": 2,
+    "new_failed_requests": 0,
+    "original_agenda_section": "72",
+    "search_coverage": "Six discovery queries in three calls on Defence SA, business.gov.au and minister.defence.gov.au. Selected two independently unblocked original HTML pages; no comprehensive awards/register search or negative finding from search coverage.",
+    "not_opened": [
+      "Search-only current export guidelines and blank agreement template; not relevant July 2025 historical instruments and not accepted as their substitutes.",
+      "Other Defence SA notices/annual reports, recipient company sites, private portal and GrantConnect records. No comprehensive Commonwealth award/implementation search."
+    ]
+  },
+  "total_source_operations": 7,
+  "all_source_operations_preflighted": true,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true
+}

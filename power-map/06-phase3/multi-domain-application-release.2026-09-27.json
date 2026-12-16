@@ -1,0 +1,48 @@
+{
+  "releaseId": "maw-aus-multi-domain-application-2026-09-27",
+  "releasedAt": "2026-09-27T23:13:56Z",
+  "status": "succeeded",
+  "applicationArchitectureVersion": "0.1.0",
+  "site": {
+    "projectId": "REDACTED_PROJECT_ID",
+    "versionNumber": 4,
+    "versionId": "REDACTED_PROJECT_ID~REDACTED_VERSION_ID",
+    "deploymentId": "REDACTED_DEPLOYMENT_ID",
+    "commitSha": "fd3e35e08d188d16365b6dabf6077516c6373864",
+    "url": "https://example.invalid",
+    "access": "owner-private",
+    "routes": [
+      "/",
+      "/domains",
+      "/procurement"
+    ]
+  },
+  "verification": {
+    "domainRegistryChecks": 14,
+    "procurementProjectionChecks": 18,
+    "typecheck": "pass",
+    "lint": "pass",
+    "productionBuild": "pass",
+    "localPreviewHttpStatus": {
+      "/": 200,
+      "/domains": 200,
+      "/procurement": 200,
+      "/data/domain-registry.v0.1.0.json": 200
+    }
+  },
+  "governance": {
+    "approvedDomains": [
+      "reform",
+      "procurement"
+    ],
+    "nextDomain": "unassigned",
+    "mcpDeployment": "paused"
+  },
+  "sha256": {
+    "canonicalDomainRegistry": "7f41daa271d896fad90c1ed9e8834fba6acf10db5c25c7cfde097e03654790d9",
+    "domainRegistrySchema": "cda1b185370833ce48b0d0cabe3659d33d510ee5f2cdc38b8181ff58eb04194b",
+    "reformApplicationProjection": "996af6745d0b7890cca8845058b668d96534d0610092088c4302563bb5a1f2a6",
+    "procurementApplicationProjection": "875ec056f62e62924c15d0a875ac1b6b2052d8154bcce87da3b38fa2f1832d37",
+    "publishedDomainRegistryProjection": "4ce548dd7c4002a8d95afc48aab61e0e573b8e1e529b14574952685dcc3fc35a"
+  }
+}

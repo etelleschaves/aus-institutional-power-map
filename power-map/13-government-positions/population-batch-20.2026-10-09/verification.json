@@ -1,0 +1,284 @@
+{
+  "verified_on": "2026-10-09",
+  "final_artifact_and_link_check": {
+    "ok": true,
+    "artifact_hashes_checked": 11,
+    "hash_mismatches": [],
+    "markdown_documents_checked": 2,
+    "local_links_checked": 64,
+    "missing_links": []
+  },
+  "status": "user_approved_application_verified",
+  "approval": {
+    "actor": "user",
+    "user_instruction": "C1-C10 approved",
+    "approved_decisions": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10"
+    ],
+    "recommendation_actor": {
+      "kind": "assistant",
+      "role": "P",
+      "human_review_claimed": false
+    },
+    "approval_file": "approval.json",
+    "application_ledger": "application-ledger.json"
+  },
+  "gate": {
+    "ok": true,
+    "errors": [],
+    "summary": {
+      "descriptions": 661,
+      "identifiable_descriptions": 604,
+      "pools": 57,
+      "role_templates": 217,
+      "used_role_templates": 96,
+      "contexts": 270,
+      "sources": 667,
+      "sources_by_access": {
+        "html_read": 532,
+        "discovery_only": 16,
+        "unavailable": 112,
+        "pdf_read": 7
+      },
+      "new_descriptions": 19,
+      "corroborating_observations": 3,
+      "new_templates": 0,
+      "new_contexts": 0,
+      "adopted_pdf_source_observations": 4,
+      "historical_comparison_only_pdfs": 1,
+      "new_source_reads": 0,
+      "new_descriptions_with_classification_pending": 4,
+      "coverage": {
+        "sampled": 100,
+        "not_surveyed": 372,
+        "route_only": 8
+      },
+      "continuing_holds": [
+        "R10",
+        "R11"
+      ],
+      "individual_identity_cases_approved": 0,
+      "aliases_approved": 0,
+      "canonical_import": false
+    },
+    "checks": {
+      "preservation": {
+        "ok": true,
+        "errors": [],
+        "counts": {
+          "receipts": 27,
+          "package_files": 392,
+          "canonical_files": 5
+        }
+      },
+      "parent_batch19": {
+        "ok": true,
+        "errors": [],
+        "summary": {
+          "descriptions": 642,
+          "identifiable_descriptions": 585,
+          "pools": 57,
+          "role_templates": 217,
+          "used_role_templates": 94,
+          "contexts": 270,
+          "sources": 663,
+          "sources_by_access": {
+            "html_read": 532,
+            "discovery_only": 16,
+            "unavailable": 112,
+            "pdf_read": 3
+          },
+          "new_descriptions": 9,
+          "new_templates": 2,
+          "new_contexts": 1,
+          "adopted_html_source_observations": 11,
+          "new_source_reads": 0,
+          "coverage": {
+            "sampled": 100,
+            "not_surveyed": 372,
+            "route_only": 8
+          },
+          "accepted_shadow_source_descriptions": 49,
+          "continuing_holds": [
+            "R10",
+            "R11"
+          ],
+          "individual_identity_cases_approved": 0,
+          "aliases_approved": 0,
+          "canonical_import": false
+        }
+      },
+      "frozen_supplement": {
+        "ok": true,
+        "errors": [],
+        "counts": {
+          "preservation_checked": true,
+          "applied_descriptions": 0,
+          "preservation": {
+            "receipts": 26,
+            "package_files": 373,
+            "canonical_files": 5
+          },
+          "catalogue_descriptions": 642,
+          "supplied_pdfs": 5,
+          "complete_page_renders": 6,
+          "institutions": 4,
+          "sa_comparisons": 6,
+          "nt_historical_comparisons": 8,
+          "recommendations": 10,
+          "proposal_rows": 22,
+          "additional_description_proposals": 19,
+          "corroborating_source_observations": 3,
+          "dated_additional_description_proposals": 13,
+          "undated_additional_description_proposals": 6
+        }
+      }
+    }
+  },
+  "tests": {
+    "test_count": 110,
+    "exit_code": 0,
+    "elapsed_seconds": 39.556,
+    "command": "power-map/system/.venv/bin/python -m unittest discover -s power-map/13-government-positions/population-batch-20.2026-10-09 -p test_batch.py",
+    "executed_by": "primary assistant",
+    "independent_delegated_run": {
+      "test_count": 110,
+      "exit_code": 0,
+      "elapsed_seconds": 39.987
+    },
+    "test_counts_not_additive": true
+  },
+  "independent_review": {
+    "completed": true,
+    "kind": "assistant read-only audit",
+    "human_review_claimed": false,
+    "actionable_findings_remaining": 0,
+    "hash_bound_references_checked": 87,
+    "schema_errors": 0,
+    "coverage_cells_recomputed": 480,
+    "catalogue_sha256": "db9ced515896f30f62432edec6648c3796c090dd2c3532f7f988f82ec1f119ad",
+    "ledger_sha256": "f47c369996673ab903eeac2a09bfbf9e24fe733256eeea636642e0d023cf70d4",
+    "limits": "Audit checks approved-source projections and record contracts; not an independent source read, legal certification or currentness assessment."
+  },
+  "files": [
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/README.md",
+      "sha256": "a53d55505f3703f37a6ba41569fd2feda658262b3989fbe3cb725aa7e87777b1",
+      "bytes": 8812
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/additions.json",
+      "sha256": "caccaeaa80ecf3e13d31ccab9d697b231cdec7e047d1adaa788a2212bc90ee56",
+      "bytes": 50496
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/application-ledger.json",
+      "sha256": "f47c369996673ab903eeac2a09bfbf9e24fe733256eeea636642e0d023cf70d4",
+      "bytes": 62409
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/approval.json",
+      "sha256": "46e123346000bae8354697fb7d2b7c96573c064900712be776ad66c291e34d22",
+      "bytes": 2558
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/assemble_batch.py",
+      "sha256": "f8cbc37cf68ced807146a8563e9f0f95f7dbb2b9eca0fec234df1c0f83d4dca5",
+      "bytes": 14805
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/batch-manifest.json",
+      "sha256": "3e39b9f646ab6ae7409e3e7c3245b9bf624938558943a683af669838b37f8a0e",
+      "bytes": 8549
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/catalog.json",
+      "sha256": "db9ced515896f30f62432edec6648c3796c090dd2c3532f7f988f82ec1f119ad",
+      "bytes": 1893216
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/preservation-baseline.json",
+      "sha256": "958450bf10d81efd2f3d8832178b47f3d931e1c6126aa37fbf84a28e1da9a039",
+      "bytes": 8147
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/source-adapters.json",
+      "sha256": "9793fb7f4a1188326c4ab3aade2aed43453c1bfa077e04059c9f8caa147c76ff",
+      "bytes": 8991
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/test_batch.py",
+      "sha256": "adbccd34d737c5887c516054a54f03a521977da77e64d2a961586fedb0acedb8",
+      "bytes": 19668
+    },
+    {
+      "path": "power-map/13-government-positions/population-batch-20.2026-10-09/validate_batch.py",
+      "sha256": "6588cc449a6fa07c198d38b25f3429caf007535dd4167ad29c18735226d237ae",
+      "bytes": 35438
+    }
+  ],
+  "preservation": {
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "bcabd932c220a6e9c9e6b5790bad68bf51156bcd3d5489fdf706ae3fbb427c7e"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "b7ea111e0597e92f29292257433b34c12eb6a73a870fed167c474c5a95024187",
+      "bytes": 12763
+    },
+    "receipts": 27,
+    "package_files": 392,
+    "canonical_files": 5,
+    "nested_evidence_files_included": 11,
+    "scope": "All prior package files preserved. Supplement preservation includes all descendant source PDFs and page images listed in its receipt. Only the mutable government-positions navigation README changed outside this new batch."
+  },
+  "application_counts": {
+    "new_descriptions": 19,
+    "corroborating_observations": 3,
+    "unique_proposal_applications": 22,
+    "inherited_descriptions_preserved": 642,
+    "combined_descriptions": 661,
+    "new_templates": 0,
+    "new_contexts": 0,
+    "classification_pending_descriptions": 4
+  },
+  "retained_holds": [
+    "R10",
+    "R11"
+  ],
+  "retained_role_question": "C3",
+  "identity_cases_decided": 0,
+  "boundaries": {
+    "new_role_templates": 0,
+    "new_institutional_contexts": 0,
+    "holders_included": false,
+    "aliases_approved": [],
+    "identity_cases_decided": 0,
+    "authority_edges_added": 0,
+    "canonical_import": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "new_source_reads_claimed": 0,
+    "prior_packages_unchanged": true
+  },
+  "limits": [
+    "Admission is of public-source descriptions, not 19 certified distinct enduring offices or a present-day establishment.",
+    "Three corroborations are accepted sidecar observations only; inherited catalogue rows and prior ledgers are not rewritten.",
+    "All role mappings are analyst-proposed. Four descriptions reuse classification-pending bookkeeping; professional/operational research coverage is not established by that placeholder.",
+    "The A/ prefix remains literal and unexpanded; the earlier combined SA deputy/COO description and its Acting deputy qualification remain preserved.",
+    "Four adapters reuse previously inspected PDFs. The 2022 NT Treasury chart remains comparison-only. This application makes no new PDF read, visual inspection or network-retrieval claim.",
+    "The pending wording in frozen research remains historically accurate. Current acceptance is represented in this batch's approval and application ledger.",
+    "Receipt and Python caches are excluded from the package's own artifact hashes; Markdown links are checked separately."
+  ]
+}

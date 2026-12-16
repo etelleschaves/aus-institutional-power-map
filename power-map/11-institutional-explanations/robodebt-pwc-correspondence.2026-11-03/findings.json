@@ -1,0 +1,67 @@
+{
+  "rows": [
+    {
+      "id": "RBPWCC-F1",
+      "assertion_type": "reported_signature_and_internal_routing",
+      "statement": "The 14February2017 correspondence records a request for supplier signature before departmental delegate signature, a supplier statement that a signed copy was attached, and DHS acknowledgment of forwarding to procurement.",
+      "anchor_ids": [
+        "signature-request",
+        "reported-signed-return",
+        "procurement-forwarding",
+        "attachment-boundary"
+      ],
+      "predecessor_anchor_ids": [],
+      "qualification": "This strengthens the reported execution-process trail only. It does not verify the attachment signatures, Commonwealth countersignature, actual delegation, legal formation or later acceptance of deliverables. The attachment marker does not establish destruction or motive."
+    },
+    {
+      "id": "RBPWCC-F2",
+      "assertion_type": "invoice_transmission_association",
+      "statement": "The 7June2017 supplier email names Tax Invoice Number NAT37047704_DHS_20170607.pdf, matching the predecessor June invoice exhibit filename/date.",
+      "anchor_ids": [
+        "invoice-attachment"
+      ],
+      "predecessor_anchor_ids": [
+        "june-invoice"
+      ],
+      "qualification": "This supports a document-level transmittal association, not byte identity of the original attachment, customer receipt/acceptance, or payment. The one-page email contains no departmental response or remittance."
+    },
+    {
+      "id": "RBPWCC-F3",
+      "assertion_type": "unresolved_order_reference_crosswalk",
+      "statement": "The three inspected correspondence texts do not establish a mapping from orderD281020851 to invoice reference8200022536. The order thread identifies its order; the invoice email identifies its attachment.",
+      "anchor_ids": [
+        "signature-request",
+        "reported-signed-return",
+        "invoice-attachment"
+      ],
+      "predecessor_anchor_ids": [
+        "order-parties-dates",
+        "june-invoice"
+      ],
+      "qualification": "Bounded absence within these three reader texts only; no claim that a mapping does not exist. Matching context and filename do not supply the missing system cross-reference. No canonical merge or new identifier is proposed."
+    },
+    {
+      "id": "RBPWCC-F4",
+      "assertion_type": "qualified_phase_identity_and_amount_comparison",
+      "statement": "The invoice email calls the work BPI Phase1, whereas the invoice describes Phase4 deliverables. Its corporate signature names a consulting company, while the order/invoice use PwC and a specified ABN. Neither distinction is reconciled by these exhibits.",
+      "anchor_ids": [
+        "invoice-attachment",
+        "sender-label"
+      ],
+      "predecessor_anchor_ids": [
+        "order-parties-dates",
+        "june-invoice",
+        "order-fees"
+      ],
+      "qualification": "Different project hierarchies or sender/contracting entities are possible explanations, not verified facts. No misbilling, invalidity or legal-entity equivalence inferred. These emails contain no new fee/GST reconciliation; the predecessor discrepancy and billed-not-paid boundary remain unchanged."
+    }
+  ],
+  "reported_execution_process_strengthened": true,
+  "invoice_email_document_association_supported": true,
+  "original_signed_attachment_or_Commonwealth_countersignature_verified": false,
+  "actual_delegation_or_contract_formation_verified": false,
+  "order_invoice_reference_mapping_verified": false,
+  "deliverable_acceptance_or_payment_verified": false,
+  "GST_or_phase_or_corporate_label_reconciled": false,
+  "commission_report_findings_verified": false
+}

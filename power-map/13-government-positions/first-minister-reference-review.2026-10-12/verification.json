@@ -1,0 +1,249 @@
+{
+  "document_type": "first_minister_reference_review_verification",
+  "verified_on": "2026-10-12",
+  "status": "passed_recommendations_pending_user_review",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "proposed_decisions": [
+    "FM1",
+    "FM2",
+    "FM3",
+    "FM4",
+    "FM5",
+    "FM6",
+    "FM7",
+    "FM8",
+    "FM9"
+  ],
+  "accepted_references_applied": [],
+  "holds_released": [],
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "root_checks": {
+    "status": "passed",
+    "case_checks": 9,
+    "hashed_reference_resolutions": 59,
+    "source_observations": 15,
+    "original_office_sources_reread": 9,
+    "source_read_count_unit": "Distinct successful URLs, not cumulative tool calls or archival captures.",
+    "original_label_jurisdiction_and_evidence_joins": "passed",
+    "pending_unapplied_status_checks": "passed",
+    "date_and_holder_boundaries": "passed",
+    "ACT_discrepancy": "retained_and_quarantined_from_office_validity",
+    "bounded_collision_scan_targets": [
+      "gpo-0002",
+      "gpo-0025",
+      "gpo-0027",
+      "gpo-0038",
+      "gpo-0091",
+      "gpo-0092",
+      "gpo-0093",
+      "gpo-0094",
+      "gpo-0095"
+    ],
+    "prototype_fast_gate": "passed",
+    "query_checks": [
+      {
+        "question": "Q1",
+        "unit": "role-class observation",
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 1,
+          "office_eligibility_descriptions": 1,
+          "selected_selection_rules": 1,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      },
+      {
+        "question": "Q2",
+        "unit": "selected source-class fragment",
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 1,
+          "office_eligibility_descriptions": 1,
+          "selected_selection_rules": 1,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      },
+      {
+        "question": "Q3",
+        "unit": "dated selection-rule description",
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 1,
+          "office_eligibility_descriptions": 1,
+          "selected_selection_rules": 1,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      },
+      {
+        "question": "Q4",
+        "unit": "overlapping role-class descriptions",
+        "counts": {
+          "arrangement_descriptions": 1,
+          "participant_scope_assertions": 1,
+          "selected_role_capacity_descriptions": 2,
+          "office_eligibility_descriptions": 2,
+          "selected_selection_rules": 2,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      },
+      {
+        "question": "Q5",
+        "unit": "source-scoped arrangement",
+        "counts": {
+          "arrangement_descriptions": 2,
+          "participant_scope_assertions": 2,
+          "selected_role_capacity_descriptions": 2,
+          "office_eligibility_descriptions": 2,
+          "selected_selection_rules": 2,
+          "additional_dependency_rules": 1,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      },
+      {
+        "question": "Q6",
+        "unit": "dated source claim",
+        "counts": {
+          "arrangement_descriptions": 2,
+          "participant_scope_assertions": 2,
+          "selected_role_capacity_descriptions": 4,
+          "office_eligibility_descriptions": 4,
+          "selected_selection_rules": 4,
+          "additional_dependency_rules": 0,
+          "accepted_underlying_office_links": 0,
+          "actual_assignments": 0,
+          "government_membership_edges": 0
+        }
+      }
+    ],
+    "errors": []
+  },
+  "independent_reviews": {
+    "actor": "assistant_subagents",
+    "human_review_claimed": false,
+    "status": "passed_no_unresolved_findings",
+    "FM1_FM3": "Source distinctions and shared relation contract checked; 58 referenced hash/pointer occurrences and all nine joins checked independently; no findings.",
+    "FM4_FM6": "Source labels, QLD update, WA contextual extraction and SA unclassified footer checked; all nine pending states and counts agree.",
+    "FM7_FM9": "ACT discrepancy and non-lifecycle dates, TAS/NT role extraction and all proposal boundaries checked. Census wording refined to non-assertion rather than proof of incompleteness.",
+    "refinement_applied": "Government members is not treated as a complete ministerial-office census."
+  },
+  "prototype_release_gate": {
+    "actor": "assistant_audit_subagent",
+    "command": "power-map/system/.venv/bin/python -B power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/validate_sidecar.py",
+    "exit_code": 0,
+    "ok": true,
+    "errors": [],
+    "scope": "Full gate with frozen parent cascade",
+    "full_82_test_suite_rerun": false
+  },
+  "preservation": {
+    "prior_package_files": 526,
+    "receipts": 38,
+    "immutable_receipt_references": 488,
+    "canonical_files": 5
+  },
+  "navigation_before": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "a37810d2f5fbf348d9adcc46b8fc50b0b696aee112eb091eac78abb840ab3fe5",
+    "bytes": 19581
+  },
+  "navigation_after": {
+    "path": "power-map/13-government-positions/README.md",
+    "sha256": "bf0ad8b403cc23c893a2c80275bddb9948a2d7017963188b7d79438289be6797",
+    "bytes": 20273
+  },
+  "catalogue_counts": {
+    "descriptions": 675,
+    "contexts": 279,
+    "sources": 686,
+    "coverage_cells": 480
+  },
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "coverage_cells": 480,
+    "coverage_changed": false,
+    "canonical_changed": false,
+    "prototype_changed": false,
+    "prior_acceptance_ledger_changed": false,
+    "catalogue_schema_changed": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": [],
+    "role_dates_changed": false,
+    "holders_included": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "holds_released": []
+  },
+  "artifact_checks": {
+    "files_hashed": 4,
+    "local_links_checked": 89,
+    "receipt_excluded_from_own_hashes": true,
+    "status": "passed"
+  },
+  "limitations": [
+    "Nine source-description correspondence proposals, not accepted identities or actual participation.",
+    "Original catalogue, class fragments, prototype schema and prior acceptance ledger remain unchanged.",
+    "Fifteen curated source observations are not remote archival captures.",
+    "Current occupancy, detailed powers, permanent continuity and office-validity dates are not certified.",
+    "Only the area navigation note changes outside this new review package."
+  ],
+  "files": [
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-review.2026-10-12/README.md",
+      "sha256": "24f55113f9793f4cd0bbf20e4d51f084efd4212aa38b33777388a923af65fe58",
+      "bytes": 14374
+    },
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-review.2026-10-12/preservation-baseline.json",
+      "sha256": "160e531546dfd5915ed04a10c034eb117d216dfa2af6e1b1bdee11edf419455f",
+      "bytes": 112895
+    },
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-review.2026-10-12/recommendations.json",
+      "sha256": "c23f2cfddab6c83ef988b20e4690de5267d186583e58f945ed28d0d0bac23769",
+      "bytes": 43670
+    },
+    {
+      "path": "power-map/13-government-positions/first-minister-reference-review.2026-10-12/source-observations.json",
+      "sha256": "e82bbd1e358181532c3750899f15eb3abb1b546a6e38a3df110f78bc537b503a",
+      "bytes": 19236
+    }
+  ]
+}

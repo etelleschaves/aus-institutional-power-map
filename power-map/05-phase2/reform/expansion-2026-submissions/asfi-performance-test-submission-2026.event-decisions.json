@@ -1,0 +1,44 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:26:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission event review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-52a300c10bd35a20b76ab1a5a0d3f08b",
+  "batch_type": "event_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "event_id": "evt-c62e797da7095d4d897d30e445bd28f9",
+      "expected_candidate_sha256": "a5b47c23ad4a7457b72e681c6f5afe596fb1ef87bb8064c04ba4c1392f4cd81e",
+      "participants": [
+        {
+          "entity_id": "ent-adfa8ff7654655668f51c03d24c66100",
+          "role": "submitter"
+        }
+      ],
+      "queue_item_id": "rev-bfc4610ee2b653f98653e3ba118d7fe2",
+      "rationale": "Create the event stated by the official institutional submission.",
+      "reform_ids": [
+        "ent-20a594711c355c6fa0f906f7dc8d25d0"
+      ],
+      "source_external_key": "submission:asfi:performance-test-2026",
+      "source_record_id": "srec-2fcc508d2d935dbf8ff264b933b12174"
+    }
+  ],
+  "generated_at": "2026-09-16T18:20:00Z",
+  "ingest_run_id": "run-463cf639368750b8a497a1e2022d462b",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_events": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "asfi-performance-test-submission-2026",
+  "status": "approved"
+}

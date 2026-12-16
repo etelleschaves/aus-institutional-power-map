@@ -1,0 +1,121 @@
+{
+  "manual_rows": [
+    {
+      "id": "provider-summary",
+      "source_id": "register",
+      "locator": "Public Summary AX35-136: header, Summary and Registration field labels",
+      "observation": "Code52865, legal name Luvium PtyLtd, ABN78105957079, ACN105957079, Cancelled; ASQA manager/exerciser, initial/start8November2018, end19October2024; no-consent end reason.",
+      "public_view": "summary",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "decision-list",
+      "source_id": "register",
+      "locator": "Public Summary Regulatory decisions table AX138-186",
+      "observation": "RD0006184 credential cancellation In effect/ART review ongoing/27December2024; RD0005066 provider cancellation In effect/N/A/19October2024. Current list description includes pending/review/in-effect, not full lifetime coverage.",
+      "public_view": "summary",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "provider-decision",
+      "source_id": "register",
+      "locator": "RD0005066 Details AX210-246, labelled fields",
+      "observation": "National VET Regulator; NVR Act2011-s39; decision18October2024, effective19October2024, In effect, review N/A.",
+      "public_view": "RD0005066",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "credential-decision",
+      "source_id": "register",
+      "locator": "RD0006184 Details AX210-250, labelled fields and scope",
+      "observation": "National VET Regulator; NVR Act2011-s56; headline decision19December2024, effective27December2024; detailed scope credentials issued1January2023-19October2024.",
+      "public_view": "RD0006184",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "multiple-dates-note",
+      "source_id": "register",
+      "locator": "RD0006184 Details note AX252",
+      "observation": "Multiple decision/effective dates; headline reflects last decision. First decision15November2024, effective22November2024. Not a complete batch/individual schedule.",
+      "public_view": "RD0006184",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "review-status",
+      "source_id": "register",
+      "locator": "Summary review cells and RD0006184 AX216-221; RD0005066 AX216-221",
+      "observation": "Credential In effect and ART review ongoing coexist; provider review N/A. No case party/number, review filing/disposition or stay order read.",
+      "public_view": "both_details",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "events-and-related",
+      "source_id": "register",
+      "locator": "RD0006184 History/Related AX525-573; RD0005066 AX249-297",
+      "observation": "Selected histories show19December2024 Cancel certificate(s) and18October2024 Cancel, maker National VET Regulator; related tables show no records. Bounded UI fields, not proof of no other decisions/reviews.",
+      "public_view": "both_details",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    },
+    {
+      "id": "publication-scope",
+      "source_id": "register",
+      "locator": "Selected Summary and both Details: field inventory, normal root-to-summary URL; global banners",
+      "observation": "Current public presence verified. No first-publication/update timestamp field observed; global TLI package notice date is not provider metadata. No private verification links followed.",
+      "public_view": "summary_and_details",
+      "pdf_pages": [],
+      "source_hash_bound": false
+    }
+  ],
+  "selected_public_fields_manual_transcription": {
+    "code": "52865",
+    "legal_name": "Luvium Pty Ltd",
+    "ABN_as_displayed": "78 105 957 079",
+    "ACN_as_displayed": "105 957 079",
+    "status": "Cancelled",
+    "registration_manager": "Australian Skills Quality Authority",
+    "initial_registration_date": "2018-11-08",
+    "registration_start_date": "2018-11-08",
+    "registration_end_date": "2024-10-19",
+    "end_reason": "Registration period was cancelled without consent of the organisation",
+    "registration_exerciser": "Australian Skills Quality Authority",
+    "provider_decision": {
+      "reference": "RD0005066",
+      "type": "Cancellation",
+      "status": "In effect",
+      "review_status": "N/A",
+      "decision_maker_label": "National VET Regulator",
+      "statutory_label": "National Vocational Education and Training Regulator Act 2011-s39",
+      "decision_date": "2024-10-18",
+      "effective_date": "2024-10-19"
+    },
+    "credential_decision": {
+      "reference": "RD0006184",
+      "type": "Cancelled qualifications / statements of attainment",
+      "status": "In effect",
+      "review_status": "ART review ongoing",
+      "decision_maker_label": "National VET Regulator",
+      "statutory_label": "National Vocational Education and Training Regulator Act 2011-s56",
+      "headline_last_decision_date": "2024-12-19",
+      "headline_last_effective_date": "2024-12-27",
+      "first_decision_date_in_note": "2024-11-15",
+      "first_effective_date_in_note": "2024-11-22",
+      "credential_issue_period": [
+        "2023-01-01",
+        "2024-10-19"
+      ]
+    },
+    "first_publication_timestamp_seen": false,
+    "provider_update_date_verified": false,
+    "full_history_view_used": false,
+    "private_USI_or_student_records_accessed": false
+  },
+  "visual_review": [],
+  "scope": "Eight public AX/text locators. AX indices are observation-specific; field labels and values identify scope. No screenshots, source-byte archive or original signed notice inspection."
+}

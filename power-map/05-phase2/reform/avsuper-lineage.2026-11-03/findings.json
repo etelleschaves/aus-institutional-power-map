@@ -1,0 +1,72 @@
+{
+  "research_only": true,
+  "rows": [
+    {
+      "id": "AV-F1",
+      "assertion_type": "observed",
+      "source_ids": [
+        "AV-S1"
+      ],
+      "anchor_ids": [
+        "AV-A1"
+      ],
+      "statement": "Retained APRA row7 identifies AvSuper Growth (MySuper), PUI84421446069940, under AvSuper Fund. It agrees with the existing accepted historical entity mapping.",
+      "qualification": "Historical identity only; original register remains pending and unchanged."
+    },
+    {
+      "id": "AV-F2",
+      "assertion_type": "observed",
+      "source_ids": [
+        "AV-S2",
+        "AV-S3"
+      ],
+      "anchor_ids": [
+        "AV-A2",
+        "AV-A4"
+      ],
+      "statement": "ART records an AvSuper fund/plan SFT on 1 May 2024; its 7 May announcement reports completion.",
+      "qualification": "Documented fund-level transfer, not verified asset settlement, member-account allocation, product cancellation, or receiving-product identity."
+    },
+    {
+      "id": "AV-F3",
+      "assertion_type": "hypothesis",
+      "source_ids": [
+        "AV-S1",
+        "AV-S2",
+        "AV-S3"
+      ],
+      "anchor_ids": [
+        "AV-A1",
+        "AV-A2",
+        "AV-A4"
+      ],
+      "statement": "The documented fund transfer is a plausible lead for the historical product\u2019s later absence.",
+      "qualification": "Research hypothesis only; no product-level lineage event admitted.",
+      "rationale": "The historical APRA product belongs to the named transferring fund, but the transfer sources lack its PUI and allocation terms.",
+      "falsification_condition": "A dated product disclosure, cancellation record or transfer schedule establishes a different product history or excludes this product from the event.",
+      "alternative": "The product may have closed, changed or transferred on a distinct date or through a different allocation; fund branding alone does not establish identity continuity."
+    },
+    {
+      "id": "AV-F4",
+      "assertion_type": "observed",
+      "source_ids": [
+        "AV-S2",
+        "AV-S3"
+      ],
+      "anchor_ids": [
+        "AV-A2",
+        "AV-A4"
+      ],
+      "statement": "The report lists AUD2,343 million; the announcement states AUD2.43 billion FUM.",
+      "qualification": "Distinct reported amounts retained. Valuation/scope or an error might explain the difference, but no reconciliation or correction is established."
+    }
+  ],
+  "product_authorisation_cancellation_date": null,
+  "receiving_product_pui": null,
+  "product_specific_transfer_date": null,
+  "fund_transfer_date_as_documented": "2024-05-01",
+  "amount_reconciliation": "unresolved",
+  "absence_equals_closure": false,
+  "performance_failure_caused_transfer": false,
+  "member_outcomes_established": false
+}

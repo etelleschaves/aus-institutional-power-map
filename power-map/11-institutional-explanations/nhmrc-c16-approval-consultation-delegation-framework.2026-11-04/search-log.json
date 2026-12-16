@@ -1,0 +1,170 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:legislation.gov.au \"National Health and Medical Research Council Act 1992\" \"2025\""
+  ],
+  "query_calls": 1,
+  "unique_network_tool_calls": 5,
+  "guarded_source_operations": 5,
+  "source_open_or_click_operations": 4,
+  "source_click_operations": 2,
+  "source_open_operations": 2,
+  "source_find_operations": 1,
+  "unique_original_targets": 3,
+  "readable_primary_publications": 2,
+  "selected_substantive_text_publications": 1,
+  "metadata_publications": 1,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2004A04516/versions",
+      "failure_type": "tool_inaccessible_no_status",
+      "body_read": false,
+      "origin_HTTP_response_authenticated": false,
+      "retry_count": 0,
+      "reason": "Actversioninventory unavailable. No equivalentversionlist/navigation recovery. Alreadyparallel-requested originalC16body is a different resource,not inventory recovery;temporalinterval gap remains."
+    }
+  ],
+  "new_access_denials": 0,
+  "new_technical_failures": 1,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "new_unavailable_visual_requests": [],
+  "visual_pages_requested": 0,
+  "visual_pages_inspected": 0,
+  "source_bytes_saved": 0,
+  "excluded_RSL_artifact_accessed": false,
+  "private_portal_or_workpapers_accessed": false,
+  "clinical_advice_or_patient_data": false,
+  "external_action": false,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/fasd-dated-public-delivery-and-followup-search.2026-11-04/next-step.json",
+      "sha256": "ffbc5996e3000753bf16ec090e7125fd1b8bfea5c5663311a9693ef590b64b81"
+    },
+    "stops_checked": 125,
+    "aliases_checked": [
+      {
+        "requested_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-%28horticultural-industry-body%29-declaration-2024.pdf",
+        "equivalent_resolved_url": "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+        "scope": "Same declared document/one request with service redirect; both forms stopped, not two primary targets."
+      },
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+        "scope": "Same requested Gazette PDF rendered by reader error with spaces as plus signs. Not an observed redirect or second request; both and equivalent encodings stopped."
+      },
+      {
+        "requested_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette%202022%202022-473.pdf",
+        "equivalent_resolved_url": "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf",
+        "scope": "Alternate filename encoding for the same Gazette2022No 473 identified in a separate Transgrid strategy search hit. Not requested and not an observed redirect; stopped as the same unread Gazette document, not a permitted recovery."
+      }
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "extra_restrictions_checked": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "source_operations": [
+      {
+        "url": "https://www.legislation.gov.au/C2004A04516/latest/text",
+        "publisher_identity": "NHMRC current Procedures page turn1602view1 link8,National Health and Medical Research Council Act1992 at Federal Register,not National Health Act1953 search results.",
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T22:15:04.043007+00:00",
+        "stops_checked": 125,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "reason": "Distinct official Act identified by competent NHMRC programme page;no matching inherited held Act/title/domain or challengedstudy/fullguideline recovery. Version selection before substantive historical use.",
+        "resolved_URL_postcheck_passed": true,
+        "action": "Follow NHMRC official Act link",
+        "outcome": "Readable Register metadata/contents216lines identifies correctActNo225/1992,C2024C00108C16dated20March2024,andoriginaldocumentlink100. Not substantive statute body or historical applicability finding yet. NationalHealthAct1953searchresultsnotadopted."
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2004A04516/versions",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T22:15:34.627840+00:00",
+        "stops_checked": 125,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Inspect public Actversion inventory",
+        "outcome": "ToolURLnotaccessible,no body/authenticatedoriginstatus. Inventory/equivalentnavigationrecovery stopped. Explicit historicalversioninterval not verified. Originalbody request wasissuedin samebatch before thisfailure wasknown."
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2004A04516/2024-03-20/2024-03-20/text/original/epub/OEBPS/document_1/document_1.html",
+        "publisher_identity": "FederalRegister correctAct/latest/text originaldocument link100,NationalHealthandMedicalResearchCouncilAct1992,C2024C00108C16dated20March2024.",
+        "preflight_type": "publisher_identity_before_click_exact_resolved_URL_checked_after",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T22:15:34.670446+00:00",
+        "stops_checked": 125,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "reason": "Original compiled Act linked by Register,samecorrectAct notunrelatedNationalHealthAct;no matchingheldsource or failed-source recovery.",
+        "resolved_URL_postcheck_passed": true,
+        "action": "Inspect Register-linked originalC16body",
+        "outcome": "Readable1950line originaltext. Compilation20March2024,registration3April2024,includesAct74/2023. Currentmetadata labelsC16latest,but explicit historicalintervalunverified dueinventoryfailure. Initialselectedidentity/functions/issuedguideline text,not yet14Aconditions. Requested in samebatchbeforeinventoryfailureknown;not failedsource recovery."
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2004A04516/2024-03-20/2024-03-20/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T22:16:13.330762+00:00",
+        "stops_checked": 125,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Read selectedC16approval/consultation/exception/procedure provisions",
+        "outcome": "OriginalHTMLL651\u2013697:s14ACEOonCounciladvice/externalguidelines;Councildraft-notice-submissionssatisfaction;s14Bminor-significanceconditionaldispensationpluswebnotice/regulatoryperiod;s15publishedproceduresnotlegislativeinstruments. Issuedguidelines9/13separatepath. Textrequirements only,notactualFASDcompliance;explicit historicalintervalremainsunverified."
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2004A04516/2024-03-20/2024-03-20/text/original/epub/OEBPS/document_1/document_1.html",
+        "preflight_passed": true,
+        "at_utc": "2026-11-04T22:16:31.248163+00:00",
+        "stops_checked": 125,
+        "aliases_checked": 4,
+        "additional_restrictions_checked": 2,
+        "domain_copy_restrictions_checked": true,
+        "outcome_pending": false,
+        "action": "Read selectedC16delegation controls",
+        "outcome": "OriginalHTMLL1591\u20131621:s82CEOmaydelegate toCouncil/non-EmbryoCommittee/staff;Council/PrincipalCommittee onwardpaths,directions andmembershipcontinuity. Actualdelegation/directions notread;noautomaticindividualpowers/compliance inference. InitialTOCmatchesnot treated as substantiveevidence."
+      }
+    ],
+    "separate_pre_request_entries": 5,
+    "reused_target_entries_reconciled_after": 0
+  },
+  "coverage": "One discoveryquery returned unrelatedNationalHealthAct1953results,not used. CorrectAct identified via priorNHMRCprogramme link8. Fiveguardedoperations in4sourcecalls plus1querycall:two clicks,two opens,one find.3targets:readable metadata,failedinventory,readable originalC16body. Two publisheridentity/resolvedpostchecks and3exactpreflights. Inventory/body requests issuedtogether before failureknown;laterbodyreads were samealready-successful separate resource,not equivalentinventory recovery.",
+  "inventory_and_original_body_requested_same_batch_before_failure_known": true,
+  "not_opened": [
+    "No failedversioninventory retry,/latest/versions/alternativehistory/navigation recovery,otherhistoricalbody to reconstruct failedlist,mirror/cache/archive/format/range recovery. No heldPMCarticle,UQNewsrelease/fullguideline/abridgedscreenshot accessed.",
+    "No unrelatedNationalHealthAct1953 source was opened or adopted. CorrectNHMRCActNo225/1992identity verified from primarymetadata/body.",
+    "No explicit historicalinterval,externalmodification/savingaudit,Regulationsnoticeperiod,originalhistoricalprogrammeprocedureedition or formalities under otherlaws independently verified.",
+    "No originalCounciladvice/satisfaction,actualdraftnotice/submissionsresponse,14Bdispensation/notice,specificdelegation/directions,CEOappointment/signedFASDapproval,grantagreement/payment or casecompliance/validity/clinicaloutcomes.",
+    "No sourcebytes/archive,visual,privatepatient/clinicalrecords,individualholders,externalaction or further topic."
+  ],
+  "result": "SixqualifiedC16textfindings distinguishCEO/Council/externaldeveloper,conditionalconsultation/dispensation/procedures/delegation. Currentlatestmetadata identifies candidateedition but explicitMarch2025historicalinterval remainsunverified;one technicalinventorystop."
+}

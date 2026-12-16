@@ -1,0 +1,324 @@
+{
+  "package_version": "0.1.0",
+  "package_id": "rest-performance-test-submission-2026",
+  "title": "Rest Submission: Strengthening the Superannuation Performance Test",
+  "catalog_source_id": "src-rest-performance-test-submission-2026",
+  "canonical_url": "https://rest.com.au/rest_web/media/documents/media-centre/rest-submission-strengthening-the-superannuation-performance-test-june-2026.pdf",
+  "source_type": "consultation_submission",
+  "published_at": null,
+  "expected_sha256": "3bc8302a1ff679df045860f885539b5685c5cf295ee8977ba67a57978621b075",
+  "records": [
+    {
+      "source_external_key": "organisation:rest",
+      "proposed_record_type": "entity",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, institutional identification",
+        "required_terms": [
+          "Rest Super",
+          "one of Australia’s largest superannuation funds"
+        ],
+        "paraphrase": "The submission identifies Rest Super as its institutional author."
+      },
+      "payload": {
+        "entity_type": "organisation",
+        "entity_subtypes": [
+          "superannuation_fund"
+        ],
+        "canonical_name": "Rest Super",
+        "aliases": [
+          {
+            "name": "Rest",
+            "alias_type": "short_name",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://rest.com.au",
+            "valid_from": null,
+            "valid_to": null
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "tags": [
+          "CAP",
+          "CONS",
+          "INFO"
+        ],
+        "status": "current",
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "source_external_key": "submission:rest:performance-test-2026",
+      "proposed_record_type": "event",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "Strengthening the Superannuation Performance Test",
+          "welcomes the opportunity"
+        ],
+        "paraphrase": "Rest Super identifies the document as a response to the Treasury consultation."
+      },
+      "payload": {
+        "event_id": "evt-0d47e90f3a745bca8611e532d4737ebe",
+        "event_type": "submission_made",
+        "name": "Rest Super submission on the 2026 performance-test consultation",
+        "description": "Public institutional submission responding to Treasury's 2026 performance-test options.",
+        "event_date": null,
+        "event_end_date": null,
+        "date_precision": "unknown",
+        "decision_stage": "consultation",
+        "participant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://rest.com.au",
+            "role": "submitter"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "outcome_status": "completed",
+        "confidence": "high",
+        "attributes": {
+          "document_sha256": "3bc8302a1ff679df045860f885539b5685c5cf295ee8977ba67a57978621b075"
+        }
+      }
+    },
+    {
+      "source_external_key": "relationship:rest:submits-to:c2026-763205",
+      "proposed_record_type": "relationship",
+      "source_anchor": {
+        "pdf_page": 1,
+        "locator": "PDF p. 1, title and opening",
+        "required_terms": [
+          "Strengthening the Superannuation Performance Test",
+          "welcomes the opportunity"
+        ],
+        "paraphrase": "Rest Super declares that the document responds to the Treasury consultation."
+      },
+      "payload": {
+        "subject_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://rest.com.au"
+          }
+        ],
+        "predicate": "SUBMITS_TO",
+        "object_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "valid_from": null,
+        "valid_to": null,
+        "jurisdictions": [
+          "AU-COMMONWEALTH"
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "assertion_type": "declared",
+        "confidence": "high",
+        "resistance_channels": [
+          "CONSULTATIVE"
+        ],
+        "decision_stages": [
+          "consultation"
+        ],
+        "qualifiers": {
+          "document": "public submission"
+        },
+        "basis_event_ids": [
+          "evt-0d47e90f3a745bca8611e532d4737ebe"
+        ]
+      }
+    },
+    {
+      "source_external_key": "claim:rest:emerging-alternative-assets",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 4,
+        "locator": "PDF p. 4, Option 1.1 response",
+        "required_terms": [
+          "Rest supports Option 1.1",
+          "practical and commonsense way"
+        ],
+        "paraphrase": "Rest supports an optional CPI+X emerging-assets category linked to Option 3."
+      },
+      "payload": {
+        "claim_id": "clm-4f9468be5eb858d3bbab82d87cb01956",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://rest.com.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "emerging_alternative_asset_benchmarks",
+        "submission_event_id": "evt-0d47e90f3a745bca8611e532d4737ebe",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support Option 1.1 as an optional CPI+X emerging-assets class coupled with routine benchmark review.",
+        "reasons": [
+          "Reduce tracking error unrelated to investment skill",
+          "Enable long-term investment flexibility",
+          "Accommodate assets poorly represented by current indices"
+        ],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:rest:risk-adjusted-returns",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 6,
+        "locator": "PDF p. 6, Option 2 response",
+        "required_terms": [
+          "Rest strongly does not support Option 2",
+          "Simple Reference Portfolio"
+        ],
+        "paraphrase": "Rest explicitly rejects the proposed SRP-based single metric."
+      },
+      "payload": {
+        "claim_id": "clm-146575d709815fe5a8fd60186d071443",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://rest.com.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "risk_adjusted_returns",
+        "submission_event_id": "evt-0d47e90f3a745bca8611e532d4737ebe",
+        "claim_kind": "position",
+        "stance": "opposes",
+        "statement": "Strongly oppose the proposed single-metric SRP assessment of risk-adjusted returns.",
+        "reasons": [
+          "Volatility is an inadequate risk proxy",
+          "Could drive strategic-allocation benchmark hugging",
+          "May penalise unlisted and sustainability-focused investments"
+        ],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:rest:routine-benchmark-review",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 8,
+        "locator": "PDF p. 8, Option 3 response",
+        "required_terms": [
+          "Rest supports Option 3",
+          "practical and commonsense way"
+        ],
+        "paraphrase": "Rest supports formal recurring benchmark review overseen through APRA."
+      },
+      "payload": {
+        "claim_id": "clm-9de329c4613e5bc5b3fa74b4535d7027",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://rest.com.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "routine_benchmark_review",
+        "submission_event_id": "evt-0d47e90f3a745bca8611e532d4737ebe",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Support routine reviews every three to five years by an independent expert panel convened by APRA.",
+        "reasons": [
+          "Benchmarks should evolve with markets",
+          "Formal review avoids set-and-forget design",
+          "Independent expertise supports credibility"
+        ],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    },
+    {
+      "source_external_key": "claim:rest:externally-directed-products",
+      "proposed_record_type": "claim",
+      "source_anchor": {
+        "pdf_page": 10,
+        "locator": "PDF p. 10, Option 4 response",
+        "required_terms": [
+          "Rest strongly supports extending",
+          "externally directed accumulation products"
+        ],
+        "paraphrase": "Rest explicitly supports applying the test to externally directed accumulation products."
+      },
+      "payload": {
+        "claim_id": "clm-26cebad4851d53e1b6c5d9141961d771",
+        "claimant_external_ids": [
+          {
+            "system": "official_website",
+            "value": "https://rest.com.au"
+          }
+        ],
+        "reform_external_ids": [
+          {
+            "system": "treasury_consultation_id",
+            "value": "c2026-763205"
+          }
+        ],
+        "component_key": "externally_directed_product_coverage",
+        "submission_event_id": "evt-0d47e90f3a745bca8611e532d4737ebe",
+        "claim_kind": "position",
+        "stance": "supports",
+        "statement": "Strongly support extending the performance test to externally directed accumulation products.",
+        "reasons": [
+          "Provide consistent member protection",
+          "Increase platform-trustee accountability",
+          "Address gaps exposed by recent managed-investment failures"
+        ],
+        "valid_from": null,
+        "valid_to": null,
+        "assertion_type": "declared",
+        "confidence": "high"
+      }
+    }
+  ]
+}

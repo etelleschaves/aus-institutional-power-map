@@ -1,0 +1,74 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:accc.gov.au \"NBN Co response to ACCAN\" \"2025\""
+  ],
+  "query_calls": 1,
+  "unique_opened_primary_targets": 2,
+  "listing_pages_read": 1,
+  "response_bodies_read": 0,
+  "guarded_source_operations": 2,
+  "failed_source_requests": [
+    {
+      "url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+      "failure": "Internal Error: URL is not accessible via this tool. Error reports equivalent reordered-query URL; no HTTP status, PDF body or pages.",
+      "attempts": 1,
+      "outcome": "technical_unavailable_stopped_without_retry",
+      "tool_reported_equivalent_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/accan-nbn-funded-consumer-participation.2026-11-04/next-step.json",
+      "sha256": "58ce429a826f0840e28e10216ccbb484694626a64e17835d70512a5939a6ac86"
+    },
+    "stops_checked": 70,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "operation": "browser inspect official stakeholder listing and original reply PDF link",
+        "url": "https://www.accc.gov.au/by-industry/telecommunications-and-internet/national-broadband-network-nbn-access-regulation/nbn-co-sau-replacement-module-regulatory-cycle-commencing-2026/consultation-on-replacement-module-and-weighted-average-cost-of-capital-methodology/stakeholder",
+        "preflight_passed": true
+      },
+      {
+        "operation": "open original NBN reply at exact visible regulator link",
+        "url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "preflight_passed": true
+      }
+    ],
+    "new_failures": [
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y"
+    ],
+    "new_stopped_aliases": [
+      {
+        "requested_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?ref=0&download=y",
+        "equivalent_resolved_url": "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+        "scope": "Tool error reports the same PDF with query parameters reordered. This is not an observed HTTP redirect or second request; both forms and other equivalent routes to the same failed document are stopped."
+      }
+    ],
+    "tool_reported_equivalent_checked_on_return": true
+  },
+  "coverage": "One query. Official stakeholder page read in background browser; exact visiblePDFhref resolved and preflighted. One unavailable reader request. Query reordering appeared in error only, checked on return and retained as equivalent stopped form, not preflight of a known redirect or a second request. Temporary tab closed before PDFreader call; no browser download or subsequent recovery.",
+  "not_opened": [
+    "All70inherited stopped targets, Hortalias and ABCBdomain; earlier restrictions retained",
+    "Bare/reordered/query-variant or alternate copies/formats/hosts/archives/caches of the failed original reply",
+    "Search-only later2026ACCANsubmission and draft-determination snippets, including their purported replydates/quotations; no original-response reconstruction",
+    "Attachments, final determination, grant/payment data, private portals, contacts/subscriptions, excludedRSLartifact/validator"
+  ],
+  "result": "Four metadata/access-limit findings. Substantive comparison blocked by one technical unavailable target. One new primary stop makes71, with one newly recorded equivalent query alias; no pending action."
+}

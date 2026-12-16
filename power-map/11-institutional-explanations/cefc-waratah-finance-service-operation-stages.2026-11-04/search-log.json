@@ -1,0 +1,76 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site.cefc.com.au Waratah Super Battery 100 million financing",
+    "site:energyco.nsw.gov.au Waratah Super Battery 700 1400 Akaysha operational",
+    "site:energyco.nsw.gov.au \"NSW flicks the switch\" \"28\" \"2026\"",
+    "site:nsw.gov.au \"Waratah\" \"28 September 2026\""
+  ],
+  "query_calls": 2,
+  "unique_primary_targets": 4,
+  "readable_primary_publications": 4,
+  "guarded_source_operations": 4,
+  "failed_source_requests": [],
+  "technical_failed_request_attempts": 0,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/tga-psychedelic-aggregate-authorisation-uptake.2026-11-04/next-step.json",
+      "sha256": "0cfa8b8fde425bc365ad9bf4492d7813e75658fdbe8a8d800828edcf70e892c8"
+    },
+    "stops_checked": 93,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.cefc.com.au/media/media-release/cefc-backs-the-technology-that-backs-our-21st-century-grid-waratah-super-battery/",
+        "operation": "open_public_financier_or_infrastructure_planner_record",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      },
+      {
+        "url": "https://www.energyco.nsw.gov.au/our-projects/waratah-super-battery-project",
+        "operation": "open_public_financier_or_infrastructure_planner_record",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      },
+      {
+        "url": "https://www.cefc.com.au/case-studies/waratah-super-battery-backs-grid-transformation/",
+        "operation": "open_public_financier_or_infrastructure_planner_record",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      },
+      {
+        "url": "https://www.energyco.nsw.gov.au/news/nsw-flicks-switch-one-worlds-most-powerful-batteries",
+        "operation": "open_dated_NSW_full_operation_statement",
+        "stops_at_preflight": 93,
+        "preflight_passed": true,
+        "outcome": "readable_HTML"
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Four queries in two calls; four public HTML records, each preflighted once against93stops/twoaliases/ABCBrestriction. Initial query had site.cefc.com.au text rather than a proper site filter; returned relevant primary CEFC record, opened and verified directly. DatedNSWoperationstatement separately read after mixed currentpage/citation limits identified. No failed source or alternate recovery.",
+  "not_opened": [
+    "Search-only Commonwealth minister/energy.gov releases, CEFCannualreport, networkstrategy, third-party/paywalled/news/social pages and unrelated police results not used as evidence.",
+    "Original Gazette direction, historical legislation, planningapproval, AERdeterminations, SIPS/paired-generation contracts, AEMOapproval/marketdata, Akaysha/BlackRock/NGSownershiprecords not opened; no claims about their contents.",
+    "No privatefinancing/account/contractrecords, browser/API/download, images/map/PDF/visualreview, contact/subscription/upload. All93stops/twoaliases/ABCBrestriction and excludedRSLartifact/validator boundaries retained."
+  ],
+  "result": "Nine qualified findings distinguish commitment/capital roles, service/physical scope, declared fiscal mechanism and reported operation. Exact cash/control/legal instruments/performance and page/citation limits remain open. No failures/newstops."
+}

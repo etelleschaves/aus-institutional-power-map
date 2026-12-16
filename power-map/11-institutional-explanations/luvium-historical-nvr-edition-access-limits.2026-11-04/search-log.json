@@ -1,0 +1,72 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site:legislation.gov.au \"National Vocational Education and Training Regulator Act 2011\" \"2024\" \"39\"",
+    "site:legislation.gov.au \"National Vocational Education and Training Regulator Act 2011\" \"56\" \"2024-10\""
+  ],
+  "query_calls": 1,
+  "unique_primary_targets": 2,
+  "readable_primary_records": 1,
+  "guarded_source_operations": 2,
+  "failed_source_requests": [
+    {
+      "url": "https://www.legislation.gov.au/C2024C00461",
+      "reason": "Reader reports URL not accessible via this tool; no HTTP/authentication status observed. One attempt; no retry or alternate recovery.",
+      "kind": "technical_reader_unavailable"
+    }
+  ],
+  "technical_failed_request_attempts": 1,
+  "new_access_denials": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages": 0,
+  "pending_or_uncertain_actions": false,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/luvium-public-register-decision-metadata.2026-11-04/next-step.json",
+      "sha256": "b178a425221ede5d7d12b1d4b55cd21f6065aafde0690211fa43866a9ef9abcc"
+    },
+    "stops_checked": 87,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.legislation.gov.au/Series/C2011A00012",
+        "operation": "open_series_metadata",
+        "stops_at_preflight": 87,
+        "preflight_passed": true,
+        "outcome": "readable_series_metadata"
+      },
+      {
+        "url": "https://www.legislation.gov.au/C2024C00461",
+        "operation": "open_verified_compilation_identifier",
+        "stops_at_preflight": 87,
+        "preflight_passed": true,
+        "outcome": "technical_reader_unavailable"
+      }
+    ],
+    "new_failures": [
+      {
+        "url": "https://www.legislation.gov.au/C2024C00461",
+        "reason": "Reader reports URL not accessible via this tool; no HTTP/authentication status observed. One attempt; no retry or alternate recovery.",
+        "kind": "technical_reader_unavailable"
+      }
+    ]
+  },
+  "coverage": "Two query strings in one call located primary series metadata. Opened series once, then verified compilation identifier once. Compilation reader returned unavailable; stopped immediately. No browser, downloads, alternate source recovery, tribunal file, original decision or private student records.",
+  "not_opened": [
+    "Search hits for earlier versions, amending Acts and unrelated Acts were not opened or used as substitute historical text.",
+    "No private portals, USI/student records, original signed decision/delegation/tribunal records or contacts.",
+    "All87 inherited primary stops, two aliases and ABCB domain remained untouched. No RSL excluded artifact/validator."
+  ],
+  "result": "Five bounded metadata/gap findings, not substantive verification of s39/s56. One technical failed target newly stopped; no repeated request or observed access denial."
+}

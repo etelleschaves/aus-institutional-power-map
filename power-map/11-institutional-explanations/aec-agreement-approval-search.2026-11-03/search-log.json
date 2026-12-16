@@ -1,0 +1,75 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "engine": "system2",
+      "q": "site.fwc.gov.au \"Electoral\" \"2024\" \"AG2024\"",
+      "domains": null
+    },
+    {
+      "engine": "system2",
+      "q": "site.fwc.gov.au \"AEC Enterprise Agreement 2024\"",
+      "domains": null
+    },
+    {
+      "engine": "system1",
+      "q": "site.fwc.gov.au \"2024\" \"FWCA 1314\"",
+      "domains": null
+    },
+    {
+      "engine": "system1",
+      "q": "site.fwc.gov.au \"PR773426\"",
+      "domains": null
+    },
+    {
+      "engine": "system2",
+      "q": "\"Australian Electoral Commission\" \"1314\" \"2024\"",
+      "domains": [
+        "fwc.gov.au"
+      ]
+    },
+    {
+      "engine": "system2",
+      "q": "\"AG2024/1001\"",
+      "domains": [
+        "fwc.gov.au"
+      ]
+    },
+    {
+      "engine": "system2",
+      "q": "\"AE524191\"",
+      "domains": [
+        "fwc.gov.au"
+      ]
+    }
+  ],
+  "access_observations": [
+    {
+      "url": "https://www.fwc.gov.au/documents/agreements/resources/agreements2024.pdf",
+      "action": "web open",
+      "reason": "HTTP403 Forbidden",
+      "status": "denied; stopped without retry",
+      "attempts": 1
+    },
+    {
+      "url": "https://www.fwc.gov.au/documents/decisionssigned/pdf/2024fwca1314.pdf",
+      "action": "web open",
+      "reason": "URL is not accessible via this tool; no HTTP status supplied",
+      "status": "inaccessible; stopped without retry",
+      "attempts": 1
+    }
+  ],
+  "tool_observations": {
+    "path": "power-map/11-institutional-explanations/aec-agreement-approval-search.2026-11-03/tool-observations.json",
+    "sha256": "8a95fde899774c40f1975e04d53822e690db159e03883af8cae2da85dfc5e0f1"
+  },
+  "local_download_attempts": 0,
+  "successful_substantive_source_reads": 0,
+  "coverage_limit": "Seven queries across two engines and two official target attempts. Not an exhaustive Commission docket/register search. Search engines returned off-domain material despite query wording; it was not opened. No absence-of-approval conclusion.",
+  "alternate_host_handling": "Later identifier queries incidentally returned a web-prd.fwc.gov.au copy of the same agreement-list target. It was not opened or used to bypass the earlier denial. No alternate-format or mirror fetch.",
+  "denied_sources_retried": false,
+  "bypass_attempted": false,
+  "previous_FWC_wage_targets_requested": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

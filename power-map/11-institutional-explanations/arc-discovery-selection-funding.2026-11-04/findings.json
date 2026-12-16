@@ -1,0 +1,139 @@
+{
+  "research_only": true,
+  "original_agenda_section": "15",
+  "bounded_question": "What does the official DP2022 selection account establish about assessment, eligibility, recommended-but-not-funded applications and reported allocations, given inaccessible historical Act text and linked release?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/foreign-arrangements-victoria-announcement.2026-11-04/findings.json",
+    "sha256": "5e0d15578bc5e7eee48c3a55e1d95c628fb2788ef65220cf6cc7de9092fc364a"
+  },
+  "rows": [
+    {
+      "id": "ARC1",
+      "finding": "The report separates SAC assessment/ranking/budget advice, Eligibility Committee recommendations to the CEO and outcomes approved by the Minister.",
+      "anchor_ids": [
+        "selection-roles"
+      ],
+      "qualification": "An attributed process account, not the underlying committee minutes, CEO recommendation, original Ministerial instrument or proof of every step being followed. Do not merge advisory participation with the final decision capacity.",
+      "claim_type": "attributed_selection_workflow"
+    },
+    {
+      "id": "ARC2",
+      "finding": "The report describes weighted merit criteria and 80 College of Experts members across five panels, with 9,402 independent assessor reports.",
+      "anchor_ids": [
+        "criteria",
+        "assessment-counts"
+      ],
+      "qualification": "The reported weights are 35/40/15/10. These are criteria and participation/output units, not individual merit, correct assessment, compliance, causal influence, 9,402 people or independent audit by the assistant.",
+      "claim_type": "attributed_assessment_design"
+    },
+    {
+      "id": "ARC3",
+      "finding": "The report records 3,096 applications, one withdrawn, 3,095 considered and 587 approved; the reported success rate is 19.0%.",
+      "anchor_ids": [
+        "outcome-counts",
+        "allocation"
+      ],
+      "qualification": "Counts are round-specific and exclude the withdrawn application from considered totals. Arithmetic corroborates internal consistency only, not source accuracy, individual decisions, agreements or cash payments. A project count is not a count of people or organisations.",
+      "claim_type": "attributed_round_outcomes"
+    },
+    {
+      "id": "ARC4",
+      "finding": "The report separates 51 ineligible applications from six recommended to, but not funded by, the Minister.",
+      "anchor_ids": [
+        "outcome-counts",
+        "selection-roles"
+      ],
+      "qualification": "Evidence of an attributed aggregate recommendation/funding distinction, not individual rejection instruments, legal subsection, national-interest/security reasons, motives, current project status, review disposition or funding loss. Other unsuccessful applications are not assigned a single inferred reason.",
+      "claim_type": "attributed_recommendation_funding_distinction"
+    },
+    {
+      "id": "ARC5",
+      "finding": "Table 1 reports AUD258,691,272 allocated over approved project lives, alongside distinct requested amounts; figures may include indicative funding.",
+      "anchor_ids": [
+        "allocation"
+      ],
+      "qualification": "Approved-application requests are AUD362,221,320; requests across all considered applications are AUD1,818,835,491. Different populations/stages, not a cash reconciliation. No signed grant, actual payment, expenditure, completion or impact established.",
+      "claim_type": "attributed_project_life_allocation"
+    },
+    {
+      "id": "ARC6",
+      "finding": "ARC\u2019s current date index labels the DP2022 outcome announcement 24 December 2021, distinct from funding commencement in 2022.",
+      "anchor_ids": [
+        "announcement-date",
+        "selection-roles",
+        "release-reading-limit"
+      ],
+      "qualification": "Not the exact Ministerial decision/signature date or individual project start/payment date. The linked release returned 404; no body or reason reconstructed. The current index is independently attributable metadata, not a recovered historical capture.",
+      "claim_type": "qualified_date_label"
+    },
+    {
+      "id": "ARC7",
+      "finding": "The Act series identifies C25/C2021C00227 for 28 May 2021\u20131 April 2022, but its text target could not be inspected.",
+      "anchor_ids": [
+        "version-interval",
+        "Act-reading-limit",
+        "announcement-date"
+      ],
+      "qualification": "The interval contains the labelled announcement, not necessarily every decision/assessment event. No historical s47/refusal/delegation/payment framework is accepted from a snippet or later 2024 version. No access denial, absent law, invalid decision or compliance finding inferred.",
+      "claim_type": "analyst_statutory_inspection_limit"
+    },
+    {
+      "id": "ARC8",
+      "finding": "Research recommendation: keep assessment advice, eligibility, recommendation, Ministerial funding outcome, agreement, payment and research effect as separate evidence stages.",
+      "anchor_ids": [
+        "selection-roles",
+        "outcome-counts",
+        "allocation",
+        "Act-reading-limit"
+      ],
+      "qualification": "Assistant mode 2 research acceptance only. A stronger authority/exercise study needs permitted historical statutory text and original recommendation/decision/reasons, then agreement/settlement evidence. No new canonical power/fiscal edge, policy adoption or hold release.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "reported_counts": {
+    "applications": 3096,
+    "withdrawn": 1,
+    "considered": 3095,
+    "approved": 587,
+    "ineligible": 51,
+    "recommended_but_not_funded": 6,
+    "College_of_Experts_members": 80,
+    "panels": 5,
+    "assessor_reports": 9402,
+    "reported_success_percent": 19.0
+  },
+  "reported_AUD_project_life": {
+    "requested_all_considered": 1818835491,
+    "requested_approved": 362221320,
+    "allocated_approved_may_include_indicative": 258691272
+  },
+  "temporal_scope": {
+    "observed_on": "2026-11-04",
+    "application_open_label": "2020-11-11",
+    "application_close_label": "2021-02-24",
+    "announcement_date_index_label": "2021-12-24",
+    "funding_commencement_year_label": 2022,
+    "Act_metadata_interval": [
+      "2021-05-28",
+      "2022-04-01"
+    ],
+    "Act_metadata_id": "C2021C00227",
+    "actual_decision_date": null,
+    "historical_Act_text_read": false,
+    "full_historical_or_latest_rule_chain_verified": false
+  },
+  "stage_boundaries": {
+    "original_guidelines_and_individual_assessment_verified": false,
+    "actual_committee_minutes_and_CEO_recommendation_verified": false,
+    "original_Ministerial_decision_and_reasons_verified": false,
+    "historical_statutory_refusal_or_delegation_framework_verified": false,
+    "individual_review_disposition_verified": false,
+    "signed_agreement_or_actual_payment_verified": false,
+    "actual_research_completion_or_causal_impact_verified": false,
+    "canonical_actor_or_power_admitted": false
+  }
+}

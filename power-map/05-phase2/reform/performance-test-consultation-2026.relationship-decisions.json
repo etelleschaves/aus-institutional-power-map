@@ -1,0 +1,64 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-14T03:12:00Z",
+    "authorization_note": "User instructed Codex on 13 September 2026 to proceed with the recommended implementation steps; assertions were checked against the cited official source anchors.",
+    "reviewer": "MAW-AUS workspace owner (Codex-assisted)"
+  },
+  "batch_id": "rbt-b80015eaba2a50209c94cb1bdd0314ca",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 2
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "9042e95a9e58572365b418f9c5d51593b2f0ec9a6403d162d17f243e4d7aa195",
+      "object_id": "ent-2e153f69643e5b7fb74d3003ae151f5b",
+      "predicate": "PROPOSES_CHANGE_TO",
+      "qualifiers": {
+        "adopted": false,
+        "components": [
+          "benchmark treatment for emerging and alternative assets",
+          "risk-adjusted returns",
+          "regular benchmark review",
+          "possible expansion to additional products"
+        ]
+      },
+      "queue_item_id": "rev-64ad262ed2ad50b98ae6549ffff61e88",
+      "rationale": "Create the declared Australian Treasury consultation paper source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-fc88d69e49df5180aeac865349bb031f",
+      "source_external_key": "relationship:c2026-763205:proposes-change-to:Part6A",
+      "source_record_id": "srec-a94250d67bb15299afbc025dff50b78b",
+      "subject_id": "ent-20a594711c355c6fa0f906f7dc8d25d0"
+    },
+    {
+      "action": "create",
+      "expected_candidate_sha256": "cd52bb47d34bc44504ec38e5ef140021d5d4377345a1068845a0400e1a2b63f3",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "RESPONSIBLE_FOR",
+      "qualifiers": {
+        "function": "consultation owner and policy department"
+      },
+      "queue_item_id": "rev-e5fc44a8949152c99c5e154a430d9770",
+      "rationale": "Create the declared Australian Treasury consultation paper source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-afdaa6b0ea665ae0b4b3e53d6ab93763",
+      "source_external_key": "relationship:treasury:responsible-for:c2026-763205",
+      "source_record_id": "srec-2e300eea203d57d1b52e78669d25beb2",
+      "subject_id": "ent-04b6dca104c55fa6bf53b31b82115529"
+    }
+  ],
+  "generated_at": "2026-09-14T03:12:00Z",
+  "ingest_run_id": "run-cd41684bcf3d56178de38c20f21b4ac6",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 2,
+    "held_decision_count": 0
+  },
+  "scope_id": "performance-test-consultation-paper-2026",
+  "status": "approved"
+}

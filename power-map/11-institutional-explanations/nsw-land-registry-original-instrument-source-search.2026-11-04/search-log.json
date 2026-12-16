@@ -1,0 +1,110 @@
+{
+  "recorded_on": "2026-11-04",
+  "queries": [
+    "site.registrargeneral.nsw.gov.au \"Concession Deed\" download",
+    "site.nsw.gov.au \"Australian Registry Investments\" \"delegation\" instrument",
+    "site.registrargeneral.nsw.gov.au \"delegation\" \"2017\"",
+    "\"\"Australian Registry Investments\"\" \"\"instrument of delegation\"\"",
+    "\"\"land registry\"\" \"\"Concession Deed\"\" \"\"disclosure\"\" NSW",
+    "site.registrargeneral.nsw.gov.au \"delegations\" \"instrument\"",
+    "\"Titling and Registry Services\" \"Concession Deed\" pdf",
+    "\"Australian Registry Investments\" \"delegated\" \"Minister\" 2017 gazette",
+    "\"NSW\" \"land registry\" \"concession deed\" public contract disclosure"
+  ],
+  "query_calls": 3,
+  "unique_primary_targets": 2,
+  "readable_primary_publications": 2,
+  "guarded_source_operations": 2,
+  "failed_source_requests": [],
+  "new_access_denials": 0,
+  "technical_failed_request_attempts": 0,
+  "failed_requests_repeated": 0,
+  "inherited_stopped_targets_requested": 0,
+  "stopped_domains_requested": 0,
+  "source_bytes_saved": 0,
+  "visual_pages_requested": 0,
+  "pending_current_task_actions": false,
+  "inherited_BEEC_download_outcome_uncertain": true,
+  "excluded_RSL_artifact_accessed": false,
+  "external_action": false,
+  "preflight": {
+    "inherited_next_step_ref": {
+      "path": "power-map/11-institutional-explanations/nsw-land-registry-concession-oversight-metrics.2026-11-04/next-step.json",
+      "sha256": "15de18630fb9d0ea9814245514507d7b6e55207db58efa9f04b4d688eb1ffa0a"
+    },
+    "stops_checked": 100,
+    "aliases_checked": [
+      "https://www.agriculture.gov.au/sites/default/files/documents/primary-industries-levies-and-charges-disbursement-(horticultural-industry-body)-declaration-2024.pdf",
+      "https://www.accc.gov.au/system/files/nbn-co-response-accan-submission-nbn-co-replacement-module.pdf?download=y&ref=0",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette+2022+2022-473.pdf",
+      "https://gazette.legislation.nsw.gov.au/so/download.w3p?id=Gazette_2022_2022-473.pdf"
+    ],
+    "domains_checked": [
+      "abcb.gov.au"
+    ],
+    "additional_current_task_restrictions": [
+      {
+        "url": "https://www.infrastructure.gov.au/sites/default/files/documents/minister-rowland-signed-letter-to-chair-of-auda-march2025-pdf.pdf",
+        "reason": "Previously uninspectable PDF; current instruction says avoid blind retry. No request this turn."
+      },
+      {
+        "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+        "reason": "Search-only related CDDP copy is not a permitted route to recover the failed national policy; exact version/byte equivalence unverified. Not requested and not counted as a failed primary target."
+      }
+    ],
+    "related_copy_restriction": {
+      "url": "https://leichhardt.swimmingclub.org.au/wp-content/uploads/2024/11/NIF-Complaints-Disputes-and-Discipline-Policy-2023-SIA-Approved.pdf",
+      "status": "search_only_not_opened_not_a_permitted_failed_policy_recovery",
+      "qualification": "Similar policy title/filename, but exact content/version or byte equivalence unverified. Do not use as recovery; not counted as a requested target or observed redirect."
+    },
+    "unavailable_visual_requests_preserved": [
+      {
+        "url": "https://www.infrastructureaustralia.gov.au/sites/default/files/2022-08/Evaluation%20Summary%20-%20Dungowan%20Dam%20and%20Pipeline.pdf",
+        "pdf_zero_based_pages_requested": [
+          0,
+          4
+        ],
+        "physical_pages_requested": [
+          1,
+          5
+        ],
+        "calls": 1,
+        "inspectable_images_returned": false,
+        "visual_review_completed": false,
+        "repeated": false,
+        "restriction": "Do not blindly repeat these screenshot requests or claim visual review. Original PDF text was readable; this is a rendering/inspection limit, not an unread PDF body or observed HTTP/access denial."
+      }
+    ],
+    "source_operations": [
+      {
+        "url": "https://www.registrargeneral.nsw.gov.au/regulator/regulatory-approach",
+        "action": "Inspect public regulatory index or contemporaneous agency presentation for original-instrument lead; not original instrument unless contents establish it",
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:10:47.001380+00:00",
+        "outcome": "Readable current regulatory approach/index;links to charter,principles,policy,audits. No executed deed/delegation body identified on this inspected page."
+      },
+      {
+        "url": "https://www.registrargeneral.nsw.gov.au/__data/assets/pdf_file/0010/324496/Presentation-to-Registrars-of-Title-Conference-Edinburgh.pdf",
+        "action": "Inspect public regulatory index or contemporaneous agency presentation for original-instrument lead; not original instrument unless contents establish it",
+        "preflight_passed": true,
+        "stops_at_preflight": 100,
+        "aliases_at_preflight": 4,
+        "additional_restrictions_checked": 2,
+        "recorded_at_utc": "2026-11-04T08:10:47.001440+00:00",
+        "outcome": "Readable14page contemporaneous25October2017agency presentation;describes signed deed and regulation,not executed deed or delegation instrument."
+      }
+    ],
+    "new_failures": []
+  },
+  "coverage": "Nine queries in three calls:official deed/download references,NSW/ORGdelegation terms,disclosure,exact concession title and2017Gazette context. Two queries included doubled phrase delimiters and generated noisy unrelated results;exact strings preserved,no silent replay. Two public official publications opened;no matching original deed/delegation found within coverage.",
+  "not_opened": [
+    "Failed ownership announcement,www/host/path/encoding/copy/browser/cache/archive recovery,stopped NSWGazette or legislative routes.",
+    "Search-only annual reports,audit account,RIS,other-jurisdiction concessions,unrelated council/DCJ/other delegations,third-party APIs/news/social/copies not primary instrument proof.",
+    "No complete BuyNSW/contracts/disclosure index,all Gazette periods,amendment/revocation/assignee chain,original signature/schedule or matching instrument URL identified.",
+    "No new statutory framework substitution,private/paid property/company/trust record,direct API,source bytes/hash/archive,visual PDF audit,contact/FOI request/submission/payment/upload or external action."
+  ],
+  "result": "Four bounded publication/process findings only. Original-instrument gap remains;no new failure/stop,retry/recovery or negative existence/authority/current-status inference. Integrate and pause chain pending a specific legitimate primary lead."
+}

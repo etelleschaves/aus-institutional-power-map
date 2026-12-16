@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maw-aus.local/schemas/historical-product-outcomes.v0.1.0.schema.json",
+  "title": "MAW-AUS historical product outcomes read model",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "snapshotDate",
+    "snapshotSha256",
+    "dataSource",
+    "collection",
+    "stats",
+    "filterValues",
+    "outcomes",
+    "controls"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "0.1.0" },
+    "snapshotDate": { "type": "string", "format": "date" },
+    "snapshotSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "dataSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "datasetId", "operations"],
+      "properties": {
+        "kind": { "const": "canonical_query_contract" },
+        "datasetId": { "const": "apra-2021-performance-result-product-identities" },
+        "operations": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "collection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "eventDate", "description"],
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "eventDate": { "type": "string", "format": "date" },
+        "description": { "type": "string", "minLength": 1 }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "total",
+        "pass",
+        "fail",
+        "passDueToShortHistory",
+        "presentInCurrentSnapshot",
+        "notPresentInCurrentSnapshot",
+        "exactNameMappings",
+        "reviewedLabelVariants",
+        "highConfidenceMappings",
+        "mediumConfidenceMappings",
+        "evidenceAnchors"
+      ],
+      "properties": {
+        "total": { "$ref": "#/$defs/nonNegativeInteger" },
+        "pass": { "$ref": "#/$defs/nonNegativeInteger" },
+        "fail": { "$ref": "#/$defs/nonNegativeInteger" },
+        "passDueToShortHistory": { "$ref": "#/$defs/nonNegativeInteger" },
+        "presentInCurrentSnapshot": { "$ref": "#/$defs/nonNegativeInteger" },
+        "notPresentInCurrentSnapshot": { "$ref": "#/$defs/nonNegativeInteger" },
+        "exactNameMappings": { "$ref": "#/$defs/nonNegativeInteger" },
+        "reviewedLabelVariants": { "$ref": "#/$defs/nonNegativeInteger" },
+        "highConfidenceMappings": { "$ref": "#/$defs/nonNegativeInteger" },
+        "mediumConfidenceMappings": { "$ref": "#/$defs/nonNegativeInteger" },
+        "evidenceAnchors": { "$ref": "#/$defs/nonNegativeInteger" }
+      }
+    },
+    "filterValues": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["results", "currentPresence", "productTypes", "matchConfidence"],
+      "properties": {
+        "results": { "type": "array", "items": { "enum": ["pass", "fail"] }, "uniqueItems": true },
+        "currentPresence": {
+          "type": "array",
+          "items": { "enum": ["present_in_current_snapshot", "not_present_in_current_snapshot"] },
+          "uniqueItems": true
+        },
+        "productTypes": { "type": "array", "items": { "type": "string", "minLength": 1 }, "uniqueItems": true },
+        "matchConfidence": { "type": "array", "items": { "enum": ["high", "medium", "low"] }, "uniqueItems": true }
+      }
+    },
+    "outcomes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/outcome" }
+    },
+    "controls": {
+      "type": "object",
+      "required": ["record_scope", "missing_data", "non_inference", "continuity", "result_semantics"],
+      "additionalProperties": { "type": "string" },
+      "properties": {
+        "record_scope": { "type": "string" },
+        "missing_data": { "type": "string" },
+        "non_inference": { "type": "string" },
+        "continuity": { "type": "string" },
+        "result_semantics": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "nonNegativeInteger": { "type": "integer", "minimum": 0 },
+    "nullableString": { "type": ["string", "null"] },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidenceKind",
+        "evidenceSourceId",
+        "anchorId",
+        "anchorType",
+        "locator",
+        "paraphrase",
+        "sourceType",
+        "sourceTitle",
+        "publisher",
+        "sourceUrl",
+        "contentHash",
+        "publishedAt",
+        "retrievedAt",
+        "archivedLocation"
+      ],
+      "properties": {
+        "evidenceKind": { "enum": ["outcome", "product_identity"] },
+        "evidenceSourceId": { "type": "string", "minLength": 1 },
+        "anchorId": { "$ref": "#/$defs/nullableString" },
+        "anchorType": { "$ref": "#/$defs/nullableString" },
+        "locator": { "$ref": "#/$defs/nullableString" },
+        "paraphrase": { "$ref": "#/$defs/nullableString" },
+        "sourceType": { "type": "string", "minLength": 1 },
+        "sourceTitle": { "type": "string", "minLength": 1 },
+        "publisher": { "type": "string", "minLength": 1 },
+        "sourceUrl": { "type": "string", "format": "uri" },
+        "contentHash": { "$ref": "#/$defs/nullableString" },
+        "publishedAt": { "type": ["string", "null"], "format": "date" },
+        "retrievedAt": { "type": "string", "minLength": 1 },
+        "archivedLocation": { "$ref": "#/$defs/nullableString" }
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "eventId",
+        "eventDate",
+        "productId",
+        "productUniqueIdentifier",
+        "historicalProductName",
+        "canonicalProductName",
+        "currentProductName",
+        "canonicalProductStatus",
+        "currentPresence",
+        "historicalProductType",
+        "historicalRse",
+        "historicalResultSourceRow",
+        "result",
+        "publishedResultIndicator",
+        "passDueToShortHistory",
+        "identity",
+        "evidence"
+      ],
+      "properties": {
+        "eventId": { "type": "string", "minLength": 1 },
+        "eventDate": { "type": "string", "format": "date" },
+        "productId": { "type": "string", "minLength": 1 },
+        "productUniqueIdentifier": { "type": "string", "pattern": "^[0-9]{14}$" },
+        "historicalProductName": { "type": "string", "minLength": 1 },
+        "canonicalProductName": { "type": "string", "minLength": 1 },
+        "currentProductName": { "$ref": "#/$defs/nullableString" },
+        "canonicalProductStatus": { "type": "string", "minLength": 1 },
+        "currentPresence": { "enum": ["present_in_current_snapshot", "not_present_in_current_snapshot"] },
+        "historicalProductType": { "type": "string", "minLength": 1 },
+        "historicalRse": { "type": "string", "minLength": 1 },
+        "historicalResultSourceRow": { "type": "integer", "minimum": 1 },
+        "result": { "enum": ["pass", "fail"] },
+        "publishedResultIndicator": { "enum": ["Pass", "Pass*", "Fail"] },
+        "passDueToShortHistory": { "type": "boolean" },
+        "identity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["decisionSet", "matchMethod", "confidence"],
+          "properties": {
+            "decisionSet": { "const": "apra-2021-performance-result-product-identities" },
+            "matchMethod": { "type": "string", "minLength": 1 },
+            "confidence": { "enum": ["high", "medium", "low"] }
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/evidence" }
+        }
+      }
+    }
+  }
+}

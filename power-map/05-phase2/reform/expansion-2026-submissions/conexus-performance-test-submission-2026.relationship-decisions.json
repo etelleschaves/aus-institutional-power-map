@@ -1,0 +1,42 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:31:19Z",
+    "authorization_note": "Project owner E approved the consolidated 2026 submission relationship review on 16 September 2026.",
+    "reviewer": "E"
+  },
+  "batch_id": "rbt-d021ba310b735da6a44875f4370fd41e",
+  "batch_type": "relationship_assertion_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "expected_candidate_sha256": "efb64cb82248ca5cb4d76bc2d16e49915e9fe78002b7eb92bf4d550e009c8b21",
+      "object_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "predicate": "SUBMITS_TO",
+      "qualifiers": {
+        "document": "public submission"
+      },
+      "queue_item_id": "rev-dd74b23873cd57f193649cc2e597b405",
+      "rationale": "Create the declared official institutional submission source-backed relationship.",
+      "reform_id": "ent-20a594711c355c6fa0f906f7dc8d25d0",
+      "relationship_id": "rel-c2cb005ce82457d7ad9cba65159d729f",
+      "source_external_key": "relationship:conexus:submits-to:c2026-763205",
+      "source_record_id": "srec-7aa21a81ff5651b2ab51a786eec75c81",
+      "subject_id": "ent-2ce5f8b697dc55acb688be5a3fe328a2"
+    }
+  ],
+  "generated_at": "2026-09-16T18:31:00Z",
+  "ingest_run_id": "run-6d07590a6ae9560fb7082ec9192b372a",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_relationships": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "conexus-performance-test-submission-2026",
+  "status": "approved"
+}

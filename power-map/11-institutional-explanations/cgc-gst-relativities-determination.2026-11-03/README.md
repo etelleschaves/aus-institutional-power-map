@@ -1,0 +1,13 @@
+# CGC GST recommendations and Treasurer determination, 2025–26
+
+The original fiscal-institutions priority supports this bounded comparison. The [CGC publication page](https://www.cgc.gov.au/publications/gst-relativities-2025-26) dates the recommendations to **14 March 2025**; its [review page](https://www.cgc.gov.au/reports-for-government/2025-methodology-review/gst-relativities-2025-26) links the registered determination. All eight factors in [the recommendation table](https://www.cgc.gov.au/sites/default/files/2025-03/GST%20Sharing%20Relativities%202025-26_Final.pdf) match **section 5 of F2025L00709**. The [explanatory statement](https://www.legislation.gov.au/F2025L00709/asmade/2025-06-20/es/original/pdf) explicitly records the Treasurer’s acceptance. [Comparison](comparison.json) distinguishes recommendation, legal parameters and payment.
+
+The [instrument](https://www.legislation.gov.au/F2025L00709/asmade/2025-06-20/text/original/pdf) is dated **18 June 2025**, registered **20 June**, and says commencement is the following day: **21 June**, derived from that rule. The [Register’s Effective field](https://www.legislation.gov.au/F2025L00709/asmade/details) instead says **20 June**. Both remain recorded. Application to the 2025–26 payment year is a separate matter.
+
+The report’s dollar distribution is an estimate, excluding no-worse-off payments; neither it nor the fixed factors proves actual remittances or service outcomes. Consultation is an explanatory-statement account, without the original letters or replies. The historical enabling-law framework remains a separate next check.
+
+Five [qualified findings](findings.json) were accepted by the assistant under [delegated mode 2](decisions.json), without individual user or independent review. [Sources](sources.json), [anchors and four selected visual pages](anchors.json), [process and discrepancies](process.json), [search coverage](search-log.json), [verification](verification.json), [next task](next-step.json).
+
+Three Register captures succeeded. Four CGC captures timed out once and are stopped; their earlier text-reader evidence remains reference-only. Original scanned terms pages1–3 were not substantively reviewed. Temporary captures are not governed archives. No signature authentication, complete legal audit, payment verification or outcome assessment is claimed. All eleven holds and seven NSW gates remain unchanged.
+
+[Handover revision40](../../Project_handover_overnight_v40.2026-11-03.md) integrates both TPB packets and their gaps; this new fiscal case is not yet integrated there. No canonical/catalogue/schema/queue changes or external publication occurred.

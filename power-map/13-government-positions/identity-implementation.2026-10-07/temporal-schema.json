@@ -1,0 +1,544 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "recorded_on",
+    "status",
+    "canonical_import_authorized",
+    "holders_included",
+    "position_validity_changed",
+    "document_type",
+    "observations",
+    "claims",
+    "conflict_groups",
+    "limits"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "recorded_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "const": "local_sidecar_pilot_unreviewed"
+    },
+    "canonical_import_authorized": {
+      "const": false
+    },
+    "holders_included": {
+      "const": false
+    },
+    "position_validity_changed": {
+      "const": false
+    },
+    "document_type": {
+      "const": "claim_time_sidecar"
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source_id",
+          "source_record_ref",
+          "access_state",
+          "observation_kind",
+          "attempted_on",
+          "read_on",
+          "recorded_on",
+          "provenance_mode"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_record_ref": {
+            "$ref": "#/$defs/reference"
+          },
+          "access_state": {
+            "enum": [
+              "html_read",
+              "unavailable"
+            ]
+          },
+          "observation_kind": {
+            "enum": [
+              "substantive_read",
+              "access_attempt"
+            ]
+          },
+          "attempted_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "read_on": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "recorded_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "provenance_mode": {
+            "const": "reused_frozen_observation_not_new_retrieval"
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "subject_id",
+          "subject_ref",
+          "subject_layer",
+          "claim_scope",
+          "temporal_kind",
+          "purpose",
+          "claim_basis",
+          "value",
+          "precision",
+          "value_state",
+          "value_reason",
+          "event_status",
+          "observation_id",
+          "evidence",
+          "recorded_on",
+          "review",
+          "propagation_targets",
+          "applied",
+          "applicability_scope"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subject_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subject_ref": {
+            "$ref": "#/$defs/reference"
+          },
+          "subject_layer": {
+            "enum": [
+              "source_edition",
+              "geographic_context",
+              "rule"
+            ]
+          },
+          "claim_scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "temporal_kind": {
+            "enum": [
+              "publication",
+              "page_update",
+              "document_as_at",
+              "announcement",
+              "determination",
+              "effective_from",
+              "effective_to"
+            ]
+          },
+          "purpose": {
+            "enum": [
+              "source_description",
+              "formal_determination",
+              "enrolment",
+              "ordinary_federal_election_use",
+              "by_election_use"
+            ]
+          },
+          "claim_basis": {
+            "enum": [
+              "source_metadata",
+              "schedule",
+              "occurrence",
+              "effective_rule",
+              "assessment"
+            ]
+          },
+          "value": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "precision": {
+            "enum": [
+              "day",
+              "event_only",
+              "unknown"
+            ]
+          },
+          "value_state": {
+            "enum": [
+              "known",
+              "unknown",
+              "not_assessed",
+              "not_applicable"
+            ]
+          },
+          "value_reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "event_status": {
+            "enum": [
+              null,
+              "planned",
+              "reported_completed",
+              "not_assessed"
+            ]
+          },
+          "observation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source_id",
+              "source_record_ref",
+              "fact_ref",
+              "claim_locator",
+              "raw_wording",
+              "wording_basis"
+            ],
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_record_ref": {
+                "$ref": "#/$defs/reference"
+              },
+              "fact_ref": {
+                "$ref": "#/$defs/reference"
+              },
+              "claim_locator": {
+                "type": "string",
+                "minLength": 1
+              },
+              "raw_wording": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "wording_basis": {
+                "enum": [
+                  "recorded_source_locator_excerpt",
+                  "recorded_observation_value",
+                  "not_applicable"
+                ]
+              }
+            }
+          },
+          "recorded_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "review": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "state",
+              "reviewer",
+              "reviewed_on",
+              "rationale"
+            ],
+            "properties": {
+              "state": {
+                "const": "unreviewed"
+              },
+              "reviewer": {
+                "type": "null"
+              },
+              "reviewed_on": {
+                "type": "null"
+              },
+              "rationale": {
+                "type": "null"
+              }
+            }
+          },
+          "propagation_targets": {
+            "type": "array",
+            "maxItems": 0
+          },
+          "applied": {
+            "const": false
+          },
+          "applicability_scope": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "jurisdiction_scope",
+              "chamber_scope"
+            ],
+            "properties": {
+              "jurisdiction_scope": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "chamber_scope": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "conflict_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "claim_ids",
+          "review_state",
+          "resolution"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "claim_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 2,
+            "uniqueItems": true
+          },
+          "review_state": {
+            "const": "pending"
+          },
+          "resolution": {
+            "type": "null"
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file",
+        "sha256",
+        "pointer"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "pointer": {
+          "type": "string",
+          "pattern": "^/"
+        }
+      }
+    },
+    "clarification_document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "recorded_on",
+        "status",
+        "canonical_import_authorized",
+        "holders_included",
+        "position_validity_changed",
+        "document_type",
+        "clarifications",
+        "limits"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "0.1.0"
+        },
+        "recorded_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "const": "local_sidecar_pilot_unreviewed"
+        },
+        "canonical_import_authorized": {
+          "const": false
+        },
+        "holders_included": {
+          "const": false
+        },
+        "position_validity_changed": {
+          "const": false
+        },
+        "document_type": {
+          "const": "retrieval_clarification_sidecar"
+        },
+        "clarifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "source_id",
+              "legacy_temporal_ref",
+              "legacy_source_ref",
+              "original_observed_on",
+              "original_accessed_on",
+              "original_access_state",
+              "interpretation",
+              "observation_kind",
+              "attempted_on",
+              "read_on",
+              "substantive_claims",
+              "legacy_fields_rewritten",
+              "recorded_on",
+              "reason",
+              "review"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "legacy_temporal_ref": {
+                "$ref": "#/$defs/reference"
+              },
+              "legacy_source_ref": {
+                "$ref": "#/$defs/reference"
+              },
+              "original_observed_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "original_accessed_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "original_access_state": {
+                "const": "unavailable"
+              },
+              "interpretation": {
+                "const": "access_attempt_not_content_read"
+              },
+              "observation_kind": {
+                "const": "access_attempt"
+              },
+              "attempted_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "read_on": {
+                "type": "null"
+              },
+              "substantive_claims": {
+                "type": "array",
+                "maxItems": 0
+              },
+              "legacy_fields_rewritten": {
+                "const": false
+              },
+              "recorded_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "review": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "state",
+                  "reviewer",
+                  "reviewed_on",
+                  "rationale"
+                ],
+                "properties": {
+                  "state": {
+                    "const": "unreviewed"
+                  },
+                  "reviewer": {
+                    "type": "null"
+                  },
+                  "reviewed_on": {
+                    "type": "null"
+                  },
+                  "rationale": {
+                    "type": "null"
+                  }
+                }
+              }
+            }
+          },
+          "minItems": 9
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      }
+    }
+  }
+}

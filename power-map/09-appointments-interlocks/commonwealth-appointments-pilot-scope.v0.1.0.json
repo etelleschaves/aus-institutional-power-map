@@ -1,0 +1,202 @@
+{
+  "scope_version": "0.1.0",
+  "scope_id": "treasury-portfolio-current-appointments-2026-09-27",
+  "status": "proposed_pending_coworker_approval",
+  "as_of": "2026-09-27",
+  "purpose": "Test person, public-office, government-body and appointment-term modeling through a source-defined 25-50-row pilot without treating co-membership as evidence of influence or coordination.",
+  "research_questions": [
+    "Who is displayed in current appointment rows on the five selected Treasury-portfolio body pages at the capture timestamp?",
+    "Which selected bodies have overlapping verified appointment periods for the same human-reviewed person identity?",
+    "Which appointment authorities, if any, are directly evidenced rather than inferred from portfolio structure?"
+  ],
+  "source": {
+    "publisher": "Australian Government Department of Finance",
+    "system": "Directory.gov.au subset of the Organisation and Appointments Register",
+    "authority_url": "https://www.directory.gov.au/about-site",
+    "privacy_and_fields_url": "https://www.directory.gov.au/privacy",
+    "population_definition_url": "https://www.directory.gov.au/glossary",
+    "source_tier": 1,
+    "pages": [
+      {
+        "page_id": "apra-board",
+        "title": "Australian Prudential Regulation Authority (Board)",
+        "url": "https://www.directory.gov.au/portfolios/treasury/australian-prudential-regulation-authority/australian-prudential-regulation-authority-board",
+        "expected_occupied_rows": 4,
+        "expected_vacancy_rows": 1,
+        "last_updated_label_observed": "19 November 2021"
+      },
+      {
+        "page_id": "rba-payments-system-board",
+        "title": "Payments System Board of the Reserve Bank of Australia",
+        "url": "https://www.directory.gov.au/portfolios/treasury/reserve-bank-australia/payments-system-board-reserve-bank-australia",
+        "expected_occupied_rows": 8,
+        "expected_vacancy_rows": 0,
+        "last_updated_label_observed": "11 March 2025"
+      },
+      {
+        "page_id": "accc-board",
+        "title": "Australian Competition and Consumer Commission (Board)",
+        "url": "https://www.directory.gov.au/portfolios/treasury/australian-competition-and-consumer-commission/australian-competition-and-consumer-commission-board",
+        "expected_occupied_rows": 15,
+        "expected_vacancy_rows": 1,
+        "last_updated_label_observed": "19 November 2021"
+      },
+      {
+        "page_id": "board-of-taxation",
+        "title": "Board of Taxation",
+        "url": "https://www.directory.gov.au/portfolios/treasury/department-treasury/board-taxation",
+        "expected_occupied_rows": 8,
+        "expected_vacancy_rows": 0,
+        "last_updated_label_observed": "26 June 2024"
+      },
+      {
+        "page_id": "rba-monetary-policy-board",
+        "title": "Monetary Policy Board of the Reserve Bank of Australia",
+        "url": "https://www.directory.gov.au/portfolios/treasury/reserve-bank-australia/monetary-policy-board-reserve-bank-australia",
+        "expected_occupied_rows": 7,
+        "expected_vacancy_rows": 0,
+        "last_updated_label_observed": "11 March 2025"
+      }
+    ]
+  },
+  "population": {
+    "unit": "rendered current-board-appointment table row",
+    "selection_rule": "Include every row rendered beneath the Current board appointments heading on exactly the five approved pages at the capture timestamp.",
+    "occupied_row_rule": "A row with a named appointee is one appointment candidate even when the same displayed name appears in another role or body.",
+    "vacancy_rule": "Retain VACANT rows in source reconciliation only; never create a person, appointment event or person-to-body relationship from a vacancy.",
+    "expected_totals": {
+      "pages": 5,
+      "occupied_rows": 42,
+      "vacancy_rows": 2,
+      "distinct_normalized_name_strings": 37,
+      "cross_body_repeated_name_candidates": 4
+    },
+    "drift_rule": "Record a row-level delta from the audit counts. If the same five pages no longer yield 25-50 occupied rows, or the source table semantics change, stop and return to coworker scope review.",
+    "exclusions": [
+      "Vacancy rows from person identities, appointment events and person-to-body relationships.",
+      "Key contacts or senior executives displayed outside the Current board appointments table.",
+      "Appointments on any body page not named in this scope.",
+      "Former appointments not rendered in the captured table.",
+      "Private employment, corporate directorships or biographical claims not stated by an approved source.",
+      "Appointment authority inferred from portfolio membership or body sponsorship.",
+      "Influence, access, ideology, coordination, control, performance or policy-effect claims.",
+      "Cross-body person merges not approved through human identity review."
+    ]
+  },
+  "capture_controls": [
+    "Archive the unmodified HTML or equivalent page response for each approved URL with retrieval timestamp, canonical URL, HTTP metadata and SHA-256.",
+    "Retain the exact displayed body title, position, appointee string, start date, end date and page last-updated label.",
+    "Create an exact table-row locator and content hash for every occupied and vacancy row.",
+    "Preserve source date strings before normalization and report any parse ambiguity.",
+    "Do not collect or ingest contact details, residential information, gender or remuneration for this pilot.",
+    "Produce a five-page and row-count reconciliation before generating canonical proposals."
+  ],
+  "canonical_mapping": {
+    "entities": [
+      {
+        "source_role": "appointee",
+        "entity_type": "person",
+        "rule": "Create or match only after human identity review; names and honorifics are not identifiers."
+      },
+      {
+        "source_role": "appointed_body",
+        "entity_type": "organisation_or_arrangement",
+        "rule": "Match or create the body according to its authoritative legal and structural identity; do not force every board into one entity type."
+      },
+      {
+        "source_role": "distinct_position",
+        "entity_type": "office",
+        "rule": "Optional. Create only when evidence supports a persistent office distinct from its current occupant; never invent numbered ordinary-member seats."
+      }
+    ],
+    "events": [
+      {
+        "event_type": "appointment",
+        "cardinality": "one proposed event per occupied source row",
+        "event_date": "source start date",
+        "event_end_date": "source end date retained as displayed and normalized only under a documented date rule",
+        "participants": ["reviewed appointee", "appointed body", "distinct office when applicable"],
+        "required_attributes": ["source page ID", "exact displayed position", "exact appointee string", "exact start-date string", "exact end-date string", "row locator"]
+      }
+    ],
+    "relationships": [
+      {
+        "predicate": "MEMBER_OF",
+        "status": "primary",
+        "subject": "reviewed person",
+        "object": "appointed body",
+        "validity": "source appointment term",
+        "basis": "appointment event and exact row evidence"
+      },
+      {
+        "predicate": "HOLDS_OFFICE",
+        "status": "conditional",
+        "subject": "reviewed person",
+        "object": "reviewed distinct office",
+        "validity": "source appointment term",
+        "basis": "appointment event and evidence that the position is a persistent office"
+      },
+      {
+        "predicate": "APPOINTS",
+        "status": "conditional",
+        "subject": "directly evidenced appointing actor",
+        "object": "person or office",
+        "validity": "date or term supported by the appointing evidence",
+        "basis": "separate direct evidence that the actor exercised appointment authority; never portfolio inference"
+      }
+    ],
+    "derived_application_views": [
+      {
+        "name": "shared_appointee",
+        "canonical_relationship_created": false,
+        "rule": "Return two selected bodies only when the same human-reviewed person has two verified appointment records whose validity periods overlap.",
+        "required_inputs": ["two verified appointment events", "two verified MEMBER_OF or HOLDS_OFFICE relationships", "approved same-person identity", "computed overlap interval"],
+        "prohibited_label": "SHARES_DIRECTOR_WITH unless both source roles are actually verified director roles and the ontology rule is independently satisfied"
+      }
+    ],
+    "evidence": {
+      "source_tier": 1,
+      "record_anchor": "one exact captured table row per appointment event and relationship",
+      "required_trace": ["source snapshot ID", "source page ID", "canonical URL", "retrieval timestamp", "row locator", "row content hash", "page content hash"]
+    }
+  },
+  "identity_rules": [
+    "Retain each displayed name exactly; remove honorifics or suffixes only in a separate candidate-normalization field.",
+    "Treat an equal normalized name as a possible match, never as an automatic merge.",
+    "Require human review for every person create, match and cross-body same-person decision.",
+    "Require at least two compatible anchors for a cross-body person match, such as full displayed name plus overlapping official role evidence or another authoritative biographical source.",
+    "Keep person, office, appointed body and portfolio as separate canonical identities.",
+    "Use immutable internal canonical IDs and retain source-specific page or record keys only as external identifiers; do not assume an OAR-generated ID is permanent without documentation.",
+    "Never create a person record for VACANT.",
+    "Do not infer family, factional or personal relationships from surnames or co-membership.",
+    "Retain 1 January 2099 verbatim as a source end date unless authoritative documentation establishes a sentinel meaning; do not silently convert it to an open interval."
+  ],
+  "interpretation_controls": [
+    "An appointment record means only that the official Directory page displayed the person, position and term at the capture timestamp.",
+    "A displayed appointment does not prove attendance, participation, influence, access, ideology, representation of another employer, performance or policy effect.",
+    "A shared appointee does not establish coordination, control, information flow, agreement or institutional capture.",
+    "The pilot is complete only for rendered rows on the five captured pages, not for statutory membership, all ex-officio positions, all Treasury bodies or appointment history.",
+    "A missing row or body is not evidence that an appointment or relationship does not exist outside the approved source boundary.",
+    "Page last-updated labels and appointment dates are different fields and must not be conflated.",
+    "No living-person assertion may be marked verified without an exact evidence anchor and human review."
+  ],
+  "exit_criteria": [
+    "The coworker has approved the exact locked scope before any source capture begins.",
+    "All five source pages are archived content-addressably and reconcile to every rendered occupied and vacancy row.",
+    "Every occupied row is accounted for as proposed, matched, created, rejected or held, and every unresolved record has an open review item.",
+    "Every person identity decision and cross-body match has a recorded human reviewer, rationale and evidence.",
+    "Every proposed event and relationship validates against the existing canonical schemas and controlled vocabulary.",
+    "All shared-appointee application results reproduce from verified dated inputs and create no generic SHARES_DIRECTOR_WITH relationship.",
+    "A coverage report states snapshot, rendered-row, ex-officio, identity and interpretation limitations.",
+    "A separate manifest approval and explicit apply confirmation are obtained before any canonical write."
+  ],
+  "release_gates": {
+    "coworker_scope_approval_required": true,
+    "source_capture_authorized": false,
+    "canonical_proposal_generation_authorized": false,
+    "canonical_application_authorized": false,
+    "domain_registry_change_authorized": false,
+    "site_deployment_authorized": false,
+    "mcp_deployment_authorized": false
+  }
+}

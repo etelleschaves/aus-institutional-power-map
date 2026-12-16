@@ -1,0 +1,86 @@
+{
+  "recorded_on": "2026-11-03",
+  "queries": [
+    {
+      "q": "National Electricity Rules historical versions May 2025 6.18 pricing proposals",
+      "domain": "aemc.gov.au"
+    },
+    {
+      "q": "National Electricity South Australia Act 1996 historical May 2025 National Electricity Law",
+      "domain": "legislation.sa.gov.au"
+    },
+    {
+      "q": "\"National Electricity Rules\" \"2025\" \"May\" \"version\"",
+      "domain": "aemc.gov.au"
+    },
+    {
+      "q": "\"National Electricity\" \"227\" \"2025\"",
+      "domain": "energy-rules.aemc.gov.au"
+    }
+  ],
+  "coverage": "Official SA Act index/cover/contents; public AEMC edition summaries and historic version filter. NER chapters 6,9,11 retrieved once. Selected 6.18 clauses,6.11.3,9.29.5,11.72\u201373,11.141 and11.143 read, plus search for 6.18, South Australia, SA Power, first regulatory year. Not exhaustive Chapter8A/Chapter10 or regulatory-instrument review.",
+  "reader_limit": "NER summary/chapter pages returned no readable lines in web reader; ordinary public browser edition UI worked without access-control challenge. Independent edition records were identified separately from denied general landing page.",
+  "download_attempts": [
+    {
+      "url": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/national-electricity-south-australia-act-1996/2025.12.17/1996.44.auth.pdf",
+      "started_at": "2026-11-03T11:24:25.269945+00:00",
+      "error": "HTTP Error 403: Forbidden",
+      "completed_at": "2026-11-03T11:24:26.091803+00:00"
+    },
+    {
+      "url": "https://aemc-dra-production-s3.s3.ap-southeast-2.amazonaws.com/public/rules/27369e8c88612d16dc148b151b94b4718de2cf5a/assets/files/NER%20-%20v227%20-%20Chapter%206-cover.pdf",
+      "started_at": "2026-11-03T11:24:25.270177+00:00",
+      "status": 200,
+      "final_url": "https://aemc-dra-production-s3.s3.ap-southeast-2.amazonaws.com/public/rules/27369e8c88612d16dc148b151b94b4718de2cf5a/assets/files/NER%20-%20v227%20-%20Chapter%206-cover.pdf",
+      "content_type": "application/pdf",
+      "path": "/tmp/maw-sapn-law-20261103/ner6.pdf",
+      "bytes": 603520,
+      "sha256": "7e67273d06d430db3515da31a617d63eef11d9c072cca86e36723f9ce05a15dd",
+      "completed_at": "2026-11-03T11:24:27.332855+00:00"
+    },
+    {
+      "url": "https://aemc-dra-production-s3.s3.ap-southeast-2.amazonaws.com/public/rules/27369e8c88612d16dc148b151b94b4718de2cf5a/assets/files/NER%20-%20v227%20-%20Chapter%209-cover.pdf",
+      "started_at": "2026-11-03T11:24:25.270295+00:00",
+      "status": 200,
+      "final_url": "https://aemc-dra-production-s3.s3.ap-southeast-2.amazonaws.com/public/rules/27369e8c88612d16dc148b151b94b4718de2cf5a/assets/files/NER%20-%20v227%20-%20Chapter%209-cover.pdf",
+      "content_type": "application/pdf",
+      "path": "/tmp/maw-sapn-law-20261103/ner9.pdf",
+      "bytes": 361762,
+      "sha256": "a21d5629c4279887f60a8a5383f03d6efa7d7a4ca217c69c02ed840d8430464c",
+      "completed_at": "2026-11-03T11:24:27.093021+00:00"
+    },
+    {
+      "url": "https://aemc-dra-production-s3.s3.ap-southeast-2.amazonaws.com/public/rules/27369e8c88612d16dc148b151b94b4718de2cf5a/assets/files/NER%20-%20v227%20-%20Chapter%2011-cover.pdf",
+      "started_at": "2026-11-03T11:24:25.270398+00:00",
+      "status": 200,
+      "final_url": "https://aemc-dra-production-s3.s3.ap-southeast-2.amazonaws.com/public/rules/27369e8c88612d16dc148b151b94b4718de2cf5a/assets/files/NER%20-%20v227%20-%20Chapter%2011-cover.pdf",
+      "content_type": "application/pdf",
+      "path": "/tmp/maw-sapn-law-20261103/ner11.pdf",
+      "bytes": 1459418,
+      "sha256": "c0ce9889d1bd618b43d9d6d0a78a8178e0a2ae76f48957ec8d3cfa5a8a7bb001",
+      "completed_at": "2026-11-03T11:24:27.710872+00:00"
+    }
+  ],
+  "new_access_denials": [
+    {
+      "url": "https://www.aemc.gov.au/energy-rules/national-electricity-rules",
+      "action": "web-reader open general landing page",
+      "reason": "HTTP403",
+      "outcome": "denied; route stopped, no retry or alternate rendering of this target"
+    },
+    {
+      "url": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/national-electricity-south-australia-act-1996/2025.12.17/1996.44.auth.pdf",
+      "action": "download authorised SA historical Act PDF to /tmp",
+      "reason": "HTTP Error 403: Forbidden",
+      "outcome": "denied; no bytes, no retry or alternate route after denial; only pre-denial cover/contents observations retained"
+    }
+  ],
+  "successful_downloads": 3,
+  "failed_downloads": 1,
+  "failed_downloads_retried": false,
+  "prior_AER_targets_retried": false,
+  "denied_sources_retried": false,
+  "bypass_attempted": false,
+  "outreach_upload_publication": false,
+  "pending_or_uncertain_actions": false
+}

@@ -1,0 +1,282 @@
+{
+  "version": "0.2.0",
+  "created_on": "2026-10-20",
+  "purpose": "Case-specific preservation guards derived from the reviewed Grattan stress test and the BBC/Regis pilots. These checks detect recurrence of known errors in these cases; they do not establish general factual or legal truth.",
+  "basis": [
+    "power-map/14-article-lens/review/grattan-gas-independent-review.2026-10-20.json",
+    "power-map/14-article-lens/research/grattan-gas.2026-10-20/recommendation-coverage.json",
+    "power-map/14-article-lens/research/grattan-gas.2026-10-20/final-verification.json",
+    "power-map/14-article-lens/review/bbc-independent-review.json",
+    "power-map/14-article-lens/review/regis-independent-review.json"
+  ],
+  "manual_review_obligations": [
+    "Read the cited source passage and establish that its meaning, population and material qualifiers survive the paraphrase. Passing a substring assertion is not semantic verification.",
+    "Check whether the source supports institutional authority, announcement, proposal or an exercised action. Structural modes cannot independently determine which account is true.",
+    "Check historical applicability, jurisdictional exceptions and staged commencement against the actual legal edition. Dates copied from reviewed notes are not a fresh legal audit.",
+    "Before comparing quantities, establish the subject, period, unit, scenario and edition. A valid unit conversion does not reconcile capacity with actual output.",
+    "Confirm the scope of each review and its exact content digest. Assistant review is not human approval; no prior approval is inherited by new annotations.",
+    "The coverage denominator is a reviewed enumeration of the selected recommendation bullets, not proof that all ideas, entities or claims in the report have been extracted.",
+    "Verify reader qualifiers and evidence in their rendered context, including keyboard use, filters and later-evidence visibility."
+  ],
+  "cases": [
+    {
+      "id": "supply-not-demand",
+      "title": "The 85 TJ/PJ discrepancy concerns availability/supply, not demand",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-numberaudit", "field": "text", "op": "contains", "value": "85 PJ"},
+        {"collection": "case.claims", "id": "c-numberaudit", "field": "text", "op": "contains", "value": "85 TJ daily availability"},
+        {"collection": "case.claims", "id": "c-numberaudit", "field": "limits", "op": "contains", "value": "Availability is supply, not demand"}
+      ],
+      "review_obligation": "Do not silently repair the report's printed unit or assume an intended daily series."
+    },
+    {
+      "id": "esem-queensland-exception",
+      "title": "March ESEM agreement excludes Queensland",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-esemstage", "field": "text", "op": "contains", "value": "excluding Queensland"},
+        {"collection": "case.claims", "id": "c-esemstage", "field": "limits", "op": "contains", "value": "cannot infer unanimous national adoption"}
+      ],
+      "review_obligation": "Distinguish agreement/in-principle responses from legislation, procurement and implementation."
+    },
+    {
+      "id": "announced-observer-facilitator",
+      "title": "AER and LEK roles are announced, not proven performed",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "claim_details", "id": "c-codesign", "key": "claim_id", "field": "mode", "op": "equals", "value": "announcement"},
+        {"collection": "connection_details", "id": "x-observer", "key": "connection_id", "field": "mode", "op": "equals", "value": "announcement"},
+        {"collection": "connection_details", "id": "x-facilitator", "key": "connection_id", "field": "mode", "op": "equals", "value": "announcement"},
+        {"collection": "case.claims", "id": "c-codesign", "field": "limits", "op": "contains", "value": "not verified attendance"}
+      ],
+      "review_obligation": "Do not turn an announced role into actual attendance, facilitation or final administrator powers."
+    },
+    {
+      "id": "aemo-conditional-authority",
+      "title": "Ongoing monitoring and threat-qualified directions remain distinct",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-aemopowers", "field": "text", "op": "contains", "value": "monitoring and threat identification"},
+        {"collection": "case.claims", "id": "c-aemopowers", "field": "text", "op": "contains", "value": "threat-qualified"},
+        {"collection": "case.claims", "id": "c-aemopowers", "field": "text", "op": "contains", "value": "excluding small customers"},
+        {"collection": "claim_details", "id": "c-aemopowers", "key": "claim_id", "field": "conditions", "op": "nonempty"},
+        {"collection": "claim_details", "id": "c-aemopowers", "key": "claim_id", "field": "jurisdictions", "op": "nonempty"},
+        {"collection": "connection_details", "id": "x-gas-direction", "key": "connection_id", "field": "mode", "op": "equals", "value": "authority"}
+      ],
+      "review_obligation": "A conditional power is neither a routine paid-response mechanism nor evidence of its exercise."
+    },
+    {
+      "id": "demand-response-preference",
+      "title": "R6C retains a preference, not merely permission, for demand response",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-r6c", "field": "text", "op": "contains", "value": "prefer demand reduction over supply-side solutions"},
+        {"collection": "claim_details", "id": "c-r6c", "key": "claim_id", "field": "mode", "op": "equals", "value": "proposal"}
+      ],
+      "review_obligation": "Check the recommendation separately from the later conditional SoLR rule."
+    },
+    {
+      "id": "regulated-new-rab-qualifiers",
+      "title": "R3B/R3E/R3G preserve their different network scopes",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-r3b", "field": "text", "op": "contains", "value": "regulated networks"},
+        {"collection": "case.claims", "id": "c-r3e", "field": "text", "op": "contains", "value": "new network expenditure"},
+        {"collection": "case.claims", "id": "c-r3g", "field": "text", "op": "contains", "value": "regulated asset base"}
+      ],
+      "review_obligation": "Do not drop qualifiers when shortening a recommendation label or summarising a group of recommendations."
+    },
+    {
+      "id": "cleanup-producers-not-only-lng",
+      "title": "R3H covers gas producers and does not borrow offshore authority",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-r3h", "field": "entity_ids", "op": "contains_item", "value": "a-gasproducers"},
+        {"collection": "case.entities", "id": "a-gasproducers", "field": "kind", "op": "equals", "value": "collective"},
+        {"collection": "case.entities", "id": "a-gasproducers", "field": "label", "op": "contains", "value": "not limited to LNG"},
+        {"collection": "case.claims", "id": "c-r3h", "field": "limits", "op": "contains", "value": "offshore-title guidance is a contrast, not its legal basis"}
+      ],
+      "review_obligation": "The proposed levy and existing offshore-title rules have different subjects and legal bases."
+    },
+    {
+      "id": "renewable-obligation-qualifiers",
+      "title": "R2E retains small, gradually increasing and largest-user qualifiers",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-r2e", "field": "text", "op": "contains", "value": "small, gradually increasing"},
+        {"collection": "case.claims", "id": "c-r2e", "field": "text", "op": "contains", "value": "largest users"},
+        {"collection": "claim_details", "id": "c-r2e", "key": "claim_id", "field": "mode", "op": "equals", "value": "proposal"}
+      ],
+      "review_obligation": "Certification is not evidence that this proposed purchase obligation already exists."
+    },
+    {
+      "id": "firming-volumes-existing-generators",
+      "title": "R4B/R4D preserve volume and existing-generator qualifications",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-r4b", "field": "text", "op": "contains", "value": "sufficient volumes"},
+        {"collection": "case.claims", "id": "c-r4d", "field": "text", "op": "contains", "value": "existing gas generators"}
+      ],
+      "review_obligation": "An adequacy forecast or tender-design proposal is not an executed investment."
+    },
+    {
+      "id": "cleanup-cost-not-liability-survey",
+      "title": "R7F surveys cleanup costs, not adjudicated liabilities",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-r7f", "field": "text", "op": "contains", "value": "survey likely cleanup costs"},
+        {"collection": "claim_details", "id": "c-r7f", "key": "claim_id", "field": "mode", "op": "equals", "value": "proposal"}
+      ],
+      "review_obligation": "Keep survey scope, existing duties, new standards and financial assurance separate."
+    },
+    {
+      "id": "nopta-branch-office-time",
+      "title": "July NOPTA branch additions do not become May office powers",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-noptafuture", "field": "text", "op": "contains", "value": "supporting NOPTA branch"},
+        {"collection": "case.claims", "id": "c-noptafuture", "field": "text", "op": "contains", "value": "not automatically new powers"},
+        {"collection": "case.claims", "id": "c-noptafuture", "field": "event_date.value", "op": "equals", "value": "2026-07-13"}
+      ],
+      "review_obligation": "Do not collapse the statutory office, its occupant and its supporting branch."
+    },
+    {
+      "id": "malabar-agreement-opening",
+      "title": "Malabar's 2020 agreement and 2023 opening retain separate dates",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-malabar", "field": "text", "op": "contains", "value": "November 2020"},
+        {"collection": "case.claims", "id": "c-malabar", "field": "text", "op": "contains", "value": "June 2023"},
+        {"collection": "claim_details", "id": "c-malabar", "key": "claim_id", "field": "dates", "op": "has_date", "value": {"value": "2020-11", "precision": "month"}},
+        {"collection": "claim_details", "id": "c-malabar", "key": "claim_id", "field": "dates", "op": "has_date", "value": {"value": "2023-06", "precision": "month"}}
+      ],
+      "review_obligation": "Agreement, disbursement, opening, capacity and continuous output are different events and measurements."
+    },
+    {
+      "id": "solr-late-staged",
+      "title": "SoLR's later final rule retains both scheduled commencement stages",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.sources", "id": "s-solrrule", "field": "availability_at_cutoff", "op": "equals", "value": "after"},
+        {"collection": "case.sources", "id": "s-solrrule", "field": "access", "op": "equals", "value": "full_text"},
+        {"collection": "claim_details", "id": "c-solrlimit", "key": "claim_id", "field": "dates", "op": "has_date", "value": {"value": "2026-07-16", "precision": "day"}, "kind": "commencement"},
+        {"collection": "claim_details", "id": "c-solrlimit", "key": "claim_id", "field": "dates", "op": "has_date", "value": {"value": "2027-04-01", "precision": "day"}, "kind": "commencement"},
+        {"collection": "case.claims", "id": "c-solrlimit", "field": "limits", "op": "contains", "value": "does not establish an actual tender"}
+      ],
+      "review_obligation": "The amending rule is not the complete consolidated framework, actual procurement or article-date knowledge."
+    },
+    {
+      "id": "biomethane-noncomparable",
+      "title": "Biomethane's apparent quantity conflict stays unresolved",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-biomethaneaudit", "field": "kind", "op": "equals", "value": "unknown"},
+        {"collection": "case.claims", "id": "c-biomethaneaudit", "field": "status", "op": "equals", "value": "unresolved"},
+        {"collection": "case.claims", "id": "c-biomethaneaudit", "field": "text", "op": "contains", "value": "Production versus capacity, period and coverage could differ"},
+        {"collection": "case.claims", "id": "c-biomethaneaudit", "field": "limits", "op": "contains", "value": "silently substitute"}
+      ],
+      "review_obligation": "A TJ-to-PJ conversion is valid arithmetic but does not reconcile different measurement populations."
+    },
+    {
+      "id": "brigalow-kogan-separate",
+      "title": "Adjacent Brigalow and Kogan Creek assets remain distinct",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-brigalow", "field": "text", "op": "contains", "value": "400 MW Brigalow"},
+        {"collection": "case.claims", "id": "c-brigalow", "field": "entity_ids", "op": "contains_item", "value": "a-brigalow"},
+        {"collection": "case.claims", "id": "c-brigalow", "field": "entity_ids", "op": "contains_item", "value": "a-kogan"},
+        {"collection": "case.connections", "id": "x-assetidentity", "field": "predicate", "op": "contains", "value": "separate adjoining assets"}
+      ],
+      "review_obligation": "Co-location is not identity and a planned capacity does not establish completion."
+    },
+    {
+      "id": "treasury-identity-hold",
+      "title": "Duplicate Treasury candidates remain ambiguous",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.entities", "id": "a-treasury", "field": "inventory.status", "op": "equals", "value": "ambiguous"},
+        {"collection": "case.entities", "id": "a-treasury", "field": "inventory.matches", "op": "length", "value": 2},
+        {"collection": "case.entities", "id": "a-treasury", "field": "inventory.note", "op": "contains", "value": "No selection, merge or canonical repair"}
+      ],
+      "review_obligation": "Neither visualisation nor matching may resolve this identity ambiguity by picking the first row."
+    },
+    {
+      "id": "isp-versions-not-interchangeable",
+      "title": "Later ISP projections do not silently replace earlier discussion",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-laterisp", "field": "text", "op": "contains", "value": "17 GW"},
+        {"collection": "case.claims", "id": "c-laterisp", "field": "text", "op": "contains", "value": "earlier 15 GW"},
+        {"collection": "case.claims", "id": "c-laterisp", "field": "text", "op": "contains", "value": "not a correction automatically applicable"}
+      ],
+      "review_obligation": "Check edition, scenario, capacity versus investment and plan dates before comparison."
+    },
+    {
+      "id": "network-disagreement-retained",
+      "title": "Network population and bill-rise disagreements remain unresolved",
+      "packet": "grattan-gas-2026-05-31",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-networktensions", "field": "kind", "op": "equals", "value": "unknown"},
+        {"collection": "case.claims", "id": "c-networktensions", "field": "text", "op": "contains", "value": "different universes"},
+        {"collection": "case.claims", "id": "c-r3f", "field": "text", "op": "contains", "value": "only without bill increases"}
+      ],
+      "review_obligation": "Do not smooth over contradictions to create one apparently coherent policy constraint."
+    },
+    {
+      "id": "bbc-announced-review-not-participation",
+      "title": "BBC pilot review collaborators are announced participants",
+      "packet": "bbc-openai-2026-09-24",
+      "assertions": [
+        {"collection": "claim_details", "id": "c-review-team", "key": "claim_id", "field": "mode", "op": "equals", "value": "announcement"},
+        {"collection": "connection_details", "id": "edge-review-asd", "key": "connection_id", "field": "mode", "op": "equals", "value": "announcement"},
+        {"collection": "case.claims", "id": "c-review-team", "field": "limits", "op": "contains", "value": "completed participation is not established"}
+      ],
+      "review_obligation": "Do not turn terms of reference into proof that an institution performed every proposed role."
+    },
+    {
+      "id": "bbc-unknown-not-no-harm",
+      "title": "Unresolved exposure and referral questions are not affirmative negatives",
+      "packet": "bbc-openai-2026-09-24",
+      "assertions": [
+        {"collection": "claim_details", "id": "c-afp", "key": "claim_id", "field": "mode", "op": "equals", "value": "unknown"},
+        {"collection": "case.claims", "id": "c-personal-data", "field": "status", "op": "equals", "value": "unresolved"},
+        {"collection": "case.claims", "id": "c-personal-data", "field": "limits", "op": "contains", "value": "nor proof of no harm"}
+      ],
+      "review_obligation": "Keep attributed differences of certainty and do not infer a criminal finding or proof of no exposure."
+    },
+    {
+      "id": "regis-corporate-not-government",
+      "title": "Corporate development approval is not complete government permission",
+      "packet": "regis-underground-2024-05-07",
+      "assertions": [
+        {"collection": "claim_details", "id": "c-company", "key": "claim_id", "field": "mode", "op": "equals", "value": "announcement"},
+        {"collection": "case.claims", "id": "c-distinction", "field": "text", "op": "contains", "value": "not proof of complete government permission"},
+        {"collection": "case.claims", "id": "c-company", "field": "limits", "op": "contains", "value": "exact internal decision date unverified"}
+      ],
+      "review_obligation": "Keep corporate decision, reporting date, permit application and permit grant separate."
+    },
+    {
+      "id": "regis-jurisdiction-not-approval",
+      "title": "Regulatory relevance does not prove these developments were approved",
+      "packet": "regis-underground-2024-05-07",
+      "assertions": [
+        {"collection": "claim_details", "id": "c-demirs-remit", "key": "claim_id", "field": "mode", "op": "equals", "value": "jurisdiction"},
+        {"collection": "case.claims", "id": "c-demirs-remit", "field": "limits", "op": "contains", "value": "not evidence that DEMIRS granted"},
+        {"collection": "case.claims", "id": "c-dwer-record", "field": "limits", "op": "contains", "value": "Index-only evidence"}
+      ],
+      "review_obligation": "An indexed existing licence does not establish the scope of a development-specific permission."
+    },
+    {
+      "id": "regis-missing-evidence-not-absence",
+      "title": "Unverified approvals and interlocutors remain open questions",
+      "packet": "regis-underground-2024-05-07",
+      "assertions": [
+        {"collection": "case.claims", "id": "c-unresolved", "field": "kind", "op": "equals", "value": "unknown"},
+        {"collection": "claim_details", "id": "c-unresolved", "key": "claim_id", "field": "mode", "op": "equals", "value": "unknown"},
+        {"collection": "case.claims", "id": "c-unresolved", "field": "limits", "op": "contains", "value": "not evidence that approval, rights or engagement were absent"}
+      ],
+      "review_obligation": "Do not fill a 'did not do' panel with a list of unresolved research questions."
+    }
+  ]
+}

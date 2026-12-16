@@ -1,0 +1,46 @@
+{
+  "adapter_name": "policy_document",
+  "approval": {
+    "approved_at": "2026-09-16T18:12:55Z",
+    "authorization_note": "Coworker reviewer M greenlit the consolidated 2026 submission entity identity review, as confirmed by the project owner on 16 September 2026.",
+    "reviewer": "M"
+  },
+  "batch_id": "rbt-875b5646e2a157f882c919639a543f72",
+  "batch_type": "entity_identity_adjudication",
+  "batch_version": "0.1.0",
+  "decision_counts": {
+    "create": 1
+  },
+  "decisions": [
+    {
+      "action": "create",
+      "candidate": {
+        "canonical_name": "Australian Investment Council",
+        "entity_type": "organisation",
+        "external_identifiers": [
+          {
+            "normalized_value": "https://investmentcouncil.com.au",
+            "system": "official_website",
+            "value": "https://investmentcouncil.com.au"
+          }
+        ]
+      },
+      "expected_candidate_sha256": "a65b2d3b8a0ab01a5e835e19db54da7d8d63369f6c5febd5672c7075e493a0d2",
+      "queue_item_id": "rev-44856b2853ef5e7b8aadf059646fb71c",
+      "rationale": "Create a canonical source-backed entity from the official institutional submission candidate. Its authoritative external identifiers have no canonical conflict.",
+      "source_external_key": "organisation:aic",
+      "source_record_id": "srec-d4c84592b7795acd8d5de3e3570146bf",
+      "target_entity_id": "ent-eb7c045e72215735a1e4e4734ed254be"
+    }
+  ],
+  "generated_at": "2026-09-16T14:10:00Z",
+  "ingest_run_id": "run-f70db9c08aa35f9db53a802a79c718f5",
+  "preconditions": {
+    "apply_requires_explicit_confirmation": true,
+    "duplicate_identifiers": [],
+    "expected_open_item_count": 1,
+    "held_decision_count": 0
+  },
+  "scope_id": "aic-performance-test-submission-2026",
+  "status": "approved"
+}

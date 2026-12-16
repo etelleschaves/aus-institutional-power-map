@@ -1,0 +1,932 @@
+{
+  "document_type": "first_minister_source_reference_recommendations",
+  "schema_version": "0.1.0",
+  "recorded_on": "2026-10-12",
+  "status": "pending_user_review",
+  "recommendation_actor": {
+    "kind": "assistant",
+    "role": "P",
+    "human_review_claimed": false
+  },
+  "approval_actor": null,
+  "user_instruction": "Let's do it",
+  "authorized_work": "Review the nine existing first-minister office candidates for carefully scoped references, without holders. This is research and recommendations, not reference application.",
+  "base_refs": [
+    {
+      "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+      "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8"
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+      "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561"
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+      "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535"
+    },
+    {
+      "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/verification.json",
+      "sha256": "a2902a8219a09bf84c0d5bf55f869c1194f223c3cb823fd4d11dcdbe7dedd9a8"
+    }
+  ],
+  "accepted_prior_findings": [
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "contract": {
+    "relation_kind": "office_class_correspondence",
+    "meaning": "The targeted existing source description is a jurisdiction-qualified instance of the National Cabinet home-office class for research navigation. It is not identity between the class and office, legal continuity, government membership or actual participation.",
+    "evidence_rule": [
+      "Use the accepted JI1/JI2 descriptive outcome as the starting class, without broadening it.",
+      "Require official home-office label and jurisdiction evidence rather than matching titles alone.",
+      "Bind the proposed target to the exact frozen catalogue row, body and original source with hashes and pointers.",
+      "Keep observed, publication/update, historical-event and role-validity dates separate.",
+      "Exclude persons, deputies, additional portfolios, supporting departments and invitation/acting/accompanying categories.",
+      "Preserve source discrepancies with claim-specific limitations."
+    ],
+    "ji2_cardinality": "Eight proposed references from one plural class; no decomposition into eight new source occurrences or admitted offices.",
+    "implementation_boundary": "A future approved reference ledger may record the correspondences separately. Do not populate the frozen prototype's null accepted_reference, widen its schema or use a canonical same_as relation.",
+    "scope_of_uniqueness_check": "Within the current catalogue, exact prime_minister/premier/chief_minister role-type selections produce these nine targets. This is a bounded candidate collision check, not universal or legal uniqueness.",
+    "office_jurisdiction_not_arrangement_ownership": true
+  },
+  "cases": [
+    {
+      "decision_id": "FM1",
+      "status": "pending_user_review",
+      "recommendation": "approve_source_description_correspondence",
+      "approval_actor": null,
+      "applied": false,
+      "ji_decision_id": "JI1",
+      "accepted_description_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+        "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+        "pointer": "/cases/0"
+      },
+      "prototype_office_class_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/office_eligibilities/0",
+        "record_id": "ja-office-1"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/0",
+        "record_id": "ja-role-1"
+      },
+      "source_class": "Prime Minister",
+      "proposed_reference": {
+        "relation_kind": "office_class_correspondence",
+        "purpose": "research_navigation_between_source_descriptions",
+        "target_position_id": "gpo-0002",
+        "target_title": "Prime Minister",
+        "home_jurisdiction_id": "AU",
+        "target_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/1"
+        },
+        "target_body_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/bodies/1"
+        },
+        "target_source_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/sources/1"
+        },
+        "not_same_as": true,
+        "canonical_identity_accepted": false,
+        "actual_participation_asserted": false
+      },
+      "fresh_evidence_ids": [
+        "fm-s01",
+        "fm-s02",
+        "fm-s03",
+        "fm-s12"
+      ],
+      "primary_office_observation_id": "fm-s03",
+      "office_source_locator": "The Prime Minister heading; paragraph 6; paragraph 7 as Cabinet-only control",
+      "label_treatment": "explicit_office_label_and_government_context",
+      "correspondence_basis": "The official home-office description identifies the Australian Prime Minister; the separate National Cabinet source supplies the chair class. Their roles in the comparison are not interchangeable.",
+      "alternatives_and_recommendation": "Approve a descriptive reference to the existing PM row; reject both a second chair office and transferring Cabinet powers into National Cabinet.",
+      "confidence": "high_for_bounded_office_class_and_jurisdiction_comparison",
+      "temporal_scope": {
+        "frozen_position_observed_on": "2026-10-05",
+        "fresh_source_observed_on": "2026-10-12",
+        "continuous_identity_assessed": false,
+        "role_valid_from": null,
+        "role_valid_to": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null,
+        "current_occupancy_certified": false
+      },
+      "retained_source_cautions": [
+        "No section-specific update date displayed.",
+        "Do not transfer Cabinet chair powers or arrangements into National Cabinet."
+      ],
+      "retained_unknowns": [
+        "Permanent office identity and historical continuity",
+        "Legal establishment and detailed powers",
+        "Role validity and actual National Cabinet participation",
+        "Any acting substitution or particular appointment"
+      ],
+      "candidate_global_statuses_unchanged": {
+        "identity_status": "provisional",
+        "canonical_entity_id": null,
+        "classification_status": "analyst_proposed",
+        "review_status": "unreviewed",
+        "current_status": "not_assessed"
+      },
+      "numeric_capacity": null,
+      "holders_retained": false
+    },
+    {
+      "decision_id": "FM2",
+      "status": "pending_user_review",
+      "recommendation": "approve_source_description_correspondence",
+      "approval_actor": null,
+      "applied": false,
+      "ji_decision_id": "JI2",
+      "accepted_description_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+        "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+        "pointer": "/cases/1"
+      },
+      "prototype_office_class_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/office_eligibilities/1",
+        "record_id": "ja-office-2"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/1",
+        "record_id": "ja-role-2"
+      },
+      "source_class": "State Premiers",
+      "proposed_reference": {
+        "relation_kind": "office_class_correspondence",
+        "purpose": "research_navigation_between_source_descriptions",
+        "target_position_id": "gpo-0091",
+        "target_title": "Premier of New South Wales",
+        "home_jurisdiction_id": "NSW",
+        "target_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/90"
+        },
+        "target_body_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/bodies/69"
+        },
+        "target_source_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/sources/74"
+        },
+        "not_same_as": true,
+        "canonical_identity_accepted": false,
+        "actual_participation_asserted": false
+      },
+      "fresh_evidence_ids": [
+        "fm-s01",
+        "fm-s02",
+        "fm-s04"
+      ],
+      "primary_office_observation_id": "fm-s04",
+      "office_source_locator": "The Premier section; The Constitution of New South Wales section",
+      "label_treatment": "jurisdiction_qualified_normalization",
+      "correspondence_basis": "The short Premier label is jurisdiction-qualified by the NSW parliamentary context and corresponds to JI2's state-Premier class.",
+      "alternatives_and_recommendation": "Approve with contextual normalization; reject a literal-title-only hold and reject classifying generic chief-minister prose as a territory title.",
+      "confidence": "high_for_bounded_office_class_and_jurisdiction_comparison",
+      "temporal_scope": {
+        "frozen_position_observed_on": "2026-10-05",
+        "fresh_source_observed_on": "2026-10-12",
+        "continuous_identity_assessed": false,
+        "role_valid_from": null,
+        "role_valid_to": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null,
+        "current_occupancy_certified": false
+      },
+      "retained_source_cautions": [
+        "The qualified catalogue title is a contextual normalization, not a continuous source quote.",
+        "Generic chief minister prose does not make this a territory Chief Minister title.",
+        "Historical 1856 statement is not adopted as office-validity evidence."
+      ],
+      "retained_unknowns": [
+        "Permanent office identity and historical continuity",
+        "Legal establishment and detailed powers",
+        "Role validity and actual National Cabinet participation",
+        "Any acting substitution or particular appointment"
+      ],
+      "candidate_global_statuses_unchanged": {
+        "identity_status": "provisional",
+        "canonical_entity_id": null,
+        "classification_status": "analyst_proposed",
+        "review_status": "unreviewed",
+        "current_status": "not_assessed"
+      },
+      "numeric_capacity": null,
+      "holders_retained": false
+    },
+    {
+      "decision_id": "FM3",
+      "status": "pending_user_review",
+      "recommendation": "approve_source_description_correspondence",
+      "approval_actor": null,
+      "applied": false,
+      "ji_decision_id": "JI2",
+      "accepted_description_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+        "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+        "pointer": "/cases/1"
+      },
+      "prototype_office_class_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/office_eligibilities/1",
+        "record_id": "ja-office-2"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/1",
+        "record_id": "ja-role-2"
+      },
+      "source_class": "State Premiers",
+      "proposed_reference": {
+        "relation_kind": "office_class_correspondence",
+        "purpose": "research_navigation_between_source_descriptions",
+        "target_position_id": "gpo-0025",
+        "target_title": "Premier of Victoria",
+        "home_jurisdiction_id": "VIC",
+        "target_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/24"
+        },
+        "target_body_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/bodies/17"
+        },
+        "target_source_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/sources/15"
+        },
+        "not_same_as": true,
+        "canonical_identity_accepted": false,
+        "actual_participation_asserted": false
+      },
+      "fresh_evidence_ids": [
+        "fm-s01",
+        "fm-s02",
+        "fm-s05"
+      ],
+      "primary_office_observation_id": "fm-s05",
+      "office_source_locator": "Premier of Victoria heading and generic role paragraphs; retrieved lines 58–62",
+      "label_treatment": "exact_qualified_office_label",
+      "correspondence_basis": "The exact qualified heading and generic government-head description match the existing Victorian Premier row.",
+      "alternatives_and_recommendation": "Approve using office prose only; do not use the person/party/electorate paragraph as identity evidence.",
+      "confidence": "high_for_bounded_office_class_and_jurisdiction_comparison",
+      "temporal_scope": {
+        "frozen_position_observed_on": "2026-10-05",
+        "fresh_source_observed_on": "2026-10-12",
+        "continuous_identity_assessed": false,
+        "role_valid_from": null,
+        "role_valid_to": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null,
+        "current_occupancy_certified": false
+      },
+      "retained_source_cautions": [
+        "Exclude current-person, party and electorate paragraph.",
+        "Do not equate Premier, party leader, MP and departmental leadership."
+      ],
+      "retained_unknowns": [
+        "Permanent office identity and historical continuity",
+        "Legal establishment and detailed powers",
+        "Role validity and actual National Cabinet participation",
+        "Any acting substitution or particular appointment"
+      ],
+      "candidate_global_statuses_unchanged": {
+        "identity_status": "provisional",
+        "canonical_entity_id": null,
+        "classification_status": "analyst_proposed",
+        "review_status": "unreviewed",
+        "current_status": "not_assessed"
+      },
+      "numeric_capacity": null,
+      "holders_retained": false
+    },
+    {
+      "decision_id": "FM4",
+      "status": "pending_user_review",
+      "recommendation": "approve_source_description_correspondence",
+      "approval_actor": null,
+      "applied": false,
+      "ji_decision_id": "JI2",
+      "accepted_description_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+        "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+        "pointer": "/cases/1"
+      },
+      "prototype_office_class_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/office_eligibilities/1",
+        "record_id": "ja-office-2"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/1",
+        "record_id": "ja-role-2"
+      },
+      "source_class": "State Premiers",
+      "proposed_reference": {
+        "relation_kind": "office_class_correspondence",
+        "purpose": "research_navigation_between_source_descriptions",
+        "target_position_id": "gpo-0027",
+        "target_title": "Premier of Queensland",
+        "home_jurisdiction_id": "QLD",
+        "target_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/26"
+        },
+        "target_body_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/bodies/19"
+        },
+        "target_source_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/sources/21"
+        },
+        "not_same_as": true,
+        "canonical_identity_accepted": false,
+        "actual_participation_asserted": false
+      },
+      "fresh_evidence_ids": [
+        "fm-s01",
+        "fm-s02",
+        "fm-s06"
+      ],
+      "primary_office_observation_id": "fm-s06",
+      "office_source_locator": "Queensland Government introduction; first ministry entry's role label; Last updated footer",
+      "label_treatment": "explicit_qualified_office_label",
+      "correspondence_basis": "The exact Queensland-qualified Premier label and official governmental context support the existing record's class and jurisdiction.",
+      "alternatives_and_recommendation": "Approve the office-description reference; exclude department support functions and the separate Deputy Premier.",
+      "confidence": "high_for_bounded_office_class_and_jurisdiction_comparison",
+      "temporal_scope": {
+        "frozen_position_observed_on": "2026-10-05",
+        "fresh_source_observed_on": "2026-10-12",
+        "continuous_identity_assessed": false,
+        "role_valid_from": null,
+        "role_valid_to": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null,
+        "current_occupancy_certified": false
+      },
+      "retained_source_cautions": [
+        "Department support responsibilities are not this office's identity.",
+        "No current occupancy or portfolio bundle retained."
+      ],
+      "retained_unknowns": [
+        "Permanent office identity and historical continuity",
+        "Legal establishment and detailed powers",
+        "Role validity and actual National Cabinet participation",
+        "Any acting substitution or particular appointment"
+      ],
+      "candidate_global_statuses_unchanged": {
+        "identity_status": "provisional",
+        "canonical_entity_id": null,
+        "classification_status": "analyst_proposed",
+        "review_status": "unreviewed",
+        "current_status": "not_assessed"
+      },
+      "numeric_capacity": null,
+      "holders_retained": false
+    },
+    {
+      "decision_id": "FM5",
+      "status": "pending_user_review",
+      "recommendation": "approve_source_description_correspondence",
+      "approval_actor": null,
+      "applied": false,
+      "ji_decision_id": "JI2",
+      "accepted_description_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+        "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+        "pointer": "/cases/1"
+      },
+      "prototype_office_class_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/office_eligibilities/1",
+        "record_id": "ja-office-2"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/1",
+        "record_id": "ja-role-2"
+      },
+      "source_class": "State Premiers",
+      "proposed_reference": {
+        "relation_kind": "office_class_correspondence",
+        "purpose": "research_navigation_between_source_descriptions",
+        "target_position_id": "gpo-0092",
+        "target_title": "Premier of Western Australia",
+        "home_jurisdiction_id": "WA",
+        "target_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/91"
+        },
+        "target_body_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/bodies/70"
+        },
+        "target_source_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/sources/75"
+        },
+        "not_same_as": true,
+        "canonical_identity_accepted": false,
+        "actual_participation_asserted": false
+      },
+      "fresh_evidence_ids": [
+        "fm-s01",
+        "fm-s02",
+        "fm-s07"
+      ],
+      "primary_office_observation_id": "fm-s07",
+      "office_source_locator": "Premier and Cabinet Ministers heading; Ministry section; Premier component in first entry",
+      "label_treatment": "component_extraction_and_jurisdiction_qualification",
+      "correspondence_basis": "The Premier component of the Western Australian ministry entry and governmental context support the existing Premier-only description.",
+      "alternatives_and_recommendation": "Approve the extracted component and contextual jurisdiction; do not map the whole personal portfolio bundle.",
+      "confidence": "high_for_bounded_office_class_and_jurisdiction_comparison",
+      "temporal_scope": {
+        "frozen_position_observed_on": "2026-10-05",
+        "fresh_source_observed_on": "2026-10-12",
+        "continuous_identity_assessed": false,
+        "role_valid_from": null,
+        "role_valid_to": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null,
+        "current_occupancy_certified": false
+      },
+      "retained_source_cautions": [
+        "Western Australia qualifies the extracted role through the official governmental context.",
+        "Exclude person, additional portfolios and neighbouring Deputy Premier.",
+        "No displayed edition or update date in inspected HTML."
+      ],
+      "retained_unknowns": [
+        "Permanent office identity and historical continuity",
+        "Legal establishment and detailed powers",
+        "Role validity and actual National Cabinet participation",
+        "Any acting substitution or particular appointment"
+      ],
+      "candidate_global_statuses_unchanged": {
+        "identity_status": "provisional",
+        "canonical_entity_id": null,
+        "classification_status": "analyst_proposed",
+        "review_status": "unreviewed",
+        "current_status": "not_assessed"
+      },
+      "numeric_capacity": null,
+      "holders_retained": false
+    },
+    {
+      "decision_id": "FM6",
+      "status": "pending_user_review",
+      "recommendation": "approve_source_description_correspondence",
+      "approval_actor": null,
+      "applied": false,
+      "ji_decision_id": "JI2",
+      "accepted_description_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+        "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+        "pointer": "/cases/1"
+      },
+      "prototype_office_class_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/office_eligibilities/1",
+        "record_id": "ja-office-2"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/1",
+        "record_id": "ja-role-2"
+      },
+      "source_class": "State Premiers",
+      "proposed_reference": {
+        "relation_kind": "office_class_correspondence",
+        "purpose": "research_navigation_between_source_descriptions",
+        "target_position_id": "gpo-0093",
+        "target_title": "Premier of South Australia",
+        "home_jurisdiction_id": "SA",
+        "target_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/92"
+        },
+        "target_body_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/bodies/71"
+        },
+        "target_source_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/sources/76"
+        },
+        "not_same_as": true,
+        "canonical_identity_accepted": false,
+        "actual_participation_asserted": false
+      },
+      "fresh_evidence_ids": [
+        "fm-s01",
+        "fm-s02",
+        "fm-s08"
+      ],
+      "primary_office_observation_id": "fm-s08",
+      "office_source_locator": "Premier of South Australia heading and first team entry; footer timestamp",
+      "label_treatment": "explicit_qualified_heading_and_role_entry",
+      "correspondence_basis": "The South Australian Premier heading and readable role entry support the existing description despite the JavaScript notice.",
+      "alternatives_and_recommendation": "Approve with the unlabelled footer time quarantined from publication or role-effect dates.",
+      "confidence": "high_for_bounded_office_class_and_jurisdiction_comparison",
+      "temporal_scope": {
+        "frozen_position_observed_on": "2026-10-05",
+        "fresh_source_observed_on": "2026-10-12",
+        "continuous_identity_assessed": false,
+        "role_valid_from": null,
+        "role_valid_to": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null,
+        "current_occupancy_certified": false
+      },
+      "retained_source_cautions": [
+        "Footer timestamp is not classified as publication or last update.",
+        "Exclude person, other portfolios and Deputy Premier entry.",
+        "Readable role text is not classified as access-blocked."
+      ],
+      "retained_unknowns": [
+        "Permanent office identity and historical continuity",
+        "Legal establishment and detailed powers",
+        "Role validity and actual National Cabinet participation",
+        "Any acting substitution or particular appointment"
+      ],
+      "candidate_global_statuses_unchanged": {
+        "identity_status": "provisional",
+        "canonical_entity_id": null,
+        "classification_status": "analyst_proposed",
+        "review_status": "unreviewed",
+        "current_status": "not_assessed"
+      },
+      "numeric_capacity": null,
+      "holders_retained": false
+    },
+    {
+      "decision_id": "FM7",
+      "status": "pending_user_review",
+      "recommendation": "approve_source_description_correspondence",
+      "approval_actor": null,
+      "applied": false,
+      "ji_decision_id": "JI2",
+      "accepted_description_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+        "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+        "pointer": "/cases/1"
+      },
+      "prototype_office_class_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/office_eligibilities/1",
+        "record_id": "ja-office-2"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/1",
+        "record_id": "ja-role-2"
+      },
+      "source_class": "State Premiers",
+      "proposed_reference": {
+        "relation_kind": "office_class_correspondence",
+        "purpose": "research_navigation_between_source_descriptions",
+        "target_position_id": "gpo-0094",
+        "target_title": "Premier of Tasmania",
+        "home_jurisdiction_id": "TAS",
+        "target_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/93"
+        },
+        "target_body_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/bodies/72"
+        },
+        "target_source_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/sources/77"
+        },
+        "not_same_as": true,
+        "canonical_identity_accepted": false,
+        "actual_participation_asserted": false
+      },
+      "fresh_evidence_ids": [
+        "fm-s01",
+        "fm-s02",
+        "fm-s09"
+      ],
+      "primary_office_observation_id": "fm-s09",
+      "office_source_locator": "Premier of Tasmania site heading; Government members first Premier-labelled entry",
+      "label_treatment": "role_entry_and_jurisdiction_heading",
+      "correspondence_basis": "The Tasmania heading and first Premier role entry support the existing jurisdiction-qualified description.",
+      "alternatives_and_recommendation": "Approve only the Premier component; do not treat the government-members page as an exhaustive ministerial-office roster.",
+      "confidence": "high_for_bounded_office_class_and_jurisdiction_comparison",
+      "temporal_scope": {
+        "frozen_position_observed_on": "2026-10-05",
+        "fresh_source_observed_on": "2026-10-12",
+        "continuous_identity_assessed": false,
+        "role_valid_from": null,
+        "role_valid_to": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null,
+        "current_occupancy_certified": false
+      },
+      "retained_source_cautions": [
+        "Government members is not treated as a complete ministerial-office census.",
+        "Exclude Deputy Premier, other parliamentary roles and persons.",
+        "No displayed publication or revision date in inspected text."
+      ],
+      "retained_unknowns": [
+        "Permanent office identity and historical continuity",
+        "Legal establishment and detailed powers",
+        "Role validity and actual National Cabinet participation",
+        "Any acting substitution or particular appointment"
+      ],
+      "candidate_global_statuses_unchanged": {
+        "identity_status": "provisional",
+        "canonical_entity_id": null,
+        "classification_status": "analyst_proposed",
+        "review_status": "unreviewed",
+        "current_status": "not_assessed"
+      },
+      "numeric_capacity": null,
+      "holders_retained": false
+    },
+    {
+      "decision_id": "FM8",
+      "status": "pending_user_review",
+      "recommendation": "approve_source_description_correspondence",
+      "approval_actor": null,
+      "applied": false,
+      "ji_decision_id": "JI2",
+      "accepted_description_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+        "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+        "pointer": "/cases/1"
+      },
+      "prototype_office_class_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/office_eligibilities/1",
+        "record_id": "ja-office-2"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/1",
+        "record_id": "ja-role-2"
+      },
+      "source_class": "Territory Chief Ministers",
+      "proposed_reference": {
+        "relation_kind": "office_class_correspondence",
+        "purpose": "research_navigation_between_source_descriptions",
+        "target_position_id": "gpo-0038",
+        "target_title": "Chief Minister of the Australian Capital Territory",
+        "home_jurisdiction_id": "ACT",
+        "target_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/37"
+        },
+        "target_body_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/bodies/30"
+        },
+        "target_source_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/sources/34"
+        },
+        "not_same_as": true,
+        "canonical_identity_accepted": false,
+        "actual_participation_asserted": false
+      },
+      "fresh_evidence_ids": [
+        "fm-s01",
+        "fm-s02",
+        "fm-s10",
+        "fm-s13",
+        "fm-s14",
+        "fm-s15"
+      ],
+      "primary_office_observation_id": "fm-s10",
+      "office_source_locator": "Chief Ministers heading and introductory prose; lists-since-1989 introduction; self-government-in-1985 sentence; reused table heading",
+      "label_treatment": "exact_qualified_office_label",
+      "correspondence_basis": "The explicit full ACT Chief Minister title supports the role-class match; inconsistent historical dates are independent of that label claim.",
+      "alternatives_and_recommendation": "Approve the descriptive reference with a retained date-discrepancy warning; reject all inferred lifecycle dates or automatic table imports.",
+      "confidence": "high_for_bounded_office_class_and_jurisdiction_comparison",
+      "temporal_scope": {
+        "frozen_position_observed_on": "2026-10-05",
+        "fresh_source_observed_on": "2026-10-12",
+        "continuous_identity_assessed": false,
+        "role_valid_from": null,
+        "role_valid_to": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null,
+        "current_occupancy_certified": false
+      },
+      "retained_source_cautions": [
+        "Date discrepancy remains explicit; no valid_from inferred.",
+        "Chief Ministers table reuses Speaker as a heading; do not import it as role classification.",
+        "Assembly publication does not make the Chief Minister a parliamentary support office."
+      ],
+      "retained_unknowns": [
+        "Permanent office identity and historical continuity",
+        "Legal establishment and detailed powers",
+        "Role validity and actual National Cabinet participation",
+        "Any acting substitution or particular appointment"
+      ],
+      "candidate_global_statuses_unchanged": {
+        "identity_status": "provisional",
+        "canonical_entity_id": null,
+        "classification_status": "analyst_proposed",
+        "review_status": "unreviewed",
+        "current_status": "not_assessed"
+      },
+      "numeric_capacity": null,
+      "holders_retained": false,
+      "discrepancy_id": "fm-gap-act-dates"
+    },
+    {
+      "decision_id": "FM9",
+      "status": "pending_user_review",
+      "recommendation": "approve_source_description_correspondence",
+      "approval_actor": null,
+      "applied": false,
+      "ji_decision_id": "JI2",
+      "accepted_description_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-review-application.2026-10-12/review-ledger.json",
+        "sha256": "372aa7dc399edc659b4fbd1b27d970d76d08afa363579172e5886e095cd0d535",
+        "pointer": "/cases/1"
+      },
+      "prototype_office_class_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/office_eligibilities/1",
+        "record_id": "ja-office-2"
+      },
+      "prototype_role_ref": {
+        "path": "power-map/13-government-positions/joint-arrangement-prototype.2026-10-12/sidecar.json",
+        "sha256": "5831b046c8360f7bd4946a86af8be2fab0f808c255fc557cdbd706f0cdb24561",
+        "pointer": "/role_capacities/1",
+        "record_id": "ja-role-2"
+      },
+      "source_class": "Territory Chief Ministers",
+      "proposed_reference": {
+        "relation_kind": "office_class_correspondence",
+        "purpose": "research_navigation_between_source_descriptions",
+        "target_position_id": "gpo-0095",
+        "target_title": "Chief Minister of the Northern Territory",
+        "home_jurisdiction_id": "NT",
+        "target_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/positions/94"
+        },
+        "target_body_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/bodies/73"
+        },
+        "target_source_ref": {
+          "path": "power-map/13-government-positions/population-batch-23.2026-10-12/catalog.json",
+          "sha256": "6ea46a420ce50cc34bf6858051460bc457f8323d86189182b7dcdff3f60c1ba8",
+          "pointer": "/sources/78"
+        },
+        "not_same_as": true,
+        "canonical_identity_accepted": false,
+        "actual_participation_asserted": false
+      },
+      "fresh_evidence_ids": [
+        "fm-s01",
+        "fm-s02",
+        "fm-s11"
+      ],
+      "primary_office_observation_id": "fm-s11",
+      "office_source_locator": "Opening Northern Territory Government context; Chief Minister heading and role label; Cabinet Secretary and Deputy Chief Minister as controls",
+      "label_treatment": "jurisdiction_qualified_normalization",
+      "correspondence_basis": "The NT governmental context and separate Chief Minister heading support the existing jurisdiction-qualified description.",
+      "alternatives_and_recommendation": "Approve the Chief Minister description only; exclude Cabinet Secretary, Deputy Chief Minister and adjacent portfolios.",
+      "confidence": "high_for_bounded_office_class_and_jurisdiction_comparison",
+      "temporal_scope": {
+        "frozen_position_observed_on": "2026-10-05",
+        "fresh_source_observed_on": "2026-10-12",
+        "continuous_identity_assessed": false,
+        "role_valid_from": null,
+        "role_valid_to": null,
+        "rule_effect_from": null,
+        "rule_effect_to": null,
+        "current_occupancy_certified": false
+      },
+      "retained_source_cautions": [
+        "Exclude Cabinet Secretary, departmental chief executive, Deputy Chief Minister and portfolio bundle.",
+        "No publication or revision date inferred from copyright year."
+      ],
+      "retained_unknowns": [
+        "Permanent office identity and historical continuity",
+        "Legal establishment and detailed powers",
+        "Role validity and actual National Cabinet participation",
+        "Any acting substitution or particular appointment"
+      ],
+      "candidate_global_statuses_unchanged": {
+        "identity_status": "provisional",
+        "canonical_entity_id": null,
+        "classification_status": "analyst_proposed",
+        "review_status": "unreviewed",
+        "current_status": "not_assessed"
+      },
+      "numeric_capacity": null,
+      "holders_retained": false
+    }
+  ],
+  "counts": {
+    "proposed_correspondences": 9,
+    "ji1_references": 1,
+    "ji2_references": 8,
+    "existing_target_positions": 9,
+    "accepted_references_applied": 0,
+    "new_offices": 0,
+    "new_source_occurrences_in_frozen_universe": 0
+  },
+  "retained_holds": [
+    "C3",
+    "R10",
+    "R11",
+    "gpo-0648",
+    "gpo-0650",
+    "gpo-0651",
+    "gpo-0652",
+    "JI1",
+    "JI2",
+    "JI3",
+    "JI4"
+  ],
+  "accepted_references": [],
+  "actual_assignments": [],
+  "government_membership_edges": [],
+  "authority_edges": [],
+  "boundaries": {
+    "catalogue_changed": false,
+    "catalogue_descriptions": 675,
+    "catalogue_contexts": 279,
+    "catalogue_sources": 686,
+    "coverage_cells": 480,
+    "coverage_changed": false,
+    "canonical_changed": false,
+    "prototype_changed": false,
+    "prior_acceptance_ledger_changed": false,
+    "catalogue_schema_changed": false,
+    "identity_cases_decided": 0,
+    "aliases_approved": [],
+    "role_dates_changed": false,
+    "holders_included": false,
+    "database_writes": false,
+    "outreach": "prohibited",
+    "mcp_deployment": false,
+    "holds_released": []
+  },
+  "next_decision": "Approve, amend or deny FM1–FM9 as descriptive reference proposals only."
+}

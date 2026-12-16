@@ -1,0 +1,230 @@
+{
+  "verified_on": "2026-10-07",
+  "final_artifact_and_link_check": {"ok":true,"artifact_hashes_checked":18,"hash_mismatches":[],"markdown_documents_checked":3,"local_links_checked":55,"missing_links":[]},
+  "status": "passed_local_approval_application_checks",
+  "approval": {
+    "approved_decisions": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9"
+    ],
+    "actor": "user",
+    "recommendation_actor": "assistant in P's review role",
+    "individual_case_approval": false
+  },
+  "fresh_checks": {
+    "full_release": {
+      "ok": true,
+      "errors": [],
+      "checks": {
+        "preservation": {
+          "ok": true,
+          "errors": [],
+          "counts": {
+            "receipts": 21,
+            "package_files": 329,
+            "canonical_files": 5
+          }
+        },
+        "reviews": {
+          "status": "passed",
+          "valid": true,
+          "target_count": 405,
+          "by_decision": {
+            "P1": 42,
+            "P2": 39,
+            "P3": 4,
+            "P4": 4,
+            "P5": 150,
+            "P6": 151,
+            "P7": 9,
+            "P8": 6
+          },
+          "frozen_inputs_verified": 5,
+          "pending_labels": 4,
+          "individual_identity_cases_adjudicated": 0
+        },
+        "continuity": {
+          "status": "passed",
+          "mode": "recorded_release",
+          "continuity_proposals": 0,
+          "evidence_files_checked": 1,
+          "individual_identity_decisions": 0,
+          "canonical_writes": 0,
+          "schema_version": "0.2.0",
+          "inherited_files_checked": 6,
+          "inherited_temporal_pilot": {
+            "status": "passed",
+            "evidence_files_checked": 3,
+            "retrieval_clarifications": 9,
+            "substantive_observations": 3,
+            "temporal_claims": 6,
+            "continuity_proposals": 0,
+            "concurrent_capacity_hypotheses": 0,
+            "individual_identity_decisions": 0,
+            "canonical_writes": 0,
+            "position_validity_changes": 0
+          },
+          "actual_proposal_queue_empty": true,
+          "authority_changes": 0
+        }
+      },
+      "summary": {
+        "descriptions": 633,
+        "identifiable_descriptions": 576,
+        "pools": 57,
+        "role_templates": 215,
+        "contexts": 269,
+        "sources": 652,
+        "sources_by_access": {
+          "html_read": 521,
+          "discovery_only": 16,
+          "unavailable": 112,
+          "pdf_read": 3
+        },
+        "new_descriptions": 4,
+        "new_templates": 0,
+        "new_contexts": 0,
+        "new_sources": 0,
+        "coverage": {
+          "sampled": 100,
+          "not_surveyed": 372,
+          "route_only": 8
+        },
+        "accepted_shadow_source_descriptions": 46,
+        "accepted_house_geographic_contexts": 150,
+        "accepted_derived_house_descriptions": 150,
+        "house_catalogue_additions": 0,
+        "continuing_shadow_label_holds": 4,
+        "individual_identity_cases_approved": 0,
+        "canonical_import": false
+      }
+    },
+    "new_review_tests": {
+      "test_count": 112,
+      "exit_code": 0,
+      "completion_output": ".....................................................................................\n----------------------------------------------------------------------\nRan 112 tests in 2.581s\n\nOK\n"
+    },
+    "new_batch_tests": {
+      "test_count": 19,
+      "exit_code": 0,
+      "completion_output": "................\n----------------------------------------------------------------------\nRan 19 tests in 44.712s\n\nOK\n"
+    },
+    "frozen_identity_model_tests": {
+      "test_count": 83,
+      "exit_code": 0,
+      "completion_output": "............................................................\n----------------------------------------------------------------------\nRan 83 tests in 4.073s\n\nOK\n"
+    },
+    "frozen_batch17_tests": {
+      "test_count": 151,
+      "exit_code": 0,
+      "completion_output": ".......................................................................................................................................\n----------------------------------------------------------------------\nRan 151 tests in 57.243s\n\nOK\n"
+    },
+    "totals": {
+      "new_tests": 131,
+      "regression_tests": 234,
+      "total_tests": 365
+    }
+  },
+  "preservation": {
+    "ok": true,
+    "errors": [],
+    "counts": {
+      "receipts": 21,
+      "package_files": 329,
+      "canonical_files": 5
+    },
+    "navigation_before": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "6c390ab4c41c6a19e42c0894102a23be13961831b3174b9d5eaababbd96e27ce"
+    },
+    "navigation_after": {
+      "path": "power-map/13-government-positions/README.md",
+      "sha256": "58234a3c34a0c3569a2aedf3cb52b33ae55e645a4f9613c73794a5651855297b",
+      "bytes": 9931
+    },
+    "navigation_limit": "Only the mutable area README was updated. Frozen historical receipt navigation hashes are not refreshed."
+  },
+  "boundaries": {
+    "holders_included": false,
+    "private_contact_data_collected": false,
+    "outreach_performed": false,
+    "database_import_performed": false,
+    "canonical_ontology_changed": false,
+    "existing_snapshots_rewritten": false,
+    "mcp_deployed": false,
+    "individual_identity_cases_approved": 0,
+    "new_source_reads_claimed": 0
+  },
+  "limits": [
+    "Checks validate local contracts, frozen evidence references and preservation, not source truth, statutory office status or current establishment.",
+    "The 405 targets are heterogeneous scoped review decisions, not a count of offices or people. Four are continuing holds, not admissions.",
+    "P9 has 65 tests within the 112 review tests; the 47 other review tests cover the claim-scoped ledger. Positive and negative continuity fixtures are synthetic and do not populate the empty real queue.",
+    "Broad historical catalogue review statuses remain unchanged; claim-level acceptance is in the separate ledger. Future factual continuity cases require their own evidence and reviewed release.",
+    "Markdown content and local links are checked separately; rendered layout is not visually certified. Receipts and Python caches are excluded from their own artifact hashes."
+  ],
+  "package": "review-application.2026-10-07",
+  "files": [
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/README.md",
+      "sha256": "c9b271bdf8941abc4a32b4f86734710bc88cf01b900e9205cb4edd2f0803bd45",
+      "bytes": 6095
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/approval.json",
+      "sha256": "4a9198cc3b57766922a0b3b415df638cb812364f4876e6452a34f7519ea79309",
+      "bytes": 1745
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/continuity-proposals.v0.2.0.json",
+      "sha256": "1533ecaa02823130c24b3064e962324d4a145821dca882fc6ac9c2832d67e7ac",
+      "bytes": 1648
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/continuity-schema.v0.2.0.json",
+      "sha256": "451331feb64bd40b3fdc492c1f6a2a3175fc357a2c2f2e8548c68dd0bfc4d419",
+      "bytes": 15206
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/preservation-baseline.json",
+      "sha256": "c6189ead0ae435a76b08a8951132d2d947c7f0cb59d75df98acfbce766ecdbc1",
+      "bytes": 6927
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/recommendations.json",
+      "sha256": "2e894ffa112533349d72a8f2d8de9d011cbe01bf85d58336f62e16b6b4d32c4e",
+      "bytes": 4846
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/review-ledger.json",
+      "sha256": "0e916a213ca71d8505fd5506700cbac49f3ab98cc57da3ddc9a37030dd9298ba",
+      "bytes": 269770
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/test_continuity.py",
+      "sha256": "650990fa9b2e03728be7088f49f04774863879e8a6a967184b8aa27b750568c8",
+      "bytes": 23859
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/test_reviews.py",
+      "sha256": "e113c71451a3157a49663d712bdf0af30c2422e68fe370c091c860db3dd870b8",
+      "bytes": 8361
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/validate_continuity.py",
+      "sha256": "c185a65b592f465a13f3e66d73d190774f0ad58f187eaa67fd0c960c15724142",
+      "bytes": 15411
+    },
+    {
+      "path": "power-map/13-government-positions/review-application.2026-10-07/validate_reviews.py",
+      "sha256": "4847435172897aa48acdaf8c9b6631f0b50f62caa040f934142f610d8ca2907e",
+      "bytes": 12113
+    }
+  ]
+}

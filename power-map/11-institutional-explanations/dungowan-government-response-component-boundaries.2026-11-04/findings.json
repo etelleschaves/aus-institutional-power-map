@@ -1,0 +1,123 @@
+{
+  "research_only": true,
+  "original_agenda_section": "3",
+  "cross_reference_agenda_sections": [
+    "11",
+    "25",
+    "26.3",
+    "33"
+  ],
+  "bounded_question": "What independent official government response follows IA\u2019s Dungowan assessment, and how do dam funding/disposition, pipeline stages and actual outcomes differ?",
+  "agenda_ref": {
+    "path": "Australian_institutional_power_map to provide.md",
+    "sha256": "a89eb1052c83c35f144cdd3b8558134c211151d2852004c59b7918579e061f19"
+  },
+  "predecessor_preservation_ref": {
+    "path": "power-map/11-institutional-explanations/infrastructure-australia-dungowan-assessment-boundaries.2026-11-04/findings.json",
+    "sha256": "edcee0717d7d172c6ac5ed6004f8b2f265e09db1bc7637313a5e7f0026e872f5"
+  },
+  "rows": [
+    {
+      "id": "DR1",
+      "finding": "On 10 May 2023 NSW announced it would not proceed with the dam following Commonwealth funding withdrawal.",
+      "anchor_ids": [
+        "state-disposition"
+      ],
+      "qualification": "A dated government disposition account, not original Cabinet/termination instruments, exact internal decision time, proof of all contractual cancellation steps or current status of every related asset.",
+      "claim_type": "dated_announced_state_disposition"
+    },
+    {
+      "id": "DR2",
+      "finding": "Budget Paper No.2 records not proceeding with $595 m over seven years from 2026\u201327 for Dungowan, citing insufficient business-case support.",
+      "anchor_ids": [
+        "federal-measure"
+      ],
+      "qualification": "This is a Commonwealth budget-policy measure with a future funding horizon, not an observed repayment, recovered cash, exact withdrawal instrument or audit of execution. Selected text only; no full Budget or historical appropriation-law review.",
+      "claim_type": "Commonwealth_budget_disposition_not_cash"
+    },
+    {
+      "id": "DR3",
+      "finding": "NSW\u2019s $632 m anticipated State saving and the Commonwealth\u2019s $595 m budget measure have different scopes.",
+      "anchor_ids": [
+        "money-boundary",
+        "federal-measure"
+      ],
+      "qualification": "Do not add them as verified realised savings, reconcile them to earlier IA model/capital estimates or infer exact whole-project cost, sunk spending, compensation or intergovernmental settlement. Original financial records remain unread.",
+      "claim_type": "fiscal_scope_and_realisation_limit"
+    },
+    {
+      "id": "DR4",
+      "finding": "The May response says stage 1 pipeline funding was unaffected; the August joint release reports a separate $55 m pipeline completed.",
+      "anchor_ids": [
+        "funding-scope",
+        "pipeline-stages"
+      ],
+      "qualification": "The dam disposition is not cessation of every pipeline component. The reported project cost/joint funding is not independently audited actual expenditure or each government\u2019s share; exact component/instrument mapping remains qualified.",
+      "claim_type": "project_component_boundary"
+    },
+    {
+      "id": "DR5",
+      "finding": "The August release describes a 21 km replacement pipeline and 22 ML/day capacity, with testing ongoing and final connections/Council handover prospective.",
+      "anchor_ids": [
+        "pipeline-stages"
+      ],
+      "qualification": "Its completion claim and pending stages must coexist without inventing dates. No verified commissioning/asset transfer, actual water flow, metered leakage saving, ownership settlement or realised resilience benefit. Existing-dam supply is not evidence the proposed new dam was built.",
+      "claim_type": "reported_completion_not_commissioning_or_outcome"
+    },
+    {
+      "id": "DR6",
+      "finding": "The current public planning record displays Withdrawn for Dungowan Dam.",
+      "anchor_ids": [
+        "planning-metadata"
+      ],
+      "qualification": "This metadata observation is not an original withdrawal/consent instrument, exact withdrawal date, merits refusal, appeal disposition or comprehensive record search. Public submissions are not government findings.",
+      "claim_type": "planning_status_not_original_instrument"
+    },
+    {
+      "id": "DR7",
+      "finding": "NSW explicitly cites IA and Infrastructure NSW concerns alongside its other reasons and federal withdrawal.",
+      "anchor_ids": [
+        "state-reasons",
+        "attribution-boundary"
+      ],
+      "qualification": "This supports documented public acknowledgement and a downstream response, not a binding assessor veto, sole/counterfactual causation, complete internal deliberation trail or proof all alternatives were adopted.",
+      "claim_type": "documented_invocation_not_causal_attribution"
+    },
+    {
+      "id": "DR8",
+      "finding": "Recommendation: retain distinct assessor, Commonwealth budget, State disposition, planning metadata and pipeline delivery-stage assertions.",
+      "anchor_ids": [
+        "state-disposition",
+        "federal-measure",
+        "planning-metadata",
+        "pipeline-stages"
+      ],
+      "qualification": "Assistant mode 2 recommendation, not ontology/schema adoption or canonical application. A later original commissioning/asset-handover record could test one pipeline execution link if authorised and preflighted. Preserve finance, causal and outcome gaps; integrate and stop.",
+      "claim_type": "analyst_recommendation"
+    }
+  ],
+  "source_fields": {
+    "NSW_response_publication_date": "2023-05-10",
+    "Commonwealth_budget_year": "2023-24",
+    "Commonwealth_Dungowan_amount_not_proceeding_AUD_million": 595,
+    "Commonwealth_Dungowan_years": 7,
+    "Commonwealth_Dungowan_start_year": "2026-27",
+    "NSW_anticipated_saving_AUD_million": 632,
+    "joint_pipeline_release_date": "2023-08-11",
+    "reported_pipeline_cost_AUD_million": 55,
+    "reported_pipeline_length_km": 21,
+    "reported_pipeline_capacity_ML_per_day": 22,
+    "planning_header_status": "Withdrawn",
+    "actual_commissioning_handover_or_cash_verified": false,
+    "exclusive_or_counterfactual_IA_causation_verified": false
+  },
+  "stage_boundaries": {
+    "original_Cabinet_funding_termination_or_withdrawal_instrument_verified": false,
+    "actual_spending_refund_or_audited_savings_verified": false,
+    "all_related_components_cancelled_verified": false,
+    "pipeline_commissioning_ownership_transfer_or_actual_flow_verified": false,
+    "implemented_alternatives_or_measured_water_outcomes_verified": false,
+    "sole_IA_causal_effect_verified": false,
+    "canonical_application_or_hold_release": false
+  }
+}

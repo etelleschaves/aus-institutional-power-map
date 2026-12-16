@@ -1,0 +1,56 @@
+{
+  "observed_on": "2026-11-03",
+  "queries": [
+    "site.localcourt.nsw.gov.au \"Chief Judge\" identifier",
+    "site.legislation.nsw.gov.au \"Chief Magistrate\" \"Chief Judge\" \"2025-61\"",
+    "\"Chief Magistrate\" \"identifier\" \"NSW\"",
+    "\"Chief Judge\" \"Local Court\" \"ABN\"",
+    "\"Chief Judge\" \"Local Court\" \"directory\" site:nsw.gov.au",
+    "\"Chief Magistrate\" site:search.records.nsw.gov.au",
+    "\"Chief Judge\" \"Local Court\" \"identifier\"",
+    "\"Chief Magistrate\" \"Local Court\" \"identifier\" site:nsw.gov.au",
+    "\"Chief Judge\" \"Local Court\" \"position number\" site:nsw.gov.au",
+    "\"Chief Magistrate\" \"ABN\" site:abr.business.gov.au"
+  ],
+  "source_ids_opened": [
+    "NSW-ID-S1",
+    "NSW-ID-S2",
+    "NSW-ID-S3",
+    "NSW-ID-S4",
+    "NSW-ID-S5"
+  ],
+  "opened_result_scope": "Only ABN current and historical substantive responses were newly read successfully. Other official-search hits are discovery only.",
+  "exclusions": "No login, internal personnel directory, private record, full archive search, outreach, source upload or publishing. Unrelated jurisdictions, case numbers and occupant identifiers discarded.",
+  "blocked_action": {
+    "action": "Open historical Local Court Act HTML for identifier/provision inspection",
+    "target": "https://legislation.nsw.gov.au/view/whole/html/inforce/2026-03-28/act-2007-093",
+    "outcome": "denied_by_source_http_403",
+    "automatic_approval_rejection": false,
+    "retry_performed": false,
+    "alternate_route_attempted": false,
+    "content_saved": false
+  },
+  "other_errors": [
+    {
+      "source_id": "NSW-ID-S3",
+      "reported": "URL inaccessible; HTTP status unspecified"
+    },
+    {
+      "source_id": "NSW-ID-S4",
+      "reported": "URL inaccessible; HTTP status unspecified"
+    }
+  ],
+  "saved_snapshot_abn_screen": {
+    "snapshot_ref": {
+      "path": "power-map/06-phase3/local-refresh.2026-10-01/canonical-snapshot.json",
+      "sha256": "764d22214b8070590e8d63b99f307c1385a3979433afc6885b0b2d385e273483"
+    },
+    "system": "abn",
+    "normalized_value": "68199215208",
+    "matches": [],
+    "interpretation": "No exact ABN match in saved export; neither office nor body creation is authorized by absence."
+  },
+  "no_jacs_request": true,
+  "no_qld_chain_research": true,
+  "stop_reason": "No office identifiers established within the bounded source universe; prepare only an alternative policy for evaluation."
+}
